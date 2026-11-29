@@ -1,51 +1,31 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { PAPERS } from '../../data/pyq';
+import { LSS_CHAPTERS, lssLive, SI_POSTS } from '../../data/exams';
+const siTotal = SI_POSTS.reduce((a, p) => a + p[2], 0);
 const sssc = ['कनिष्ठ सहायक / आशुलिपिक (JA/Steno)', 'पटवारी / लेखपाल', 'ग्राम विकास अधिकारी (VDO) / ग्राम पंचायत विकास अधिकारी (VPDO)', 'वन आरक्षी (Forest Guard)', 'पुलिस आरक्षी / उपनिरीक्षक'];
 const psc = ['सम्मिलित राज्य (सिविल) प्रवर अधीनस्थ सेवा (Upper PCS)', 'सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा (Lower PCS)', 'राजस्व उप निरीक्षक (Revenue Inspector)', 'समीक्षा अधिकारी / सहायक समीक्षा अधिकारी (RO/ARO)', 'सहायक वन संरक्षक / वन क्षेत्राधिकारी (ACF/FRO)', 'सहायक अध्यापक (LT) / प्रवक्ता'];
-const lssOpen = Date.now() <= Date.parse('2026-11-26T23:59:59+05:30'); // site rebuilds nightly
-// LSS-2026: UKPSC advertisement A-1/E-2/DR/LSS/2026-27 (read from the official PDF, 21 Nov 2026)
-const lssMap = [
-  ['5. सामयिक घटनाएँ', [['/current-affairs/', 'रोज़ का करेंट (उत्तराखंड)'], ['/current-affairs/national/', 'राष्ट्रीय-अंतरराष्ट्रीय (साप्ताहिक)'], ['/gk/uttarakhand-varsh-2025-26/', 'वर्ष 2025–26']]],
-  ['6. उत्तराखंड का इतिहास', [['/history/', 'इतिहास के 9 अध्याय']]],
-  ['7. उत्तराखंड की संस्कृति', [['/gk/uttarakhand-sanskriti-janjatiyan/', 'संस्कृति और जनजातियाँ']]],
-  ['8. भूगोल और जनांकिकी', [['/geography/', 'भूगोल के 8 अध्याय'], ['/gk/uttarakhand-tulnatmak-talikayen/', 'ज़िलों की तुलना']]],
-  ['9. आर्थिक, राजनीतिक व प्रशासनिक परिवेश', [['/polity/', 'राजव्यवस्था'], ['/polity/land-revenue-system/', 'भूमि व्यवस्था']]],
-  ['10. आर्थिक व प्राकृतिक संसाधन', [['/gk/uttarakhand-arthvyavastha/', 'अर्थव्यवस्था'], ['/gk/uttarakhand-yojanayen/', 'योजनाएँ']]],
-] as [string, [string, string][]][];
 ---
-<Base title="UKSSSC और UKPSC परीक्षाएँ: लोअर PCS 2026 पैटर्न" description="उत्तराखंड की भर्ती परीक्षाएँ: UKSSSC और UKPSC की प्रमुख परीक्षाएँ, लोअर PCS 2026 की तिथियाँ, आयु, परीक्षा पैटर्न, ऋणात्मक अंकन और पाठ्यक्रम के हिसाब से तैयारी।">
+<Base title="UKSSSC और UKPSC परीक्षाएँ: लोअर PCS 2026, पुलिस SI 2026" description="उत्तराखंड की भर्ती परीक्षाएँ: UKPSC लोअर PCS 2026 और UKSSSC पुलिस SI 2026 की तैयारी, पैटर्न, तिथियाँ और दोनों आयोगों की प्रमुख परीक्षाएँ।">
   <nav class="crumbs"><a href="/">होम</a> › परीक्षाएँ</nav>
   <h1>UKSSSC और UKPSC परीक्षाएँ</h1>
   <p>उत्तराखंड में राज्य सरकार की ज़्यादातर भर्तियाँ दो आयोग करते हैं: <b>UKSSSC</b> (समूह "ग" के पद) और <b>UKPSC</b> (राज्य सिविल सेवा और ऊँचे पद)। नीचे अभी चल रही बड़ी भर्ती का पूरा पैटर्न है, फिर दोनों आयोगों की प्रमुख परीक्षाएँ।</p>
 
-  <section class="lss">
-    <p class="kick">{lssOpen ? 'अभी आवेदन चालू · UKPSC' : 'आवेदन बंद, परीक्षा की तैयारी करें · UKPSC'}</p>
-    <h2>लोअर PCS 2026 (सम्मिलित राज्य सिविल अवर अधीनस्थ सेवा)</h2>
-    <div class="table-wrap"><table>
-      <tbody>
-        <tr><th>विज्ञापन संख्या</th><td>A-1/E-2/DR/LSS/2026-27</td></tr>
-        <tr><th>कुल पद</th><td><b>54</b> (संख्या घट-बढ़ सकती है)</td></tr>
-        <tr><th>ऑनलाइन आवेदन</th><td>6 नवंबर 2026 से <b>26 नवंबर 2026</b> (रात 11:59 तक), फ़ीस भी इसी तारीख़ तक</td></tr>
-        <tr><th>आवेदन में सुधार</th><td>3 से 12 दिसंबर 2026 (सिर्फ़ एक बार)</td></tr>
-        <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
-      </tbody>
-    </table></div>
-    <h3>परीक्षा के तीन चरण</h3>
-    <div class="steps3">
-      <div><b>1. प्रारंभिक (वस्तुनिष्ठ)</b><p>एक प्रश्नपत्र, <b>150 प्रश्न, 150 अंक, 2 घंटे</b>। भाग 1 सामान्य अध्ययन (100 प्रश्न), भाग 2 सामान्य बुद्धि परीक्षण (50 प्रश्न)। <b>हर गलत उत्तर पर एक-चौथाई अंक कटेगा</b>; खाली छोड़ने पर कोई कटौती नहीं। प्रारंभिक के अंक मेरिट में नहीं जुड़ते।</p></div>
-      <div><b>2. मुख्य (लिखित, वर्णनात्मक)</b><p>सामान्य हिंदी 100, निबंध 100, सामान्य अध्ययन प्रथम 200, सामान्य अध्ययन द्वितीय 200 = <b>600 अंक</b>। सामान्य हिंदी में कम से कम <b>35%</b> ज़रूरी।</p></div>
-      <div><b>3. साक्षात्कार</b><p><b>75 अंक</b>।</p></div>
-    </div>
-    <p class="muted">किसी प्रश्न में छपाई की गलती हो तो अंग्रेज़ी रूप को सही माना जाएगा। सभी तथ्य आयोग के आधिकारिक विज्ञापन से (21 नवंबर 2026 को जाँचे गए)। अंतिम जानकारी के लिए <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> देखें।</p>
-
-    <h3>प्रारंभिक पाठ्यक्रम के उत्तराखंड वाले हिस्से, हमारी साइट पर</h3>
-    <div class="table-wrap"><table>
-      <thead><tr><th>पाठ्यक्रम इकाई</th><th>कहाँ पढ़ें</th></tr></thead>
-      <tbody>{lssMap.map(([u, ls]) => <tr><td>{u}</td><td>{ls.map(([h, l], i) => <>{i > 0 && ' · '}<a href={h}>{l}</a></>)}</td></tr>)}</tbody>
-    </table></div>
-    <p class="muted">कृषि, आपदा, जनसंख्या-पलायन और संस्कृति भाग 2 के अध्याय जल्द उपलब्ध होंगे। पूरी सूची <a href="/#syl-h">होम पेज</a> पर है।</p>
-  </section>
+  <h2>अभी चल रही भर्तियाँ</h2>
+  <div class="xcards">
+    <a class="xc lpcs" href="/exams/lower-pcs-2026/">
+      <small>UKPSC · लोअर PCS 2026</small>
+      <strong>लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी</strong>
+      <p>54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {LSS_CHAPTERS.length} अध्याय, जिनमें {lssLive()} तैयार।</p>
+      <span>तैयारी पेज खोलें →</span>
+    </a>
+    <a class="xc si" href="/exams/uttarakhand-police-si/">
+      <small>UKSSSC · विज्ञापन 85/2026</small>
+      <strong>उत्तराखंड पुलिस SI भर्ती 2026</strong>
+      <p>{siTotal} पद · आवेदन 1–31 दिसंबर 2026 · लिखित परीक्षा 18 अप्रैल 2027 (संभावित) · 200 अंक।</p>
+      <span>पूरी जानकारी देखें →</span>
+    </a>
+  </div>
 
   <h2>UKSSSC: उत्तराखंड अधीनस्थ सेवा चयन आयोग</h2>
   <p>समूह "ग" के पदों की भर्ती। आधिकारिक वेबसाइट: <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a></p>
@@ -68,6 +48,15 @@ const lssMap = [
 </Base>
 <style>
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .xcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 12px 0 26px; }
+  .xc { display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 18px; color: #fff; text-decoration: none; box-shadow: 0 8px 22px rgba(15, 23, 42, .18); transition: transform .15s; }
+  .xc:hover { transform: translateY(-3px); }
+  .xc.lpcs { background: radial-gradient(120% 140% at 0% 0%, #4338ca, #1e3a8a 50%, #0f3d22); }
+  .xc.si { background: radial-gradient(120% 140% at 100% 0%, #1d4ed8, #172554 55%, #0b1020); }
+  .xc small { font-weight: 700; font-size: .78rem; color: #c7d2fe; }
+  .xc strong { font-size: 1.2rem; line-height: 1.3; }
+  .xc p { margin: 0; color: #e0e7ff; font-size: .92rem; }
+  .xc span { margin-top: 6px; font-weight: 700; color: #fde68a; }
   .lss { margin: 18px 0; padding: 18px; border-radius: 16px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); }
   .lss h2 { margin-top: 2px; }
   .lss .kick { margin: 0; font-size: .8rem; font-weight: 700; color: #15803d; }

@@ -1,0 +1,136 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LSS_CHAPTERS, LSS_MAP, lssLive } from '../../data/exams';
+import { PAPERS } from '../../data/pyq';
+
+const live = lssLive();
+const total = LSS_CHAPTERS.length;
+const pct = Math.round((live / total) * 100);
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' } ] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: 'लोअर PCS 2026: उत्तराखंड खंड के अध्याय',
+    itemListElement: LSS_CHAPTERS.filter((c) => c.links).map((c) => ({ '@type': 'ListItem', position: c.n, name: c.t, url: `https://pahadpariksha.in${c.links![0][0]}` })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'लोअर PCS 2026 प्रारंभिक परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'एक प्रश्नपत्र: 150 प्रश्न, 150 अंक, 2 घंटे। भाग 1 सामान्य अध्ययन (100 प्रश्न), भाग 2 सामान्य बुद्धि परीक्षण (50 प्रश्न)। हर गलत उत्तर पर एक-चौथाई अंक कटता है।' } },
+    { '@type': 'Question', name: 'लोअर PCS प्रारंभिक में उत्तराखंड से कौन-सी इकाइयाँ हैं?', acceptedAnswer: { '@type': 'Answer', text: 'सामान्य अध्ययन की इकाई 5 से 10: सामयिक घटनाएँ, उत्तराखंड का इतिहास, संस्कृति, भूगोल व जनांकिकी, आर्थिक-राजनीतिक-प्रशासनिक परिवेश, और आर्थिक व प्राकृतिक संसाधन।' } },
+  ] },
+];
+---
+<Base title="लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी, पैटर्न और पाठ्यक्रम" description="UKPSC लोअर PCS 2026 (सम्मिलित राज्य सिविल अवर अधीनस्थ सेवा): परीक्षा पैटर्न, तिथियाँ, पाठ्यक्रम की उत्तराखंड इकाइयाँ (5–10) और हर विषय का अध्याय, आधिकारिक स्रोतों व क्विज़ के साथ।" schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › लोअर PCS 2026</nav>
+
+  <header class="xh">
+    <div class="xh-in">
+      <p class="xk">UKPSC · विज्ञापन A-1/E-2/DR/LSS/2026-27</p>
+      <h1>लोअर PCS 2026 <span>उत्तराखंड खंड की पूरी तैयारी</span></h1>
+      <p>सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा परीक्षा के प्रारंभिक पाठ्यक्रम में उत्तराखंड से जुड़ी इकाइयाँ (5 से 10) — हर विषय सरल हिंदी में, सरकारी स्रोतों और अभ्यास क्विज़ के साथ।</p>
+      <div class="chips">
+        <span><b>54</b> पद</span><span><b>150</b> प्रश्न · 2 घंटे</span><span><b>¼</b> ऋणात्मक अंक</span><span>आयु <b>21–42</b></span>
+      </div>
+    </div>
+    <div class="ring" style={`--p:${pct}`} aria-label={`${live} of ${total} chapters available`}>
+      <div><b>{live}/{total}</b><small>अध्याय तैयार</small></div>
+    </div>
+  </header>
+
+  <h2 id="adhyay">उत्तराखंड खंड: 7 अध्याय</h2>
+  <p class="lead">प्रारंभिक पाठ्यक्रम की उत्तराखंड वाली इकाइयों को हमने 7 अध्यायों में बाँटा है। हरे कार्ड वाले अध्याय पढ़ने के लिए तैयार हैं; बाक़ी क्रम से जुड़ते जा रहे हैं।</p>
+  <ol class="trk">
+    {LSS_CHAPTERS.map((c) => (
+      <li class={c.links ? 'on' : 'soon'}>
+        <span class="no">{c.n}</span>
+        <div class="tb">
+          <small>{c.unit} · {c.links ? 'उपलब्ध' : 'जल्द उपलब्ध'}</small>
+          {c.links ? <a class="tt" href={c.links[0][0]}>{c.t}</a> : <strong class="tt">{c.t}</strong>}
+          <p>{c.d}</p>
+          {c.links && <span class="go">{c.links.map(([h, l]) => <a href={h}>{l} →</a>)}</span>}
+        </div>
+      </li>
+    ))}
+  </ol>
+
+  <section class="card-x" id="pattern">
+    <h2>परीक्षा एक नज़र में</h2>
+    <div class="table-wrap"><table class="kv">
+      <tbody>
+        <tr><th>विज्ञापन संख्या</th><td>A-1/E-2/DR/LSS/2026-27</td></tr>
+        <tr><th>कुल पद</th><td><b>54</b> (संख्या घट-बढ़ सकती है)</td></tr>
+        <tr><th>ऑनलाइन आवेदन</th><td>6 नवंबर से <b>26 नवंबर 2026</b> (बंद)</td></tr>
+        <tr><th>आवेदन में सुधार</th><td><b>3 से 12 दिसंबर 2026</b> (सिर्फ़ एक बार)</td></tr>
+        <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
+        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td>आयोग की वेबसाइट पर घोषणा देखें: <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> · हमारी <a href="/notices/">सूचनाएँ</a></td></tr>
+      </tbody>
+    </table></div>
+    <div class="st3">
+      <div><span>1</span><b>प्रारंभिक (वस्तुनिष्ठ)</b><p>एक प्रश्नपत्र, <b>150 प्रश्न, 150 अंक, 2 घंटे</b>: सामान्य अध्ययन 100 + सामान्य बुद्धि परीक्षण 50। हर गलत उत्तर पर <b>¼ अंक</b> कटेगा; खाली छोड़ने पर नहीं। प्रारंभिक के अंक मेरिट में नहीं जुड़ते।</p></div>
+      <div><span>2</span><b>मुख्य (वर्णनात्मक)</b><p>सामान्य हिंदी 100, निबंध 100, सामान्य अध्ययन I 200, सामान्य अध्ययन II 200 = <b>600 अंक</b>। सामान्य हिंदी में कम से कम <b>35%</b> ज़रूरी।</p></div>
+      <div><span>3</span><b>साक्षात्कार</b><p><b>75 अंक</b>। मुख्य परीक्षा के लिए केंद्र: हल्द्वानी और हरिद्वार।</p></div>
+    </div>
+    <p class="muted">सभी तथ्य आयोग के आधिकारिक विज्ञापन से। किसी प्रश्न में छपाई की गलती हो तो अंग्रेज़ी रूप सही माना जाएगा।</p>
+  </section>
+
+  <h2 id="pathyakram">पाठ्यक्रम की उत्तराखंड इकाइयाँ, हमारी साइट पर</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>पाठ्यक्रम इकाई (सामान्य अध्ययन)</th><th>कहाँ पढ़ें</th></tr></thead>
+    <tbody>{LSS_MAP.map(([u, ls]) => <tr><td><b>{u}</b></td><td>{ls.map(([h, l], i) => <>{i > 0 && ' · '}<a href={h}>{l}</a></>)}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2 id="kaise">ऐसे पढ़ें</h2>
+  <div class="how">
+    <div><b>1. अध्याय पढ़ें</b><p>हर अध्याय में "एक नज़र में" बॉक्स, ट्रिक प्रश्न और "सावधान" बॉक्स हैं — इन्हें दो बार पढ़ें।</p></div>
+    <div><b>2. तुरंत क्विज़</b><p>अध्याय के अंत का क्विज़ बिना देखे हल करें; गलत उत्तर की व्याख्या नोट करें।</p></div>
+    <div><b>3. पिछले प्रश्नपत्र</b><p>UKPSC के <a href="/pyq/">{PAPERS.length} प्रश्नपत्र</a> आधिकारिक उत्तर-कुंजी के साथ — प्रश्न पूछने का ढंग यहीं से समझें।</p></div>
+    <div><b>4. रोज़ करेंट</b><p><a href="/current-affairs/">उत्तराखंड करेंट अफेयर्स</a> रोज़ 10 मिनट; इकाई 5 पूरी तरह इसी से आती है।</p></div>
+  </div>
+
+  <div class="note">यह पेज तैयारी की सुविधा के लिए है। तिथि, पद और पाठ्यक्रम के लिए आयोग की <strong>आधिकारिक विज्ञप्ति</strong> ही अंतिम है। दूसरी भर्तियों के लिए देखें: <a href="/exams/">सभी परीक्षाएँ</a> · <a href="/exams/uttarakhand-police-si/">उत्तराखंड पुलिस SI 2026</a>।</div>
+</Base>
+
+<style>
+  .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .xh { display: flex; gap: 22px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 0% 0%, #4338ca 0%, #1e3a8a 45%, #0f3d22 100%); box-shadow: 0 10px 30px rgba(30, 58, 138, .25); }
+  .xh-in { flex: 1 1 420px; }
+  .xk { margin: 0; font-size: .8rem; font-weight: 700; color: #c7d2fe; letter-spacing: .02em; }
+  .xh h1 { color: #fff; margin: 6px 0 8px; line-height: 1.25; }
+  .xh h1 span { display: block; font-size: 1.05rem; color: #fde68a; font-weight: 600; }
+  .xh p { color: #e0e7ff; margin: 0 0 12px; max-width: 640px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips span { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 99px; padding: 5px 12px; font-size: .86rem; }
+  .chips b { color: #fde68a; }
+  .ring { --p: 0; width: 132px; height: 132px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(#fde68a calc(var(--p) * 1%), rgba(255,255,255,.18) 0); flex: none; }
+  .ring > div { width: 104px; height: 104px; border-radius: 50%; background: #1e3a8a; display: grid; place-content: center; text-align: center; }
+  .ring b { font-size: 1.7rem; line-height: 1; }
+  .ring small { font-size: .74rem; color: #c7d2fe; margin-top: 4px; }
+  .lead { color: var(--muted); max-width: 760px; }
+  .trk { list-style: none; padding: 0; margin: 14px 0 26px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+  .trk li { display: flex; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; transition: transform .15s, box-shadow .15s; }
+  .trk li.on { border: 2px solid #16a34a; box-shadow: 0 6px 18px rgba(22, 163, 74, .12); }
+  .trk li.on:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(22, 163, 74, .18); }
+  .trk li.soon { background: repeating-linear-gradient(135deg, var(--card), var(--card) 10px, #f8fafc 10px, #f8fafc 20px); opacity: .85; }
+  .trk .no { flex: none; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; background: #e2e8f0; color: #334155; }
+  .trk li.on .no { background: linear-gradient(135deg, #16a34a, #0f3d22); color: #fff; }
+  .tb { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .tb small { font-size: .74rem; font-weight: 700; color: #64748b; }
+  .trk li.on .tb small { color: #15803d; }
+  .tt { font-size: 1.06rem; font-weight: 700; color: var(--ink, #111); text-decoration: none; line-height: 1.35; }
+  a.tt:hover { color: #15803d; }
+  .tb p { margin: 0; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+  .go { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .go a { font-size: .84rem; font-weight: 700; padding: 4px 11px; border-radius: 99px; background: #16a34a; color: #fff; text-decoration: none; }
+  .go a:hover { background: #0f3d22; }
+  .card-x { margin: 10px 0 24px; padding: 18px; border-radius: 16px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); }
+  .card-x h2 { margin-top: 0; }
+  .kv th { text-align: left; width: 34%; }
+  .st3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+  .st3 div { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 12px 50px; }
+  .st3 span { position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: #4338ca; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: .85rem; }
+  .st3 p { margin: 4px 0 0; font-size: .9rem; line-height: 1.55; }
+  .how { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+  .how div { background: var(--card); border: 1px solid var(--line); border-left: 4px solid #4338ca; border-radius: 12px; padding: 10px 14px; }
+  .how p { margin: 4px 0 0; font-size: .9rem; line-height: 1.5; }
+  h2[id] { scroll-margin-top: 130px; }
+  @media (max-width: 560px) { .ring { width: 104px; height: 104px; } .ring > div { width: 82px; height: 82px; } .ring b { font-size: 1.3rem; } }
+</style>

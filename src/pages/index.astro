@@ -27,21 +27,11 @@ const topics = [
   { icon: 'quiz', t: 'क्विज़', d: 'सभी अध्यायों के MCQ एक जगह', href: '/quiz/' },
   { icon: 'paper', t: 'करेंट अफेयर्स', d: 'रोज़ का संस्करण, तथ्य व क्विज़', href: '/current-affairs/' },
 ];
-// LSS-2026 Uttarakhand section (units 7–10). live: link list; otherwise "जल्द आ रहा है".
-const syllabus = [
-  { n: 1, t: 'भूमि व्यवस्था और राजस्व प्रशासन', d: 'थोकदारी, बेनाप, नजूल, नयाबाद, सिविल-सोयम वन, वन पंचायत, ज़मींदारी उन्मूलन, राजस्व पुलिस, भू-कानून 2025', unit: 'इकाई 9', links: [['/polity/land-revenue-system/', 'अध्याय पढ़ें']] },
-  { n: 2, t: 'राज्य की राजव्यवस्था', d: 'विधानसभा, उच्च न्यायालय, लोकायुक्त, अधिकरण, सेवा का अधिकार, आरक्षण के कानून, UCC', unit: 'इकाई 9', links: [['/polity/legislative-assembly/', 'विधानसभा'], ['/polity/judiciary/', 'न्यायपालिका'], ['/polity/special-laws/', 'ख़ास कानून']] },
-  { n: 3, t: 'उत्तराखंड की अर्थव्यवस्था', d: 'राज्य GDP, प्रति व्यक्ति आय, बजट, उद्योग, जलविद्युत, पर्यटन, खनिज और सभी 29 GI टैग', unit: 'इकाई 10', links: [['/gk/uttarakhand-arthvyavastha/', 'अध्याय पढ़ें'], ['/gk/uttarakhand-arthvyavastha/#gi', 'GI टैग']] },
-  { n: 4, t: 'कृषि और बागवानी', d: 'मुख्य फ़सलें, फ़सल चक्र, सिंचाई के साधन, जोतें, बागवानी', unit: 'इकाई 8 · भूगोल अध्याय 10' },
-  { n: 5, t: 'आपदा और पर्यावरण आंदोलन', d: 'आपदा प्रबंधन, जल संकट, चिपको, मैती, बीज बचाओ, शराबबंदी आंदोलन', unit: 'इकाई 8 · भूगोल अध्याय 12–15' },
-  { n: 6, t: 'जनसंख्या और पलायन', d: 'घनत्व, लिंगानुपात, साक्षरता, पलायन के कारण और असर', unit: 'इकाई 8 · भूगोल अध्याय 9' },
-  { n: 7, t: 'संस्कृति भाग 2', d: 'वेशभूषा, आभूषण, वाद्य यंत्र, खान-पान, साहित्यकार, खेल और पुरस्कार', unit: 'इकाई 7' },
-];
-const liveSyl = syllabus.filter((x) => x.links).length;
 const garhwal = ['देहरादून', 'हरिद्वार', 'टिहरी गढ़वाल', 'उत्तरकाशी', 'चमोली', 'रुद्रप्रयाग', 'पौड़ी गढ़वाल'];
 const districtPages: Record<string, string> = { 'देहरादून': '/gk/districts/dehradun/', 'हरिद्वार': '/gk/districts/haridwar/', 'नैनीताल': '/gk/districts/nainital/', 'अल्मोड़ा': '/gk/districts/almora/', 'पौड़ी गढ़वाल': '/gk/districts/pauri-garhwal/', 'टिहरी गढ़वाल': '/gk/districts/tehri-garhwal/', 'ऊधम सिंह नगर': '/gk/districts/udham-singh-nagar/', 'चमोली': '/gk/districts/chamoli/', 'पिथौरागढ़': '/gk/districts/pithoragarh/', 'उत्तरकाशी': '/gk/districts/uttarkashi/', 'रुद्रप्रयाग': '/gk/districts/rudraprayag/', 'बागेश्वर': '/gk/districts/bageshwar/', 'चंपावत': '/gk/districts/champawat/' };
 const kumaon = ['नैनीताल', 'अल्मोड़ा', 'पिथौरागढ़', 'बागेश्वर', 'चंपावत', 'ऊधम सिंह नगर'];
 const latest = [
+  { href: '/geography/agriculture-land-use/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की कृषि, बागवानी और पशुपालन: फ़सलें, जोतें, सिंचाई, सेब-कीवी, मिलेट नीति, मंडियाँ', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/gk/uttarakhand-arthvyavastha/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की अर्थव्यवस्था: GSDP, बजट, उद्योग, ऊर्जा, पर्यटन, खनिज और सभी 29 GI टैग', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/polity/land-revenue-system/', tag: 'नया अध्याय · लोअर PCS', t: 'भूमि व्यवस्था और राजस्व प्रशासन: थोकदारी, बेनाप, नजूल, नयाबाद, वन पंचायत, भू-कानून 2025', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/polity/legislative-assembly/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उत्तराखंड विधानसभा: 70 सीटें, अध्यक्ष, शक्तियाँ, कानून कैसे बनता है, दल-बदल', img: '/maps/uttarakhand-political-800.webp' },
@@ -109,27 +99,10 @@ const latest = [
     <SeriesGrid compact />
   </section>
 
-  <section class="syl" aria-labelledby="syl-h">
-    <div class="syl-head">
-      <div>
-        <p class="kick">UKPSC लोअर PCS 2026 · उत्तराखंड विशेष</p>
-        <h2 id="syl-h">लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी</h2>
-        <p>सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा परीक्षा 2026 के उत्तराखंड खंड (इकाई 7 से 10) के मुख्य विषय। हर अध्याय सरल भाषा में, आधिकारिक स्रोतों और अभ्यास क्विज़ के साथ।</p>
-      </div>
-      <div class="syl-prog"><b>{liveSyl} / 7</b><span>अध्याय उपलब्ध</span><div class="bar"><div style={`width:${(liveSyl / 7) * 100}%`}></div></div></div>
-    </div>
-    <ol class="syl-grid">
-      {syllabus.map((x) => (
-        <li class={x.links ? 'live' : 'soon'}>
-          <span class="no">{x.n}</span>
-          <small>{x.unit} · {x.links ? 'उपलब्ध' : 'जल्द उपलब्ध'}</small>
-          <strong>{x.t}</strong>
-          <p>{x.d}</p>
-          {x.links ? <span class="go">{x.links.map(([h, l]) => <a href={h}>{l} →</a>)}</span> : null}
-        </li>
-      ))}
-    </ol>
-  </section>
+  <nav class="exam-strip" aria-label="परीक्षा तैयारी">
+    <a href="/exams/lower-pcs-2026/"><small>UKPSC</small><strong>लोअर PCS 2026: उत्तराखंड खंड</strong><span>→</span></a>
+    <a href="/exams/uttarakhand-police-si/"><small>UKSSSC</small><strong>उत्तराखंड पुलिस SI 2026</strong><span>→</span></a>
+  </nav>
 
   <div class="two-col">
     <div>
@@ -165,30 +138,12 @@ const latest = [
 </Base>
 
 <style>
+  .exam-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 22px 0; }
+  .exam-strip a { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 14px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .exam-strip small { font-size: .72rem; font-weight: 800; color: #fff; background: #4338ca; border-radius: 6px; padding: 2px 7px; }
+  .exam-strip strong { flex: 1; }
+  .exam-strip span { font-weight: 800; color: #4338ca; }
   .ca-arch { margin: 6px 0 0; font-size: .85rem; font-weight: 600; }
-  .syl { margin: 28px 0; padding: 20px; border-radius: 18px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); }
-  .syl-head { display: flex; gap: 18px; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; }
-  .syl-head h2 { margin: 2px 0 6px; }
-  .syl-head p { margin: 0; max-width: 640px; }
-  .syl .kick { margin: 0; font-size: .8rem; font-weight: 700; color: #4f46e5; }
-  .syl-prog { min-width: 150px; text-align: right; }
-  .syl-prog b { font-size: 1.6rem; color: #3730a3; display: block; line-height: 1; }
-  .syl-prog span { font-size: .85rem; }
-  .syl-prog .bar { height: 8px; background: #e0e7ff; border-radius: 99px; margin-top: 6px; overflow: hidden; }
-  .syl-prog .bar div { height: 100%; background: #4f46e5; }
-  .syl-grid { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-  .syl-grid li { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 12px 52px; display: flex; flex-direction: column; gap: 4px; }
-  .syl-grid li.live { border: 2px solid #4f46e5; box-shadow: 0 4px 14px rgba(79,70,229,.12); }
-  .syl-grid li.soon { opacity: .8; }
-  .syl-grid .no { position: absolute; left: 12px; top: 14px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: #e0e7ff; color: #3730a3; }
-  .syl-grid li.live .no { background: #4f46e5; color: #fff; }
-  .syl-grid small { font-size: .75rem; font-weight: 700; color: #6b7280; }
-  .syl-grid li.live small { color: #15803d; }
-  .syl-grid strong { font-size: 1.02rem; }
-  .syl-grid p { margin: 0; font-size: .88rem; color: var(--muted, #555); line-height: 1.5; }
-  .syl-grid .go { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-  .syl-grid .go a { font-size: .85rem; font-weight: 700; padding: 4px 10px; border-radius: 99px; background: #4f46e5; color: #fff; text-decoration: none; }
-  .syl-grid .go a:hover { background: #3730a3; }
   .hero { position: relative; overflow: hidden; border-radius: 18px; min-height: 400px; display: flex; align-items: center; background: #14532d; }
   .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
   .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,30,18,.78) 0%, rgba(10,30,18,.5) 45%, rgba(10,30,18,.05) 80%); }
