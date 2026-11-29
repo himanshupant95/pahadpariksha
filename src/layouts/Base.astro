@@ -196,6 +196,11 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
 </html>
 
 <style is:global>
+  /* Hand-written English for spots Google/Chrome translation gets wrong. Both add class "translated-ltr" to <html>
+     when a page is translated: then .en-only (marked notranslate) shows and the Hindi .hi-only hides. */
+  .en-only { display: none; }
+  html.translated-ltr .en-only { display: revert; }
+  html.translated-ltr .hi-only { display: none; }
   img.img-failed { display: none; }
   :root {
     --green: #14532d; --green-2: #166534; --green-soft: #ecfdf3; --ink: #1c1917; --muted: #57534e;
