@@ -67,7 +67,7 @@ const faq = [
     <h2>यह अध्याय क्यों</h2>
     <ul>
       <li>लोअर PCS प्रारंभिक की <b>इकाई 10</b> (आर्थिक और प्राकृतिक संसाधन) और मुख्य परीक्षा का पूरा खंड <b>"Economy of Uttarakhand"</b> इसी पर है।</li>
-      <li>आँकड़े राज्य के <b>आर्थिक सर्वेक्षण 2025-26</b>, बजट 2026-27 के <b>PRS विश्लेषण</b>, केंद्रीय विद्युत प्राधिकरण, भारतीय खान ब्यूरो, पर्यटन विभाग और <b>GI रजिस्ट्री</b> से हैं। हर आँकड़े के साथ स्रोत की संख्या [ ] में है।</li>
+      <li>आँकड़े राज्य के <b>आर्थिक सर्वेक्षण 2025-26</b>, बजट 2026-27 के <b>PRS विश्लेषण</b>, केंद्रीय विद्युत प्राधिकरण, भारतीय खान ब्यूरो, पर्यटन विभाग और <b>GI रजिस्ट्री</b> से हैं। हर आँकड़े के साथ छोटी संख्या (जैसे <sup class="ref"><a href="#s1">1</a></sup>) नीचे दिए स्रोत से जोड़ती है।</li>
       <li>जाँच: {CHECKED}। नया बजट या आर्थिक सर्वेक्षण आने पर ये आँकड़े बदलेंगे।</li>
     </ul>
   </div>
@@ -75,16 +75,20 @@ const faq = [
 
   <h2 id="ek-nazar">1. एक नज़र में</h2>
   <div class="stat-grid">
-    <div><b>₹3.82 लाख करोड़</b><span>GSDP 2024-25 (वर्तमान मूल्य) [1]</span></div>
-    <div><b>₹2,73,921</b><span>प्रति व्यक्ति आय 2024-25 [1]</span></div>
-    <div><b>49 : 41 : 10</b><span>सेवा : उद्योग : कृषि (% हिस्सा) [2]</span></div>
-    <div><b>₹1.12 लाख करोड़</b><span>बजट 2026-27 (मूल) [2]</span></div>
-    <div><b>6.03 करोड़</b><span>पर्यटक और तीर्थयात्री, 2025 [8]</span></div>
-    <div><b>29</b><span>GI उत्पाद [14][16]</span></div>
+    <div><b>₹3.82 लाख करोड़</b><span>GSDP 2024-25 (वर्तमान मूल्य) <sup class="ref"><a href="#s1">1</a></sup></span></div>
+    <div><b>₹2,73,921</b><span>प्रति व्यक्ति आय 2024-25 <sup class="ref"><a href="#s1">1</a></sup></span></div>
+    <div><b>49 : 41 : 10</b><span>सेवा : उद्योग : कृषि (% हिस्सा) <sup class="ref"><a href="#s2">2</a></sup></span></div>
+    <div><b>₹1.12 लाख करोड़</b><span>बजट 2026-27 (मूल) <sup class="ref"><a href="#s2">2</a></sup></span></div>
+    <div><b>6.03 करोड़</b><span>पर्यटक और तीर्थयात्री, 2025 <sup class="ref"><a href="#s8">8</a></sup></span></div>
+    <div><b>29</b><span>GI उत्पाद <sup class="ref"><a href="#s14">14</a></sup><sup class="ref"><a href="#s16">16</a></sup></span></div>
   </div>
 
   <h2 id="dhancha">2. अर्थव्यवस्था का ढाँचा</h2>
-  <p>किसी राज्य में एक साल में बनी सभी वस्तुओं और सेवाओं का कुल मूल्य <b>GSDP</b> (सकल राज्य घरेलू उत्पाद) कहलाता है। उत्तराखंड का GSDP 2021-22 में ₹2.54 लाख करोड़ था, जो 2024-25 में बढ़कर <b>₹3.82 लाख करोड़</b> हो गया [1]। 2026-27 के लिए अनुमान <b>₹4,27,716 करोड़</b> है [2]।</p>
+  <p>किसी राज्य में एक साल में बनी सभी वस्तुओं और सेवाओं का कुल मूल्य <b>GSDP</b> (सकल राज्य घरेलू उत्पाद) कहलाता है। उत्तराखंड का GSDP 2021-22 में ₹2.54 लाख करोड़ था, जो 2024-25 में बढ़कर <b>₹3.82 लाख करोड़</b> हो गया <sup class="ref"><a href="#s1">1</a></sup>। 2026-27 के लिए अनुमान <b>₹4,27,716 करोड़</b> है <sup class="ref"><a href="#s2">2</a></sup>।</p>
+  <div class="sbar" role="img" aria-label="GSDP में हिस्सा: सेवा 49%, उद्योग 41%, कृषि 10%">
+    <span class="sv" style="flex:49">सेवा <b>49%</b></span><span class="ud" style="flex:41">उद्योग <b>41%</b></span><span class="kr" style="flex:10"><b>10%</b></span>
+  </div>
+  <p class="legend"><i class="kr"></i> कृषि 10% — हिस्सा सबसे कम, पर रोज़गार सबसे ज़्यादा लोगों को इसी से।</p>
   <div class="table-wrap"><table>
     <thead><tr><th>क्षेत्र</th><th>हिस्सा (2024-25)</th><th>इसमें क्या आता है</th></tr></thead>
     <tbody>
@@ -93,51 +97,58 @@ const faq = [
       <tr><td><b>कृषि (प्राथमिक)</b></td><td><b>10%</b></td><td>खेती, बागवानी, पशुपालन, वन, मछली</td></tr>
     </tbody>
   </table></div>
-  <p class="small">स्रोत: PRS का बजट विश्लेषण 2026-27, वर्तमान मूल्यों पर [2]।</p>
+  <p class="small">स्रोत: PRS का बजट विश्लेषण 2026-27, वर्तमान मूल्यों पर <sup class="ref"><a href="#s2">2</a></sup>।</p>
   <h3>विकास के दूसरे पैमाने (आर्थिक सर्वेक्षण 2025-26)</h3>
   <ul>
-    <li><b>आर्थिक वृद्धि दर</b> 2024-25 में 7.23%; 2026-27 के लिए अनुमान 8.2% [1][3]।</li>
-    <li><b>बहुआयामी गरीबी</b> 2021-22 के 9.7% से घटकर 2024-25 में <b>6.92%</b> [1]।</li>
-    <li><b>मानव विकास सूचकांक (HDI)</b> 0.722 (2024-25); 2001 में यह 0.247 था [1]।</li>
-    <li><b>श्रम बल भागीदारी दर</b> 60.1% से बढ़कर 64.4% [1]।</li>
-    <li><b>शिशु मृत्यु दर</b> 20, <b>मातृ मृत्यु दर</b> 91, <b>औसत आयु</b> 73 साल [1]।</li>
+    <li><b>आर्थिक वृद्धि दर</b> 2024-25 में 7.23%; 2026-27 के लिए अनुमान 8.2% <sup class="ref"><a href="#s1">1</a></sup><sup class="ref"><a href="#s3">3</a></sup>।</li>
+    <li><b>बहुआयामी गरीबी</b> 2021-22 के 9.7% से घटकर 2024-25 में <b>6.92%</b> <sup class="ref"><a href="#s1">1</a></sup>।</li>
+    <li><b>मानव विकास सूचकांक (HDI)</b> 0.722 (2024-25); 2001 में यह 0.247 था <sup class="ref"><a href="#s1">1</a></sup>।</li>
+    <li><b>श्रम बल भागीदारी दर</b> 60.1% से बढ़कर 64.4% <sup class="ref"><a href="#s1">1</a></sup>।</li>
+    <li><b>शिशु मृत्यु दर</b> 20, <b>मातृ मृत्यु दर</b> 91, <b>औसत आयु</b> 73 साल <sup class="ref"><a href="#s1">1</a></sup>।</li>
   </ul>
-  <div class="box-trap"><strong>दो अलग "प्रति व्यक्ति" आँकड़े</strong>आर्थिक सर्वेक्षण की <b>प्रति व्यक्ति आय</b> ₹2,73,921 है [1]। PRS ने <b>प्रति व्यक्ति GSDP</b> ₹2,96,012 (2024-25) बताया है, जबकि पूरे भारत का प्रति व्यक्ति GDP ₹2,34,859 है [2]। प्रति व्यक्ति आय शुद्ध उत्पाद (NSDP) से निकलती है, प्रति व्यक्ति GSDP सकल उत्पाद से। प्रश्न में जो शब्द हो, वही आँकड़ा चुनें।</div>
+  <div class="box-trap"><strong>दो अलग "प्रति व्यक्ति" आँकड़े</strong>आर्थिक सर्वेक्षण की <b>प्रति व्यक्ति आय</b> ₹2,73,921 है <sup class="ref"><a href="#s1">1</a></sup>। PRS ने <b>प्रति व्यक्ति GSDP</b> ₹2,96,012 (2024-25) बताया है, जबकि पूरे भारत का प्रति व्यक्ति GDP ₹2,34,859 है <sup class="ref"><a href="#s2">2</a></sup>। प्रति व्यक्ति आय शुद्ध उत्पाद (NSDP) से निकलती है, प्रति व्यक्ति GSDP सकल उत्पाद से। प्रश्न में जो शब्द हो, वही आँकड़ा चुनें।</div>
 
   <h2 id="bajat">3. बजट: सरकार की कमाई और ख़र्च</h2>
-  <p>बजट 2026-27 <b>9 मार्च 2026</b> को भराड़ीसैंण (गैरसैंण) में पेश हुआ। कुल आकार <b>₹1,11,703 करोड़</b>, जिसमें ₹28,161 करोड़ पुराना कर्ज़ चुकाना भी शामिल है [2]। पूरे साल की बजट घटनाएँ <a href="/gk/uttarakhand-varsh-2025-26/#bajat">वर्ष 2025–26</a> पेज पर हैं।</p>
+  <p>बजट 2026-27 <b>9 मार्च 2026</b> को भराड़ीसैंण (गैरसैंण) में पेश हुआ। कुल आकार <b>₹1,11,703 करोड़</b>, जिसमें ₹28,161 करोड़ पुराना कर्ज़ चुकाना भी शामिल है <sup class="ref"><a href="#s2">2</a></sup>। पूरे साल की बजट घटनाएँ <a href="/gk/uttarakhand-varsh-2025-26/#bajat">वर्ष 2025–26</a> पेज पर हैं।</p>
   <div class="two">
-    <div>
+    <div class="card in">
       <h3>पैसा कहाँ से आता है</h3>
       <ul>
-        <li>राजस्व प्राप्ति ₹67,526 करोड़: इसमें <b>47%</b> राज्य के अपने स्रोतों से और <b>53%</b> केंद्र से [2]।</li>
-        <li>राज्य का अपना कर ₹25,913 करोड़; इसमें सबसे बड़ा हिस्सा <b>राज्य GST</b> (₹12,200 करोड़, लगभग 47%) का [2]।</li>
-        <li>फिर <b>आबकारी</b> ₹5,384 करोड़, <b>स्टांप और पंजीकरण</b> ₹3,092 करोड़, <b>VAT</b> ₹2,652 करोड़ [2]।</li>
-        <li>16वें वित्त आयोग में केंद्रीय करों में उत्तराखंड का हिस्सा <b>1.14%</b> (2026-31), पहले 1.12% [2]।</li>
+        <li>राजस्व प्राप्ति ₹67,526 करोड़: इसमें <b>47%</b> राज्य के अपने स्रोतों से और <b>53%</b> केंद्र से <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>राज्य का अपना कर ₹25,913 करोड़; इसमें सबसे बड़ा हिस्सा <b>राज्य GST</b> (₹12,200 करोड़, लगभग 47%) का <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>फिर <b>आबकारी</b> ₹5,384 करोड़, <b>स्टांप और पंजीकरण</b> ₹3,092 करोड़, <b>VAT</b> ₹2,652 करोड़ <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>16वें वित्त आयोग में केंद्रीय करों में उत्तराखंड का हिस्सा <b>1.14%</b> (2026-31), पहले 1.12% <sup class="ref"><a href="#s2">2</a></sup>।</li>
       </ul>
     </div>
-    <div>
+    <div class="card out">
       <h3>पैसा कहाँ जाता है</h3>
       <ul>
-        <li>सबसे ज़्यादा <b>शिक्षा</b> पर: कुल ख़र्च का 15.9% (₹13,201 करोड़) [2]।</li>
-        <li>फिर कृषि 7.3%, ग्रामीण विकास 6.7%, स्वास्थ्य 5.9%, पुलिस 4% [2]।</li>
-        <li>वेतन, पेंशन और ब्याज जैसे बँधे ख़र्च राजस्व प्राप्ति का <b>61%</b> [2]।</li>
-        <li>पूँजीगत ख़र्च (सड़क, भवन जैसी संपत्ति) ₹18,153 करोड़, 22% ज़्यादा [2]।</li>
+        <li>सबसे ज़्यादा <b>शिक्षा</b> पर: कुल ख़र्च का 15.9% (₹13,201 करोड़) <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>फिर कृषि 7.3%, ग्रामीण विकास 6.7%, स्वास्थ्य 5.9%, पुलिस 4% <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>वेतन, पेंशन और ब्याज जैसे बँधे ख़र्च राजस्व प्राप्ति का <b>61%</b> <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>पूँजीगत ख़र्च (सड़क, भवन जैसी संपत्ति) ₹18,153 करोड़, 22% ज़्यादा <sup class="ref"><a href="#s2">2</a></sup>।</li>
       </ul>
     </div>
   </div>
   <div class="table-wrap"><table>
     <thead><tr><th>राजकोषीय संकेतक (2026-27 बजट अनुमान)</th><th>आँकड़ा</th></tr></thead>
     <tbody>
-      <tr><td>राजकोषीय घाटा</td><td>₹15,989 करोड़, GSDP का <b>3.7%</b> [2]</td></tr>
-      <tr><td>राजस्व अधिशेष</td><td>₹2,536 करोड़, GSDP का 0.6% [2]</td></tr>
-      <tr><td>कुल बकाया देनदारी (कर्ज़)</td><td>GSDP का <b>28.5%</b> [2]</td></tr>
-      <tr><td>सरकारी पदों में रिक्ति</td><td>2.39 लाख स्वीकृत पदों में से 66,317 (28%) ख़ाली, मार्च 2025 [2]</td></tr>
+      <tr><td>राजकोषीय घाटा</td><td>₹15,989 करोड़, GSDP का <b>3.7%</b> <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>राजस्व अधिशेष</td><td>₹2,536 करोड़, GSDP का 0.6% <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>कुल बकाया देनदारी (कर्ज़)</td><td>GSDP का <b>28.5%</b> <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>सरकारी पदों में रिक्ति</td><td>2.39 लाख स्वीकृत पदों में से 66,317 (28%) ख़ाली, मार्च 2025 <sup class="ref"><a href="#s2">2</a></sup></td></tr>
     </tbody>
   </table></div>
 
   <h3 id="prapti-kram">राजस्व प्राप्तियों के चार मद: छोटे से बड़े क्रम में</h3>
-  <p>परीक्षा में मदों को "बढ़ते क्रम" में लगाने को कहा जाता है। बजट अनुमान 2026-27 के आँकड़े याद रखिए [2]:</p>
+  <p>परीक्षा में मदों को "बढ़ते क्रम" में लगाने को कहा जाता है। बजट अनुमान 2026-27 के आँकड़े याद रखिए <sup class="ref"><a href="#s2">2</a></sup>:</p>
+  <div class="hbars" role="img" aria-label="राजस्व प्राप्तियाँ बढ़ते क्रम में (₹ करोड़)">
+    <div class="hb"><span class="hl">करेतर राजस्व</span><span class="ht"><i style="width:22.0%;background:#94a3b8"></i></span><b>5,707</b></div>
+    <div class="hb"><span class="hl">केंद्रीय करों में हिस्सा</span><span class="ht"><i style="width:67.2%;background:#38bdf8"></i></span><b>17,415</b></div>
+    <div class="hb"><span class="hl">सहायता अनुदान</span><span class="ht"><i style="width:71.4%;background:#6366f1"></i></span><b>18,491</b></div>
+    <div class="hb"><span class="hl">स्वयं का कर राजस्व</span><span class="ht"><i style="width:100.0%;background:#0f766e"></i></span><b>25,913</b></div>
+    <small>₹ करोड़, बजट अनुमान 2026-27 · ऊपर से नीचे = छोटे से बड़ा</small>
+  </div>
   <div class="table-wrap"><table>
     <thead><tr><th>क्रम</th><th>मद</th><th>राशि (₹ करोड़)</th><th>याद रखने की बात</th></tr></thead>
     <tbody>
@@ -150,62 +161,63 @@ const faq = [
   <div class="box-exam"><strong><span class="tag exam">ट्रिक</span></strong>"<b>क</b>रेतर <b>के</b>न्द्र <b>स</b>हायता <b>स्व</b>-कर" — क-के-स-स्व: छोटे से बड़ा।</div>
 
   <h3 id="santulan">बजट की थीम: SANTULAN (संतुलन)</h3>
-  <p>बजट 2025-26 की थीम <b>GYAN</b> (गरीब, युवा, अन्नदाता, नारी) थी। 2026-27 का बजट <b>SANTULAN</b> ढाँचे पर बना, जिसके आठ अक्षर आठ सिद्धांत हैं [19]:</p>
-  <div class="table-wrap"><table>
-    <thead><tr><th>अक्षर</th><th>अर्थ</th><th>अक्षर</th><th>अर्थ</th></tr></thead>
-    <tbody>
-      <tr><td><b>S</b></td><td>समावेशी विकास</td><td><b>U</b></td><td>उन्नत शहर एवं गाँव</td></tr>
-      <tr><td><b>A</b></td><td>आत्मनिर्भर</td><td><b>L</b></td><td>लोक सहभागिता</td></tr>
-      <tr><td><b>N</b></td><td>नई सोच</td><td><b>A</b></td><td>आर्थिक शक्ति</td></tr>
-      <tr><td><b>T</b></td><td>तीव्र विकास</td><td><b>N</b></td><td>न्यायपूर्ण व्यवस्था</td></tr>
-    </tbody>
-  </table></div>
+  <p>बजट 2025-26 की थीम <b>GYAN</b> (गरीब, युवा, अन्नदाता, नारी) थी। 2026-27 का बजट <b>SANTULAN</b> ढाँचे पर बना, जिसके आठ अक्षर आठ सिद्धांत हैं <sup class="ref"><a href="#s19">19</a></sup>:</p>
+  <div class="acro">
+    <div><b>S</b><span>समावेशी विकास</span></div>
+    <div><b>A</b><span>आत्मनिर्भर</span></div>
+    <div><b>N</b><span>नई सोच</span></div>
+    <div><b>T</b><span>तीव्र विकास</span></div>
+    <div><b>U</b><span>उन्नत शहर एवं गाँव</span></div>
+    <div><b>L</b><span>लोक सहभागिता</span></div>
+    <div><b>A</b><span>आर्थिक शक्ति</span></div>
+    <div><b>N</b><span>न्यायपूर्ण व्यवस्था</span></div>
+  </div>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>"सांस्कृतिक गतिविधियाँ" SANTULAN का हिस्सा <b>नहीं</b> है।</div>
 
   <h3 id="frbm">FRBM अधिनियम: तीन कसौटियाँ</h3>
-  <p>उत्तराखंड राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) अधिनियम <b>2005</b> सरकार को कर्ज़ और घाटे की सीमा में रखता है। राज्य के बजट दस्तावेज़ हर साल तीन बातों पर अनुपालन दिखाते हैं [2]:</p>
-  <ol>
+  <p>उत्तराखंड राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) अधिनियम <b>2005</b> सरकार को कर्ज़ और घाटे की सीमा में रखता है। राज्य के बजट दस्तावेज़ हर साल तीन बातों पर अनुपालन दिखाते हैं <sup class="ref"><a href="#s2">2</a></sup>:</p>
+  <ol class="crit">
     <li><b>राजस्व आधिक्य</b> (Revenue surplus): राजस्व प्राप्ति, राजस्व व्यय से अधिक हो — 2026-27 में ₹2,536 करोड़ (GSDP का 0.6%)।</li>
     <li><b>राजकोषीय घाटा</b> GSDP के <b>3%</b> की सीमा में।</li>
     <li><b>लोक ऋण</b> GSDP के <b>32.5%</b> की सीमा में (2026-27 में बकाया देनदारी लगभग 28.5%)।</li>
   </ol>
-  <div class="box-myth"><strong><span class="tag myth">दो आँकड़े, एक कारण</span></strong>PRS के विश्लेषण में राजकोषीय घाटा GSDP का 3.7% दिखता है, जबकि राज्य का बजट इसे 3% सीमा के भीतर बताता है। अंतर इसलिए है कि केंद्र से पूँजीगत व्यय के लिए मिलने वाले <b>50 वर्षीय ब्याज-मुक्त ऋण</b> (2026-27 में लगभग ₹2,110 करोड़) उधार की सीमा गिनते समय अलग रखे जाते हैं [2]। परीक्षा में राज्य के बजट दस्तावेज़ वाली स्थिति (तीनों कसौटियों का अनुपालन) मानकर चलें।</div>
+  <div class="box-myth"><strong><span class="tag myth">दो आँकड़े, एक कारण</span></strong>PRS के विश्लेषण में राजकोषीय घाटा GSDP का 3.7% दिखता है, जबकि राज्य का बजट इसे 3% सीमा के भीतर बताता है। अंतर इसलिए है कि केंद्र से पूँजीगत व्यय के लिए मिलने वाले <b>50 वर्षीय ब्याज-मुक्त ऋण</b> (2026-27 में लगभग ₹2,110 करोड़) उधार की सीमा गिनते समय अलग रखे जाते हैं <sup class="ref"><a href="#s2">2</a></sup>। परीक्षा में राज्य के बजट दस्तावेज़ वाली स्थिति (तीनों कसौटियों का अनुपालन) मानकर चलें।</div>
 
   <h3 id="manav-vikas">मानव विकास, स्वास्थ्य और "हरित GDP"</h3>
   <ul>
-    <li><b>उत्तराखंड मानव विकास रिपोर्ट 2019</b> (योजना विभाग के लिए मानव विकास संस्थान, IHD, दिल्ली ने बनाई; 2017 के घरेलू सर्वे पर आधारित): पहाड़ी और मैदानी ज़िलों के HDI का अंतर <b>मुख्यतः प्रति व्यक्ति आय (सकल ज़िला घरेलू उत्पाद) के अंतर</b> से है; शिक्षा और स्वास्थ्य संकेतकों में अंतर केवल <b>मामूली</b> है [18]।</li>
-    <li><b>स्वास्थ्य</b> (आर्थिक सर्वेक्षण 2025-26): जन्म के समय जीवन प्रत्याशा 71.7 से बढ़कर <b>73 वर्ष</b>; मातृ मृत्यु दर (MMR) 103 से घटकर <b>91</b>; शिशु मृत्यु दर (IMR) 22 से घटकर <b>20</b> [1]। यानी लंबी अवधि में तीनों संकेतक सुधरे हैं।</li>
-    <li><b>सकल पर्यावरण उत्पाद (GEP)</b>: 19 जुलाई 2024 को उत्तराखंड GEP सूचकांक शुरू करने वाला <b>देश का पहला राज्य</b> बना। चार घटक: <b>वायु, जल, मिट्टी और वन</b>; सूत्र: GEP = वायु-GEP + जल-GEP + मृदा-GEP + वन-GEP। अवधारणा देहरादून की संस्था <b>HESCO</b> (डॉ. अनिल प्रकाश जोशी) की; उद्देश्य विकास के साथ पर्यावरण की सेहत मापना [20]।</li>
+    <li><b>उत्तराखंड मानव विकास रिपोर्ट 2019</b> (योजना विभाग के लिए मानव विकास संस्थान, IHD, दिल्ली ने बनाई; 2017 के घरेलू सर्वे पर आधारित): पहाड़ी और मैदानी ज़िलों के HDI का अंतर <b>मुख्यतः प्रति व्यक्ति आय (सकल ज़िला घरेलू उत्पाद) के अंतर</b> से है; शिक्षा और स्वास्थ्य संकेतकों में अंतर केवल <b>मामूली</b> है <sup class="ref"><a href="#s18">18</a></sup>।</li>
+    <li><b>स्वास्थ्य</b> (आर्थिक सर्वेक्षण 2025-26): जन्म के समय जीवन प्रत्याशा 71.7 से बढ़कर <b>73 वर्ष</b>; मातृ मृत्यु दर (MMR) 103 से घटकर <b>91</b>; शिशु मृत्यु दर (IMR) 22 से घटकर <b>20</b> <sup class="ref"><a href="#s1">1</a></sup>। यानी लंबी अवधि में तीनों संकेतक सुधरे हैं।</li>
+    <li><b>सकल पर्यावरण उत्पाद (GEP)</b>: 19 जुलाई 2024 को उत्तराखंड GEP सूचकांक शुरू करने वाला <b>देश का पहला राज्य</b> बना। चार घटक: <b>वायु, जल, मिट्टी और वन</b>; सूत्र: GEP = वायु-GEP + जल-GEP + मृदा-GEP + वन-GEP। अवधारणा देहरादून की संस्था <b>HESCO</b> (डॉ. अनिल प्रकाश जोशी) की; उद्देश्य विकास के साथ पर्यावरण की सेहत मापना <sup class="ref"><a href="#s20">20</a></sup>।</li>
   </ul>
 
   <h2 id="udyog">4. उद्योग और निवेश</h2>
   <ul>
-    <li>राज्य बनने के बाद केंद्र ने उत्तराखंड को <b>विशेष औद्योगिक पैकेज</b> दिया, जिसकी घोषणा प्रधानमंत्री ने मार्च 2002 में नैनीताल में की। इसी के बाद औद्योगिक नीति 2003 आई [4]।</li>
-    <li><b>SIIDCUL</b> (पहले SIDCUL) <b>2002</b> में बना। इसने <b>7 एकीकृत औद्योगिक क्षेत्र</b> बनाए: पंतनगर, हरिद्वार, देहरादून, सेलाकुई, कोटद्वार, सितारगंज और काशीपुर [5]। सबसे बड़ा <b>पंतनगर</b> है, जो वाहन (ऑटोमोबाइल) उद्योग का केंद्र है।</li>
-    <li>सेलाकुई (देहरादून) दवा उद्योग के लिए, और काशीपुर में <b>एरोमा पार्क</b> (सुगंधित पौधों के उद्योग के लिए) है [5]।</li>
-    <li>आर्थिक सर्वेक्षण 2025-26: <b>79,394 MSME</b> (2021-22 में 59,798), <b>128 बड़े उद्योग</b>, और <b>1,750 स्टार्टअप</b> (2017 से पहले शून्य) [1]।</li>
-    <li><b>ग्लोबल इन्वेस्टर्स समिट</b>: 8–9 दिसंबर 2023, FRI देहरादून, थीम "Peace to Prosperity"। <b>1,779 MoU</b>, लगभग <b>₹3.56 लाख करोड़</b> के [6]। सरकार के अनुसार लगभग ₹1 लाख करोड़ का निवेश ज़मीन पर उतरा; कुछ मीडिया जाँचों ने इस आँकड़े पर सवाल भी उठाए हैं [6]।</li>
+    <li>राज्य बनने के बाद केंद्र ने उत्तराखंड को <b>विशेष औद्योगिक पैकेज</b> दिया, जिसकी घोषणा प्रधानमंत्री ने मार्च 2002 में नैनीताल में की। इसी के बाद औद्योगिक नीति 2003 आई <sup class="ref"><a href="#s4">4</a></sup>।</li>
+    <li><b>SIIDCUL</b> (पहले SIDCUL) <b>2002</b> में बना। इसने <b>7 एकीकृत औद्योगिक क्षेत्र</b> बनाए: पंतनगर, हरिद्वार, देहरादून, सेलाकुई, कोटद्वार, सितारगंज और काशीपुर <sup class="ref"><a href="#s5">5</a></sup>। सबसे बड़ा <b>पंतनगर</b> है, जो वाहन (ऑटोमोबाइल) उद्योग का केंद्र है।</li>
+    <li>सेलाकुई (देहरादून) दवा उद्योग के लिए, और काशीपुर में <b>एरोमा पार्क</b> (सुगंधित पौधों के उद्योग के लिए) है <sup class="ref"><a href="#s5">5</a></sup>।</li>
+    <li>आर्थिक सर्वेक्षण 2025-26: <b>79,394 MSME</b> (2021-22 में 59,798), <b>128 बड़े उद्योग</b>, और <b>1,750 स्टार्टअप</b> (2017 से पहले शून्य) <sup class="ref"><a href="#s1">1</a></sup>।</li>
+    <li><b>ग्लोबल इन्वेस्टर्स समिट</b>: 8–9 दिसंबर 2023, FRI देहरादून, थीम "Peace to Prosperity"। <b>1,779 MoU</b>, लगभग <b>₹3.56 लाख करोड़</b> के <sup class="ref"><a href="#s6">6</a></sup>। सरकार के अनुसार लगभग ₹1 लाख करोड़ का निवेश ज़मीन पर उतरा; कुछ मीडिया जाँचों ने इस आँकड़े पर सवाल भी उठाए हैं <sup class="ref"><a href="#s6">6</a></sup>।</li>
   </ul>
 
   <h2 id="urja">5. ऊर्जा: पानी से बिजली</h2>
   <p>तेज़ ढलान और सालभर बहने वाली नदियों के कारण उत्तराखंड में जलविद्युत की बड़ी संभावना है।</p>
   <div class="table-wrap"><table>
     <tbody>
-      <tr><th>जलविद्युत की कुल संभावना</th><td>लगभग <b>25,000 MW</b>, जिसमें लगभग 17,000 MW पर्यावरण के हिसाब से टिकाऊ [7]</td></tr>
-      <tr><th>पंप स्टोरेज की संभावना</th><td>लगभग 10,000 MW [7]</td></tr>
-      <tr><th>सबसे बड़ा केंद्र</th><td><b>टिहरी जलविद्युत परिसर</b> (THDC): टिहरी 1,000 MW + कोटेश्वर 400 MW + पंप स्टोरेज 1,000 MW = पूरा होने पर <b>2,400 MW</b>, देश का सबसे बड़ा जलविद्युत परिसर। टिहरी पंप स्टोरेज देश का पहला "वेरिएबल स्पीड" पंप स्टोरेज है [7]</td></tr>
-      <tr><th>दूसरे प्रमुख केंद्र</th><td>NHPC: धौलीगंगा 280 MW, टनकपुर 94.2 MW; राज्य निगम (UJVNL): छिबरो 240 MW, चीला 144 MW [7]</td></tr>
-      <tr><th>सौर ऊर्जा</th><td>सौर नीति 2023 में 2027 तक 2,500 MW का लक्ष्य; मार्च 2026 तक लगभग 861 MW चालू [7]</td></tr>
+      <tr><th>जलविद्युत की कुल संभावना</th><td>लगभग <b>25,000 MW</b>, जिसमें लगभग 17,000 MW पर्यावरण के हिसाब से टिकाऊ <sup class="ref"><a href="#s7">7</a></sup></td></tr>
+      <tr><th>पंप स्टोरेज की संभावना</th><td>लगभग 10,000 MW <sup class="ref"><a href="#s7">7</a></sup></td></tr>
+      <tr><th>सबसे बड़ा केंद्र</th><td><b>टिहरी जलविद्युत परिसर</b> (THDC): टिहरी 1,000 MW + कोटेश्वर 400 MW + पंप स्टोरेज 1,000 MW = पूरा होने पर <b>2,400 MW</b>, देश का सबसे बड़ा जलविद्युत परिसर। टिहरी पंप स्टोरेज देश का पहला "वेरिएबल स्पीड" पंप स्टोरेज है <sup class="ref"><a href="#s7">7</a></sup></td></tr>
+      <tr><th>दूसरे प्रमुख केंद्र</th><td>NHPC: धौलीगंगा 280 MW, टनकपुर 94.2 MW; राज्य निगम (UJVNL): छिबरो 240 MW, चीला 144 MW <sup class="ref"><a href="#s7">7</a></sup></td></tr>
+      <tr><th>सौर ऊर्जा</th><td>सौर नीति 2023 में 2027 तक 2,500 MW का लक्ष्य; मार्च 2026 तक लगभग 861 MW चालू <sup class="ref"><a href="#s7">7</a></sup></td></tr>
     </tbody>
   </table></div>
   <p class="small">राज्य का बिजली उत्पादक निगम <b>UJVNL</b> (उत्तराखंड जल विद्युत निगम) और वितरण निगम <b>UPCL</b> है।</p>
 
   <h2 id="paryatan">6. पर्यटन और तीर्थाटन</h2>
   <ul>
-    <li><b>2025</b> में <b>6,03,21,194</b> पर्यटक और तीर्थयात्री आए, जिनमें <b>1,92,533</b> विदेशी थे। राज्य बनने के बाद पहली बार 6 करोड़ पार; 2024 में 5.96 करोड़ थे [8]।</li>
-    <li>सबसे ज़्यादा <b>हरिद्वार</b> (लगभग 3.42 करोड़), फिर देहरादून (67 लाख) और टिहरी (53 लाख) [8]।</li>
-    <li><b>चारधाम यात्रा 2025</b> में अक्टूबर के अंत तक 50 लाख से ज़्यादा यात्री [8]।</li>
-    <li>होटल और ठहरने की जगहें 10,509, <b>होमस्टे 6,161</b> (2024-25) [1]।</li>
+    <li><b>2025</b> में <b>6,03,21,194</b> पर्यटक और तीर्थयात्री आए, जिनमें <b>1,92,533</b> विदेशी थे। राज्य बनने के बाद पहली बार 6 करोड़ पार; 2024 में 5.96 करोड़ थे <sup class="ref"><a href="#s8">8</a></sup>।</li>
+    <li>सबसे ज़्यादा <b>हरिद्वार</b> (लगभग 3.42 करोड़), फिर देहरादून (67 लाख) और टिहरी (53 लाख) <sup class="ref"><a href="#s8">8</a></sup>।</li>
+    <li><b>चारधाम यात्रा 2025</b> में अक्टूबर के अंत तक 50 लाख से ज़्यादा यात्री <sup class="ref"><a href="#s8">8</a></sup>।</li>
+    <li>होटल और ठहरने की जगहें 10,509, <b>होमस्टे 6,161</b> (2024-25) <sup class="ref"><a href="#s1">1</a></sup>।</li>
     <li>पर्यटन से जुड़ी दो योजनाएँ पाठ्यक्रम में नाम से लिखी हैं: <a href="/gk/uttarakhand-yojanayen/">वीर चंद्र सिंह गढ़वाली पर्यटन स्वरोजगार योजना (2002)</a> और <a href="/gk/uttarakhand-yojanayen/">दीन दयाल उपाध्याय गृह आवास (होमस्टे) योजना (2018)</a>।</li>
   </ul>
   <div class="box-hist"><strong><span class="tag hist">अवधारणा: इको-सांस्कृतिक पर्यटन</span></strong>ऐसा पर्यटन जिसमें प्रकृति (ईको) और स्थानीय संस्कृति दोनों अनुभव का हिस्सा हों — जैसे होमस्टे, ट्रेकिंग के साथ गाँव का भोजन, लोकनृत्य और मेले। इससे स्थानीय लोगों को <b>आय</b> मिलती है और उसी आय के कारण परंपराओं, विरासत और प्राकृतिक संसाधनों के <b>संरक्षण</b> का प्रोत्साहन भी बनता है; इसलिए इसे पहाड़ में <b>सतत आर्थिक विकास</b> का साधन माना जाता है। सीमा: भीड़ और अनियोजित निर्माण बढ़ने पर यही पर्यटन पर्यावरण पर दबाव भी डालता है।</div>
@@ -213,18 +225,18 @@ const faq = [
 
   <h2 id="krishi">7. कृषि, पशुपालन और जड़ी-बूटी</h2>
   <ul>
-    <li>राज्य का लगभग <b>86%</b> क्षेत्र पहाड़ी है, और शुद्ध बोया गया क्षेत्र सिर्फ़ लगभग <b>14%</b> है, जबकि देश का औसत लगभग 43% है [9]।</li>
+    <li>राज्य का लगभग <b>86%</b> क्षेत्र पहाड़ी है, और शुद्ध बोया गया क्षेत्र सिर्फ़ लगभग <b>14%</b> है, जबकि देश का औसत लगभग 43% है <sup class="ref"><a href="#s9">9</a></sup>।</li>
     <li>इसलिए खेती के बजाय <b>बागवानी</b> (सेब, माल्टा, आड़ू, लीची, अखरोट) और मोटे अनाज (मंडुआ, झंगोरा) पर ज़ोर है।</li>
-    <li>दूध उत्पादन लगभग <b>54.5 लाख लीटर प्रतिदिन</b>; मछली 10,487 टन प्रति वर्ष [1]।</li>
-    <li><b>औषधीय और सगंध पौधों</b> की खेती 900 हेक्टेयर से बढ़कर <b>10,000 हेक्टेयर</b> (2024-25) [1]।</li>
-    <li>कृषि उपज की बिक्री: <b>उत्तराखंड कृषि उत्पादन मंडी परिषद</b>, जो उत्तराखंड कृषि उत्पाद विपणन अधिनियम, 2011 से बनी [10]।</li>
+    <li>दूध उत्पादन लगभग <b>54.5 लाख लीटर प्रतिदिन</b>; मछली 10,487 टन प्रति वर्ष <sup class="ref"><a href="#s1">1</a></sup>।</li>
+    <li><b>औषधीय और सगंध पौधों</b> की खेती 900 हेक्टेयर से बढ़कर <b>10,000 हेक्टेयर</b> (2024-25) <sup class="ref"><a href="#s1">1</a></sup>।</li>
+    <li>कृषि उपज की बिक्री: <b>उत्तराखंड कृषि उत्पादन मंडी परिषद</b>, जो उत्तराखंड कृषि उत्पाद विपणन अधिनियम, 2011 से बनी <sup class="ref"><a href="#s10">10</a></sup>।</li>
   </ul>
   <p class="muted">फ़सलें, फ़सल चक्र, सिंचाई, जोतें, बागवानी और मंडियाँ विस्तार से: <a href="/geography/agriculture-land-use/">कृषि, बागवानी और पशुपालन</a>।</p>
 
   <h2 id="khanij">8. खनिज</h2>
   <ul>
-    <li>मुख्य खनिज: <b>चूना पत्थर</b> (अल्मोड़ा, बागेश्वर, देहरादून, नैनीताल, पौड़ी, पिथौरागढ़, टिहरी), <b>मैग्नेसाइट</b>, <b>सोपस्टोन (खड़िया/स्टीटाइट)</b>, रॉक फ़ॉस्फ़ेट, डोलोमाइट, जिप्सम, संगमरमर और ताँबा [11][12]।</li>
-    <li>भारतीय खान ब्यूरो के अनुसार उत्तराखंड <b>मैग्नेसाइट</b> और <b>स्टीटाइट (सोपस्टोन)</b> का देश में दूसरा बड़ा उत्पादक रहा है (2012-13) [11]।</li>
+    <li>मुख्य खनिज: <b>चूना पत्थर</b> (अल्मोड़ा, बागेश्वर, देहरादून, नैनीताल, पौड़ी, पिथौरागढ़, टिहरी), <b>मैग्नेसाइट</b>, <b>सोपस्टोन (खड़िया/स्टीटाइट)</b>, रॉक फ़ॉस्फ़ेट, डोलोमाइट, जिप्सम, संगमरमर और ताँबा <sup class="ref"><a href="#s11">11</a></sup><sup class="ref"><a href="#s12">12</a></sup>।</li>
+    <li>भारतीय खान ब्यूरो के अनुसार उत्तराखंड <b>मैग्नेसाइट</b> और <b>स्टीटाइट (सोपस्टोन)</b> का देश में दूसरा बड़ा उत्पादक रहा है (2012-13) <sup class="ref"><a href="#s11">11</a></sup>।</li>
     <li>पहाड़ में खनन से भूस्खलन और नदियों को नुक़सान का ख़तरा रहता है, इसलिए <b>अवैध खनन</b> मुख्य परीक्षा के पाठ्यक्रम में अलग से लिखा है।</li>
   </ul>
 
@@ -243,31 +255,31 @@ const faq = [
       <tr><td><b>उत्तराखंड मुक्त विश्वविद्यालय</b></td><td>हल्द्वानी</td><td>2005</td></tr>
     </tbody>
   </table></div>
-  <p class="small">आर्थिक सर्वेक्षण 2025-26: राज्य में 139 डिग्री कॉलेज और 52 इंजीनियरिंग कॉलेज; माध्यमिक स्तर पर पढ़ाई छोड़ने की दर 7.65% से घटकर 4.59% [1]। राज्य 8 जुलाई 2026 को देश का छठा पूर्ण साक्षर राज्य घोषित हुआ (<a href="/gk/uttarakhand-varsh-2025-26/">वर्ष 2025–26</a>)।</p>
+  <p class="small">आर्थिक सर्वेक्षण 2025-26: राज्य में 139 डिग्री कॉलेज और 52 इंजीनियरिंग कॉलेज; माध्यमिक स्तर पर पढ़ाई छोड़ने की दर 7.65% से घटकर 4.59% <sup class="ref"><a href="#s1">1</a></sup>। राज्य 8 जुलाई 2026 को देश का छठा पूर्ण साक्षर राज्य घोषित हुआ (<a href="/gk/uttarakhand-varsh-2025-26/">वर्ष 2025–26</a>)।</p>
 
   <h2 id="vyapar">10. भारत-तिब्बत व्यापार</h2>
   <p>सदियों तक सीमांत ज़िलों (पिथौरागढ़, चमोली, उत्तरकाशी) की <b>भोटिया</b> जनजाति तिब्बत से नमक, ऊन और सुहागा लाती थी और बदले में अनाज, गुड़ और कपड़ा ले जाती थी। यही उनकी आजीविका थी। 1962 के युद्ध के बाद यह व्यापार बंद हो गया।</p>
   <ul class="tl">
-    <li><span class="d">1991–92</span><b>लिपुलेख दर्रा</b> (पिथौरागढ़) को व्यापार के लिए चुना गया; 1992 में प्रोटोकॉल। व्यापार मंडी: भारत में <b>गुंजी</b>, तिब्बत में <b>पुरंग (पुलान)</b> [13]।</li>
-    <li><span class="d">2019–20</span>कोविड और 2020 के सीमा तनाव के बाद व्यापार रुका [13]।</li>
-    <li><span class="d">अगस्त 2025</span>भारत और चीन ने लिपुलेख, शिपकी ला और नाथू ला से सीमा व्यापार फिर खोलने पर सहमति दी [13]।</li>
-    <li><span class="d">1 अगस्त 2026</span>छह साल बाद सीमा व्यापार फिर शुरू हुआ [13]।</li>
+    <li><span class="d">1991–92</span><b>लिपुलेख दर्रा</b> (पिथौरागढ़) को व्यापार के लिए चुना गया; 1992 में प्रोटोकॉल। व्यापार मंडी: भारत में <b>गुंजी</b>, तिब्बत में <b>पुरंग (पुलान)</b> <sup class="ref"><a href="#s13">13</a></sup>।</li>
+    <li><span class="d">2019–20</span>कोविड और 2020 के सीमा तनाव के बाद व्यापार रुका <sup class="ref"><a href="#s13">13</a></sup>।</li>
+    <li><span class="d">अगस्त 2025</span>भारत और चीन ने लिपुलेख, शिपकी ला और नाथू ला से सीमा व्यापार फिर खोलने पर सहमति दी <sup class="ref"><a href="#s13">13</a></sup>।</li>
+    <li><span class="d">1 अगस्त 2026</span>छह साल बाद सीमा व्यापार फिर शुरू हुआ <sup class="ref"><a href="#s13">13</a></sup>।</li>
   </ul>
 
   <h2 id="gi">11. GI टैग: उत्तराखंड के सभी 29 उत्पाद</h2>
-  <p><b>GI (भौगोलिक संकेत)</b> टैग बताता है कि कोई उत्पाद किसी ख़ास जगह से आता है और उसकी पहचान उसी जगह की वजह से है। भारत में इसका कानून <b>भौगोलिक उपदर्शन अधिनियम, 1999</b> है, रजिस्ट्री <b>चेन्नई</b> में है, और पंजीकरण <b>10 साल</b> के लिए होता है, जिसे फिर बढ़ाया जा सकता है [15]।</p>
+  <p><b>GI (भौगोलिक संकेत)</b> टैग बताता है कि कोई उत्पाद किसी ख़ास जगह से आता है और उसकी पहचान उसी जगह की वजह से है। भारत में इसका कानून <b>भौगोलिक उपदर्शन अधिनियम, 1999</b> है, रजिस्ट्री <b>चेन्नई</b> में है, और पंजीकरण <b>10 साल</b> के लिए होता है, जिसे फिर बढ़ाया जा सकता है <sup class="ref"><a href="#s15">15</a></sup>।</p>
   <div class="stat-grid">
-    <div><b>2016</b><span>पहला GI: तेजपत्ता [14]</span></div>
-    <div><b>18</b><span>एक दिन में (4 दिसंबर 2023), देश में रिकॉर्ड [14]</span></div>
-    <div><b>27 → 29</b><span>5 नवंबर 2025 के प्रमाणपत्र: बेडू और बद्री गाय का घी [16]</span></div>
+    <div><b>2016</b><span>पहला GI: तेजपत्ता <sup class="ref"><a href="#s14">14</a></sup></span></div>
+    <div><b>18</b><span>एक दिन में (4 दिसंबर 2023), देश में रिकॉर्ड <sup class="ref"><a href="#s14">14</a></sup></span></div>
+    <div><b>27 → 29</b><span>5 नवंबर 2025 के प्रमाणपत्र: बेडू और बद्री गाय का घी <sup class="ref"><a href="#s16">16</a></sup></span></div>
     <div><b>{giBy('कृषि')}</b><span>कृषि उत्पाद; {giBy('हस्तशिल्प')} हस्तशिल्प; {giBy('खाद्य पदार्थ')} खाद्य; {giBy('निर्मित वस्तु')} निर्मित</span></div>
   </div>
   <div class="table-wrap"><table class="gi">
     <thead><tr><th>#</th><th>उत्पाद</th><th>श्रेणी</th><th>साल</th><th>याद रखें</th></tr></thead>
     <tbody>{GI_LIST.map(([n, c, y, x], i) => <tr class={`y${y}`}><td>{i + 1}</td><td><b>{n}</b></td><td>{c}</td><td>{y}</td><td>{x}</td></tr>)}</tbody>
   </table></div>
-  <p class="small">पहले 9 उत्पादों में तेजपत्ता और बासमती 2016 के हैं, बाकी ज़्यादातर सितंबर 2021 के। 18 वाली सूची में 12 कृषि, 4 हस्तशिल्प, 1 खाद्य और 1 निर्मित वस्तु थी [14]। जुलाई 2026 में <b>हल्द्वानी</b> के वन प्रशिक्षण अकादमी में राज्य की <b>पहली GI उत्पाद गैलरी</b> खुली [17]।</p>
-  <div class="box-trap"><strong>संख्या पर ध्यान दें</strong>बहुत-सी किताबों और कुछ सरकारी भाषणों में अब भी "27 GI" लिखा मिलता है, क्योंकि यह दिसंबर 2023 की संख्या है। GI रजिस्ट्री के अनुसार नवंबर 2025 में बेडू और बद्री गाय के घी के प्रमाणपत्र जारी हुए, इसलिए अभी संख्या <b>29</b> है [16]। प्रश्न में साल दिया हो तो उसी साल की संख्या चुनें।</div>
+  <p class="small">पहले 9 उत्पादों में तेजपत्ता और बासमती 2016 के हैं, बाकी ज़्यादातर सितंबर 2021 के। 18 वाली सूची में 12 कृषि, 4 हस्तशिल्प, 1 खाद्य और 1 निर्मित वस्तु थी <sup class="ref"><a href="#s14">14</a></sup>। जुलाई 2026 में <b>हल्द्वानी</b> के वन प्रशिक्षण अकादमी में राज्य की <b>पहली GI उत्पाद गैलरी</b> खुली <sup class="ref"><a href="#s17">17</a></sup>।</p>
+  <div class="box-trap"><strong>संख्या पर ध्यान दें</strong>बहुत-सी किताबों और कुछ सरकारी भाषणों में अब भी "27 GI" लिखा मिलता है, क्योंकि यह दिसंबर 2023 की संख्या है। GI रजिस्ट्री के अनुसार नवंबर 2025 में बेडू और बद्री गाय के घी के प्रमाणपत्र जारी हुए, इसलिए अभी संख्या <b>29</b> है <sup class="ref"><a href="#s16">16</a></sup>। प्रश्न में साल दिया हो तो उसी साल की संख्या चुनें।</div>
   <p>संस्कृति से जुड़े GI (ऐपण, पिछौड़ा, रम्माण) की पूरी कहानी: <a href="/gk/uttarakhand-sanskriti-janjatiyan/#kala">संस्कृति और जनजातियाँ</a>।</p>
 
   <h2 id="quiz">क्विज़: 15 प्रश्न</h2>
@@ -276,46 +288,96 @@ const faq = [
 
   <h2>स्रोत</h2>
   <ol class="sources">
-    <li>Business Standard (6.3.2026): Uttarakhand Economic Survey 2025-26 के आँकड़े (GSDP, प्रति व्यक्ति आय, MPI, HDI, LFPR, MSME, स्टार्टअप, कृषि, पर्यटन, शिक्षा) — <a href="https://www.business-standard.com/economy/news/uttarakhand-gsdp-rises-fy25-economic-survey-growth-fy27-126030600295_1.html" rel="nofollow noopener" target="_blank">business-standard.com</a></li>
-    <li>PRS Legislative Research: Uttarakhand Budget Analysis 2026-27 — <a href="https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27" rel="nofollow noopener" target="_blank">prsindia.org</a></li>
-    <li>NCAER: Economic Survey 2025-26, Uttarakhand (वृद्धि दर) — <a href="https://ncaer.org/project/economic-survey-2025-26-uttarakhand/" rel="nofollow noopener" target="_blank">ncaer.org</a></li>
-    <li>उत्तरांचल औद्योगिक नीति 2003 (मार्च 2002 का विशेष पैकेज) — <a href="https://chemindia.chemicals.gov.in/Policiespdf/Uttranchal%20Industrial%20Policy%202003.pdf" rel="nofollow noopener" target="_blank">chemicals.gov.in</a></li>
-    <li>SIIDCUL: परिचय (2002, 7 एकीकृत औद्योगिक क्षेत्र) — <a href="https://siidcul.com" rel="nofollow noopener" target="_blank">siidcul.com</a>; एरोमा पार्क — <a href="https://www.siidcul.com/uploads/images/news/news_2244254_Success%20Projects.pdf" rel="nofollow noopener" target="_blank">SIIDCUL PDF</a></li>
-    <li>ग्लोबल इन्वेस्टर्स समिट 2023: 1,779 MoU, ₹3.56 लाख करोड़ — <a href="https://www.pioneeredge.in/?p=125620" rel="nofollow noopener" target="_blank">Pioneer (20.12.2023)</a>; ₹1 लाख करोड़ ग्राउंडिंग — <a href="https://www.theweek.in/wire-updates/business/2025/07/18/dcm87-uttarakhand-investment.html" rel="nofollow noopener" target="_blank">PTI (18.7.2025)</a>; आलोचना — <a href="https://www.newslaundry.com/2026/07/08/when-psus-fertiliser-shops-and-flour-mills-became-uttarakhands-investors-after-global-summit" rel="nofollow noopener" target="_blank">Newslaundry (8.7.2026)</a></li>
-    <li>ऊर्जा: Powerline (मार्च 2026) — संभावना और सौर लक्ष्य — <a href="https://powerline.net.in/2026/03/23/ujvnl-building-a-strong-hydro-and-psp-pipeline/" rel="nofollow noopener" target="_blank">powerline.net.in</a>; <a href="https://renewablewatch.in/2026/03/02/ujvnl-building-a-strong-hydro-and-psp-pipeline/" rel="nofollow noopener" target="_blank">renewablewatch.in</a>; CEA — चालू जलविद्युत केंद्र (मई 2026) — <a href="https://cea.nic.in/wp-content/uploads/hpi/2026/05/In_Operation_HEPs__PSPs_as_on_31.05.2026-2.pdf" rel="nofollow noopener" target="_blank">cea.nic.in</a>; THDC — टिहरी PSP — <a href="https://thdc.co.in/en/node/6048" rel="nofollow noopener" target="_blank">thdc.co.in</a></li>
-    <li>पर्यटन विभाग के आँकड़े 2025 — <a href="https://pioneeredge.in/record-number-of-tourists-visit-uttarakhand-in-2025/" rel="nofollow noopener" target="_blank">Pioneer Edge</a>, <a href="https://garhwalpost.in/?p=99603" rel="nofollow noopener" target="_blank">Garhwal Post (3.2.2026)</a>; चारधाम 2025 — <a href="https://www.devdiscourse.com/article/entertainment/3677478-record-pilgrim-turnout-for-uttarakhands-chardham-yatra-despite-natural-disasters" rel="nofollow noopener" target="_blank">Devdiscourse (29.10.2025)</a></li>
-    <li>राज्य बागवानी मिशन, उत्तराखंड: कृषि योग्य/शुद्ध बोया गया क्षेत्र लगभग 14% — <a href="https://shm.uk.gov.in/?p=6487" rel="nofollow noopener" target="_blank">shm.uk.gov.in</a></li>
-    <li>उत्तराखंड कृषि उत्पादन मंडी परिषद (अधिनियम 2011) — <a href="https://emandiuk.in/MandiHome/About" rel="nofollow noopener" target="_blank">emandiuk.in</a></li>
-    <li>भारतीय खान ब्यूरो: Uttarakhand (Indian Minerals Yearbook) — <a href="https://www.ibm.gov.in/writereaddata/files/09232015123344Uttarakhand.pdf" rel="nofollow noopener" target="_blank">ibm.gov.in</a></li>
-    <li>MSME विकास संस्थान: उत्तराखंड का औद्योगिक प्रोफ़ाइल (खनिज) — <a href="https://dcmsme.gov.in/dips/state_wise_dips/SIPSR%20-%20Uttarakhand.pdf" rel="nofollow noopener" target="_blank">dcmsme.gov.in</a></li>
-    <li>भारत-तिब्बत व्यापार: ThePrint (लिपुलेख 1991–92, गुंजी-पुलान) — <a href="https://theprint.in/diplomacy/india-in-talks-with-china-for-resumption-of-trade-via-3-border-passes-ahead-of-modis-sco-visit/2717192" rel="nofollow noopener" target="_blank">theprint.in</a>; Deccan Herald (20.8.2025) — <a href="https://www.deccanherald.com/india/india-china-agree-to-reopen-river-border-trade-3688354" rel="nofollow noopener" target="_blank">deccanherald.com</a>; ISAS (अगस्त 2026) — <a href="https://www.isas.nus.edu.sg/?p=19249" rel="nofollow noopener" target="_blank">isas.nus.edu.sg</a></li>
-    <li>GI: Drishti (4.12.2023) — एक दिन में 18, कुल 27 — <a href="https://www.drishtiias.com/hindi/pdf/1711427962.pdf" rel="nofollow noopener" target="_blank">drishtiias.com</a>; श्रेणियाँ — <a href="https://affairscloud.com/18-new-products-of-uttarakhand-gets-gi-tag/" rel="nofollow noopener" target="_blank">affairscloud.com</a>; तेजपत्ता 31 मई 2016 — <a href="https://ssrana.in/articles/india-geographical-indication-tag-conferred-on-uttarakhands-tejpatta/" rel="nofollow noopener" target="_blank">ssrana.in</a></li>
-    <li>GI का कानून, रजिस्ट्री और 10 साल की वैधता — <a href="https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-opens-first-dedicated-gi-products-gallery-in-haldwan/print_manually" rel="nofollow noopener" target="_blank">Drishti (20.7.2026)</a></li>
-    <li>भारतीय बौद्धिक संपदा कार्यालय (GI रजिस्ट्री): Uttarakhand Bedu (आवेदन 1188) — <a href="https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1188" rel="nofollow noopener" target="_blank">ipindia.gov.in</a>; Uttarakhand Badri Cow Ghee (आवेदन 1390) — <a href="https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1390" rel="nofollow noopener" target="_blank">ipindia.gov.in</a></li>
-    <li>हल्द्वानी में पहली GI गैलरी (जुलाई 2026) — <a href="https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-opens-first-dedicated-gi-products-gallery-in-haldwan" rel="nofollow noopener" target="_blank">drishtiias.com</a></li>
-    <li>मानव विकास संस्थान (IHD): उत्तराखंड मानव विकास रिपोर्ट 2019, योजना विभाग, उत्तराखंड सरकार — <a href="https://oldwebsite.ihdindia.org/pdf/UttarakhandHDR.pdf" rel="nofollow noopener" target="_blank">ihdindia.org (PDF)</a></li>
-    <li>बजट 2026-27 का SANTULAN ढाँचा — <a href="https://www.impriindia.com/?p=75156" rel="nofollow noopener" target="_blank">IMPRI</a>; <a href="https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles" rel="nofollow noopener" target="_blank">ANI (9.3.2026)</a></li>
-    <li>GEP सूचकांक की शुरुआत (19.7.2024) — <a href="https://www.newsonair.gov.in/uttarakhand-launches-worlds-first-gross-environmental-product-index/" rel="nofollow noopener" target="_blank">आकाशवाणी</a>; <a href="https://www.latestly.com/agency-news/latest-news-ukhand-introduces-gross-environment-product-index-6123017.html" rel="nofollow noopener" target="_blank">PTI</a></li>
+    <li id="s1">Business Standard (6.3.2026): Uttarakhand Economic Survey 2025-26 के आँकड़े (GSDP, प्रति व्यक्ति आय, MPI, HDI, LFPR, MSME, स्टार्टअप, कृषि, पर्यटन, शिक्षा) — <a href="https://www.business-standard.com/economy/news/uttarakhand-gsdp-rises-fy25-economic-survey-growth-fy27-126030600295_1.html" rel="nofollow noopener" target="_blank">business-standard.com</a></li>
+    <li id="s2">PRS Legislative Research: Uttarakhand Budget Analysis 2026-27 — <a href="https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27" rel="nofollow noopener" target="_blank">prsindia.org</a></li>
+    <li id="s3">NCAER: Economic Survey 2025-26, Uttarakhand (वृद्धि दर) — <a href="https://ncaer.org/project/economic-survey-2025-26-uttarakhand/" rel="nofollow noopener" target="_blank">ncaer.org</a></li>
+    <li id="s4">उत्तरांचल औद्योगिक नीति 2003 (मार्च 2002 का विशेष पैकेज) — <a href="https://chemindia.chemicals.gov.in/Policiespdf/Uttranchal%20Industrial%20Policy%202003.pdf" rel="nofollow noopener" target="_blank">chemicals.gov.in</a></li>
+    <li id="s5">SIIDCUL: परिचय (2002, 7 एकीकृत औद्योगिक क्षेत्र) — <a href="https://siidcul.com" rel="nofollow noopener" target="_blank">siidcul.com</a>; एरोमा पार्क — <a href="https://www.siidcul.com/uploads/images/news/news_2244254_Success%20Projects.pdf" rel="nofollow noopener" target="_blank">SIIDCUL PDF</a></li>
+    <li id="s6">ग्लोबल इन्वेस्टर्स समिट 2023: 1,779 MoU, ₹3.56 लाख करोड़ — <a href="https://www.pioneeredge.in/?p=125620" rel="nofollow noopener" target="_blank">Pioneer (20.12.2023)</a>; ₹1 लाख करोड़ ग्राउंडिंग — <a href="https://www.theweek.in/wire-updates/business/2025/07/18/dcm87-uttarakhand-investment.html" rel="nofollow noopener" target="_blank">PTI (18.7.2025)</a>; आलोचना — <a href="https://www.newslaundry.com/2026/07/08/when-psus-fertiliser-shops-and-flour-mills-became-uttarakhands-investors-after-global-summit" rel="nofollow noopener" target="_blank">Newslaundry (8.7.2026)</a></li>
+    <li id="s7">ऊर्जा: Powerline (मार्च 2026) — संभावना और सौर लक्ष्य — <a href="https://powerline.net.in/2026/03/23/ujvnl-building-a-strong-hydro-and-psp-pipeline/" rel="nofollow noopener" target="_blank">powerline.net.in</a>; <a href="https://renewablewatch.in/2026/03/02/ujvnl-building-a-strong-hydro-and-psp-pipeline/" rel="nofollow noopener" target="_blank">renewablewatch.in</a>; CEA — चालू जलविद्युत केंद्र (मई 2026) — <a href="https://cea.nic.in/wp-content/uploads/hpi/2026/05/In_Operation_HEPs__PSPs_as_on_31.05.2026-2.pdf" rel="nofollow noopener" target="_blank">cea.nic.in</a>; THDC — टिहरी PSP — <a href="https://thdc.co.in/en/node/6048" rel="nofollow noopener" target="_blank">thdc.co.in</a></li>
+    <li id="s8">पर्यटन विभाग के आँकड़े 2025 — <a href="https://pioneeredge.in/record-number-of-tourists-visit-uttarakhand-in-2025/" rel="nofollow noopener" target="_blank">Pioneer Edge</a>, <a href="https://garhwalpost.in/?p=99603" rel="nofollow noopener" target="_blank">Garhwal Post (3.2.2026)</a>; चारधाम 2025 — <a href="https://www.devdiscourse.com/article/entertainment/3677478-record-pilgrim-turnout-for-uttarakhands-chardham-yatra-despite-natural-disasters" rel="nofollow noopener" target="_blank">Devdiscourse (29.10.2025)</a></li>
+    <li id="s9">राज्य बागवानी मिशन, उत्तराखंड: कृषि योग्य/शुद्ध बोया गया क्षेत्र लगभग 14% — <a href="https://shm.uk.gov.in/?p=6487" rel="nofollow noopener" target="_blank">shm.uk.gov.in</a></li>
+    <li id="s10">उत्तराखंड कृषि उत्पादन मंडी परिषद (अधिनियम 2011) — <a href="https://emandiuk.in/MandiHome/About" rel="nofollow noopener" target="_blank">emandiuk.in</a></li>
+    <li id="s11">भारतीय खान ब्यूरो: Uttarakhand (Indian Minerals Yearbook) — <a href="https://www.ibm.gov.in/writereaddata/files/09232015123344Uttarakhand.pdf" rel="nofollow noopener" target="_blank">ibm.gov.in</a></li>
+    <li id="s12">MSME विकास संस्थान: उत्तराखंड का औद्योगिक प्रोफ़ाइल (खनिज) — <a href="https://dcmsme.gov.in/dips/state_wise_dips/SIPSR%20-%20Uttarakhand.pdf" rel="nofollow noopener" target="_blank">dcmsme.gov.in</a></li>
+    <li id="s13">भारत-तिब्बत व्यापार: ThePrint (लिपुलेख 1991–92, गुंजी-पुलान) — <a href="https://theprint.in/diplomacy/india-in-talks-with-china-for-resumption-of-trade-via-3-border-passes-ahead-of-modis-sco-visit/2717192" rel="nofollow noopener" target="_blank">theprint.in</a>; Deccan Herald (20.8.2025) — <a href="https://www.deccanherald.com/india/india-china-agree-to-reopen-river-border-trade-3688354" rel="nofollow noopener" target="_blank">deccanherald.com</a>; ISAS (अगस्त 2026) — <a href="https://www.isas.nus.edu.sg/?p=19249" rel="nofollow noopener" target="_blank">isas.nus.edu.sg</a></li>
+    <li id="s14">GI: Drishti (4.12.2023) — एक दिन में 18, कुल 27 — <a href="https://www.drishtiias.com/hindi/pdf/1711427962.pdf" rel="nofollow noopener" target="_blank">drishtiias.com</a>; श्रेणियाँ — <a href="https://affairscloud.com/18-new-products-of-uttarakhand-gets-gi-tag/" rel="nofollow noopener" target="_blank">affairscloud.com</a>; तेजपत्ता 31 मई 2016 — <a href="https://ssrana.in/articles/india-geographical-indication-tag-conferred-on-uttarakhands-tejpatta/" rel="nofollow noopener" target="_blank">ssrana.in</a></li>
+    <li id="s15">GI का कानून, रजिस्ट्री और 10 साल की वैधता — <a href="https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-opens-first-dedicated-gi-products-gallery-in-haldwan/print_manually" rel="nofollow noopener" target="_blank">Drishti (20.7.2026)</a></li>
+    <li id="s16">भारतीय बौद्धिक संपदा कार्यालय (GI रजिस्ट्री): Uttarakhand Bedu (आवेदन 1188) — <a href="https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1188" rel="nofollow noopener" target="_blank">ipindia.gov.in</a>; Uttarakhand Badri Cow Ghee (आवेदन 1390) — <a href="https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1390" rel="nofollow noopener" target="_blank">ipindia.gov.in</a></li>
+    <li id="s17">हल्द्वानी में पहली GI गैलरी (जुलाई 2026) — <a href="https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-opens-first-dedicated-gi-products-gallery-in-haldwan" rel="nofollow noopener" target="_blank">drishtiias.com</a></li>
+    <li id="s18">मानव विकास संस्थान (IHD): उत्तराखंड मानव विकास रिपोर्ट 2019, योजना विभाग, उत्तराखंड सरकार — <a href="https://oldwebsite.ihdindia.org/pdf/UttarakhandHDR.pdf" rel="nofollow noopener" target="_blank">ihdindia.org (PDF)</a></li>
+    <li id="s19">बजट 2026-27 का SANTULAN ढाँचा — <a href="https://www.impriindia.com/?p=75156" rel="nofollow noopener" target="_blank">IMPRI</a>; <a href="https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles" rel="nofollow noopener" target="_blank">ANI (9.3.2026)</a></li>
+    <li id="s20">GEP सूचकांक की शुरुआत (19.7.2024) — <a href="https://www.newsonair.gov.in/uttarakhand-launches-worlds-first-gross-environmental-product-index/" rel="nofollow noopener" target="_blank">आकाशवाणी</a>; <a href="https://www.latestly.com/agency-news/latest-news-ukhand-introduces-gross-environment-product-index-6123017.html" rel="nofollow noopener" target="_blank">PTI</a></li>
   </ol>
 </Article>
 
 <style>
-  .jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 18px; }
-  .jump a { border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font-size: .85rem; text-decoration: none; background: var(--card); }
-  h2[id] { scroll-margin-top: 130px; }
-  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 12px 0; }
-  .stat-grid div { background: var(--card); border: 1px solid var(--line); border-top: 4px solid #0f766e; border-radius: 12px; padding: 10px 12px; }
-  .stat-grid b { display: block; font-size: 1.25rem; color: #0f766e; }
-  .stat-grid span { font-size: .84rem; line-height: 1.4; }
-  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  /* page accent: teal */
+  .keypoints { background: linear-gradient(135deg, #f0fdfa, #ecfeff); border: 1px solid #99f6e4; border-radius: 16px; padding: 14px 20px; }
+  .keypoints h2 { margin-top: 0; color: #115e59; font-size: 1.1rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 22px; counter-reset: j; }
+  .jump a { border: 1px solid #99f6e4; border-radius: 999px; padding: 4px 12px 4px 6px; font-size: .85rem; text-decoration: none; background: #fff; color: #134e4a; transition: background .15s; }
+  .jump a::before { counter-increment: j; content: counter(j); display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 6px; border-radius: 50%; background: #0f766e; color: #fff; font-size: .72rem; font-weight: 700; }
+  .jump a:hover { background: #f0fdfa; }
+  h2[id] { scroll-margin-top: 130px; margin-top: 2.2em; padding: 8px 14px; border-radius: 10px; background: linear-gradient(90deg, #ccfbf1, transparent 85%); border-left: 5px solid #0f766e; color: #134e4a; }
+  h3[id] { scroll-margin-top: 130px; color: #115e59; border-bottom: 2px dashed #99f6e4; padding-bottom: 4px; margin-top: 1.8em; }
+
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 14px 0; }
+  .stat-grid div { --c: #0f766e; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, .06); position: relative; overflow: hidden; }
+  .stat-grid div::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--c); }
+  .stat-grid div:nth-child(6n+2) { --c: #2563eb; } .stat-grid div:nth-child(6n+3) { --c: #7c3aed; }
+  .stat-grid div:nth-child(6n+4) { --c: #d97706; } .stat-grid div:nth-child(6n+5) { --c: #0891b2; } .stat-grid div:nth-child(6n+6) { --c: #db2777; }
+  .stat-grid b { display: block; font-size: 1.3rem; color: var(--c); line-height: 1.3; }
+  .stat-grid span { font-size: .84rem; line-height: 1.4; color: #475569; }
+
+  .sbar { display: flex; height: 40px; border-radius: 10px; overflow: hidden; margin: 14px 0 4px; font-size: .88rem; color: #fff; }
+  .sbar span { display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
+  .sv { background: #0f766e; } .ud { background: #2563eb; } .kr { background: #d97706; }
+  .legend { font-size: .85rem; color: #475569; margin: 4px 0 12px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
+
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 14px 0; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 4px 16px 6px; background: #fff; }
+  .card h3 { margin: 10px 0 4px; font-size: 1.02rem; }
+  .card.in { border-top: 5px solid #16a34a; } .card.in h3 { color: #15803d; }
+  .card.out { border-top: 5px solid #dc2626; } .card.out h3 { color: #b91c1c; }
+  .card ul { padding-left: 1.1em; }
+
+  .hbars { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 10px; margin: 12px 0; }
+  .hb { display: grid; grid-template-columns: minmax(110px, 170px) 1fr 62px; gap: 10px; align-items: center; margin: 7px 0; font-size: .9rem; }
+  .hl { color: #334155; }
+  .ht { background: #f1f5f9; border-radius: 6px; height: 18px; overflow: hidden; }
+  .ht i { display: block; height: 100%; border-radius: 6px; }
+  .hb b { text-align: right; font-variant-numeric: tabular-nums; }
+  .hbars small { display: block; color: #64748b; margin-top: 6px; font-size: .78rem; }
+
+  .acro { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 12px 0; }
+  .acro div { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #c7d2fe; border-radius: 12px; padding: 8px 10px; }
+  .acro b { flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: #4f46e5; color: #fff; font-size: 1.15rem; }
+  .acro span { font-size: .9rem; line-height: 1.3; }
+
+  .crit { list-style: none; padding: 0; counter-reset: c; display: grid; gap: 8px; margin: 12px 0; }
+  .crit li { counter-increment: c; position: relative; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px 10px 50px; line-height: 1.55; }
+  .crit li::before { content: counter(c); position: absolute; left: 12px; top: 10px; width: 26px; height: 26px; border-radius: 50%; background: #0f766e; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: .85rem; }
+
+  .table-wrap { border-radius: 12px; border: 1px solid var(--line); overflow-x: auto; margin: 12px 0; }
+  .table-wrap table { margin: 0; border: 0; }
+  .table-wrap thead th { background: #0f766e; color: #fff; }
+  .table-wrap tbody tr:nth-child(even) td { background: #f8fafc; }
+
+  .ref { font-size: .68em; line-height: 0; margin-left: 1px; }
+  .ref a { text-decoration: none; color: #0f766e; background: #f0fdfa; border-radius: 4px; padding: 0 3px; }
+  .ref + .ref { margin-left: 2px; }
   .small { font-size: .9rem; color: #475569; }
-  .sources { font-size: .85rem; line-height: 1.6; }
-  .box-trap { background: #fef2f2; border-left: 5px solid #ef4444; border-radius: 12px; padding: 10px 16px; margin: 12px 0; }
-  .box-trap > strong:first-child { display: block; margin-bottom: 2px; }
+  .sources { font-size: .85rem; line-height: 1.6; color: #475569; }
+  .sources li:target { background: #fef9c3; border-radius: 6px; }
+  .sources li { scroll-margin-top: 130px; }
+
   .tl { list-style: none; padding: 0; margin: 10px 0; border-left: 3px solid #99f6e4; }
   .tl li { position: relative; padding: 4px 0 8px 16px; line-height: 1.55; }
   .tl li::before { content: ''; position: absolute; left: -7px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #0f766e; border: 2px solid #fff; }
   .tl .d { font-weight: 700; color: #115e59; margin-right: 6px; }
-  .gi tr.y2025 td { background: #ecfdf5; }
-  .gi tr.y2016 td { background: #fffbeb; }
+  .gi tr.y2025 td { background: #ecfdf5 !important; }
+  .gi tr.y2016 td { background: #fffbeb !important; }
+  @media (max-width: 520px) { .hb { grid-template-columns: 1fr 56px; } .hl { grid-column: 1 / -1; margin-bottom: -4px; } .sbar { font-size: .78rem; } }
 </style>
