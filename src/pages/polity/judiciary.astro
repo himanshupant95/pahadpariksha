@@ -43,10 +43,13 @@ const faq = [
 
 const sources = [
   { label: 'उत्तराखंड राज्य विधिक सेवा प्राधिकरण: इतिहास (गठन 20 मार्च 2002, धारा 6)', url: 'https://slsa.uk.gov.in/pages/display/12-history' },
+  { label: 'Drishti IAS (30.6.2026) — लोकायुक्त नियुक्ति के लिए खोज समिति गठित', url: 'https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-moves-to-operationalise-lokayukta' },
+  { label: 'GKToday — सितंबर 2026: उच्च न्यायालय ने लोकायुक्त नियुक्ति पर प्रगति रिपोर्ट माँगी', url: 'https://www.gktoday.in/uttarakhand-current-affairs-september-2026/' },
   { label: 'Garhwal Post — पहले लोकायुक्त एस.एच.ए. रज़ा, दूसरे एम.एम. घिल्डियाल (31.10.2013 तक)', url: 'https://garhwalpost.in/?p=102514' },
   { label: 'उत्तराखंड उच्च न्यायालय: About us (स्वीकृत पद 7 से 11, पहली महिला मुख्य न्यायाधीश, कपाड़िया-खेहर)', url: 'https://highcourtofuttarakhand.gov.in/about-department/about-us/' },
   { label: 'उत्तराखंड उच्च न्यायालय: न्यायमूर्ति अशोक ए. देसाई, संस्थापक मुख्य न्यायाधीश (6 दिसंबर 2000 से 31 मार्च 2003)', url: 'https://highcourtofuttarakhand.gov.in/whoswho/honble-mr-justice-ashok-a-desai-founder-chief-justice/' },
   { label: 'उत्तराखंड उच्च न्यायालय: न्यायमूर्ति मनोज कुमार गुप्ता (8 जनवरी 2026 की अधिसूचना, अनुच्छेद 217(1))', url: 'https://highcourtofuttarakhand.gov.in/whoswho/honble-mr-justice-manoj-kumar-gupta/' },
+  { label: 'SCC Online (27.10.2026) — कॉलेजियम: न्यायमूर्ति सुधीर सिंह को उत्तराखंड का मुख्य न्यायाधीश बनाने की सिफ़ारिश', url: 'https://www.scconline.com/blog/post/2026/10/27/collegium-chief-justice-recommendations-2026-four-high-courts/' },
   { label: 'SCC Online (8 अक्टूबर 2026): न्यायमूर्ति मनोज कुमार तिवारी 9 अक्टूबर 2026 से कार्यवाहक मुख्य न्यायाधीश', url: 'https://www.scconline.com/blog/post/2026/10/08/manoj-kumar-tiwari-appointed-acting-chief-justice-uttaranchal-high-court/' },
   { label: 'उत्तराखंड लोक सेवा अधिकरण: परिचय (28 मार्च 2001, UP Public Services (Tribunal) Act 1976)', url: 'https://ukpst.uk.gov.in/?p=345' },
   { label: 'उत्तराखंड राज्य विधिक सेवा प्राधिकरण', url: 'https://uttarakhand.nalsa.gov.in/' },
@@ -84,7 +87,7 @@ const sources = [
       <div><span class="num">2</span><b>भारत के मुख्य न्यायाधीश</b><p>यहाँ के मुख्य न्यायाधीश रहे <b>एस. एच. कपाड़िया</b> और <b>जे. एस. खेहर</b> आगे CJI बने।</p></div>
       <div><span class="num">1</span><b>पहली महिला CJ</b><p><b>ऋतु बाहरी</b> (2024) राज्य की पहली महिला मुख्य न्यायाधीश बनीं।</p></div>
     </div>
-    <div class="box-myth"><strong><span class="tag myth">अभी की स्थिति</span></strong>मुख्य न्यायाधीश <b>मनोज कुमार गुप्ता</b> (10 जनवरी 2026 से) <b>8 अक्टूबर 2026</b> को सेवानिवृत्त हुए। अब {cj?.name} {cj?.since?.split(' (')[0]} हैं। नए स्थायी मुख्य न्यायाधीश की नियुक्ति होते ही यह जानकारी बदलेगी। जाँच की तारीख़: {fmt(VERIFIED_ON)}।</div>
+    <div class="box-myth"><strong><span class="tag myth">अभी की स्थिति</span></strong>मुख्य न्यायाधीश <b>मनोज कुमार गुप्ता</b> (10 जनवरी 2026 से) <b>8 अक्टूबर 2026</b> को सेवानिवृत्त हुए। अब {cj?.name} {cj?.since?.split(' (')[0]} हैं। सर्वोच्च न्यायालय कॉलेजियम ने <b>26 अक्टूबर 2026</b> को पटना उच्च न्यायालय के <b>न्यायमूर्ति सुधीर सिंह</b> को उत्तराखंड का मुख्य न्यायाधीश बनाने की सिफ़ारिश की है; राष्ट्रपति की अधिसूचना (अनुच्छेद 217) बाकी है। नए स्थायी मुख्य न्यायाधीश की नियुक्ति होते ही यह जानकारी बदलेगी। जाँच की तारीख़: {fmt(VERIFIED_ON)}।</div>
   </section>
 
   <section id="niyukti">
@@ -153,7 +156,8 @@ const sources = [
       <li><span class="d">2008–13</span><b>दूसरे लोकायुक्त: न्यायमूर्ति (से.नि.) एम.एम. घिल्डियाल</b> (31 अक्टूबर 2013 को सेवानिवृत्त); उसके बाद से पद ख़ाली।</li>
       <li><span class="d">2011</span>भुवन चंद्र खंडूड़ी सरकार ने सख़्त लोकायुक्त कानून पास किया (अन्ना हज़ारे के जन लोकपाल मसौदे की तर्ज़ पर), जिसमें <b>मुख्यमंत्री, मंत्री, विधायक और सभी लोक सेवक</b> दायरे में थे; राष्ट्रपति की स्वीकृति के बाद यह 2013 में अधिनियम बना, फिर 2014 में निरस्त।</li>
       <li><span class="d">2014</span>नया <b>उत्तराखंड लोकायुक्त अधिनियम, 2014</b> पास हुआ।</li>
-      <li><span class="d">आज</span>कानून लोकायुक्त की <b>नियुक्ति के दिन से</b> लागू होना है, और नियुक्ति अब तक <b>नहीं हुई</b>।</li>
+      <li><span class="d">2026</span>उच्च न्यायालय की लगातार निगरानी (जनहित याचिका) के बाद जून 2026 में सरकार ने लोकायुक्त और सदस्यों के नाम सुझाने के लिए <b>खोज समिति (search committee)</b> बनाई; सितंबर 2026 में सरकार ने न्यायालय को बताया कि प्रक्रिया जारी है।</li>
+      <li><span class="d">आज (नवंबर 2026)</span>कानून लोकायुक्त की <b>नियुक्ति के दिन से</b> लागू होना है, और नियुक्ति अब तक <b>नहीं हुई</b>। पद 1 नवंबर 2013 से ख़ाली है।</li>
     </ul>
     <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>"एम.एम. घिल्डियाल प्रथम लोकायुक्त थे" — <b>गलत</b>; वे दूसरे थे, पहले एस.एच.ए. रज़ा।</div>
     <div class="box-exam"><strong><span class="tag exam">भ्रष्टाचार से जुड़ी दूसरी संस्थाएँ</span></strong><b>सतर्कता अधिष्ठान (Vigilance Establishment)</b> सरकारी कर्मचारियों के भ्रष्टाचार की जाँच करता है, और शिकायत के लिए <b>1064</b> हेल्पलाइन है। ये पाठ्यक्रम में "प्रशासनिक नियंत्रण" के तहत लिखे हैं; विस्तार <a href="/polity/special-laws/">ख़ास कानून</a> अध्याय में।</div>
