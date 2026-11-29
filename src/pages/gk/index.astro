@@ -371,9 +371,7 @@ const ca = points().slice(0, 4);
   .ca li { padding: 6px 0; border-top: 1px dashed #fde4cf; font-size: .93rem; line-height: 1.5; }
   .cd { font-size: .78rem; font-weight: 700; color: #9a3412; margin-right: 6px; }
   .ct { font-size: .75rem; background: #fff7ed; border-radius: 999px; padding: 1px 8px; color: #9a3412; }
-  @media (max-width: 860px) {
-    .paths, .pyqwrap { grid-template-columns: 1fr; }
-    .units { grid-template-columns: 1fr 1fr; }
-  }
+  @media (max-width: 860px) { .units { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 700px) { .paths, .pyqwrap { grid-template-columns: 1fr; } }
   @media (max-width: 520px) { .units { grid-template-columns: 1fr; } #dq :global(.dop) { grid-template-columns: 1fr; } }
 </style>
