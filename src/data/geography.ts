@@ -27,16 +27,13 @@ export const GCHAPTERS: GChapter[] = [
   { part: 6, slug: 'climate', unit: 'III', title: 'जलवायु', hook: 'मानसून, पश्चिमी विक्षोभ, पर्वतीय वर्षा, बादल फटना, ऊँचाई और तापमान', live: true, img: '/maps/geo/g06-district-rainfall-800.webp' },
   { part: 7, slug: 'soils-vegetation', unit: 'III', title: 'मिट्टियाँ और प्राकृतिक वनस्पति', hook: 'ऊँचाई के अनुसार वन, बुग्याल, मिट्टी के प्रकार व अपरदन', live: true, img: '/maps/geo/g07-vegetation-belts-800.webp' },
   { part: 8, slug: 'biodiversity-protected-areas', unit: 'III', title: 'जैव विविधता और संरक्षित क्षेत्र', hook: 'कॉर्बेट, राजाजी, नंदा देवी, फूलों की घाटी, गंगोत्री, अभयारण्य', live: true, img: '/maps/geo/g08-protected-areas-800.webp' },
-  { part: 9, slug: 'population-settlement', unit: 'IV', title: 'जनसंख्या और बस्तियाँ', hook: 'जनसंख्या वितरण, पलायन, घोस्ट विलेज, नगरीकरण' },
+  { part: 9, slug: 'population-settlement', unit: 'IV', title: 'जनसंख्या और बस्तियाँ', hook: 'जनगणना 2011, ज़िलेवार वितरण, घटती आबादी, घोस्ट विलेज, पलायन आयोग, जनगणना 2027', live: true, img: 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Vacant_houses_in_the_Pauri_district.jpg' },
   { part: 10, slug: 'agriculture-land-use', unit: 'IV', title: 'कृषि, बागवानी और पशुपालन', hook: 'फ़सलें, फ़सल चक्र, बारहनाजा, सिंचाई, जोतें-चकबंदी, सेब-कीवी, मिलेट नीति, बद्री गाय, मंडियाँ', live: true, img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg/500px-Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg' },
   { part: 11, slug: 'resources-industries', unit: 'IV', title: 'संसाधन, उद्योग और परिवहन', hook: 'वन, जल, खनिज, जलविद्युत, पर्यटन, औद्योगिक पट्टी', see: ['/gk/uttarakhand-arthvyavastha/', 'तब तक पढ़ें: उत्तराखंड की अर्थव्यवस्था'] },
-  { part: 12, slug: 'landslides', unit: 'V', title: 'भूस्खलन और ढाल अस्थिरता', hook: 'भूगर्भीय कारण, सड़क निर्माण, वर्षा, जोशीमठ' },
-  { part: 13, slug: 'earthquakes', unit: 'V', title: 'भूकंप और भूकंपीय संवेदनशीलता', hook: 'MHT, भूकंपीय क्षेत्र, 1803, 1991, 1999 के भूकंप' },
-  { part: 14, slug: 'floods-cloudbursts-glof', unit: 'V', title: 'बाढ़, बादल फटना और GLOF', hook: 'केदारनाथ 2013, चमोली 2021, धराली 2025' },
-  { part: 15, slug: 'environmental-challenges', unit: 'V', title: 'पर्यावरणीय और विकास संबंधी चुनौतियाँ', hook: 'वनाग्नि, जलस्रोत सूखना, पर्यटन दबाव, जलवायु परिवर्तन' },
-  { part: 16, slug: 'exam-guide', unit: 'VII', title: 'परीक्षा-दृष्टि: UPSC व UKPSC', hook: 'प्रारंभिक व मुख्य परीक्षा के लिए विषयवार तैयारी' },
-  { part: 17, slug: 'map-practice', unit: 'VII', title: 'मानचित्र आधारित अभ्यास', hook: 'रिक्त मानचित्र, पहचान अभ्यास, उत्तर सहित' },
-  { part: 18, slug: 'practice-questions', unit: 'VII', title: 'अभ्यास प्रश्न-पत्र (UKPSC स्तर)', hook: 'अध्याय-वार मिश्रित MCQ और विश्लेषणात्मक प्रश्न' },
+  { part: 12, slug: 'disasters-environment', unit: 'V', title: 'आपदाएँ, पर्यावरण और जन-आंदोलन', hook: 'भूस्खलन, भूकंप, बादल फटना, केदारनाथ 2013, चमोली 2021, आपदा प्रबंधन, नौले-धारे, चिपको, मैती', live: true, img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg/500px-Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg' },
+  { part: 13, slug: 'exam-guide', unit: 'VII', title: 'परीक्षा-दृष्टि: UPSC व UKPSC', hook: 'प्रारंभिक व मुख्य परीक्षा के लिए विषयवार तैयारी' },
+  { part: 14, slug: 'map-practice', unit: 'VII', title: 'मानचित्र आधारित अभ्यास', hook: 'रिक्त मानचित्र, पहचान अभ्यास, उत्तर सहित' },
+  { part: 15, slug: 'practice-questions', unit: 'VII', title: 'अभ्यास प्रश्न-पत्र (UKPSC स्तर)', hook: 'अध्याय-वार मिश्रित MCQ और विश्लेषणात्मक प्रश्न' },
 ];
 
 export const gHref = (c: Pick<GChapter, 'slug'>) => `/geography/${c.slug}/`;

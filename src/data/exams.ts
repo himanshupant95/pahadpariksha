@@ -35,8 +35,9 @@ export const LSS_UNITS: LssUnit[] = [
     { t: 'संस्कृति भाग 2', d: 'वेशभूषा, आभूषण, वाद्य यंत्र, खान-पान, साहित्यकार, खेल और पुरस्कार', tag: 'संस्कृति' },
   ] },
   { id: 'ikai-8', n: '8', name: 'उत्तराखंड का भूगोल एवं जनांकिकी', syl: 'स्थिति, हिमालय, नदियाँ, पर्वत, जलवायु, वन, बागवानी, फ़सलें, सिंचाई, जोतें, आपदाएँ, जल संकट, पर्यावरण आंदोलन, जैव विविधता, जनसंख्या व पलायन', cards: [
-    ...geo(['location-extent-boundaries', 'himalaya-formation-geology', 'physiographic-divisions', 'rivers-drainage', 'glaciers', 'climate', 'soils-vegetation', 'biodiversity-protected-areas', 'agriculture-land-use', 'population-settlement', 'landslides', 'earthquakes', 'floods-cloudbursts-glof', 'environmental-challenges']),
-    { t: 'पर्यावरण आंदोलन', d: 'चिपको, मैती, बीज बचाओ, रक्षासूत्र, नदी बचाओ', tag: 'भूगोल' },
+    ...geo(['location-extent-boundaries', 'himalaya-formation-geology', 'physiographic-divisions', 'rivers-drainage', 'glaciers', 'climate', 'soils-vegetation', 'biodiversity-protected-areas', 'agriculture-land-use', 'population-settlement', 'disasters-environment']),
+    { t: 'पर्यावरण आंदोलन', d: 'चिपको, मैती, बीज बचाओ, रक्षासूत्र, पानी राखो', href: '/geography/disasters-environment/#andolan', tag: 'भूगोल · अध्याय 12' },
+    { t: 'पलायन और घोस्ट विलेज', d: 'पलायन आयोग, 1,792 गैर-आबाद गाँव, कारण और असर', href: '/geography/population-settlement/#palayan', tag: 'जनांकिकी' },
     { t: 'ज़िलों की तुलना और रैंक तालिकाएँ', d: 'जनसंख्या, क्षेत्रफल, घनत्व, लिंगानुपात, साक्षरता, वन आवरण', href: '/gk/uttarakhand-tulnatmak-talikayen/', tag: 'जनांकिकी' },
     { t: 'उत्तराखंड का मानचित्र', d: 'राजनीतिक और भौतिक मानचित्र, HD और PDF', href: '/gk/uttarakhand-maps/', tag: 'मानचित्र' },
   ] },
