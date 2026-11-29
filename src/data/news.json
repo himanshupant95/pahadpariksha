@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-28T15:49:36.174Z",
+ "updated": "2026-11-28T23:53:00.564Z",
  "items": [
+  {
+   "id": "f96465bc01fd",
+   "title": "UKPSC ने 11 भर्तियों का शेड्यूल किया जारी, यहां देखें पूरा कैलेंडर",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWkxX1dJanhQNG8wSmRtY3cxY09FSVhucllJc253WENfTERiMUJhQmQ0b1F5dUtyc2FiQlJBbDhLV1Q2OW9aN29NRTZRdnp5LXpEUXpRYy1wOTNaTjUyOFh6YXAxMUpxSjg3UjVOaHVtd1ByWGtwY3VpRnVKOXhtdFd0NzVuc2l2OUlWRUdCNUZlQ2M2SUZiV1Mta1FMMS05TGxaNlpramxPRUZLRThPcUNGbnNDdXZURHlMN3owaUxGVk1hZHfSAcYBQVVfeXFMT2lpMV9XSWp4UDRvMEpkbWN3MWNPRUlYbnJZSXNud1hDX0xEYjFCYUJkNG9ReXVLcnNhYkJSQWw4S1dUNjlvWjdvTUU2UXZ6eS16RFF6UWMtcDkzWk41MjhYemFwMTFKcUo4N1I1Tmh1bXdQclhrcGN1aUZ1Sjl4bXRXdDc1bnNpdjlJVkVHQjVGZUNjNklGYldTLWtRTDEtOUxsWjZaa2psT0VGS0U4T3FDRm5zQ3V2VER5TDd6MGlMRlZNYWR3?oc=5",
+   "source": "ABP News",
+   "published": "2026-11-28T15:41:36.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:52:57.286Z"
+  },
+  {
+   "id": "fcee1c49bf06",
+   "title": "Uttarakhand Governor DS Bisen Meets Probationary IPS Officers, Emphasises Honesty and Public Service",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnlxLUQtSTRkaGNEVWlza2VPbFpmUi10Vm81eWpKdExUMUtkeEN0bkFKdVpuVU5Rd0s5Tk15NkQ1Q0M4UWpScHpZeTdKVlJROURpTzBiTE5TTXBGaXZKeWk4Mk5nMGpydUtLRjlXNnMwdWtUaG5GRm1PbktoLWM2S2MzMGJ2MHpEZVFobzFhNHhqSk5YcnV2SG41eHhXWUlrM1p3R1ltdw?oc=5",
+   "source": "Indian Masterminds",
+   "published": "2026-11-28T15:03:53.000Z",
+   "lang": "en",
+   "score": 5,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:53:00.558Z"
+  },
   {
    "id": "1c3782b9ec1e",
    "title": "आपदा प्रबंधन को मिलेगी नई धार: सीएम धामी ने किया IRS पुस्तिका और राज्य आपदा प्रबंधन योजना 2026–27 का विमोचन",
@@ -60,8 +84,12 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-28T15:49:32.540Z"
+   "sources": [
+    "Amar Ujala"
+   ],
+   "firstSeen": "2026-11-28T15:49:32.540Z",
+   "summary": "रेल परियोजना निर्माण में सुरक्षा मानकों का कड़ाई से हो अनुपालन",
+   "read": "https://www.amarujala.com/uttarakhand/chamoli/safety-standards-must-be-strictly-adhered-to-in-the-construction-of-rail-projects-chamoli-news-c-5-1-drn1020-1122076-2026-11-28"
   },
   {
    "id": "ae60a351e75d",
@@ -264,6 +292,18 @@
    "firstSeen": "2026-11-28T15:49:25.261Z"
   },
   {
+   "id": "5a4eccd6d68c",
+   "title": "ढोल-दमाऊ की थाप पर सजी उत्तराखंड की लोक विरासत",
+   "link": "https://www.amarujala.com/video/dehradun/video-uttarakhands-folk-heritage-showcased-to-the-beat-of-the-dhol-damau-2026-11-28",
+   "source": "Amar Ujala",
+   "published": "2026-11-28T06:07:17.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:52:52.007Z"
+  },
+  {
    "id": "97aa8e43b17d",
    "title": "Uttarakhand Sets ₹600 Crore Farmer Loan Target Through December Loan Melas",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkZpZVVJYTZQMDRWTnJCM1FseVdpTVpZLV80Y05qVTZDY3dfb1B1b09VTkdaWFpDVHVrNmIzYWNiOXEzQjZVSnFpWGFIclhvOTZXc0ZkanFuSVo0THpWMkNJZWxMZXpWYWxQY1ROVUdtSFNmbGh4S1VkNHFET3c4WlhTU0RORWQzejN4MzFWb2dMOXN3cmRtdFdvUkpBOVBWX21fWDRtUHVydw?oc=5",
@@ -274,6 +314,32 @@
    "cat": "संस्कृति",
    "sources": [],
    "firstSeen": "2026-11-28T15:49:34.850Z"
+  },
+  {
+   "id": "9a7588b8f6aa",
+   "title": "Pauri News: छात्रों ने सांस्कृतिक प्रस्तुतियों से बांधा समां, रंगारंग कार्यक्रमों से सजा वार्षिकोत्सव",
+   "link": "https://www.amarujala.com/uttarakhand/pauri/students-captivated-the-audience-with-cultural-performances-the-annual-function-was-adorned-with-a-vibrant-array-of-programs-pauri-news-c-5-1-drn1020-1122086-2026-11-28",
+   "source": "Amar Ujala",
+   "published": "2026-11-28T05:51:26.000Z",
+   "lang": "hi",
+   "summary": "छात्रों ने सांस्कृतिक प्रस्तुतियों से बांधा समां, रंगारंग कार्यक्रमों से सजा वार्षिकोत्सव",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:52:54.408Z"
+  },
+  {
+   "id": "b0394572c0a0",
+   "title": "Rudraprayag News: कॅरिअर काउंसिलिंग से परीक्षा के तनाव को दूर करने के बताए तरीके",
+   "link": "https://www.amarujala.com/uttarakhand/rudraprayag/methods-for-alleviating-exam-stress-through-career-counseling-rudraprayag-news-c-5-1-drn1020-1122067-2026-11-28",
+   "source": "Amar Ujala",
+   "published": "2026-11-28T05:26:47.000Z",
+   "lang": "hi",
+   "summary": "कॅरिअर काउंसिलिंग से परीक्षा के तनाव को दूर करने के बताए तरीके",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:52:54.880Z"
   },
   {
    "id": "20f3990b2a32",
@@ -289,6 +355,18 @@
     "Navin Samachar"
    ],
    "firstSeen": "2026-11-28T15:49:21.676Z"
+  },
+  {
+   "id": "59090ca53224",
+   "title": "“चंद्रकुंवर बर्त्वाल की कविताओं में आज भी जिंदा है पहाड़, नदी-झरने और उत्तराखंड की संस्कृति” : आईएएस बंशीधर तिवारी",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPajh4cTBHZ1dSS01YYlo3d19pRmlVNE52QVNvV0ZlSEQzOU5wWTdrSkJtSERkZGFMZ3E0TWtEdk5BQ0tlN0xoSS12NmRXYUlfZDJmajRYMU9sVzdfX2thUFBXUlVUVUtKZXMwRHJkWXEtT085MG52WC1TU1RvV0JDVDJsb0Z6TzlzQUt4a2UwVnMza1FldlFNRDhTRHZ5ZTZSZldOckhZaTZTeC1CdzR2RzBNNzM0VWJvei1BbmZVRTd5T01yOFFETnJsdEVZNExBVnc2dTF5c1QzTFVobi1ndFJIZDJUeGNDOEY0OU1ablRaQ0ZwTVJfdENsQXhOY3gyeks1OHBJY01EOXR6NnlTNQ?oc=5",
+   "source": "liveskgnews",
+   "published": "2026-11-28T05:18:00.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:52:57.313Z"
   },
   {
    "id": "12883c3f0ab3",
@@ -587,7 +665,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Jagmarg News"
+   ],
    "firstSeen": "2026-11-28T04:47:24.158Z"
   },
   {
@@ -667,7 +747,8 @@
    "cat": "योजना/नीति",
    "sources": [
     "ET Government",
-    "The Week"
+    "The Week",
+    "www.thesamaja.com"
    ],
    "firstSeen": "2026-11-27T16:58:20.985Z"
   },
@@ -830,6 +911,18 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-11-27T16:58:19.051Z"
+  },
+  {
+   "id": "660816e30e2f",
+   "title": "उत्तराखंड में 10 रुपये का शपथ पत्र, हिमाचल में 100 रुपये; दरें वापस लेने की मांग",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQejJRT016eGF4VWNXbzNQRGFzNzIzVFdUZDZqUDdjaFd5RnJlU21sb3ZYZkNfWmM4bWFnV29HbkhhUjFNUzJUYnF1VVZVZ1dEV2ExY1c4RmZGTEVCNUdrZHpJUWNoQ2RJQWFqM2NGZWhHZVd3SWg3T0tHb0FXZmhCX3UwX3lwSWU3X2lHNlA3TnloRFRkcU5KamZxQlpLWE10WHVjd0RSZ3NwZ2ZpazJnQXo1cVVFaWxzTDFRSUtQOE9hYUQ2SlZObWFlaTNkQjR2TTdQVkY4MktNMzVleWx0MDU0Vkl2TjVsR2lLRGpGTHVaVkR2cTN2bUVOUEp4ekhvMFp2T3QxeFFiSmhIWm9jUDRPZWU2eXNoWWNMbVlFY1h2NGZHcXA0MUhjUWswVUZMdnMyVzNhY1lhR3hHUTIzZUZLZ3lxQQ?oc=5",
+   "source": "NewsViewsPost",
+   "published": "2026-11-27T10:58:24.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-11-28T23:52:57.327Z"
   },
   {
    "id": "9c34abd87aa7",
