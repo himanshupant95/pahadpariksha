@@ -99,6 +99,9 @@ const schema = [
 </Base>
 
 <script>
+  const bar = document.getElementById('bar')!, hdr = document.querySelector('header');
+  const fit = () => { bar.style.top = `${(hdr && getComputedStyle(hdr).position === 'sticky' ? hdr.offsetHeight : 0) + 6}px`; };
+  fit(); addEventListener('resize', fit);
   const list = document.getElementById('qs')!;
   const items = [...list.querySelectorAll<HTMLLIElement>(':scope > li')];
   const sc = document.getElementById('sc')!, tr = document.getElementById('tr')!, pc = document.getElementById('pc')!;
