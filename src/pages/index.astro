@@ -16,6 +16,7 @@ import { openRecruitments, admitCards, otherNotices } from '../lib/notices';
 const open = openRecruitments();
 const latest5 = [...admitCards(), ...otherNotices()].slice(0, 4);
 const open2 = open.slice(0, 2);
+import { STATS as PS } from '../data/pyq-series';
 import { SITE } from '../data/site';
 
 const topics = [
@@ -33,20 +34,21 @@ const districtPages: Record<string, string> = { 'देहरादून': '/gk
 const kumaon = ['नैनीताल', 'अल्मोड़ा', 'पिथौरागढ़', 'बागेश्वर', 'चंपावत', 'ऊधम सिंह नगर'];
 const todayISO = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
 const nextExams = UKPSC_CAL.filter(([iso]) => iso >= todayISO).slice(0, 4);
+const CREDITS: [string, string, string][] = [['Vacant houses in the Pauri district.jpg', 'Migration scholar', 'CC0'], ['Rescue and relief operations by Armed forces, at Gauri Kund, in Kedarnath valley, Uttarakhand.jpg', 'Ministry of Defence', 'GODL-India'], ['Terraced farming, paddy cultivation in Kumaon, Uttarakhand - 1.jpeg', 'Ramwik', 'CC BY-SA 3.0'], ['Tehri Dam India.jpg', 'Dr Vikramjit Kakati', 'CC BY-SA 4.0'], ['Pabhya Village Almora Village View.jpg', 'JesusisGreat7', 'CC0'], ['Bhararisain-Vidhan-sabha-Uttarakhand.jpg', 'NatashaRostova14', 'CC0'], ['High court of Uttarakhand, Nainital.jpg', 'Harshit.S.R', 'CC BY-SA 4.0'], ['SDM Office Gairsain.jpg', 'ArmouredCyborg', 'CC BY-SA 4.0'], ['Kedarnath Temple in Rainy season.jpg', 'Shivam Kumar 766', 'CC BY-SA 4.0'], ['Chholiya Dance.jpg', '1v2a3i', 'CC BY-SA 4.0']];
 const latest = [
-  { href: '/exams/upper-pcs-2026-prelims-analysis/', tag: 'पेपर विश्लेषण · UKPSC', t: 'अपर PCS 2026 प्रारंभिक: उत्तराखंड खंड के 53 प्रश्नों का विश्लेषण, पैटर्न और संभावित उत्तर', img: '/images/uttarakhand-hills-thumb.webp' },
-  { href: '/geography/population-settlement/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की जनसंख्या और पलायन: जनगणना 2011, घटते ज़िले, 1,792 घोस्ट विलेज, पलायन आयोग, जनगणना 2027', img: '/images/uttarakhand-hills-thumb.webp' },
-  { href: '/geography/disasters-environment/', tag: 'नया अध्याय · लोअर PCS', t: 'आपदाएँ और पर्यावरण आंदोलन: भूस्खलन, भूकंप, बादल फटना, केदारनाथ 2013, चिपको, मैती, नौले-धारे', img: '/images/uttarakhand-hills-thumb.webp' },
-  { href: '/geography/agriculture-land-use/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की कृषि, बागवानी और पशुपालन: फ़सलें, जोतें, सिंचाई, सेब-कीवी, मिलेट नीति, मंडियाँ', img: '/images/uttarakhand-hills-thumb.webp' },
-  { href: '/gk/uttarakhand-arthvyavastha/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की अर्थव्यवस्था: GSDP, बजट, उद्योग, ऊर्जा, पर्यटन, खनिज और सभी 29 GI टैग', img: '/images/uttarakhand-hills-thumb.webp' },
-  { href: '/polity/land-revenue-system/', tag: 'नया अध्याय · लोअर PCS', t: 'भूमि व्यवस्था और राजस्व प्रशासन: थोकदारी, बेनाप, नजूल, नयाबाद, वन पंचायत, भू-कानून 2025', img: '/images/uttarakhand-hills-thumb.webp' },
-  { href: '/polity/legislative-assembly/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उत्तराखंड विधानसभा: 70 सीटें, अध्यक्ष, शक्तियाँ, कानून कैसे बनता है, दल-बदल', img: '/maps/uttarakhand-political-800.webp' },
-  { href: '/polity/judiciary/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उच्च न्यायालय और निचली अदालतें: नियुक्ति, लोक अदालत, लोक सेवा अधिकरण, लोकायुक्त', img: '/maps/uttarakhand-political-800.webp' },
-  { href: '/polity/special-laws/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उत्तराखंड के ख़ास कानून: सेवा का अधिकार, आरक्षण, UCC, नकल विरोधी कानून, अल्पसंख्यक शिक्षा', img: '/maps/uttarakhand-political-800.webp' },
-  { href: '/pyq/', tag: 'पिछले प्रश्नपत्र', t: 'UKPSC के 8 प्रश्नपत्र, आधिकारिक उत्तर-कुंजी के साथ', img: '/images/mountain-study-thumb.webp' },
-  { href: '/gk/uttarakhand-varsh-2025-26/', tag: 'करेंट · वर्ष की समीक्षा', t: 'उत्तराखंड वर्ष 2025–26: बजट, अर्थव्यवस्था, कानून, नियुक्तियाँ एक जगह', img: '/images/uttarakhand-hills-thumb.webp' },
+  { href: '/exams/upper-pcs-2026-prelims-analysis/', tag: 'पेपर विश्लेषण · UKPSC', t: 'अपर PCS 2026 प्रारंभिक: उत्तराखंड खंड के 53 प्रश्नों का विश्लेषण, पैटर्न और संभावित उत्तर', img: '/images/mountain-study-thumb.webp' },
+  { href: '/geography/population-settlement/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की जनसंख्या और पलायन: जनगणना 2011, घटते ज़िले, 1,792 घोस्ट विलेज, पलायन आयोग, जनगणना 2027', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Vacant_houses_in_the_Pauri_district.jpg/330px-Vacant_houses_in_the_Pauri_district.jpg' },
+  { href: '/geography/disasters-environment/', tag: 'नया अध्याय · लोअर PCS', t: 'आपदाएँ और पर्यावरण आंदोलन: भूस्खलन, भूकंप, बादल फटना, केदारनाथ 2013, चिपको, मैती, नौले-धारे', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg/330px-Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg' },
+  { href: '/geography/agriculture-land-use/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की कृषि, बागवानी और पशुपालन: फ़सलें, जोतें, सिंचाई, सेब-कीवी, मिलेट नीति, मंडियाँ', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg/330px-Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg' },
+  { href: '/gk/uttarakhand-arthvyavastha/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की अर्थव्यवस्था: GSDP, बजट, उद्योग, ऊर्जा, पर्यटन, खनिज और सभी 29 GI टैग', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tehri_Dam_India.jpg/330px-Tehri_Dam_India.jpg' },
+  { href: '/polity/land-revenue-system/', tag: 'नया अध्याय · लोअर PCS', t: 'भूमि व्यवस्था और राजस्व प्रशासन: थोकदारी, बेनाप, नजूल, नयाबाद, वन पंचायत, भू-कानून 2025', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Pabhya_Village_Almora_Village_View.jpg/330px-Pabhya_Village_Almora_Village_View.jpg' },
+  { href: '/polity/legislative-assembly/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उत्तराखंड विधानसभा: 70 सीटें, अध्यक्ष, शक्तियाँ, कानून कैसे बनता है, दल-बदल', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bhararisain-Vidhan-sabha-Uttarakhand.jpg/330px-Bhararisain-Vidhan-sabha-Uttarakhand.jpg' },
+  { href: '/polity/judiciary/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उच्च न्यायालय और निचली अदालतें: नियुक्ति, लोक अदालत, लोक सेवा अधिकरण, लोकायुक्त', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/High_court_of_Uttarakhand%2C_Nainital.jpg/330px-High_court_of_Uttarakhand%2C_Nainital.jpg' },
+  { href: '/polity/special-laws/', tag: 'नया अध्याय · राजव्यवस्था', t: 'उत्तराखंड के ख़ास कानून: सेवा का अधिकार, आरक्षण, UCC, नकल विरोधी कानून, अल्पसंख्यक शिक्षा', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/SDM_Office_Gairsain.jpg/330px-SDM_Office_Gairsain.jpg' },
+  { href: '/pyq/series/', tag: 'नया · PYQ सीरीज़', t: `UKPSC के ${PS.total} उत्तराखंड प्रश्न विषयवार: टैप करके अभ्यास, उत्तर और व्याख्या`, img: '/images/river-confluence-thumb.webp' },
+  { href: '/gk/uttarakhand-varsh-2025-26/', tag: 'करेंट · वर्ष की समीक्षा', t: 'उत्तराखंड वर्ष 2025–26: बजट, अर्थव्यवस्था, कानून, नियुक्तियाँ एक जगह', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/330px-Kedarnath_Temple_in_Rainy_season.jpg' },
   { href: '/gk/uttarakhand-tulnatmak-talikayen/', tag: 'उत्तराखंड GK', t: 'तुलनात्मक तालिकाएँ: जिलों की जनसंख्या, क्षेत्रफल, वन आवरण की रैंक', img: '/maps/uttarakhand-political-800.webp' },
-  { href: '/gk/uttarakhand-sanskriti-janjatiyan/', tag: 'उत्तराखंड GK', t: 'संस्कृति और जनजातियाँ: पाँच जनजातियाँ, पर्व, मेले, लोक नृत्य, GI टैग', img: '/images/uttarakhand-hills-thumb.webp' },
+  { href: '/gk/uttarakhand-sanskriti-janjatiyan/', tag: 'उत्तराखंड GK', t: 'संस्कृति और जनजातियाँ: पाँच जनजातियाँ, पर्व, मेले, लोक नृत्य, GI टैग', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Chholiya_Dance.jpg/330px-Chholiya_Dance.jpg' },
 ];
 ---
 <Base title={SITE.name} description={SITE.description}>
@@ -140,6 +142,7 @@ const latest = [
       </a>
     ))}
   </div>
+  <details class="credits"><summary>चित्र-श्रेय</summary><p>{CREDITS.map(([f, a, l], i) => <>{i > 0 && ' · '}<a href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g, '_'))}`} rel="nofollow noopener" target="_blank">{a}</a> ({l})</>)}, विकिमीडिया कॉमन्स।</p></details>
 
   <section class="cta-band">
     <div>
@@ -199,6 +202,8 @@ const latest = [
   .latest { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
   .post { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-decoration: none; color: var(--ink); }
   .post:hover { border-color: var(--green-2); color: var(--ink); }
+  .credits { font-size: .78rem; color: var(--muted); margin: 8px 2px 0; }
+  .credits summary { cursor: pointer; }
   .thumb { flex: 0 0 104px; width: 104px; height: 78px; object-fit: cover; border-radius: 10px; background: var(--green-soft); }
   .post-body small { display: block; color: var(--accent); font-weight: 600; font-size: .78rem; }
   .post-body strong { font-size: .98rem; line-height: 1.5; color: var(--green); }
