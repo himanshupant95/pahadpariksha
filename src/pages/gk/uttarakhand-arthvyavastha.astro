@@ -54,6 +54,36 @@ const faq = [
   { q: 'उत्तराखंड के कितने उत्पादों को GI टैग मिला है?', a: '29। दिसंबर 2023 तक 27 थे; नवंबर 2025 में बेडू और बद्री गाय के घी को GI मिला। राज्य का पहला GI तेजपत्ता (2016) था।' },
   { q: '2025 में उत्तराखंड में कितने पर्यटक आए?', a: 'पर्यटन विभाग के अनुसार 6,03,21,194, जिनमें 1,92,533 विदेशी थे। राज्य बनने के बाद पहली बार 6 करोड़ पार। सबसे ज़्यादा हरिद्वार (लगभग 3.42 करोड़)।' },
 ];
+
+// "एक रुपया" coins. Base = net expenditure ₹83,543 cr (BE 2026-27, excl. debt repayment), PRS.
+// आता है: own tax 25,913; grants 18,491; central share 17,415; non-tax 5,707; fiscal deficit (borrowing etc.) 15,989 (+27 non-debt cap.)
+// जाता है: salaries 22,105; pension 11,137; interest 7,929; capital outlay 18,153 + loans 400; other revenue exp. 23,817
+// Paise by largest-remainder rounding so each coin sums to 100.
+type Slice = [string, number, string];
+const RUP_IN: Slice[] = [
+  ['राज्य का अपना कर', 31, '#0f766e'], ['केंद्र से सहायता अनुदान', 22, '#6366f1'],
+  ['केंद्रीय करों में हिस्सा', 21, '#0ea5e9'], ['उधार और अन्य देनदारियाँ', 19, '#f59e0b'], ['करेतर राजस्व', 7, '#94a3b8'],
+];
+const RUP_OUT: Slice[] = [
+  ['वेतन', 26, '#dc2626'], ['पेंशन', 13, '#ea580c'], ['ब्याज', 10, '#a16207'],
+  ['पूँजीगत ख़र्च (सड़क, भवन, ऋण)', 22, '#16a34a'], ['योजनाएँ और अन्य राजस्व ख़र्च', 29, '#7c3aed'],
+];
+const pt = (r: number, a: number) => [100 + r * Math.sin(a), 100 - r * Math.cos(a)].map((v) => v.toFixed(2));
+const arcs = (sl: Slice[]) => {
+  let a0 = 0;
+  return sl.map(([name, p, c]) => {
+    const a1 = a0 + (p / 100) * 2 * Math.PI, big = a1 - a0 > Math.PI ? 1 : 0, R = 84, r = 50;
+    const [x1, y1] = pt(R, a0), [x2, y2] = pt(R, a1), [x3, y3] = pt(r, a1), [x4, y4] = pt(r, a0);
+    const [lx, ly] = pt(67, (a0 + a1) / 2);
+    const d = `M${x1} ${y1}A${R} ${R} 0 ${big} 1 ${x2} ${y2}L${x3} ${y3}A${r} ${r} 0 ${big} 0 ${x4} ${y4}Z`;
+    a0 = a1;
+    return { name, p, c, d, lx, ly };
+  });
+};
+const COINS = [
+  { id: 'aata', t: 'रुपया कहाँ से आता है', sl: arcs(RUP_IN) },
+  { id: 'jata', t: 'रुपया कहाँ जाता है', sl: arcs(RUP_OUT) },
+];
 ---
 <Article
   title="उत्तराखंड की अर्थव्यवस्था: GSDP, बजट और सभी 29 GI टैग"
@@ -110,6 +140,29 @@ const faq = [
 
   <h2 id="bajat">3. बजट: सरकार की कमाई और ख़र्च</h2>
   <p>बजट 2026-27 <b>9 मार्च 2026</b> को भराड़ीसैंण (गैरसैंण) में पेश हुआ। कुल आकार <b>₹1,11,703 करोड़</b>, जिसमें ₹28,161 करोड़ पुराना कर्ज़ चुकाना भी शामिल है <sup class="ref"><a href="#s2">2</a></sup>। पूरे साल की बजट घटनाएँ <a href="/gk/uttarakhand-varsh-2025-26/#bajat">वर्ष 2025–26</a> पेज पर हैं।</p>
+  <div class="coins">
+    {COINS.map((k) => (
+      <figure class="coin">
+        <figcaption>{k.t}</figcaption>
+        <svg viewBox="0 0 200 200" role="img" aria-label={`${k.t}: ` + k.sl.map((x) => `${x.name} ${x.p} पैसे`).join(', ')}>
+          <defs>
+            <radialGradient id={`g-${k.id}`} cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#fef3c7" /><stop offset=".55" stop-color="#facc15" /><stop offset="1" stop-color="#b45309" /></radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="98" fill={`url(#g-${k.id})`} />
+          <circle cx="100" cy="100" r="94" fill="none" stroke="#92400e" stroke-width="3" stroke-dasharray="1.6 2.2" opacity=".55" />
+          <circle cx="100" cy="100" r="88" fill="#fffbeb" />
+          {k.sl.map((x) => <path d={x.d} fill={x.c} stroke="#fffbeb" stroke-width="1.5"><title>{x.name}: {x.p} पैसे</title></path>)}
+          {k.sl.map((x) => <text x={x.lx} y={x.ly} class="pl" text-anchor="middle" dominant-baseline="central">{x.p}</text>)}
+          <circle cx="100" cy="100" r="46" fill={`url(#g-${k.id})`} />
+          <circle cx="100" cy="100" r="42" fill="none" stroke="#92400e" stroke-width=".8" opacity=".5" />
+          <text x="100" y="96" class="r1" text-anchor="middle">₹1</text>
+          <text x="100" y="118" class="r2" text-anchor="middle">= 100 पैसे</text>
+        </svg>
+        <ul>{k.sl.map((x) => <li><i style={`background:${x.c}`}></i>{x.name}<b>{x.p} पैसे</b></li>)}</ul>
+      </figure>
+    ))}
+  </div>
+  <p class="small">आधार: शुद्ध व्यय ₹83,543 करोड़ (बजट अनुमान 2026-27, कर्ज़ की वापसी छोड़कर)। ₹1.12 लाख करोड़ के कुल बजट में ₹28,161 करोड़ पुराने कर्ज़ की वापसी है, जिसमें RBI से लिया अल्पकालिक अग्रिम (WMA) ₹21,000 करोड़ भी शामिल है। "उधार" वाला हिस्सा राजकोषीय घाटे के बराबर है<sup class="ref"><a href="#s2">2</a></sup>।</p>
   <div class="two">
     <div class="card in">
       <h3>पैसा कहाँ से आता है</h3>
@@ -337,6 +390,17 @@ const faq = [
   .legend { font-size: .85rem; color: #475569; margin: 4px 0 12px; }
   .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
 
+  .coins { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 16px 0 6px; }
+  .coin { margin: 0; background: #fff; border: 1px solid #fde68a; border-radius: 16px; padding: 12px 14px; box-shadow: 0 2px 6px rgba(180, 83, 9, .08); }
+  .coin figcaption { font-weight: 700; color: #92400e; text-align: center; margin-bottom: 6px; font-size: 1.02rem; }
+  .coin svg { display: block; width: 100%; max-width: 230px; margin: 0 auto; filter: drop-shadow(0 3px 4px rgba(120, 53, 15, .25)); }
+  .coin .pl { font-size: 10px; font-weight: 700; fill: #fff; }
+  .coin .r1 { font-size: 26px; font-weight: 800; fill: #78350f; }
+  .coin .r2 { font-size: 9px; fill: #78350f; }
+  .coin ul { list-style: none; padding: 0; margin: 10px 0 0; font-size: .88rem; }
+  .coin li { display: flex; align-items: center; gap: 8px; padding: 3px 0; border-bottom: 1px dashed #f1f5f9; }
+  .coin li i { flex: none; width: 12px; height: 12px; border-radius: 3px; }
+  .coin li b { margin-left: auto; white-space: nowrap; }
   .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 14px 0; }
   .card { border: 1px solid var(--line); border-radius: 14px; padding: 4px 16px 6px; background: #fff; }
   .card h3 { margin: 10px 0 4px; font-size: 1.02rem; }
