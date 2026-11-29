@@ -327,6 +327,7 @@ const faq = [
   .stat-grid div::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--c); }
   .stat-grid div:nth-child(6n+2) { --c: #2563eb; } .stat-grid div:nth-child(6n+3) { --c: #7c3aed; }
   .stat-grid div:nth-child(6n+4) { --c: #d97706; } .stat-grid div:nth-child(6n+5) { --c: #0891b2; } .stat-grid div:nth-child(6n+6) { --c: #db2777; }
+  .stat-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
   .stat-grid b { display: block; font-size: 1.3rem; color: var(--c); line-height: 1.3; }
   .stat-grid span { font-size: .84rem; line-height: 1.4; color: #475569; }
 
