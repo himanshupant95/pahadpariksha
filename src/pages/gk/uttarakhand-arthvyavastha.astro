@@ -88,7 +88,7 @@ const faq = [
   <div class="sbar" role="img" aria-label="GSDP में हिस्सा: सेवा 49%, उद्योग 41%, कृषि 10%">
     <span class="sv" style="flex:49">सेवा <b>49%</b></span><span class="ud" style="flex:41">उद्योग <b>41%</b></span><span class="kr" style="flex:10"><b>10%</b></span>
   </div>
-  <p class="legend"><i class="kr"></i> कृषि 10% — हिस्सा सबसे कम, पर रोज़गार सबसे ज़्यादा लोगों को इसी से।</p>
+  <p class="legend"><i class="sv"></i> सेवा &nbsp; <i class="ud"></i> उद्योग &nbsp; <i class="kr"></i> कृषि — GSDP में हिस्सा, 2024-25</p>
   <div class="table-wrap"><table>
     <thead><tr><th>क्षेत्र</th><th>हिस्सा (2024-25)</th><th>इसमें क्या आता है</th></tr></thead>
     <tbody>
@@ -322,7 +322,7 @@ const faq = [
   h2[id] { scroll-margin-top: 130px; margin-top: 2.2em; padding: 8px 14px; border-radius: 10px; background: linear-gradient(90deg, #ccfbf1, transparent 85%); border-left: 5px solid #0f766e; color: #134e4a; }
   h3[id] { scroll-margin-top: 130px; color: #115e59; border-bottom: 2px dashed #99f6e4; padding-bottom: 4px; margin-top: 1.8em; }
 
-  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 14px 0; }
+  .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0; }
   .stat-grid div { --c: #0f766e; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, .06); position: relative; overflow: hidden; }
   .stat-grid div::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--c); }
   .stat-grid div:nth-child(6n+2) { --c: #2563eb; } .stat-grid div:nth-child(6n+3) { --c: #7c3aed; }
@@ -361,7 +361,7 @@ const faq = [
   .crit li::before { content: counter(c); position: absolute; left: 12px; top: 10px; width: 26px; height: 26px; border-radius: 50%; background: #0f766e; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: .85rem; }
 
   .table-wrap { border-radius: 12px; border: 1px solid var(--line); overflow-x: auto; margin: 12px 0; }
-  .table-wrap table { margin: 0; border: 0; }
+  .table-wrap table { margin: 0; border: 0; width: 100%; }
   .table-wrap thead th { background: #0f766e; color: #fff; }
   .table-wrap tbody tr:nth-child(even) td { background: #f8fafc; }
 
@@ -379,5 +379,5 @@ const faq = [
   .tl .d { font-weight: 700; color: #115e59; margin-right: 6px; }
   .gi tr.y2025 td { background: #ecfdf5 !important; }
   .gi tr.y2016 td { background: #fffbeb !important; }
-  @media (max-width: 520px) { .hb { grid-template-columns: 1fr 56px; } .hl { grid-column: 1 / -1; margin-bottom: -4px; } .sbar { font-size: .78rem; } }
+  @media (max-width: 520px) { .stat-grid { grid-template-columns: 1fr 1fr; } .hb { grid-template-columns: 1fr 56px; } .hl { grid-column: 1 / -1; margin-bottom: -4px; } .sbar { font-size: .78rem; } }
 </style>
