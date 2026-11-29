@@ -1,10 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { LSS_CHAPTERS, LSS_MAP, lssLive } from '../../data/exams';
+import { LSS_UNITS, lssCounts } from '../../data/exams';
 import { PAPERS } from '../../data/pyq';
 
-const live = lssLive();
-const total = LSS_CHAPTERS.length;
+const { live, total } = lssCounts();
 const pct = Math.round((live / total) * 100);
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -12,7 +11,7 @@ const schema = [
     { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
     { '@type': 'ListItem', position: 3, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' } ] },
   { '@context': 'https://schema.org', '@type': 'ItemList', name: 'लोअर PCS 2026: उत्तराखंड खंड के अध्याय',
-    itemListElement: LSS_CHAPTERS.filter((c) => c.links).map((c) => ({ '@type': 'ListItem', position: c.n, name: c.t, url: `https://pahadpariksha.in${c.links![0][0]}` })) },
+    itemListElement: LSS_UNITS.flatMap((u) => u.cards).filter((c) => c.href && !c.href.includes('#')).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.t, url: `https://pahadpariksha.in${c.href}` })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
     { '@type': 'Question', name: 'लोअर PCS 2026 प्रारंभिक परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'एक प्रश्नपत्र: 150 प्रश्न, 150 अंक, 2 घंटे। भाग 1 सामान्य अध्ययन (100 प्रश्न), भाग 2 सामान्य बुद्धि परीक्षण (50 प्रश्न)। हर गलत उत्तर पर एक-चौथाई अंक कटता है।' } },
     { '@type': 'Question', name: 'लोअर PCS प्रारंभिक में उत्तराखंड से कौन-सी इकाइयाँ हैं?', acceptedAnswer: { '@type': 'Answer', text: 'सामान्य अध्ययन की इकाई 5 से 10: सामयिक घटनाएँ, उत्तराखंड का इतिहास, संस्कृति, भूगोल व जनांकिकी, आर्थिक-राजनीतिक-प्रशासनिक परिवेश, और आर्थिक व प्राकृतिक संसाधन।' } },
@@ -31,26 +30,29 @@ const schema = [
         <span><b>54</b> पद</span><span><b>150</b> प्रश्न · 2 घंटे</span><span><b>¼</b> ऋणात्मक अंक</span><span>आयु <b>21–42</b></span>
       </div>
     </div>
-    <div class="ring" style={`--p:${pct}`} aria-label={`${live} of ${total} chapters available`}>
-      <div><b>{live}/{total}</b><small>अध्याय तैयार</small></div>
+    <div class="ring" style={`--p:${pct}`} aria-label={`${live} of ${total} topics available`}>
+      <div><b>{live}/{total}</b><small>टॉपिक तैयार</small></div>
     </div>
   </header>
 
-  <h2 id="adhyay">उत्तराखंड खंड: 7 अध्याय</h2>
-  <p class="lead">प्रारंभिक पाठ्यक्रम की उत्तराखंड वाली इकाइयों को हमने 7 अध्यायों में बाँटा है। हरे कार्ड वाले अध्याय पढ़ने के लिए तैयार हैं; बाक़ी क्रम से जुड़ते जा रहे हैं।</p>
-  <ol class="trk">
-    {LSS_CHAPTERS.map((c) => (
-      <li class={c.links ? 'on' : 'soon'}>
-        <span class="no">{c.n}</span>
-        <div class="tb">
-          <small>{c.unit} · {c.links ? 'उपलब्ध' : 'जल्द उपलब्ध'}</small>
-          {c.links ? <a class="tt" href={c.links[0][0]}>{c.t}</a> : <strong class="tt">{c.t}</strong>}
-          <p>{c.d}</p>
-          {c.links && <span class="go">{c.links.map(([h, l]) => <a href={h}>{l} →</a>)}</span>}
-        </div>
-      </li>
-    ))}
-  </ol>
+  <nav class="ujump" aria-label="इकाइयाँ">
+    {LSS_UNITS.map((u) => { const l = u.cards.filter((c) => c.href).length; return <a href={`#${u.id}`}><b>इकाई {u.n}</b><span>{u.name}</span><small>{l}/{u.cards.length} तैयार</small></a>; })}
+  </nav>
+
+  {LSS_UNITS.map((u) => (
+    <section class="unit" id={u.id}>
+      <div class="uh">
+        <span class="un">{u.n}</span>
+        <div><h2>{u.name}</h2><p>पाठ्यक्रम: {u.syl}</p></div>
+        <small>{u.cards.filter((c) => c.href).length}/{u.cards.length}</small>
+      </div>
+      <div class="cg">
+        {u.cards.map((c) => c.href
+          ? <a class="cd on" href={c.href}><small>{c.tag} · उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़ें →</span></a>
+          : <div class="cd soon"><small>{c.tag} · जल्द उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p></div>)}
+      </div>
+    </section>
+  ))}
 
   <section class="card-x" id="pattern">
     <h2>परीक्षा एक नज़र में</h2>
@@ -72,11 +74,6 @@ const schema = [
     <p class="muted">सभी तथ्य आयोग के आधिकारिक विज्ञापन से। किसी प्रश्न में छपाई की गलती हो तो अंग्रेज़ी रूप सही माना जाएगा।</p>
   </section>
 
-  <h2 id="pathyakram">पाठ्यक्रम की उत्तराखंड इकाइयाँ, हमारी साइट पर</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>पाठ्यक्रम इकाई (सामान्य अध्ययन)</th><th>कहाँ पढ़ें</th></tr></thead>
-    <tbody>{LSS_MAP.map(([u, ls]) => <tr><td><b>{u}</b></td><td>{ls.map(([h, l], i) => <>{i > 0 && ' · '}<a href={h}>{l}</a></>)}</td></tr>)}</tbody>
-  </table></div>
 
   <h2 id="kaise">ऐसे पढ़ें</h2>
   <div class="how">
@@ -104,23 +101,30 @@ const schema = [
   .ring > div { width: 104px; height: 104px; border-radius: 50%; background: #1e3a8a; display: grid; place-content: center; text-align: center; }
   .ring b { font-size: 1.7rem; line-height: 1; }
   .ring small { font-size: .74rem; color: #c7d2fe; margin-top: 4px; }
+  .ujump { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 18px 0 8px; }
+  .ujump a { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .ujump a:hover { border-color: #4338ca; }
+  .ujump b { color: #4338ca; font-size: .8rem; }
+  .ujump span { font-weight: 700; font-size: .92rem; line-height: 1.3; }
+  .ujump small { color: #15803d; font-weight: 700; font-size: .76rem; margin-top: 2px; }
+  .unit { margin: 26px 0; scroll-margin-top: 120px; }
+  .uh { display: flex; gap: 12px; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid var(--line); }
+  .uh h2 { margin: 0; font-size: 1.25rem; }
+  .uh p { margin: 2px 0 0; font-size: .86rem; color: var(--muted); }
+  .uh > div { flex: 1; }
+  .un { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 1.15rem; color: #fff; background: linear-gradient(135deg, #4338ca, #0f3d22); }
+  .uh > small { flex: none; font-weight: 800; color: #15803d; background: #dcfce7; border-radius: 99px; padding: 3px 10px; font-size: .8rem; }
+  .cg { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 12px; }
+  .cd { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: inherit; }
+  .cd small { font-size: .72rem; font-weight: 700; color: #64748b; }
+  .cd strong { font-size: 1rem; line-height: 1.35; }
+  .cd p { margin: 0; font-size: .85rem; color: var(--muted); line-height: 1.5; }
+  .cd.on { border: 2px solid #16a34a; box-shadow: 0 4px 14px rgba(22, 163, 74, .1); transition: transform .15s, box-shadow .15s; }
+  .cd.on:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(22, 163, 74, .18); }
+  .cd.on small { color: #15803d; }
+  .cd.on span { margin-top: auto; padding-top: 6px; font-size: .84rem; font-weight: 700; color: #16a34a; }
+  .cd.soon { background: repeating-linear-gradient(135deg, var(--card), var(--card) 10px, #f8fafc 10px, #f8fafc 20px); opacity: .85; }
   .lead { color: var(--muted); max-width: 760px; }
-  .trk { list-style: none; padding: 0; margin: 14px 0 26px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
-  .trk li { display: flex; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; transition: transform .15s, box-shadow .15s; }
-  .trk li.on { border: 2px solid #16a34a; box-shadow: 0 6px 18px rgba(22, 163, 74, .12); }
-  .trk li.on:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(22, 163, 74, .18); }
-  .trk li.soon { background: repeating-linear-gradient(135deg, var(--card), var(--card) 10px, #f8fafc 10px, #f8fafc 20px); opacity: .85; }
-  .trk .no { flex: none; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; background: #e2e8f0; color: #334155; }
-  .trk li.on .no { background: linear-gradient(135deg, #16a34a, #0f3d22); color: #fff; }
-  .tb { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .tb small { font-size: .74rem; font-weight: 700; color: #64748b; }
-  .trk li.on .tb small { color: #15803d; }
-  .tt { font-size: 1.06rem; font-weight: 700; color: var(--ink, #111); text-decoration: none; line-height: 1.35; }
-  a.tt:hover { color: #15803d; }
-  .tb p { margin: 0; font-size: .88rem; color: var(--muted); line-height: 1.5; }
-  .go { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-  .go a { font-size: .84rem; font-weight: 700; padding: 4px 11px; border-radius: 99px; background: #16a34a; color: #fff; text-decoration: none; }
-  .go a:hover { background: #0f3d22; }
   .card-x { margin: 10px 0 24px; padding: 18px; border-radius: 16px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); }
   .card-x h2 { margin-top: 0; }
   .kv th { text-align: left; width: 34%; }

@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { PAPERS } from '../../data/pyq';
-import { LSS_CHAPTERS, lssLive, SI_POSTS } from '../../data/exams';
+import { lssCounts, SI_POSTS } from '../../data/exams';
+const lc = lssCounts();
 const siTotal = SI_POSTS.reduce((a, p) => a + p[2], 0);
 const sssc = ['कनिष्ठ सहायक / आशुलिपिक (JA/Steno)', 'पटवारी / लेखपाल', 'ग्राम विकास अधिकारी (VDO) / ग्राम पंचायत विकास अधिकारी (VPDO)', 'वन आरक्षी (Forest Guard)', 'पुलिस आरक्षी / उपनिरीक्षक'];
 const psc = ['सम्मिलित राज्य (सिविल) प्रवर अधीनस्थ सेवा (Upper PCS)', 'सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा (Lower PCS)', 'राजस्व उप निरीक्षक (Revenue Inspector)', 'समीक्षा अधिकारी / सहायक समीक्षा अधिकारी (RO/ARO)', 'सहायक वन संरक्षक / वन क्षेत्राधिकारी (ACF/FRO)', 'सहायक अध्यापक (LT) / प्रवक्ता'];
@@ -16,7 +17,7 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
     <a class="xc lpcs" href="/exams/lower-pcs-2026/">
       <small>UKPSC · लोअर PCS 2026</small>
       <strong>लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी</strong>
-      <p>54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {LSS_CHAPTERS.length} अध्याय, जिनमें {lssLive()} तैयार।</p>
+      <p>54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {lc.total} टॉपिक, जिनमें {lc.live} तैयार।</p>
       <span>तैयारी पेज खोलें →</span>
     </a>
     <a class="xc si" href="/exams/uttarakhand-police-si/">
