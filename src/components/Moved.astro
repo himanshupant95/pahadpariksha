@@ -1,0 +1,20 @@
+---
+// Permanent move on GitHub Pages (no server 301). An instant meta refresh + canonical is read by Google as a
+// permanent redirect. Deliberately NO noindex: noindex tells Google to drop the old URL instead of passing its
+// ranking signals to the new one (Astro's built-in `redirects` adds noindex, so we don't use it for these).
+interface Props { to: string; title: string }
+const { to, title } = Astro.props;
+const u = new URL(to, 'https://pahadpariksha.in'); u.hash = '';
+const abs = u.href; // canonical never carries a #fragment
+---
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <link rel="canonical" href={abs} />
+    <meta http-equiv="refresh" content={`0;url=${to}`} />
+    <script is:inline define:vars={{ to }}>location.replace(location.hash && !to.includes("#") ? to + location.hash : to);</script>
+  </head>
+  <body><p>यह पेज अब यहाँ है: <a href={to}>{title}</a></p></body>
+</html>

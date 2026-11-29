@@ -12,11 +12,31 @@ const NOTE: Record<string, string> = {
   almora: 'चंद राजधानी; लिंगानुपात में पहला', pithoragarh: 'चीन और नेपाल दोनों से सीमा', bageshwar: '1997 में बना; सरयू-गोमती संगम, उत्तरायणी',
   champawat: '1997 में बना; क्षेत्रफल में सबसे छोटा', 'udham-singh-nagar': '1995 में नैनीताल से अलग; तराई, मुख्यालय रुद्रपुर',
 };
+// formation (as on each district page) and area km² (Census 2011, same as /gk/uttarakhand-tulnatmak-talikayen/)
+const INFO: Record<string, { formed: string; area: number }> = {
+  dehradun: { formed: '1871 (पृथक जिला)', area: 3088 }, haridwar: { formed: '28 दिसंबर 1988', area: 2360 },
+  'tehri-garhwal': { formed: '1 अगस्त 1949', area: 3642 }, uttarkashi: { formed: '24 फ़रवरी 1960', area: 8016 },
+  chamoli: { formed: '24 फ़रवरी 1960', area: 8030 }, rudraprayag: { formed: '16 सितंबर 1997', area: 1984 },
+  'pauri-garhwal': { formed: '1839–40 (गढ़वाल जिला)', area: 5329 }, nainital: { formed: '1891', area: 4251 },
+  almora: { formed: '1815 (कुमाऊँ जिला)', area: 3144 }, pithoragarh: { formed: '24 फ़रवरी 1960', area: 7090 },
+  bageshwar: { formed: '15 सितंबर 1997', area: 2241 }, champawat: { formed: '15 सितंबर 1997', area: 1766 },
+  'udham-singh-nagar': { formed: 'सितंबर 1995', area: 2542 },
+};
+const n = (x: number) => x.toLocaleString('en-IN');
+const byArea = [...DISTRICTS].sort((a, b) => INFO[b.slug].area - INFO[a.slug].area);
+const names = (dv: string) => DISTRICTS.filter((x) => x.division === dv).map((x) => x.name).join(', ');
 const div = (d: string) => DISTRICTS.filter((x) => x.division === d);
+const byDivision = [...div('गढ़वाल'), ...div('कुमाऊँ')];
 const faq = [
-  { q: 'उत्तराखंड में कुल कितने ज़िले हैं?', a: '13 ज़िले: गढ़वाल मंडल में 7 और कुमाऊँ मंडल में 6।' },
-  { q: 'किस ज़िले की सीमा चीन और नेपाल दोनों से लगती है?', a: 'केवल पिथौरागढ़।' },
-  { q: 'किन ज़िलों का मुख्यालय ज़िले के नाम से अलग है?', a: 'टिहरी गढ़वाल (नई टिहरी), चमोली (गोपेश्वर), पौड़ी गढ़वाल (पौड़ी) और ऊधम सिंह नगर (रुद्रपुर)।' },
+  { q: 'उत्तराखंड में कितने जिले हैं?', a: 'उत्तराखंड में कुल 13 जिले हैं: गढ़वाल मंडल में 7 और कुमाऊँ मंडल में 6। नवंबर 2026 तक यही संख्या है।' },
+  { q: 'उत्तराखंड में कितने मंडल हैं?', a: '2 मंडल: गढ़वाल (मुख्यालय पौड़ी) और कुमाऊँ (मुख्यालय नैनीताल)।' },
+  { q: 'गढ़वाल मंडल में कितने जिले हैं?', a: `7 जिले: ${names('गढ़वाल')}।` },
+  { q: 'कुमाऊँ मंडल में कितने जिले हैं?', a: `6 जिले: ${names('कुमाऊँ')}।` },
+  { q: 'गढ़वाल मंडल का मुख्यालय कहाँ है?', a: 'पौड़ी। 1969 में गढ़वाल मंडल बना और मुख्यालय पौड़ी रखा गया। कुमाऊँ मंडल का मुख्यालय नैनीताल है।' },
+  { q: 'क्षेत्रफल में उत्तराखंड का सबसे बड़ा और सबसे छोटा जिला कौन सा है?', a: 'सबसे बड़ा चमोली (8,030 वर्ग किमी), फिर उत्तरकाशी (8,016)। सबसे छोटा चंपावत (1,766 वर्ग किमी)।' },
+  { q: 'उत्तराखंड के सबसे नए जिले कौन से हैं?', a: 'रुद्रप्रयाग (16 सितंबर 1997), बागेश्वर और चंपावत (15 सितंबर 1997)। ये तीनों राज्य बनने से पहले, उत्तर प्रदेश के समय बने थे। 2011 में डीडीहाट, रानीखेत, कोटद्वार और यमुनोत्री को नए जिले बनाने की घोषणा हुई थी, पर ये अब तक अधिसूचित नहीं हुए।' },
+  { q: 'किस जिले की सीमा चीन और नेपाल दोनों से लगती है?', a: 'केवल पिथौरागढ़।' },
+  { q: 'किन जिलों का मुख्यालय जिले के नाम से अलग है?', a: 'टिहरी गढ़वाल (नई टिहरी), चमोली (गोपेश्वर), पौड़ी गढ़वाल (पौड़ी) और ऊधम सिंह नगर (रुद्रपुर)।' },
 ];
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const done = liveCount();
@@ -25,17 +45,34 @@ const schema = {
   itemListElement: DISTRICTS.filter((d) => d.live).map((d) => ({ '@type': 'ListItem', position: d.part, url: `https://pahadpariksha.in${districtHref(d)}`, name: `${d.name} ज़िला` })),
 };
 ---
-<Base title="उत्तराखंड के 13 ज़िले: देवभूमि दर्पण शृंखला" description="उत्तराखंड के 13 ज़िले: मंडल, मुख्यालय, सीमाएँ, गठन वर्ष और हर ज़िले का पूरा पेज (इतिहास, भूगोल, मेले, जनगणना, क्विज़)। UKSSSC और UKPSC के लिए।">
+<Base title="उत्तराखंड में कितने जिले हैं? 13 जिलों के नाम, 2 मंडल (2026 सूची)" description="उत्तराखंड में 13 जिले और 2 मंडल हैं: गढ़वाल (7) और कुमाऊँ (6)। सभी जिलों के नाम, मुख्यालय, गठन वर्ष और क्षेत्रफल की तालिका। Uttarakhand ke 13 jile aur mandal, UKSSSC/UKPSC के लिए।">
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} slot="head" />
   <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › {SERIES.name}</nav>
   <header class="sh">
-    <p class="kick">शृंखला · {SERIES.nameEn}</p>
-    <h1>{SERIES.name} <span>{SERIES.tagline}</span></h1>
+    <p class="kick">{SERIES.name} शृंखला · {SERIES.tagline}</p>
+    <h1>उत्तराखंड के 13 जिले और 2 मंडल <span>नाम, मुख्यालय, गठन वर्ष और हर जिले का पूरा पेज</span></h1>
     <p>{SERIES.blurb}</p>
     <div class="prog" aria-label={`${done} of 13 published`}><div style={`width:${(done / 13) * 100}%`}></div></div>
     <p class="pl">{done === 13 ? 'सभी 13 भाग प्रकाशित — शृंखला पूर्ण' : `${done} / 13 भाग प्रकाशित · हर नए भाग की सूचना होमपेज पर`}</p>
   </header>
+
+  <div class="ans" id="uttar">
+    <p class="aq">उत्तराखंड में कितने जिले हैं?</p>
+    <p>उत्तराखंड में <b>13 जिले</b> और <b>2 मंडल</b> हैं: <b>गढ़वाल मंडल (7 जिले, मुख्यालय पौड़ी)</b> और <b>कुमाऊँ मंडल (6 जिले, मुख्यालय नैनीताल)</b>।</p>
+    <ul>
+      <li><b>गढ़वाल (7):</b> {names('गढ़वाल')}</li>
+      <li><b>कुमाऊँ (6):</b> {names('कुमाऊँ')}</li>
+    </ul>
+    <p class="as">सबसे बड़ा जिला चमोली, सबसे छोटा चंपावत। सबसे नए जिले (1997): रुद्रप्रयाग, बागेश्वर, चंपावत।</p>
+  </div>
+
+  <h2 id="suchi">उत्तराखंड के 13 जिलों की सूची</h2>
+  <div class="table-wrap"><table class="dt">
+    <thead><tr><th data-num>क्र.</th><th>जिला</th><th>मंडल</th><th>मुख्यालय</th><th>गठन</th><th data-num>क्षेत्रफल (वर्ग किमी)</th></tr></thead>
+    <tbody>{byDivision.map((d, i) => <tr><td>{i + 1}</td><td><a href={districtHref(d)}><b>{d.name}</b></a></td><td>{d.division}</td><td>{d.hq}</td><td>{INFO[d.slug].formed}</td><td>{n(INFO[d.slug].area)}</td></tr>)}</tbody>
+  </table></div>
+  <p class="muted">कुल क्षेत्रफल 53,483 वर्ग किमी (जनगणना 2011)। पहले गढ़वाल मंडल के 7, फिर कुमाऊँ मंडल के 6 जिले। गठन की तिथियाँ हर जिले के पेज पर स्रोत सहित दी गई हैं।</p>
 
   <h2>गढ़वाल और कुमाऊँ — सभी 13 भाग</h2>
   <SeriesGrid />
@@ -51,11 +88,11 @@ const schema = {
     <li><b>ट्रिक प्रश्न (सावधान)</b> और <b>One-liners</b> — दोहराव के लिए</li>
     <li><b>15–20 प्रश्नों का क्विज़</b> — तुरंत उत्तर व व्याख्या</li>
   </ul>
-  <h2 id="ek-nazar">13 ज़िले एक नज़र में</h2>
-  <p>राज्य में <b>2 मंडल</b> हैं: गढ़वाल (मुख्यालय <b>पौड़ी</b>) और कुमाऊँ (मुख्यालय <b>नैनीताल</b>)। हर ज़िले के नाम पर क्लिक करके उसका पूरा पेज पढ़ें।</p>
+  <h2 id="mandal">उत्तराखंड के मंडल और उनके जिले</h2>
+  <p>राज्य में <b>2 मंडल</b> हैं: गढ़वाल (मुख्यालय <b>पौड़ी</b>, 1969 में बना) और कुमाऊँ (मुख्यालय <b>नैनीताल</b>)। हर जिले के नाम पर क्लिक करके उसका पूरा पेज पढ़ें।</p>
   {['गढ़वाल', 'कुमाऊँ'].map((dv) => (
     <>
-      <h3>{dv} मंडल ({div(dv as any).length} ज़िले)</h3>
+      <h3 id={dv === 'गढ़वाल' ? 'garhwal' : 'kumaon'}>{dv} मंडल के जिले ({div(dv as any).length})</h3>
       <div class="table-wrap"><table class="dt">
         <thead><tr><th>ज़िला</th><th>मुख्यालय</th><th>परीक्षा के लिए एक बात</th></tr></thead>
         <tbody>{div(dv as any).map((d) => <tr><td><a href={districtHref(d)}><b>{d.name}</b></a></td><td>{d.hq}</td><td>{NOTE[d.slug]}</td></tr>)}</tbody>
@@ -73,9 +110,15 @@ const schema = {
     <li><b>किसी राज्य या देश से सीमा नहीं:</b> टिहरी गढ़वाल, रुद्रप्रयाग, अल्मोड़ा, बागेश्वर</li>
   </ul>
 
-  <h2 id="gathan">ज़िले कब बने</h2>
+  <h2 id="kshetrafal">क्षेत्रफल की दृष्टि से उत्तराखंड के जिले</h2>
+  <ol class="ar">{byArea.map((d) => <li><a href={districtHref(d)}>{d.name}</a> <span>{n(INFO[d.slug].area)}</span></li>)}</ol>
+  <p class="muted">बड़े से छोटे क्रम में (वर्ग किमी, जनगणना 2011)। याद रखें: चमोली और उत्तरकाशी में केवल 14 वर्ग किमी का अंतर है, इसलिए विकल्पों में दोनों से सावधान रहें।</p>
+
+  <h2 id="gathan">जिले कब बने</h2>
   <ul class="what">
-    <li><b>1960:</b> उत्तरकाशी, चमोली, पिथौरागढ़ (सीमांत ज़िले)</li>
+    <li><b>ब्रिटिश काल:</b> कुमाऊँ जिला (1815, आज का अल्मोड़ा), गढ़वाल जिला (1839–40, आज का पौड़ी), देहरादून पृथक जिला (1871), नैनीताल (1891)</li>
+    <li><b>1949:</b> टिहरी गढ़वाल (टिहरी रियासत का उत्तर प्रदेश में विलय)</li>
+    <li><b>1960:</b> उत्तरकाशी, चमोली, पिथौरागढ़ (सीमांत जिले)</li>
     <li><b>1988:</b> हरिद्वार (सहारनपुर से अलग)</li>
     <li><b>1995:</b> ऊधम सिंह नगर (नैनीताल से अलग)</li>
     <li><b>1997:</b> रुद्रप्रयाग, बागेश्वर, चंपावत</li>
@@ -115,5 +158,14 @@ const schema = {
   .tip { background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 10px; padding: 8px 12px; margin: 10px 0; font-size: .94rem; }
   .fq { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 6px 0; background: var(--card); }
   .fq summary { cursor: pointer; font-weight: 600; }
+  .ans { background: #f0fdf4; border: 1px solid #86efac; border-left: 5px solid var(--green); border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+  .ans p { margin: 0 0 6px; }
+  .ans .aq { font-weight: 700; color: var(--green); font-size: 1.05rem; }
+  .ans ul { margin: 4px 0 8px; padding-left: 18px; }
+  .ans .as { font-size: .92rem; color: var(--muted); margin: 0; }
+  h3[id] { scroll-margin-top: 130px; }
+  .ar { columns: 2 240px; padding-left: 22px; }
+  .ar li { margin: 3px 0; }
+  .ar span { color: var(--muted); font-size: .9rem; }
   .small-src { font-size: .85rem; line-height: 1.6; }
 </style>
