@@ -1,0 +1,206 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// UKPSC सम्मिलित राज्य सिविल/प्रवर अधीनस्थ सेवा (अपर PCS) प्रारंभिक परीक्षा 2026, सामान्य अध्ययन प्रश्नपत्र-I, 29 नवंबर 2026.
+// Question numbers follow Series-C (Hindi). `ans` = our provisional answer, given only where the fact is settled; the rest wait for the official key.
+type Q = { n: number; t: string; ans?: string; why?: string; href?: string; lbl?: string };
+type Area = { id: string; name: string; color: string; qs: Q[] };
+
+const AREAS: Area[] = [
+  { id: 'arth', name: 'अर्थव्यवस्था, बजट और योजनाएँ', color: '#0f766e', qs: [
+    { n: 1, t: 'उत्तराखंड मानव विकास रिपोर्ट 2019: पहाड़ी-मैदानी ज़िलों के HDI अंतर का कारण' },
+    { n: 2, t: 'जनगणना 2011 लिंगानुपात: अल्मोड़ा सर्वाधिक, राज्य 963', ans: 'c', why: 'दोनों कथन सही: अल्मोड़ा 1,139 (सर्वाधिक), राज्य 963।', href: '/geography/population-settlement/#ghanatva', lbl: 'जनसंख्या अध्याय' },
+    { n: 3, t: 'बजट अनुमान 2026-27: प्राप्तियों के चार मदों का बढ़ता क्रम', href: '/gk/uttarakhand-varsh-2025-26/', lbl: 'उत्तराखंड वर्ष 2025–26' },
+    { n: 4, t: 'बजट 2026-27 और FRBM: राजस्व आधिक्य, राजकोषीय घाटा 3%, लोक ऋण 32.50%', href: '/gk/uttarakhand-varsh-2025-26/', lbl: 'उत्तराखंड वर्ष 2025–26' },
+    { n: 5, t: 'इको-सांस्कृतिक पर्यटन और सतत विकास' },
+    { n: 6, t: 'सकल पर्यावरण उत्पाद (GEP): पहला राज्य, चार घटक, उद्देश्य' },
+    { n: 7, t: 'स्वास्थ्य संकेतक 2000-01 से 2025: जीवन प्रत्याशा, MMR, NNMR' },
+    { n: 8, t: 'बजट 2026-27 का "SANTULAN": कौन-सा बिंदु इसमें नहीं' },
+    { n: 9, t: 'जलविद्युत परियोजना–नदी: लोहारीनाग पाला, तपोवन विष्णुगाड, मेलखेत, त्यूनी-पलासू', ans: 'a', why: 'लोहारीनाग पाला–भागीरथी, तपोवन विष्णुगाड–धौलीगंगा, मेलखेत–पिंडर, त्यूनी-पलासू–टोंस।', href: '/geography/rivers-drainage/', lbl: 'नदियाँ और अपवाह' },
+    { n: 10, t: 'ग्रामीण उद्यम वेग वृद्धि परियोजना (REAP): IFAD, ज़िले-विकासखंड, उद्देश्य', href: '/gk/uttarakhand-yojanayen/', lbl: 'योजनाएँ' },
+    { n: 11, t: 'रम्माण (यूनेस्को 2009, रामायण आधारित) और "हिमाद्री" स्थापत्य शैली', href: '/gk/uttarakhand-sanskriti-janjatiyan/', lbl: 'संस्कृति' },
+    { n: 16, t: 'मुख्यमंत्री स्वरोजगार योजना 2.0: कृषि, सेवा, विनिर्माण की लागत सीमाएँ', href: '/gk/uttarakhand-yojanayen/', lbl: 'योजनाएँ' },
+  ] },
+  { id: 'samsamayik', name: 'उत्तराखंड से जुड़ी सामयिक घटनाएँ', color: '#c2410c', qs: [
+    { n: 51, t: 'ब्रिक्स एकेडमिक मिड-टर्म सम्मेलन, दून विश्वविद्यालय (देहरादून)' },
+    { n: 52, t: 'डिजिटल पोर्टल–राज्य: ई-उन्नत (उत्तराखंड), सेवा सेतु, मेरी योजना, सेवा सिंधु' },
+    { n: 54, t: 'कालक्रम: राज्य गठन, रम्माण यूनेस्को, गैरसैंण ग्रीष्मकालीन राजधानी, UCC', ans: 'b', why: '2000 → 2009 → 2020 (8 जून) → 2025 (27 जनवरी)।', href: '/polity/special-laws/', lbl: 'उत्तराखंड के ख़ास कानून' },
+    { n: 55, t: 'जल जीवन मिशन 2.0: उत्तराखंड के साथ सुधार-आधारित MoU' },
+    { n: 56, t: 'APEDA: देहरादून से इटली को लीची की पहली निर्यात खेप; रोज़ सेंटेड, कलकत्तिया', href: '/geography/agriculture-land-use/', lbl: 'कृषि और बागवानी' },
+    { n: 57, t: 'दिल्ली-देहरादून इकोनॉमिक कॉरिडोर: एक्सेस-कंट्रोल्ड, एलिवेटेड वन्यजीव कॉरिडोर', ans: 'b', why: 'दोनों कथन सही: तीनों राज्यों को जोड़ता है और राजाजी क्षेत्र में ऊँचा वन्यजीव गलियारा है।', href: '/gk/districts/dehradun/', lbl: 'देहरादून ज़िला' },
+    { n: 58, t: 'उत्तराखंड के यूनेस्को विश्व धरोहर स्थल', ans: 'c', why: 'फूलों की घाटी और नंदा देवी राष्ट्रीय उद्यान (एक संयुक्त स्थल); कॉर्बेट विश्व धरोहर नहीं।', href: '/geography/biodiversity-protected-areas/', lbl: 'जैव विविधता' },
+  ] },
+  { id: 'itihas', name: 'इतिहास और संस्कृति', color: '#b45309', qs: [
+    { n: 68, t: 'मध्य हिमालय के पुरापाषाण उपकरण: खुटानी नाला (नैनीताल), कालसी (यमुना घाटी)', href: '/history/prehistoric-uttarakhand/', lbl: 'प्रागैतिहासिक काल' },
+    { n: 71, t: 'टिहरी की संरक्षिका रानियाँ (गुलेरिया, करुणावती, कनकदेई, कटौची) और राजकुमार', href: '/history/british-rule/', lbl: 'ब्रिटिश काल' },
+    { n: 72, t: 'टिहरी रियासत का कालक्रम: रवाँई विलय, सुदर्शन शाह की संधि, कुमाऊँ कमिश्नर, श्रीदेव सुमन', href: '/history/parmar-dynasty/', lbl: 'परमार राजवंश' },
+    { n: 73, t: '"अमोघभूति" को राजा नहीं, कुणिंद शासकों का विरुद किसने माना', href: '/history/ancient-uttarakhand/', lbl: 'प्राचीन उत्तराखंड' },
+    { n: 74, t: 'कुणिंद मुद्राओं के प्राप्ति स्थल: थत्युड़, सुमाड़ी, सुनेत, बेहत', href: '/history/ancient-uttarakhand/', lbl: 'प्राचीन उत्तराखंड' },
+    { n: 75, t: 'आंग्ल-गोरखा युद्ध का कालक्रम: खलंगा, नाहन, अल्मोड़ा', ans: 'a', why: 'खलंगा (अक्टूबर-नवंबर 1814) → नाहन पर अधिकार (दिसंबर 1814) → अल्मोड़ा (अप्रैल 1815)।', href: '/history/gorkha-rule/', lbl: 'गोरखा शासन' },
+    { n: 76, t: 'डोला-पालकी: 27 फरवरी 1936 का उच्च न्यायालय निर्णय (अभिकथन-कारण)', href: '/history/freedom-struggle/', lbl: 'स्वतंत्रता संग्राम' },
+    { n: 77, t: 'समाचार-पत्र और प्रथम प्रकाशन वर्ष: गढ़वाल समाचार, गढ़वाली, पुरुषार्थ, तरुण कुमाऊँ', ans: 'd', why: 'गढ़वाल समाचार 1902, गढ़वाली 1905, पुरुषार्थ 1917, तरुण कुमाऊँ 1922।' },
+    { n: 78, t: 'गढ़वाल राज्य की आय: बदरीनाथ मंदिर कोष से ऋण, "डाँड" और "भेंट"', href: '/history/parmar-dynasty/', lbl: 'परमार राजवंश' },
+    { n: 79, t: 'पांडुकेश्वर ताम्रपत्र: कत्यूरी अधिकारी और उनके काम', href: '/history/kartikeyapur-katyuri/', lbl: 'कत्यूरी राजवंश' },
+    { n: 80, t: 'आपदा प्रबंधन का पहला प्रयास करने वाला ब्रिटिश कमिश्नर' },
+    { n: 81, t: 'शिल्पकार और उनके शिल्प: ओड, बाड़ई, चिम्यार, टमोटा' },
+    { n: 83, t: 'गोरखा काल: नकद लगान, रुहेलखंड में दास-विक्रय, "कठुवा"', href: '/history/gorkha-rule/', lbl: 'गोरखा शासन' },
+  ] },
+  { id: 'bhugol', name: 'भूगोल और जनांकिकी', color: '#15803d', qs: [
+    { n: 98, t: 'MCT और MBT किन हिमालयी खंडों को अलग करते हैं', ans: 'a', why: 'केवल 1 सही: MCT बृहत को लघु हिमालय से अलग करता है; MBT लघु हिमालय को शिवालिक से।', href: '/geography/himalaya-formation-geology/', lbl: 'हिमालय का निर्माण' },
+    { n: 99, t: 'जनगणना 2011: सबसे अधिक जनसंख्या वाली जनजाति', ans: 'd', why: 'थारू।', href: '/gk/uttarakhand-sanskriti-janjatiyan/', lbl: 'जनजातियाँ' },
+    { n: 100, t: 'मनेरी भाली जलविद्युत परियोजना किस नदी पर', ans: 'c', why: 'भागीरथी (उत्तरकाशी)।', href: '/geography/rivers-drainage/', lbl: 'नदियाँ और अपवाह' },
+    { n: 102, t: 'किस ज़िले की सीमा सबसे अधिक ज़िलों से लगती है', ans: 'b', why: 'पौड़ी गढ़वाल: 7 ज़िले (हरिद्वार, देहरादून, टिहरी, रुद्रप्रयाग, चमोली, अल्मोड़ा, नैनीताल)।', href: '/gk/districts/pauri-garhwal/', lbl: 'पौड़ी गढ़वाल' },
+    { n: 103, t: 'सूक्ष्म-जलवायु दशाएँ और उच्चावच की विविधता (अभिकथन-कारण)', ans: 'd', why: 'दोनों सही, और उच्चावच की विविधता ही सूक्ष्म-जलवायु का कारण है।', href: '/geography/climate/', lbl: 'जलवायु' },
+    { n: 104, t: 'जनगणना 2011: सबसे अधिक साक्षरता वाला ज़िला', ans: 'a', why: 'देहरादून (84.25%)।', href: '/geography/population-settlement/#ghanatva', lbl: 'जनसंख्या अध्याय' },
+    { n: 105, t: 'उत्तराखंड की जनजाति: थारू, संथाल, नागा', ans: 'a', why: 'केवल थारू।', href: '/gk/uttarakhand-sanskriti-janjatiyan/', lbl: 'जनजातियाँ' },
+    { n: 106, t: 'हिमनद–ज़िला: दूनागिरी, गंगोत्री, पिंडारी, मिलम', ans: 'a', why: 'दूनागिरी–चमोली, गंगोत्री–उत्तरकाशी, पिंडारी–बागेश्वर, मिलम–पिथौरागढ़।', href: '/geography/glaciers/', lbl: 'हिमनद' },
+    { n: 107, t: 'वर्तमान में स्थानीय नगरीय निकायों की संख्या' },
+    { n: 108, t: 'उत्तराखंड-हिमाचल की सीमा बनाने वाली नदी', ans: 'b', why: 'टोंस।', href: '/geography/rivers-drainage/', lbl: 'नदियाँ और अपवाह' },
+    { n: 109, t: 'बागेश्वर के झिरौली क्षेत्र का मुख्य खनिज', href: '/gk/districts/bageshwar/', lbl: 'बागेश्वर ज़िला' },
+    { n: 110, t: 'राष्ट्रीय उद्यान–ज़िला: गोविंद, नंदा देवी, राजाजी, नैना देवी पक्षी संरक्षण क्षेत्र', ans: 'b', why: 'गोविंद–उत्तरकाशी, नंदा देवी–चमोली, राजाजी–हरिद्वार, नैना देवी–नैनीताल।', href: '/geography/biodiversity-protected-areas/', lbl: 'जैव विविधता' },
+    { n: 111, t: 'उत्तराखंड में राष्ट्रीय उद्यानों की संख्या', ans: 'c', why: '6: कॉर्बेट, राजाजी, नंदा देवी, फूलों की घाटी, गंगोत्री, गोविंद।', href: '/geography/biodiversity-protected-areas/', lbl: 'जैव विविधता' },
+    { n: 112, t: 'USDMA: राज्य सरकार का निकाय, आपदा प्रबंधन की नोडल संस्था', href: '/geography/disasters-environment/#prabandhan', lbl: 'आपदा प्रबंधन' },
+    { n: 116, t: 'गर्म जल स्रोत किस स्थान पर नहीं: यमुनोत्री, बद्रीनाथ, हेमकुंड, गौरीकुंड', ans: 'c', why: 'हेमकुंड (हिमनदीय झील); बाक़ी तीनों पर तप्त कुंड हैं।' },
+    { n: 117, t: 'तोलछा, ब्यांसी, जौहारी उप-समूह किस जनजाति के', ans: 'c', why: 'भोटिया।', href: '/gk/uttarakhand-sanskriti-janjatiyan/', lbl: 'जनजातियाँ' },
+  ] },
+  { id: 'prashasan', name: 'प्रशासन, कानून और राज्य योजनाएँ', color: '#4338ca', qs: [
+    { n: 136, t: 'उत्तराखंड लोकायुक्त: दूसरा राज्य, दायरा, पहले लोकायुक्त', href: '/polity/special-laws/', lbl: 'उत्तराखंड के ख़ास कानून' },
+    { n: 137, t: 'योजना–शुरुआत: ज्ञान कोष, अटल खाद्यान्न, कौशल विकास मिशन, पलायन रोकथाम', href: '/gk/uttarakhand-yojanayen/', lbl: 'योजनाएँ' },
+    { n: 138, t: 'पंचायती राज अधिनियम 2016: न्याय पंचायतों की धारा' },
+    { n: 139, t: 'मुख्यमंत्री "लीप अर्न वाइल यू लर्न" योजना' },
+    { n: 142, t: 'राज्य विधिक सेवा प्राधिकरण: निःशुल्क सहायता, गठन 20 मार्च 2002 (अभिकथन-कारण)', href: '/polity/judiciary/', lbl: 'उच्च न्यायालय और अदालतें' },
+  ] },
+];
+
+const ALL = AREAS.flatMap((a) => a.qs);
+const TOTAL = ALL.length;
+const withAns = ALL.filter((q) => q.ans).length;
+const linked = ALL.filter((q) => q.href).length;
+const maxN = Math.max(...AREAS.map((a) => a.qs.length));
+
+const faq = [
+  { q: 'UKPSC अपर PCS प्रारंभिक 2026 में उत्तराखंड से कितने प्रश्न आए?', a: `सामान्य अध्ययन के 150 प्रश्नों में से ${TOTAL} प्रश्न सीधे उत्तराखंड पर थे (लगभग ${Math.round((TOTAL / 150) * 100)}%)। इनमें अर्थव्यवस्था-बजट, इतिहास, भूगोल-जनांकिकी, सामयिक घटनाएँ और प्रशासन शामिल हैं।` },
+  { q: 'क्या यहाँ दिए उत्तर आधिकारिक हैं?', a: 'नहीं। ये हमारे विश्लेषण पर आधारित संभावित उत्तर हैं और केवल उन्हीं प्रश्नों के दिए गए हैं जिनका तथ्य स्पष्ट है। आयोग की आधिकारिक उत्तर कुंजी आने पर उसी को अंतिम मानें।' },
+  { q: 'लोअर PCS 2026 की तैयारी में यह विश्लेषण कैसे काम आएगा?', a: 'लोअर PCS प्रारंभिक भी इसी आयोग की परीक्षा है। बजट-आर्थिक सर्वेक्षण, जनगणना 2011, ज़िला-नदी-हिमनद-उद्यान के मिलान, कालक्रम और राज्य के कानूनों की धाराएँ — यही ढाँचा वहाँ भी अपेक्षित है।' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'अपर PCS 2026 प्रारंभिक विश्लेषण', item: 'https://pahadpariksha.in/exams/upper-pcs-2026-prelims-analysis/' } ] },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'UKPSC अपर PCS प्रारंभिक 2026: उत्तराखंड खंड का प्रश्नवार विश्लेषण', datePublished: '2026-11-29', dateModified: '2026-11-29', inLanguage: 'hi', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+
+const patterns = [
+  ['सरकारी दस्तावेज़ ही स्रोत', 'शुरुआती 12 प्रश्न मानव विकास रिपोर्ट 2019, बजट 2026-27 (प्राप्तियाँ, FRBM, SANTULAN), स्वास्थ्य संकेतक, GEP और योजनाओं के दिशानिर्देशों से सीधे बने हैं। बजट भाषण और आर्थिक सर्वेक्षण पढ़ना अब विकल्प नहीं।'],
+  ['जनगणना 2011 के "सबसे अधिक" वाले तथ्य', 'सबसे अधिक लिंगानुपात (अल्मोड़ा), साक्षरता (देहरादून), सबसे बड़ी जनजाति (थारू), भोटिया के उप-समूह। ज़िलेवार रैंकिंग याद रखना सबसे सस्ता अंक है।'],
+  ['मिलान: ज़िला, नदी, हिमनद, उद्यान', 'परियोजना–नदी, हिमनद–ज़िला, राष्ट्रीय उद्यान–ज़िला, सीमा बनाने वाली नदी। मानचित्र के साथ पढ़ा हो तो ये प्रश्न सेकंडों में हल होते हैं।'],
+  ['कालक्रम पर ज़ोर', 'टिहरी रियासत, आंग्ल-गोरखा युद्ध, राज्य गठन से UCC तक, योजनाओं की शुरुआत की तिथियाँ। केवल वर्ष नहीं, घटनाओं का क्रम भी याद रखें।'],
+  ['इतिहास शोध-ग्रंथों के स्तर का', 'पांडुकेश्वर ताम्रपत्र के अधिकारी, "अमोघभूति" पर इतिहासकारों का मत, कुणिंद मुद्राओं के स्थल, बदरीनाथ मंदिर कोष से ऋण, गोरखा काल के "कठुवा"। सामान्य नोट्स से आगे की पढ़ाई चाहिए।'],
+  ['कानून की धारा तक', 'पंचायती राज अधिनियम 2016 में न्याय पंचायत की धारा, विधिक सेवा प्राधिकरण की स्थापना तिथि और धारा, लोकायुक्त, नगरीय निकायों की वर्तमान संख्या।'],
+  ['2026 की उत्तराखंड ख़बरें', 'लीची का इटली निर्यात, दिल्ली-देहरादून कॉरिडोर, जल जीवन मिशन 2.0 MoU, दून विश्वविद्यालय में ब्रिक्स सम्मेलन, ई-उन्नत पोर्टल। राज्य की सरकारी प्रेस विज्ञप्तियाँ नियमित पढ़ें।'],
+  ['कथन और अभिकथन-कारण प्रारूप', 'ज़्यादातर प्रश्न "कौन-सा/से कथन सही है" या अभिकथन-कारण वाले हैं। एक भी कथन का तथ्य कच्चा हो तो विकल्प उलझते हैं, इसलिए आंशिक नहीं, पूरी जानकारी चाहिए।'],
+];
+---
+<Base title="UKPSC अपर PCS 2026 प्रारंभिक: उत्तराखंड खंड का विश्लेषण" description={`UKPSC अपर PCS प्रारंभिक परीक्षा (29 नवंबर 2026) के उत्तराखंड से जुड़े ${TOTAL} प्रश्नों का विषयवार विश्लेषण: पैटर्न, संभावित उत्तर, और हर प्रश्न का तैयारी पेज। लोअर PCS 2026 के लिए सीख।`} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › अपर PCS 2026 विश्लेषण</nav>
+
+  <header class="ah">
+    <p class="ak">UKPSC · सम्मिलित राज्य सिविल/प्रवर अधीनस्थ सेवा · प्रारंभिक परीक्षा · 29 नवंबर 2026</p>
+    <h1>अपर PCS 2026 प्रारंभिक: <span>उत्तराखंड खंड का विश्लेषण</span></h1>
+    <p>सामान्य अध्ययन प्रश्नपत्र के 150 में से <b>{TOTAL} प्रश्न</b> सीधे उत्तराखंड पर थे। नीचे हर प्रश्न का विषय, जहाँ तथ्य स्पष्ट है वहाँ संभावित उत्तर, और उस विषय को पढ़ने का पेज दिया गया है।</p>
+    <div class="ast">
+      <div><b>{TOTAL}/150</b><span>उत्तराखंड के प्रश्न (~{Math.round((TOTAL / 150) * 100)}%)</span></div>
+      <div><b>{AREAS.length}</b><span>विषय-क्षेत्र</span></div>
+      <div><b>{withAns}</b><span>प्रश्नों के संभावित उत्तर</span></div>
+      <div><b>{linked}</b><span>प्रश्नों का विषय इस साइट पर</span></div>
+    </div>
+  </header>
+
+  <p>तुलना के लिए: <a href="/pyq/upper-pcs-2025-pre/">अपर PCS प्रारंभिक 2025</a> (29 जून 2025) से हमने उत्तराखंड के <b>44 प्रश्न</b> आधिकारिक उत्तर कुंजी के साथ संकलित किए थे; इस बार यह संख्या <b>{TOTAL}</b> है। यानी राज्य खंड का वज़न बढ़ा है।</p>
+
+  <div class="box-trap"><strong>उत्तरों के बारे में</strong>प्रश्न क्रमांक <b>सीरीज़-C (हिंदी)</b> के अनुसार हैं; अन्य सीरीज़ में क्रम अलग होगा। संभावित उत्तर केवल उन्हीं प्रश्नों के दिए हैं जिनका तथ्य स्पष्ट है। आयोग की <b>आधिकारिक उत्तर कुंजी</b> आने पर उसी को अंतिम मानें; कुंजी जारी होते ही ये प्रश्न आधिकारिक उत्तरों के साथ <a href="/pyq/">पिछले वर्षों के प्रश्न</a> खंड में जोड़े जाएँगे।</div>
+
+  <h2 id="vitaran">विषयवार वितरण</h2>
+  <figure class="diagram">
+    <svg viewBox={`0 0 900 ${AREAS.length * 46 + 20}`} role="img" aria-labelledby="dist-t"><title id="dist-t">अपर PCS 2026 में उत्तराखंड के प्रश्नों का विषयवार वितरण</title>
+      <rect width="900" height={AREAS.length * 46 + 20} fill="#f8fafc"/>
+      {AREAS.map((a, i) => (
+        <g>
+          <text x="292" y={38 + i * 46} font-size="15" text-anchor="end" fill="#1f2937">{a.name}</text>
+          <rect x="304" y={20 + i * 46} width={(500 * a.qs.length) / maxN} height="26" rx="4" fill={a.color}/>
+          <text x={312 + (500 * a.qs.length) / maxN} y={38 + i * 46} font-size="15" font-weight="800" fill="#1f2937">{a.qs.length}</text>
+        </g>
+      ))}
+    </svg>
+    <figcaption>भूगोल-जनांकिकी, इतिहास और अर्थव्यवस्था-बजट मिलकर उत्तराखंड खंड का लगभग 80% हैं।<span class="cr">चित्र: पहाड़ परीक्षा · आधार: प्रश्नपत्र सीरीज़-C</span></figcaption>
+  </figure>
+
+  <h2 id="pariksha-drishti">परीक्षक क्या परख रहा है: 8 पैटर्न</h2>
+  <div class="pat">{patterns.map(([h, p], i) => <div><b><span>{i + 1}</span>{h}</b><p>{p}</p></div>)}</div>
+
+  <h2 id="prashn">प्रश्नवार सूची</h2>
+  <nav class="jmp">{AREAS.map((a) => <a href={`#${a.id}`} style={`--c:${a.color}`}>{a.name} ({a.qs.length})</a>)}</nav>
+  {AREAS.map((a) => (
+    <section id={a.id} class="area" style={`--c:${a.color}`}>
+      <h3>{a.name} <small>{a.qs.length} प्रश्न</small></h3>
+      <div class="table-wrap"><table class="qt">
+        <thead><tr><th>प्र.</th><th>विषय</th><th>संभावित उत्तर</th><th>पढ़ें</th></tr></thead>
+        <tbody>{a.qs.map((q) => (
+          <tr>
+            <td class="qn">{q.n}</td>
+            <td>{q.t}{q.why && <small class="why">{q.why}</small>}</td>
+            <td class="an">{q.ans ? <b>({q.ans})</b> : <span class="wait">कुंजी देखें</span>}</td>
+            <td>{q.href ? <a href={q.href}>{q.lbl}</a> : <span class="muted">—</span>}</td>
+          </tr>
+        ))}</tbody>
+      </table></div>
+    </section>
+  ))}
+
+  <h2 id="lower-pcs">लोअर PCS 2026 (27 दिसंबर) के लिए सीख</h2>
+  <ol class="steps">
+    <li><b>बजट 2026-27 और आर्थिक सर्वेक्षण</b>प्राप्तियों के मद, घाटे, ऋण-सीमा और बजट की थीम को तालिका बनाकर याद करें। शुरुआत: <a href="/gk/uttarakhand-varsh-2025-26/">उत्तराखंड वर्ष 2025–26</a>, <a href="/gk/uttarakhand-arthvyavastha/">अर्थव्यवस्था</a>।</li>
+    <li><b>जनगणना 2011 की रैंकिंग</b>हर मापदंड में सबसे अधिक और सबसे कम ज़िला: <a href="/geography/population-settlement/">जनसंख्या, बस्तियाँ और पलायन</a>, <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना</a>।</li>
+    <li><b>मिलान वाली सूचियाँ</b>परियोजना–नदी, हिमनद–ज़िला, उद्यान–ज़िला: <a href="/geography/rivers-drainage/">नदियाँ</a>, <a href="/geography/glaciers/">हिमनद</a>, <a href="/geography/biodiversity-protected-areas/">संरक्षित क्षेत्र</a>।</li>
+    <li><b>कालक्रम</b>टिहरी रियासत, गोरखा युद्ध, राज्य निर्माण के बाद की घटनाएँ: <a href="/history/">इतिहास शृंखला</a>।</li>
+    <li><b>राज्य के कानून और योजनाएँ</b>अधिनियमों की प्रमुख धाराएँ और योजनाओं की शुरुआत-तिथि: <a href="/polity/special-laws/">ख़ास कानून</a>, <a href="/gk/uttarakhand-yojanayen/">योजनाएँ</a>।</li>
+  </ol>
+  <p><a class="cta" href="/exams/lower-pcs-2026/">लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी →</a></p>
+
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+</Base>
+
+<style>
+  .ah { background: linear-gradient(135deg, #1e1b4b, #3730a3 60%, #0f766e); color: #e0e7ff; border-radius: 18px; padding: 24px; margin: 8px 0 14px; }
+  .ak { margin: 0 0 6px; font-size: .82rem; font-weight: 700; color: #c7d2fe; }
+  .ah h1 { color: #fff; margin: 0 0 8px; }
+  .ah h1 span { color: #fdba74; }
+  .ah > p { margin: 0 0 14px; max-width: 780px; }
+  .ast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .ast div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 12px; padding: 10px 12px; }
+  .ast b { display: block; font-size: 1.45rem; color: #fff; }
+  .ast span { font-size: .8rem; }
+  .pat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .pat div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .pat b { display: flex; gap: 8px; align-items: center; color: #312e81; }
+  .pat b span { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #4338ca; color: #fff; font-size: .8rem; display: grid; place-items: center; }
+  .pat p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; }
+  .jmp { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .jmp a { border: 1px solid var(--c); color: var(--c); border-radius: 999px; padding: 4px 12px; text-decoration: none; font-size: .9rem; background: #fff; }
+  .area h3 { border-left: 5px solid var(--c); padding-left: 10px; margin: 22px 0 8px; scroll-margin-top: 130px; }
+  .area h3 small { color: var(--muted); font-weight: 400; font-size: .85rem; }
+  .qt td { vertical-align: top; }
+  .qt .qn { font-weight: 800; color: var(--c); width: 44px; }
+  .qt .an { white-space: nowrap; text-align: center; }
+  .qt .an b { color: #15803d; }
+  .qt .why { display: block; color: var(--muted); font-size: .85rem; margin-top: 3px; }
+  .wait { font-size: .8rem; color: var(--muted); }
+  .cta { display: inline-block; background: var(--green); color: #fff; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--green); }
+  .faq p { margin: 8px 0 0; }
+  @media (max-width: 760px) { .ast { grid-template-columns: repeat(2, 1fr); } .qt .an { white-space: normal; } }
+</style>

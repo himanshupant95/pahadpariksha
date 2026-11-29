@@ -34,6 +34,7 @@ const kumaon = ['नैनीताल', 'अल्मोड़ा', 'पिथ�
 const todayISO = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
 const nextExams = UKPSC_CAL.filter(([iso]) => iso >= todayISO).slice(0, 4);
 const latest = [
+  { href: '/exams/upper-pcs-2026-prelims-analysis/', tag: 'पेपर विश्लेषण · UKPSC', t: 'अपर PCS 2026 प्रारंभिक: उत्तराखंड खंड के 52 प्रश्नों का विश्लेषण, पैटर्न और संभावित उत्तर', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/geography/population-settlement/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की जनसंख्या और पलायन: जनगणना 2011, घटते ज़िले, 1,792 घोस्ट विलेज, पलायन आयोग, जनगणना 2027', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/geography/disasters-environment/', tag: 'नया अध्याय · लोअर PCS', t: 'आपदाएँ और पर्यावरण आंदोलन: भूस्खलन, भूकंप, बादल फटना, केदारनाथ 2013, चिपको, मैती, नौले-धारे', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/geography/agriculture-land-use/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की कृषि, बागवानी और पशुपालन: फ़सलें, जोतें, सिंचाई, सेब-कीवी, मिलेट नीति, मंडियाँ', img: '/images/uttarakhand-hills-thumb.webp' },
