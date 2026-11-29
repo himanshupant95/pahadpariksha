@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { PAPERS } from '../../data/pyq';
-import { lssCounts, SI_POSTS } from '../../data/exams';
+import { lssCounts, SI_POSTS, UKPSC_CAL, UKPSC_CAL_URL } from '../../data/exams';
+const todayISO = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
 const lc = lssCounts();
 const siTotal = SI_POSTS.reduce((a, p) => a + p[2], 0);
 const sssc = ['कनिष्ठ सहायक / आशुलिपिक (JA/Steno)', 'पटवारी / लेखपाल', 'ग्राम विकास अधिकारी (VDO) / ग्राम पंचायत विकास अधिकारी (VPDO)', 'वन आरक्षी (Forest Guard)', 'पुलिस आरक्षी / उपनिरीक्षक'];
@@ -17,7 +18,7 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
     <a class="xc lpcs" href="/exams/lower-pcs-2026/">
       <small>UKPSC · लोअर PCS 2026</small>
       <strong>लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी</strong>
-      <p>54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {lc.total} टॉपिक, जिनमें {lc.live} तैयार।</p>
+      <p>प्रारंभिक परीक्षा <b>27 दिसंबर 2026</b> (संभावित) · 54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {lc.total} टॉपिक, जिनमें {lc.live} तैयार।</p>
       <span>तैयारी पेज खोलें →</span>
     </a>
     <a class="xc si" href="/exams/uttarakhand-police-si/">
@@ -27,6 +28,13 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
       <span>पूरी जानकारी देखें →</span>
     </a>
   </div>
+
+  <h2 id="ukpsc-calendar">UKPSC परीक्षा कैलेंडर 2026-27</h2>
+  <p>आयोग का अद्यतन कैलेंडर (पत्रांक 128/2026-27, हरिद्वार, 23 नवंबर 2026)। सभी तिथियाँ <b>संभावित</b> हैं; आयोग इनमें बदलाव कर सकता है। <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">मूल PDF देखें</a>।</p>
+  <div class="table-wrap"><table class="cal">
+    <thead><tr><th>संभावित तिथि</th><th>परीक्षा</th><th>विभाग</th></tr></thead>
+    <tbody>{UKPSC_CAL.map(([iso, d, e, dep]) => <tr class={iso < todayISO ? 'past' : iso === todayISO ? 'today' : undefined}><td><b>{d}</b>{iso === todayISO && <span class="tg">आज</span>}</td><td>{e.includes('लोअर PCS') ? <a href="/exams/lower-pcs-2026/">{e}</a> : e}</td><td>{dep}</td></tr>)}</tbody>
+  </table></div>
 
   <h2>UKSSSC: उत्तराखंड अधीनस्थ सेवा चयन आयोग</h2>
   <p>समूह "ग" के पदों की भर्ती। आधिकारिक वेबसाइट: <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a></p>
@@ -49,6 +57,9 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
 </Base>
 <style>
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .cal tr.past { opacity: .5; }
+  .cal tr.today td { background: #fef9c3; }
+  .cal .tg { margin-left: 6px; font-size: .72rem; font-weight: 800; background: #ca8a04; color: #fff; border-radius: 6px; padding: 1px 6px; }
   .xcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 12px 0 26px; }
   .xc { display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 18px; color: #fff; text-decoration: none; box-shadow: 0 8px 22px rgba(15, 23, 42, .18); transition: transform .15s; }
   .xc:hover { transform: translateY(-3px); }

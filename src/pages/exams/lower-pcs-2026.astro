@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { LSS_UNITS, lssCounts } from '../../data/exams';
+import { LSS_UNITS, lssCounts, UKPSC_CAL_URL } from '../../data/exams';
+const EXAM = Date.parse('2026-12-27T10:00:00+05:30');
+const daysLeft = Math.ceil((EXAM - Date.now()) / 86400e3);
 import { PAPERS } from '../../data/pyq';
 
 const { live, total } = lssCounts();
@@ -27,6 +29,7 @@ const schema = [
       <h1>लोअर PCS 2026 <span>उत्तराखंड खंड की पूरी तैयारी</span></h1>
       <p>सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा परीक्षा के प्रारंभिक पाठ्यक्रम में उत्तराखंड से जुड़ी इकाइयाँ (5 से 10) — हर विषय सरल हिंदी में, सरकारी स्रोतों और अभ्यास क्विज़ के साथ।</p>
       <div class="chips">
+        <span>प्रारंभिक <b>27 दिसंबर 2026</b>{daysLeft > 0 ? ` · ${daysLeft} दिन बाक़ी` : ''}</span>
         <span><b>54</b> पद</span><span><b>150</b> प्रश्न · 2 घंटे</span><span><b>¼</b> ऋणात्मक अंक</span><span>आयु <b>21–42</b></span>
       </div>
     </div>
@@ -63,7 +66,7 @@ const schema = [
         <tr><th>ऑनलाइन आवेदन</th><td>6 नवंबर से <b>26 नवंबर 2026</b> (बंद)</td></tr>
         <tr><th>आवेदन में सुधार</th><td><b>3 से 12 दिसंबर 2026</b> (सिर्फ़ एक बार)</td></tr>
         <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
-        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td>आयोग की वेबसाइट पर घोषणा देखें: <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> · हमारी <a href="/notices/">सूचनाएँ</a></td></tr>
+        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (संभावित) — UKPSC का अद्यतन <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">परीक्षा कैलेंडर</a>, पत्रांक 128/2026-27, 23 नवंबर 2026 · पूरा कैलेंडर: <a href="/exams/#ukpsc-calendar">यहाँ</a></td></tr>
       </tbody>
     </table></div>
     <div class="st3">

@@ -1,4 +1,5 @@
 ---
+import { UKPSC_CAL } from '../data/exams';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import DailyQuestion from '../components/DailyQuestion.astro';
@@ -30,6 +31,8 @@ const topics = [
 const garhwal = ['देहरादून', 'हरिद्वार', 'टिहरी गढ़वाल', 'उत्तरकाशी', 'चमोली', 'रुद्रप्रयाग', 'पौड़ी गढ़वाल'];
 const districtPages: Record<string, string> = { 'देहरादून': '/gk/districts/dehradun/', 'हरिद्वार': '/gk/districts/haridwar/', 'नैनीताल': '/gk/districts/nainital/', 'अल्मोड़ा': '/gk/districts/almora/', 'पौड़ी गढ़वाल': '/gk/districts/pauri-garhwal/', 'टिहरी गढ़वाल': '/gk/districts/tehri-garhwal/', 'ऊधम सिंह नगर': '/gk/districts/udham-singh-nagar/', 'चमोली': '/gk/districts/chamoli/', 'पिथौरागढ़': '/gk/districts/pithoragarh/', 'उत्तरकाशी': '/gk/districts/uttarkashi/', 'रुद्रप्रयाग': '/gk/districts/rudraprayag/', 'बागेश्वर': '/gk/districts/bageshwar/', 'चंपावत': '/gk/districts/champawat/' };
 const kumaon = ['नैनीताल', 'अल्मोड़ा', 'पिथौरागढ़', 'बागेश्वर', 'चंपावत', 'ऊधम सिंह नगर'];
+const todayISO = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+const nextExams = UKPSC_CAL.filter(([iso]) => iso >= todayISO).slice(0, 4);
 const latest = [
   { href: '/geography/agriculture-land-use/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की कृषि, बागवानी और पशुपालन: फ़सलें, जोतें, सिंचाई, सेब-कीवी, मिलेट नीति, मंडियाँ', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/gk/uttarakhand-arthvyavastha/', tag: 'नया अध्याय · लोअर PCS', t: 'उत्तराखंड की अर्थव्यवस्था: GSDP, बजट, उद्योग, ऊर्जा, पर्यटन, खनिज और सभी 29 GI टैग', img: '/images/uttarakhand-hills-thumb.webp' },
@@ -103,6 +106,13 @@ const latest = [
     <a href="/exams/lower-pcs-2026/"><small>UKPSC</small><strong>लोअर PCS 2026: उत्तराखंड खंड</strong><span>→</span></a>
     <a href="/exams/uttarakhand-police-si/"><small>UKSSSC</small><strong>उत्तराखंड पुलिस SI 2026</strong><span>→</span></a>
   </nav>
+  {nextExams.length > 0 && (
+    <section class="upx" aria-labelledby="upx-h">
+      <h2 id="upx-h">UKPSC की आगामी परीक्षाएँ</h2>
+      <ul>{nextExams.map(([iso, d, e]) => <li class={iso === todayISO ? 'today' : undefined}><b>{d}</b><span>{e.includes('लोअर PCS') ? <a href="/exams/lower-pcs-2026/">{e}</a> : e}</span>{iso === todayISO && <em>आज</em>}</li>)}</ul>
+      <p><a href="/exams/#ukpsc-calendar">पूरा परीक्षा कैलेंडर 2026-27 →</a> <small>तिथियाँ संभावित, स्रोत: UKPSC</small></p>
+    </section>
+  )}
 
   <div class="two-col">
     <div>
@@ -138,6 +148,16 @@ const latest = [
 </Base>
 
 <style>
+  .upx { margin: 0 0 22px; padding: 14px 16px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
+  .upx h2 { margin: 0 0 8px; font-size: 1.1rem; }
+  .upx ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .upx li { display: grid; grid-template-columns: 170px 1fr auto; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: .93rem; }
+  .upx li.today { background: #fef9c3; border-radius: 8px; padding: 6px 8px; }
+  .upx b { color: #4338ca; }
+  .upx em { font-style: normal; font-size: .72rem; font-weight: 800; color: #fff; background: #ca8a04; border-radius: 6px; padding: 1px 6px; }
+  .upx p { margin: 8px 0 0; font-size: .88rem; }
+  .upx p small { color: var(--muted); margin-left: 6px; }
+  @media (max-width: 560px) { .upx li { grid-template-columns: 1fr; gap: 2px; } }
   .exam-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 22px 0; }
   .exam-strip a { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 14px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); text-decoration: none; color: inherit; }
   .exam-strip small { font-size: .72rem; font-weight: 800; color: #fff; background: #4338ca; border-radius: 6px; padding: 2px 7px; }
