@@ -116,7 +116,7 @@ export const GROUPS: FactGroup[] = [
       {
         t: '<b>बजट 2026-27:</b> मुख्यमंत्री पुष्कर सिंह धामी ने 9 मार्च 2026 को <b>₹1,11,703.21 करोड़</b> का बजट रखा, जो 2025-26 (₹1,01,175 करोड़) से लगभग 10% बड़ा है। 27 अक्टूबर 2026 को गैरसैंण में ₹7,844.18 करोड़ का अनुपूरक बजट आया, जिससे कुल आकार <b>₹1,19,547.39 करोड़</b> हो गया।',
         src: [
-          { t: 'PRS — Uttarakhand Budget Analysis 2026-27', u: 'https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27' },
+          { t: 'बजट निदेशालय, उत्तराखंड — बजट 2026-27 (बजट एक दृष्टि में)', u: 'https://budget.uk.gov.in/budget-2026-27/' },
           { t: 'Devdiscourse — अनुपूरक बजट', u: 'https://www.devdiscourse.com/article/headlines/3998049-uttarakhand-state-budget-expands-to-rs-119-lakh-crore-major-boost-for-farmers-infrastructurelocal-bodies' },
         ],
       },

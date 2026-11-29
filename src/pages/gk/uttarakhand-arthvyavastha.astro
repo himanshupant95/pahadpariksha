@@ -5,7 +5,7 @@ import Quiz from '../../components/Quiz.astro';
 import questions from '../../data/quizzes/arthvyavastha.json';
 
 // LSS-2026 prelims unit 10 + mains "Economy of Uttarakhand". Numbers: Economic Survey 2025-26 (via Business Standard),
-// PRS budget analysis 2026-27, CEA, IBM, Tourism Dept (press), GI Registry (ipindia). Checked 21 Nov 2026.
+// Budget at a Glance 2026-27 (Budget Directorate), DES advance estimates & Economic Survey 2025-26, CEA, IBM, Tourism Dept (press), GI Registry (ipindia). Checked 21 Nov 2026.
 const CHECKED = '21 नवंबर 2026';
 const toc: [string, string][] = [
   ['ek-nazar', 'एक नज़र में'], ['dhancha', 'अर्थव्यवस्था का ढाँचा'], ['bajat', 'बजट: कमाई और ख़र्च'], ['udyog', 'उद्योग और निवेश'],
@@ -49,15 +49,15 @@ const GI_LIST: GI[] = [
 const giBy = (c: string) => GI_LIST.filter((g) => g[1] === c).length;
 
 const faq = [
-  { q: 'उत्तराखंड की प्रति व्यक्ति आय कितनी है?', a: 'राज्य के आर्थिक सर्वेक्षण 2025-26 के अनुसार 2024-25 में ₹2,73,921। PRS के बजट विश्लेषण में "प्रति व्यक्ति GSDP" ₹2,96,012 लिखा है, जो अलग पैमाना है।' },
-  { q: 'उत्तराखंड की अर्थव्यवस्था में सबसे बड़ा हिस्सा किस क्षेत्र का है?', a: 'सेवा क्षेत्र का, लगभग 49%। फिर उद्योग/विनिर्माण लगभग 41% और कृषि लगभग 10% (2024-25, वर्तमान मूल्य)।' },
+  { q: 'उत्तराखंड की प्रति व्यक्ति आय कितनी है?', a: 'अर्थ एवं संख्या निदेशालय के अग्रिम अनुमान (आर्थिक सर्वेक्षण 2025-26) के अनुसार 2025-26 में ₹2,73,921 (प्रति व्यक्ति NSDP, वर्तमान मूल्य)। प्रति व्यक्ति GSDP ₹3,19,760 है, जो अलग पैमाना है।' },
+  { q: 'उत्तराखंड की अर्थव्यवस्था में सबसे बड़ा हिस्सा किस क्षेत्र का है?', a: 'वर्तमान मूल्यों पर 2025-26 (अग्रिम अनुमान) में द्वितीयक क्षेत्र (उद्योग) का हिस्सा सबसे बड़ा, 42.98%; फिर तृतीयक (सेवा) 41.95% और प्राथमिक (कृषि, वन, खनन) 7.29%। बाकी लगभग 7.8% शुद्ध उत्पाद कर है। अकेली गतिविधि में विनिर्माण (29.10%) सबसे आगे।' },
   { q: 'उत्तराखंड के कितने उत्पादों को GI टैग मिला है?', a: '29। दिसंबर 2023 तक 27 थे; नवंबर 2025 में बेडू और बद्री गाय के घी को GI मिला। राज्य का पहला GI तेजपत्ता (2016) था।' },
   { q: '2025 में उत्तराखंड में कितने पर्यटक आए?', a: 'पर्यटन विभाग के अनुसार 6,03,21,194, जिनमें 1,92,533 विदेशी थे। राज्य बनने के बाद पहली बार 6 करोड़ पार। सबसे ज़्यादा हरिद्वार (लगभग 3.42 करोड़)।' },
 ];
 
-// "एक रुपया" coins. Base = net expenditure ₹83,543 cr (BE 2026-27, excl. debt repayment), PRS.
+// "एक रुपया" coins. Base = net expenditure ₹83,542.58 cr = total 1,11,703.21 − debt repayment 28,160.63 (Budget at a Glance 2026-27).
 // आता है: own tax 25,913; grants 18,491; central share 17,415; non-tax 5,707; fiscal deficit (borrowing etc.) 15,989 (+27 non-debt cap.)
-// जाता है: salaries 22,105; pension 11,137; interest 7,929; capital outlay 18,153 + loans 400; other revenue exp. 23,817
+// जाता है: pay 10,786.98 + DA 7,107.48 = 17,894.46; pension 10,631.50; interest 7,929.40; capital outlay 18,152.73 + loans 400.41; rest 28,534.08
 // Paise by largest-remainder rounding so each coin sums to 100.
 type Slice = [string, number, string];
 const RUP_IN: Slice[] = [
@@ -65,8 +65,8 @@ const RUP_IN: Slice[] = [
   ['केंद्रीय करों में हिस्सा', 21, '#0ea5e9'], ['उधार और अन्य देनदारियाँ', 19, '#f59e0b'], ['करेतर राजस्व', 7, '#94a3b8'],
 ];
 const RUP_OUT: Slice[] = [
-  ['वेतन', 26, '#dc2626'], ['पेंशन', 13, '#ea580c'], ['ब्याज', 10, '#a16207'],
-  ['पूँजीगत ख़र्च (सड़क, भवन, ऋण)', 22, '#16a34a'], ['योजनाएँ और अन्य राजस्व ख़र्च', 29, '#7c3aed'],
+  ['वेतन और महँगाई भत्ता', 21, '#dc2626'], ['पेंशन', 13, '#ea580c'], ['ब्याज', 10, '#a16207'],
+  ['पूँजीगत ख़र्च (सड़क, भवन, ऋण)', 22, '#16a34a'], ['योजनाएँ, अन्य भत्ते और अन्य राजस्व ख़र्च', 34, '#7c3aed'],
 ];
 const pt = (r: number, a: number) => [100 + r * Math.sin(a), 100 - r * Math.cos(a)].map((v) => v.toFixed(2));
 const arcs = (sl: Slice[]) => {
@@ -97,7 +97,7 @@ const COINS = [
     <h2>यह अध्याय क्यों</h2>
     <ul>
       <li>लोअर PCS प्रारंभिक की <b>इकाई 10</b> (आर्थिक और प्राकृतिक संसाधन) और मुख्य परीक्षा का पूरा खंड <b>"Economy of Uttarakhand"</b> इसी पर है।</li>
-      <li>आँकड़े राज्य के <b>आर्थिक सर्वेक्षण 2025-26</b>, बजट 2026-27 के <b>PRS विश्लेषण</b>, केंद्रीय विद्युत प्राधिकरण, भारतीय खान ब्यूरो, पर्यटन विभाग और <b>GI रजिस्ट्री</b> से हैं। हर आँकड़े के साथ छोटी संख्या (जैसे <sup class="ref"><a href="#s1">1</a></sup>) नीचे दिए स्रोत से जोड़ती है।</li>
+      <li>आँकड़े राज्य के <b>आर्थिक सर्वेक्षण 2025-26</b>, बजट 2026-27 के <b>सरकारी बजट दस्तावेज़</b> (बजट एक दृष्टि में), केंद्रीय विद्युत प्राधिकरण, भारतीय खान ब्यूरो, पर्यटन विभाग और <b>GI रजिस्ट्री</b> से हैं। हर आँकड़े के साथ छोटी संख्या (जैसे <sup class="ref"><a href="#s1">1</a></sup>) नीचे दिए स्रोत से जोड़ती है।</li>
       <li>जाँच: {CHECKED}। नया बजट या आर्थिक सर्वेक्षण आने पर ये आँकड़े बदलेंगे।</li>
     </ul>
   </div>
@@ -105,38 +105,40 @@ const COINS = [
 
   <h2 id="ek-nazar">1. एक नज़र में</h2>
   <div class="stat-grid">
-    <div><b>₹3.82 लाख करोड़</b><span>GSDP 2024-25 (वर्तमान मूल्य) <sup class="ref"><a href="#s1">1</a></sup></span></div>
-    <div><b>₹2,73,921</b><span>प्रति व्यक्ति आय 2024-25 <sup class="ref"><a href="#s1">1</a></sup></span></div>
-    <div><b>49 : 41 : 10</b><span>सेवा : उद्योग : कृषि (% हिस्सा) <sup class="ref"><a href="#s2">2</a></sup></span></div>
-    <div><b>₹1.12 लाख करोड़</b><span>बजट 2026-27 (मूल) <sup class="ref"><a href="#s2">2</a></sup></span></div>
+    <div><b>₹3.82 लाख करोड़</b><span>GSDP 2025-26 (अग्रिम अनुमान, वर्तमान मूल्य) <sup class="ref"><a href="#s3">3</a></sup></span></div>
+    <div><b>₹2,73,921</b><span>प्रति व्यक्ति आय 2025-26 (अग्रिम अनुमान) <sup class="ref"><a href="#s3">3</a></sup></span></div>
+    <div><b>43 : 42 : 7</b><span>उद्योग : सेवा : कृषि (GSDP में %, 2025-26) <sup class="ref"><a href="#s3">3</a></sup></span></div>
+    <div><b>₹1.12 लाख करोड़</b><span>बजट 2026-27 (मूल: ₹1,11,703.21 करोड़) <sup class="ref"><a href="#s2">2</a></sup></span></div>
     <div><b>6.03 करोड़</b><span>पर्यटक और तीर्थयात्री, 2025 <sup class="ref"><a href="#s8">8</a></sup></span></div>
     <div><b>29</b><span>GI उत्पाद <sup class="ref"><a href="#s14">14</a></sup><sup class="ref"><a href="#s16">16</a></sup></span></div>
   </div>
 
   <h2 id="dhancha">2. अर्थव्यवस्था का ढाँचा</h2>
-  <p>किसी राज्य में एक साल में बनी सभी वस्तुओं और सेवाओं का कुल मूल्य <b>GSDP</b> (सकल राज्य घरेलू उत्पाद) कहलाता है। उत्तराखंड का GSDP 2021-22 में ₹2.54 लाख करोड़ था, जो 2024-25 में बढ़कर <b>₹3.82 लाख करोड़</b> हो गया <sup class="ref"><a href="#s1">1</a></sup>। 2026-27 के लिए अनुमान <b>₹4,27,716 करोड़</b> है <sup class="ref"><a href="#s2">2</a></sup>।</p>
-  <div class="sbar" role="img" aria-label="GSDP में हिस्सा: सेवा 49%, उद्योग 41%, कृषि 10%">
-    <span class="sv" style="flex:49">सेवा <b>49%</b></span><span class="ud" style="flex:41">उद्योग <b>41%</b></span><span class="kr" style="flex:10"><b>10%</b></span>
+  <p>किसी राज्य में एक साल में बनी सभी वस्तुओं और सेवाओं का कुल मूल्य <b>GSDP</b> (सकल राज्य घरेलू उत्पाद) कहलाता है। उत्तराखंड का GSDP 2021-22 में ₹2.54 लाख करोड़ था, जो 2025-26 (अग्रिम अनुमान) में बढ़कर <b>₹3,81,889 करोड़</b> (लगभग ₹3.82 लाख करोड़) हो गया <sup class="ref"><a href="#s1">1</a></sup><sup class="ref"><a href="#s3">3</a></sup>।</p>
+  <div class="sbar" role="img" aria-label="GSDP में हिस्सा 2025-26: उद्योग 43%, सेवा 42%, कृषि 7%, शुद्ध कर 8%">
+    <span class="ud" style="flex:43">उद्योग <b>43%</b></span><span class="sv" style="flex:42">सेवा <b>42%</b></span><span class="kr" style="flex:7"><b>7%</b></span><span class="tx" style="flex:8">कर</span>
   </div>
-  <p class="legend"><i class="sv"></i> सेवा &nbsp; <i class="ud"></i> उद्योग &nbsp; <i class="kr"></i> कृषि — GSDP में हिस्सा, 2024-25</p>
+  <p class="legend"><i class="ud"></i> उद्योग &nbsp; <i class="sv"></i> सेवा &nbsp; <i class="kr"></i> कृषि &nbsp; <i class="tx"></i> शुद्ध उत्पाद कर — GSDP में हिस्सा, 2025-26 (वर्तमान मूल्य)</p>
   <div class="table-wrap"><table>
-    <thead><tr><th>क्षेत्र</th><th>हिस्सा (2024-25)</th><th>इसमें क्या आता है</th></tr></thead>
+    <thead><tr><th>क्षेत्र</th><th>हिस्सा (2025-26)</th><th>इसमें क्या आता है</th></tr></thead>
     <tbody>
-      <tr><td><b>सेवा (तृतीयक)</b></td><td><b>49%</b></td><td>पर्यटन, होटल, परिवहन, व्यापार, बैंक, सरकारी सेवाएँ</td></tr>
-      <tr><td><b>उद्योग/विनिर्माण (द्वितीयक)</b></td><td><b>41%</b></td><td>फ़ैक्ट्रियाँ (ज़्यादातर मैदानी ज़िलों में), बिजली, निर्माण</td></tr>
-      <tr><td><b>कृषि (प्राथमिक)</b></td><td><b>10%</b></td><td>खेती, बागवानी, पशुपालन, वन, मछली</td></tr>
+      <tr><td><b>उद्योग (द्वितीयक)</b></td><td><b>42.98%</b></td><td>विनिर्माण 29.10%, निर्माण 9.76%, बिजली-गैस-जल 4.12%</td></tr>
+      <tr><td><b>सेवा (तृतीयक)</b></td><td><b>41.95%</b></td><td>व्यापार, होटल व रेस्तराँ 14.78%, परिवहन व संचार 7.51%, लोक प्रशासन, बैंक, अचल संपत्ति</td></tr>
+      <tr><td><b>कृषि (प्राथमिक)</b></td><td><b>7.29%</b></td><td>खेती, पशुपालन, वन, मछली 6.46% + खनन 0.83%</td></tr>
+      <tr><td>शुद्ध उत्पाद कर</td><td>7.78%</td><td>उत्पाद कर 8.44% − सब्सिडी 0.65%</td></tr>
     </tbody>
   </table></div>
-  <p class="small">स्रोत: PRS का बजट विश्लेषण 2026-27, वर्तमान मूल्यों पर <sup class="ref"><a href="#s2">2</a></sup>।</p>
+  <p class="small">स्रोत: अर्थ एवं संख्या निदेशालय, उत्तराखंड — राज्य घरेलू उत्पाद के प्रथम अग्रिम अनुमान, तालिका 19 (वर्तमान मूल्य, आधार वर्ष 2011-12) <sup class="ref"><a href="#s3">3</a></sup>।</p>
+  <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>कई किताबों में "सेवा क्षेत्र सबसे बड़ा" लिखा मिलता है। सरकारी अग्रिम अनुमान 2025-26 में वर्तमान मूल्यों पर <b>उद्योग (42.98%)</b> सेवा (41.95%) से थोड़ा आगे है, और अकेली गतिविधि में <b>विनिर्माण</b> (29.10%) सबसे बड़ा। प्रश्न में वर्ष और "वर्तमान/स्थिर मूल्य" ज़रूर देखें।</div>
   <h3>विकास के दूसरे पैमाने (आर्थिक सर्वेक्षण 2025-26)</h3>
   <ul>
-    <li><b>आर्थिक वृद्धि दर</b> 2024-25 में 7.23%; 2026-27 के लिए अनुमान 8.2% <sup class="ref"><a href="#s1">1</a></sup><sup class="ref"><a href="#s3">3</a></sup>।</li>
+    <li><b>आर्थिक वृद्धि दर</b> 2025-26 में 7.23% (स्थिर मूल्य; वर्तमान मूल्य पर 9.74%); 2026-27 के लिए अनुमान 8.2% <sup class="ref"><a href="#s1">1</a></sup><sup class="ref"><a href="#s3">3</a></sup>।</li>
     <li><b>बहुआयामी गरीबी</b> 2021-22 के 9.7% से घटकर 2024-25 में <b>6.92%</b> <sup class="ref"><a href="#s1">1</a></sup>।</li>
     <li><b>मानव विकास सूचकांक (HDI)</b> 0.722 (2024-25); 2001 में यह 0.247 था <sup class="ref"><a href="#s1">1</a></sup>।</li>
     <li><b>श्रम बल भागीदारी दर</b> 60.1% से बढ़कर 64.4% <sup class="ref"><a href="#s1">1</a></sup>।</li>
     <li><b>शिशु मृत्यु दर</b> 20, <b>मातृ मृत्यु दर</b> 91, <b>औसत आयु</b> 73 साल <sup class="ref"><a href="#s1">1</a></sup>।</li>
   </ul>
-  <div class="box-trap"><strong>दो अलग "प्रति व्यक्ति" आँकड़े</strong>आर्थिक सर्वेक्षण की <b>प्रति व्यक्ति आय</b> ₹2,73,921 है <sup class="ref"><a href="#s1">1</a></sup>। PRS ने <b>प्रति व्यक्ति GSDP</b> ₹2,96,012 (2024-25) बताया है, जबकि पूरे भारत का प्रति व्यक्ति GDP ₹2,34,859 है <sup class="ref"><a href="#s2">2</a></sup>। प्रति व्यक्ति आय शुद्ध उत्पाद (NSDP) से निकलती है, प्रति व्यक्ति GSDP सकल उत्पाद से। प्रश्न में जो शब्द हो, वही आँकड़ा चुनें।</div>
+  <div class="box-trap"><strong>दो अलग "प्रति व्यक्ति" आँकड़े</strong>2025-26 (अग्रिम अनुमान) में <b>प्रति व्यक्ति आय</b> (प्रति व्यक्ति NSDP) ₹2,73,921 है, जबकि <b>प्रति व्यक्ति GSDP</b> ₹3,19,760 <sup class="ref"><a href="#s3">3</a></sup>। प्रति व्यक्ति आय शुद्ध उत्पाद (NSDP) से निकलती है, प्रति व्यक्ति GSDP सकल उत्पाद से। प्रश्न में जो शब्द हो, वही आँकड़ा चुनें।</div>
 
   <h2 id="bajat">3. बजट: सरकार की कमाई और ख़र्च</h2>
   <p>बजट 2026-27 <b>9 मार्च 2026</b> को भराड़ीसैंण (गैरसैंण) में पेश हुआ। कुल आकार <b>₹1,11,703 करोड़</b>, जिसमें ₹28,161 करोड़ पुराना कर्ज़ चुकाना भी शामिल है <sup class="ref"><a href="#s2">2</a></sup>। पूरे साल की बजट घटनाएँ <a href="/gk/uttarakhand-varsh-2025-26/#bajat">वर्ष 2025–26</a> पेज पर हैं।</p>
@@ -162,39 +164,38 @@ const COINS = [
       </figure>
     ))}
   </div>
-  <p class="small">आधार: शुद्ध व्यय ₹83,543 करोड़ (बजट अनुमान 2026-27, कर्ज़ की वापसी छोड़कर)। ₹1.12 लाख करोड़ के कुल बजट में ₹28,161 करोड़ पुराने कर्ज़ की वापसी है, जिसमें RBI से लिया अल्पकालिक अग्रिम (WMA) ₹21,000 करोड़ भी शामिल है। "उधार" वाला हिस्सा राजकोषीय घाटे के बराबर है<sup class="ref"><a href="#s2">2</a></sup>।</p>
+  <p class="small">आधार: शुद्ध व्यय ₹83,542.58 करोड़ (बजट अनुमान 2026-27 का कुल व्यय ₹1,11,703.21 करोड़, उसमें से पुराने कर्ज़ की वापसी ₹28,160.63 करोड़ घटाकर; इस वापसी में RBI से लिया अल्पकालिक अग्रिम (WMA) ₹21,000 करोड़ भी है)। "उधार और अन्य देनदारियाँ" वाला हिस्सा उधार की कुल ज़रूरत (लगभग ₹15,989 करोड़) है, जिसमें SASCI के ब्याज-मुक्त ऋण भी शामिल हैं; बजट का राजकोषीय घाटा इन्हें छोड़कर ₹12,579.70 करोड़ है <sup class="ref"><a href="#s2">2</a></sup>।</p>
   <div class="two">
     <div class="card in">
       <h3>पैसा कहाँ से आता है</h3>
       <ul>
-        <li>राजस्व प्राप्ति ₹67,526 करोड़: इसमें <b>47%</b> राज्य के अपने स्रोतों से और <b>53%</b> केंद्र से <sup class="ref"><a href="#s2">2</a></sup>।</li>
-        <li>राज्य का अपना कर ₹25,913 करोड़; इसमें सबसे बड़ा हिस्सा <b>राज्य GST</b> (₹12,200 करोड़, लगभग 47%) का <sup class="ref"><a href="#s2">2</a></sup>।</li>
-        <li>फिर <b>आबकारी</b> ₹5,384 करोड़, <b>स्टांप और पंजीकरण</b> ₹3,092 करोड़, <b>VAT</b> ₹2,652 करोड़ <sup class="ref"><a href="#s2">2</a></sup>।</li>
-        <li>16वें वित्त आयोग में केंद्रीय करों में उत्तराखंड का हिस्सा <b>1.14%</b> (2026-31), पहले 1.12% <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>राजस्व प्राप्ति <b>₹67,525.77 करोड़</b>: इसमें लगभग <b>47%</b> राज्य के अपने स्रोतों से (कर ₹25,912.86 + करेतर ₹5,707.17 करोड़) और <b>53%</b> केंद्र से (करों में हिस्सा ₹17,414.57 + अनुदान ₹18,491.17 करोड़) <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>उधार: ₹42,590 करोड़, जिसमें RBI से अल्पकालिक अग्रिम (WMA) ₹21,000 करोड़ भी है <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>16वें वित्त आयोग (2026-31) में केंद्रीय करों के विभाज्य पूल में उत्तराखंड का हिस्सा <b>1.141%</b>; 15वें आयोग में 1.118% था <sup class="ref"><a href="#s21">21</a></sup>।</li>
       </ul>
     </div>
     <div class="card out">
       <h3>पैसा कहाँ जाता है</h3>
       <ul>
-        <li>सबसे ज़्यादा <b>शिक्षा</b> पर: कुल ख़र्च का 15.9% (₹13,201 करोड़) <sup class="ref"><a href="#s2">2</a></sup>।</li>
-        <li>फिर कृषि 7.3%, ग्रामीण विकास 6.7%, स्वास्थ्य 5.9%, पुलिस 4% <sup class="ref"><a href="#s2">2</a></sup>।</li>
-        <li>वेतन, पेंशन और ब्याज जैसे बँधे ख़र्च राजस्व प्राप्ति का <b>61%</b> <sup class="ref"><a href="#s2">2</a></sup>।</li>
-        <li>पूँजीगत ख़र्च (सड़क, भवन जैसी संपत्ति) ₹18,153 करोड़, 22% ज़्यादा <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>विभागों में बड़ा अनुदान <b>शिक्षा, खेल, युवा कल्याण व संस्कृति</b>: ₹12,660.60 करोड़ (कुल बजट का 11.3%) <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>फिर चिकित्सा व परिवार कल्याण ₹4,546.47, ग्रामीण विकास ₹3,860.22, लोक निर्माण ₹3,645.68, पुलिस व जेल ₹3,524.70, कृषि व अनुसंधान ₹1,495.82 करोड़ <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>बँधे ख़र्च: वेतन व महँगाई भत्ता ₹17,894 + पेंशन ₹10,632 + ब्याज ₹7,929 करोड़ = लगभग ₹36,455 करोड़, यानी राजस्व प्राप्ति का लगभग <b>54%</b> <sup class="ref"><a href="#s2">2</a></sup>।</li>
+        <li>पूँजीगत परिव्यय (सड़क, भवन जैसी संपत्ति) <b>₹18,152.73 करोड़</b> <sup class="ref"><a href="#s2">2</a></sup>।</li>
       </ul>
     </div>
   </div>
   <div class="table-wrap"><table>
     <thead><tr><th>राजकोषीय संकेतक (2026-27 बजट अनुमान)</th><th>आँकड़ा</th></tr></thead>
     <tbody>
-      <tr><td>राजकोषीय घाटा</td><td>₹15,989 करोड़, GSDP का <b>3.7%</b> <sup class="ref"><a href="#s2">2</a></sup></td></tr>
-      <tr><td>राजस्व अधिशेष</td><td>₹2,536 करोड़, GSDP का 0.6% <sup class="ref"><a href="#s2">2</a></sup></td></tr>
-      <tr><td>कुल बकाया देनदारी (कर्ज़)</td><td>GSDP का <b>28.5%</b> <sup class="ref"><a href="#s2">2</a></sup></td></tr>
-      <tr><td>सरकारी पदों में रिक्ति</td><td>2.39 लाख स्वीकृत पदों में से 66,317 (28%) ख़ाली, मार्च 2025 <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>कुल व्यय</td><td>₹1,11,703.21 करोड़ (इसमें पुराने कर्ज़ की वापसी ₹28,160.63 करोड़) <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>राजस्व अधिशेष</td><td><b>₹2,536.33 करोड़</b> <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>राजकोषीय घाटा</td><td><b>₹12,579.70 करोड़</b> (SASCI ऋण छोड़कर) <sup class="ref"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>प्राथमिक घाटा</td><td>₹4,650.30 करोड़ (राजकोषीय घाटा − ब्याज) <sup class="ref"><a href="#s2">2</a></sup></td></tr>
     </tbody>
   </table></div>
 
   <h3 id="prapti-kram">राजस्व प्राप्तियों के चार मद: छोटे से बड़े क्रम में</h3>
-  <p>परीक्षा में मदों को "बढ़ते क्रम" में लगाने को कहा जाता है। बजट अनुमान 2026-27 के आँकड़े याद रखिए <sup class="ref"><a href="#s2">2</a></sup>:</p>
+  <p>परीक्षा में मदों को "बढ़ते क्रम" में लगाने को कहा जाता है। बजट अनुमान 2026-27 (बजट एक दृष्टि में) के आँकड़े याद रखिए <sup class="ref"><a href="#s2">2</a></sup>:</p>
   <div class="hbars" role="img" aria-label="राजस्व प्राप्तियाँ बढ़ते क्रम में (₹ करोड़)">
     <div class="hb"><span class="hl">करेतर राजस्व</span><span class="ht"><i style="width:22.0%;background:#94a3b8"></i></span><b>5,707</b></div>
     <div class="hb"><span class="hl">केंद्रीय करों में हिस्सा</span><span class="ht"><i style="width:67.2%;background:#38bdf8"></i></span><b>17,415</b></div>
@@ -230,11 +231,11 @@ const COINS = [
   <h3 id="frbm">FRBM अधिनियम: तीन कसौटियाँ</h3>
   <p>उत्तराखंड राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) अधिनियम <b>2005</b> सरकार को कर्ज़ और घाटे की सीमा में रखता है। राज्य के बजट दस्तावेज़ हर साल तीन बातों पर अनुपालन दिखाते हैं <sup class="ref"><a href="#s2">2</a></sup>:</p>
   <ol class="crit">
-    <li><b>राजस्व आधिक्य</b> (Revenue surplus): राजस्व प्राप्ति, राजस्व व्यय से अधिक हो — 2026-27 में ₹2,536 करोड़ (GSDP का 0.6%)।</li>
-    <li><b>राजकोषीय घाटा</b> GSDP के <b>3%</b> की सीमा में।</li>
-    <li><b>लोक ऋण</b> GSDP के <b>32.5%</b> की सीमा में (2026-27 में बकाया देनदारी लगभग 28.5%)।</li>
+    <li><b>राजस्व आधिक्य</b> (Revenue surplus): राजस्व प्राप्ति, राजस्व व्यय से अधिक हो — 2026-27 में ₹2,536.33 करोड़।</li>
+    <li><b>राजकोषीय घाटा</b> GSDP के <b>3%</b> की सीमा में — बजट में ₹12,579.70 करोड़।</li>
+    <li><b>लोक ऋण</b> GSDP के <b>32.5%</b> की सीमा में।</li>
   </ol>
-  <div class="box-myth"><strong><span class="tag myth">दो आँकड़े, एक कारण</span></strong>PRS के विश्लेषण में राजकोषीय घाटा GSDP का 3.7% दिखता है, जबकि राज्य का बजट इसे 3% सीमा के भीतर बताता है। अंतर इसलिए है कि केंद्र से पूँजीगत व्यय के लिए मिलने वाले <b>50 वर्षीय ब्याज-मुक्त ऋण</b> (2026-27 में लगभग ₹2,110 करोड़) उधार की सीमा गिनते समय अलग रखे जाते हैं <sup class="ref"><a href="#s2">2</a></sup>। परीक्षा में राज्य के बजट दस्तावेज़ वाली स्थिति (तीनों कसौटियों का अनुपालन) मानकर चलें।</div>
+  <div class="box-myth"><strong><span class="tag myth">दो आँकड़े, एक कारण</span></strong>बजट दस्तावेज़ राजकोषीय घाटा ₹12,579.70 करोड़ दिखाता है। इसमें केंद्र की <b>पूँजीगत निवेश हेतु राज्यों को विशेष सहायता (SASCI)</b> के 50 वर्षीय ब्याज-मुक्त ऋण नहीं गिने जाते। अगर शुद्ध व्यय (₹83,542.58 करोड़) में से सारी ग़ैर-ऋण प्राप्तियाँ (₹67,553.12 करोड़) घटाएँ, तो उधार की कुल ज़रूरत लगभग ₹15,989 करोड़ आती है; कुछ विश्लेषण इसी बड़े आँकड़े को घाटा मानकर उसे GSDP के 3% से ऊपर बताते हैं <sup class="ref"><a href="#s2">2</a></sup>। परीक्षा में राज्य के बजट दस्तावेज़ वाली स्थिति (तीनों कसौटियों का अनुपालन) मानकर चलें।</div>
 
   <h3 id="manav-vikas">मानव विकास, स्वास्थ्य और "हरित GDP"</h3>
   <ul>
@@ -341,9 +342,9 @@ const COINS = [
 
   <h2>स्रोत</h2>
   <ol class="sources">
-    <li id="s1">Business Standard (6.3.2026): Uttarakhand Economic Survey 2025-26 के आँकड़े (GSDP, प्रति व्यक्ति आय, MPI, HDI, LFPR, MSME, स्टार्टअप, कृषि, पर्यटन, शिक्षा) — <a href="https://www.business-standard.com/economy/news/uttarakhand-gsdp-rises-fy25-economic-survey-growth-fy27-126030600295_1.html" rel="nofollow noopener" target="_blank">business-standard.com</a></li>
-    <li id="s2">PRS Legislative Research: Uttarakhand Budget Analysis 2026-27 — <a href="https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27" rel="nofollow noopener" target="_blank">prsindia.org</a></li>
-    <li id="s3">NCAER: Economic Survey 2025-26, Uttarakhand (वृद्धि दर) — <a href="https://ncaer.org/project/economic-survey-2025-26-uttarakhand/" rel="nofollow noopener" target="_blank">ncaer.org</a></li>
+    <li id="s1">अर्थ एवं संख्या निदेशालय, नियोजन विभाग, उत्तराखंड: आर्थिक सर्वेक्षण 2025-26 (GSDP, MPI, HDI, LFPR, MSME, स्टार्टअप, कृषि, पर्यटन, शिक्षा) — <a href="https://des.uk.gov.in/economic-survey/" rel="nofollow noopener" target="_blank">des.uk.gov.in</a></li>
+    <li id="s2">बजट निदेशालय, उत्तराखंड सरकार: बजट 2026-27 — बजट एक दृष्टि में (Budget at a Glance) और अनुदानवार व्यय — <a href="https://budget.uk.gov.in/budget-2026-27/" rel="nofollow noopener" target="_blank">budget.uk.gov.in</a>; <a href="https://cdnbbsr.s3waas.gov.in/s3c65d7bd70fe3e5e3a2f3de681edc193d/uploads/2026/03/202603091170424764.pdf" rel="nofollow noopener" target="_blank">PDF</a></li>
+    <li id="s3">अर्थ एवं संख्या निदेशालय, उत्तराखंड: राज्य घरेलू उत्पाद के प्रथम अग्रिम अनुमान 2025-26 (GSDP, वृद्धि दर, प्रति व्यक्ति आय, क्षेत्रवार हिस्सा — तालिका 19) — <a href="https://cdnbbsr.s3waas.gov.in/s3a9365bd906e11324065c35be476beb0c/uploads/2026/04/202604221836084485.pdf" rel="nofollow noopener" target="_blank">PDF</a></li>
     <li id="s4">उत्तरांचल औद्योगिक नीति 2003 (मार्च 2002 का विशेष पैकेज) — <a href="https://chemindia.chemicals.gov.in/Policiespdf/Uttranchal%20Industrial%20Policy%202003.pdf" rel="nofollow noopener" target="_blank">chemicals.gov.in</a></li>
     <li id="s5">SIIDCUL: परिचय (2002, 7 एकीकृत औद्योगिक क्षेत्र) — <a href="https://siidcul.com" rel="nofollow noopener" target="_blank">siidcul.com</a>; एरोमा पार्क — <a href="https://www.siidcul.com/uploads/images/news/news_2244254_Success%20Projects.pdf" rel="nofollow noopener" target="_blank">SIIDCUL PDF</a></li>
     <li id="s6">ग्लोबल इन्वेस्टर्स समिट 2023: 1,779 MoU, ₹3.56 लाख करोड़ — <a href="https://www.pioneeredge.in/?p=125620" rel="nofollow noopener" target="_blank">Pioneer (20.12.2023)</a>; ₹1 लाख करोड़ ग्राउंडिंग — <a href="https://www.theweek.in/wire-updates/business/2025/07/18/dcm87-uttarakhand-investment.html" rel="nofollow noopener" target="_blank">PTI (18.7.2025)</a>; आलोचना — <a href="https://www.newslaundry.com/2026/07/08/when-psus-fertiliser-shops-and-flour-mills-became-uttarakhands-investors-after-global-summit" rel="nofollow noopener" target="_blank">Newslaundry (8.7.2026)</a></li>
@@ -361,6 +362,7 @@ const COINS = [
     <li id="s18">मानव विकास संस्थान (IHD): उत्तराखंड मानव विकास रिपोर्ट 2019, योजना विभाग, उत्तराखंड सरकार — <a href="https://oldwebsite.ihdindia.org/pdf/UttarakhandHDR.pdf" rel="nofollow noopener" target="_blank">ihdindia.org (PDF)</a></li>
     <li id="s19">बजट 2026-27 का SANTULAN ढाँचा — <a href="https://www.impriindia.com/?p=75156" rel="nofollow noopener" target="_blank">IMPRI</a>; <a href="https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles" rel="nofollow noopener" target="_blank">ANI (9.3.2026)</a></li>
     <li id="s20">GEP सूचकांक की शुरुआत (19.7.2024) — <a href="https://www.newsonair.gov.in/uttarakhand-launches-worlds-first-gross-environmental-product-index/" rel="nofollow noopener" target="_blank">आकाशवाणी</a>; <a href="https://www.latestly.com/agency-news/latest-news-ukhand-introduces-gross-environment-product-index-6123017.html" rel="nofollow noopener" target="_blank">PTI</a></li>
+      <li id="s21">सोलहवाँ वित्त आयोग: रिपोर्ट 2026-31, खंड I (राज्यवार हिस्सा) — <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf" rel="nofollow noopener" target="_blank">indiabudget.gov.in</a></li>
   </ol>
 </Article>
 
@@ -386,7 +388,7 @@ const COINS = [
 
   .sbar { display: flex; height: 40px; border-radius: 10px; overflow: hidden; margin: 14px 0 4px; font-size: .88rem; color: #fff; }
   .sbar span { display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
-  .sv { background: #0f766e; } .ud { background: #2563eb; } .kr { background: #d97706; }
+  .sv { background: #0f766e; } .ud { background: #2563eb; } .kr { background: #d97706; } .tx { background: #94a3b8; }
   .legend { font-size: .85rem; color: #475569; margin: 4px 0 12px; }
   .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
 
