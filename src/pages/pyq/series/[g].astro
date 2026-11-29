@@ -1,0 +1,205 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { GROUPS, byGroup, seriesHref, SOURCES, type Group, type GroupId } from '../../../data/pyq-series';
+import { SITE } from '../../../data/site';
+
+export function getStaticPaths() {
+  return GROUPS.map((g) => ({ params: { g: g.id }, props: { g } }));
+}
+const { g } = Astro.props as { g: Group };
+const qs = byGroup(g.id as GroupId);
+const tags = [...new Set(qs.map((q) => q.t))].map((t) => [t, qs.filter((q) => q.t === t).length] as const).sort((a, b) => b[1] - a[1]);
+const srcs = SOURCES.filter((s) => qs.some((q) => q.src.slug === s.slug)).map((s) => [s, qs.filter((q) => q.src.slug === s.slug).length] as const);
+const i = GROUPS.findIndex((x) => x.id === g.id);
+const prev = GROUPS[(i + GROUPS.length - 1) % GROUPS.length], next = GROUPS[(i + 1) % GROUPS.length];
+const L = ['a', 'b', 'c', 'd'];
+const BADGE = { official: ['आधिकारिक कुंजी', 'b-off'], confirmed: ['स्रोत से पुष्ट', 'b-ok'], probable: ['संभावित उत्तर', 'b-pr'] } as const;
+const title = `उत्तराखंड ${g.short} PYQ: UKPSC के ${qs.length} प्रश्न, उत्तर सहित`;
+const url = new URL(seriesHref(g.id), SITE.url).href;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'PYQ सीरीज़', item: SITE.url + '/pyq/series/' },
+    { '@type': 'ListItem', position: 3, name: g.t, item: url } ] },
+];
+---
+<Base title={title} description={`UKPSC की ${srcs.length} परीक्षाओं में उत्तराखंड ${g.t} से पूछे गए ${qs.length} प्रश्न एक जगह: अभ्यास मोड, उत्तर, व्याख्या और पढ़ने के लिंक। Upper PCS 2026 के नए प्रश्न भी।`} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/pyq/series/">PYQ सीरीज़</a> › <span>{g.t}</span></nav>
+
+  <header class="band" style={`--c:${g.c}`}>
+    <span class="ic">{g.icon}</span>
+    <div>
+      <h1>{g.t}: पिछले वर्षों के प्रश्न</h1>
+      <p>{g.d}। UKPSC की {srcs.length} परीक्षाओं से <b>{qs.length} प्रश्न</b>, सबसे नए पेपर से शुरू।</p>
+      <p class="read">पहले पढ़ें: {g.read.map(([h, l], k) => <>{k > 0 && ' · '}<a href={h}>{l}</a></>)}</p>
+    </div>
+  </header>
+
+  <div class="bar" id="bar">
+    <div class="score"><b id="sc">0</b>/<span id="tr">0</span> सही <small id="pc"></small><button type="button" id="reset">फिर से</button></div>
+    <label class="sel">परीक्षा:
+      <select id="fsrc">
+        <option value="">सभी ({qs.length})</option>
+        {srcs.map(([s, n]) => <option value={s.slug}>{s.short} ({n})</option>)}
+      </select>
+    </label>
+    <label class="tog"><input type="checkbox" id="showall" /> सभी उत्तर दिखाएँ</label>
+  </div>
+  <div class="chips" id="chips">
+    <button type="button" class="on" data-t="">सभी</button>
+    {tags.map(([t, n]) => <button type="button" data-t={t}>{t} <small>{n}</small></button>)}
+  </div>
+  <p class="hint">विकल्प पर टैप करें: सही-गलत तुरंत दिखेगा, साथ में व्याख्या। स्कोर इसी पेज पर रहता है।</p>
+
+  <ol class="qs" id="qs">
+    {qs.map((q, k) => (
+      <li id={q.id} data-src={q.src.slug} data-t={q.t} data-a={q.a ?? -1}>
+        <div class="meta">
+          <span class="num">{k + 1}</span>
+          <a class="paper" href={q.src.href}>{q.src.short}</a>
+          <span class="tag">{q.t}</span>
+          <span class={`b ${BADGE[q.status][1]}`}>{BADGE[q.status][0]}</span>
+        </div>
+        <p class="qq">{q.q}</p>
+        {q.st && <ul class="st">{q.st.map(([lab, v]) => <li><b>{lab}</b> {v}</li>)}</ul>}
+        {q.m && (
+          <div class="mtw"><table class="mt">
+            <thead><tr><th>सूची-I ({q.m.h[0]})</th><th>सूची-II ({q.m.h[1]})</th></tr></thead>
+            <tbody>{q.m.a.map((x, j) => <tr><td>{x}</td><td>{q.m!.b[j] ?? ''}</td></tr>)}</tbody>
+          </table></div>
+        )}
+        {q.tail && <p class="qq tail">{q.tail}</p>}
+        <div class="opts">{q.o.map((o, j) => <button type="button" data-i={j}><b>({L[j]})</b> {o}</button>)}</div>
+        <details>
+          <summary>उत्तर और व्याख्या</summary>
+          {q.a === null
+            ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया (Deleted)।</p>
+            : <p class="ans">उत्तर: ({L[q.a]}) {q.o[q.a]}</p>}
+          {q.e && <p class="ex">{q.e}</p>}
+          <p class="foot">
+            मूल प्रश्नपत्र में क्र. {q.n} · {q.src.date}
+            {q.link && <> · <a href={q.link}>{q.lbl ?? 'विस्तार से पढ़ें'} →</a></>}
+          </p>
+        </details>
+      </li>
+    ))}
+  </ol>
+  <p class="empty" id="empty" hidden>इस फ़िल्टर में कोई प्रश्न नहीं।</p>
+
+  <div class="note">
+    <b>उत्तरों के बारे में:</b> 2025–26 के प्रश्नपत्रों के उत्तर UKPSC की आधिकारिक उत्तर कुंजी से हैं। Upper PCS 2026 (29 नवंबर 2026) की कुंजी अभी नहीं आई है; उसके उत्तर हमारे शोध पर आधारित हैं:
+    "स्रोत से पुष्ट" यानी सरकारी/प्राथमिक स्रोत से मिलान, "संभावित" यानी स्रोतों में मतभेद। आधिकारिक कुंजी आते ही इन्हें बदला जाएगा।
+  </div>
+
+  <nav class="pn">
+    <a href={seriesHref(prev.id)}>← {prev.icon} {prev.t}</a>
+    <a href="/pyq/series/">सभी विषय</a>
+    <a href={seriesHref(next.id)}>{next.icon} {next.t} →</a>
+  </nav>
+</Base>
+
+<script>
+  const list = document.getElementById('qs')!;
+  const items = [...list.querySelectorAll<HTMLLIElement>(':scope > li')];
+  const sc = document.getElementById('sc')!, tr = document.getElementById('tr')!, pc = document.getElementById('pc')!;
+  let right = 0, tried = 0;
+  const paint = () => { sc.textContent = String(right); tr.textContent = String(tried); pc.textContent = tried ? `(${Math.round((right / tried) * 100)}%)` : ''; };
+  const reveal = (li: HTMLLIElement, pick?: number) => {
+    const a = Number(li.dataset.a);
+    li.querySelectorAll<HTMLButtonElement>('.opts button').forEach((b) => {
+      const i = Number(b.dataset.i);
+      if (i === a) b.classList.add('ok');
+      if (pick !== undefined && i === pick && i !== a) b.classList.add('no');
+      b.disabled = true;
+    });
+    li.querySelector('details')!.open = true;
+  };
+  list.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.opts button');
+    if (!b || b.disabled) return;
+    const li = b.closest('li')!, pick = Number(b.dataset.i), a = Number(li.dataset.a);
+    if (a >= 0) { tried++; if (pick === a) right++; li.classList.add(pick === a ? 'right' : 'wrong'); }
+    reveal(li, pick); paint();
+  });
+  document.getElementById('reset')!.addEventListener('click', () => {
+    right = tried = 0; paint();
+    items.forEach((li) => { li.classList.remove('right', 'wrong'); li.querySelector('details')!.open = false;
+      li.querySelectorAll<HTMLButtonElement>('.opts button').forEach((b) => { b.disabled = false; b.classList.remove('ok', 'no'); }); });
+    (document.getElementById('showall') as HTMLInputElement).checked = false;
+  });
+  document.getElementById('showall')!.addEventListener('change', (e) => {
+    const on = (e.target as HTMLInputElement).checked;
+    items.forEach((li) => { if (on) reveal(li); else if (!li.classList.contains('right') && !li.classList.contains('wrong')) {
+      li.querySelector('details')!.open = false;
+      li.querySelectorAll<HTMLButtonElement>('.opts button').forEach((b) => { b.disabled = false; b.classList.remove('ok', 'no'); }); } });
+  });
+  let fT = '', fS = '';
+  const apply = () => {
+    let n = 0;
+    items.forEach((li) => { const show = (!fT || li.dataset.t === fT) && (!fS || li.dataset.src === fS); li.hidden = !show; if (show) n++; });
+    document.getElementById('empty')!.hidden = n > 0;
+  };
+  document.getElementById('chips')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+    document.querySelectorAll('#chips button').forEach((x) => x.classList.toggle('on', x === b));
+    fT = b.dataset.t ?? ''; apply();
+  });
+  document.getElementById('fsrc')!.addEventListener('change', (e) => { fS = (e.target as HTMLSelectElement).value; apply(); });
+</script>
+
+<style>
+  .crumbs { font-size: .88rem; color: var(--muted); }
+  .crumbs a { text-decoration: none; }
+  .band { display: flex; gap: 16px; align-items: flex-start; border-radius: 18px; padding: 20px 22px; margin: 10px 0 14px; color: #fff;
+    background: linear-gradient(135deg, var(--c), color-mix(in srgb, var(--c) 55%, #0f172a)); }
+  .band .ic { font-size: 2.6rem; line-height: 1; }
+  .band h1 { color: #fff; margin: 0 0 6px; font-size: 1.55rem; }
+  .band p { margin: 0 0 6px; color: rgba(255,255,255,.92); }
+  .band .read a { color: #fff; font-weight: 600; }
+  .bar { position: sticky; top: 64px; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 14px; box-shadow: 0 4px 14px rgba(15,23,42,.06); }
+  .score { font-size: 1.05rem; }
+  .score b { color: #15803d; font-size: 1.3rem; }
+  .score small { color: var(--muted); margin-left: 4px; }
+  .score button, .chips button { font: inherit; cursor: pointer; }
+  .score button { margin-left: 10px; border: 1px solid var(--line); background: #f8fafc; border-radius: 999px; padding: 2px 10px; font-size: .85rem; }
+  .sel select { font: inherit; padding: 3px 6px; border-radius: 8px; border: 1px solid var(--line); max-width: 220px; }
+  .sel, .tog { font-size: .92rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+  .chips button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 3px 12px; font-size: .9rem; }
+  .chips button small { color: var(--muted); }
+  .chips button.on { background: var(--green); border-color: var(--green); color: #fff; }
+  .chips button.on small { color: #d1fae5; }
+  .hint { font-size: .86rem; color: var(--muted); margin: 6px 0 4px; }
+  ol.qs { list-style: none; padding: 0; margin: 0; }
+  ol.qs > li { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin: 12px 0; scroll-margin-top: 140px; }
+  ol.qs > li.right { border-color: #86efac; box-shadow: inset 4px 0 0 #22c55e; }
+  ol.qs > li.wrong { border-color: #fca5a5; box-shadow: inset 4px 0 0 #ef4444; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .8rem; margin-bottom: 6px; }
+  .num { background: var(--green); color: #fff; font-weight: 700; border-radius: 8px; padding: 1px 8px; font-size: .85rem; }
+  .paper { color: #334155; text-decoration: none; border-bottom: 1px dotted #94a3b8; }
+  .tag { background: #f1f5f9; border-radius: 999px; padding: 1px 8px; color: #475569; }
+  .b { border-radius: 999px; padding: 1px 8px; font-weight: 600; }
+  .b-off { background: #dcfce7; color: #166534; } .b-ok { background: #e0f2fe; color: #075985; } .b-pr { background: #fef3c7; color: #92400e; }
+  .qq { margin: 4px 0; font-weight: 600; line-height: 1.6; }
+  .st { list-style: none; margin: 6px 0; padding: 8px 12px; background: #f8fafc; border-left: 3px solid #86efac; border-radius: 8px; }
+  .st li { margin: 4px 0; }
+  .mtw { overflow-x: auto; }
+  table.mt { margin: 6px 0 8px; font-size: .93rem; display: table; width: 100%; }
+  table.mt th { background: #f0fdf4; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 8px 0; }
+  .opts button { font: inherit; text-align: left; background: #f8fafc; border: 1px solid var(--line); border-radius: 10px; padding: 7px 10px; cursor: pointer; line-height: 1.45; color: var(--ink); }
+  .opts button:hover:not(:disabled) { border-color: var(--green-2); background: #f0fdf4; }
+  .opts button:disabled { cursor: default; }
+  .opts button.ok { background: #dcfce7; border-color: #22c55e; }
+  .opts button.no { background: #fee2e2; border-color: #ef4444; }
+  details summary { cursor: pointer; color: #166534; font-weight: 600; font-size: .92rem; }
+  .ans { font-weight: 700; color: #14532d; margin: 6px 0 2px; }
+  .ans.del { color: #b91c1c; }
+  .ex { margin: 4px 0; line-height: 1.65; }
+  .foot { font-size: .82rem; color: var(--muted); margin: 4px 0 0; }
+  .empty { text-align: center; color: var(--muted); }
+  .note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 10px 14px; font-size: .9rem; margin: 18px 0; }
+  .pn { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
+  .pn a { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; background: #fff; }
+  @media (max-width: 640px) { .opts { grid-template-columns: 1fr; } .band { flex-direction: column; gap: 6px; } .bar { top: 56px; } }
+</style>

@@ -1,6 +1,7 @@
 ---
 import Article from '../../layouts/Article.astro';
 import { PAPERS, TOTAL } from '../../data/pyq';
+import { STATS } from '../../data/pyq-series';
 
 const byTopic: Record<string, number> = {};
 PAPERS.forEach((p) => p.questions.forEach((q) => { byTopic[q.t] = (byTopic[q.t] ?? 0) + 1; }));
@@ -21,6 +22,8 @@ const topics = Object.entries(byTopic).sort((a, b) => b[1] - a[1]);
     </ul>
   </div>
 
+  <a class="series" href="/pyq/series/"><b>🗂️ PYQ सीरीज़: विषयवार अभ्यास</b><span>सभी {STATS.total} प्रश्न (Upper PCS 2026 के {STATS.fresh} नए सहित) 6 विषयों में, टैप करके हल करें →</span></a>
+
   <h2 id="prashnapatra">प्रश्नपत्र ({PAPERS.length}, कुल {TOTAL} प्रश्न)</h2>
   <table>
     <thead><tr><th>परीक्षा</th><th>तिथि</th><th>उत्तराखंड प्रश्न</th><th>उत्तर कुंजी</th></tr></thead>
@@ -35,6 +38,9 @@ const topics = Object.entries(byTopic).sort((a, b) => b[1] - a[1]);
 </Article>
 
 <style>
+  .series { display: block; background: linear-gradient(135deg, #312e81, #0f766e); color: #fff; border-radius: 14px; padding: 14px 18px; margin: 16px 0; text-decoration: none; }
+  .series b { display: block; font-size: 1.1rem; }
+  .series span { font-size: .92rem; color: #e0e7ff; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chips span { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 999px; padding: 2px 10px; font-size: .9rem; }
 </style>

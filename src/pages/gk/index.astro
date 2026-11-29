@@ -5,6 +5,9 @@ import { TOTAL as PYQ_TOTAL } from '../../data/pyq';
 import { CHAPTERS as HCH, chapterHref } from '../../data/history';
 import { GCHAPTERS, gHref } from '../../data/geography';
 import { PCHAPTERS, pHref } from '../../data/polity';
+import { STATS as PS, ALL as PQALL, seriesHref } from '../../data/pyq-series';
+import { LSS_UNITS } from '../../data/exams';
+import { points, fmtShort } from '../../lib/digest';
 
 const quizCount = Object.keys(import.meta.glob('../../data/quizzes/*.json')).length;
 
@@ -64,6 +67,8 @@ const special = [
   { href: '/gk/uttarakhand-yojanayen/', icon: '📜', t: 'सरकारी योजनाएँ (2000–2026)', d: 'कब, किसने, किसके लिए, कितना लाभ; फ़िल्टर और समयरेखा' },
   { href: '/gk/districts/#ek-nazar', icon: '🗂️', t: '13 ज़िले: एक तालिका', d: 'मंडल, मुख्यालय, सीमाएँ, गठन वर्ष' },
   { href: '/gk/uttarakhand-maps/', icon: '🗺️', t: 'मानचित्र (HD व PDF)', d: 'राजनीतिक और भौतिक मानचित्र, मुफ़्त डाउनलोड' },
+  { href: '/gk/uttarakhand-rivers/', icon: '🌊', t: 'नदियाँ और अपवाह तंत्र', d: 'प्रयाग, उद्गम, सहायक नदियाँ, बाँध परियोजनाएँ' },
+  { href: '/gk/uttarakhand-districts/', icon: '📍', t: '13 ज़िले और 2 मंडल', d: 'ज़िलों का गठन, सीमाएँ और त्वरित तथ्य' },
 ];
 
 const updates = [
@@ -74,7 +79,10 @@ const updates = [
 ];
 
 const practice = [
-  { href: '/pyq/', icon: '📝', t: 'पिछले वर्षों के प्रश्न', d: `UKPSC 2025–26 के ${PYQ_TOTAL} उत्तराखंड प्रश्न, आधिकारिक उत्तर कुंजी से` },
+  { href: '/pyq/series/', icon: '🗂️', t: 'PYQ सीरीज़ (विषयवार)', d: `${PS.total} प्रश्न, ${PS.papers} परीक्षाएँ, अभ्यास मोड` },
+  { href: '/pyq/', icon: '📝', t: 'परीक्षावार प्रश्नपत्र', d: `UKPSC 2025–26 के ${PYQ_TOTAL} प्रश्न, आधिकारिक उत्तर कुंजी से` },
+  { href: '/exams/upper-pcs-2026-prelims-analysis/', icon: '🔍', t: 'Upper PCS 2026 विश्लेषण', d: '29 नवंबर 2026 के 53 उत्तराखंड प्रश्न, हल सहित' },
+  { href: '/quiz/uttarakhand-districts-rivers/', icon: '🎲', t: 'ज़िले और नदियाँ: मिश्रित क्विज़', d: 'नक्शे वाले प्रश्नों का तेज़ अभ्यास' },
   { href: '/quiz/', icon: '✅', t: 'अभ्यास क्विज़', d: `${quizCount} विषयवार क्विज़, हर अध्याय के अंत में भी` },
   { href: '/tools/nali-calculator/', icon: '📐', t: 'नाली कैलकुलेटर', d: 'नाली, मुट्ठी, बीसी, बीघा को एकड़, हेक्टेयर में बदलें' },
 ];
@@ -82,18 +90,65 @@ const practice = [
 const garhwal = DISTRICTS.filter((d) => d.division === 'गढ़वाल');
 const kumaon = DISTRICTS.filter((d) => d.division === 'कुमाऊँ');
 const stats = [
-  ['13', 'ज़िलों के पूरे पेज'], [String(HLIVE.length + GLIVE.length + PLIVE.length), 'अध्याय (इतिहास, भूगोल, राजव्यवस्था)'], [String(PYQ_TOTAL), 'पिछले वर्षों के प्रश्न'], [String(quizCount), 'क्विज़'],
+  [String(HLIVE.length + GLIVE.length + PLIVE.length), 'अध्याय'], ['13', 'ज़िलों के पेज'], [String(PS.total), 'PYQ (UKPSC)'], [String(quizCount), 'क्विज़'],
 ];
-const jump = [['#nazar', 'एक नज़र में'], ['#mukhya', 'मुख्य विषय'], ['#zile', 'ज़िले'], ['#vishesh', 'विशेष विषय'], ['#update', 'ताज़ा अपडेट'], ['#abhyas', 'अभ्यास'], ['#oneliner', 'वन-लाइनर'], ['#faq', 'FAQ']];
+const jump = [['#raasta', 'परीक्षा-रास्ता'], ['#pathyakram', 'पाठ्यक्रम'], ['#mukhya', 'मुख्य विषय'], ['#pyq', 'PYQ'], ['#zile', 'ज़िले'], ['#vishesh', 'विशेष विषय'], ['#update', 'ताज़ा'], ['#oneliner', 'वन-लाइनर'], ['#faq', 'FAQ']];
+const popular = ['पंच प्रयाग', 'चिपको आंदोलन', 'गोरखा शासन', 'GI टैग', 'बजट 2026-27', 'लोकायुक्त', 'भोटिया'];
+
+const paths = [
+  { t: 'लोअर PCS 2026', tag: 'UKPSC', c: '#0f766e', href: '/exams/lower-pcs-2026/', steps: [
+    ['पाठ्यक्रम की इकाई 5–10 देखें', '/exams/lower-pcs-2026/'], ['इतिहास और भूगोल के अध्याय क्रम से', '/history/'],
+    ['विषयवार PYQ से अभ्यास', '/pyq/series/'], ['रोज़ के करेंट अफेयर्स', '/current-affairs/']] },
+  { t: 'Upper PCS', tag: 'UKPSC', c: '#4338ca', href: '/exams/upper-pcs-2026-prelims-analysis/', steps: [
+    ['2026 पेपर का विश्लेषण: क्या बदला', '/exams/upper-pcs-2026-prelims-analysis/'], ['अर्थव्यवस्था: बजट, FRBM, मानव विकास', '/gk/uttarakhand-arthvyavastha/#bajat'],
+    ['इतिहास के गहरे तथ्य (कुणिंद से टिहरी)', '/history/'], ['सभी PYQ, आधिकारिक कुंजी सहित', '/pyq/series/']] },
+  { t: 'UKSSSC / पुलिस SI', tag: 'UKSSSC', c: '#b45309', href: '/exams/uttarakhand-police-si/', steps: [
+    ['13 ज़िलों के पेज: तथ्य और ट्रिक', '/gk/districts/'], ['जनजातियाँ, मेले, लोक-संस्कृति', '/gk/uttarakhand-sanskriti-janjatiyan/'],
+    ['योजनाएँ और वर्ष 2025–26', '/gk/uttarakhand-yojanayen/'], ['क्विज़ और वन-लाइनर', '/quiz/']] },
+];
+const units = LSS_UNITS.map((u) => ({ ...u, live: u.cards.filter((c) => c.href).length }));
+const pyqRows = [...PS.perGroup].sort((a, b) => b.n - a.n);
+const pyqMax = Math.max(...pyqRows.map((g) => g.n));
+const pool = PQALL.filter((q) => q.status === 'official' && q.a !== null && !q.st && !q.m && !q.tail && q.q.length < 150 && q.o.every((o) => o.length < 60))
+  .map((q) => ({ q: q.q, o: q.o, a: q.a, e: q.e, s: q.src.short, g: q.g }));
+const ca = points().slice(0, 4);
 ---
 <Base title="Uttarakhand GK in Hindi: उत्तराखंड सामान्य ज्ञान 2026" description="Uttarakhand GK in Hindi: इतिहास, भूगोल, जनसंख्या-पलायन, आपदाएँ, राजव्यवस्था, 13 ज़िले, योजनाएँ, वन-लाइनर, क्विज़ और पिछले प्रश्नपत्र। UKSSSC, UKPSC लोअर PCS के लिए।" schema={faqSchema}>
   <section class="hero">
+    <p class="kick">UKSSSC · UKPSC · उत्तराखंड खंड</p>
     <h1>उत्तराखंड सामान्य ज्ञान</h1>
-    <p>UKSSSC और UKPSC की लगभग हर परीक्षा में उत्तराखंड से अच्छी संख्या में प्रश्न आते हैं। यहाँ सब कुछ विषय के हिसाब से एक जगह है: पहले मुख्य विषय पढ़ें, फिर ज़िले, और अंत में पिछले वर्षों के प्रश्नों से अभ्यास करें।</p>
+    <p>उत्तराखंड GK की पूरी तैयारी एक जगह: अध्याय, 13 ज़िले, योजनाएँ, करेंट अफेयर्स, और UKPSC के {PS.total} असली प्रश्न। अपनी परीक्षा चुनें, रास्ता हम बता देंगे।</p>
+    <form class="srch" action="/search/" method="get" role="search">
+      <input name="q" type="search" placeholder="कोई भी टॉपिक खोजें, जैसे: पंच प्रयाग" aria-label="खोजें" />
+      <button type="submit">खोजें</button>
+    </form>
+    <p class="pop">लोकप्रिय: {popular.map((t) => <a href={`/search/?q=${encodeURIComponent(t)}`}>{t}</a>)}</p>
     <div class="stats">{stats.map(([n, l]) => <div><b>{n}</b><span>{l}</span></div>)}</div>
   </section>
 
   <nav class="jump" aria-label="इस पेज पर">{jump.map(([h, l]) => <a href={h}>{l}</a>)}</nav>
+
+  <h2 id="raasta" class="sec">🧭 आपकी परीक्षा, आपका रास्ता</h2>
+  <div class="paths">
+    {paths.map((p) => (
+      <div class="path" style={`--c:${p.c}`}>
+        <a class="ph" href={p.href}><small>{p.tag}</small><b>{p.t}</b></a>
+        <ol>{p.steps.map(([l, h]) => <li><a href={h}>{l}</a></li>)}</ol>
+        <a class="go" href={p.href}>परीक्षा पेज →</a>
+      </div>
+    ))}
+  </div>
+
+  <h2 id="pathyakram" class="sec">📋 पाठ्यक्रम से सीधे पेज <small>(लोअर PCS, इकाई 5–10)</small></h2>
+  <div class="units">
+    {units.map((u) => (
+      <a href={`/exams/lower-pcs-2026/#${u.id}`}>
+        <span class="un">{u.n}</span>
+        <span class="ut"><b>{u.name}</b><small>{u.live} पेज तैयार</small></span>
+        <span class="um"><i style={`width:${(u.live / u.cards.length) * 100}%`}></i></span>
+      </a>
+    ))}
+  </div>
 
   <h2 id="nazar" class="sec">🧭 उत्तराखंड एक नज़र में</h2>
   <div class="glance">{glance.map(([k, v]) => <div><span>{k}</span><b>{v}</b></div>)}</div>
@@ -111,6 +166,28 @@ const jump = [['#nazar', 'एक नज़र में'], ['#mukhya', 'मु�
       </div>
     ))}
   </div>
+
+  <h2 id="pyq" class="sec">🎯 UKPSC क्या पूछता है: PYQ सीरीज़</h2>
+  <div class="pyqwrap">
+    <div class="pyqchart">
+      <p class="lead2">{PS.papers} प्रश्नपत्रों के <b>{PS.total}</b> उत्तराखंड प्रश्न, विषयवार। विषय पर टैप करें और अभ्यास शुरू करें।</p>
+      {pyqRows.map((g) => (
+        <a class="prow" href={seriesHref(g.id)} style={`--c:${g.c}`}>
+          <span class="pl">{g.icon} {g.short}</span>
+          <span class="pt"><i style={`width:${(g.n / pyqMax) * 100}%`}></i></span>
+          <b>{g.n}</b>
+        </a>
+      ))}
+      <a class="cta" href="/pyq/series/">पूरी PYQ सीरीज़ खोलें →</a>
+    </div>
+    <div class="daily" id="daily">
+      <p class="dh">⚡ अभी 3 प्रश्न हल करें <small>(असली PYQ)</small></p>
+      <div id="dq"></div>
+      <p class="dfoot"><button type="button" id="dnext">नए प्रश्न</button> <a href="/pyq/series/">और अभ्यास →</a></p>
+      <noscript><p><a href="/pyq/series/">PYQ सीरीज़ से अभ्यास करें →</a></p></noscript>
+    </div>
+  </div>
+  <script type="application/json" id="pool" set:html={JSON.stringify(pool)}></script>
 
   <h2 id="zile" class="sec">🏞️ देवभूमि दर्पण: 13 ज़िले, 13 कहानियाँ</h2>
   <p class="lead">हर ज़िले का पूरा परीक्षा-दर्पण: इतिहास, भूगोल, मेले, संस्थान, ट्रिक प्रश्न और क्विज़। <a href="/gk/districts/">पूरी शृंखला →</a></p>
@@ -131,9 +208,15 @@ const jump = [['#nazar', 'एक नज़र में'], ['#mukhya', 'मु�
   <div class="tiles">{special.map((x) => <a class="tile" href={x.href}><span class="ic">{x.icon}</span><span><b>{x.t}</b><small>{x.d}</small></span></a>)}</div>
 
   <h2 id="update" class="sec">🆕 ताज़ा अपडेट</h2>
+  {ca.length > 0 && (
+    <div class="ca">
+      <p class="cah">आज के उत्तराखंड करेंट अफेयर्स <a href="/current-affairs/">सभी देखें →</a></p>
+      <ul>{ca.map((p) => <li><span class="cd">{fmtShort(p.date)}</span><span class="ct">{p.tag}</span> {p.fact}</li>)}</ul>
+    </div>
+  )}
   <div class="tiles">{updates.map((x) => <a class="tile hot" href={x.href}><span class="ic">{x.icon}</span><span><b>{x.t}</b><small>{x.d}</small></span></a>)}</div>
 
-  <h2 id="abhyas" class="sec">🎯 अभ्यास और औज़ार</h2>
+  <h2 id="abhyas" class="sec">✅ अभ्यास और औज़ार</h2>
   <div class="tiles">{practice.map((x) => <a class="tile" href={x.href}><span class="ic">{x.icon}</span><span><b>{x.t}</b><small>{x.d}</small></span></a>)}</div>
 
   <h2 id="oneliner" class="sec">⚡ परीक्षा से पहले: {oneLiners.length} वन-लाइनर</h2>
@@ -142,6 +225,27 @@ const jump = [['#nazar', 'एक नज़र में'], ['#mukhya', 'मु�
   <h2 id="faq" class="sec">❓ अक्सर पूछे जाने वाले प्रश्न</h2>
   <div class="faq">{hubFaq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
 </Base>
+
+<script>
+  const pool = JSON.parse(document.getElementById('pool')!.textContent || '[]') as { q: string; o: string[]; a: number; e: string; s: string }[];
+  const box = document.getElementById('dq')!;
+  const L = ['a', 'b', 'c', 'd'];
+  const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  const draw = () => {
+    const pick = [...pool].sort(() => Math.random() - .5).slice(0, 3);
+    box.innerHTML = pick.map((x, k) => `<div class="dqi" data-a="${x.a}"><p class="dqq"><b>${k + 1}.</b> ${esc(x.q)}</p>
+      <div class="dop">${x.o.map((o, i) => `<button type="button" data-i="${i}">(${L[i]}) ${esc(o)}</button>`).join('')}</div>
+      <p class="dex" hidden>${esc(x.e)} <small>— ${esc(x.s)}</small></p></div>`).join('');
+  };
+  box.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button'); if (!b) return;
+    const w = b.closest<HTMLElement>('.dqi')!, a = Number(w.dataset.a);
+    w.querySelectorAll<HTMLButtonElement>('button').forEach((x) => { const i = Number(x.dataset.i); if (i === a) x.classList.add('ok'); else if (x === b) x.classList.add('no'); x.disabled = true; });
+    (w.querySelector('.dex') as HTMLElement).hidden = false;
+  });
+  document.getElementById('dnext')!.addEventListener('click', draw);
+  if (pool.length) draw();
+</script>
 
 <style>
   .hero { background: linear-gradient(135deg, #14532d, #166534 55%, #0f766e); color: #ecfdf5; border-radius: 18px; padding: 26px 24px 20px; margin: 8px 0 14px; }
@@ -211,4 +315,65 @@ const jump = [['#nazar', 'एक नज़र में'], ['#mukhya', 'मु�
     .subject ol { columns: 2; column-gap: 24px; }
     .stats { grid-template-columns: repeat(2, 1fr); }
   }
+  .kick { margin: 0 0 4px; font-size: .78rem; letter-spacing: .08em; font-weight: 700; color: #a7f3d0; }
+  .srch { display: flex; gap: 8px; max-width: 620px; margin: 0 0 8px; }
+  .srch input { flex: 1; font: inherit; border: 0; border-radius: 12px; padding: 10px 14px; font-size: 1rem; }
+  .srch button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 0 18px; background: #facc15; color: #422006; cursor: pointer; }
+  .pop { font-size: .85rem; margin: 0 0 14px; color: #a7f3d0; }
+  .pop a { color: #fff; margin: 0 4px; text-decoration: none; border-bottom: 1px dotted rgba(255,255,255,.6); }
+  h2.sec small { font-size: .8rem; color: var(--muted); font-weight: 400; }
+  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .path { background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; }
+  .ph { text-decoration: none; }
+  .ph small { display: block; font-size: .72rem; font-weight: 700; color: var(--c); letter-spacing: .05em; }
+  .ph b { font-size: 1.2rem; color: var(--ink); }
+  .path ol { list-style: none; counter-reset: s; padding: 0; margin: 10px 0; flex: 1; }
+  .path li { counter-increment: s; position: relative; padding: 5px 0 5px 32px; font-size: .93rem; }
+  .path li::before { content: counter(s); position: absolute; left: 0; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: var(--c); color: #fff; font-size: .75rem; font-weight: 700; display: grid; place-items: center; }
+  .path li:not(:last-child)::after { content: ''; position: absolute; left: 10px; top: 28px; bottom: -6px; width: 2px; background: color-mix(in srgb, var(--c) 25%, #fff); }
+  .path li a { color: var(--ink); text-decoration: none; }
+  .path li a:hover { color: var(--c); text-decoration: underline; }
+  .go { font-weight: 600; color: var(--c); text-decoration: none; font-size: .9rem; }
+  .units { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .units a { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; text-decoration: none; color: inherit; }
+  .units a:hover { border-color: var(--green-2); }
+  .un { grid-row: span 2; width: 34px; height: 34px; border-radius: 10px; background: var(--green-soft); color: var(--green); font-weight: 800; display: grid; place-items: center; }
+  .ut b { display: block; font-size: .93rem; color: var(--ink); line-height: 1.3; }
+  .ut small { color: var(--muted); font-size: .78rem; }
+  .um { height: 5px; background: #f1f5f9; border-radius: 3px; overflow: hidden; }
+  .um i { display: block; height: 100%; background: var(--green-2); }
+  .pyqwrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+  .pyqchart, .daily { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+  .lead2 { margin: 0 0 8px; font-size: .92rem; color: #475569; }
+  .prow { display: grid; grid-template-columns: 118px 1fr 34px; gap: 8px; align-items: center; margin: 7px 0; text-decoration: none; color: inherit; font-size: .9rem; }
+  .pt { height: 16px; background: #f1f5f9; border-radius: 5px; overflow: hidden; }
+  .pt i { display: block; height: 100%; background: var(--c); border-radius: 5px; }
+  .prow b { text-align: right; }
+  .prow:hover .pl { color: var(--c); }
+  .cta { display: inline-block; margin-top: 8px; background: var(--green); color: #fff; border-radius: 999px; padding: 6px 16px; text-decoration: none; font-weight: 600; font-size: .92rem; }
+  .daily { background: linear-gradient(180deg, #fffbeb, #fff 40%); border-color: #fde68a; }
+  .dh { margin: 0 0 6px; font-weight: 700; color: #92400e; }
+  .dh small { font-weight: 400; color: var(--muted); }
+  #dq :global(.dqi) { border-bottom: 1px dashed var(--line); padding: 6px 0 8px; }
+  #dq :global(.dqq) { margin: 2px 0 6px; font-size: .93rem; font-weight: 600; }
+  #dq :global(.dop) { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  #dq :global(.dop button) { font: inherit; font-size: .86rem; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; cursor: pointer; color: var(--ink); }
+  #dq :global(.dop button:hover:not(:disabled)) { border-color: #f59e0b; }
+  #dq :global(.dop button.ok) { background: #dcfce7; border-color: #22c55e; }
+  #dq :global(.dop button.no) { background: #fee2e2; border-color: #ef4444; }
+  #dq :global(.dex) { font-size: .84rem; color: #334155; margin: 6px 0 0; }
+  .dfoot { margin: 8px 0 0; font-size: .9rem; display: flex; gap: 12px; align-items: center; }
+  .dfoot button { font: inherit; border: 1px solid #f59e0b; background: #fff; color: #92400e; border-radius: 999px; padding: 3px 12px; cursor: pointer; }
+  .ca { background: #fff; border: 1px solid #fed7aa; border-radius: 14px; padding: 10px 14px; margin-bottom: 12px; }
+  .cah { margin: 0 0 6px; font-weight: 700; color: #9a3412; display: flex; justify-content: space-between; gap: 8px; }
+  .cah a { font-weight: 600; font-size: .88rem; }
+  .ca ul { list-style: none; margin: 0; padding: 0; }
+  .ca li { padding: 6px 0; border-top: 1px dashed #fde4cf; font-size: .93rem; line-height: 1.5; }
+  .cd { font-size: .78rem; font-weight: 700; color: #9a3412; margin-right: 6px; }
+  .ct { font-size: .75rem; background: #fff7ed; border-radius: 999px; padding: 1px 8px; color: #9a3412; }
+  @media (max-width: 860px) {
+    .paths, .pyqwrap { grid-template-columns: 1fr; }
+    .units { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 520px) { .units { grid-template-columns: 1fr; } #dq :global(.dop) { grid-template-columns: 1fr; } }
 </style>

@@ -8,7 +8,9 @@ import Base from '../layouts/Base.astro';
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
     window.addEventListener('DOMContentLoaded', () => {
-      new PagefindUI({ element: '#search', showSubResults: true, translations: { placeholder: 'टॉपिक खोजें, जैसे: पंच प्रयाग', zero_results: '"[SEARCH_TERM]" के लिए कोई परिणाम नहीं मिला' } });
+      const ui = new PagefindUI({ element: '#search', showSubResults: true, translations: { placeholder: 'टॉपिक खोजें, जैसे: पंच प्रयाग', zero_results: '"[SEARCH_TERM]" के लिए कोई परिणाम नहीं मिला' } });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
     });
   </script>
 </Base>

@@ -1,0 +1,117 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { STATS, SOURCES, ALL, seriesHref } from '../../../data/pyq-series';
+
+const max = Math.max(...STATS.perGroup.map((g) => g.n));
+const byPaper = SOURCES.map((s) => ({ s, qs: ALL.filter((q) => q.src.slug === s.slug) }));
+const faq = [
+  { q: 'PYQ सीरीज़ में कितने प्रश्न हैं?', a: `${STATS.total} प्रश्न, UKPSC की ${STATS.papers} परीक्षाओं से। सभी प्रश्न सीधे उत्तराखंड से जुड़े हैं और 6 विषयों में बँटे हैं।` },
+  { q: 'उत्तर कहाँ से लिए गए हैं?', a: `${STATS.official} प्रश्नों के उत्तर UKPSC की आधिकारिक (अधिकतर संशोधित) उत्तर कुंजी से हैं। Upper PCS 2026 के ${STATS.fresh} प्रश्नों की कुंजी अभी नहीं आई; उनके उत्तर सरकारी और प्राथमिक स्रोतों से जाँचे गए हैं और कुंजी आने पर मिलाए जाएँगे।` },
+  { q: 'UKPSC उत्तराखंड से सबसे ज़्यादा किस विषय से पूछता है?', a: `इन प्रश्नपत्रों में सबसे ज़्यादा प्रश्न ${[...STATS.perGroup].sort((a, b) => b.n - a.n)[0].t} से आए हैं, फिर ${[...STATS.perGroup].sort((a, b) => b.n - a.n)[1].t} से।` },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<Base title={`उत्तराखंड PYQ सीरीज़: UKPSC के ${STATS.total} प्रश्न विषयवार`} description={`UKPSC की ${STATS.papers} परीक्षाओं (Upper PCS 2025, 2026, RO/ARO, APS, DSO, ACF और अन्य) के ${STATS.total} उत्तराखंड प्रश्न विषयवार: इतिहास, संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था, करेंट अफेयर्स। अभ्यास मोड और उत्तर सहित।`} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/pyq/">पिछले प्रश्नपत्र</a> › <span>PYQ सीरीज़</span></nav>
+
+  <section class="hero">
+    <p class="kick">UKPSC · उत्तराखंड खंड</p>
+    <h1>उत्तराखंड PYQ सीरीज़</h1>
+    <p>UKPSC ने उत्तराखंड के बारे में जो-जो पूछा है, वह सब एक जगह, विषय के हिसाब से। हर प्रश्न पर टैप करके अभ्यास करें, तुरंत उत्तर और व्याख्या देखें, और उसी विषय का अध्याय पढ़ें।</p>
+    <div class="stats">
+      <div><b>{STATS.total}</b><span>प्रश्न</span></div>
+      <div><b>{STATS.papers}</b><span>परीक्षाएँ (2025–26)</span></div>
+      <div><b>{STATS.official}</b><span>आधिकारिक कुंजी से</span></div>
+      <div><b>{STATS.fresh}</b><span>नए: Upper PCS 2026</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec">विषय चुनें</h2>
+  <div class="groups">
+    {STATS.perGroup.map((g) => (
+      <a class="grp" href={seriesHref(g.id)} style={`--c:${g.c}`}>
+        <span class="ic">{g.icon}</span>
+        <span class="tx"><b>{g.t}</b><small>{g.d}</small></span>
+        <span class="n"><b>{g.n}</b><small>प्रश्न</small></span>
+        {g.n26 > 0 && <span class="new">+{g.n26} नए (2026)</span>}
+      </a>
+    ))}
+  </div>
+
+  <h2 class="sec">UKPSC उत्तराखंड से क्या पूछता है</h2>
+  <p class="lead">{STATS.papers} प्रश्नपत्रों के {STATS.total} प्रश्नों का विषयवार बँटवारा। गहरा हिस्सा 2025–26 के पेपर, हल्का हिस्सा Upper PCS 2026।</p>
+  <div class="chart" role="img" aria-label={STATS.perGroup.map((g) => `${g.t}: ${g.n}`).join(', ')}>
+    {[...STATS.perGroup].sort((a, b) => b.n - a.n).map((g) => (
+      <a class="row" href={seriesHref(g.id)} style={`--c:${g.c}`}>
+        <span class="lab">{g.icon} {g.short}</span>
+        <span class="trk">
+          <i style={`width:${((g.n - g.n26) / max) * 100}%`}></i><i class="lt" style={`width:${(g.n26 / max) * 100}%`}></i>
+        </span>
+        <b>{g.n}</b>
+      </a>
+    ))}
+  </div>
+  <p class="small">रुझान: Upper PCS 2026 में अर्थव्यवस्था (बजट 2026-27, FRBM, मानव विकास) और करेंट अफेयर्स का हिस्सा पहले से कहीं ज़्यादा रहा। विस्तार: <a href="/exams/upper-pcs-2026-prelims-analysis/">Upper PCS 2026 प्रश्नपत्र विश्लेषण</a>।</p>
+
+  <h2 class="sec">परीक्षावार प्रश्न</h2>
+  <div class="tw"><table class="papers">
+    <thead><tr><th>परीक्षा</th><th>तिथि</th><th>प्रश्न</th><th>उत्तर का आधार</th></tr></thead>
+    <tbody>
+      {byPaper.map(({ s, qs }) => (
+        <tr><td><a href={s.href}>{s.short}</a></td><td>{s.date}</td><td><b>{qs.length}</b></td><td class={s.official ? '' : 'pend'}>{s.keyNote}</td></tr>
+      ))}
+    </tbody>
+  </table></div>
+
+  <h2 class="sec">इस सीरीज़ से कैसे पढ़ें</h2>
+  <ol class="how">
+    <li><b>पहले अध्याय, फिर प्रश्न।</b> हर विषय-पेज के ऊपर उसके अध्यायों के लिंक हैं।</li>
+    <li><b>बिना देखे हल करें।</b> विकल्प पर टैप करें; स्कोर ऊपर दिखता रहेगा।</li>
+    <li><b>गलत प्रश्नों की व्याख्या पढ़ें</b> और "विस्तार से पढ़ें" से उस तथ्य का पूरा संदर्भ देखें।</li>
+    <li><b>टैग और परीक्षा फ़िल्टर</b> से कमज़ोर हिस्से (जैसे जनगणना, परियोजना) अलग से दोहराएँ।</li>
+  </ol>
+
+  <h2 class="sec">अक्सर पूछे जाने वाले प्रश्न</h2>
+  <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+</Base>
+
+<style>
+  .crumbs { font-size: .88rem; color: var(--muted); }
+  .crumbs a { text-decoration: none; }
+  .hero { background: radial-gradient(circle at 85% 15%, #fde68a33, transparent 40%), linear-gradient(135deg, #1e1b4b, #3730a3 55%, #0f766e); color: #e0e7ff; border-radius: 20px; padding: 26px 24px 20px; margin: 10px 0 8px; }
+  .kick { margin: 0; font-size: .8rem; letter-spacing: .08em; color: #c7d2fe; font-weight: 700; }
+  .hero h1 { color: #fff; margin: 4px 0 8px; font-size: 2rem; }
+  .hero p { max-width: 720px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+  .stats div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 10px 12px; }
+  .stats b { display: block; font-size: 1.6rem; color: #fff; line-height: 1.1; }
+  .stats span { font-size: .82rem; }
+  h2.sec { margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--green-soft); }
+  .lead { margin: -4px 0 10px; color: var(--muted); }
+  .small { font-size: .9rem; color: #475569; }
+  .groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .grp { position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; background: #fff; border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 14px; padding: 14px; text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }
+  .grp:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15,23,42,.08); }
+  .grp .ic { font-size: 1.9rem; }
+  .grp .tx b { display: block; color: var(--c); }
+  .grp .tx small { color: var(--muted); font-size: .84rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .grp .n { text-align: center; }
+  .grp .n b { display: block; font-size: 1.5rem; color: var(--c); line-height: 1; }
+  .grp .n small { font-size: .75rem; color: var(--muted); }
+  .grp .new { position: absolute; top: -9px; right: 12px; background: #f59e0b; color: #fff; font-size: .72rem; font-weight: 700; border-radius: 999px; padding: 1px 8px; }
+  .chart { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; }
+  .row { display: grid; grid-template-columns: 130px 1fr 40px; gap: 10px; align-items: center; margin: 8px 0; text-decoration: none; color: inherit; }
+  .lab { font-size: .92rem; }
+  .trk { display: flex; height: 20px; background: #f1f5f9; border-radius: 6px; overflow: hidden; }
+  .trk i { display: block; height: 100%; background: var(--c); }
+  .trk i.lt { background: color-mix(in srgb, var(--c) 40%, #fff); }
+  .row b { text-align: right; }
+  .tw { overflow-x: auto; }
+  @media (min-width: 601px) { table.papers { display: table; width: 100%; } }
+  table.papers th { background: #eef2ff; }
+  td.pend { color: #92400e; }
+  .how { padding-left: 1.4em; } .how li { margin: 6px 0; }
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--green); }
+  @media (max-width: 640px) { .stats { grid-template-columns: 1fr 1fr; } .row { grid-template-columns: 96px 1fr 34px; } .hero h1 { font-size: 1.6rem; } }
+</style>
