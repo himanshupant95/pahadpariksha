@@ -13,7 +13,7 @@ const weeks = Object.values(files).sort((a, b) => b.week.slug.localeCompare(a.we
 const latest = weeks[0];
 
 const CAT_ORDER = ['राजव्यवस्था व शासन', 'अर्थव्यवस्था', 'सरकारी योजनाएँ व पहल', 'रिपोर्ट व सूचकांक', 'अंतरराष्ट्रीय संबंध व संगठन',
-  'पर्यावरण व पारिस्थितिकी', 'विज्ञान, प्रौद्योगिकी, अंतरिक्ष व रक्षा', 'पुरस्कार व सम्मान', 'नियुक्तियाँ', 'खेल', 'कला, संस्कृति व फ़िल्म'];
+  'पर्यावरण व पारिस्थितिकी', 'विज्ञान, प्रौद्योगिकी, अंतरिक्ष व रक्षा', 'पुरस्कार व सम्मान', 'नियुक्तियाँ', 'खेल', 'कला, संस्कृति व फ़िल्म', 'महत्वपूर्ण दिवस'];
 const grouped = (w: Week) => {
   const cats = [...CAT_ORDER, ...new Set(w.items.map((i) => i.cat).filter((c) => !CAT_ORDER.includes(c)))];
   return cats.map((c) => [c, w.items.filter((i) => i.cat === c)] as const).filter(([, l]) => l.length);
@@ -23,7 +23,7 @@ const hd = (s: string) => { const [y, m, d] = s.split('-'); return `${+d} ${MON[
 
 const url = new URL('/current-affairs/national/', SITE.url).href;
 const title = `राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स: ${latest.week.label}`;
-const description = `${latest.week.label} के राष्ट्रीय व अंतरराष्ट्रीय करेंट अफेयर्स: CPI-WPI, आसियान, ICJ, COP31, SAFF, खेल व पुरस्कार। सत्यापित स्रोत, क्विज़ और PDF।`;
+const description = `${latest.week.label} के राष्ट्रीय व अंतरराष्ट्रीय करेंट अफेयर्स: RBI CRR, कैबिनेट फ़ैसले, नेपाल PM यात्रा, IORA दिल्ली विज्ञप्ति, विंध्यगिरि, IFFI, खेल व महत्वपूर्ण दिवस। सत्यापित स्रोत, क्विज़ और PDF।`;
 const crumbs = [{ name: 'होम', href: '/' }, { name: 'करेंट अफेयर्स', href: '/current-affairs/' }, { name: 'राष्ट्रीय-अंतरराष्ट्रीय', href: '/current-affairs/national/' }];
 const schema: Record<string, unknown>[] = [
   {
@@ -48,7 +48,7 @@ const schema: Record<string, unknown>[] = [
   {weeks.map((w) => (
     <section class="wk" id={`week-${w.week.slug}`}>
       <h2><a href={`#week-${w.week.slug}`} class="anc">{w.week.label}</a> <small class="muted">· {w.items.length} बिंदु</small></h2>
-      {w.pdf && <p class="dl"><a class="btn" href={w.pdf} download>📥 पूरा साप्ताहिक PDF डाउनलोड करें</a> <small class="muted">(उत्तराखण्ड + राष्ट्रीय + अंतरराष्ट्रीय, एक पंक्ति में सार और 20 प्रश्न)</small></p>}
+      {w.pdf && <p class="dl"><a class="btn" href={w.pdf} download>📥 पूरा साप्ताहिक PDF डाउनलोड करें</a> <small class="muted">(सभी बिंदु विस्तार से, स्थैतिक जोड़, एक पंक्ति में सार और उत्तर-कुंजी सहित क्विज़)</small></p>}
       <p class="legend muted">✅ सत्यापित = आधिकारिक स्रोत · ☑️ पुष्ट = दो विश्वसनीय स्रोत · शीर्षक पर क्लिक करें</p>
       {grouped(w).map(([c, list]) => (
         <>
