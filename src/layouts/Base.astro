@@ -108,7 +108,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
             {NAV.map((n) => (
               <li><a href={n.href} aria-current={(n.href === '/' ? path === '/' : path.startsWith(n.href)) ? 'page' : undefined}><span class="en">{n.label}</span><span class="hi">{n.hi}</span></a></li>
             ))}
-            <li><a class="nav-en" href={enUrl} rel="nofollow noopener" target="_blank" lang="en" title="Read this page in English (Google Translate)"><span class="en">English</span><span class="hi">अंग्रेज़ी में पढ़ें</span></a></li>
+            <li><a class="nav-en notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en" title="Read this page in English / हिंदी में पढ़ें"><span class="lbl-en"><span class="en">English</span><span class="hi">अंग्रेज़ी में पढ़ें</span></span><span class="lbl-hi"><span class="en">हिंदी</span><span class="hi">Back to Hindi</span></span></a></li>
           </ul>
         </nav>
       </div>
@@ -192,10 +192,40 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
         }
       }, true);
     </script>
+    <div id="gt-el" hidden></div>
+    <script is:inline>
+      // English in place (same URL): the "English" buttons set Google Translate's googtrans cookie and reload;
+      // the translate script then runs on every page until the reader switches back. No-JS fallback: the link's
+      // href still opens the translate.goog proxy.
+      (function () {
+        var on = /(^|;\s*)googtrans=\/hi\/en/.test(document.cookie);
+        var host = location.hostname, dom = host.replace(/^www\./, '');
+        function put(v, exp) { ['', '; domain=' + dom, '; domain=.' + dom].forEach(function (d) { document.cookie = 'googtrans=' + v + '; path=/' + (exp || '') + d; }); }
+        if (on) {
+          document.documentElement.classList.add('gt-on');
+          window.googleTranslateElementInit = function () { new google.translate.TranslateElement({ pageLanguage: 'hi', includedLanguages: 'en', autoDisplay: false }, 'gt-el'); };
+          var s = document.createElement('script'); s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit'; s.async = true; document.head.appendChild(s);
+        }
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('[data-en]'); if (!a) return;
+          e.preventDefault();
+          if (on) put('', '; expires=Thu, 01 Jan 1970 00:00:00 GMT'); else put('/hi/en');
+          location.reload();
+        });
+      })();
+    </script>
   </body>
 </html>
 
 <style is:global>
+  /* in-place Google Translate: hide its banner/tooltips, keep layout; swap the English/Hindi button labels */
+  .lbl-hi { display: none; }
+  html.gt-on .lbl-hi { display: inline; }
+  html.gt-on .lbl-en { display: none; }
+  body { top: 0 !important; position: static !important; }
+  .goog-te-banner-frame, body > .skiptranslate, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
+  .goog-text-highlight { background: none !important; box-shadow: none !important; }
+  font[style] { background: none !important; box-shadow: none !important; }
   /* Hand-written English for spots Google/Chrome translation gets wrong. Both add class "translated-ltr" to <html>
      when a page is translated: then .en-only (marked notranslate) shows and the Hindi .hi-only hides. */
   .en-only { display: none; }

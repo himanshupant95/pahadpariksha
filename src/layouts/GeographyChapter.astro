@@ -53,7 +53,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <h1>{p.name}</h1>
       <p class="d-sub">{p.sub}</p>
       <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a> · अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
-      <a class="en-btn" href={enUrl} rel="nofollow noopener" target="_blank" lang="en">🌐 Read this page in English</a>
+      <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">🌐 Read this page in English</span><span class="lbl-hi">🌐 हिंदी में पढ़ें</span></a>
     </div>
     {p.heroCredit && <p class="d-credit">चित्र: {p.heroCredit.url ? <a href={p.heroCredit.url} target="_blank" rel="noopener nofollow">{p.heroCredit.text}</a> : p.heroCredit.text}</p>}
   </header>
