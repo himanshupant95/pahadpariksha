@@ -8,7 +8,11 @@ export interface Point { id: string; date: string; fact: string; cat: string; im
 
 export const CAT_ORDER = ['योजना/नीति', 'प्रशासन', 'नियुक्ति', 'पुरस्कार/सम्मान', 'खेल', 'रिपोर्ट/रैंकिंग', 'परियोजना/अवसंरचना', 'अर्थव्यवस्था', 'पर्यावरण', 'संस्कृति/धर्म', 'विज्ञान/शिक्षा', 'परीक्षा/भर्ती', 'अन्य'];
 export const digestUpdated: string | undefined = (data as any).updated;
-export const points = (): Point[] => (((data as any).points ?? []) as Point[]).slice().sort((a, b) => b.date.localeCompare(a.date) || b.imp - a.imp);
+// Recruitment logistics (vacancies, calendars, admit cards, results) belong on /notices/, not in current affairs.
+// Keep an exam/recruitment item only when it is a structural change: a cabinet decision, law, rules or pattern change.
+const STRUCTURAL = /कैबिनेट|मंत्रिमंडल|अधिनियम|कानून|विधेयक|नियमावली|नियम में|पैटर्न|संशोधन|आयोग का गठन/;
+const isNotice = (p: Point) => p.cat === 'परीक्षा/भर्ती' && !STRUCTURAL.test(`${p.fact} ${p.tag}`);
+export const points = (): Point[] => (((data as any).points ?? []) as Point[]).filter((p) => !isNotice(p)).slice().sort((a, b) => b.date.localeCompare(a.date) || b.imp - a.imp);
 
 const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
 const d0 = (s: string) => new Date(s + 'T00:00:00Z');
