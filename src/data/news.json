@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T02:13:18.451Z",
+ "updated": "2026-11-30T04:19:53.548Z",
  "items": [
+  {
+   "id": "fb2cc238230b",
+   "title": "पहली बार नेपाल जाएगी उत्तराखंड रोडवेज बस: नेपालगंज-महेंद्रनगर तक सेवा शुरू करने की तैयारी; AC बसों से कम हो...",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGFXUmNxU1ZrVVl6eTUzMDZxenhPSV82QkRCWTl0MUxDV2kwekxGZHhfa1lZdnpFTTJMOExFRkdFdnVacjhuTm1obktqSVJXR0l3SjJiZ1hYQWo2OGw2Ri1BSmdDZmMxZW83R09zT1duU3d0dVo2dnZtbXloMWxUSmw0V0hjdkJ1eUw5ckVJbzVzTkdiSzZwZkFLTWVCUmczeUxiRFJxQmd4VDhkRUZPQ3FkeDBoMkxpVnNNdDdVWUtfeDh6S3A2YndWY2F3YmNQVEHSAdcBQVVfeXFMTUs0NElZY1FpSDl3Y2thUW9XTnR0OWFpTE9uRU5EbE0tT3NramVkTDh6Y09iLWJfUE1VTDdJN2VTVUpPTEFld2Q1WTZDWXpVZXBSbElkMVJBLXBnVVZCUWhvZDlsa2tIWk5hT0xMU1pKZzBCeVBjNDZ3Q2xKNk5kaFFCSi01Nkx2eVpBaC1udDNUblNEWHVsOTZRTTNQdThwZnhUVDZuQnhodUFSelV5T2tDOGVIcF81MmRuMk1TXzk2ZC1wS2EyZkZOamlqNVlCdWVPQXZ5ZkU?oc=5",
+   "source": "Dainik Bhaskar",
+   "published": "2026-11-30T04:07:30.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "रिपोर्ट/रैंकिंग",
+   "sources": [],
+   "firstSeen": "2026-11-30T04:19:50.549Z"
+  },
+  {
+   "id": "db7fba936a24",
+   "title": "विधायक मुख्य अतिथि रहे, उत्तराखंड के शाका को हराकर 21 हजार रुपए का पुरस्कार पाया",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWlozLWRCdnprN0pxV0R5bGN3QXBGRkFKUkxxVVMxSTQyMGxXT2R5dmdsRGNMajR4YkRSVFhnQ2MtdzhrdG5veV9NRmVNUUlVSkJYUzQ5ZHFxS3M0RUJwNU94WmZMWGlPMERla2hnVW1tMVZVTHZ4NjI5dkZWSU0tX2JXM1BCaHJoN1prLWRZSDNMN1FQS183aW1zQXVGV25BSlo1QWFBYjRvanBsdGlfLWVQOVZRR2ZDR3dqM3lyRlRieFRETDJnN2RlWmsyeUZadDFIVTNMbGhCaUYwRG8ydHJzckk?oc=5",
+   "source": "Dainik Bhaskar",
+   "published": "2026-11-30T03:36:05.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-11-30T04:19:50.556Z"
+  },
   {
    "id": "f44fa2649ca0",
    "title": "UKSSSC Recruitment 2026: उत्तराखंड में 12वीं पास के लिए 1,694 पदों पर निकली सरकारी नौकरी, 25 दिसंबर तक करें आवेदन",
@@ -10,7 +34,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "परीक्षा/भर्ती",
-   "sources": [],
+   "sources": [
+    "Dainik Jagran MP CG"
+   ],
    "firstSeen": "2026-11-30T02:13:15.092Z"
   },
   {
@@ -1328,7 +1354,8 @@
     "www.pib.gov.in",
     "Inshorts",
     "Indiablooms",
-    "ETV Bharat"
+    "ETV Bharat",
+    "The Sentinel - of this Land, for its People"
    ],
    "firstSeen": "2026-11-27T16:58:20.991Z"
   },
