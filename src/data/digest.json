@@ -817,93 +817,47 @@
      "title": "हल्द्वानी: जमरानी बांध परियोजना की लागत बढ़कर 5022 करोड़ पहुंची, डिजाइन बदलाव से बढ़ा बजट",
      "link": "https://www.amarujala.com/uttarakhand/nainital/cost-of-jamrani-dam-project-rises-to-5-022-crore-budget-increased-due-to-design-changes-2026-11-29",
      "source": "Amar Ujala"
+    },
+    {
+     "title": "PMKSY-AIBP में जमरानी बांध (CCEA, 25 अक्टूबर 2023) — पृष्ठभूमि",
+     "link": "https://drishtiias.com/hindi/pdf/1722892721.pdf",
+     "source": "Drishti IAS"
     }
    ],
    "added": "2026-11-30T00:41:05.321Z",
    "details": [
     {
-     "k": "पहले खर्च",
-     "v": "1975 में 130 करोड़ रुपये खर्च हुए"
+     "k": "नई लागत",
+     "v": "संशोधित अनुमान ₹5,022 करोड़; इसमें से पहले खर्च हो चुके ₹130 करोड़ घटाकर शेष ₹4,892 करोड़ का व्यय होगा"
     },
     {
-     "k": "नया खर्च",
-     "v": "130 करोड़ घटाकर शेष 4,892 करोड़ रुपये खर्च होंगे"
-    },
-    {
-     "k": "लागत वृद्धि कारण",
-     "v": "साइड पेसिफिक डिजाइन परिवर्तन से खर्च बढ़ा"
-    },
-    {
-     "k": "नहर कवरिंग",
-     "v": "पहले 3 किमी से बढ़ाकर अब 17 किमी"
-    },
-    {
-     "k": "लाभार्थी",
-     "v": "हल्द्वानी निगम के 76 गांवों को पेयजल और भाबर, तराई, बरेली, रामपुर जिलों को सिंचाई"
-    },
-    {
-     "k": "प्रमुख अधिकारी",
-     "v": "उपमहाप्रबंधक बीबी पांडेय ने जानकारी दी"
+     "k": "लागत बढ़ने का कारण",
+     "v": "डिज़ाइन में बदलाव; नहर की ढकी जाने वाली लंबाई 3 किमी से बढ़कर 17 किमी"
     },
     {
      "k": "प्रक्रिया",
-     "v": "मुख्य सचिव के निर्देश पर व्यय वित्त समिति की बैठक हुई और ईएफसी के बाद प्रस्ताव शासन को भेजा गया"
+     "v": "मुख्य सचिव के निर्देश पर व्यय वित्त समिति (EFC) की बैठक के बाद प्रस्ताव शासन को भेजा गया"
+    },
+    {
+     "k": "परियोजना परिचय",
+     "v": "नैनीताल ज़िले में रामगंगा की सहायक गोला नदी पर बहुउद्देशीय बांध; अक्टूबर 2023 में PMKSY-AIBP में शामिल (तब लागत ₹2,584.10 करोड़, केंद्र:राज्य 90:10)"
+    },
+    {
+     "k": "लाभ",
+     "v": "63 मिलियन यूनिट बिजली, 57,065 हेक्टेयर अतिरिक्त सिंचाई (नैनीताल, ऊधम सिंह नगर तथा उ.प्र. के बरेली, रामपुर), हल्द्वानी को 42 MCM पेयजल"
     },
     {
      "k": "स्थान",
-     "v": "हल्द्वानी, उत्तराखंड",
+     "v": "जमरानी गाँव, नैनीताल ज़िला (हल्द्वानी के पास), उत्तराखंड",
      "t": "g"
     }
    ],
-   "sum": "जमरानी बांध परियोजना की कुल लागत अब 5,022 करोड़ रुपये हो गई, जिसमें 1975 में खर्च किए 130 करोड़ को घटाकर शेष 4,892 करोड़ खर्च होंगे, मुख्य कारण डिजाइन परिवर्तन है।",
+   "sum": "जमरानी बांध बहुउद्देशीय परियोजना (गोला नदी, नैनीताल) की संशोधित लागत ₹5,022 करोड़ हो गई; डिज़ाइन बदलाव मुख्य कारण है। 2023 में PMKSY-AIBP में शामिल करते समय लागत ₹2,584.10 करोड़ थी।",
    "quiz": {
     "q": "जमरानी बांध परियोजना की नई नहर कवरिंग कितनी किमी है?",
     "a": "17 किमी"
    },
    "depth": "article"
-  },
-  {
-   "id": "9aa0d49932",
-   "date": "2026-11-29",
-   "fact": "हरिद्वार में बिना ड्राइवर की पॉड टैक्सी परियोजना को 3,028 करोड़ रुपये की कैबिनेट मंजूरी मिली",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 3,
-   "tag": "हरिद्वार पॉड टैक्सी",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Haridwar Pod Taxi Project Gets Cabinet Approval",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjVkZi1IeWsyZlgxSG5DNE9uOG03ZUtVX3RBVGxkSFlURW5oanRlVFBITDkwX1VDOXdkUGpSdy1qT3lHNF9XQ0RZSDgtU3duUVdFZjVUNXRsWWwwMnc1WjNCOW41SENtLVkyWTIxTTBfSzlNUkZid1VHSTFFVmlQLURiVzJGb2xRTWEwMXdTTHJoVGNpN2EzNm9PbUEtWGvSAaQBQVVfeXFMT3BONWtMWmR0WDFycl9sWnRaZ3U3Z1lsY0RRaVNpR0FKZEhzbEYxbzg3TGhhVFZpd21BczF2UDRWVk51VzYzVncyQlFYYlJjRmtpYmtmM3JzWTlEWWtMQmVuSXNJbWhJSXhENmVxOTNNR09vTHJiX2E4NVFTVHRuMUJseVZvSXMxcTJsSjVwTENDVzFDSVp1a3ZpckUwVXhOU0FLdnk?oc=5",
-     "source": "Uttarakhand News Network"
-    },
-    {
-     "title": "हरिद्वार में दौड़ेंगी बिना ड्राइवर की पॉड टैक्सियां! 3,028 करोड़ रुपए के प्रोजेक्ट को कैबिनेट की मंजूरी",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOENWa0h0Z3VPUlZrVFV2MTN4eGZiNFZIN2szMXhfREhKd2NDanZPaS14TnlkLXN2Z01QMGtONTJ3eFQtaXVQUkxqUk5CTlVmUV9jWUFQTWc4enVkaHNlNlNZbl9lOG1ZcVpnWnhLNFQwTFV3V212RHlfLVE3RVltMnlZczRtcWtqS3NBVGNFMG5LSk95dzVFazZlUkk0Sjh0WlJ5UzRIblF1WC1hWG1OUmcwalBIY25XRDd6NlFRS082ZEc5T2c?oc=5",
-     "source": "First India News"
-    }
-   ],
-   "added": "2026-11-30T00:41:05.321Z",
-   "details": [
-    {
-     "k": "ट्रैक लंबाई",
-     "v": "21 किमी का ट्रैक तय किया जाएगा"
-    },
-    {
-     "k": "स्टेशन",
-     "v": "कुल 21 स्टेशन बनाए जाएंगे"
-    },
-    {
-     "k": "स्थान",
-     "v": "हरिद्वार, उत्तराखंड",
-     "t": "g"
-    }
-   ],
-   "sum": "हरिद्वार में बिना ड्राइवर की पॉड टैक्सी योजना को 3,028 करोड़ रुपये की कैबिनेट मंजूरी मिली, जिसमें 21 किमी ट्रैक पर 21 स्टेशन बनाए जाएंगे।",
-   "quiz": {
-    "q": "हरिद्वार में पॉड टैक्सी परियोजना का ट्रैक कितना लंबा है?",
-    "a": "21 किमी"
-   },
-   "depth": "headlines"
   },
   {
    "id": "34978ac6fd",
@@ -1109,52 +1063,6 @@
    "depth": "article"
   },
   {
-   "id": "81864cbf4f",
-   "date": "2026-11-28",
-   "fact": "हरिद्वार अर्ध कुंभ 2027 का आयोजन 2027 में निर्धारित तिथियों पर होगा।",
-   "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "अर्ध कुंभ 2027",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Haridwar Ardh Kumbh 2027 Dates :2027 में हरिद्वार में लगेगा आस्था का सबसे बड़ा मेला, नोट कर लें अमृत...",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSDYtUDFQZ2pSVGFzUTZudmVGRnIxdGVkN2tQT2h6RUVaVGhmd1VjY3hjVmFDdXJzUkM3czBWOGRQQ3Zwc2IwOGtKNGxLMkZOUFNLYWIwU1o2WFZFM2FTUjFMSnVoUUR5Z0RXMkF1VU9TLWhDNXhrVWl5NUNSS0RSNHQ5REdmMTJobzJEcUF6YXlwbzB1ZEZ4UWNUdW4xNU1sX2c1T0l1QVgwd9IBqgFBVV95cUxPSDYtUDFQZ2pSVGFzUTZudmVGRnIxdGVkN2tQT2h6RUVaVGhmd1VjY3hjVmFDdXJzUkM3czBWOGRQQ3Zwc2IwOGtKNGxLMkZOUFNLYWIwU1o2WFZFM2FTUjFMSnVoUUR5Z0RXMkF1VU9TLWhDNXhrVWl5NUNSS0RSNHQ5REdmMTJobzJEcUF6YXlwbzB1ZEZ4UWNUdW4xNU1sX2c1T0l1QVgwdw?oc=5",
-     "source": "NPG News"
-    }
-   ],
-   "added": "2026-11-30T02:13:20.841Z",
-   "details": [
-    {
-     "k": "अमृत स्नान",
-     "v": "अर्धकुंभ में कुल चार अमृत स्नान निर्धारित"
-    },
-    {
-     "k": "सेवा शिविर",
-     "v": "अर्धकुंभ के दौरान सेवा शिविर लगाए जाएंगे"
-    },
-    {
-     "k": "मुख्यमंत्री टिप्पणी",
-     "v": "उत्तराखंड के मुख्यमंत्री धामी ने कुंभ को सुरक्षित बताया"
-    },
-    {
-     "k": "कैलेंडर",
-     "v": "अर्धकुंभ का पूरा कैलेंडर विभिन्न मीडिया में प्रकाशित"
-    },
-    {
-     "k": "भौगोलिक स्थिति",
-     "v": "हरिद्वार गंगा नदी के किनारे स्थित है",
-     "t": "g"
-    }
-   ],
-   "sum": "2027 में हरिद्वार में अर्धकुंभ का आयोजन तय तिथियों पर होगा, यह धार्मिक महोत्सव श्रद्धालुओं को आकर्षित करेगा।",
-   "quiz": {
-    "q": "हरिद्वार अर्धकुंभ 2027 में कितने अमृत स्नान निर्धारित हैं?",
-    "a": "चार"
-   },
-   "depth": "headlines"
-  },
-  {
    "id": "3febfcb955",
    "date": "2026-11-27",
    "fact": "उत्तराखंड कैबिनेट ने हरिद्वार में पॉड टैक्सी संचालित करने के लिए 'हरिद्वार दर्शन' परियोजना को मंजूरी प्रदान की।",
@@ -1172,6 +1080,16 @@
      "title": "हरिद्वार में चलेगी पॉड टैक्सी, आशाकर्मियों का बढ़ेगा पैसा… धामी कैबिनेट के 5 बड़े फैसले",
      "link": "https://www.tv9hindi.com/state/uttarakhand/uttarakhand-cabinet-decisions-pg-doctor-bond-forest-guard-age-limit-hiked-asha-workers-to-get-more-salary-3976231.html",
      "source": "TV9 Bharatvarsh"
+    },
+    {
+     "title": "Haridwar Pod Taxi Project Gets Cabinet Approval",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjVkZi1IeWsyZlgxSG5DNE9uOG03ZUtVX3RBVGxkSFlURW5oanRlVFBITDkwX1VDOXdkUGpSdy1qT3lHNF9XQ0RZSDgtU3duUVdFZjVUNXRsWWwwMnc1WjNCOW41SENtLVkyWTIxTTBfSzlNUkZid1VHSTFFVmlQLURiVzJGb2xRTWEwMXdTTHJoVGNpN2EzNm9PbUEtWGvSAaQBQVVfeXFMT3BONWtMWmR0WDFycl9sWnRaZ3U3Z1lsY0RRaVNpR0FKZEhzbEYxbzg3TGhhVFZpd21BczF2UDRWVk51VzYzVncyQlFYYlJjRmtpYmtmM3JzWTlEWWtMQmVuSXNJbWhJSXhENmVxOTNNR09vTHJiX2E4NVFTVHRuMUJseVZvSXMxcTJsSjVwTENDVzFDSVp1a3ZpckUwVXhOU0FLdnk?oc=5",
+     "source": "Uttarakhand News Network"
+    },
+    {
+     "title": "हरिद्वार में दौड़ेंगी बिना ड्राइवर की पॉड टैक्सियां! 3,028 करोड़ रुपए के प्रोजेक्ट को कैबिनेट की मंजूरी",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOENWa0h0Z3VPUlZrVFV2MTN4eGZiNFZIN2szMXhfREhKd2NDanZPaS14TnlkLXN2Z01QMGtONTJ3eFQtaXVQUkxqUk5CTlVmUV9jWUFQTWc4enVkaHNlNlNZbl9lOG1ZcVpnWnhLNFQwTFV3V212RHlfLVE3RVltMnlZczRtcWtqS3NBVGNFMG5LSk95dzVFazZlUkk0Sjh0WlJ5UzRIblF1WC1hWG1OUmcwalBIY25XRDd6NlFRS082ZEc5T2c?oc=5",
+     "source": "First India News"
     }
    ],
    "added": "2026-11-28T01:44:27.288Z",
@@ -1196,6 +1114,10 @@
      "k": "हरिद्वार दर्शन पीआरटी डिपो",
      "v": "हरिद्वार के सीतापुर क्षेत्र में प्रस्तावित है",
      "t": "g"
+    },
+    {
+     "k": "अनुमानित लागत",
+     "v": "लगभग ₹3,028 करोड़ (मीडिया रिपोर्ट); चालक-रहित पर्सनल रैपिड ट्रांजिट (PRT), उत्तराखंड मेट्रो रेल कॉरपोरेशन (UKMRC) की परियोजना"
     }
    ],
    "sum": "उत्तराखंड कैबिनेट ने हरिद्वार में सार्वजनिक परिवहन को हाईटेक बनाने के लिए 'हरिद्वार दर्शन' पॉड टैक्सी परियोजना, वन आरक्षी आयु सीमा में वृद्धि और आशा कार्यकर्ताओं के मानदेय बढ़ोतरी को मंजूरी दी।",
@@ -1539,7 +1461,8 @@
      "v": "चीनी मिलों को पेराई सत्र के ऋण हेतु ₹207.75 करोड़ की सरकारी गारंटी; सामाजिक सुरक्षा संहिता नियमावली 2026 मंज़ूर"
     }
    ],
-   "added": "2026-11-28T03:40:00.000Z"
+   "added": "2026-11-28T03:40:00.000Z",
+   "sum": "कैबिनेट ने बिंदुखत्ता, बापूग्राम आदि की वन भूमि को आरक्षित वन श्रेणी से बाहर करने का प्रस्ताव केंद्र को भेजने का निर्णय लिया; नियमितीकरण नीति के लिए उप-समिति बनेगी और अंतिम स्वीकृति केंद्र से मिलेगी।"
   },
   {
    "id": "e8151e2bb2",
