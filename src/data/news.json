@@ -1,6 +1,32 @@
 {
- "updated": "2026-11-29T15:51:19.381Z",
+ "updated": "2026-11-30T00:38:05.766Z",
  "items": [
+  {
+   "id": "28c6312b6474",
+   "title": "Nainital News: वन विभाग से नहीं हुआ संपर्क तो सांप पकड़कर ले आए कोतवाली",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/unable-to-reach-the-forest-department-they-caught-a-snake-and-brought-it-to-the-police-station-haldwani-news-c-8-1-hld1057-874417-2026-11-30",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T20:50:03.000Z",
+   "lang": "hi",
+   "summary": "एक महिला का संपर्क जब वन विभाग के अधिकारियों से नहीं हो पाया तो वह घर से पकड़े जहरीले सांप को पकड़कर हल्द्वानी कोतवाली पहुंच गई।",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:37:58.893Z"
+  },
+  {
+   "id": "52ac80c73fab",
+   "title": "Nainital News: पंजीकरण का शोर, परीक्षा केंद्रों पर सन्नाटा",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/buzz-over-registration-silence-at-exam-centers-haldwani-news-c-337-1-ha11020-139241-2026-11-30",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T20:48:19.000Z",
+   "lang": "hi",
+   "summary": "जिले के 26 केंद्रों पर हुई पीसीएस प्री की परीक्षा की पहली पाली में 43.88 और दूसरी पाली में 45.19 अभ्यर्थी अनुपस्थित",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:37:58.899Z"
+  },
   {
    "id": "303edc1c1d33",
    "title": "सीएम धामी ने उत्तराखंड लोक विरासत 2026 में किया प्रतिभाग, लोक संस्कृति के संरक्षण और संवर्धन का किया आह्वान",
@@ -11,9 +37,23 @@
    "score": 2,
    "cat": "संस्कृति",
    "sources": [
-    "Khabar Fast"
+    "Khabar Fast",
+    "Amar Ujala"
    ],
-   "firstSeen": "2026-11-29T15:51:15.809Z"
+   "firstSeen": "2026-11-29T15:51:15.809Z",
+   "read": "https://www.amarujala.com/video/dehradun/video-cm-dhami-attends-uttarakhand-folk-heritage-event-2026-11-29"
+  },
+  {
+   "id": "b46e976121bc",
+   "title": "उत्तराखंड- लोकसभा सीटें 5 से बढ़ाकर 8 करने की तैयारी: 50% सीटें बढ़ाने के प्रस्ताव को मोदी कैबिनेट की मंजूरी",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUcwTDJ1WnlNTkwzRDRHZWJqZFBLSTVKRUUyYlQtRDdUaEFydXkzMVJJTjJCbWxRQnRka1NVTGM0NTNQeW5MZGJHc0s3b3daZVdpOUVLa2hBcU9DN3BEUmRua3dwT3pmWE45YlBrT2Flc1FOZTJ0eWNXMXJObjF5V0ZwOUZGUWg5THZ1bXkzMnZVU2lLRzRUZkplaWF0RDVGbFV1QlZIZFB2bWRpTGNaWjBTUS1Bem9helFhUmg1N0lxekZqNDBWZVplUUZ1WjREbThTU9IB2gFBVV95cUxNWlAzT0I4OXZUN2M4cXZIUmR1SmowUUV5WHVxa2cza0VKSlp6ZWJLUkY5UE84VEN3b0g0YjVUTXNtQUdwRElqTlVTLS1yNWl0S0t5aENaWEpUUGxGc1hHdUp2ZnNpMDNJWlVtTFQ4MlVNd3JDYnd4aDJteDFRcHF3YlgySVJrbElaYmUxWkJhTjJVM3hSTkRsMG85SHBGbFByblVkWXU1VWJBLVAxaGdHSkxWaGFWWWVrYTA4VU1KWE41Tnphd0RDWWE3NFJHVmFhOG1ncl9jY1I3dw?oc=5",
+   "source": "Dainik Bhaskar",
+   "published": "2026-11-29T13:59:50.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:03.277Z"
   },
   {
    "id": "c5a353753aa2",
@@ -28,6 +68,18 @@
    "firstSeen": "2026-11-29T15:51:15.831Z"
   },
   {
+   "id": "effe1646c467",
+   "title": "Uttarakhand rail project reaches Tunnel-14 breakthrough after complex excavation",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQelphcFp4NXFvZHBxT1FfVWR4ZnpoTTMtRUpTRk1rYXJiT29XRENpdTVDSk5xSEFiRjB4QlRuVFd5Q2JUZ3VyYmRHR2dPOGxiUDhuOWdRZ0lZX3F4N2NKZ0ZlN25BMldKQVh6WnUxazJ5ZDM1bk1CQ19mc2pvTVVsNThSVFNsdzNIMUo3WjdYQklpOWJGU1YzRHIwQ2VzZFNuMVR3RUdaQmtRZmRYVDRF?oc=5",
+   "source": "London Daily News",
+   "published": "2026-11-29T13:22:25.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:04.688Z"
+  },
+  {
    "id": "aa601d35b17d",
    "title": "Rashtrawadi Janlok Party (SATYA) To Contest Uttarakhand Assembly Elections 2027",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdGtuN1RLNUl3bllLNkVfWkxQVGtzYlhUM0tQellNdTNMZl9zVDdjOTRLUkRYWkpkeGlaM2d6S25KLVBxdzVkV0Z0Wkx2d3laTGFyYm8wTEtyRTRhUENXR21URFA0Y3QzRGg5Q2FoNWdJdjVhbXBVNDZVTm9oYmZMRnc3RE9HRzA3dVZEc1hrRG9naUFraG9QaFFMTTBiWl9lZ0hZV3NTeU8xNUZVc0had3JUd2dNcHJSbFV5YjhDMV9CeV81bXfSAcsBQVVfeXFMTWgwWGdybl9KejNycll1NTItRHFHN1VnQzZJZUF5dkNuVm83U2FscGFKLWQxVWdERjNNRHJuU3dXOG16X01YMTh2RV9KTzFmd2tuMEhpOTdmZ3Z6bmZrTXJEcl9aVm1WSUNJNTBTRnJYUnFQTXJ5Yk9SNENuUHlzVnE5ZDRlYVFuN0w1QWNqRVVjLWdCRmpTRkJ5cGZ6VVJUWkRkMEl4UFloLVNGdV9LZjJ1LU9yWnNlZjNaY2doUHBRTllaQlFWa0VvY1U?oc=5",
@@ -38,6 +90,18 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-11-29T15:51:18.137Z"
+  },
+  {
+   "id": "a86756a51f2f",
+   "title": "हरिद्वार में दौड़ेंगी बिना ड्राइवर की पॉड टैक्सियां! 3,028 करोड़ रुपए के प्रोजेक्ट को कैबिनेट की मंजूरी",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOENWa0h0Z3VPUlZrVFV2MTN4eGZiNFZIN2szMXhfREhKd2NDanZPaS14TnlkLXN2Z01QMGtONTJ3eFQtaXVQUkxqUk5CTlVmUV9jWUFQTWc4enVkaHNlNlNZbl9lOG1ZcVpnWnhLNFQwTFV3V212RHlfLVE3RVltMnlZczRtcWtqS3NBVGNFMG5LSk95dzVFazZlUkk0Sjh0WlJ5UzRIblF1WC1hWG1OUmcwalBIY25XRDd6NlFRS082ZEc5T2c?oc=5",
+   "source": "First India News",
+   "published": "2026-11-29T12:08:26.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:03.288Z"
   },
   {
    "id": "c519fc75fae5",
@@ -62,7 +126,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Bharat Samachar"
+   ],
    "firstSeen": "2026-11-29T15:51:15.852Z"
   },
   {
@@ -115,6 +181,58 @@
    "firstSeen": "2026-11-29T15:51:11.554Z"
   },
   {
+   "id": "f08558d02ea4",
+   "title": "Champawat News: परीक्षा आवेदन से वंचित छात्र चार दिसंबर तक भर सकेंगे फॉर्म",
+   "link": "https://www.amarujala.com/uttarakhand/champawat/students-who-missed-the-exam-application-process-will-be-able-to-submit-their-forms-until-december-4-champawat-news-c-229-1-shld1026-147354-2026-11-29",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T06:21:10.000Z",
+   "lang": "hi",
+   "summary": "परीक्षा आवेदन से वंचित छात्र चार दिसंबर तक भर सकेंगे फॉर्म",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:00.171Z"
+  },
+  {
+   "id": "2f556fb0c1e3",
+   "title": "Champawat News: कठाड़ कमेला में मार्गों के लिए 55.16 लाख रुपये स्वीकृत",
+   "link": "https://www.amarujala.com/uttarakhand/champawat/rs-5516-lakh-sanctioned-for-roads-in-kathad-kamela-champawat-news-c-229-1-shld1026-147357-2026-11-29",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T06:20:49.000Z",
+   "lang": "hi",
+   "summary": "कठाड़ कमेला में मार्गों के लिए 55.16 लाख रुपये स्वीकृत",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:00.176Z"
+  },
+  {
+   "id": "7d77c38cfa00",
+   "title": "Champawat News: जीआईसी सिप्टी में शिक्षकों की कमी, पढ़ाई चौपट",
+   "link": "https://www.amarujala.com/uttarakhand/champawat/shortage-of-teachers-at-gic-sipti-education-severely-affected-champawat-news-c-229-1-shld1026-147360-2026-11-29",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T06:20:09.000Z",
+   "lang": "hi",
+   "summary": "जीआईसी सिप्टी में शिक्षकों की कमी, पढ़ाई चौपट",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:00.181Z"
+  },
+  {
+   "id": "6ada7f091b1c",
+   "title": "Champawat News: हरेला क्लब मनाएगा उत्तरायणी कौतिक, तैयारियां शुरू",
+   "link": "https://www.amarujala.com/uttarakhand/champawat/harela-club-to-celebrate-uttarayani-kautik-preparations-underway-champawat-news-c-229-1-shld1007-147342-2026-11-29",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T06:14:56.000Z",
+   "lang": "hi",
+   "summary": "हरेला क्लब मनाएगा उत्तरायणी कौतिक, तैयारियां शुरू",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:00.186Z"
+  },
+  {
    "id": "d0b9240a5790",
    "title": "हाईवे किनारे सफाई अभियान चलाया गया: यूपी-उत्तराखंड बॉर्डर से भागूवाला तक NHI के कर्मचारियों ने धूल, घास और ...",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTk1BcTllSkYtSXU0b29BOXJwaW9TamJPTWxKaEVQN1JhZzZwUEE3NnJZbnlyN3VwYm9BQmdqN3VuZ1Q1OVVJSHFVQXpBbTg4ZFV0bnN3QjBDQnpzY3l0NTBleEpPQzhFMW9JQnVOWktaV3FYWTFNaUJZWGx4S3ByamsxMjlvcmpGMDJWeU9uUF8zNE85T28wZktZU1FJUEptRGd3V09zc1lxdDJxWEFRTmp0Ym9KbVo2TTRxcmY5ckxNTS0zOF91cWhpMGJYTjA2V1BJdm9GdmpWUdIB3wFBVV95cUxNN1FDQWRNb0lTVkJVaWFUME4za2U3QUg4Q1JOTmtBMFpReElVWF9HbF80RGpseHpzNG1uMUdYUFhRZV8tRHczZGRjcG9hUHhRaDNzeUVxUkdxbi1renRvZ0p6SzVadnhkQlZGWkZHM3pjQkFtYkthclNJUkRCYlFoSVlJSlVRamtTT0p3b3g2STNRN0k3WjlfY3BRNXlrY3R5UTBtVkVJcWlKNFFibnl3TzdBMWwyRG15bWhhQUhSZDRzLXRaNlQ2OWM3VHpWYTBFZndGcE84MXhEb3ZJMld3?oc=5",
@@ -163,6 +281,19 @@
    "cat": "परीक्षा/भर्ती",
    "sources": [],
    "firstSeen": "2026-11-29T15:51:09.081Z"
+  },
+  {
+   "id": "b056ee0d8e83",
+   "title": "देहरादून: साहित्य, संस्कृति पर संवाद के साथ वैली ऑफ वर्ड्स का समापन, सैन्य इतिहास और सामरिक मामलों पर भी चर्चा",
+   "link": "https://www.amarujala.com/dehradun/dehradun-valley-of-words-concludes-with-dialogues-on-literature-and-culture-discussions-also-held-on-military-2026-11-29",
+   "source": "Amar Ujala",
+   "published": "2026-11-29T04:00:21.000Z",
+   "lang": "hi",
+   "summary": "साहित्य, कला, संस्कृति, शिक्षा और समकालीन मुद्दों पर तीन दिन तक चले वैली ऑफ वर्ड्स के दसवें संस्करण का रविवार को समापन हो गया।",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:37:56.910Z"
   },
   {
    "id": "b4a2884d30a4",
@@ -308,6 +439,18 @@
    "firstSeen": "2026-11-29T15:51:13.349Z"
   },
   {
+   "id": "f0a21ac35f3b",
+   "title": "Haridwar Pod Taxi Project Gets Cabinet Approval",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjVkZi1IeWsyZlgxSG5DNE9uOG03ZUtVX3RBVGxkSFlURW5oanRlVFBITDkwX1VDOXdkUGpSdy1qT3lHNF9XQ0RZSDgtU3duUVdFZjVUNXRsWWwwMnc1WjNCOW41SENtLVkyWTIxTTBfSzlNUkZid1VHSTFFVmlQLURiVzJGb2xRTWEwMXdTTHJoVGNpN2EzNm9PbUEtWGvSAaQBQVVfeXFMT3BONWtMWmR0WDFycl9sWnRaZ3U3Z1lsY0RRaVNpR0FKZEhzbEYxbzg3TGhhVFZpd21BczF2UDRWVk51VzYzVncyQlFYYlJjRmtpYmtmM3JzWTlEWWtMQmVuSXNJbWhJSXhENmVxOTNNR09vTHJiX2E4NVFTVHRuMUJseVZvSXMxcTJsSjVwTENDVzFDSVp1a3ZpckUwVXhOU0FLdnk?oc=5",
+   "source": "Uttarakhand News Network",
+   "published": "2026-11-28T18:40:50.000Z",
+   "lang": "en",
+   "score": 5,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:04.713Z"
+  },
+  {
    "id": "f96465bc01fd",
    "title": "UKPSC ने 11 भर्तियों का शेड्यूल किया जारी, यहां देखें पूरा कैलेंडर",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWkxX1dJanhQNG8wSmRtY3cxY09FSVhucllJc253WENfTERiMUJhQmQ0b1F5dUtyc2FiQlJBbDhLV1Q2OW9aN29NRTZRdnp5LXpEUXpRYy1wOTNaTjUyOFh6YXAxMUpxSjg3UjVOaHVtd1ByWGtwY3VpRnVKOXhtdFd0NzVuc2l2OUlWRUdCNUZlQ2M2SUZiV1Mta1FMMS05TGxaNlpramxPRUZLRThPcUNGbnNDdXZURHlMN3owaUxGVk1hZHfSAcYBQVVfeXFMT2lpMV9XSWp4UDRvMEpkbWN3MWNPRUlYbnJZSXNud1hDX0xEYjFCYUJkNG9ReXVLcnNhYkJSQWw4S1dUNjlvWjdvTUU2UXZ6eS16RFF6UWMtcDkzWk41MjhYemFwMTFKcUo4N1I1Tmh1bXdQclhrcGN1aUZ1Sjl4bXRXdDc1bnNpdjlJVkVHQjVGZUNjNklGYldTLWtRTDEtOUxsWjZaa2psT0VGS0U4T3FDRm5zQ3V2VER5TDd6MGlMRlZNYWR3?oc=5",
@@ -332,6 +475,18 @@
     "NorthBlockSouthBlock"
    ],
    "firstSeen": "2026-11-28T23:53:00.558Z"
+  },
+  {
+   "id": "382f7fccba17",
+   "title": "Uttarakhand में सड़क हादसों पर लगेगी लगाम, प्रदेशभर में चलेगा विशेष अभियान, CM ने दिए सख्त निर्देश |...",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXVTWjdUMnhMNlhWOUkxc3NoMFo4SmZDZ0NYMlE2a3pMUXNtamY2ZE5pbDc1X2gwX2NxUm00cXN4UFdwLVJ5RmJuWXdrTXQyYmlFaWVBeWYyLS1UMUpWWTFiYjhNNDV3UXhEMllhbDJJVGlra3RPU0NFeEg2S0RSU1RQTUZZSVF4bHhhd1FBUGk3RHlFY0g2UdIBmAFBVV95cUxPdXVTWjdUMnhMNlhWOUkxc3NoMFo4SmZDZ0NYMlE2a3pMUXNtamY2ZE5pbDc1X2gwX2NxUm00cXN4UFdwLVJ5RmJuWXdrTXQyYmlFaWVBeWYyLS1UMUpWWTFiYjhNNDV3UXhEMllhbDJJVGlra3RPU0NFeEg2S0RSU1RQTUZZSVF4bHhhd1FBUGk3RHlFY0g2UQ?oc=5",
+   "source": "Newstrack",
+   "published": "2026-11-28T13:56:19.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-11-30T00:38:03.297Z"
   },
   {
    "id": "1c3782b9ec1e",
@@ -849,7 +1004,9 @@
    "lang": "en",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Garhwal Post"
+   ],
    "firstSeen": "2026-11-28T01:35:02.975Z"
   },
   {
@@ -2760,7 +2917,8 @@
    "cat": "परीक्षा/भर्ती",
    "sources": [
     "Career Power",
-    "Jagran Josh"
+    "Jagran Josh",
+    "Dainik Jagran MP CG"
    ],
    "firstSeen": "2026-11-25T17:37:12.377Z"
   },
