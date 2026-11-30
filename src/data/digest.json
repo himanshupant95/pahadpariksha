@@ -799,7 +799,9 @@
   "effe1646c467",
   "c5a353753aa2",
   "b46e976121bc",
-  "303edc1c1d33"
+  "303edc1c1d33",
+  "59387b50238d",
+  "d6cbb1c2e1a1"
  ],
  "points": [
   {
@@ -1105,6 +1107,52 @@
    "model": "manual-review",
    "added": "2026-11-29T04:30:00.000Z",
    "depth": "article"
+  },
+  {
+   "id": "81864cbf4f",
+   "date": "2026-11-28",
+   "fact": "हरिद्वार अर्ध कुंभ 2027 का आयोजन 2027 में निर्धारित तिथियों पर होगा।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "अर्ध कुंभ 2027",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar Ardh Kumbh 2027 Dates :2027 में हरिद्वार में लगेगा आस्था का सबसे बड़ा मेला, नोट कर लें अमृत...",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSDYtUDFQZ2pSVGFzUTZudmVGRnIxdGVkN2tQT2h6RUVaVGhmd1VjY3hjVmFDdXJzUkM3czBWOGRQQ3Zwc2IwOGtKNGxLMkZOUFNLYWIwU1o2WFZFM2FTUjFMSnVoUUR5Z0RXMkF1VU9TLWhDNXhrVWl5NUNSS0RSNHQ5REdmMTJobzJEcUF6YXlwbzB1ZEZ4UWNUdW4xNU1sX2c1T0l1QVgwd9IBqgFBVV95cUxPSDYtUDFQZ2pSVGFzUTZudmVGRnIxdGVkN2tQT2h6RUVaVGhmd1VjY3hjVmFDdXJzUkM3czBWOGRQQ3Zwc2IwOGtKNGxLMkZOUFNLYWIwU1o2WFZFM2FTUjFMSnVoUUR5Z0RXMkF1VU9TLWhDNXhrVWl5NUNSS0RSNHQ5REdmMTJobzJEcUF6YXlwbzB1ZEZ4UWNUdW4xNU1sX2c1T0l1QVgwdw?oc=5",
+     "source": "NPG News"
+    }
+   ],
+   "added": "2026-11-30T02:13:20.841Z",
+   "details": [
+    {
+     "k": "अमृत स्नान",
+     "v": "अर्धकुंभ में कुल चार अमृत स्नान निर्धारित"
+    },
+    {
+     "k": "सेवा शिविर",
+     "v": "अर्धकुंभ के दौरान सेवा शिविर लगाए जाएंगे"
+    },
+    {
+     "k": "मुख्यमंत्री टिप्पणी",
+     "v": "उत्तराखंड के मुख्यमंत्री धामी ने कुंभ को सुरक्षित बताया"
+    },
+    {
+     "k": "कैलेंडर",
+     "v": "अर्धकुंभ का पूरा कैलेंडर विभिन्न मीडिया में प्रकाशित"
+    },
+    {
+     "k": "भौगोलिक स्थिति",
+     "v": "हरिद्वार गंगा नदी के किनारे स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "2027 में हरिद्वार में अर्धकुंभ का आयोजन तय तिथियों पर होगा, यह धार्मिक महोत्सव श्रद्धालुओं को आकर्षित करेगा।",
+   "quiz": {
+    "q": "हरिद्वार अर्धकुंभ 2027 में कितने अमृत स्नान निर्धारित हैं?",
+    "a": "चार"
+   },
+   "depth": "headlines"
   },
   {
    "id": "3febfcb955",
@@ -4790,5 +4838,5 @@
    "depth": "headlines"
   }
  ],
- "updated": "2026-11-30T00:42:38.933Z"
+ "updated": "2026-11-30T02:13:26.290Z"
 }
