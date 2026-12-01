@@ -242,3 +242,8 @@ Rules agreed with the user:
 - UKPSC notices last imported 29 Nov 2026 (manual, owner's browser). Exam calendar 2026-27 (letter 128, 23 Nov) is in src/data/exams.ts UKPSC_CAL — update it when UKPSC revises the calendar.
 - Contest bug fixed: `git add` of a missing results file saved no state, and late Sunday-night runs (2:42/4:02 AM Mon) were read as "start" → itihas-1 was posted twice on 23 Nov and never closed. Mode is now decided by IST day+hour; state saves per file. itihas-1 is still unplayed, so it runs again on 29 Nov.
 - Telegram scripts retry connect-phase network errors (23 Nov timeouts).
+
+## Polity chapter 3 live: Governor (1 Dec 2026)
+- /polity/governor/ (src/pages/polity/governor.astro), quiz `polity-governor.json` (12 Qs), wired in quiz-index.ts (QUIZ_URL + QUIZ_GROUPS) and related.ts (label, own links, backlinks from /polity/, assembly, political-evolution). polity.ts part 3 `live: true`, VERIFIED_ON 2026-12-01. Same pattern as the 21 Nov batch (no hero `img`).
+- Reuses `GovCM` diagram from the hub and `OFFICE` for the current Governor. Governor list and dates (9 so far; Gurmit Singh 15 Sep 2021 to 18 Oct 2026; Dr. Dhal Singh Bisen from 19 Oct 2026) from governoruk.gov.in/former-governors/; ex-officio roles and 11 state universities also from Lok Bhavan pages.
+- Lower PCS tracker: unit 9 now 7/16. Remaining LSS topics: polity 4, 6, 8–13, 16; geography ch 11 (resources-industries); culture part 2.
