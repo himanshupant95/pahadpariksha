@@ -1,0 +1,70 @@
+---
+import Base from '../../../layouts/Base.astro';
+import CaPractice from '../../../components/CaPractice.astro';
+import { caSets, caPdf } from '../../../lib/ca-practice';
+export function getStaticPaths() {
+  return caSets.map((s, i) => ({ params: { m: s.month }, props: { s, prev: caSets[i + 1], next: caSets[i - 1] } }));
+}
+const { s, prev, next } = Astro.props;
+const n = s.questions.length;
+const mins = Math.round(n * 0.8);
+const nSt = s.questions.filter((q: any) => q.st).length;
+const nM = s.questions.filter((q: any) => q.m).length;
+const cats = [...new Set(s.questions.map((q: any) => q.cat))];
+const title = `उत्तराखंड करेंट अफेयर्स ${s.label}: ${n} प्रश्नों का मासिक टेस्ट (UKPSC स्तर)`;
+const faq = [
+  { q: 'ये प्रश्न किस स्तर के हैं?', a: `प्रश्न UKPSC और UKSSSC के पिछले प्रश्नपत्रों की शैली में हैं। ${nSt} प्रश्न कथन-आधारित, ${nM} सुमेलन और बाकी सीधे तथ्यात्मक हैं। कई प्रश्नों में घटना के साथ जुड़ा स्थैतिक तथ्य भी पूछा गया है, जैसा आयोग करता है।` },
+  { q: 'टेस्ट मोड में अंक कैसे गिने जाते हैं?', a: `हर सही उत्तर पर +1 और हर गलत उत्तर पर −¼ अंक, छोड़े गए प्रश्न पर शून्य। समय ${mins} मिनट है। परिणाम में विषयवार प्रदर्शन दिखता है ताकि कमज़ोर खंड दोहरा सकें।` },
+  { q: 'इन प्रश्नों का आधार क्या है?', a: `${s.range} के बीच वेबसाइट के दैनिक उत्तराखंड करेंट अफेयर्स में आए बिंदु। हर बिंदु सरकारी विज्ञप्तियों और प्रमुख समाचार स्रोतों से मिलाकर लिखा गया है।` },
+  { q: 'क्या PDF में भी प्रश्न हैं?', a: 'हाँ। मासिक PDF पत्रिका में महीने के सभी बिंदु विषयवार हैं और अंत में 25 चुने हुए प्रश्न उत्तर-कुंजी और व्याख्या के साथ हैं।' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base title={title} description={`${s.label} (${s.range}) के उत्तराखंड करेंट अफेयर्स पर ${n} UKPSC स्तर के प्रश्न: कथन-आधारित, सुमेलन, टाइमर और +1/−¼ अंक-पद्धति के साथ। मासिक PDF भी।`}>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <nav class="crumb"><a href="/current-affairs/">करेंट अफेयर्स</a> › <a href="/current-affairs/abhyas/">मासिक अभ्यास</a> › {s.label}</nav>
+  <header class="ab-hero">
+    <p class="kick">मासिक करेंट अफेयर्स अभ्यास · {s.range}</p>
+    <h1>उत्तराखंड करेंट अफेयर्स {s.label}<br /><span>UKPSC स्तर का मासिक टेस्ट</span></h1>
+    <p class="lede">पूरे महीने की घटनाओं पर {n} प्रश्न, ठीक उसी ढंग से जैसे आयोग पूछता है। पहले अभ्यास मोड में हर उत्तर तुरंत जाँचें, फिर टेस्ट मोड में समय और नकारात्मक अंकन के साथ पूरा पेपर दें।</p>
+    <ul class="chips">
+      <li><b>{n}</b> प्रश्न</li><li><b>{nSt}</b> कथन-आधारित</li><li><b>{nM}</b> सुमेलन</li><li><b>{mins}</b> मिनट</li><li><b>+1 / −¼</b> अंक</li><li><b>{cats.length}</b> विषय</li>
+    </ul>
+    <div class="acts">
+      <a class="btn pdf" href={caPdf(s.month)} download>⬇ मासिक PDF पत्रिका ({s.label})</a>
+      <a class="btn ghost" href={`/current-affairs/month/${s.month}/`}>सभी बिंदु पढ़ें →</a>
+    </div>
+  </header>
+
+  <CaPractice questions={s.questions} title={title} />
+
+  <h2 class="ab-h">अक्सर पूछे जाने वाले प्रश्न</h2>
+  <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+
+  <nav class="pn">
+    {prev ? <a href={`/current-affairs/abhyas/${prev.month}/`}>← {prev.label} का टेस्ट</a> : <span />}
+    {next ? <a href={`/current-affairs/abhyas/${next.month}/`}>{next.label} का टेस्ट →</a> : <span />}
+  </nav>
+</Base>
+<style>
+  .crumb { font-size: .9rem; color: var(--muted); margin: 0 0 12px; }
+  .ab-hero { position: relative; overflow: hidden; border-radius: 20px; padding: 30px 28px 26px; color: #fff; margin: 0 0 22px;
+    background: radial-gradient(120% 120% at 0% 0%, #4338ca 0%, #1e3a8a 45%, #14532d 100%); }
+  .ab-hero::after { content: ''; position: absolute; inset: auto 0 0 0; height: 70px; opacity: .18; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 70' preserveAspectRatio='none'%3E%3Cpath d='M0 70 L0 45 L90 20 L160 40 L250 5 L330 38 L410 15 L500 45 L580 8 L660 35 L740 18 L800 30 L800 70Z' fill='%23fff'/%3E%3C/svg%3E") bottom/100% 100% no-repeat; }
+  .kick { margin: 0 0 6px; font-weight: 700; color: #c7d2fe; font-size: .92rem; }
+  .ab-hero h1 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.25; color: #fff; }
+  .ab-hero h1 span { color: #fde68a; font-size: .72em; }
+  .lede { margin: 12px 0 16px; color: #e0e7ff; max-width: 62ch; }
+  .chips { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px; position: relative; z-index: 1; }
+  .chips li { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); border-radius: 99px; padding: 4px 12px; font-size: .9rem; }
+  .chips b { color: #fde68a; }
+  .acts { display: flex; flex-wrap: wrap; gap: 10px; position: relative; z-index: 1; }
+  .btn { display: inline-block; border-radius: 12px; padding: 10px 18px; font-weight: 700; text-decoration: none; }
+  .btn.pdf { background: #fde68a; color: #713f12; }
+  .btn.ghost { border: 1px solid rgba(255,255,255,.5); color: #fff; }
+  .ab-h { margin-top: 34px; }
+  .faq details { border: 1px solid var(--line, #e5e7eb); border-radius: 12px; padding: 10px 14px; margin: 0 0 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .pn { display: flex; justify-content: space-between; margin: 24px 0 0; font-weight: 700; }
+</style>

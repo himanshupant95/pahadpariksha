@@ -1,0 +1,29 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { caSets, caPdf } from '../../../lib/ca-practice';
+---
+<Base title="उत्तराखंड करेंट अफेयर्स मासिक टेस्ट और PDF (UKPSC स्तर)" description="हर महीने के उत्तराखंड करेंट अफेयर्स पर UKPSC स्तर के प्रश्न, टाइमर और नकारात्मक अंकन के साथ, और मासिक PDF पत्रिका।">
+  <nav class="crumb"><a href="/current-affairs/">करेंट अफेयर्स</a> › मासिक अभ्यास</nav>
+  <h1>उत्तराखंड करेंट अफेयर्स: मासिक टेस्ट और PDF</h1>
+  <p class="muted">हर महीने के बिंदुओं पर आयोग-शैली के प्रश्न, कथन-आधारित और सुमेलन सहित। साथ में पूरे महीने की PDF पत्रिका।</p>
+  <div class="sets">
+    {caSets.map((s) => (
+      <article class="set">
+        <p class="r">{s.range}</p>
+        <h2>{s.label}</h2>
+        <p><b>{s.questions.length}</b> प्रश्न · {Math.round(s.questions.length * 0.8)} मिनट · +1 / −¼</p>
+        <div class="a"><a class="go" href={`/current-affairs/abhyas/${s.month}/`}>टेस्ट शुरू करें →</a><a href={caPdf(s.month)} download>⬇ PDF</a></div>
+      </article>
+    ))}
+  </div>
+</Base>
+<style>
+  .crumb { font-size: .9rem; color: var(--muted); }
+  .sets { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 18px; }
+  .set { border-radius: 16px; padding: 18px; color: #fff; background: linear-gradient(135deg, #4338ca, #14532d); }
+  .set h2 { margin: 2px 0 6px; color: #fde68a; }
+  .set .r { margin: 0; color: #c7d2fe; font-size: .88rem; font-weight: 700; }
+  .set .a { display: flex; gap: 14px; align-items: center; margin-top: 10px; }
+  .set a { color: #fff; font-weight: 700; }
+  .set a.go { background: #fde68a; color: #713f12; padding: 7px 14px; border-radius: 10px; text-decoration: none; }
+</style>

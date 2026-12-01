@@ -300,3 +300,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - GeographyChapter.astro now accepts `tier` on sources and groups them by tier when present (older chapters unaffected).
 - Quiz hub now also lists geo-population, geo-agriculture, geo-disasters (were missing). related.ts has labels for geography ch 9–12.
 - Lower PCS tracker: 49/53. Remaining: polity 11, 12, 13, 16.
+
+## Monthly Uttarakhand CA: PDF + practice test (2026-12-01)
+- PDF: `python3 scripts/monthly-ca-pdf.py YYYY-MM` → public/pdf/uttarakhand-ca-YYYY-MM.pdf (cover, contents + QR, big stories, category cards, tables, 25 MCQ with key). Reads digest.json points of that month + src/data/ca-practice/YYYY-MM.json. SKIP dict in the script drops duplicate/promotional/conflicting points. Text passes through e() which strips semicolons, quotes and spaced slashes.
+- Practice: one JSON per month in src/data/ca-practice/ ({month,label,range,questions[{cat,date,q,st?,m?,options,answer,explain}]}), rendered by src/components/CaPractice.astro at /current-affairs/abhyas/<month>/ (index at /current-affairs/abhyas/). Practice mode + test mode (0.8 min per Q, +1/−¼). Keep roughly a quarter statement/match questions.
+- Linked from month compilation page banner, CA index notes, homepage latest list.
+- Nov 2026: 74 Qs (16 statement, 3 match), PDF 31 pages, range 13–30 Nov.

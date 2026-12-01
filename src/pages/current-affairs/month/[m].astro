@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Compilation from '../../../components/Compilation.astro';
+import { caSet, caPdf } from '../../../lib/ca-practice';
 import { months, monthLabel, MIN_MONTH_POINTS } from '../../../lib/digest';
 export function getStaticPaths() {
   const all = months();
@@ -8,8 +9,22 @@ export function getStaticPaths() {
 }
 const { m, prev, next } = Astro.props;
 const label = monthLabel(m.key);
+const set = caSet(m.key);
 const link = (x: any) => x && { href: `/current-affairs/month/${x.key}/`, label: monthLabel(x.key) };
 ---
 <Base title={`उत्तराखंड करेंट अफेयर्स ${label}: मासिक संकलन`} description={`${label} के उत्तराखंड करेंट अफेयर्स — ${m.items.length} परीक्षा-उपयोगी बिंदु, विषयवार। UKSSSC/UKPSC के लिए।`} noindex={m.items.length < MIN_MONTH_POINTS}>
+  {set && (
+    <aside class="ca-pr">
+      <div><b>{label}: मासिक PDF पत्रिका और UKPSC स्तर का टेस्ट</b><span>{set.questions.length} प्रश्न, कथन-आधारित और सुमेलन, +1 / −¼ अंक-पद्धति</span></div>
+      <a class="t" href={`/current-affairs/abhyas/${m.key}/`}>टेस्ट दें →</a>
+      <a class="p" href={caPdf(m.key)} download>⬇ PDF</a>
+    </aside>
+  )}
   <Compilation kind="मासिक" label={label} items={m.items} prev={link(prev)} next={link(next)} />
 </Base>
+<style>
+  .ca-pr { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; border-radius: 14px; padding: 14px 18px; margin: 0 0 18px; color: #fff; background: linear-gradient(135deg, #4338ca, #14532d); }
+  .ca-pr div { flex: 1 1 260px; } .ca-pr b { display: block; } .ca-pr span { font-size: .88rem; color: #e0e7ff; }
+  .ca-pr a { font-weight: 700; text-decoration: none; border-radius: 10px; padding: 8px 14px; }
+  .ca-pr a.t { background: #fde68a; color: #713f12; } .ca-pr a.p { border: 1px solid rgba(255,255,255,.55); color: #fff; }
+</style>

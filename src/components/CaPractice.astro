@@ -1,0 +1,234 @@
+---
+// Monthly current-affairs practice set: practice mode (instant check) and test mode (timer, UKPSC marking +1 / −¼).
+export interface CaQ { cat: string; date: string; q: string; st?: string[]; m?: { a: string[]; b: string[] }; options: string[]; answer: number; explain: string }
+interface Props { questions: CaQ[]; title: string }
+const { questions, title } = Astro.props;
+const cats = [...new Set(questions.map((x) => x.cat))];
+const L = ['A', 'B', 'C', 'D'];
+const fmt = (d: string) => new Date(d).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short' });
+const mins = Math.round(questions.length * 0.8);
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Quiz', name: title, inLanguage: 'hi-IN', educationalLevel: 'UKPSC / UKSSSC',
+  hasPart: questions.map((x) => ({ '@type': 'Question', eduQuestionType: 'Multiple choice', text: x.q + (x.st ? ' ' + x.st.map((s, i) => `${i + 1}. ${s}`).join(' ') : ''),
+    acceptedAnswer: { '@type': 'Answer', text: x.options[x.answer] } })),
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+<section class="cap" data-cap data-mins={mins}>
+  <div class="cap-bar">
+    <div class="cap-modes" role="tablist" aria-label="मोड">
+      <button type="button" class="on" data-mode="practice" role="tab">अभ्यास मोड<small>हर उत्तर तुरंत जाँचें</small></button>
+      <button type="button" data-mode="test" role="tab">टेस्ट मोड<small>{mins} मिनट, +1 / −¼ अंक</small></button>
+    </div>
+    <div class="cap-live">
+      <span class="cap-timer" data-timer hidden>⏱ <b>{mins}:00</b></span>
+      <span class="cap-stat"><b data-done>0</b> / {questions.length} हल</span>
+      <span class="cap-stat ok"><b data-right>0</b> सही</span>
+    </div>
+  </div>
+
+  <div class="cap-chips" data-chips>
+    <button type="button" class="on" data-cat="">सभी ({questions.length})</button>
+    {cats.map((c) => <button type="button" data-cat={c}>{c} ({questions.filter((x) => x.cat === c).length})</button>)}
+  </div>
+
+  <ol class="cap-list">
+    {questions.map((x, i) => (
+      <li class="cq" data-cat={x.cat} data-answer={x.answer}>
+        <div class="cq-top"><span class="cq-n">प्रश्न {i + 1}</span><span class="cq-cat">{x.cat}</span><span class="cq-date">{fmt(x.date)}</span></div>
+        <p class="cq-q">{x.q}</p>
+        {x.st && <ol class="cq-st">{x.st.map((s) => <li>{s}</li>)}</ol>}
+        {x.st && <p class="cq-ask">उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</p>}
+        {x.m && (
+          <div class="cq-m">
+            <div><b>सूची-I</b>{x.m.a.map((a) => <span>{a}</span>)}</div>
+            <div><b>सूची-II</b>{x.m.b.map((b) => <span>{b}</span>)}</div>
+          </div>
+        )}
+        <div class="cq-opts">
+          {x.options.map((o, k) => <button type="button" class="cq-o" data-k={k}><b>{L[k]}</b><span>{o}</span></button>)}
+        </div>
+        <p class="cq-ex" hidden><strong>उत्तर: {L[x.answer]}।</strong> {x.explain}</p>
+      </li>
+    ))}
+  </ol>
+
+  <div class="cap-submit" data-submitbox hidden>
+    <button type="button" class="cap-btn" data-submit>टेस्ट जमा करें</button>
+    <small>जमा करने के बाद सभी उत्तर और व्याख्याएँ दिखेंगी।</small>
+  </div>
+
+  <div class="cap-result" data-result hidden>
+    <h3>आपका परिणाम</h3>
+    <div class="cap-cards">
+      <div><b data-r-marks>0</b><small>अंक (UKPSC पद्धति)</small></div>
+      <div class="g"><b data-r-right>0</b><small>सही (+1)</small></div>
+      <div class="r"><b data-r-wrong>0</b><small>गलत (−¼)</small></div>
+      <div><b data-r-skip>0</b><small>छोड़े (0)</small></div>
+      <div><b data-r-acc>0%</b><small>सटीकता</small></div>
+    </div>
+    <div class="table-wrap"><table class="cap-cat"><thead><tr><th>विषय</th><th>सही</th><th>कुल</th></tr></thead><tbody data-r-cats></tbody></table></div>
+    <div class="cap-end-btns">
+      <button type="button" class="cap-btn" data-retry>फिर से टेस्ट दें</button>
+      <button type="button" class="cap-btn ghost" data-wrongonly>सिर्फ़ गलत और छोड़े प्रश्न दिखाएँ</button>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-cap]').forEach((root) => {
+    const items = [...root.querySelectorAll<HTMLElement>('.cq')];
+    const total = items.length;
+    const mins = Number(root.dataset.mins);
+    const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
+    let mode: 'practice' | 'test' = 'practice';
+    let timer: number | undefined, left = mins * 60, submitted = false;
+    const picked = new Map<HTMLElement, number>();
+
+    const stats = () => {
+      $('[data-done]').textContent = String(picked.size);
+      const right = [...picked].filter(([el, k]) => Number(el.dataset.answer) === k).length;
+      $('[data-right]').textContent = mode === 'practice' || submitted ? String(right) : '–';
+    };
+    const reveal = (el: HTMLElement) => {
+      const ans = Number(el.dataset.answer), k = picked.get(el);
+      el.classList.add('shown');
+      el.querySelectorAll<HTMLButtonElement>('.cq-o').forEach((b) => {
+        const i = Number(b.dataset.k); b.disabled = true;
+        b.classList.toggle('ok', i === ans); b.classList.toggle('bad', i === k && k !== ans);
+      });
+      el.querySelector<HTMLElement>('.cq-ex')!.hidden = false;
+    };
+    const reset = () => {
+      picked.clear(); submitted = false; clearInterval(timer); left = mins * 60;
+      items.forEach((el) => {
+        el.hidden = false; el.classList.remove('shown', 'chosen');
+        el.querySelectorAll<HTMLButtonElement>('.cq-o').forEach((b) => { b.disabled = false; b.classList.remove('ok', 'bad', 'sel'); });
+        el.querySelector<HTMLElement>('.cq-ex')!.hidden = true;
+      });
+      $('[data-result]').hidden = true;
+      $('[data-submitbox]').hidden = mode !== 'test';
+      $('[data-chips]').hidden = mode === 'test';
+      root.querySelectorAll<HTMLButtonElement>('[data-cat]').forEach((b) => b.classList.toggle('on', b.dataset.cat === ''));
+      const t = $('[data-timer]'); t.hidden = mode !== 'test'; t.classList.remove('low');
+      t.querySelector('b')!.textContent = `${mins}:00`;
+      if (mode === 'test') timer = window.setInterval(() => {
+        left--; const m = Math.floor(left / 60), s = left % 60;
+        t.querySelector('b')!.textContent = `${m}:${String(s).padStart(2, '0')}`;
+        if (left <= 60) t.classList.add('low');
+        if (left <= 0) submit();
+      }, 1000);
+      stats();
+    };
+    const submit = () => {
+      if (submitted) return;
+      submitted = true; clearInterval(timer);
+      let r = 0, w = 0;
+      const byCat = new Map<string, [number, number]>();
+      items.forEach((el) => {
+        const ans = Number(el.dataset.answer), k = picked.get(el), c = el.dataset.cat!;
+        const row = byCat.get(c) ?? [0, 0]; row[1]++;
+        if (k === undefined) {} else if (k === ans) { r++; row[0]++; } else w++;
+        byCat.set(c, row); reveal(el);
+      });
+      const marks = r - w / 4;
+      $('[data-r-marks]').textContent = marks.toFixed(2).replace(/\.00$/, '');
+      $('[data-r-right]').textContent = String(r);
+      $('[data-r-wrong]').textContent = String(w);
+      $('[data-r-skip]').textContent = String(total - r - w);
+      $('[data-r-acc]').textContent = r + w ? `${Math.round((r / (r + w)) * 100)}%` : '0%';
+      $('[data-r-cats]').innerHTML = [...byCat].sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1])
+        .map(([c, [a, t]]) => `<tr><td>${c}</td><td>${a}</td><td>${t}</td></tr>`).join('');
+      $('[data-submitbox]').hidden = true;
+      const res = $('[data-result]'); res.hidden = false; stats();
+      res.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    items.forEach((el) => el.querySelectorAll<HTMLButtonElement>('.cq-o').forEach((b) => b.addEventListener('click', () => {
+      if (submitted || el.classList.contains('shown')) return;
+      const k = Number(b.dataset.k);
+      picked.set(el, k);
+      if (mode === 'practice') reveal(el);
+      else { el.querySelectorAll('.cq-o').forEach((x) => x.classList.remove('sel')); b.classList.add('sel'); el.classList.add('chosen'); }
+      stats();
+    })));
+
+    root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) => b.addEventListener('click', () => {
+      mode = b.dataset.mode as 'practice' | 'test';
+      root.querySelectorAll('[data-mode]').forEach((x) => x.classList.toggle('on', x === b));
+      reset();
+      if (mode === 'test') root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+    root.querySelectorAll<HTMLButtonElement>('[data-cat]').forEach((b) => b.addEventListener('click', () => {
+      root.querySelectorAll('[data-cat]').forEach((x) => x.classList.toggle('on', x === b));
+      items.forEach((el) => (el.hidden = !!b.dataset.cat && el.dataset.cat !== b.dataset.cat));
+    }));
+    $('[data-submit]').addEventListener('click', submit);
+    $('[data-retry]').addEventListener('click', () => { reset(); root.scrollIntoView({ behavior: 'smooth' }); });
+    $('[data-wrongonly]').addEventListener('click', () => {
+      items.forEach((el) => { const k = picked.get(el); el.hidden = k === Number(el.dataset.answer); });
+      root.querySelector('.cap-list')!.scrollIntoView({ behavior: 'smooth' });
+    });
+    reset();
+  });
+</script>
+
+<style>
+  .cap { margin: 10px 0 30px; scroll-margin-top: 90px; }
+  .cap-bar { position: sticky; top: 64px; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; padding: 10px; border-radius: 14px; background: rgba(255,255,255,.96); border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(15,23,42,.06); backdrop-filter: blur(6px); }
+  .cap-modes { display: flex; gap: 6px; }
+  .cap-modes button { font: inherit; font-weight: 800; font-size: .92rem; border: 1.5px solid var(--line); background: #fff; color: var(--ink); border-radius: 12px; padding: 6px 14px; cursor: pointer; text-align: left; line-height: 1.25; }
+  .cap-modes button small { display: block; font-weight: 600; font-size: .72rem; color: var(--muted); }
+  .cap-modes button.on { border-color: #4338ca; background: #eef2ff; color: #3730a3; }
+  .cap-live { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: .88rem; }
+  .cap-stat, .cap-timer { background: #f8fafc; border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; }
+  .cap-stat.ok b { color: #15803d; }
+  .cap-timer b { font-variant-numeric: tabular-nums; }
+  .cap-timer.low { background: #fef2f2; border-color: #fca5a5; color: #b91c1c; }
+  .cap-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 6px; }
+  .cap-chips button { font: inherit; font-size: .82rem; font-weight: 700; border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: 4px 12px; cursor: pointer; color: var(--muted); }
+  .cap-chips button.on { background: var(--green); color: #fff; border-color: var(--green); }
+  .cap-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 14px; }
+  .cq { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; box-shadow: 0 2px 10px rgba(15,23,42,.04); }
+  .cq-top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .76rem; font-weight: 800; }
+  .cq-n { color: #fff; background: linear-gradient(135deg, #4338ca, #15803d); border-radius: 99px; padding: 2px 10px; }
+  .cq-cat { color: #4338ca; background: #eef2ff; border-radius: 99px; padding: 2px 10px; }
+  .cq-date { color: var(--muted); margin-left: auto; }
+  .cq-q { font-weight: 700; font-size: 1.05rem; line-height: 1.6; margin: 10px 0 6px; }
+  .cq-st { margin: 4px 0 6px; padding-left: 26px; line-height: 1.6; }
+  .cq-st li { margin: 3px 0; }
+  .cq-ask { margin: 4px 0 8px; font-weight: 600; font-size: .95rem; }
+  .cq-m { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0 10px; }
+  .cq-m div { background: #f8fafc; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; display: grid; gap: 4px; font-size: .93rem; }
+  .cq-m b { color: var(--green); font-size: .82rem; }
+  .cq-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+  .cq-o { display: flex; gap: 10px; align-items: flex-start; text-align: left; font: inherit; font-size: .96rem; line-height: 1.45; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); cursor: pointer; transition: border-color .15s, background .15s; }
+  .cq-o:hover:not(:disabled) { border-color: #4338ca; background: #f8faff; }
+  .cq-o b { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; background: #eef2ff; color: #4338ca; }
+  .cq-o.sel { border-color: #4338ca; background: #eef2ff; }
+  .cq-o.sel b { background: #4338ca; color: #fff; }
+  .cq-o.ok { border-color: #16a34a; background: #f0fdf4; }
+  .cq-o.ok b { background: #16a34a; color: #fff; }
+  .cq-o.bad { border-color: #dc2626; background: #fef2f2; }
+  .cq-o.bad b { background: #dc2626; color: #fff; }
+  .cq-o:disabled { cursor: default; }
+  .cq.shown .cq-o:not(.ok):not(.bad) { opacity: .6; }
+  .cq-ex { margin: 12px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--green-soft); line-height: 1.6; font-size: .94rem; }
+  .cap-submit { text-align: center; margin: 20px 0; }
+  .cap-submit small { display: block; color: var(--muted); margin-top: 6px; }
+  .cap-btn { font: inherit; font-weight: 800; border: 0; border-radius: 99px; padding: 11px 24px; background: linear-gradient(135deg, #4338ca, #15803d); color: #fff; cursor: pointer; }
+  .cap-btn.ghost { background: #fff; color: #4338ca; border: 1.5px solid #4338ca; }
+  .cap-result { margin: 22px 0; padding: 18px; border-radius: 18px; background: radial-gradient(120% 120% at 0% 0%, #eef2ff, #f0fdf4 60%, #fff); border: 1px solid var(--line); scroll-margin-top: 90px; }
+  .cap-result h3 { margin-top: 0; }
+  .cap-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .cap-cards div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px; text-align: center; }
+  .cap-cards b { display: block; font-size: 1.5rem; color: #3730a3; }
+  .cap-cards .g b { color: #15803d; } .cap-cards .r b { color: #dc2626; }
+  .cap-cards small { color: var(--muted); font-size: .76rem; }
+  .cap-end-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+  @media (max-width: 640px) {
+    .cq-opts, .cq-m { grid-template-columns: 1fr; }
+    .cap-bar { position: static; }
+    .cap-modes button { padding: 6px 10px; font-size: .85rem; }
+  }
+</style>
