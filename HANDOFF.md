@@ -247,3 +247,9 @@ Rules agreed with the user:
 - /polity/governor/ (src/pages/polity/governor.astro), quiz `polity-governor.json` (12 Qs), wired in quiz-index.ts (QUIZ_URL + QUIZ_GROUPS) and related.ts (label, own links, backlinks from /polity/, assembly, political-evolution). polity.ts part 3 `live: true`, VERIFIED_ON 2026-12-01. Same pattern as the 21 Nov batch (no hero `img`).
 - Reuses `GovCM` diagram from the hub and `OFFICE` for the current Governor. Governor list and dates (9 so far; Gurmit Singh 15 Sep 2021 to 18 Oct 2026; Dr. Dhal Singh Bisen from 19 Oct 2026) from governoruk.gov.in/former-governors/; ex-officio roles and 11 state universities also from Lok Bhavan pages.
 - Lower PCS tracker: unit 9 now 7/16. Remaining LSS topics: polity 4, 6, 8–13, 16; geography ch 11 (resources-industries); culture part 2.
+
+## Polity chapter 4 live: CM, Council of Ministers, AG (1 Dec 2026)
+- /polity/chief-minister-council-of-ministers/, quiz `polity-cm-council.json` (12 Qs); wired in polity.ts (live), quiz-index.ts, related.ts (also backlinks from governor, assembly, statehood-movement).
+- CM list reused from /history/statehood-movement/ (source cm.uk.gov.in). 20 Mar 2026 cabinet expansion (5 ministers, full 12) from news reports (ThePrint). Current Advocate General not named: no official source found; add to OFFICE when confirmed.
+- Also 1 Dec: `.cards4` number-card styles added to polity.css (were missing; affected assembly and judiciary too).
+- Lower PCS tracker: unit 9 now 8/16. Next: polity 6 (legislative-process-budget).
