@@ -140,3 +140,11 @@ a.pch:hover { border-color: #4f46e5; }
 .tierlbl { font-size: .7rem; font-weight: 700; border-radius: 6px; padding: 0 6px; margin-right: 4px; }
 .tierlbl.t1 { background: #dcfce7; color: #166534; } .tierlbl.t2 { background: #e0e7ff; color: #3730a3; } .tierlbl.t3 { background: #f1f5f9; color: #475569; }
 @media (max-width: 700px) { .ex-ctl { position: static; } }
+
+/* Number cards in chapters (.cards4 > div [.hl] > .num + b + p): used on governor, legislative-assembly, judiciary */
+.cards4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 14px 0 18px; }
+.cards4 > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.cards4 > div.hl { border: 2px solid #4f46e5; }
+.cards4 .num { display: block; font-size: 1.9rem; font-weight: 800; line-height: 1.1; color: #3730a3; }
+.cards4 b { display: block; margin-top: 4px; font-size: .95rem; line-height: 1.35; }
+.cards4 p { margin: 4px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
