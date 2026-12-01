@@ -17,7 +17,7 @@ const L: Record<string, string> = {
   '/polity/political-evolution/': 'राजनीतिक विकास', '/polity/governor/': 'राज्यपाल', '/polity/chief-minister-council-of-ministers/': 'मुख्यमंत्री और मंत्रिपरिषद', '/polity/legislative-process-budget/': 'कानून, बजट और सदन की प्रक्रिया', '/polity/panchayati-raj/': 'पंचायती राज', '/polity/urban-local-bodies/': 'नगर निकाय', '/polity/elections-parties/': 'चुनाव और राजनीतिक दल',
   '/polity/legislative-assembly/': 'उत्तराखंड विधानसभा', '/polity/judiciary/': 'उच्च न्यायालय और निचली अदालतें',
   '/polity/land-revenue-system/': 'भूमि व्यवस्था और राजस्व प्रशासन', '/polity/special-laws/': 'उत्तराखंड के ख़ास कानून',
-  '/gk/uttarakhand-tulnatmak-talikayen/': 'तुलनात्मक तालिकाएँ (जिलों की रैंक)', '/gk/uttarakhand-sanskriti-janjatiyan/': 'संस्कृति और जनजातियाँ',
+  '/gk/uttarakhand-tulnatmak-talikayen/': 'तुलनात्मक तालिकाएँ (जिलों की रैंक)', '/gk/uttarakhand-sanskriti-janjatiyan/': 'संस्कृति और जनजातियाँ', '/gk/uttarakhand-veshbhusha-vadya-sahitya/': 'संस्कृति भाग 2: वेशभूषा, वाद्य, साहित्य, खेल',
   '/gk/uttarakhand-varsh-2025-26/': 'वर्ष 2025–26 की समीक्षा', '/gk/uttarakhand-pariksha-tathya/': 'परीक्षा के लिए जरूरी तथ्य',
   '/gk/uttarakhand-yojanayen/': 'उत्तराखंड की योजनाएँ', '/gk/uttarakhand-arthvyavastha/': 'अर्थव्यवस्था और GI टैग', '/gk/uttarakhand-maps/': 'उत्तराखंड के नक्शे',
   '/pyq/': 'पिछले प्रश्नपत्र (आधिकारिक कुंजी)', '/quiz/': 'सभी क्विज़', '/current-affairs/': 'रोज़ का करेंट अफेयर्स', '/current-affairs/national/': 'साप्ताहिक राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स',
@@ -73,7 +73,8 @@ const M: Record<string, string[]> = {
   '/polity/state-formation-constitutional-process/': ['/polity/political-evolution/', '/polity/', '/history/statehood-movement/', '/gk/uttarakhand-pariksha-tathya/'],
   '/polity/political-evolution/': ['/polity/state-formation-constitutional-process/', '/polity/governor/', '/polity/', '/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-pariksha-tathya/'],
   // विशेष पेज
-  '/gk/uttarakhand-sanskriti-janjatiyan/': ['/gk/uttarakhand-arthvyavastha/', '/gk/districts/dehradun/', '/gk/districts/udham-singh-nagar/', '/gk/districts/pithoragarh/', '/gk/districts/chamoli/', '/gk/districts/champawat/'],
+  '/gk/uttarakhand-veshbhusha-vadya-sahitya/': ['/gk/uttarakhand-sanskriti-janjatiyan/', '/gk/districts/almora/', '/gk/districts/tehri-garhwal/', '/gk/districts/rudraprayag/', '/history/parmar-dynasty/', '/gk/uttarakhand-varsh-2025-26/'],
+  '/gk/uttarakhand-sanskriti-janjatiyan/': ['/gk/uttarakhand-veshbhusha-vadya-sahitya/', '/gk/uttarakhand-arthvyavastha/', '/gk/districts/dehradun/', '/gk/districts/udham-singh-nagar/', '/gk/districts/pithoragarh/', '/gk/districts/chamoli/', '/gk/districts/champawat/'],
   '/gk/uttarakhand-tulnatmak-talikayen/': ['/gk/districts/', '/geography/soils-vegetation/', '/geography/location-extent-boundaries/', '/gk/uttarakhand-maps/'],
   '/gk/uttarakhand-varsh-2025-26/': ['/gk/uttarakhand-arthvyavastha/', '/polity/legislative-process-budget/', '/gk/uttarakhand-pariksha-tathya/', '/gk/uttarakhand-yojanayen/', '/current-affairs/', '/polity/political-evolution/'],
   '/gk/uttarakhand-pariksha-tathya/': ['/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-tulnatmak-talikayen/', '/polity/', '/tools/nali-calculator/'],

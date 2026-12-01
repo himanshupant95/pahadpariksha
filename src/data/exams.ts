@@ -32,7 +32,7 @@ export const LSS_UNITS: LssUnit[] = [
   { id: 'ikai-7', n: '7', name: 'उत्तराखंड की संस्कृति', syl: 'जातियाँ-जनजातियाँ, धर्म, लोक साहित्य, वेशभूषा, मेले-त्योहार, नृत्य-वाद्य, खेल-पुरस्कार, साहित्यकार', cards: [
     { t: 'जनजातियाँ और लोक-संस्कृति', d: 'पाँच जनजातियाँ, पर्व, मेले, लोक नृत्य', href: '/gk/uttarakhand-sanskriti-janjatiyan/', tag: 'संस्कृति' },
     { t: 'देवभूमि दर्पण: 13 ज़िले', d: 'हर ज़िले के मेले, स्थल, संस्थान और व्यक्तित्व', href: '/gk/districts/', tag: 'ज़िले' },
-    { t: 'संस्कृति भाग 2', d: 'वेशभूषा, आभूषण, वाद्य यंत्र, खान-पान, साहित्यकार, खेल और पुरस्कार', tag: 'संस्कृति' },
+    { t: 'संस्कृति भाग 2', d: 'वेशभूषा, आभूषण, वाद्य यंत्र, ढोल सागर, लोकगीत, खान-पान, साहित्यकार, खेल और पुरस्कार', href: '/gk/uttarakhand-veshbhusha-vadya-sahitya/', tag: 'संस्कृति' },
   ] },
   { id: 'ikai-8', n: '8', name: 'उत्तराखंड का भूगोल एवं जनांकिकी', syl: 'स्थिति, हिमालय, नदियाँ, पर्वत, जलवायु, वन, बागवानी, फ़सलें, सिंचाई, जोतें, आपदाएँ, जल संकट, पर्यावरण आंदोलन, जैव विविधता, जनसंख्या व पलायन', cards: [
     ...geo(['location-extent-boundaries', 'himalaya-formation-geology', 'physiographic-divisions', 'rivers-drainage', 'glaciers', 'climate', 'soils-vegetation', 'biodiversity-protected-areas', 'agriculture-land-use', 'population-settlement', 'disasters-environment']),

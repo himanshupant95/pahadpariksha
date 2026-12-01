@@ -279,3 +279,15 @@ Rules agreed with the user:
 - NOT on page: exact elector totals from SIR final roll (press note PDF 2026-63 could not be text-extracted here). Add from that PDF if wanted.
 - 2002–2022 results reused from /history/statehood-movement/. Lok Sabha 5/5 BJP in 2014/2019/2024 and NOTA 2013 (PUCL) from general knowledge.
 - Lower PCS tracker: unit 9 now 12/16. Remaining polity: 11, 12, 13, 16.
+
+## Source-priority rule (owner, 1 Dec 2026) — applies to ALL content
+Pick and cite sources strictly in this order:
+1. **Government / official** (dept sites, GOs, gazette, Census, India Code, commissions, ministries, Lok Bhavan press notes).
+2. **Standard books, well-known historians/scholars**, universities, heritage bodies (UOU books, INTACH, etc.).
+3. **Agencies/papers nearest to govt sources** (PTI, ANI, The Tribune, ThePrint, Amar Ujala…).
+4. **Anything else** (Wikipedia, coaching sites, blogs) — only when 1–3 have nothing; say so on the page.
+If tiers disagree, the higher tier wins and the conflict is noted on the page. New pages group the source list by these four tiers (see the `SRC`/`TIER_NAME` pattern in /gk/uttarakhand-veshbhusha-vadya-sahitya/). Methodology page states this publicly.
+
+## Culture part 2 live (1 Dec 2026)
+- /gk/uttarakhand-veshbhusha-vadya-sahitya/ — dress, ornaments, instruments + Dhol Sagar, folk songs, food, literature (Sahitya Akademi table), folk artists, sports (state game football GO 646/2011, 38th National Games), state awards (Uttarakhand Gaurav 2025/2026, Teelu Rauteli). Quiz `sanskriti-bhag-2.json` (15). Wired: exams.ts card (Lower PCS unit 7 now 3/3), quiz-index, related.ts (both ways with part 1), /gk/ hub card, homepage latest.
+- To verify when reachable: Sahitya Akademi site (award table is tier 4 now), Gaurav Samman 2026 list from an official press note (tier 4 now), Dhol "state instrument" final GO (only committee report found), Gaurda birth year 1862/1872, Gumani 1790/91, Mohan Upreti 1925/1928, singori leaf (malu vs oak).
