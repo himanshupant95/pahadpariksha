@@ -848,56 +848,10 @@
   "4c2d402ef1e4",
   "4804e195a538",
   "b8a3e730f5b9",
-  "d0b02240b227"
+  "d0b02240b227",
+  "4c6361d4b57e"
  ],
  "points": [
-  {
-   "id": "30474d5561",
-   "date": "2026-11-30",
-   "fact": "उत्तराखंड परिवहन निगम पहली बार नेपाल के नेपालगंज और महेंद्रनगर तक साधारण (नॉन-एसी) बस सेवा चलाने की तैयारी कर रहा है; इसके लिए 16 परमिट मिल चुके हैं।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "उत्तराखंड रोडवेज नेपाल बस",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "पहली बार नेपाल जाएगी उत्तराखंड रोडवेज बस: नेपालगंज-महेंद्रनगर तक सेवा शुरू करने की तैयारी; AC बसों से कम हो...",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGFXUmNxU1ZrVVl6eTUzMDZxenhPSV82QkRCWTl0MUxDV2kwekxGZHhfa1lZdnpFTTJMOExFRkdFdnVacjhuTm1obktqSVJXR0l3SjJiZ1hYQWo2OGw2Ri1BSmdDZmMxZW83R09zT1duU3d0dVo2dnZtbXloMWxUSmw0V0hjdkJ1eUw5ckVJbzVzTkdiSzZwZkFLTWVCUmczeUxiRFJxQmd4VDhkRUZPQ3FkeDBoMkxpVnNNdDdVWUtfeDh6S3A2YndWY2F3YmNQVEHSAdcBQVVfeXFMTUs0NElZY1FpSDl3Y2thUW9XTnR0OWFpTE9uRU5EbE0tT3NramVkTDh6Y09iLWJfUE1VTDdJN2VTVUpPTEFld2Q1WTZDWXpVZXBSbElkMVJBLXBnVVZCUWhvZDlsa2tIWk5hT0xMU1pKZzBCeVBjNDZ3Q2xKNk5kaFFCSi01Nkx2eVpBaC1udDNUblNEWHVsOTZRTTNQdThwZnhUVDZuQnhodUFSelV5T2tDOGVIcF81MmRuMk1TXzk2ZC1wS2EyZkZOamlqNVlCdWVPQXZ5ZkU?oc=5",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "उत्तराखंड परिवहन निगम की पहल: नेपालगंज और महेंद्रनगर तक चलेंगी रोडवेज बसें, किराया तय करने के लिए बातचीत शुरू",
-     "link": "https://www.amarujala.com/dehradun/uttarakhand-transport-corporation-roadways-buses-to-operate-up-to-nepalgunj-and-mahendranagar-2026-11-29",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-01T03:30:00.000Z",
-   "details": [
-    {
-     "k": "परमिट",
-     "v": "कुल 16 — हरिद्वार से नेपालगंज 12, देहरादून से महेंद्रनगर 4 (भारत-नेपाल मैत्री बस सेवा)"
-    },
-    {
-     "k": "स्थिति",
-     "v": "नेपाल के बस ऑपरेटरों से साधारण बसों के किराये पर बातचीत जारी; किराया तय होने के बाद संचालन शुरू होगा"
-    },
-    {
-     "k": "अभी तक",
-     "v": "रोडवेज हरिद्वार से रूपईडीहा और देहरादून से बनबसा (सीमा) तक ही बस चलाता है; नेपाल रूट पर अभी नेपाली ऑपरेटरों की एसी बसें चलती हैं"
-    },
-    {
-     "k": "स्थान",
-     "v": "नेपालगंज — बाँके ज़िला (लुम्बिनी प्रदेश); महेंद्रनगर (भीमदत्त) — कंचनपुर ज़िला (सुदूरपश्चिम प्रदेश), बनबसा सीमा के पास",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड परिवहन निगम को भारत-नेपाल मैत्री बस सेवा के तहत 16 परमिट मिले हैं (हरिद्वार–नेपालगंज 12, देहरादून–महेंद्रनगर 4)। नेपाल के ऑपरेटरों से किराया तय होने के बाद साधारण बसें चलेंगी।",
-   "quiz": {
-    "q": "उत्तराखंड परिवहन निगम को देहरादून–महेंद्रनगर रूट के लिए कितने परमिट मिले हैं?",
-    "a": "4 (कुल 16 परमिट में से)"
-   },
-   "depth": "article"
-  },
   {
    "id": "48debe863e",
    "date": "2026-11-30",
@@ -948,6 +902,147 @@
     "a": "ऊधम सिंह नगर (रुद्रपुर)"
    },
    "depth": "article"
+  },
+  {
+   "id": "m30kartik1",
+   "date": "2026-11-30",
+   "cat": "संस्कृति/धर्म",
+   "imp": 3,
+   "tag": "कार्तिक महादीपम",
+   "fact": "मुख्यमंत्री धामी ने रुद्रप्रयाग ज़िले के कार्तिक स्वामी मंदिर में तमिलनाडु की कार्तिगई दीपम परंपरा की तर्ज़ पर भव्य \"कार्तिक महादीपम\" उत्सव आयोजित करने की घोषणा की।",
+   "sum": "कोटद्वार (पौड़ी) के मोटाढाक में मातृशक्ति सम्मेलन में घोषणा हुई। साथ ही सभी राजकीय हाईस्कूल व इंटर कॉलेजों की प्रार्थना सभा में गायत्री मंत्र पाठ शुरू करने की घोषणा भी की गई।",
+   "details": [
+    {
+     "k": "प्रेरणा",
+     "v": "मदुरै (तमिलनाडु) की तिरुप्परनकुंद्रम पहाड़ी पर कार्तिगई महादीपम जलाने की परंपरा; उद्देश्य उत्तर-दक्षिण भारत की सांस्कृतिक एकता"
+    },
+    {
+     "k": "मंदिर",
+     "v": "कार्तिक स्वामी मंदिर — भगवान कार्तिकेय (दक्षिण में मुरुगन) को समर्पित, क्रौंच पर्वत पर कनकचौरी गाँव के पास, रुद्रप्रयाग ज़िला; उत्सव की तिथि अभी घोषित नहीं"
+    },
+    {
+     "k": "गायत्री मंत्र",
+     "v": "सभी राजकीय हाईस्कूल व इंटर कॉलेजों में हर शिक्षण दिवस की प्रार्थना सभा में पाठ; आयोजन अनिवार्य, छात्रों की भागीदारी स्वैच्छिक"
+    },
+    {
+     "k": "अन्य",
+     "v": "इसी कार्यक्रम में ₹421 करोड़ की 54 योजनाओं का लोकार्पण-शिलान्यास"
+    },
+    {
+     "k": "स्थान",
+     "v": "मोटाढाक, कोटद्वार (पौड़ी गढ़वाल) — मातृशक्ति सम्मेलन, 30 नवंबर 2026",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "CM Dhami announces Gayatri Mantra recitation in Uttarakhand govt schools, Kartik Mahadeepam at Kartik Swami Temple",
+     "link": "https://ddnews.gov.in/en/cm-dhami-announces-gayatri-mantra-recitation-in-uttarakhand-govt-schools-kartik-mahadeepam-at-kartik-swami-temple/",
+     "source": "DD News"
+    },
+    {
+     "title": "CM Dhami announces grand Kartik Mahadeepam festival at Uttarakhand's Kartik Swami Temple",
+     "link": "https://aninews.in/news/national/general-news/cm-dhami-announces-grand-kartik-mahadeepam-festival-at-uttarakhands-kartik-swami-temple20261130171328/",
+     "source": "ANI"
+    },
+    {
+     "title": "After Tamil Nadu's 'Karthigai Deepam', Uttarakhand To Hold 'Kartik Mahadeepam' Event",
+     "link": "https://www.etvbharat.com/en/state/after-tamil-nadus-karthigai-deepam-uttarakhand-to-hold-kartik-mahadeepam-event-enn26113006964",
+     "source": "ETV Bharat"
+    }
+   ],
+   "quiz": {
+    "q": "\"कार्तिक महादीपम\" उत्सव उत्तराखंड के किस मंदिर में आयोजित करने की घोषणा हुई है?",
+    "a": "कार्तिक स्वामी मंदिर (क्रौंच पर्वत, रुद्रप्रयाग)"
+   },
+   "model": "manual-review",
+   "added": "2026-12-01T03:30:00.000Z",
+   "depth": "article"
+  },
+  {
+   "id": "30474d5561",
+   "date": "2026-11-30",
+   "fact": "उत्तराखंड परिवहन निगम पहली बार नेपाल के नेपालगंज और महेंद्रनगर तक साधारण (नॉन-एसी) बस सेवा चलाने की तैयारी कर रहा है; इसके लिए 16 परमिट मिल चुके हैं।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "उत्तराखंड रोडवेज नेपाल बस",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "पहली बार नेपाल जाएगी उत्तराखंड रोडवेज बस: नेपालगंज-महेंद्रनगर तक सेवा शुरू करने की तैयारी; AC बसों से कम हो...",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGFXUmNxU1ZrVVl6eTUzMDZxenhPSV82QkRCWTl0MUxDV2kwekxGZHhfa1lZdnpFTTJMOExFRkdFdnVacjhuTm1obktqSVJXR0l3SjJiZ1hYQWo2OGw2Ri1BSmdDZmMxZW83R09zT1duU3d0dVo2dnZtbXloMWxUSmw0V0hjdkJ1eUw5ckVJbzVzTkdiSzZwZkFLTWVCUmczeUxiRFJxQmd4VDhkRUZPQ3FkeDBoMkxpVnNNdDdVWUtfeDh6S3A2YndWY2F3YmNQVEHSAdcBQVVfeXFMTUs0NElZY1FpSDl3Y2thUW9XTnR0OWFpTE9uRU5EbE0tT3NramVkTDh6Y09iLWJfUE1VTDdJN2VTVUpPTEFld2Q1WTZDWXpVZXBSbElkMVJBLXBnVVZCUWhvZDlsa2tIWk5hT0xMU1pKZzBCeVBjNDZ3Q2xKNk5kaFFCSi01Nkx2eVpBaC1udDNUblNEWHVsOTZRTTNQdThwZnhUVDZuQnhodUFSelV5T2tDOGVIcF81MmRuMk1TXzk2ZC1wS2EyZkZOamlqNVlCdWVPQXZ5ZkU?oc=5",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "उत्तराखंड परिवहन निगम की पहल: नेपालगंज और महेंद्रनगर तक चलेंगी रोडवेज बसें, किराया तय करने के लिए बातचीत शुरू",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-transport-corporation-roadways-buses-to-operate-up-to-nepalgunj-and-mahendranagar-2026-11-29",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-01T03:30:00.000Z",
+   "details": [
+    {
+     "k": "परमिट",
+     "v": "कुल 16 — हरिद्वार से नेपालगंज 12, देहरादून से महेंद्रनगर 4 (भारत-नेपाल मैत्री बस सेवा)"
+    },
+    {
+     "k": "स्थिति",
+     "v": "नेपाल के बस ऑपरेटरों से साधारण बसों के किराये पर बातचीत जारी; किराया तय होने के बाद संचालन शुरू होगा"
+    },
+    {
+     "k": "अभी तक",
+     "v": "रोडवेज हरिद्वार से रूपईडीहा और देहरादून से बनबसा (सीमा) तक ही बस चलाता है; नेपाल रूट पर अभी नेपाली ऑपरेटरों की एसी बसें चलती हैं"
+    },
+    {
+     "k": "स्थान",
+     "v": "नेपालगंज — बाँके ज़िला (लुम्बिनी प्रदेश); महेंद्रनगर (भीमदत्त) — कंचनपुर ज़िला (सुदूरपश्चिम प्रदेश), बनबसा सीमा के पास",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड परिवहन निगम को भारत-नेपाल मैत्री बस सेवा के तहत 16 परमिट मिले हैं (हरिद्वार–नेपालगंज 12, देहरादून–महेंद्रनगर 4)। नेपाल के ऑपरेटरों से किराया तय होने के बाद साधारण बसें चलेंगी।",
+   "quiz": {
+    "q": "उत्तराखंड परिवहन निगम को देहरादून–महेंद्रनगर रूट के लिए कितने परमिट मिले हैं?",
+    "a": "4 (कुल 16 परमिट में से)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "2f61e311e9",
+   "date": "2026-11-30",
+   "fact": "उत्तराखंड के सरकारी स्कूलों में गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का ऐलान किया गया",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "गायत्री मंत्र",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के सरकारी स्कूलों में गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का ऐलान",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTUxYcVl2elAtNzVIY1EwM0JqRmo1WVlodGNZY0lMY0hCSnRIVGt1amlzeE5uclhvMVZMb0dWc2x2eGNXT0Y2TS1YWnIxTGFGSjRYWlYxWEd0VkhGUGhJZlhYQ29mVmJyMHlUazRuOFpraERFZ29oOUNueWhaTEpfMHl0NG9XVXVDUkhoeGFVNHJJcm9NTlNwMmxaeTdHSGpzMHdSeUE5alJDYzZiMm5pY0FsT2c2RWpTOFJsa1Z1Q29YQTV5MTRtY2xwQUtUeUpYRDdGc091Y0pyVUV2bVNYd2E3bWF1Z9IB6wFBVV95cUxORTk5MlU1NVNMRjhwUVRHd3ExOXFvYUJxVkVqX3lfc19oM0FVckVXX25YZDQ3bDQwSXBXUF9PN1hZOE95cjJ3bTFHT2NRZnBTRXhHdnJaSnFCdlpSMFctV0JJaWlESlVCTi05ZDk3UW5PMzNfcFgtMEluR2hNcjFJbkM1U1B4U0ViNTV2amhTWU9NMXdDN3F3azl6cC1pcElmamVpVE91MEFCX0htWllxQU5ObmhSNk1IUTV4S0UwXy1ucU9GU0tRQnk5TTZGallJZHBjSnlnTEtuRS1vWldRcG95Yk9HbGdXczQ4?oc=5",
+     "source": "Lokmat News Hindi"
+    }
+   ],
+   "added": "2026-12-01T06:09:31.322Z",
+   "details": [
+    {
+     "k": "मुख्यमंत्री",
+     "v": "धामी"
+    },
+    {
+     "k": "गायत्री मंत्र",
+     "v": "हिंदू धर्म की प्रमुख प्रार्थना",
+     "t": "g"
+    },
+    {
+     "k": "कार्तिक महादीपम",
+     "v": "हिंदू कैलेंडर में कार्तिक महीने का अंतिम दिन",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "मुख्यमंत्री ने सरकारी स्कूलों में कौन‑सी दो गतिविधियों का आदेश दिया?",
+    "a": "गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का आयोजन"
+   },
+   "depth": "headlines"
   },
   {
    "id": "590a70e68f",
@@ -4904,63 +4999,7 @@
     "a": "ऊधम सिंह नगर"
    },
    "depth": "headlines"
-  },
-  {
-   "id": "m30kartik1",
-   "date": "2026-11-30",
-   "cat": "संस्कृति/धर्म",
-   "imp": 3,
-   "tag": "कार्तिक महादीपम",
-   "fact": "मुख्यमंत्री धामी ने रुद्रप्रयाग ज़िले के कार्तिक स्वामी मंदिर में तमिलनाडु की कार्तिगई दीपम परंपरा की तर्ज़ पर भव्य \"कार्तिक महादीपम\" उत्सव आयोजित करने की घोषणा की।",
-   "sum": "कोटद्वार (पौड़ी) के मोटाढाक में मातृशक्ति सम्मेलन में घोषणा हुई। साथ ही सभी राजकीय हाईस्कूल व इंटर कॉलेजों की प्रार्थना सभा में गायत्री मंत्र पाठ शुरू करने की घोषणा भी की गई।",
-   "details": [
-    {
-     "k": "प्रेरणा",
-     "v": "मदुरै (तमिलनाडु) की तिरुप्परनकुंद्रम पहाड़ी पर कार्तिगई महादीपम जलाने की परंपरा; उद्देश्य उत्तर-दक्षिण भारत की सांस्कृतिक एकता"
-    },
-    {
-     "k": "मंदिर",
-     "v": "कार्तिक स्वामी मंदिर — भगवान कार्तिकेय (दक्षिण में मुरुगन) को समर्पित, क्रौंच पर्वत पर कनकचौरी गाँव के पास, रुद्रप्रयाग ज़िला; उत्सव की तिथि अभी घोषित नहीं"
-    },
-    {
-     "k": "गायत्री मंत्र",
-     "v": "सभी राजकीय हाईस्कूल व इंटर कॉलेजों में हर शिक्षण दिवस की प्रार्थना सभा में पाठ; आयोजन अनिवार्य, छात्रों की भागीदारी स्वैच्छिक"
-    },
-    {
-     "k": "अन्य",
-     "v": "इसी कार्यक्रम में ₹421 करोड़ की 54 योजनाओं का लोकार्पण-शिलान्यास"
-    },
-    {
-     "k": "स्थान",
-     "v": "मोटाढाक, कोटद्वार (पौड़ी गढ़वाल) — मातृशक्ति सम्मेलन, 30 नवंबर 2026",
-     "t": "g"
-    }
-   ],
-   "refs": [
-    {
-     "title": "CM Dhami announces Gayatri Mantra recitation in Uttarakhand govt schools, Kartik Mahadeepam at Kartik Swami Temple",
-     "link": "https://ddnews.gov.in/en/cm-dhami-announces-gayatri-mantra-recitation-in-uttarakhand-govt-schools-kartik-mahadeepam-at-kartik-swami-temple/",
-     "source": "DD News"
-    },
-    {
-     "title": "CM Dhami announces grand Kartik Mahadeepam festival at Uttarakhand's Kartik Swami Temple",
-     "link": "https://aninews.in/news/national/general-news/cm-dhami-announces-grand-kartik-mahadeepam-festival-at-uttarakhands-kartik-swami-temple20261130171328/",
-     "source": "ANI"
-    },
-    {
-     "title": "After Tamil Nadu's 'Karthigai Deepam', Uttarakhand To Hold 'Kartik Mahadeepam' Event",
-     "link": "https://www.etvbharat.com/en/state/after-tamil-nadus-karthigai-deepam-uttarakhand-to-hold-kartik-mahadeepam-event-enn26113006964",
-     "source": "ETV Bharat"
-    }
-   ],
-   "quiz": {
-    "q": "\"कार्तिक महादीपम\" उत्सव उत्तराखंड के किस मंदिर में आयोजित करने की घोषणा हुई है?",
-    "a": "कार्तिक स्वामी मंदिर (क्रौंच पर्वत, रुद्रप्रयाग)"
-   },
-   "model": "manual-review",
-   "added": "2026-12-01T03:30:00.000Z",
-   "depth": "article"
   }
  ],
- "updated": "2026-12-01T03:30:00.000Z"
+ "updated": "2026-12-01T06:09:36.565Z"
 }
