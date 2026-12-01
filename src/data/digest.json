@@ -801,9 +801,278 @@
   "b46e976121bc",
   "303edc1c1d33",
   "59387b50238d",
-  "d6cbb1c2e1a1"
+  "d6cbb1c2e1a1",
+  "59c03d87c0cf",
+  "971c7101d0af",
+  "52ac80c73fab",
+  "28c6312b6474",
+  "f8880be5eb95",
+  "5c94328cafa3",
+  "f5974d3b0cd2",
+  "d54260af0be4",
+  "f44fa2649ca0",
+  "ab60c0d3fe81",
+  "56273e0d62ed",
+  "b2d3813aab63",
+  "f4ca42e98027",
+  "db7fba936a24",
+  "c92bad91075f",
+  "fb2cc238230b",
+  "fee20ee724d7",
+  "8969e6e9187b",
+  "70e61b7c23de",
+  "178abbda0a01",
+  "81a7b2a31683",
+  "30ea98cbece0",
+  "f7b73afc4a89",
+  "8540fda4a4a7",
+  "8b6a694503de",
+  "8d067ce79f37",
+  "0ec4e5fe9c9b",
+  "fa1492d0198f",
+  "27d25e0143e6",
+  "6fb9354821e0",
+  "bb0b49bc338b",
+  "ed4b961a762c",
+  "dffb763b9e4d",
+  "b63c48388fb6",
+  "ef58941e0ed4",
+  "aa97f654a076",
+  "7e4f1ffa4333",
+  "2cefc00a56d9",
+  "d393a413ccdb",
+  "5aa7bb3a178c",
+  "b1fed911b12c",
+  "1d35e17d1921",
+  "8c3bea00a5d8",
+  "4c2d402ef1e4",
+  "4804e195a538",
+  "b8a3e730f5b9",
+  "d0b02240b227"
  ],
  "points": [
+  {
+   "id": "30474d5561",
+   "date": "2026-11-30",
+   "fact": "पहली बार नेपाल जाएगी उत्तराखंड रोडवेज बस, नेपालगंज‑महेंद्रनगर तक सेवा शुरू",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "उत्तरी रोडवेज नेपाल बस",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पहली बार नेपाल जाएगी उत्तराखंड रोडवेज बस: नेपालगंज-महेंद्रनगर तक सेवा शुरू करने की तैयारी; AC बसों से कम हो...",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGFXUmNxU1ZrVVl6eTUzMDZxenhPSV82QkRCWTl0MUxDV2kwekxGZHhfa1lZdnpFTTJMOExFRkdFdnVacjhuTm1obktqSVJXR0l3SjJiZ1hYQWo2OGw2Ri1BSmdDZmMxZW83R09zT1duU3d0dVo2dnZtbXloMWxUSmw0V0hjdkJ1eUw5ckVJbzVzTkdiSzZwZkFLTWVCUmczeUxiRFJxQmd4VDhkRUZPQ3FkeDBoMkxpVnNNdDdVWUtfeDh6S3A2YndWY2F3YmNQVEHSAdcBQVVfeXFMTUs0NElZY1FpSDl3Y2thUW9XTnR0OWFpTE9uRU5EbE0tT3NramVkTDh6Y09iLWJfUE1VTDdJN2VTVUpPTEFld2Q1WTZDWXpVZXBSbElkMVJBLXBnVVZCUWhvZDlsa2tIWk5hT0xMU1pKZzBCeVBjNDZ3Q2xKNk5kaFFCSi01Nkx2eVpBaC1udDNUblNEWHVsOTZRTTNQdThwZnhUVDZuQnhodUFSelV5T2tDOGVIcF81MmRuMk1TXzk2ZC1wS2EyZkZOamlqNVlCdWVPQXZ5ZkU?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-01T02:54:29.109Z",
+   "details": [
+    {
+     "k": "संचालन एजेंसी",
+     "v": "उत्तराखंड परिवहन निगम"
+    },
+    {
+     "k": "बस प्रकार",
+     "v": "साधारण (नॉन‑एसी) बस"
+    },
+    {
+     "k": "किराया",
+     "v": "एसी बसों से कम निर्धारित"
+    },
+    {
+     "k": "नेपालगंज",
+     "v": "नेपाल के बँके जिले में स्थित सीमा शहर",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड रोडवेज पहली बार नेपालगंज‑महेंद्रनगर तक साधारण बस सेवा शुरू करेगा, जिससे भारत‑नेपाल सीमा पार यात्रा आसान होगी।",
+   "quiz": {
+    "q": "उत्तarakland रोडवेज द्वारा नेपाल में पहली बार कौन-सी बस सेवा शुरू की जाएगी?",
+    "a": "साधारण (नॉन‑एसी) बस सेवा"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "48debe863e",
+   "date": "2026-11-30",
+   "fact": "रुद्रपुर की बबीता ने एशियाई चैंपियनशिप में स्वर्ण पदक जीता",
+   "cat": "खेल",
+   "imp": 3,
+   "tag": "बबीता स्वर्ण",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "रुद्रपुर की बबीता ने एशियाई चैंपियनशिप में स्वर्ण जीता: फाइनल में म्यांमार को हराया; सीनियर वर्ग में पदक जी...",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTGVNSFhPQndVN3hCcGFJN1J5TXZpZFFzUW9sdG81RlFRVmMtYTRFM2IzeFJGZElkVGFraHdLODY2Y3FrU0QzUkxyRXlyR1dUdTROdFBoRFR4ZTUxVU1kOERfY0FCd2FkblpyR1NZeHZ0SFI3WW9ORHZSUFJDeVBINWRoNkJOVVJsOHFIV1BKT2ZMdUZ3RUI3Qm5iZnVpdWNhVjdFNWRmNU1nSkc5MTJzSk5lMGFZa09CdlVSTmp3a25WRXhfVnBkZTU3cEFiVG5HWkVBVlU0S3FaNUlyOURnT2J2aWNIWHZTTlZF0gHwAUFVX3lxTE40ZW05ZE8yWkJLUU53UzJlZ0VzZmI5N0V4SmxVLVNmRnpPNUtKMlJGYmt3Z3ZScTRRZGJxZ0doRkx4Yno1MjhmYmlBOENzTmM5ZFJUT2cyZUhRQVhvaTYwS05RTWx1LWpDZ21hR1VnVVdweVBOMXNfNjUzZWZaWUh4dzdXXzRmYWdvRUxwMmxRMWFhNkVLcXNheWNQLU1LNWpyVkp6WE5YWUFRVGF2Tnp5blRsNHJRTml5S2JGNlRSZ0EzcVZQUzV6LVhwQUZBX3laUkVFMTVOd09TNmFMM3g5RFN3ODlIazI2Yi1pejVMeg?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-01T02:54:29.109Z",
+   "details": [
+    {
+     "k": "विरोधी देश",
+     "v": "म्यांमार"
+    },
+    {
+     "k": "श्रेणी",
+     "v": "सीनियर वर्ग"
+    },
+    {
+     "k": "रुद्रपुर",
+     "v": "उदयमान सिंह नगर जिले में स्थित शहर",
+     "t": "g"
+    },
+    {
+     "k": "एशियाई चैंपियनशिप",
+     "v": "एशिया महाद्वीप का प्रमुख खेल प्रतियोगिता",
+     "t": "g"
+    }
+   ],
+   "sum": "रुद्रपुर की बबीता अधिकारी ने कंबोडिया में एशियाई चैंपियनशिप के सीनियर वर्ग में म्यांमार को हराकर स्वर्ण पदक जीता।",
+   "quiz": {
+    "q": "एशियाई चैंपियनशिप में रुद्रपुर की बबीता ने किस देश को हराकर स्वर्ण पदक जीता?",
+    "a": "म्यांमार"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "bfe48134d6",
+   "date": "2026-11-30",
+   "fact": "रिषिकेश‑कर्णप्रयाग रेल परियोजना में टनल‑14 (6.59 किमी) की खुदाई सफलतापूर्वक पूरी",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "टनल‑14 ब्रेकथ्रू",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Rishikesh–Karnaprayag Rail Project Hits Tunnel Milestone",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UbzdOZmVyY1FVYkdWeVE5cy1QZ201X2daZDJyVGh5d1FqeEVwMHdkUXB2WjJUQ3NvWVg5YmZqMVVqOXRzWHZzbHpoZGZadGZpOUJDMWhJejJpSzRoOHpta0JNa09ZZ3NNSFlCelJzV1g5UWFhVnNLR09n?oc=5",
+     "source": "Urban Acres"
+    }
+   ],
+   "added": "2026-12-01T02:54:29.109Z",
+   "details": [
+    {
+     "k": "निर्माण एजेंसी",
+     "v": "रेल विकास निगम (RVNL)"
+    },
+    {
+     "k": "ऋषिकेश",
+     "v": "देहरादून जिले में स्थित तीर्थस्थल",
+     "t": "g"
+    },
+    {
+     "k": "कर्णप्रयाग",
+     "v": "चमोली जिले में स्थित तीर्थस्थल",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "ऋषिकेश‑कर्णप्रयाग रेल परियोजना में टनल‑14 की लंबाई कितनी है?",
+    "a": "6.59 किमी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "1cc0a624ce",
+   "date": "2026-11-30",
+   "fact": "बिजोरिया गाँव में पहली बार सड़क पहुँची",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "बिजोरिया सड़क",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "आजादी के दशकों बाद पूरा हुआ सपना! बागेश्वर के बिजोरिया गांव में पहली बार पहुंची सड़क, उत्सव में डूबे लोग",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOak5maVhqTG5WemhfS2w5SW9SdC01M2pDekV3bjRwbUdJeUJxWUtjME1SQ0V0NXBCckFFVzVpeFJzTjBFNHQ3WHB6WFhtS3RvRmRpcXpYMzZ6STV1bUpXaUh0NzZzMDhTa0Z6elJBcG1oX3pWSzNIeEVOSlI3MjI1ZThKNkw2RVVIYWNoQ05Ka0tOS2RERW50M2psMC1QSE9KR2pzenFpcUJJODFadWpHZ21JTE0zM214ZlN4a2FibjDSAcYBQVVfeXFMTWRmN3pkNzNDYlVyOUwwUEowRzVac0pqd05aWUpmR09zSkVzS2Y4UkRqaUdFY240aUJaM1QtM0tZRmpOb0FLN1YyWnozVFBPd3RzWHpTaW1DNHVOd2hjNDEtUDBSVXJKMUVKdW51dTlsb0ktTnM3Mjk4MkFqOWphWWN2clpJX0pET2RYUnRwbmUxOVRqdm1BdkJrMEE1NGtScGpUOVpYYTU3aW5tbHVwc1JPOW5TUm1EVGVidU9xS254Y0xxRnZB?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-01T02:54:29.109Z",
+   "details": [
+    {
+     "k": "उत्सव",
+     "v": "स्थानीय लोग उत्सव में डूबे"
+    }
+   ],
+   "quiz": {
+    "q": "बिजोरिया गाँव में सड़क पहुँचने पर लोगों ने क्या किया?",
+    "a": "उत्सव में डूबे"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "d385b02019",
+   "date": "2026-11-30",
+   "fact": "जीआईसी कपकोट के ऐतिहासिक भवन का 14.96 लाख रुपये में नवीनीकरण",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "कपकोट भवन नवीनीकरण",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Bageshwar News: 14.96 लाख से संवरेगा जीआईसी कपकोट का ऐतिहासिक पुराना भवन",
+     "link": "https://www.amarujala.com/uttarakhand/bageshwar/historic-old-building-of-gic-kapkot-to-be-renovated-at-a-cost-of-1496-lakh-bageshwar-news-c-231-1-bgs1001-129672-2026-11-30",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-01T02:54:29.109Z",
+   "details": [
+    {
+     "k": "भवन",
+     "v": "राजकीय इंटर कॉलेज कपकोट का पुराना भवन"
+    },
+    {
+     "k": "कार्य अवधि",
+     "v": "नौ माह के भीतर मरम्मत पूरी करनी है"
+    },
+    {
+     "k": "ठेकेदार पात्रता",
+     "v": "ई श्रेणी और उससे ऊपर के ठेकेदार भाग ले सकते हैं"
+    },
+    {
+     "k": "जिला विवरण",
+     "v": "बागेश्वर उत्तराखंड का एक जिला है",
+     "t": "g"
+    }
+   ],
+   "sum": "बागेश्वर के जीआईसी कपकोट के पुराने भवन की छत बदलने के लिए ग्रामीण निर्माण विभाग ने 14.96 लाख रुपये की स्वीकृति दी, कार्य नौ माह में पूरा होगा।",
+   "quiz": {
+    "q": "कपकोट के पुराने भवन की छत बदलने के लिए स्वीकृत राशि कितनी है?",
+    "a": "14.96 लाख रुपये"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f31b854dcd",
+   "date": "2026-11-30",
+   "fact": "कोटद्वार में 421 करोड़ की 54 योजनाओं का लोकार्पण‑शिलान्यास",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "कोटद्वार 54 योजनाएँ",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "कोटद्वार में CM धामी की बड़ी घोषणाएं: 421 करोड़ की 54 योजनाओं का लोकार्पण-शिलान्यास",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV29VTElHQ1pJMDd5OTl0XzlzazM0amY2SDRJY3IwMGNUaV9WRXFKZENyNUxROHlRRTVYVk0xWEtlbVpDZ1h0YU51SG5aTUEzVTMwck5yZVBEbDVZbzhpaUF1ellpUXhNQko5eG9ncDZEWG1ydl81YVlSTWJUdGpPZkpzdFlGdzFLSWVGc3NSS2lBYUd0b1ZOQ1QtVVFPcFVfSVZaX0tzMC1iNVZq?oc=5",
+     "source": "The Bharat Now"
+    }
+   ],
+   "added": "2026-12-01T02:54:29.109Z",
+   "details": [
+    {
+     "k": "भीड़",
+     "v": "लगभग 14 हजार लोग उपस्थित"
+    }
+   ],
+   "sum": "कोटद्वार में मातृशक्ति सम्मेलन के दौरान सीएम धामी ने 421 करोड़ रुपये की 54 विकास योजनाओं का लोकार्पण‑शिलान्यास किया, 14 हजार लोगों ने भाग लिया।",
+   "quiz": {
+    "q": "कोटद्वार में सीएम धामी ने कुल कितनी राशि की योजना का लोकार्पण किया?",
+    "a": "421 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "590a70e68f",
    "date": "2026-11-29",
@@ -4761,5 +5030,5 @@
    "depth": "headlines"
   }
  ],
- "updated": "2026-11-30T04:19:53.746Z"
+ "updated": "2026-12-01T02:57:20.288Z"
 }
