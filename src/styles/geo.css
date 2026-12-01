@@ -62,3 +62,4 @@ details.qa p { margin: 8px 0 2px; }
 .gl { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 18px; margin: 10px 0; }
 .gl div { border-bottom: 1px dashed var(--line); padding: 4px 0; }
 .gl b { color: var(--green); }
+.d-sources .tier-h { font-size: 1rem; margin: 14px 0 4px; color: var(--green); }

@@ -14,9 +14,10 @@ interface Props {
   title: string; description: string; image?: string; imageAlt?: string;
   heroSrcset?: string; heroCredit?: { text: string; url?: string }; heroContain?: boolean;
   published: string; updated?: string; toc: Toc[]; facts: Fact[];
-  faq?: { q: string; a: string }[]; sources: { label: string; url?: string }[];
+  faq?: { q: string; a: string }[]; sources: { label: string; url?: string; tier?: 1 | 2 | 3 | 4 }[];
 }
 const p = Astro.props;
+const TIER_NAME: Record<number, string> = { 1: 'सरकारी और आधिकारिक स्रोत', 2: 'मानक पुस्तकें, विद्वान और संस्थाएँ', 3: 'समाचार एजेंसियाँ और प्रमुख अख़बार', 4: 'अन्य संदर्भ' };
 const me = CHAPTERS.find((d) => d.slug === p.slug);
 const liveList = CHAPTERS.filter((d) => d.live);
 const idx = liveList.findIndex((d) => d.slug === p.slug);
@@ -99,7 +100,16 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
 
       <section id="sources" class="d-sources">
         <h2>स्रोत</h2>
-        <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
+        {p.sources.some((s) => s.tier) ? (
+          [1, 2, 3, 4].map((t) => p.sources.some((s) => s.tier === t) && (
+            <>
+              <h3 class="tier-h">{TIER_NAME[t]}</h3>
+              <ul>{p.sources.filter((s) => s.tier === t).map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
+            </>
+          ))
+        ) : (
+          <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
+        )}
         <p class="report"><a class="report-btn" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} — https://pahadpariksha.in/geography/${p.slug}/`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ — हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
       </section>
     </article>

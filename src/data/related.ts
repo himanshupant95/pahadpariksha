@@ -1,6 +1,10 @@
 // Curated "आगे पढ़ें" links shown at the end of a page (rendered by RelatedLinks in Base.astro).
 // Keys are page paths. Only add a link when the two pages genuinely share exam facts.
 const L: Record<string, string> = {
+  '/geography/population-settlement/': 'जनसंख्या और बस्तियाँ',
+  '/geography/agriculture-land-use/': 'कृषि, बागवानी और पशुपालन',
+  '/geography/resources-industries/': 'संसाधन, उद्योग और परिवहन',
+  '/geography/disasters-environment/': 'आपदाएँ, पर्यावरण और जन-आंदोलन',
   '/gk/districts/dehradun/': 'देहरादून जिला', '/gk/districts/haridwar/': 'हरिद्वार जिला', '/gk/districts/nainital/': 'नैनीताल जिला',
   '/gk/districts/almora/': 'अल्मोड़ा जिला', '/gk/districts/pauri-garhwal/': 'पौड़ी गढ़वाल जिला', '/gk/districts/tehri-garhwal/': 'टिहरी गढ़वाल जिला',
   '/gk/districts/udham-singh-nagar/': 'ऊधम सिंह नगर जिला', '/gk/districts/chamoli/': 'चमोली जिला', '/gk/districts/pithoragarh/': 'पिथौरागढ़ जिला',
@@ -25,6 +29,7 @@ const L: Record<string, string> = {
   '/tools/nali-calculator/': 'नाली-बीघा भूमि कैलकुलेटर',
 };
 const M: Record<string, string[]> = {
+  '/geography/resources-industries/': ['/geography/agriculture-land-use/', '/gk/uttarakhand-arthvyavastha/', '/geography/rivers-drainage/', '/gk/uttarakhand-yojanayen/', '/geography/disasters-environment/'],
   // जिले → इतिहास/भूगोल/विशेष
   '/gk/districts/dehradun/': ['/history/ancient-uttarakhand/', '/history/gorkha-rule/', '/geography/physiographic-divisions/', '/gk/uttarakhand-sanskriti-janjatiyan/', '/polity/state-formation-constitutional-process/'],
   '/gk/districts/haridwar/': ['/geography/rivers-drainage/', '/history/british-rule/', '/gk/uttarakhand-varsh-2025-26/', '/history/ancient-uttarakhand/'],
@@ -78,7 +83,7 @@ const M: Record<string, string[]> = {
   '/gk/uttarakhand-tulnatmak-talikayen/': ['/gk/districts/', '/geography/soils-vegetation/', '/geography/location-extent-boundaries/', '/gk/uttarakhand-maps/'],
   '/gk/uttarakhand-varsh-2025-26/': ['/gk/uttarakhand-arthvyavastha/', '/polity/legislative-process-budget/', '/gk/uttarakhand-pariksha-tathya/', '/gk/uttarakhand-yojanayen/', '/current-affairs/', '/polity/political-evolution/'],
   '/gk/uttarakhand-pariksha-tathya/': ['/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-tulnatmak-talikayen/', '/polity/', '/tools/nali-calculator/'],
-  '/gk/uttarakhand-arthvyavastha/': ['/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-yojanayen/', '/gk/uttarakhand-sanskriti-janjatiyan/', '/polity/land-revenue-system/', '/geography/rivers-drainage/'],
+  '/gk/uttarakhand-arthvyavastha/': ['/geography/resources-industries/', '/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-yojanayen/', '/gk/uttarakhand-sanskriti-janjatiyan/', '/polity/land-revenue-system/', '/geography/rivers-drainage/'],
   '/gk/uttarakhand-yojanayen/': ['/gk/uttarakhand-arthvyavastha/', '/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-pariksha-tathya/', '/current-affairs/'],
   '/pyq/': ['/gk/uttarakhand-pariksha-tathya/', '/exams/', '/notices/', '/methodology/'],
   '/current-affairs/': ['/current-affairs/national/', '/gk/uttarakhand-pariksha-tathya/', '/exams/', '/notices/'],
