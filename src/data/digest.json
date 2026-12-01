@@ -850,7 +850,8 @@
   "b8a3e730f5b9",
   "d0b02240b227",
   "4c6361d4b57e",
-  "939261aff1f1"
+  "939261aff1f1",
+  "fe078b4cb25b"
  ],
  "points": [
   {
@@ -1042,6 +1043,45 @@
    "quiz": {
     "q": "मुख्यमंत्री ने सरकारी स्कूलों में कौन‑सी दो गतिविधियों का आदेश दिया?",
     "a": "गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का आयोजन"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "145864baaf",
+   "date": "2026-11-30",
+   "fact": "Onyxx Nature Resort ने उत्तराखंड के जिम कॉर्बेट राष्ट्रीय उद्यान में अपना रिसॉर्ट स्थापित किया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "Onyxx Nature Resort",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Onyxx Nature Resort arrives at Jim Corbett National Park in Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmcxNU85WHFpUVJ6Nk4ycTBobjRya1NybVY3Y2M2WWU2bURfVkhSOHFRdjJvRmcxVXBGQW40MVRNYmsycUd3T0Y5enNvSjQyTU1iNFhtVTVzOFlVS0Y1WXFBN28zRkhBdVVYSWNNdkpOWVdXeXMteDhyVy1KUS1lOWk3YXgxT0l6MW94Vy1WRTBwZEtSdDVjRzItTnVudmxHQmdRcmJBelJDV0JSeWRBRW1TeGI2d1E?oc=5",
+     "source": "TravelBiz Monitor"
+    }
+   ],
+   "added": "2026-12-01T11:56:34.838Z",
+   "details": [
+    {
+     "k": "क्षेत्रफल",
+     "v": "58,000 वर्ग फुट का शादी‑समारोह स्थल"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "1936",
+     "t": "g"
+    },
+    {
+     "k": "नाम परिवर्तन",
+     "v": "1957 में जिम कॉर्बेट के नाम पर",
+     "t": "g"
+    }
+   ],
+   "sum": "Onyxx ने उत्तराखंड के जिम कॉर्बेट राष्ट्रीय उद्यान में 58,000 वर्ग फुट के शादी‑समारोह स्थल के साथ रिसॉर्ट खोला, जिससे पर्यटन और इवेंट्स को बढ़ावा मिलेगा।",
+   "quiz": {
+    "q": "जिम कॉर्बेट राष्ट्रीय उद्यान में Onyxx Nature Resort ने कितनी वर्ग फुट का शादी‑समारोह स्थल बनाया?",
+    "a": "58,000 वर्ग फुट"
    },
    "depth": "headlines"
   },
@@ -5002,5 +5042,5 @@
    "depth": "headlines"
   }
  ],
- "updated": "2026-12-01T09:36:50.502Z"
+ "updated": "2026-12-01T11:56:40.116Z"
 }
