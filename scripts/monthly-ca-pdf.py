@@ -69,7 +69,9 @@ def build(month):
 
     groups = [(c, [p for p in pts if p['cat'] == c]) for c in ORDER]
     groups = [(c, l) for c, l in groups if l]
-    top = sorted([p for p in pts if p.get('imp') == 3], key=lambda p: p['date'])[:12]
+    top = sorted([p for p in pts if p.get('imp') == 3], key=lambda p: p['date'])
+    if len(top) > 12:  # spread the big stories across the whole month
+        top = [top[round(i * (len(top) - 1) / 11)] for i in range(12)]
 
     # ---------- cover ----------
     toc = ''.join(f'<li><i style="background:{CATS[c][1]}"></i><span>{e(CATS[c][0])}</span><b>{len(l)}</b></li>' for c, l in groups)

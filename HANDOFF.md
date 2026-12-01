@@ -306,3 +306,4 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Practice: one JSON per month in src/data/ca-practice/ ({month,label,range,questions[{cat,date,q,st?,m?,options,answer,explain}]}), rendered by src/components/CaPractice.astro at /current-affairs/abhyas/<month>/ (index at /current-affairs/abhyas/). Practice mode + test mode (0.8 min per Q, +1/−¼). Keep roughly a quarter statement/match questions.
 - Linked from month compilation page banner, CA index notes, homepage latest list.
 - Nov 2026: 74 Qs (16 statement, 3 match), PDF 31 pages, range 13–30 Nov.
+- 2026-12-01 update: Nov 2026 now covers 1–30 Nov. 14 researched points for 1–12 Nov were added to digest.json (model "editor"): foundation-day events, the Gangotri, Kedarnath and Yamunotri closings, the Devbhoomi Parivar portal, RE-SAF, and more. The practice set has 90 Qs (21 statement, 5 match). The PDF is 35 pages and its big-stories page spreads 12 imp-3 points across the month.
