@@ -48,6 +48,7 @@ jobs:
         if: env.MODE == 'preview'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           PREVIEW: '1'
         run: node scripts/digest-news.mjs
@@ -55,12 +56,14 @@ jobs:
         if: env.MODE == 'edition'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: node scripts/digest-news.mjs
       - name: Fact-checker test on the saved sample (saves nothing)
         if: env.MODE == 'check'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CHECK: '1'
         run: node scripts/digest-news.mjs
@@ -68,6 +71,7 @@ jobs:
         if: env.MODE == 'backfill'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           BACKFILL: '1'
         run: node scripts/digest-news.mjs
