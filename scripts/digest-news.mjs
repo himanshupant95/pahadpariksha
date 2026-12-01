@@ -13,17 +13,26 @@ const DIGEST = 'src/data/digest.json';
 const KEY = process.env.GEMINI_API_KEY;
 const API = 'https://generativelanguage.googleapis.com/v1beta';
 
+// Optional override: repo variable GEMINI_MODEL (Settings → Secrets and variables → Actions → Variables),
+// e.g. "gemini-3.8-flash" or "gemini-3.5-flash-lite,gemini-3.8-flash". Pinned models are tried first, in that order;
+// the automatic picks below stay as backups. Leave it unset to use the automatic pick only.
+const PINNED = (process.env.GEMINI_MODEL || '').split(',').map((s) => s.trim().replace(/^models\//, '')).filter(Boolean);
 // Pick the best available Flash model at run time (Google renames models often).
 async function pickModels() {
   const res = await fetch(`${API}/models?pageSize=200&key=${KEY}`, { signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`model list: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
-  const names = ((await res.json()).models || [])
+  const all = ((await res.json()).models || [])
     .filter((m) => (m.supportedGenerationMethods || []).includes('generateContent'))
-    .map((m) => m.name.replace(/^models\//, ''))
-    .filter((n) => /^gemini-[\d.]+-flash/.test(n) && !/image|tts|audio|live|thinking|exp|preview|embedding|computer/.test(n));
+    .map((m) => m.name.replace(/^models\//, ''));
+  const names = all.filter((n) => /^gemini-[\d.]+-flash/.test(n) && !/image|tts|audio|live|thinking|exp|preview|embedding|computer/.test(n));
   const ver = (n) => parseFloat(n.match(/gemini-([\d.]+)/)[1]);
   const rank = (n) => ver(n) * 10 - (/lite/.test(n) ? 5 : 0);
-  return names.sort((a, b) => rank(b) - rank(a)).slice(0, 3);
+  const auto = names.sort((a, b) => rank(b) - rank(a)).slice(0, 3);
+  const pinned = PINNED.filter((n) => all.includes(n));
+  const unknown = PINNED.filter((n) => !all.includes(n));
+  if (unknown.length) console.log(`GEMINI_MODEL: not in Google's model list, ignored: ${unknown.join(', ')}`);
+  if (pinned.length) console.log(`GEMINI_MODEL: pinned ${pinned.join(', ')}`);
+  return [...pinned, ...auto.filter((n) => !pinned.includes(n))].slice(0, Math.max(3, pinned.length));
 }
 let MODELS = [];
 const CATS = ['योजना/नीति', 'नियुक्ति', 'पुरस्कार/सम्मान', 'खेल', 'रिपोर्ट/रैंकिंग', 'पर्यावरण', 'परियोजना/अवसंरचना', 'अर्थव्यवस्था', 'संस्कृति/धर्म', 'विज्ञान/शिक्षा', 'परीक्षा/भर्ती', 'प्रशासन', 'अन्य'];
@@ -232,10 +241,12 @@ const seenErr = new Set(); // print each distinct error once per run, in full
 const logErr = (msg) => { if (!seenErr.has(msg)) { seenErr.add(msg); console.log(`  ${msg}`); } };
 let geminiDown = false; // set once Gemini runs out of daily quota: the rest of the run goes straight to Groq
 const slow = new Set(); // Gemini models that timed out this run
+const gone = new Set(); // Gemini models that answered 404 (retired/renamed): skipped for the rest of this run
 const noEffort = new Set(); // Gemini models that reject reasoning_effort
 async function ask(user, system = SYSTEM) {
   let lastErr = geminiDown ? 'Gemini unavailable earlier this run' : 'no Gemini model';
   for (const model of (geminiDown ? [] : [...MODELS.filter((m) => !slow.has(m)), ...MODELS.filter((m) => slow.has(m))])) { // models that timed out earlier in this run go last
+    if (gone.has(model)) continue;
     for (let attempt = 0; attempt < 3; attempt++) {
       const res = await fetch(`${API}/openai/chat/completions`, {
         method: 'POST',
@@ -258,6 +269,7 @@ async function ask(user, system = SYSTEM) {
       const body = apiErr(await res.text());
       lastErr = `${model}: HTTP ${res.status} ${body}`;
       logErr(`Gemini error — ${lastErr}`);
+      if (res.status === 404) { gone.add(model); logErr(`${model}: not found (retired or renamed) — skipped for the rest of this run`); break; }
       if (res.status === 400 && /reasoning/i.test(body) && !noEffort.has(model)) { noEffort.add(model); continue; }
       if (res.status === 429 && /quota/i.test(body)) { geminiDown = !!GROQ; break; } // daily quota gone: retrying only burns minutes
       if (res.status === 0) { slow.add(model); if (slow.size >= MODELS.length) geminiDown = !!GROQ; break; } // every model timed out → Groq for the rest // timeout: try the next (older/faster) Gemini model, not Groq straight away
