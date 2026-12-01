@@ -1,10 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { PAPERS } from '../../data/pyq';
-import { lssCounts, SI_POSTS, UKPSC_CAL, UKPSC_CAL_URL } from '../../data/exams';
+import { lssCounts, SI_POSTS, GRAD_POSTS, UKPSC_CAL, UKPSC_CAL_URL } from '../../data/exams';
 const todayISO = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
 const lc = lssCounts();
 const siTotal = SI_POSTS.reduce((a, p) => a + p[2], 0);
+const gradTotal = GRAD_POSTS.reduce((a, p) => a + p[2], 0);
 const sssc = ['कनिष्ठ सहायक / आशुलिपिक (JA/Steno)', 'पटवारी / लेखपाल', 'ग्राम विकास अधिकारी (VDO) / ग्राम पंचायत विकास अधिकारी (VPDO)', 'वन आरक्षी (Forest Guard)', 'पुलिस आरक्षी / उपनिरीक्षक'];
 const psc = ['सम्मिलित राज्य (सिविल) प्रवर अधीनस्थ सेवा (Upper PCS)', 'सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा (Lower PCS)', 'राजस्व उप निरीक्षक (Revenue Inspector)', 'समीक्षा अधिकारी / सहायक समीक्षा अधिकारी (RO/ARO)', 'सहायक वन संरक्षक / वन क्षेत्राधिकारी (ACF/FRO)', 'सहायक अध्यापक (LT) / प्रवक्ता'];
 ---
@@ -15,6 +16,12 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
 
   <h2>अभी चल रही भर्तियाँ</h2>
   <div class="xcards">
+    <a class="xc grad" href="/exams/uksssc-snatak-star-2026/">
+      <small>UKSSSC · विज्ञापन 87/2026 · नया</small>
+      <strong>UKSSSC स्नातक स्तरीय भर्ती 2026</strong>
+      <p>{gradTotal} पद: पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र, सहायक समीक्षा अधिकारी और अन्य · आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 · परीक्षा 23 मई 2027 (संभावित)।</p>
+      <span>पूरी जानकारी और अध्याय →</span>
+    </a>
     <a class="xc lpcs" href="/exams/lower-pcs-2026/">
       <small>UKPSC · लोअर PCS 2026</small>
       <strong>लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी</strong>
@@ -68,6 +75,7 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
   .xc { display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 18px; color: #fff; text-decoration: none; box-shadow: 0 8px 22px rgba(15, 23, 42, .18); transition: transform .15s; }
   .xc:hover { transform: translateY(-3px); }
   .xc.lpcs { background: radial-gradient(120% 140% at 0% 0%, #4338ca, #1e3a8a 50%, #0f3d22); }
+  .xc.grad { background: radial-gradient(120% 140% at 100% 0%, #0f766e, #134e4a 55%, #0b1f1c); }
   .xc.si { background: radial-gradient(120% 140% at 100% 0%, #1d4ed8, #172554 55%, #0b1020); }
   .xc small { font-weight: 700; font-size: .78rem; color: #c7d2fe; }
   .xc strong { font-size: 1.2rem; line-height: 1.3; }

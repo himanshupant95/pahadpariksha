@@ -307,3 +307,8 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Linked from month compilation page banner, CA index notes, homepage latest list.
 - Nov 2026: 74 Qs (16 statement, 3 match), PDF 31 pages, range 13–30 Nov.
 - 2026-12-01 update: Nov 2026 now covers 1–30 Nov. 14 researched points for 1–12 Nov were added to digest.json (model "editor"): foundation-day events, the Gangotri, Kedarnath and Yamunotri closings, the Devbhoomi Parivar portal, RE-SAF, and more. The practice set has 90 Qs (21 statement, 5 match). The PDF is 35 pages and its big-stories page spreads 12 imp-3 points across the month.
+
+## UKSSSC graduate-level 2026 page (2026-12-01)
+- /exams/uksssc-snatak-star-2026/ built from UKSSSC Advt 87/2026 (1 Dec 2026, 34-page scanned PDF, read in the browser PDF viewer). Data is in GRAD_POSTS in src/data/exams.ts: 13 post names, 293 posts. Apply 11 Dec 2026 – 10 Jan 2027, corrections 13–15 Jan, exam 23 May 2027 (tentative). The Uttarakhand GK section reuses LSS_UNITS.
+- The advt says the syllabus (परिशिष्ट-1) is already on sssc.uk.gov.in. The 20/40/40 split shown on the page is from past graduate-level exams. Replace it with the official appendix once someone uploads it.
+- Linked from /exams/ (first card) and the homepage latest list. A monthly CA test card was added to LSS unit 5.

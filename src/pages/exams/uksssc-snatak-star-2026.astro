@@ -1,0 +1,180 @@
+---
+import Base from '../../layouts/Base.astro';
+import { GRAD_POSTS, LSS_UNITS } from '../../data/exams';
+
+const total = GRAD_POSTS.reduce((s, p) => s + p[2], 0);
+const cards = LSS_UNITS.flatMap((u) => u.cards);
+const live = cards.filter((c) => c.href).length;
+const pct = Math.round((live / cards.length) * 100);
+const elig = [
+  ['सहायक समीक्षा अधिकारी (राज्यपाल सचिवालय)', 'स्नातक, कंप्यूटर विज्ञान में डिप्लोमा या DOEACC "ओ" स्तर, हिंदी टंकण कम से कम 4000 की-डिप्रेशन प्रति घंटा'],
+  ['सहायक समीक्षा अधिकारी (लोक सूचना आयोग)', 'स्नातक, हिंदी टंकण कम से कम 4000 की-डिप्रेशन प्रति घंटा, अंग्रेज़ी टंकण में प्रवीण को अधिमान'],
+  ['पटवारी और लेखपाल', 'स्नातक, फिर शारीरिक दक्षता: पुरुष 60 मिनट में 7 किमी, महिला 35 मिनट में 3.5 किमी। पटवारी के लिए शारीरिक मानक भी: ऊँचाई पुरुष 168 सेमी, महिला 152 सेमी (पर्वतीय मूल को 5 सेमी छूट), पुरुष सीना 84 सेमी (फुलाव 5 सेमी), महिला वज़न कम से कम 45 किग्रा'],
+  ['सहायक समाज कल्याण अधिकारी, छात्रावास अधीक्षक', 'किसी भी विषय में स्नातक'],
+  ['सहायक अल्पसंख्यक कल्याण अधिकारी', 'स्नातक और कंप्यूटर एप्लीकेशन प्रमाणपत्र, सेवायोजन कार्यालय में पंजीकरण अनिवार्य'],
+  ['कार्यालय सहायक (UJVNL)', 'स्नातक, हिंदी 25 और अंग्रेज़ी 30 शब्द प्रति मिनट टंकण, MS Office का ज्ञान'],
+  ['कार्यालय सहायक (PTCUL)', 'स्नातक, हिंदी 6000 और अंग्रेज़ी 7000 की-डिप्रेशन प्रति घंटा, कंप्यूटर में एक वर्ष का डिप्लोमा या प्रमाणपत्र'],
+  ['ग्राम पंचायत विकास अधिकारी', 'स्नातक और CCC स्तर का कंप्यूटर प्रमाणपत्र'],
+  ['बुनाई शिक्षक, बिक्री कर्ता', 'स्नातक और खादी ग्रामोद्योग आयोग या बोर्ड से संबंधित प्रशिक्षण या अनुभव प्रमाणपत्र'],
+  ['सुपरवाइज़र (महिला)', 'समाजशास्त्र, समाज कार्य, गृह विज्ञान, भोजन पोषण या बाल विकास में से किसी एक विषय के साथ स्नातक'],
+];
+const title = `UKSSSC स्नातक स्तरीय भर्ती 2026: ${total} पद, पटवारी, VPDO, सुपरवाइज़र, ARO`;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'UKSSSC स्नातक स्तरीय भर्ती 2026', item: 'https://pahadpariksha.in/exams/uksssc-snatak-star-2026/' } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'UKSSSC स्नातक स्तरीय भर्ती 2026 में कितने पद हैं?', acceptedAnswer: { '@type': 'Answer', text: `विज्ञापन 87/उ0अ0से0च0आ0/2026 में कुल ${total} पद हैं। सबसे ज़्यादा ग्राम पंचायत विकास अधिकारी 91, सुपरवाइज़र (महिला) 76 और पटवारी 60।` } },
+    { '@type': 'Question', name: 'आवेदन कब से कब तक है?', acceptedAnswer: { '@type': 'Answer', text: 'ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक। आवेदन में सुधार 13 से 15 जनवरी 2027। लिखित परीक्षा की संभावित तिथि 23 मई 2027।' } },
+    { '@type': 'Question', name: 'परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: '100 अंकों की वस्तुनिष्ठ बहुविकल्पीय ऑफ़लाइन (OMR) परीक्षा, 2 घंटे। हर गलत उत्तर पर ¼ अंक कटेगा। न्यूनतम अर्हक अंक अनारक्षित, EWS और OBC के लिए 45%, SC और ST के लिए 35%।' } },
+    { '@type': 'Question', name: 'पटवारी के लिए आयु सीमा क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'पटवारी 21 से 28 वर्ष, लेखपाल 21 से 35 वर्ष और बाकी सभी पद 21 से 42 वर्ष, आयु की गणना 1 जुलाई 2026 को। उत्तराखंड के आरक्षित वर्गों को नियमानुसार छूट।' } },
+  ] },
+];
+---
+<Base title={title} description={`UKSSSC विज्ञापन 87/2026: ${total} स्नातक स्तरीय पद, आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027, परीक्षा 23 मई 2027 (संभावित)। पद, वेतन, आयु, योग्यता, पैटर्न और उत्तराखंड GK के सभी अध्याय।`} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKSSSC स्नातक स्तरीय 2026</nav>
+
+  <header class="ph">
+    <div class="ph-l">
+      <p class="pk">UKSSSC · विज्ञापन 87/उ0अ0से0च0आ0/2026 · 1 दिसंबर 2026</p>
+      <h1>UKSSSC स्नातक स्तरीय भर्ती 2026 <span>पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र, सहायक समीक्षा अधिकारी और अन्य समूह "ग" पद</span></h1>
+      <div class="pstat">
+        <div><b>{total}</b><small>कुल पद, 13 पदनाम</small></div>
+        <div><b>11 दिसं – 10 जन</b><small>ऑनलाइन आवेदन</small></div>
+        <div><b>23 मई 2027</b><small>लिखित परीक्षा (संभावित)</small></div>
+        <div><b>100</b><small>अंक · 2 घंटे · ¼ ऋणात्मक</small></div>
+      </div>
+    </div>
+    <div class="ring" style={`--p:${pct}`} aria-label={`${live} of ${cards.length} Uttarakhand topics available`}>
+      <div><b>{live}/{cards.length}</b><small>उत्तराखंड टॉपिक तैयार</small></div>
+    </div>
+  </header>
+
+  <nav class="jump">
+    <a href="#pad">पद और वेतन</a><a href="#tithi">तिथियाँ</a><a href="#yogyata">आयु और योग्यता</a><a href="#pattern">परीक्षा पैटर्न</a><a href="#adhyay">उत्तराखंड के अध्याय</a>
+  </nav>
+
+  <h2 id="pad">पद और वेतन</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>पद</th><th>विभाग</th><th data-num>पद</th><th>वेतनमान</th><th>आयु</th></tr></thead>
+    <tbody>
+      {GRAD_POSTS.map(([p, d, n, pay, age]) => <tr><td><b>{p}</b></td><td>{d}</td><td>{n}</td><td>{pay}</td><td>{age}</td></tr>)}
+      <tr><td><b>कुल</b></td><td></td><td><b>{total}</b></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">पदों की संख्या और आरक्षण विभागों की ओर से भेजे अधियाचन पर आधारित है और घट-बढ़ सकती है। पटवारी और लेखपाल पदों पर चयन के बाद अपने व्यय पर एक वर्ष का प्रशिक्षण होगा।</p>
+
+  <h2 id="tithi">महत्वपूर्ण तिथियाँ</h2>
+  <ol class="tl">
+    <li><b>1 दिसंबर 2026</b>विज्ञापन प्रकाशित</li>
+    <li><b>11 दिसंबर 2026</b>ऑनलाइन आवेदन शुरू</li>
+    <li><b>10 जनवरी 2027</b>आवेदन और शुल्क की अंतिम तिथि</li>
+    <li><b>13–15 जनवरी 2027</b>आवेदन में सुधार</li>
+    <li><b>23 मई 2027</b>लिखित परीक्षा (संभावित)</li>
+  </ol>
+
+  <h2 id="yogyata">आयु और योग्यता</h2>
+  <ul>
+    <li><b>आयु की गणना:</b> 1 जुलाई 2026 को। पटवारी 21–28 वर्ष, लेखपाल 21–35 वर्ष, बाकी सभी पद 21–42 वर्ष। उत्तराखंड के SC, ST और OBC को 5 वर्ष तथा दिव्यांग को 10 वर्ष तक की छूट।</li>
+    <li><b>शुल्क:</b> अनारक्षित और उत्तराखंड OBC ₹300, उत्तराखंड SC, ST और EWS ₹150, उत्तराखंड के दिव्यांग ₹150, अनाथ ₹0।</li>
+    <li><b>अधिमान:</b> प्रादेशिक सेना में 2 वर्ष की सेवा या NCC का "बी" या "सी" प्रमाणपत्र।</li>
+  </ul>
+  <div class="table-wrap"><table class="kv">
+    <thead><tr><th>पद</th><th>अनिवार्य योग्यता</th></tr></thead>
+    <tbody>{elig.map(([a, b]) => <tr><th>{a}</th><td>{b}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2 id="pattern">परीक्षा पैटर्न और चयन</h2>
+  <div class="st2">
+    <div><span>1</span><b>लिखित परीक्षा (ऑफ़लाइन, OMR)</b><p>100 अंकों के 100 वस्तुनिष्ठ बहुविकल्पीय प्रश्न, <b>2 घंटे</b>। हर प्रश्न के 4 विकल्प, गलत उत्तर पर <b>¼ अंक</b> कटेगा, खाली छोड़ने पर नहीं। न्यूनतम अर्हक अंक अनारक्षित, EWS और OBC <b>45%</b>, SC और ST <b>35%</b>। मेरिट लिखित परीक्षा के अंकों से।</p></div>
+    <div><span>2</span><b>पद के अनुसार अगला चरण</b><p>पटवारी और लेखपाल: शारीरिक दक्षता (और पटवारी के लिए शारीरिक मानक) परीक्षा, सफल अभ्यर्थियों की ही लिखित परीक्षा। सहायक समीक्षा अधिकारी और कार्यालय सहायक: मेरिट से पदों के चार गुना अभ्यर्थियों की अर्हकारी टंकण परीक्षा।</p></div>
+  </div>
+  <div class="box">
+    <b>पाठ्यक्रम:</b> विज्ञापन के अनुसार लिखित परीक्षा का पाठ्यक्रम (परिशिष्ट-1) आयोग की वेबसाइट <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a> पर पहले से उपलब्ध है। पिछली स्नातक स्तरीय भर्तियों में प्रश्नपत्र तीन भागों में रहा है: सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड से संबंधित जानकारी 40। यानी लगभग <b>40% अंक सीधे उत्तराखंड GK</b> से, जिसके सभी अध्याय नीचे हैं।
+  </div>
+
+  <h2 id="adhyay">उत्तराखंड GK: हमारे अध्याय</h2>
+  <p class="lead">उत्तराखंड वाले भाग के लिए इतिहास, संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था और करेंट अफेयर्स के सभी अध्याय। हरे कार्ड पढ़ने के लिए तैयार हैं।</p>
+  <nav class="ujump" aria-label="विषय">
+    {LSS_UNITS.map((u) => { const l = u.cards.filter((c) => c.href).length; return <a href={`#${u.id}`}><span>{u.name}</span><small>{l}/{u.cards.length} तैयार</small></a>; })}
+  </nav>
+  {LSS_UNITS.map((u) => (
+    <section class="unit" id={u.id}>
+      <div class="uh">
+        <div><h3>{u.name}</h3><p>{u.syl}</p></div>
+        <small>{u.cards.filter((c) => c.href).length}/{u.cards.length}</small>
+      </div>
+      <div class="cg">
+        {u.cards.map((c) => c.href
+          ? <a class="cd on" href={c.href}><small>{c.tag} · उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़ें →</span></a>
+          : <div class="cd soon"><small>{c.tag} · जल्द उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p></div>)}
+      </div>
+    </section>
+  ))}
+
+  <div class="more">
+    <a href="/pyq/"><b>पिछले प्रश्नपत्र</b><small>आधिकारिक उत्तर-कुंजी के साथ</small></a>
+    <a href="/quiz/"><b>प्रैक्टिस क्विज़</b><small>हर अध्याय के बाद अभ्यास</small></a>
+    <a href="/current-affairs/abhyas/"><b>करेंट अफेयर्स मासिक टेस्ट</b><small>+1, −¼ अंक-पद्धति, PDF सहित</small></a>
+  </div>
+
+  <div class="note">पद, तिथियाँ, आयु, योग्यता और शुल्क उत्तराखंड अधीनस्थ सेवा चयन आयोग के आधिकारिक विज्ञापन (1 दिसंबर 2026) से। आवेदन के लिए <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a>। दूसरी भर्तियाँ: <a href="/exams/uttarakhand-police-si/">पुलिस SI 2026</a> · <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a></div>
+</Base>
+
+<style>
+  .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .ph { display: flex; gap: 22px; align-items: center; padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #0f766e 0%, #134e4a 45%, #0b1f1c 100%); box-shadow: 0 10px 30px rgba(19, 78, 74, .3); }
+  .ph-l { flex: 1; min-width: 0; }
+  .pk { margin: 0; font-size: .8rem; font-weight: 700; color: #99f6e4; }
+  .ph h1 { color: #fff; margin: 6px 0 14px; line-height: 1.25; }
+  .ph h1 span { display: block; font-size: 1rem; color: #fde68a; font-weight: 600; margin-top: 4px; }
+  .pstat { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .pstat div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 14px; padding: 10px 12px; }
+  .pstat b { display: block; font-size: 1.2rem; color: #fde68a; }
+  .pstat small { color: #ccfbf1; font-size: .8rem; }
+  .ring { --p: 0; width: 132px; height: 132px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(#fde68a calc(var(--p) * 1%), rgba(255,255,255,.18) 0); flex: none; }
+  .ring > div { width: 104px; height: 104px; border-radius: 50%; background: #134e4a; display: grid; place-content: center; text-align: center; }
+  .ring b { font-size: 1.6rem; line-height: 1; }
+  .ring small { font-size: .7rem; color: #ccfbf1; margin-top: 4px; padding: 0 8px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+  .jump a { padding: 6px 14px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); font-weight: 700; font-size: .88rem; text-decoration: none; color: #0f766e; }
+  .jump a:hover { border-color: #0f766e; }
+  .tl { list-style: none; padding: 0 0 0 18px; margin: 10px 0 20px; border-left: 3px solid #0f766e; }
+  .tl li { position: relative; padding: 6px 0 10px 14px; }
+  .tl li::before { content: ''; position: absolute; left: -26px; top: 10px; width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid #0f766e; }
+  .tl b { display: block; color: #134e4a; }
+  .kv th { text-align: left; width: 32%; }
+  .st2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+  .st2 div { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 12px 50px; }
+  .st2 span { position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: #0f766e; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  .st2 p { margin: 4px 0 0; font-size: .9rem; line-height: 1.55; }
+  .box { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: #fffbeb; border-left: 5px solid #f59e0b; }
+  .lead { color: var(--muted); max-width: 760px; }
+  .ujump { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 14px 0 8px; }
+  .ujump a { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .ujump a:hover { border-color: #0f766e; }
+  .ujump span { font-weight: 700; font-size: .92rem; line-height: 1.3; }
+  .ujump small { color: #15803d; font-weight: 700; font-size: .76rem; margin-top: 2px; }
+  .unit { margin: 24px 0; scroll-margin-top: 120px; }
+  .uh { display: flex; gap: 12px; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid var(--line); }
+  .uh h3 { margin: 0; font-size: 1.2rem; }
+  .uh p { margin: 2px 0 0; font-size: .86rem; color: var(--muted); }
+  .uh > div { flex: 1; }
+  .uh > small { flex: none; font-weight: 800; color: #15803d; background: #dcfce7; border-radius: 99px; padding: 3px 10px; font-size: .8rem; }
+  .cg { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 12px; }
+  .cd { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: inherit; }
+  .cd small { font-size: .72rem; font-weight: 700; color: #64748b; }
+  .cd strong { font-size: 1rem; line-height: 1.35; }
+  .cd p { margin: 0; font-size: .85rem; color: var(--muted); line-height: 1.5; }
+  .cd.on { border: 2px solid #16a34a; box-shadow: 0 4px 14px rgba(22, 163, 74, .1); transition: transform .15s, box-shadow .15s; }
+  .cd.on:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(22, 163, 74, .18); }
+  .cd.on small { color: #15803d; }
+  .cd.on span { margin-top: auto; padding-top: 6px; font-size: .84rem; font-weight: 700; color: #16a34a; }
+  .cd.soon { background: repeating-linear-gradient(135deg, var(--card), var(--card) 10px, #f8fafc 10px, #f8fafc 20px); opacity: .85; }
+  .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 24px 0; }
+  .more a { display: flex; flex-direction: column; padding: 14px; border-radius: 14px; background: linear-gradient(135deg, #f0fdfa, #eef2ff); border: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .more b { color: #0f766e; } .more small { color: var(--muted); }
+  h2[id] { scroll-margin-top: 130px; }
+  @media (max-width: 640px) { .ph { flex-direction: column; align-items: flex-start; } }
+</style>
