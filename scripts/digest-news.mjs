@@ -177,10 +177,10 @@ async function verify(list, writer = '') { // filters .sum/.details/.quiz in pla
     const user = `POINT: ${p.fact}\nEVIDENCE — ARTICLE:\n${p.art || '(not available)'}\nEVIDENCE — HEADLINES:\n${(p.ctx || p.titles || []).map((t) => '- ' + t).join('\n') || '(none)'}\n\nLINES:\n` +
       lines.map(([id, t]) => `${id} ${t}`).join('\n');
     let out = null;
-    if (GROQ && !writer.startsWith('groq/')) { try { out = (await askGroq(user, VERIFY)).out; } catch (e) { console.log(`  verify (groq) failed: ${e.message.slice(0, 120)}`); } }
+    if (GROQ && !writer.startsWith('groq/')) { try { out = (await askGroq(user, VERIFY)).out; } catch (e) { console.log(`  verify (groq) failed: ${e.message}`); } }
     if (!out) { // fallback: another model than the writer
       const other = MODELS.filter((m) => m !== writer);
-      if (other.length) { const keep = MODELS; MODELS = other; try { out = (await ask(user, VERIFY)).out; } catch (e) { console.log(`  verify (gemini) failed: ${e.message.slice(0, 120)}`); } MODELS = keep; }
+      if (other.length) { const keep = MODELS; MODELS = other; try { out = (await ask(user, VERIFY)).out; } catch (e) { console.log(`  verify (gemini) failed: ${e.message}`); } MODELS = keep; }
     }
     if (!out) { p.unverified = true; continue; } // shown as ⚠ in the owner's review
     const verdict = new Map((out.v || []).map((x) => [String(x.id).trim().toUpperCase(), x]));
@@ -213,7 +213,7 @@ async function askGroq(user, system) {
         const m = txt.match(/\{[\s\S]*\}/);
         try { return { model: 'groq/' + model, out: JSON.parse(m ? m[0] : txt) }; } catch { lastErr = `groq ${model}: bad content`; continue; }
       }
-      lastErr = `groq ${model}: HTTP ${res.status} ${(await res.text()).slice(0, 160)}`;
+      lastErr = `groq ${model}: HTTP ${res.status} ${apiErr(await res.text())}`;
       if (res.status === 429 || res.status >= 500) await new Promise((r) => setTimeout(r, 20000)); else break;
     }
   }
@@ -223,11 +223,18 @@ async function askGroq(user, system) {
 const istDay = (iso) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
 const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 10);
 
+// Full error text from an API reply: Gemini returns [{error:{code,message,status}}], Groq {error:{message}}.
+const apiErr = (raw) => {
+  try { const j = JSON.parse(raw); const e = (Array.isArray(j) ? j[0] : j)?.error; if (e?.message) return `${e.status || e.code || ''} ${e.message}`.trim().replace(/\s+/g, ' '); } catch {}
+  return String(raw).replace(/\s+/g, ' ').slice(0, 600);
+};
+const seenErr = new Set(); // print each distinct error once per run, in full
+const logErr = (msg) => { if (!seenErr.has(msg)) { seenErr.add(msg); console.log(`  ${msg}`); } };
 let geminiDown = false; // set once Gemini runs out of daily quota: the rest of the run goes straight to Groq
 const slow = new Set(); // Gemini models that timed out this run
 const noEffort = new Set(); // Gemini models that reject reasoning_effort
 async function ask(user, system = SYSTEM) {
-  let lastErr;
+  let lastErr = geminiDown ? 'Gemini unavailable earlier this run' : 'no Gemini model';
   for (const model of (geminiDown ? [] : [...MODELS.filter((m) => !slow.has(m)), ...MODELS.filter((m) => slow.has(m))])) { // models that timed out earlier in this run go last
     for (let attempt = 0; attempt < 3; attempt++) {
       const res = await fetch(`${API}/openai/chat/completions`, {
@@ -248,18 +255,20 @@ async function ask(user, system = SYSTEM) {
         const m = txt.match(/\{[\s\S]*\}/);
         try { return { model, out: JSON.parse(m ? m[0] : txt) }; } catch { lastErr = `${model}: bad content: ${txt.slice(0, 200)}`; continue; }
       }
-      const body = (await res.text()).slice(0, 200);
+      const body = apiErr(await res.text());
       lastErr = `${model}: HTTP ${res.status} ${body}`;
+      logErr(`Gemini error — ${lastErr}`);
       if (res.status === 400 && /reasoning/i.test(body) && !noEffort.has(model)) { noEffort.add(model); continue; }
       if (res.status === 429 && /quota/i.test(body)) { geminiDown = !!GROQ; break; } // daily quota gone: retrying only burns minutes
       if (res.status === 0) { slow.add(model); if (slow.size >= MODELS.length) geminiDown = !!GROQ; break; } // every model timed out → Groq for the rest // timeout: try the next (older/faster) Gemini model, not Groq straight away
       if (res.status === 429 || res.status >= 500) await new Promise((r) => setTimeout(r, 20000 * (attempt + 1)));
       else break; // 4xx other than 429 → try next model
     }
-    if (geminiDown) { console.log(`  Gemini unavailable (${lastErr.slice(0, 100)}) — Groq only for the rest of this run`); break; }
+    if (geminiDown) { console.log(`  Gemini unavailable (${lastErr}) — Groq only for the rest of this run`); break; }
   }
   // Backup AI: Groq free tier (OpenAI-compatible), used only when every Gemini model failed.
   if (GROQ) {
+    const geminiErr = lastErr; // keep it: Groq retries below overwrite lastErr
     for (const model of await groqModels()) {
       for (let attempt = 0; attempt < 2; attempt++) {
         const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
@@ -272,10 +281,12 @@ async function ask(user, system = SYSTEM) {
         if (res.ok) {
           const txt = (await res.json()).choices?.[0]?.message?.content ?? '';
           const m = txt.match(/\{[\s\S]*\}/);
-          try { console.log(`  (Gemini failed: ${lastErr.slice(0, 120)} → used Groq ${model})`); return { model: 'groq/' + model, out: JSON.parse(m ? m[0] : txt) }; }
+          try { console.log(`  (Gemini failed → used Groq ${model}; last Gemini error: ${geminiErr})`); return { model: 'groq/' + model, out: JSON.parse(m ? m[0] : txt) }; }
           catch { lastErr = `groq ${model}: bad content`; continue; }
         }
-        lastErr = `groq ${model}: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`;
+        const gErr = `groq ${model}: HTTP ${res.status} ${apiErr(await res.text())}`;
+        logErr(`Groq error — ${gErr}`);
+        lastErr = gErr;
         if (res.status === 429 || res.status >= 500) await new Promise((r) => setTimeout(r, 20000)); else break;
       }
     }
