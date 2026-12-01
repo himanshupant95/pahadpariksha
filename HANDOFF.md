@@ -266,3 +266,9 @@ Rules agreed with the user:
 - GP count conflict: uk.gov.in 7,950 vs SEC intro 7,485 vs 7,499 pradhan posts in 2025 (12 districts). Page says ~7,500 and explains the gap.
 - Education thresholds for women/reserved categories differ across reports: page says only 'Class 10 for general, relaxation for others'. Twins clarification (2025 bill) from news (The Week).
 - Lower PCS tracker: unit 9 now 10/16. Next: polity 9 (urban-local-bodies).
+
+## Polity chapter 9 live: urban local bodies (1 Dec 2026)
+- /polity/urban-local-bodies/, quiz `polity-urban-local-bodies.json` (12 Qs); wired in polity.ts (live), quiz-index.ts, related.ts (label, own links, backlinks from hub and panchayati-raj).
+- Official sources checked 1 Dec: udd.uk.gov.in/list-of-ulb/ (108 bodies incl. Seroli Kalan; 11 nagar nigams), UDD introduction (urban pop 30.2% / 30.5 lakh Census 2011; 107 ULBs = 11/45/51; inherited UP Acts), sec.uk.gov.in intro (1916 Act s.13-B, 1959 Act s.45), SEC ULB results (Kichha + Siraulikalan 2026), UDD event page (Kirti Nagar in Mann Ki Baat).
+- Split conflict: UDD online list counts 45 NPP + 52 NP; UDD intro 45/51 + Seroli Kalan = 46/51 (used on page, gap explained). SEC homepage still shows old 8 nagar nigams / 43 / 41.
+- Lower PCS tracker: unit 9 now 11/16. Remaining polity: 10, 11, 12, 13, 16.
