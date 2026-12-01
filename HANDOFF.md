@@ -272,3 +272,10 @@ Rules agreed with the user:
 - Official sources checked 1 Dec: udd.uk.gov.in/list-of-ulb/ (108 bodies incl. Seroli Kalan; 11 nagar nigams), UDD introduction (urban pop 30.2% / 30.5 lakh Census 2011; 107 ULBs = 11/45/51; inherited UP Acts), sec.uk.gov.in intro (1916 Act s.13-B, 1959 Act s.45), SEC ULB results (Kichha + Siraulikalan 2026), UDD event page (Kirti Nagar in Mann Ki Baat).
 - Split conflict: UDD online list counts 45 NPP + 52 NP; UDD intro 45/51 + Seroli Kalan = 46/51 (used on page, gap explained). SEC homepage still shows old 8 nagar nigams / 43 / 41.
 - Lower PCS tracker: unit 9 now 11/16. Remaining polity: 10, 11, 12, 13, 16.
+
+## Polity chapter 10 live: elections and parties (1 Dec 2026)
+- /polity/elections-parties/, quiz `polity-elections-parties.json` (12 Qs); wired in polity.ts (live), quiz-index.ts, related.ts (backlinks from hub and legislative-process-budget).
+- Official sources checked 1 Dec: ceo.uk.gov.in (CEO Dr. B.V.R.C. Purushottam; SIR 2026 draft 14 Jul, final 3 Oct 2026, matched to 2003 roll; SSR 2027 draft; by-election list 2014–2024; Rajya Sabha 2026 notification 22 Sep 2026; 2027 assembly election prep).
+- NOT on page: exact elector totals from SIR final roll (press note PDF 2026-63 could not be text-extracted here). Add from that PDF if wanted.
+- 2002–2022 results reused from /history/statehood-movement/. Lok Sabha 5/5 BJP in 2014/2019/2024 and NOTA 2013 (PUCL) from general knowledge.
+- Lower PCS tracker: unit 9 now 12/16. Remaining polity: 11, 12, 13, 16.
