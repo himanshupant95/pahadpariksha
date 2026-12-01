@@ -253,3 +253,9 @@ Rules agreed with the user:
 - CM list reused from /history/statehood-movement/ (source cm.uk.gov.in). 20 Mar 2026 cabinet expansion (5 ministers, full 12) from news reports (ThePrint). Current Advocate General not named: no official source found; add to OFFICE when confirmed.
 - Also 1 Dec: `.cards4` number-card styles added to polity.css (were missing; affected assembly and judiciary too).
 - Lower PCS tracker: unit 9 now 8/16. Next: polity 6 (legislative-process-budget).
+
+## Polity chapter 6 live: law-making, budget, House procedure (1 Dec 2026)
+- /polity/legislative-process-budget/, quiz `polity-legislative-process.json` (12 Qs); wired in polity.ts (live), quiz-index.ts, related.ts (backlinks from hub, assembly, varsh-2025-26).
+- Goes deeper than the assembly chapter (links back instead of repeating): bill types and stages, Art 199 vs 207, budget stages and terms (202–206, 266–267), cut motions, guillotine, question types, motions, committees (PAC + CAG Art 151(2)), anti-defection detail.
+- Budget 2026-27 figures reused from /gk/uttarakhand-varsh-2025-26/ (already sourced to budget documents). 2016 appropriation-bill voice-vote detail written from general knowledge; verify if questioned.
+- Lower PCS tracker: unit 9 now 9/16. Next: polity 8 (panchayati-raj).
