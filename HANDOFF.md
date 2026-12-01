@@ -259,3 +259,10 @@ Rules agreed with the user:
 - Goes deeper than the assembly chapter (links back instead of repeating): bill types and stages, Art 199 vs 207, budget stages and terms (202–206, 266–267), cut motions, guillotine, question types, motions, committees (PAC + CAG Art 151(2)), anti-defection detail.
 - Budget 2026-27 figures reused from /gk/uttarakhand-varsh-2025-26/ (already sourced to budget documents). 2016 appropriation-bill voice-vote detail written from general knowledge; verify if questioned.
 - Lower PCS tracker: unit 9 now 9/16. Next: polity 8 (panchayati-raj).
+
+## Polity chapter 8 live: Panchayati Raj (1 Dec 2026)
+- /polity/panchayati-raj/, quiz `polity-panchayati-raj.json` (12 Qs); wired in polity.ts (live), quiz-index.ts, related.ts (label, own links, backlinks from hub and land-revenue).
+- Official sources checked 1 Dec: sec.uk.gov.in (13 ZP, 95 blocks, SEC formed 30 Jul 2001, Act 2016 ss.14/59/96, 2026 by-elections + DPC notice), secresult.uk.gov.in 2025 results (358 ZP / 2,974 KP / 7,499 pradhan posts, 12 districts), uk.gov.in (95 blocks district-wise; GPs 7,950).
+- GP count conflict: uk.gov.in 7,950 vs SEC intro 7,485 vs 7,499 pradhan posts in 2025 (12 districts). Page says ~7,500 and explains the gap.
+- Education thresholds for women/reserved categories differ across reports: page says only 'Class 10 for general, relaxation for others'. Twins clarification (2025 bill) from news (The Week).
+- Lower PCS tracker: unit 9 now 10/16. Next: polity 9 (urban-local-bodies).
