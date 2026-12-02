@@ -851,9 +851,286 @@
   "d0b02240b227",
   "4c6361d4b57e",
   "939261aff1f1",
-  "fe078b4cb25b"
+  "fe078b4cb25b",
+  "3f972c004260",
+  "32c53fd7d7d7",
+  "db330b57b5e8",
+  "134c11c15413",
+  "d476432754c9",
+  "8f6b2446aa94",
+  "135574e11966",
+  "f064784069fc",
+  "7440be1f8177",
+  "b12ce2777646",
+  "4a725b083328",
+  "3ef28d08c2f1",
+  "cde9224d42e5",
+  "08487fae081c",
+  "643945babb74",
+  "402ebfab889b",
+  "e4128a7bb2a4",
+  "a6ee556c2f38",
+  "05715eb6ef71",
+  "19ab5f255f03",
+  "5fecff35f133",
+  "974d14a25b4f",
+  "7ef96a96a089",
+  "26996ebf3ad7",
+  "f5f180a739a8",
+  "a14f9aa723f9",
+  "0ebe02b7026b",
+  "a00a297770d0",
+  "4ffe761931bb",
+  "55423272fcfa",
+  "d04f551e37b2",
+  "0396b32e4592",
+  "cb2d3ad71c06",
+  "ec635f71aa3a",
+  "79819d054297",
+  "79e920cde7c1",
+  "3524cb2a9ca9",
+  "3035968ed162",
+  "26976a46b73c",
+  "7eea29a47d84",
+  "275e970feb32",
+  "905a24db1435",
+  "adb66536b4c0",
+  "d7e8c7d06163",
+  "13f16309deb1",
+  "2628bac9839d",
+  "5459502efe36",
+  "b303b52e2e5c",
+  "176d4ca06aac",
+  "8f71b09bbb1d",
+  "7b2bce92da44"
  ],
  "points": [
+  {
+   "id": "8f3a4a4e69",
+   "date": "2026-12-01",
+   "fact": "नेलांग घाटी पहली बार शीतकालीन पर्यटन के लिए खुली",
+   "cat": "पर्यावरण",
+   "imp": 3,
+   "tag": "नेलांग घाटी",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तरकाशी: पहली बार शीतकालीन पर्यटन के लिए खुली नेलांग घाटी, सर्दियों में भी कर सकेंगे वादियों का दीदार",
+     "link": "https://www.amarujala.com/uttarakhand/uttarkashi/uttarkashi-nelang-valley-opened-for-winter-tourism-for-the-first-time-for-tourist-2026-12-01",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Uttarakhand’s strategically important Nelong Valley to open for tourists first time this winter",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkJYV2J0cm5FNzI3dlZLYXl1VUFZMFJUTV9MMktsVHFscmdnb203WU55Nm10Nk9uaGxtRWJqOG5VRHRLNGh4VktsaHM1ODBaVlBhNDRKSWlpeXpHSmNOYlF1UlQtSXZRRUdEQlFzOGhrZktzZUN2QlNMQ2MydVU0NVd3a29SLWdMRWthMXpBcVM5ZlVBWm56M3hGV1lSQVM2MF94YmlvM3MydzhpaWRMdlBUYm5CR3A2X0tWTmRTcGFINU5FM3FYZTFMaVpncDlJTnpPbV9JYmVQa2ZPc0HSAeMBQVVfeXFMTkRuclYwZzEwb0QzUUVMUDBfVkRvR3ctQTFJWm43WHByYjZKcmxUNWpqeV9nRWw0NnN5SWZpMkZPWk4xYUw3c21OakpyZGdpeDVmTW53ZE51am1rY2U5UnNxODJVbUx2M2c1eHd5cnFRWWhMT0EzZDdVMWg1aXVvYllqSnRiN2xVek45bVR0SnVSWVJIZmZQZl9DRHFxc21KNXF1OTBHNk12OHNrcDFNNlRPT1hRU01kcXU0Y3JCM3piVzEzRW10bnRhVHY3aGtma0J3Q0Q3TjRUSXFFQ01zSlMzXzA?oc=5",
+     "source": "The Statesman"
+    }
+   ],
+   "added": "2026-12-02T02:45:38.786Z",
+   "details": [
+    {
+     "k": "प्राधिकरण",
+     "v": "गंगोत्री नेशनल पार्क प्रशासन"
+    },
+    {
+     "k": "जिम्मेदार अधिकारी",
+     "v": "डीएफओ मयंक गर्ग"
+    },
+    {
+     "k": "मौसम शर्त",
+     "v": "मौसम विभाग के अलर्ट या अत्यधिक बर्फबारी में बंद"
+    },
+    {
+     "k": "सुरक्षा प्रावधान",
+     "v": "पर्यटक सुरक्षा को सर्वोच्च प्राथमिकता"
+    }
+   ],
+   "sum": "गंगोत्री नेशनल पार्क प्रशासन ने इस साल दिसंबर से नेलांग घाटी के सीमित हिस्से में शीतकालीन पर्यटन की अनुमति दी, जिससे सर्दियों में भी पर्यटक बर्फ‑ढकी घाटी देख सकेंगे।",
+   "quiz": {
+    "q": "नेलांग घाटी में शीतकालीन पर्यटन की अनुमति किस प्रशासन ने दी?",
+    "a": "गंगोत्री नेशनल पार्क प्रशासन"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "3694c94126",
+   "date": "2026-12-01",
+   "fact": "मुख्यमंत्री उद्यमशाला योजना को Creador Foundation ने साझेदारी में समर्थन दिया",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "मुख्यमंत्री उद्यमशाला",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Creador Foundation partners with Mukhyamantri Udyamshala Yojana to strengthen Uttarakhand's rural entrepreneurship ecosystem",
+     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNNVZUUXhGYnNfMEdCaTJ2UEZ0OW9URnVoVmtteHYzdDR4OWtNRGZBOVFmODkyNUxGc215bVdteEE0V05tLU9RWUpYZXNiUXpRQ2t6ZWNXakFGc3dQMEpBS3RBaFR2T2FHRGNTYUVHR3EyLWpfQ3BVbWRpN0ZZenVONmkzWXlGY3BxaXY5UWZaZVN5Smo3anFpb1BUTzg1dGsxUGVvR0x0Qzk0d28wd2FJQV90MktRTXFTMmYtOEdpa1RMMXJYZEtOWDBvSnpWYndTbDBlaFNxY1RBcmNrZElidFFfWDk3SUhLUWhxSXFiZXBJX1RCTnZpYXliZmx6ekxIQnVRa3hCenYxYU1xOGZpd3NQejhaSWpFM2JNc0dkZ1FzeFp1aFBiX09mcUVoZ9IBswJBVV95cUxNLUR0TWozU1FmckFMQmNJbGQ2dHp0NnhoUC1pUEFPTUpFRUxsazluMDBNUlotN2FKclFMajZNb1JEWlAwSkQ2bVN1TDViclF6eWgzZjlON3dkUnNjS3BJaXVpRmxQaXdlRHluelctSFlPWTZSLVBVUjVFbHM1WXZQN2o5R204MGVSNnZpVi1URFkyZ2I2WHgyOVNmZWEtd2s5RlZqQzFXSkl1ck0ybEQxWjcxNEx4RFkwa05kLWpYVlJwOENOSWhTZDNZRHEybnJrWkFpNDJRX1dDOHFadllRS01Ma1kwSDJOc2V5Wm55S21GOHRZTVVWTE1kMm02UEhOaXNyT2NKLWMwOTkwOWxJZnNJMG1JdnRCakJQZTFnTkF6N1RsZmhMOVp4MS1vVW9ZbjFz?oc=5",
+     "source": "Business Standard"
+    }
+   ],
+   "added": "2026-12-02T02:45:38.786Z",
+   "details": [
+    {
+     "k": "उद्देश्य",
+     "v": "ग्रामीण उद्यमिता इकोसिस्टम को सुदृढ़ करना"
+    }
+   ],
+   "sum": "Creador Foundation ने मुख्यमंत्री उद्यमशाला योजना के साथ मिलकर उत्तराखंड में ग्रामीण उद्यमिता को सुदृढ़ करने के लिये सहयोग किया। यह साझेदारी उद्यमियों को समर्थन देने के लिये है।",
+   "quiz": {
+    "q": "मुख्यमंत्री उद्यमशाला योजना के साथ किस संस्था ने साझेदारी की?",
+    "a": "Creador Foundation"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "4765bdfd7c",
+   "date": "2026-12-01",
+   "fact": "दिनेश कुमार आर्य ने राज्यसभा में पद ग्रहण कर शपथ ली",
+   "cat": "नियुक्ति",
+   "imp": 2,
+   "tag": "दिनेश कुमार आर्य",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: पहाड़ी टोपी और शॉल पहनकर राज्यसभा पहुंचे दिनेश कुमार आर्य, शपथ के बाद सभापति के छुए पैर",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-rajya-sabha-mp-dinesh-kumar-arya-takes-oath-in-hindi-touches-chairman-cp-radhakrishnan-feet-2026-12-01",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड से राज्यसभा सांसद दिनेश कुमार आर्य ने ली पद और गोपनीयता की शपथ, उच्च सदन में संभाला कार्यभार",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONkllZ2d4MHJ0TFlZR1ZCVUU5c0ZSZ3BqcjlqWUN2a1doUC1ZdTEyQjdkRjgyTWtIZXc5eERSd1BiX2JENFFLR1JyMmdTNmNLT0NnNmxMQmRzM1E0SXFKbUpYSXB6VDVwaldyazR0Yk52aUQ5Zmgtbl83amRlM3B1UjdEdEdRelBtWE5UTXhvQnFVT2RiVWtCVDU1WTJRblB1d1Y4b0daYXRoWnNNSnR6emhMa0tyc1hSOUY1R3RHUk5VTnk3NzR5NlVtZnFIc04w0gHWAUFVX3lxTFB5OGRFOFRuUGlKNkZIcmFTM3ZhM25JZl9IdTk3dlltVmN2TkwyamJ2ZVdIUVpvamwyejd3OS12QkVHY3hrczZlWGZfUXc3OTZTdWV0VklsWjlMTERzMTFiNUxrNmZQRWNCaXhabGZJeHBYaFVaOFhWTVAtVnFqazhjM08xNlpyd1FVTENlNjRONktJU1JpWVI4TnhjRzFId3BVTGdSQzFrVUhtSmgwV1lhaF9iekJKLVBiZzYyT3hPR2tXVjJteENBN0dSTWw5a0F3Zy14TlE?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-02T02:45:38.786Z",
+   "details": [
+    {
+     "k": "निर्वाचन प्रकार",
+     "v": "उत्तराखंड से निर्विरोध निर्वाचित हुए"
+    },
+    {
+     "k": "सभापति",
+     "v": "सीपी राधाकृष्णन"
+    },
+    {
+     "k": "शपथ की भाषा",
+     "v": "हिंदी में ईश्वर के नाम पर"
+    },
+    {
+     "k": "विशेष पहचान",
+     "v": "पहली बार राज्यसभा सांसद बने"
+    },
+    {
+     "k": "राज्यसभा का स्थान",
+     "v": "नई दिल्ली",
+     "t": "g"
+    }
+   ],
+   "sum": "दिनेश कुमार आर्य ने उत्तराखंड से राज्यसभा सांसद के रूप में शपथ ली। वे पारंपरिक पहाड़ी टोपी पहने हुए सदन में पहुंचे और सभापति के पैर छूकर आशीर्वाद लिया।",
+   "quiz": {
+    "q": "दिनेश कुमार आर्य ने राज्यसभा में शपथ लेते समय किसकी भाषा का प्रयोग किया?",
+    "a": "हिंदी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "28416298da",
+   "date": "2026-12-01",
+   "fact": "सरकारी स्कूलों में सुबह सभा में गायत्री मंत्र का अनिवार्य पाठ शुरू किया गया",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "गायत्री मंत्र",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand makes ‘Gayatri Mantra’ recitation mandatory during morning assembly in govt. schools",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOXVDLXhkNGxCRHY0Y0daS1dXOWp1ZjJvbG04eWFVNXRuTjBFbFc5VWxPdUY5X2pJczB4X0VadGNyUW1Tc19VRUxGLXdtRVlnbnJaWnk2TTJfaVVyVTZjT0ZEZEdtRmZ0a2ZnZzdaTnVXNVdYTG5VTml1OWtSTHV5bHlKRk1rTHZ0S0VlaHNCcE9kSXJ1T2NhRjZSZ3c5TjhLc2hMaUVuWU5pSnZqR1RZd0xxREdMM3ZXekI3N3ZxMHc2QklBZ3BvNl9Xb29jc1FSYjREN2o3WGVpdk10QnVHbllyZ3c0MjJaTlpvWVZBYjRLRnVFYmZZ0gH-AUFVX3lxTE83MFdlN3ZjYldCa3psWmRhRUYzekpBWGxuSkRUREpyYXlfX2w0UnNBeXNVUlVIWHFwYUo2TU9qa3NxWS1lenNJSDlSMXBUMS1nS3ozU1pkdE4tX0JVeWVaSDVZT2cwNWdvSzNkR2p0dVpYSnJySEprblNTREU5VkVrdmF3eTJXQ2NXVHJRVjlEc0xqRGZ1N295YXBnMG10QzA0RkpyTWYydHRkMmFwaXRwUWRMZzh0SkJnZEtncTFTQU1LWEU2ZTBvMXg5YXphZjZHSEMzOUltdWNoUUQ4ZGo4MHhxUm8zRDVaUElHY2wySUROMDBnaDZBd0lqbzFB?oc=5",
+     "source": "The Hindu"
+    }
+   ],
+   "added": "2026-12-02T02:45:38.786Z",
+   "details": [
+    {
+     "k": "निर्देश देने वाला",
+     "v": "मुख्यमंत्री धामी"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी के निर्देश पर उत्तराखंड के सरकारी स्कूलों की सुबह की प्रार्थना सभा में गायत्री मंत्र का पाठ अनिवार्य कर दिया गया है।",
+   "quiz": {
+    "q": "उत्तराखंड के सरकारी स्कूलों में गायत्री मंत्र का पाठ किसके निर्देश पर अनिवार्य किया गया?",
+    "a": "मुख्यमंत्री धामी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "36e9a32bce",
+   "date": "2026-12-01",
+   "fact": "एसआरएचयू को ‘एक्सीलेंस इन हायर एजुकेशन’ राष्ट्रीय पुरस्कार मिला",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "एसआरएचयू पुरस्कार",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Dehradun News: मुंबई में एसआरएचयू को ‘एक्सीलेंस इन हायर एजुकेशन’ अवॉर्ड",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWZBTzN2M1BCR0hzZ0tpUjNBZ1NLVWNWbThteU9PRXItenhYTF80VE9jalRKdnZIa0U1c1BXN2hKTy1VQkFRODZNN2EtNVBYM3k4VTlodjN3OEtQMXhfY1BpZlY2Q1NoVTJTWmZyMS1fQlRueFllWHJoRVVabTdQdHJtVWxZSDdXczRURVZhdzZIcmtoU1E4Tzg0LTNGb0RiSFkzc1RpV2VhdUEzVnctYlcxa29GTFlrYXBYaWliWVNfS29yVUVjM1BBVTZFSkFKV214X0RaYUN6UdIB2gFBVV95cUxOVWZBTzN2M1BCR0hzZ0tpUjNBZ1NLVWNWbThteU9PRXItenhYTF80VE9jalRKdnZIa0U1c1BXN2hKTy1VQkFRODZNN2EtNVBYM3k4VTlodjN3OEtQMXhfY1BpZlY2Q1NoVTJTWmZyMS1fQlRueFllWHJoRVVabTdQdHJtVWxZSDdXczRURVZhdzZIcmtoU1E4Tzg0LTNGb0RiSFkzc1RpV2VhdUEzVnctYlcxa29GTFlrYXBYaWliWVNfS29yVUVjM1BBVTZFSkFKV214X0RaYUN6UQ?oc=5",
+     "source": "Hindustan"
+    }
+   ],
+   "added": "2026-12-02T02:45:38.786Z",
+   "details": [
+    {
+     "k": "समारोह स्थल",
+     "v": "मुंबई"
+    }
+   ],
+   "sum": "एसआरएचयू को मुंबई में आयोजित राष्ट्रीय कार्यक्रम में ‘एक्सीलेंस इन हायर एजुकेशन’ पुरस्कार से सम्मानित किया गया।",
+   "quiz": {
+    "q": "एसआरएचयू को कौन सा राष्ट्रीय पुरस्कार मिला?",
+    "a": "एक्सीलेंस इन हायर एजुकेशन"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "3618846d2c",
+   "date": "2026-12-01",
+   "fact": "उत्तराखंड के खिलाड़ियों ने दुबई AMPC में कुल 38 पदक जीते",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "दुबई AMPC पदक",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Dubai AMPC में उत्तराखंड के खिलाड़ियों ने जीते 38 पदक, भार्गवी को 2 गोल्ड, 3 सिल्वर, आदित्य को 4 गोल्ड संग 2 सिल्वर मेडल",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONHE1MFNEeno3Z0NlTEFrb2txMmNTOXJWOGE2WnFHMnZMWFFRUWtjMVJES05VM00ya0hIdHZIY2F6TEdrWEdhTkRGMGwwdUI4OUZ6YjdJSWNxc3B5TjRLRHVjZVY1TnQ1dk5iZC1yc0hUVzVfa3gwd0NjemZoZWFqdGU1aEhwc2lMbWlmMzBmMmZ1a19kbDUwMi1faHdyeHpEb1B1RTFXYlRnTnZnWGhuZTVBYmk0c0lqU3d0YUlOU0FTV00yY3NSRjR1YmtTVVI1OUE5Z1ZPaXFsSzJ3WTl2WFhqVl9SRzBWRFhuOUJwbHJqY3Bvb0lEOWx3YVZWMjhm0gGGAkFVX3lxTFBTWWsxalRZYWRoQXIyVDJESHg4clI5VU5pNUR4MHpYMjhtVmlESzNsTkFlbEt3bWZ3OEdsVy1lMGZpNGRwSXlkRHBMbTZBY2p2ckxTWHZvODJHZWp6NzgzVFYwZ29hUkY4TVUzQzRINTZKWmpTN19FaThONFdwX2c4TjFNOUNqUVpvLTc3dHpKenlEY3pwVUh1alNPLTZoN0hvUmJWNkk4WGpFZlplM21yVEdwOXp4UXB0dUl4ZUZxUld6UExicGY2b3NCS3V4OEVMdXpab0tacHUxTnJzN1F0X1F3LVRIV0ZsT3lveVZ0VzV5ZHpZMkdEMlloaGtodFNRcW5EY2c?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-02T02:45:38.787Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "दुबई, संयुक्त अरब अमीरात"
+    },
+    {
+     "k": "भार्गवी के पदक",
+     "v": "2 गोल्ड, 3 सिल्वर"
+    },
+    {
+     "k": "आदित्य के पदक",
+     "v": "4 गोल्ड, 2 सिल्वर"
+    },
+    {
+     "k": "दुबई का देश",
+     "v": "संयुक्त अरब अमीरात",
+     "t": "g"
+    }
+   ],
+   "sum": "दुबई में आयोजित AMPC प्रतियोगिता में उत्तराखंड के खिलाड़ियों ने कुल 38 पदक जीते, जिसमें भार्गवी ने 2 स्वर्ण और 3 रजत तथा आदित्य ने 4 स्वर्ण और 2 रजत पदक प्राप्त किए।",
+   "quiz": {
+    "q": "दुबई AMPC में उत्तराखंड के खिलाड़ियों ने कुल कितने पदक जीते?",
+    "a": "38"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "48debe863e",
    "date": "2026-11-30",
@@ -5727,5 +6004,5 @@
    "sum": "मुख्यमंत्री धामी ने ₹805 करोड़ से अधिक की स्वीकृति दी, जिसमें UJVNL के छह बाँधों और बैराजों की सुरक्षा के लिए विश्व बैंक पोषित परियोजना में ₹398.30 करोड़ शामिल हैं।"
   }
  ],
- "updated": "2026-12-01T11:56:40.116Z"
+ "updated": "2026-12-02T02:48:13.194Z"
 }
