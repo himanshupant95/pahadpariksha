@@ -2,7 +2,7 @@
  "daily": "2026-11-30",
  "weekly": "",
  "monthly": "2026-11",
- "quiz": "2026-11-30",
+ "quiz": "2026-12-02",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -12,6 +12,7 @@
   "history-british#9",
   "history-statehood#14",
   "geo-location#3",
-  "nainital#8"
+  "nainital#8",
+  "geo-climate#0"
  ]
 }
