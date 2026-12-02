@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:16:03.016Z",
+ "updated": "2026-12-02T16:26:58.983Z",
  "items": [
   {
    "id": "b4d4eb7fd264",
@@ -14,6 +14,18 @@
    "firstSeen": "2026-12-02T15:15:59.204Z"
   },
   {
+   "id": "680cccd0fac8",
+   "title": "When migration shrinks democracy: Uttarakhand's mountain voice in the delimitation debate",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVJwbTRuRjV2MEN5Ykg4TklUM1JidG0wY3VaSFVkTG9TZHowZm10NjlLb3VNSTd4X1hOY0txUUVyNnBFQ2V3SmVUVnh1N1IzN0ZoOFc5VFQ1b1h4bHJsTnhVanN6NldwQ25hVHNIS3N6aTlpVVI1Q3N3SFdWbjRLU0lvc3pmUzZxQ0R3ak9WRUV3Sk1oNVd5MGVSbHp3T3R3Z2ozQ05TRWhWQzhvQ0hMRFFoQkh5LTJKZVlvT09QZGkwYkFDUzh3aNIB1gFBVV95cUxOdHdDQ1E4ejhULXhNZDd0clF4TE01eFlhWm5jWE9rYnFkQmdRbFpwZ2VMU0FIUXFTLS01TUU1T0t6NWl3cXdzTF9VOEdueGZDbzVBci1ESWtGMUh6WDN0VnJxNFBLUlEzV1F0eUo3NWRyYWVtWkVHV1RVTlRBaWFKbW9zcnEwdXdoaWJEWXhqSFdLb2FEVWhMMU0xc1ZKb3o1TXkzUllrQ29JSzBDWTZSc2ZjQUtmTGdJaFdsZmN4ZG5GMUlHUU5uc0Y1c0RETUZnak1vaEJB?oc=5",
+   "source": "Down To Earth",
+   "published": "2026-12-02T12:40:58.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "अर्थव्यवस्था",
+   "sources": [],
+   "firstSeen": "2026-12-02T16:26:57.739Z"
+  },
+  {
    "id": "87127e232e85",
    "title": "Uttarakhand HC denies police protection to live-in couple over lack of UCC registration",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONDlRQUFWVFhYNm1IXzlnd0NnLUYtaDdISzdCRHpuVmhCWXh5SVB6WkxhdDQ4V1g3bmRRVnhldXRfU05UWTgwSnZxcVZYS0taLWhEYlFCSXRoYjgzWmRHTENpNV9sZExQZWs2RnctR3p1cVhVOUtUMGNSb3czNmFuZ3o0WTRPX2tNV1FXY2FrSmtpR0hKRXlNNmRIZU1oLW1NamZXYl9Zbm1SVnpDY1lpRURWSEVZQzRmZmRaaF9sNFlMNEhyNklOX3dfem7SAdoBQVVfeXFMT2kzZVVsTEFqMVhrU1U5VUhkYWJ3cTlCQ2Utd2p2QWU0RWtoeVZRUGRBM3FaUHZCREdWNjBRZmxZMTNWUHlMUjZOVlBfQ0VlaXVHSjhMMW1QelhsdGhSSHZjU0MzVFV4Q3hSLTY0ODV3NmZGMERZdEdKWUpVUFVFaS1SOFdzcUUxd1hPWVFXal9RQkdkNmNfNnZ1NUQxdEtZQjhCVENLMXZKcGtnSmF5dkg5UzdheXExeXRkc0pmUUt1Vm9BMXZWbzBoQmxST1ZjSl9mVkRSaVV2ekE?oc=5",
@@ -22,7 +34,12 @@
    "lang": "en",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "The Indian Express",
+    "Law Trend",
+    "Live Law",
+    "Dynamite News"
+   ],
    "firstSeen": "2026-12-02T15:16:01.752Z"
   },
   {
@@ -275,6 +292,45 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-02T15:16:01.758Z"
+  },
+  {
+   "id": "b1aa308ab9d0",
+   "title": "उत्तराखंड: शीतकालीन यात्रा के लिए बीकेटीसी ने बनाई कार्ययोजना, गद्दीस्थलों पर व्यवस्था दुरुस्त करने के निर्देश",
+   "link": "https://www.amarujala.com/uttarakhand/rishikesh/uttarakhand-bktc-formulating-an-action-plan-to-speed-up-winter-yatra-for-chardham-gaddi-sthal-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T04:14:06.000Z",
+   "lang": "hi",
+   "summary": "चारधाम यात्रा के कपाट बंद होने के बाद संचालित शीतकालीन यात्रा को गति देने और श्रद्धालुओं को बेहतर सुविधाएं उपलब्ध कराने के लिए बदरीनाथ-केदारनाथ मंदिर समिति (बीकेटीसी) ने तैयारियां तेज कर दी हैं।",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-02T16:26:46.327Z"
+  },
+  {
+   "id": "0ca729525705",
+   "title": "Nainital News: संस्कृति, संगीत और स्वरोजगार से सराबोर हुआ सरस मेला",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/saras-mela-imbued-with-culture-music-and-self-employment-opportunities-haldwani-news-c-8-1-hld1027-876200-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T04:11:30.000Z",
+   "lang": "hi",
+   "summary": "डीएम अंशुल सिंह भी पहुंचे, स्टॉलों का किया निरीक्षण, आज आखिरी शाम",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-02T16:26:49.175Z"
+  },
+  {
+   "id": "3315732b30c1",
+   "title": "Tehri News: आंदोलनकारियों ने परियोजना कार्य ठप करने की दी चेतावनी",
+   "link": "https://www.amarujala.com/uttarakhand/tehri/protesters-have-warned-that-they-will-bring-project-work-to-a-halt-tehri-news-c-50-1-nth1001-122691-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T03:48:47.000Z",
+   "lang": "hi",
+   "summary": "सौंग बांध विस्थापितों और प्रभावित ग्रामीणों ने नारेबाजी कर सरकार से जल्द सभी 19 सूत्री मांगों के निराकरण की मांग गुहार लगाई।",
+   "score": 4,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-02T16:26:50.384Z"
   },
   {
    "id": "436ac176bd17",
