@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T16:26:58.983Z",
+ "updated": "2026-12-02T18:18:44.805Z",
  "items": [
+  {
+   "id": "1b0841bd9ae4",
+   "title": "EC Deputy Commissioner Reviews Uttarakhand Poll Preparations, Issues Key Directives",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSExnX1dVVDRnX2ZIRURXZXphdXhpd3FjRkZYRm9kMnBIZDUxODBSQ1NQa2ZkV3Z0S2l1d3NDT2lBUGFaNzFHYmFHdjNFWkRid1B0SW9BUDhHcFQ2bkpMX1NvMFJFb1JnS3VlZ0JkUEswU0tiTDM3QnZ1Z25NbzVzN3g1ZWRBczl5VExpYmxvSXpRWnF2Y3V6ck05cGJWbzdTMi1BUmNFZTlaYTVVd1RVbDQwcm5fU1hwTWlfZjBlckJTMEHSAcgBQVVfeXFMT1BTTUt5TmZZaDlBTmNkYW8tRGR3WGJENzBJa3NuVkxXZnhnZUQtOG13NWtfWEl5U0Nqa0JScWltT29uTUJabkxIZVQ3bUlpVHdMWHpyUDZpSnNlNXdMRVgtV3VWa1BuSE5jdDAxY1M0WnFaVW85allXS09aUEhPX05PQTd2WEk1d3pCZ1hYUG1UZkVxelZ4bEUydnVqWDIzS0Z0aDNvcFRtTVhiMEE4c2tsUk1EMFVoQ01GV19xYzJlLWl5d2xsNmE?oc=5",
+   "source": "ABP Live English",
+   "published": "2026-12-02T16:53:26.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:43.570Z"
+  },
+  {
+   "id": "8cfdbca76973",
+   "title": "Tribal heritage must be preserved in addition to development: Dhami",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmJVUzdEVnZpMFREZ092eEJTMU5HZTZReC1JM1hFVUlfdnF3eXEzTnZ1djdtMDBhRUNQQndBbVdXN3YzUHBhdmN4NU04VURsVElab2YxTk9JMmdXNDRMMjNCdXJQcVNxTnhEY0RiclZOODJNUWNPeEFPODAxNEFKWTA0Tk5UdHNfaGVxcXlMR3F0Wm84?oc=5",
+   "source": "Garhwal Post",
+   "published": "2026-12-02T15:14:31.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:43.864Z"
+  },
   {
    "id": "b4d4eb7fd264",
    "title": "उत्तराखंड में 390 करोड़ की विकास योजनाएं मंजूर",
@@ -10,7 +34,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Khabar Pahad"
+   ],
    "firstSeen": "2026-12-02T15:15:59.204Z"
   },
   {
@@ -38,7 +64,8 @@
     "The Indian Express",
     "Law Trend",
     "Live Law",
-    "Dynamite News"
+    "Dynamite News",
+    "The Hindu"
    ],
    "firstSeen": "2026-12-02T15:16:01.752Z"
   },
@@ -136,7 +163,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Abcnews.media"
+   ],
    "firstSeen": "2026-12-02T15:15:59.252Z"
   },
   {
@@ -270,6 +299,19 @@
    "firstSeen": "2026-12-02T15:15:50.161Z"
   },
   {
+   "id": "9d9052535044",
+   "title": "Uttarkashi News: वन विभाग ने तीन स्थलों पर चलाया सफाई अभियान",
+   "link": "https://www.amarujala.com/uttarakhand/uttarkashi/the-forest-department-conducted-a-cleanliness-drive-at-three-locations-uttarkashi-news-c-5-1-drn1019-1124797-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T06:05:57.000Z",
+   "lang": "hi",
+   "summary": "प्रसिद्ध बौखनाग मेले के समापन के बाद वन विभाग ने पर्यावरण संरक्षण की दिशा में पहल करते हुए मेला स्थलों पर स्वच्छता अभियान चलाया।",
+   "score": 4,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:38.019Z"
+  },
+  {
    "id": "003adf5283ac",
    "title": "उम्र के 90वें पड़ाव पर भी नहीं थमे कदम, एथलेटिक्स चैंपियनशिप में उत्तराखंड के लक्ष्मण सिंह ने जीते तीन गोल्ड",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMmVKdHFUcmdEVUFaWVhVM3MxTW42bnpSczhEQWJWWVJRb1ZCTGlQWm0xVGtnd1QwRm5rN0FxRVVUWnJrU09rcmtMSi1ZMEE4eThsZUVJYksxVlBhTXU4bW1sbDhfX1R6X200RG9ReHBNMWM1MFFSNHZUZk5fYWdsMWZnQ0NKNjl2TWxZd3NCTWt6S0lDWTc3SVlqVTdHNjM3ZEgtYkVITUtITnN2LTNiZVdZZzdJeDRw?oc=5",
@@ -282,6 +324,45 @@
    "firstSeen": "2026-12-02T15:15:59.228Z"
   },
   {
+   "id": "a09fe7fcde7e",
+   "title": "Udham Singh Nagar News: भारत-नेपाल सीमा पर अनूठा मेला... अनाज के आगे नोटों की चमक फीकी",
+   "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/a-unique-fair-on-the-india-nepal-border-where-the-gleam-of-currency-notes-pales-in-comparison-to-grain-khatima-news-c-8-hld1045-876192-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T05:59:28.000Z",
+   "lang": "hi",
+   "summary": "भारत-नेपाल सीमा पर अनूठा मेला... अनाज के आगे नोटों की चमक फीकी",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:37.319Z"
+  },
+  {
+   "id": "ab0ee0865c0a",
+   "title": "देहरादून: पहली बार पुलिस से पूरी तरह से अलग हुआ फोरेंसिक विभाग, नए निदेशक बने डॉ. कपिल देव",
+   "link": "https://www.amarujala.com/dehradun/dehradun-forensic-department-becomes-completely-independent-of-police-for-the-first-time-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T05:55:00.000Z",
+   "lang": "hi",
+   "summary": "विधि विज्ञान प्रयोग शाला (फोरेंसिक लैब) अब विभाग के रूप में पूरी तरह से पुलिस से अलग हो गया है। यहां सोमवार को उत्तर प्रदेश से आए डॉ. कपिल देव को फोरेंसिक विभाग का नया निदेशक बनाया गया है।",
+   "score": 2,
+   "cat": "रिपोर्ट/रैंकिंग",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:34.306Z"
+  },
+  {
+   "id": "c5e7e44f7135",
+   "title": "Champawat News: शत-प्रतिशत मतदान के लिए चलेगा जागरूकता अभियान",
+   "link": "https://www.amarujala.com/uttarakhand/champawat/an-awareness-campaign-will-be-conducted-to-ensure-100-voter-turnout-champawat-news-c-229-1-cpt1009-147474-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T05:42:59.000Z",
+   "lang": "hi",
+   "summary": "शत-प्रतिशत मतदान के लिए चलेगा जागरूकता अभियान",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:38.724Z"
+  },
+  {
    "id": "150acb29493b",
    "title": "Driverless pod taxis in Haridwar? Uttarakhand cabinet has given its nod; know key details here",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbU41SC0xTEJDb0M1ak94TmViS3RXYUxfNFV5bXhrblNLaFJRVlVxNTdORTB6UkFIRHNsLTVtMHQtMWV0RVJrMi1FaG5zVHhFMElIM09SeXJJY0JSTFZseHFhN2xGRDlsSVc2WFI4MTZ4UlhMVU5VYUsydFZrVkJJUVVOTlRRZS1GUGZ6OXNjREtVay1rYWtwdlpkRjFmRDBId0pobXRoeFZZWU1vNi0wS0hGLVpUTDIzOHpjU1NvVWtjdmgwbFdia2Y3SEh0UVhQV040N21jci1ydVJRR0QyR1dKTHdKU3l60gHuAUFVX3lxTE9oSndxdkVpVmxhSUtyeHpndVJ6Q3l5d1VfNDdJaXRaeVhLSXVSSW9FWU40Z2Rxek1WUTQwQWtqUkE0ZWVGc05nNmp0MG82ZThGb3FDRnhfZFhkcFRybGptcGJKSzN1YUxJNXlHQzRNU0I2TFZ0Yi1ySEk0R0RnNnNUQ212RzMzMjlEV2RBVXhEMUZGYzM2TGFKVGktMmI0SXYxQ0VhM29pa0VxRjVJUFRfdXAwM1Y2SHFjeXU4X1NZZG84dEI0SmkxbjV1Qnp0bDhRb0lIUDl5cjhYZUI2UnI1cmVKdVRBOUFrMkZwLVE?oc=5",
@@ -292,6 +373,19 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-02T15:16:01.758Z"
+  },
+  {
+   "id": "e3413d5c0fcf",
+   "title": "Champawat News: सीमांत गांवों की समस्याओं और पलायन के कारणों का अध्ययन कर रिपोर्ट तैयार करेंगे शोधकर्ता",
+   "link": "https://www.amarujala.com/uttarakhand/champawat/researchers-will-study-the-problems-faced-by-border-villages-and-the-reasons-for-migration-and-prepare-a-report-champawat-news-c-229-1-shld1026-147485-2026-12-02",
+   "source": "Amar Ujala",
+   "published": "2026-12-02T05:32:55.000Z",
+   "lang": "hi",
+   "summary": "सीमांत गांवों की समस्याओं और पलायन के कारणों का अध्ययन कर रिपोर्ट तैयार करेंगे शोधकर्ता",
+   "score": 2,
+   "cat": "रिपोर्ट/रैंकिंग",
+   "sources": [],
+   "firstSeen": "2026-12-02T18:18:38.731Z"
   },
   {
    "id": "b1aa308ab9d0",
@@ -498,7 +592,8 @@
    "cat": "योजना/नीति",
    "sources": [
     "Navbharat Times",
-    "Head Topics"
+    "Head Topics",
+    "Newsnation"
    ],
    "firstSeen": "2026-12-02T02:45:22.991Z"
   },
@@ -667,7 +762,8 @@
    "score": 3,
    "cat": "योजना/नीति",
    "sources": [
-    "Janta Se Rishta"
+    "Janta Se Rishta",
+    "IBC24"
    ],
    "firstSeen": "2026-12-01T11:56:29.393Z"
   },
@@ -1034,7 +1130,8 @@
    "sources": [
     "TheWire.in",
     "Jagran",
-    "Newsnation"
+    "Newsnation",
+    "ABP Live English"
    ],
    "firstSeen": "2026-12-01T02:53:56.561Z"
   },
@@ -1461,7 +1558,9 @@
    "lang": "en",
    "score": 4,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Asianet Newsable"
+   ],
    "firstSeen": "2026-11-30T19:43:34.949Z"
   },
   {
