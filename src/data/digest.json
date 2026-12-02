@@ -906,13 +906,126 @@
  ],
  "points": [
   {
+   "id": "m01tribal1",
+   "date": "2026-12-01",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "जनजाति सलाहकार परिषद",
+   "fact": "मुख्यमंत्री धामी की अध्यक्षता में उत्तराखंड जनजाति सलाहकार परिषद की बैठक में जनजाति बहुल क्षेत्रों में अवस्थापना विकास की राशि ₹20 करोड़ से बढ़ाकर ₹25 करोड़ करने पर सहमति बनी।",
+   "sum": "देहरादून सचिवालय में हुई बैठक में यह भी तय हुआ कि राज्य की पाँचों जनजातियों का संयुक्त अधिवेशन जल्द पिथौरागढ़ में होगा। एकलव्य मॉडल आवासीय विद्यालयों और आश्रम पद्धति विद्यालयों में शिक्षा व सुविधाएँ सुधारने के निर्देश दिए गए।",
+   "details": [
+    {
+     "k": "राशि",
+     "v": "जनजाति बहुल क्षेत्रों में अवस्थापना सुविधाओं के लिए ₹20 करोड़ से बढ़कर ₹25 करोड़"
+    },
+    {
+     "k": "संयुक्त अधिवेशन",
+     "v": "जौनसारी, थारू, बोक्सा, भोटिया और राजी, पाँचों जनजातियों का अधिवेशन पिथौरागढ़ में (तिथि घोषित नहीं)"
+    },
+    {
+     "k": "बैठक में",
+     "v": "समाज कल्याण मंत्री खजान दास, परिषद उपाध्यक्ष गीताराम गौड़, प्रमुख सचिव आर.के. सुधांशु, निदेशक जनजाति कल्याण संजय सिंह टोलिया"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "जनजाति सलाहकार परिषद संविधान की पाँचवीं अनुसूची (पैरा 4) के तहत बनती है, इसमें अधिकतम 20 सदस्य होते हैं जिनमें लगभग तीन-चौथाई विधानसभा के अनुसूचित जनजाति सदस्य होते हैं",
+     "t": "g"
+    },
+    {
+     "k": "उत्तराखंड की जनजातियाँ",
+     "v": "1967 में पाँच समुदायों (जौनसारी, थारू, बोक्सा, भोटिया, राजी) को अनुसूचित जनजाति का दर्जा, बोक्सा और राजी PVTG हैं",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड: जनजातीय क्षेत्रों के विकास के लिए बढ़ेगा बजट, 25 करोड़ पर सहमति, जल्द होगा संयुक्त अधिवेशन",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-tribal-development-budget-increase-cm-dhami-announces-joint-convention-in-pithoragarh-2026-12-01",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "जनजाति बाहुल क्षेत्रों में अवस्थापना सुविधाओं की बढ़ेगी धनराशि, पिथौरागढ़ में आयोजित होगा अधिवेशन",
+     "link": "https://www.etvbharat.com/hi/state/joint-convention-of-all-five-tribes-of-uttarakhand-will-be-held-in-pithoragarh-uts26120104228",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "Uttarakhand Tribal Development: CM Dhami Approves Rs25 Crore Plan, Joint Tribal Meet in Pithoragarh",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-tribal-development-cm-dhami-approves-rs25-crore-plan-joint-tribal-meet-in-pithoragarh-articleshow-hcd3sam",
+     "source": "Asianet (ANI)"
+    }
+   ],
+   "quiz": {
+    "q": "दिसंबर 2026 में तय हुआ कि उत्तराखंड की पाँचों जनजातियों का संयुक्त अधिवेशन किस ज़िले में होगा?",
+    "a": "पिथौरागढ़"
+   },
+   "model": "manual-review",
+   "added": "2026-12-02T03:30:00.000Z",
+   "depth": "article"
+  },
+  {
+   "id": "m01sasci1",
+   "date": "2026-12-01",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "SASCI प्राइड ऑफ हिल्स",
+   "fact": "केंद्र सरकार ने पूंजीगत निवेश हेतु राज्यों को विशेष सहायता योजना (SASCI) 2026-27 के \"प्राइड ऑफ हिल्स\" भाग-X के तहत उत्तराखंड को ₹1,176.40 करोड़ की दूसरी किस्त स्वीकृत की।",
+   "sum": "केंद्रीय वित्त मंत्रालय ने पहली किस्त के उपयोगिता प्रमाणपत्र के आधार पर दूसरी किस्त जारी की है। राशि का उपयोग 31 मार्च 2027 तक करना होगा। पहली किस्त (₹2,283.60 करोड़) जून 2026 में स्वीकृत हुई थी।",
+   "details": [
+    {
+     "k": "योजना",
+     "v": "SASCI (Special Assistance to States for Capital Investment), भाग-X \"प्राइड ऑफ हिल्स\", पर्वतीय राज्यों के लिए विशेष विकास सहायता"
+    },
+    {
+     "k": "किस्तें",
+     "v": "पहली ₹2,283.60 करोड़ (जून 2026), दूसरी ₹1,176.40 करोड़ (दिसंबर 2026)"
+    },
+    {
+     "k": "शर्त",
+     "v": "पहली किस्त के उपयोगिता प्रमाणपत्र पर आधारित, उपयोग की अंतिम तिथि 31 मार्च 2027"
+    },
+    {
+     "k": "आवंटन 2026-27",
+     "v": "प्राइड ऑफ हिल्स के तहत उत्तराखंड को वर्ष 2026-27 में ₹3,460 करोड़ का अतिरिक्त आवंटन घोषित हुआ था (मार्च 2026)"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "SASCI 2020-21 में शुरू हुई, इसमें राज्यों को पूंजीगत व्यय के लिए 50 वर्ष का ब्याज-मुक्त ऋण मिलता है",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "केंद्र सरकार से उत्तराखंड को मिली 1176.40 करोड़ रुपये की बड़ी सौगात, CM धामी ने जताया PM मोदी का आभार",
+     "link": "https://www.newsnationtv.com/states/uttarakhand/central-government-grants-rs-1176-40-crore-to-uttarakhand-cm-dhami-thanks-pm-modi-12857492",
+     "source": "News Nation"
+    },
+    {
+     "title": "उत्तराखंड: केंद्र से विकास परियोजनाओं के लिए मिले 1176.40 करोड़, सीएम धामी ने जताया पीएम मोदी का आभार",
+     "link": "https://www.amarujala.com/dehradun/centre-approves-rs-1-176-40-crore-second-instalment-for-uttarakhand-development-projects-under-pride-of-hills-2026-12-02",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Uttarakhand gets Rs 2,355 cr boost from Centre for capital investment",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-gets-rs-2355-cr-boost-from-centre-for-capital-investment-articleshow-t08mo4d",
+     "source": "Asianet (ANI)"
+    }
+   ],
+   "quiz": {
+    "q": "SASCI योजना का कौन-सा भाग \"प्राइड ऑफ हिल्स\" कहलाता है, जिसके तहत उत्तराखंड को दिसंबर 2026 में ₹1,176.40 करोड़ की दूसरी किस्त मिली?",
+    "a": "भाग-X (Part-X)"
+   },
+   "model": "manual-review",
+   "added": "2026-12-02T03:30:00.000Z",
+   "depth": "article"
+  },
+  {
    "id": "8f3a4a4e69",
    "date": "2026-12-01",
-   "fact": "नेलांग घाटी पहली बार शीतकालीन पर्यटन के लिए खुली",
-   "cat": "पर्यावरण",
+   "fact": "उत्तरकाशी ज़िले की नेलांग घाटी (गंगोत्री राष्ट्रीय उद्यान) को 1 दिसंबर 2026 से पहली बार शीतकालीन पर्यटन के लिए खोला गया। पर्यटक भैरोंघाटी से नेलांग-नागा तक जा सकेंगे।",
+   "cat": "पर्यटन/पर्यावरण",
    "imp": 3,
-   "tag": "नेलांग घाटी",
-   "model": "groq/openai/gpt-oss-120b",
+   "tag": "नेलांग घाटी शीतकालीन पर्यटन",
+   "model": "manual-review",
    "refs": [
     {
      "title": "उत्तरकाशी: पहली बार शीतकालीन पर्यटन के लिए खुली नेलांग घाटी, सर्दियों में भी कर सकेंगे वादियों का दीदार",
@@ -920,74 +1033,56 @@
      "source": "Amar Ujala"
     },
     {
-     "title": "Uttarakhand’s strategically important Nelong Valley to open for tourists first time this winter",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkJYV2J0cm5FNzI3dlZLYXl1VUFZMFJUTV9MMktsVHFscmdnb203WU55Nm10Nk9uaGxtRWJqOG5VRHRLNGh4VktsaHM1ODBaVlBhNDRKSWlpeXpHSmNOYlF1UlQtSXZRRUdEQlFzOGhrZktzZUN2QlNMQ2MydVU0NVd3a29SLWdMRWthMXpBcVM5ZlVBWm56M3hGV1lSQVM2MF94YmlvM3MydzhpaWRMdlBUYm5CR3A2X0tWTmRTcGFINU5FM3FYZTFMaVpncDlJTnpPbV9JYmVQa2ZPc0HSAeMBQVVfeXFMTkRuclYwZzEwb0QzUUVMUDBfVkRvR3ctQTFJWm43WHByYjZKcmxUNWpqeV9nRWw0NnN5SWZpMkZPWk4xYUw3c21OakpyZGdpeDVmTW53ZE51am1rY2U5UnNxODJVbUx2M2c1eHd5cnFRWWhMT0EzZDdVMWg1aXVvYllqSnRiN2xVek45bVR0SnVSWVJIZmZQZl9DRHFxc21KNXF1OTBHNk12OHNrcDFNNlRPT1hRU01kcXU0Y3JCM3piVzEzRW10bnRhVHY3aGtma0J3Q0Q3TjRUSXFFQ01zSlMzXzA?oc=5",
-     "source": "The Statesman"
+     "title": "गंगोत्री नेशनल पार्क के तीन गेट बंद: आज से नेलांग-नागा तक खुला रहेगा रास्ता, जादूंग तक नहीं रहेगी अनुमति",
+     "link": "https://www.amarujala.com/uttarakhand/uttarkashi/gangotri-national-park-three-gates-of-closed-park-to-remain-open-up-to-nelang-naga-starting-today-2026-12-01",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Uttarkashi News: सात पर्यटक नेलांग घाटी के लिए रवाना",
+     "link": "https://www.amarujala.com/uttarakhand/uttarkashi/seven-tourists-set-off-for-nelang-valley-uttarkashi-news-c-54-1-uki1003-123617-2026-12-01",
+     "source": "Amar Ujala"
     }
    ],
-   "added": "2026-12-02T02:45:38.786Z",
+   "added": "2026-12-02T03:30:00.000Z",
    "details": [
     {
-     "k": "प्राधिकरण",
-     "v": "गंगोत्री नेशनल पार्क प्रशासन"
+     "k": "अनुमति",
+     "v": "भैरोंघाटी बैरियर से नेलांग-नागा तक आवाजाही, इससे आगे जादूंग तक जाने की अनुमति नहीं"
     },
     {
-     "k": "जिम्मेदार अधिकारी",
-     "v": "डीएफओ मयंक गर्ग"
+     "k": "शीतकाल में बंद",
+     "v": "गंगोत्री राष्ट्रीय उद्यान के तीन गेट बंद हुए: गोमुख-तपोवन ट्रेक का कनखू बैरियर, केदारताल ट्रेक गेट और गरतांग गली गेट"
     },
     {
-     "k": "मौसम शर्त",
-     "v": "मौसम विभाग के अलर्ट या अत्यधिक बर्फबारी में बंद"
+     "k": "सीज़न 2026",
+     "v": "लगभग 47 हज़ार पर्यटक उद्यान पहुँचे और करीब ₹1.25 करोड़ राजस्व मिला (गरतांग गली में ही लगभग 27 हज़ार पर्यटक)"
     },
     {
-     "k": "सुरक्षा प्रावधान",
-     "v": "पर्यटक सुरक्षा को सर्वोच्च प्राथमिकता"
+     "k": "पृष्ठभूमि",
+     "v": "भारत-चीन सीमा के पास की यह घाटी 1962 के युद्ध के बाद आम लोगों के लिए बंद थी, मई 2015 में पहली बार पर्यटकों के लिए खुली",
+     "t": "g"
+    },
+    {
+     "k": "स्थान",
+     "v": "जाड़ गंगा (जाह्नवी) घाटी, उत्तरकाशी ज़िला, गंगोत्री राष्ट्रीय उद्यान के भीतर",
+     "t": "g"
     }
    ],
-   "sum": "गंगोत्री नेशनल पार्क प्रशासन ने इस साल दिसंबर से नेलांग घाटी के सीमित हिस्से में शीतकालीन पर्यटन की अनुमति दी, जिससे सर्दियों में भी पर्यटक बर्फ‑ढकी घाटी देख सकेंगे।",
+   "sum": "गंगोत्री राष्ट्रीय उद्यान के गेट हर साल 1 अप्रैल को खुलते और 30 नवंबर को बंद होते हैं। इस बार शीतकाल में भी नेलांग घाटी के सीमित हिस्से में पर्यटन की अनुमति दी गई है। पहले दिन भैरोंघाटी बैरियर से दो वाहनों में सात पर्यटक रवाना हुए।",
    "quiz": {
-    "q": "नेलांग घाटी में शीतकालीन पर्यटन की अनुमति किस प्रशासन ने दी?",
-    "a": "गंगोत्री नेशनल पार्क प्रशासन"
+    "q": "1 दिसंबर 2026 से पहली बार शीतकालीन पर्यटन के लिए खोली गई नेलांग घाटी किस राष्ट्रीय उद्यान में है?",
+    "a": "गंगोत्री राष्ट्रीय उद्यान (उत्तरकाशी)"
    },
    "depth": "article"
   },
   {
-   "id": "3694c94126",
-   "date": "2026-12-01",
-   "fact": "मुख्यमंत्री उद्यमशाला योजना को Creador Foundation ने साझेदारी में समर्थन दिया",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "मुख्यमंत्री उद्यमशाला",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Creador Foundation partners with Mukhyamantri Udyamshala Yojana to strengthen Uttarakhand's rural entrepreneurship ecosystem",
-     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNNVZUUXhGYnNfMEdCaTJ2UEZ0OW9URnVoVmtteHYzdDR4OWtNRGZBOVFmODkyNUxGc215bVdteEE0V05tLU9RWUpYZXNiUXpRQ2t6ZWNXakFGc3dQMEpBS3RBaFR2T2FHRGNTYUVHR3EyLWpfQ3BVbWRpN0ZZenVONmkzWXlGY3BxaXY5UWZaZVN5Smo3anFpb1BUTzg1dGsxUGVvR0x0Qzk0d28wd2FJQV90MktRTXFTMmYtOEdpa1RMMXJYZEtOWDBvSnpWYndTbDBlaFNxY1RBcmNrZElidFFfWDk3SUhLUWhxSXFiZXBJX1RCTnZpYXliZmx6ekxIQnVRa3hCenYxYU1xOGZpd3NQejhaSWpFM2JNc0dkZ1FzeFp1aFBiX09mcUVoZ9IBswJBVV95cUxNLUR0TWozU1FmckFMQmNJbGQ2dHp0NnhoUC1pUEFPTUpFRUxsazluMDBNUlotN2FKclFMajZNb1JEWlAwSkQ2bVN1TDViclF6eWgzZjlON3dkUnNjS3BJaXVpRmxQaXdlRHluelctSFlPWTZSLVBVUjVFbHM1WXZQN2o5R204MGVSNnZpVi1URFkyZ2I2WHgyOVNmZWEtd2s5RlZqQzFXSkl1ck0ybEQxWjcxNEx4RFkwa05kLWpYVlJwOENOSWhTZDNZRHEybnJrWkFpNDJRX1dDOHFadllRS01Ma1kwSDJOc2V5Wm55S21GOHRZTVVWTE1kMm02UEhOaXNyT2NKLWMwOTkwOWxJZnNJMG1JdnRCakJQZTFnTkF6N1RsZmhMOVp4MS1vVW9ZbjFz?oc=5",
-     "source": "Business Standard"
-    }
-   ],
-   "added": "2026-12-02T02:45:38.786Z",
-   "details": [
-    {
-     "k": "उद्देश्य",
-     "v": "ग्रामीण उद्यमिता इकोसिस्टम को सुदृढ़ करना"
-    }
-   ],
-   "sum": "Creador Foundation ने मुख्यमंत्री उद्यमशाला योजना के साथ मिलकर उत्तराखंड में ग्रामीण उद्यमिता को सुदृढ़ करने के लिये सहयोग किया। यह साझेदारी उद्यमियों को समर्थन देने के लिये है।",
-   "quiz": {
-    "q": "मुख्यमंत्री उद्यमशाला योजना के साथ किस संस्था ने साझेदारी की?",
-    "a": "Creador Foundation"
-   },
-   "depth": "headlines"
-  },
-  {
    "id": "4765bdfd7c",
    "date": "2026-12-01",
-   "fact": "दिनेश कुमार आर्य ने राज्यसभा में पद ग्रहण कर शपथ ली",
+   "fact": "उत्तराखंड से निर्विरोध निर्वाचित दिनेश आर्य ने 1 दिसंबर 2026 को राज्यसभा सदस्य के रूप में शपथ ली। उन्होंने नरेश बंसल की सीट पर स्थान लिया है।",
    "cat": "नियुक्ति",
    "imp": 2,
-   "tag": "दिनेश कुमार आर्य",
-   "model": "groq/openai/gpt-oss-120b",
+   "tag": "दिनेश आर्य राज्यसभा",
+   "model": "manual-review",
    "refs": [
     {
      "title": "उत्तराखंड: पहाड़ी टोपी और शॉल पहनकर राज्यसभा पहुंचे दिनेश कुमार आर्य, शपथ के बाद सभापति के छुए पैर",
@@ -998,105 +1093,48 @@
      "title": "उत्तराखंड से राज्यसभा सांसद दिनेश कुमार आर्य ने ली पद और गोपनीयता की शपथ, उच्च सदन में संभाला कार्यभार",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONkllZ2d4MHJ0TFlZR1ZCVUU5c0ZSZ3BqcjlqWUN2a1doUC1ZdTEyQjdkRjgyTWtIZXc5eERSd1BiX2JENFFLR1JyMmdTNmNLT0NnNmxMQmRzM1E0SXFKbUpYSXB6VDVwaldyazR0Yk52aUQ5Zmgtbl83amRlM3B1UjdEdEdRelBtWE5UTXhvQnFVT2RiVWtCVDU1WTJRblB1d1Y4b0daYXRoWnNNSnR6emhMa0tyc1hSOUY1R3RHUk5VTnk3NzR5NlVtZnFIc04w0gHWAUFVX3lxTFB5OGRFOFRuUGlKNkZIcmFTM3ZhM25JZl9IdTk3dlltVmN2TkwyamJ2ZVdIUVpvamwyejd3OS12QkVHY3hrczZlWGZfUXc3OTZTdWV0VklsWjlMTERzMTFiNUxrNmZQRWNCaXhabGZJeHBYaFVaOFhWTVAtVnFqazhjM08xNlpyd1FVTENlNjRONktJU1JpWVI4TnhjRzFId3BVTGdSQzFrVUhtSmgwV1lhaF9iekJKLVBiZzYyT3hPR2tXVjJteENBN0dSTWw5a0F3Zy14TlE?oc=5",
      "source": "ETV Bharat"
+    },
+    {
+     "title": "Uttarakhand: BJP's Rajya Sabha candidate Dinesh Arya elected unopposed",
+     "link": "https://theprint.in/india/uttarakhand-bjps-rajya-sabha-candidate-dinesh-arya-elected-unopposed/3066768/",
+     "source": "ThePrint (PTI)"
     }
    ],
-   "added": "2026-12-02T02:45:38.786Z",
+   "added": "2026-12-02T03:30:00.000Z",
    "details": [
     {
-     "k": "निर्वाचन प्रकार",
-     "v": "उत्तराखंड से निर्विरोध निर्वाचित हुए"
+     "k": "निर्वाचन",
+     "v": "9 अक्टूबर 2026 को निर्विरोध, निर्वाचन प्रमाणपत्र रिटर्निंग अधिकारी हेम चंद्र पंत ने दिया"
     },
     {
-     "k": "सभापति",
-     "v": "सीपी राधाकृष्णन"
+     "k": "शपथ",
+     "v": "राज्यसभा सभापति (उपराष्ट्रपति) सी.पी. राधाकृष्णन ने हिंदी में शपथ दिलाई, पहली बार सांसद बने"
     },
     {
-     "k": "शपथ की भाषा",
-     "v": "हिंदी में ईश्वर के नाम पर"
+     "k": "परिचय",
+     "v": "हल्द्वानी (नैनीताल) निवासी, राज्य स्तरीय पेयजल अनुश्रवण परिषद के उपाध्यक्ष (2023 से) रहे"
     },
     {
-     "k": "विशेष पहचान",
-     "v": "पहली बार राज्यसभा सांसद बने"
-    },
-    {
-     "k": "राज्यसभा का स्थान",
-     "v": "नई दिल्ली",
+     "k": "उत्तराखंड की सीटें",
+     "v": "राज्यसभा 3, लोकसभा 5 (संविधान की चौथी अनुसूची)",
      "t": "g"
     }
    ],
-   "sum": "दिनेश कुमार आर्य ने उत्तराखंड से राज्यसभा सांसद के रूप में शपथ ली। वे पारंपरिक पहाड़ी टोपी पहने हुए सदन में पहुंचे और सभापति के पैर छूकर आशीर्वाद लिया।",
+   "sum": "दिनेश आर्य 9 अक्टूबर 2026 को उत्तराखंड की राज्यसभा सीट पर निर्विरोध चुने गए थे। यह सीट नरेश बंसल का छह वर्ष का कार्यकाल 25 नवंबर 2026 को पूरा होने से खाली हुई थी। राज्यसभा के सभापति सी.पी. राधाकृष्णन ने शपथ दिलाई।",
    "quiz": {
-    "q": "दिनेश कुमार आर्य ने राज्यसभा में शपथ लेते समय किसकी भाषा का प्रयोग किया?",
-    "a": "हिंदी"
+    "q": "1 दिसंबर 2026 को उत्तराखंड से राज्यसभा सदस्य के रूप में शपथ लेने वाले दिनेश आर्य ने किसकी सीट पर स्थान लिया?",
+    "a": "नरेश बंसल"
    },
    "depth": "article"
   },
   {
-   "id": "28416298da",
-   "date": "2026-12-01",
-   "fact": "सरकारी स्कूलों में सुबह सभा में गायत्री मंत्र का अनिवार्य पाठ शुरू किया गया",
-   "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "गायत्री मंत्र",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand makes ‘Gayatri Mantra’ recitation mandatory during morning assembly in govt. schools",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOXVDLXhkNGxCRHY0Y0daS1dXOWp1ZjJvbG04eWFVNXRuTjBFbFc5VWxPdUY5X2pJczB4X0VadGNyUW1Tc19VRUxGLXdtRVlnbnJaWnk2TTJfaVVyVTZjT0ZEZEdtRmZ0a2ZnZzdaTnVXNVdYTG5VTml1OWtSTHV5bHlKRk1rTHZ0S0VlaHNCcE9kSXJ1T2NhRjZSZ3c5TjhLc2hMaUVuWU5pSnZqR1RZd0xxREdMM3ZXekI3N3ZxMHc2QklBZ3BvNl9Xb29jc1FSYjREN2o3WGVpdk10QnVHbllyZ3c0MjJaTlpvWVZBYjRLRnVFYmZZ0gH-AUFVX3lxTE83MFdlN3ZjYldCa3psWmRhRUYzekpBWGxuSkRUREpyYXlfX2w0UnNBeXNVUlVIWHFwYUo2TU9qa3NxWS1lenNJSDlSMXBUMS1nS3ozU1pkdE4tX0JVeWVaSDVZT2cwNWdvSzNkR2p0dVpYSnJySEprblNTREU5VkVrdmF3eTJXQ2NXVHJRVjlEc0xqRGZ1N295YXBnMG10QzA0RkpyTWYydHRkMmFwaXRwUWRMZzh0SkJnZEtncTFTQU1LWEU2ZTBvMXg5YXphZjZHSEMzOUltdWNoUUQ4ZGo4MHhxUm8zRDVaUElHY2wySUROMDBnaDZBd0lqbzFB?oc=5",
-     "source": "The Hindu"
-    }
-   ],
-   "added": "2026-12-02T02:45:38.786Z",
-   "details": [
-    {
-     "k": "निर्देश देने वाला",
-     "v": "मुख्यमंत्री धामी"
-    }
-   ],
-   "sum": "मुख्यमंत्री धामी के निर्देश पर उत्तराखंड के सरकारी स्कूलों की सुबह की प्रार्थना सभा में गायत्री मंत्र का पाठ अनिवार्य कर दिया गया है।",
-   "quiz": {
-    "q": "उत्तराखंड के सरकारी स्कूलों में गायत्री मंत्र का पाठ किसके निर्देश पर अनिवार्य किया गया?",
-    "a": "मुख्यमंत्री धामी"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "36e9a32bce",
-   "date": "2026-12-01",
-   "fact": "एसआरएचयू को ‘एक्सीलेंस इन हायर एजुकेशन’ राष्ट्रीय पुरस्कार मिला",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 2,
-   "tag": "एसआरएचयू पुरस्कार",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Dehradun News: मुंबई में एसआरएचयू को ‘एक्सीलेंस इन हायर एजुकेशन’ अवॉर्ड",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWZBTzN2M1BCR0hzZ0tpUjNBZ1NLVWNWbThteU9PRXItenhYTF80VE9jalRKdnZIa0U1c1BXN2hKTy1VQkFRODZNN2EtNVBYM3k4VTlodjN3OEtQMXhfY1BpZlY2Q1NoVTJTWmZyMS1fQlRueFllWHJoRVVabTdQdHJtVWxZSDdXczRURVZhdzZIcmtoU1E4Tzg0LTNGb0RiSFkzc1RpV2VhdUEzVnctYlcxa29GTFlrYXBYaWliWVNfS29yVUVjM1BBVTZFSkFKV214X0RaYUN6UdIB2gFBVV95cUxOVWZBTzN2M1BCR0hzZ0tpUjNBZ1NLVWNWbThteU9PRXItenhYTF80VE9jalRKdnZIa0U1c1BXN2hKTy1VQkFRODZNN2EtNVBYM3k4VTlodjN3OEtQMXhfY1BpZlY2Q1NoVTJTWmZyMS1fQlRueFllWHJoRVVabTdQdHJtVWxZSDdXczRURVZhdzZIcmtoU1E4Tzg0LTNGb0RiSFkzc1RpV2VhdUEzVnctYlcxa29GTFlrYXBYaWliWVNfS29yVUVjM1BBVTZFSkFKV214X0RaYUN6UQ?oc=5",
-     "source": "Hindustan"
-    }
-   ],
-   "added": "2026-12-02T02:45:38.786Z",
-   "details": [
-    {
-     "k": "समारोह स्थल",
-     "v": "मुंबई"
-    }
-   ],
-   "sum": "एसआरएचयू को मुंबई में आयोजित राष्ट्रीय कार्यक्रम में ‘एक्सीलेंस इन हायर एजुकेशन’ पुरस्कार से सम्मानित किया गया।",
-   "quiz": {
-    "q": "एसआरएचयू को कौन सा राष्ट्रीय पुरस्कार मिला?",
-    "a": "एक्सीलेंस इन हायर एजुकेशन"
-   },
-   "depth": "headlines"
-  },
-  {
    "id": "3618846d2c",
    "date": "2026-12-01",
-   "fact": "उत्तराखंड के खिलाड़ियों ने दुबई AMPC में कुल 38 पदक जीते",
+   "fact": "दुबई में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों ने कुल 38 पदक जीते। भार्गवी रावत ने 5 पदक (2 स्वर्ण, 3 रजत) जीते।",
    "cat": "खेल",
    "imp": 2,
-   "tag": "दुबई AMPC पदक",
-   "model": "groq/openai/gpt-oss-120b",
+   "tag": "एशियन ओपन मॉडर्न पेंटाथलॉन",
+   "model": "manual-review",
    "refs": [
     {
      "title": "Dubai AMPC में उत्तराखंड के खिलाड़ियों ने जीते 38 पदक, भार्गवी को 2 गोल्ड, 3 सिल्वर, आदित्य को 4 गोल्ड संग 2 सिल्वर मेडल",
@@ -1104,32 +1142,29 @@
      "source": "ETV Bharat"
     }
    ],
-   "added": "2026-12-02T02:45:38.787Z",
+   "added": "2026-12-02T03:30:00.000Z",
    "details": [
     {
-     "k": "स्थान",
-     "v": "दुबई, संयुक्त अरब अमीरात"
+     "k": "प्रमुख पदक",
+     "v": "भार्गवी रावत 2 स्वर्ण 3 रजत, आदित्य 4 स्वर्ण 2 रजत"
     },
     {
-     "k": "भार्गवी के पदक",
-     "v": "2 गोल्ड, 3 सिल्वर"
+     "k": "मॉडर्न पेंटाथलॉन",
+     "v": "पाँच स्पर्धाएँ: तलवारबाज़ी, तैराकी, बाधा दौड़ (पहले घुड़सवारी), और लेज़र-रन (दौड़ + पिस्टल निशानेबाज़ी)",
+     "t": "g"
     },
     {
-     "k": "आदित्य के पदक",
-     "v": "4 गोल्ड, 2 सिल्वर"
-    },
-    {
-     "k": "दुबई का देश",
-     "v": "संयुक्त अरब अमीरात",
+     "k": "पृष्ठभूमि",
+     "v": "38वें राष्ट्रीय खेल (उत्तराखंड, 2025) में भी भार्गवी रावत ने मॉडर्न पेंटाथलॉन में पदक जीते थे",
      "t": "g"
     }
    ],
-   "sum": "दुबई में आयोजित AMPC प्रतियोगिता में उत्तराखंड के खिलाड़ियों ने कुल 38 पदक जीते, जिसमें भार्गवी ने 2 स्वर्ण और 3 रजत तथा आदित्य ने 4 स्वर्ण और 2 रजत पदक प्राप्त किए।",
+   "sum": "दुबई (संयुक्त अरब अमीरात) में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों ने 38 पदक जीते। आदित्य ने 4 स्वर्ण और 2 रजत तथा भार्गवी रावत ने 2 स्वर्ण और 3 रजत पदक जीते।",
    "quiz": {
-    "q": "दुबई AMPC में उत्तराखंड के खिलाड़ियों ने कुल कितने पदक जीते?",
+    "q": "दुबई में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप (दिसंबर 2026) में उत्तराखंड के खिलाड़ियों ने कुल कितने पदक जीते?",
     "a": "38"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "48debe863e",
@@ -1284,83 +1319,6 @@
     "a": "4 (कुल 16 परमिट में से)"
    },
    "depth": "article"
-  },
-  {
-   "id": "2f61e311e9",
-   "date": "2026-11-30",
-   "fact": "उत्तराखंड के सरकारी स्कूलों में गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का ऐलान किया गया",
-   "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "गायत्री मंत्र",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड के सरकारी स्कूलों में गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का ऐलान",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTUxYcVl2elAtNzVIY1EwM0JqRmo1WVlodGNZY0lMY0hCSnRIVGt1amlzeE5uclhvMVZMb0dWc2x2eGNXT0Y2TS1YWnIxTGFGSjRYWlYxWEd0VkhGUGhJZlhYQ29mVmJyMHlUazRuOFpraERFZ29oOUNueWhaTEpfMHl0NG9XVXVDUkhoeGFVNHJJcm9NTlNwMmxaeTdHSGpzMHdSeUE5alJDYzZiMm5pY0FsT2c2RWpTOFJsa1Z1Q29YQTV5MTRtY2xwQUtUeUpYRDdGc091Y0pyVUV2bVNYd2E3bWF1Z9IB6wFBVV95cUxORTk5MlU1NVNMRjhwUVRHd3ExOXFvYUJxVkVqX3lfc19oM0FVckVXX25YZDQ3bDQwSXBXUF9PN1hZOE95cjJ3bTFHT2NRZnBTRXhHdnJaSnFCdlpSMFctV0JJaWlESlVCTi05ZDk3UW5PMzNfcFgtMEluR2hNcjFJbkM1U1B4U0ViNTV2amhTWU9NMXdDN3F3azl6cC1pcElmamVpVE91MEFCX0htWllxQU5ObmhSNk1IUTV4S0UwXy1ucU9GU0tRQnk5TTZGallJZHBjSnlnTEtuRS1vWldRcG95Yk9HbGdXczQ4?oc=5",
-     "source": "Lokmat News Hindi"
-    }
-   ],
-   "added": "2026-12-01T06:09:31.322Z",
-   "details": [
-    {
-     "k": "मुख्यमंत्री",
-     "v": "धामी"
-    },
-    {
-     "k": "गायत्री मंत्र",
-     "v": "हिंदू धर्म की प्रमुख प्रार्थना",
-     "t": "g"
-    },
-    {
-     "k": "कार्तिक महादीपम",
-     "v": "हिंदू कैलेंडर में कार्तिक महीने का अंतिम दिन",
-     "t": "g"
-    }
-   ],
-   "quiz": {
-    "q": "मुख्यमंत्री ने सरकारी स्कूलों में कौन‑सी दो गतिविधियों का आदेश दिया?",
-    "a": "गायत्री मंत्र का पाठ और कार्तिक महादीपम उत्सव का आयोजन"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "145864baaf",
-   "date": "2026-11-30",
-   "fact": "Onyxx Nature Resort ने उत्तराखंड के जिम कॉर्बेट राष्ट्रीय उद्यान में अपना रिसॉर्ट स्थापित किया।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "Onyxx Nature Resort",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Onyxx Nature Resort arrives at Jim Corbett National Park in Uttarakhand",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmcxNU85WHFpUVJ6Nk4ycTBobjRya1NybVY3Y2M2WWU2bURfVkhSOHFRdjJvRmcxVXBGQW40MVRNYmsycUd3T0Y5enNvSjQyTU1iNFhtVTVzOFlVS0Y1WXFBN28zRkhBdVVYSWNNdkpOWVdXeXMteDhyVy1KUS1lOWk3YXgxT0l6MW94Vy1WRTBwZEtSdDVjRzItTnVudmxHQmdRcmJBelJDV0JSeWRBRW1TeGI2d1E?oc=5",
-     "source": "TravelBiz Monitor"
-    }
-   ],
-   "added": "2026-12-01T11:56:34.838Z",
-   "details": [
-    {
-     "k": "क्षेत्रफल",
-     "v": "58,000 वर्ग फुट का शादी‑समारोह स्थल"
-    },
-    {
-     "k": "स्थापना वर्ष",
-     "v": "1936",
-     "t": "g"
-    },
-    {
-     "k": "नाम परिवर्तन",
-     "v": "1957 में जिम कॉर्बेट के नाम पर",
-     "t": "g"
-    }
-   ],
-   "sum": "Onyxx ने उत्तराखंड के जिम कॉर्बेट राष्ट्रीय उद्यान में 58,000 वर्ग फुट के शादी‑समारोह स्थल के साथ रिसॉर्ट खोला, जिससे पर्यटन और इवेंट्स को बढ़ावा मिलेगा।",
-   "quiz": {
-    "q": "जिम कॉर्बेट राष्ट्रीय उद्यान में Onyxx Nature Resort ने कितनी वर्ग फुट का शादी‑समारोह स्थल बनाया?",
-    "a": "58,000 वर्ग फुट"
-   },
-   "depth": "headlines"
   },
   {
    "id": "590a70e68f",
@@ -6004,5 +5962,5 @@
    "sum": "मुख्यमंत्री धामी ने ₹805 करोड़ से अधिक की स्वीकृति दी, जिसमें UJVNL के छह बाँधों और बैराजों की सुरक्षा के लिए विश्व बैंक पोषित परियोजना में ₹398.30 करोड़ शामिल हैं।"
   }
  ],
- "updated": "2026-12-02T02:48:13.194Z"
+ "updated": "2026-12-02T03:30:00.000Z"
 }
