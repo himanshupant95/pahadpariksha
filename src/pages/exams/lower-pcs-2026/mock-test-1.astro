@@ -34,7 +34,7 @@ const faq = [
   faq={faq}
 >
   <section id="mt-intro" class="mt-intro">
-    <p>यह टेस्ट एक परीक्षक की तरह बनाया गया है: हर इकाई से संतुलित प्रश्न, आसान से कठिन तक मिले-जुले, और वही प्रश्न-प्रकार जो UKPSC पूछता है, जैसे कथन वाले प्रश्न, सुमेलन, कालक्रम और कथन-कारण। घड़ी चालू करके एक बार में पूरा कीजिए, ठीक वैसे जैसे परीक्षा भवन में करेंगे।</p>
+    <p>यह टेस्ट परीक्षक की नज़र से बनाया गया है। हर इकाई से संतुलित प्रश्न हैं, कुछ आसान और कुछ कठिन, और वही प्रकार जो UKPSC पूछता है: कथन वाले प्रश्न, सुमेलन, कालक्रम और कथन-कारण। घड़ी चालू करके इसे एक बार में पूरा कीजिए, ठीक वैसे जैसे परीक्षा भवन में करेंगे।</p>
     <div class="mt-pattern">
       <div><b>{total}</b><span>प्रश्न</span></div>
       <div><b>{MINUTES}</b><span>मिनट</span></div>
@@ -49,11 +49,11 @@ const faq = [
     <div class="box-exam"><strong><span class="tag exam">अंक योजना का गणित</span></strong>चार ग़लत उत्तर एक सही उत्तर के बराबर अंक काट देते हैं। इसलिए जिस प्रश्न में दो विकल्प हटा सकें, वहाँ अनुमान लगाना फ़ायदेमंद है, पर बिल्कुल अंदाज़े वाले प्रश्न छोड़ देना बेहतर है।</div>
     <ul class="mt-rules">
       <li>शुरू करते ही 48 मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
-      <li>नीचे की पट्टी में समय, हल किए प्रश्न और प्रश्न-सूची दिखेगी। किसी प्रश्न को "बाद में देखें" से चिह्नित कर सकते हैं।</li>
+      <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
       <li>जमा करने के बाद आपको कुल अंक, इकाई-वार प्रदर्शन और हर प्रश्न की व्याख्या, अध्याय के लिंक के साथ मिलेगी।</li>
       <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>
     </ul>
-    <p id="mt-resume-wrap" class="mt-resume" hidden>आपका पिछला अधूरा टेस्ट मिला है। <button type="button" class="mt-btn" id="mt-resume">जहाँ छोड़ा था, वहीं से जारी रखें</button></p>
+    <div id="mt-resume-wrap" class="mt-resume" hidden><p id="mt-resume-text">आपका पिछला टेस्ट अधूरा है।</p><button type="button" class="mt-btn" id="mt-resume">पिछला टेस्ट जारी रखें</button></div>
     <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू करें</button>
   </section>
 
@@ -112,9 +112,12 @@ const faq = [
   .mt-intro table { width: 100%; }
   .mt-btn { font: inherit; font-weight: 700; background: var(--green); color: #fff; border: 0; border-radius: 10px; padding: 10px 18px; cursor: pointer; min-height: 44px; }
   .mt-btn:hover { background: var(--green-2); }
-  .mt-start { display: block; width: 100%; font-size: 1.1rem; margin: 18px 0 8px; }
+  .mt-start { display: block; width: 100%; font-size: 1.05rem; margin: 18px 0 8px; }
+  .mt-start.mt-alt { background: #fff; color: var(--green-2); border: 1px solid #bbf7d0; font-size: .95rem; }
   .mt-mini { font: inherit; font-size: .88rem; background: #fff; color: var(--green-2); border: 1px solid #bbf7d0; border-radius: 999px; padding: 6px 14px; cursor: pointer; min-height: 36px; }
-  .mt-resume { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 10px 14px; }
+  .mt-resume { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 12px 14px; margin: 14px 0 0; }
+  .mt-resume p { margin: 0 0 10px; }
+  .mt-resume .mt-btn { width: 100%; }
   .mt-hide, .mt-bar[hidden], .mt-confirm[hidden], .mt-pal[hidden] { display: none; }
   .mt-list { list-style: none; padding: 0; margin: 14px 0 120px; }
   .mt-q { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; scroll-margin-top: 72px; }
@@ -311,7 +314,7 @@ const faq = [
       <p class="mt-msg">${msg}</p>
       <h3>इकाई-वार प्रदर्शन</h3>
       <div class="mt-units">${rows}</div>
-      <p class="muted">अंक = सही उत्तर − ग़लत उत्तर × 0.25। असली परीक्षा में भी यही नियम है।</p>
+      <p class="muted">अंक ऐसे निकले: हर सही उत्तर का 1 अंक जोड़ा गया और हर ग़लत उत्तर का 0.25 अंक घटाया गया। असली परीक्षा में भी यही नियम है।</p>
       <div class="mt-filter" role="group" aria-label="व्याख्या छाँटें">
         <button type="button" class="mt-mini" data-f="all" aria-pressed="true">सभी प्रश्न</button>
         <button type="button" class="mt-mini" data-f="no" aria-pressed="false">केवल ग़लत (${wrong})</button>
@@ -336,7 +339,7 @@ const faq = [
       li.querySelectorAll<HTMLInputElement>('input').forEach((inp) => { inp.disabled = true; const k = Number(inp.value); const lab = inp.closest('.mt-opt')!; lab.classList.toggle('right', k === q.a); lab.classList.toggle('wrong', a !== null && k === a && a !== q.a); });
       const v = r === 'ok' ? '<span class="v ok">आपका उत्तर सही (+1)।</span>' : r === 'no' ? '<span class="v no">आपका उत्तर ग़लत (−0.25)।</span>' : '<span class="v sk">आपने यह प्रश्न छोड़ा (0)।</span>';
       const sol = li.querySelector<HTMLElement>('.mt-sol')!;
-      sol.innerHTML = `${v} सही विकल्प: <b>${'ABCD'[q.a]}</b>। ${q.e} <a href="${q.h}">अध्याय पढ़ें</a>`;
+      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e} <a href="${q.h}">अध्याय पढ़ें</a>`;
       sol.hidden = false;
       palBtns[i].classList.remove('d', 'm'); palBtns[i].classList.add(r === 'ok' ? 'ok' : r === 'no' ? 'no' : 'sk');
     });
@@ -346,7 +349,14 @@ const faq = [
   // Start or resume
   const old = load();
   if (old && old.done) { st = old; restoreInputs(); showResult(false); }
-  else if (old && old.end > Date.now()) { $('mt-resume-wrap').hidden = false; $('mt-resume').addEventListener('click', () => { st = old; begin(true); }); }
+  else if (old && old.end > Date.now()) {
+    const done = old.ans.filter((a) => a !== null).length;
+    const mins = Math.max(1, Math.round((old.end - Date.now()) / 60000));
+    $('mt-resume-text').textContent = `आपका पिछला टेस्ट अधूरा है। आपने ${done} प्रश्न हल किए थे और लगभग ${mins} मिनट बाकी हैं। घड़ी आपके जाने के बाद भी चलती रही, जैसे परीक्षा भवन में चलती है।`;
+    $('mt-start').textContent = 'नया टेस्ट शुरू करें (पिछले उत्तर मिट जाएँगे)'; $('mt-start').classList.add('mt-alt');
+    $('mt-resume-wrap').hidden = false;
+    $('mt-resume').addEventListener('click', () => { st = old; begin(true); });
+  }
   else if (old) { st = old; restoreInputs(); st.done = false; submit(true); }
   $('mt-start').addEventListener('click', () => begin(false));
 </script>
