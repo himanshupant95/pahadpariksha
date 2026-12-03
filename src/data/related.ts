@@ -17,7 +17,7 @@ const L: Record<string, string> = {
   '/geography/location-extent-boundaries/': 'स्थिति, विस्तार और सीमाएँ', '/geography/himalaya-formation-geology/': 'हिमालय का निर्माण',
   '/geography/physiographic-divisions/': 'भौतिक विभाग', '/geography/rivers-drainage/': 'नदियाँ और अपवाह तंत्र', '/geography/glaciers/': 'हिमनद (ग्लेशियर)',
   '/geography/climate/': 'जलवायु', '/geography/soils-vegetation/': 'मिट्टी और वनस्पति', '/geography/biodiversity-protected-areas/': 'जैव विविधता और संरक्षित क्षेत्र',
-  '/polity/': 'उत्तराखंड राजव्यवस्था', '/polity/state-formation-constitutional-process/': 'राज्य गठन की संवैधानिक प्रक्रिया',
+  '/polity/': 'उत्तराखंड राजव्यवस्था', '/exams/lower-pcs-2026/mock-test-1/': 'लोअर PCS मॉक टेस्ट 1', '/exams/lower-pcs-2026/': 'लोअर PCS 2026 की तैयारी', '/polity/state-formation-constitutional-process/': 'राज्य गठन की संवैधानिक प्रक्रिया',
   '/polity/political-evolution/': 'राजनीतिक विकास', '/polity/governor/': 'राज्यपाल', '/polity/chief-minister-council-of-ministers/': 'मुख्यमंत्री और मंत्रिपरिषद', '/polity/legislative-process-budget/': 'कानून, बजट और सदन की प्रक्रिया', '/polity/panchayati-raj/': 'पंचायती राज', '/polity/urban-local-bodies/': 'नगर निकाय', '/polity/elections-parties/': 'चुनाव और राजनीतिक दल', '/polity/constitutional-statutory-bodies/': 'संवैधानिक और कानूनी आयोग', '/polity/contemporary-governance/': 'आज के शासन के मुद्दे', '/polity/administrative-structure/': 'सचिवालय से गाँव तक प्रशासन', '/polity/centre-state-relations/': 'केंद्र-राज्य संबंध',
   '/polity/legislative-assembly/': 'उत्तराखंड विधानसभा', '/polity/judiciary/': 'उच्च न्यायालय और निचली अदालतें',
   '/polity/land-revenue-system/': 'भूमि व्यवस्था और राजस्व प्रशासन', '/polity/special-laws/': 'उत्तराखंड के ख़ास कानून',
@@ -106,6 +106,6 @@ export function relatedFor(path: string): { href: string; label: string }[] {
   const p = path.endsWith('/') ? path : path + '/';
   let list = [...(M[p] || [])];
   if (p.startsWith('/gk/districts/') && p !== '/gk/districts/') list.push(...DISTRICT_COMMON);
-  if ((p.startsWith('/history/') || p.startsWith('/geography/') || p.startsWith('/polity/')) && list.length) list.push('/pyq/', '/quiz/');
+  if ((p.startsWith('/history/') || p.startsWith('/geography/') || p.startsWith('/polity/')) && list.length) list.push('/exams/lower-pcs-2026/mock-test-1/', '/pyq/', '/quiz/');
   return [...new Set(list)].filter((h) => h !== p && L[h]).map((h) => ({ href: h, label: L[h] }));
 }

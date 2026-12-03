@@ -38,6 +38,13 @@ const schema = [
     </div>
   </header>
 
+  <a class="mock-cta" href="/exams/lower-pcs-2026/mock-test-1/">
+    <span class="mc-tag">नया, मुफ़्त</span>
+    <b>मॉक टेस्ट 1: उत्तराखंड खंड</b>
+    <span>60 प्रश्न, 48 मिनट, असली अंक योजना (+1, −0.25), टाइमर, इकाई-वार स्कोर और हर उत्तर की व्याख्या</span>
+    <span class="mc-go">टेस्ट दीजिए →</span>
+  </a>
+
   <nav class="ujump" aria-label="इकाइयाँ">
     {LSS_UNITS.map((u) => { const l = u.cards.filter((c) => c.href).length; return <a href={`#${u.id}`}><b>इकाई {u.n}</b><span>{u.name}</span><small>{l}/{u.cards.length} तैयार</small></a>; })}
   </nav>
@@ -140,4 +147,8 @@ const schema = [
   .how p { margin: 4px 0 0; font-size: .9rem; line-height: 1.5; }
   h2[id] { scroll-margin-top: 130px; }
   @media (max-width: 560px) { .ring { width: 104px; height: 104px; } .ring > div { width: 82px; height: 82px; } .ring b { font-size: 1.3rem; } }
+  .mock-cta { display: grid; gap: 4px; text-decoration: none; color: var(--ink); background: linear-gradient(135deg, #ecfdf3, #fff7ed); border: 1px solid #bbf7d0; border-radius: 14px; padding: 14px 16px; margin: 14px 0; }
+  .mock-cta b { font-size: 1.15rem; color: var(--green); }
+  .mock-cta .mc-tag { justify-self: start; font-size: .75rem; font-weight: 700; background: #c2410c; color: #fff; border-radius: 999px; padding: 2px 10px; }
+  .mock-cta .mc-go { font-weight: 700; color: var(--green-2); }
 </style>
