@@ -942,9 +942,383 @@
   "d6001a4f7d35",
   "6c623bc07986",
   "ba0e58659033",
-  "d11c5375a550"
+  "d11c5375a550",
+  "f04c823becd0",
+  "b80096bda8b2",
+  "5af3185796df",
+  "279fc1d373cc",
+  "73ba20687225",
+  "8ccb57f96a08",
+  "ad42c63e7ac8",
+  "7c1eb0963f7e",
+  "5690f394d87c",
+  "511570e4fc92",
+  "393007cc4009",
+  "027515caa223",
+  "48eda017e961",
+  "e68f62aa7fb3",
+  "b3ad530d8073",
+  "95f8fd96558d",
+  "7cc22dd93d8a",
+  "9337bfa46fbe",
+  "ab3d522be366",
+  "aa868cb0e7b2",
+  "8eb8a38d4c20",
+  "997aedf0315c",
+  "3620fbc8e40e",
+  "f123dea9a826",
+  "bb15fd7a9966",
+  "27c1bb6740b1",
+  "27d428af1861",
+  "4068cf317317",
+  "b54d1bd82454",
+  "945ce172c4b7",
+  "4dab38578b2b",
+  "dab0fd2d99c5",
+  "1937c5a138ea",
+  "a08a7934e4c4",
+  "531782da043a",
+  "4512a95203e3",
+  "aa5ea4ed8456",
+  "5f605e7826f1",
+  "934628809d37",
+  "20bb925a937b",
+  "d6d4bd7c15ac",
+  "3e8c397a85d3",
+  "2d8fb128a185",
+  "5c80a565fcf8",
+  "b7b5ba9bd1cb",
+  "9af441d539cb",
+  "e1ff67e0766d",
+  "18dd46287bcf"
  ],
  "points": [
+  {
+   "id": "8a8ad2d6ca",
+   "date": "2026-12-03",
+   "fact": "डॉ. प्रमोद कुमार जैन को पद्म श्री गौरव सम्मान से सम्मानित किया गया।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "पद्म श्री गौरव",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Rishikesh News: डॉ. प्रमोद कुमार जैन को मिला पद्म श्री गौरव सम्मान",
+     "link": "https://www.amarujala.com/uttarakhand/rishikesh/dr-pramod-kumar-jain-receives-the-padma-shri-honour-rishikesh-news-c-5-1-drn1027-1125479-2026-12-03",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-03T19:52:37.847Z",
+   "details": [
+    {
+     "k": "समारोह स्थान",
+     "v": "कॉन्स्टीट्यूशन क्लब, नई दिल्ली"
+    },
+    {
+     "k": "समारोह तिथि",
+     "v": "27 नवंबर"
+    },
+    {
+     "k": "सम्मान का आधार",
+     "v": "सामाजिक एवं जनसेवा के क्षेत्र में योगदान"
+    }
+   ],
+   "sum": "जैन समाज के अध्यक्ष डॉ. प्रमोद कुमार जैन को सामाजिक सेवा के योगदान के लिए दिल्ली में पद्म श्री गौरव सम्मान से सम्मानित किया गया।",
+   "quiz": {
+    "q": "डॉ. प्रमोद कुमार जैन को किस स्थान पर आयोजित समारोह में पद्म श्री गौरव सम्मान दिया गया?",
+    "a": "कॉन्स्टीट्यूशन क्लब, नई दिल्ली"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "3e05f103cb",
+   "date": "2026-12-03",
+   "fact": "मोहान सफारी गेट 15 दिसंबर से खुलेगा, वन विभाग ने तैयारियां तेज कीं।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "मोहान सफारी",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Almora News: मोहान सफारी गेट 15 दिसंबर से खुल सकता है, वन विभाग ने तेज कीं तैयारियां",
+     "link": "https://www.amarujala.com/uttarakhand/almora/mohan-safari-gate-may-open-from-december-15-forest-department-has-stepped-up-preparations-almora-news-c-232-1-alm1019-151736-2026-12-03",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-03T19:52:37.847Z",
+   "details": [
+    {
+     "k": "बंद होने की वजह",
+     "v": "3 मई को महिपाल सिंह की मौत के बाद 4 मई से बंद"
+    },
+    {
+     "k": "प्रशिक्षण प्राप्तकर्ता",
+     "v": "40 अभ्यर्थियों को नेचर गाइड का प्रशिक्षण"
+    },
+    {
+     "k": "सुरक्षा व्यवस्था",
+     "v": "करीब नौ किलोमीटर सोलर फेंसिंग और गांवों में सोलर लाइटें"
+    },
+    {
+     "k": "स्थान",
+     "v": "मौलेखाल, अल्मोड़ा जिला",
+     "t": "g"
+    }
+   ],
+   "sum": "अल्मोड़ा के मोहान सफारी गेट को 15 दिसंबर से फिर खोलने की तैयारी की जा रही है, जिससे स्थानीय लोगों को रोजगार मिलेगा।",
+   "quiz": {
+    "q": "मोहान सफारी गेट किस तारीख से फिर खुल सकता है?",
+    "a": "15 दिसंबर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "aef2e1fba0",
+   "date": "2026-12-03",
+   "fact": "रीप योजना के तहत अब 18‑35 वर्ष के युवाओं को भी उद्यम हेतु 30 % अनुदान मिलेगा।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "रीप योजना",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: रीप योजना, अब महिलाओं के साथ ही युवाओं को भी मिलेगा उद्यम शुरू करने के लिए 30% अनुदान",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/reap-scheme-youth-aged-18-35-to-get-up-to-30-subsidy-for-starting-businesses-chamoli-uttarakhand-news-2026-12-03",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-03T19:52:37.847Z",
+   "details": [
+    {
+     "k": "ऋण सीमा",
+     "v": "एक से तीन लाख रुपये"
+    },
+    {
+     "k": "स्वयं की हिस्सेदारी",
+     "v": "उद्यमी को 20% धनराशि स्वयं लगानी होगी"
+    }
+   ],
+   "sum": "रीप योजना में बदलाव के तहत अब 18-35 वर्ष के युवाओं को भी उद्यम हेतु ऋण पर 30% अनुदान मिलेगा।",
+   "quiz": {
+    "q": "रीप योजना के तहत युवाओं को कितने रुपये तक के ऋण पर सब्सिडी मिलेगी?",
+    "a": "एक से तीन लाख रुपये"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "765b9c3b05",
+   "date": "2026-12-03",
+   "fact": "मुख्यमंत्री ने देहरादून में विश्व आपदा प्रबंधन सम्मेलन‑2026 का उद्घाटन किया।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "विश्व आपदा सम्मेलन",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Chief Minister inaugurates World Disaster Management Summit 2026 in Dehradun",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1pwZ1J1ZUNGdFVkY3NleWVfaTZ2VWdSdnI5NUxSSWdJcVRwTTZMenI1SU5MdTgwZmJPdTBpRUwzZ1B2RnZ0OFdUcGotZVlOSnRmLXNDLV82bm1CZy0yS09YSElQMnVpc08taU4tZV9MTjZ4UzIweTNKZEJSSE13R3h3QlJPZGZ4d0xlei1rSkFUMUx5S3F3N1FWc0h0NFNfSUJUd2pLUFEtdHBqMWpLSVhR?oc=5",
+     "source": "GK Today"
+    }
+   ],
+   "added": "2026-12-03T19:52:37.847Z",
+   "details": [
+    {
+     "k": "सम्मेलन",
+     "v": "World Disaster Management Summit 2026"
+    }
+   ],
+   "quiz": {
+    "q": "विश्व आपदा प्रबंधन सम्मेलन‑2026 का उद्घाटन किसने किया?",
+    "a": "मुख्यमंत्री ने"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "86265513ff",
+   "date": "2026-12-03",
+   "fact": "धामी ने मधुमक्खी पालन नीति और ई‑प्रोक्योरमेंट पोर्टल लॉन्च किया।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "मधुमक्खी पालन नीति",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Farmers Get Rs 550 Crore Relief As CM Dhami Launches Beekeeping Policy, E-Procurement Portal",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUNZMFFfeWt3bHJtbEJmWHQyZ2t5VWFJcWkwY3ZaNF95a1lCbEk0M3ZMTVBtWXhITUJSRjdtWXZXLUw4OUtiYnhob19rODBsV19Rc1NtVU1DUk5OU3RTMk5ZV0N6cXlsWmMwWm1GLXIyQkpWWVlQN1lxU1REUm10Q2FGOER1YS1pakhkbnppN3lOLWVORzh3YzVQaC1xQUd6QXpWRnd4ZjlsZEMxdV9mZ0ptaXE4QVpnS0FMbXFZM3huWnVxSS1kU21mT1d1NGhab3JMWDRvVnAxbEFmNGVuS3dzd3hIU2xkeVQyRThQV3NxamRfc0FiWi1B0gH_AUFVX3lxTE9mSEtLQXRPemI5cVM5Y1hoVkowMU5HSTM1NkxOOVRsOG9Yb3o3YjhteUxuam9QNFBLamZ6b2Q5ZU9kUFRjMFhaNFlOTlBmb3Rad0JrdXQ5ZFlJNHhzLVBBeHVBNWhVT1dYWVlWQnFfT1U5Mnk3dFEzWDlpdDVXWXYxcVBrRmsyLU51Z2U0ZldEYWxKRlJyc2pDNFIwT0RxM0V0V2lQY3E2eFlkOFlfZFhaZERXTHA5MVdqbkdqU2xPcV80eUlPLWtYUnlYNU4yNGMyWWlMdVJUUTlKbFc0NFhRWUkzSzY4c2FCQ2x6VnBuREhGa1AyTUxpQ3lTdE5OVQ?oc=5",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-03T19:52:37.847Z",
+   "details": [
+    {
+     "k": "राशि",
+     "v": "550 करोड़ रुपये"
+    },
+    {
+     "k": "लाभार्थी",
+     "v": "किसानों को"
+    }
+   ],
+   "sum": "धामी ने मधुमक्खी पालन नीति और ई‑प्रोक्योरमेंट पोर्टल लॉन्च किया, जिससे किसानों को 550 करोड़ रुपये की राहत मिली।",
+   "quiz": {
+    "q": "धामी ने किस नई नीति का शुभारम्भ किया?",
+    "a": "मधुमक्खी पालन नीति"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "12775bd235",
+   "date": "2026-12-03",
+   "fact": "धामी ने किसानों को 550 करोड़ की फसल बीमा क्षतिपूर्ति राहत प्रदान की।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "फसल बीमा राहत",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के 1.18 लाख किसान खातों में आएंगे ₹550 करोड़: पहली बार एक साथ मिलेगी फसल बीमा क्षतिपूर्ति; धामी क...",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0pLMnoyRDdpb1JmUTdaZGduWVVlMGp4eDczM0VpQ0xhSFRVWFF1UF9aWmNadVBYaU1GdkJUZENpQlJnY0IwUUhhNzZpUXNnUEhIVDlLX0s3SHZqcXZtLWxQVkRWWkdSNUJZTExwSFFOZlNRWXB4STZ4bzgySVJ4NEJ6SkkwZ0xZcU9LVVNJZVhYY2FZX2pkOTdGVFZNb1BWcUx1aGk1dDdsWGVwd1NkdlpSTGZuaTU1MUVVNnlzZU5lMElZTkHSAcsBQVVfeXFMTWpmNEdaaExfZ05ha2dMNXByT3lObXoySmt5T09pMHN4clJ2OHNMRXdMTkFoMFlBWGJNaFNQS1B0Q2Z6Z0lzRngzdjduVzMyUVBaNG9nX3V6VGVjcXhOVnhnbEp0NXRhUHhQN1BSNXNVbklWU0w5aTFXb1ZXR1F1ZzIyUVQ4OU05MWlCTTFOcWUyc0c2REJrLTUwbWJCdEdOanFJaUJSRVR0TTZVaF9BR2VseF9kZUZRbHptX2xWYnFfalJ2ZkFyLTFKTnc?oc=5",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "उत्तराखंड के किसानों को मिली 550 करोड़ की सौगात, धामी ने शुरू की नई योजनाएं",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUjJBbG5Tcm0zUkdvRW43ZFI5elhuUU4xOWpqY3hleDlJTUM3bFlnSG5BNFYtMlI1NHdzNHlWYXRaUlpwMmdVZE1QWlJqc29wTE5JUjIwVGFTb3hoNHg4M0NqRUpvQmM4aDFYakpmampWOExndTBSZlNXczg3bDhuVUhyVnNSa2VmeXU1cTRVTjEwVVRoZmhhZVdoSkhkd1FCWGpqVkV6amx3amk4d3prWXVfUjgta3VvQTNEYnd5SQ?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-03T19:52:37.847Z",
+   "details": [
+    {
+     "k": "लाभार्थी",
+     "v": "1.18 लाख किसान"
+    },
+    {
+     "k": "भुगतान विधि",
+     "v": "डायरेक्ट बेनिफिट ट्रांसफर (DBT)"
+    }
+   ],
+   "quiz": {
+    "q": "धामी ने किसानों को कितनी फसल बीमा राशि प्रदान की?",
+    "a": "550 करोड़"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "35ef17f666",
+   "date": "2026-12-02",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "फोरेंसिक विभाग निदेशक",
+   "fact": "उत्तराखंड का विधि विज्ञान प्रयोगशाला (फोरेंसिक) विभाग पहली बार पुलिस से पूरी तरह अलग हुआ। डीएनए विशेषज्ञ डॉ. कपिल देव ने विभाग के पहले गैर-पुलिस निदेशक का कार्यभार संभाला।",
+   "details": [
+    {
+     "k": "पहले",
+     "v": "निदेशक का दायित्व पुलिस अधिकारी संभालते थे, अब तक आईजी डॉ. नीलेश आनंद भरणे के पास था, लगभग डेढ़ वर्ष पहले फोरेंसिक लैब को गृह विभाग के अधीन अलग विभाग बनाया गया था"
+    },
+    {
+     "k": "कारण",
+     "v": "नए आपराधिक कानून (BNS, BNSS) फोरेंसिक और अभियोजन को पुलिस से अलग रखने पर ज़ोर देते हैं"
+    },
+    {
+     "k": "लक्ष्य",
+     "v": "देहरादून प्रयोगशाला को 2027 तक NABL मान्यता दिलाना, डॉ. मनोज अग्रवाल रुद्रपुर क्षेत्रीय प्रयोगशाला के संयुक्त निदेशक बने"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "राज्य विधि विज्ञान प्रयोगशाला देहरादून ने 2006 में काम शुरू किया, रुद्रपुर में क्षेत्रीय प्रयोगशाला",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "देहरादून: पहली बार पुलिस से पूरी तरह से अलग हुआ फोरेंसिक विभाग, नए निदेशक बने डॉ. कपिल देव",
+     "link": "https://www.amarujala.com/dehradun/dehradun-forensic-department-becomes-completely-independent-of-police-for-the-first-time-2026-12-02",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Forensic Laboratory Uttarakhand",
+     "link": "https://www.fsluttarakhand.uk.gov.in/",
+     "source": "FSL Uttarakhand"
+    }
+   ],
+   "quiz": {
+    "q": "दिसंबर 2026 में पुलिस से अलग हुए उत्तराखंड फोरेंसिक विभाग के निदेशक कौन बने?",
+    "a": "डॉ. कपिल देव"
+   },
+   "model": "manual-review",
+   "added": "2026-12-03T03:30:00.000Z"
+  },
+  {
+   "id": "720fe49048",
+   "date": "2026-12-02",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "UCC लिव-इन हाईकोर्ट",
+   "fact": "उत्तराखंड हाईकोर्ट ने समान नागरिक संहिता (UCC) के तहत लिव-इन संबंध का पंजीकरण न होने और पुरुष साथी के विवाह की न्यूनतम आयु (21 वर्ष) पूरी न करने के आधार पर एक युगल को पुलिस सुरक्षा देने से इनकार किया।",
+   "details": [
+    {
+     "k": "आदेश",
+     "v": "न्यायमूर्ति पंकज पुरोहित की एकल पीठ, 28 नवंबर 2026 (2 दिसंबर को सार्वजनिक), युगल में महिला 24 और पुरुष 20 वर्ष का"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "उत्तराखंड UCC 27 जनवरी 2025 से लागू, UCC लागू करने वाला स्वतंत्र भारत का पहला राज्य, इसमें लिव-इन संबंधों का पंजीकरण अनिवार्य",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Uttarakhand High Court Denies Protection To Couple, Notes Live-In Relationship Not Registered Under UCC",
+     "link": "https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-denies-protection-couple-livein-relationship-registered-ucc-560813",
+     "source": "Live Law"
+    },
+    {
+     "title": "Uttarakhand High Court Denies Police Protection to Couple Over Non-Registration of Live-in Relationship Under UCC",
+     "link": "https://lawtrend.in/uttarakhand-high-court-denies-police-protection-to-couple-over-non-registration-of-live-in-relationship-under-ucc/",
+     "source": "Law Trend"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-03T03:30:00.000Z"
+  },
+  {
+   "id": "d7d344078e",
+   "date": "2026-12-02",
+   "fact": "बुंखाल कालिंका मंदिर का लोकार्पण कैबिनेट मंत्री डॉ. धन सिंह रावत ने किया",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "बुंखाल कालिंका मंदिर",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पौड़ी गढ़वाल : नवनिर्मित बुंखाल कालिंका मंदिर का कैबिनेट मंत्री डॉ. धन सिंह रावत ने किया लोकार्पण",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaExyeVl1YUdsLVR5RWY5RFZDV2tHWlZ0c1hjeUNTYUdQZzE2elJTOUFwbUF6b2Y2RHVPMGkxNGR5UVdRXzd6cUY0Q21vR1lsOU9RREtkbGszR3hCWEtIQ2lHelRVV3UxWm4wUkUtM1NncFdReW43SS11VWRIMHhBa0RzdlBnamRrTHBkd0FVMmQ2ZGczVi1kckdwc2tadkN3LXhiMlZ0T2d5WUpVNGhyT196N1V4MW5pejF6QVFyY1dKM0h3azg3cTlwdUxLcUVZaloxcF9pYmhMZXdF?oc=5",
+     "source": "liveskgnews"
+    }
+   ],
+   "added": "2026-12-03T19:50:57.314Z",
+   "details": [
+    {
+     "k": "ऐतिहासिक मेला",
+     "v": "5 दिसंबर को बुंखाल कालिंका मंदिर में ऐतिहासिक मेला आयोजित होगा"
+    },
+    {
+     "k": "स्थान",
+     "v": "बुंखाल कालिंका मंदिर पौड़ी, गढ़वाल, उत्तराखंड में स्थित है",
+     "t": "g"
+    },
+    {
+     "k": "देवी",
+     "v": "कालिंका देवी उत्तराखंड की प्रमुख देवी मानी जाती हैं",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "बुंखाल कालिंका मंदिर का लोकार्पण किसने किया?",
+    "a": "कैबिनेट मंत्री डॉ. धन सिंह रावत"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "m01tribal1",
    "date": "2026-12-01",
@@ -1114,6 +1488,55 @@
     "a": "गंगोत्री राष्ट्रीय उद्यान (उत्तरकाशी)"
    },
    "depth": "article"
+  },
+  {
+   "id": "b17de992ef",
+   "date": "2026-12-01",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "परिसीमन विधेयक 2026",
+   "fact": "लोकसभा ने 1 दिसंबर 2026 को संविधान (132वाँ संशोधन) विधेयक, 2026 पारित किया (363 पक्ष, 166 विपक्ष)। इसके तहत लोकसभा और हर राज्य विधानसभा की सीटें 50% बढ़ेंगी, उत्तराखंड विधानसभा 70 से 105 सीटों की हो जाएगी।",
+   "details": [
+    {
+     "k": "पैकेज",
+     "v": "तीन विधेयक: संविधान (132वाँ संशोधन) विधेयक, परिसीमन (द्वितीय) विधेयक और केंद्रशासित प्रदेश कानून (संशोधन) द्वितीय विधेयक, 30 नवंबर को लोकसभा में पेश"
+    },
+    {
+     "k": "उत्तराखंड पर असर",
+     "v": "लोकसभा सीटें 5 से बढ़कर लगभग 8 होने का अनुमान, अंतिम संख्या और सीमाएँ परिसीमन आयोग तय करेगा"
+    },
+    {
+     "k": "महिला आरक्षण",
+     "v": "लोकसभा और विधानसभाओं में 33% महिला आरक्षण 2029 से लागू करने का लक्ष्य, उत्तराखंड में लगभग 35 सीटें महिलाओं के लिए"
+    },
+    {
+     "k": "स्थिति",
+     "v": "2 दिसंबर को राज्यसभा में चर्चा शुरू हुई, वहाँ भी दो-तिहाई बहुमत ज़रूरी, अप्रैल 2026 में 131वाँ संशोधन विधेयक लोकसभा में गिर गया था"
+    }
+   ],
+   "refs": [
+    {
+     "title": "The Delimitation (Second) Bill, 2026",
+     "link": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
+     "source": "PRS"
+    },
+    {
+     "title": "Rajya Sabha takes up Constitution 132nd Amendment, Delimitation, UTs Laws Bills",
+     "link": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/",
+     "source": "AIR News"
+    },
+    {
+     "title": "Delimitation set to transform political landscape of 4 districts of U’khand",
+     "link": "https://pioneeredge.in/delimitation-set-to-transform-political-landscape-of-4-districts-of-ukhand/",
+     "source": "The Pioneer"
+    }
+   ],
+   "quiz": {
+    "q": "संविधान (132वाँ संशोधन) विधेयक, 2026 के अनुसार उत्तराखंड विधानसभा में सीटें कितनी हो जाएँगी?",
+    "a": "105"
+   },
+   "model": "manual-review",
+   "added": "2026-12-03T03:30:00.000Z"
   },
   {
    "id": "4765bdfd7c",
@@ -5993,134 +6416,7 @@
    "added": "2026-12-01T18:00:00.000Z",
    "depth": "article",
    "sum": "मुख्यमंत्री धामी ने ₹805 करोड़ से अधिक की स्वीकृति दी, जिसमें UJVNL के छह बाँधों और बैराजों की सुरक्षा के लिए विश्व बैंक पोषित परियोजना में ₹398.30 करोड़ शामिल हैं।"
-  },
-  {
-   "id": "b17de992ef",
-   "date": "2026-12-01",
-   "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "परिसीमन विधेयक 2026",
-   "fact": "लोकसभा ने 1 दिसंबर 2026 को संविधान (132वाँ संशोधन) विधेयक, 2026 पारित किया (363 पक्ष, 166 विपक्ष)। इसके तहत लोकसभा और हर राज्य विधानसभा की सीटें 50% बढ़ेंगी, उत्तराखंड विधानसभा 70 से 105 सीटों की हो जाएगी।",
-   "details": [
-    {
-     "k": "पैकेज",
-     "v": "तीन विधेयक: संविधान (132वाँ संशोधन) विधेयक, परिसीमन (द्वितीय) विधेयक और केंद्रशासित प्रदेश कानून (संशोधन) द्वितीय विधेयक, 30 नवंबर को लोकसभा में पेश"
-    },
-    {
-     "k": "उत्तराखंड पर असर",
-     "v": "लोकसभा सीटें 5 से बढ़कर लगभग 8 होने का अनुमान, अंतिम संख्या और सीमाएँ परिसीमन आयोग तय करेगा"
-    },
-    {
-     "k": "महिला आरक्षण",
-     "v": "लोकसभा और विधानसभाओं में 33% महिला आरक्षण 2029 से लागू करने का लक्ष्य, उत्तराखंड में लगभग 35 सीटें महिलाओं के लिए"
-    },
-    {
-     "k": "स्थिति",
-     "v": "2 दिसंबर को राज्यसभा में चर्चा शुरू हुई, वहाँ भी दो-तिहाई बहुमत ज़रूरी, अप्रैल 2026 में 131वाँ संशोधन विधेयक लोकसभा में गिर गया था"
-    }
-   ],
-   "refs": [
-    {
-     "title": "The Delimitation (Second) Bill, 2026",
-     "link": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
-     "source": "PRS"
-    },
-    {
-     "title": "Rajya Sabha takes up Constitution 132nd Amendment, Delimitation, UTs Laws Bills",
-     "link": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/",
-     "source": "AIR News"
-    },
-    {
-     "title": "Delimitation set to transform political landscape of 4 districts of U’khand",
-     "link": "https://pioneeredge.in/delimitation-set-to-transform-political-landscape-of-4-districts-of-ukhand/",
-     "source": "The Pioneer"
-    }
-   ],
-   "quiz": {
-    "q": "संविधान (132वाँ संशोधन) विधेयक, 2026 के अनुसार उत्तराखंड विधानसभा में सीटें कितनी हो जाएँगी?",
-    "a": "105"
-   },
-   "model": "manual-review",
-   "added": "2026-12-03T03:30:00.000Z"
-  },
-  {
-   "id": "35ef17f666",
-   "date": "2026-12-02",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "फोरेंसिक विभाग निदेशक",
-   "fact": "उत्तराखंड का विधि विज्ञान प्रयोगशाला (फोरेंसिक) विभाग पहली बार पुलिस से पूरी तरह अलग हुआ। डीएनए विशेषज्ञ डॉ. कपिल देव ने विभाग के पहले गैर-पुलिस निदेशक का कार्यभार संभाला।",
-   "details": [
-    {
-     "k": "पहले",
-     "v": "निदेशक का दायित्व पुलिस अधिकारी संभालते थे, अब तक आईजी डॉ. नीलेश आनंद भरणे के पास था, लगभग डेढ़ वर्ष पहले फोरेंसिक लैब को गृह विभाग के अधीन अलग विभाग बनाया गया था"
-    },
-    {
-     "k": "कारण",
-     "v": "नए आपराधिक कानून (BNS, BNSS) फोरेंसिक और अभियोजन को पुलिस से अलग रखने पर ज़ोर देते हैं"
-    },
-    {
-     "k": "लक्ष्य",
-     "v": "देहरादून प्रयोगशाला को 2027 तक NABL मान्यता दिलाना, डॉ. मनोज अग्रवाल रुद्रपुर क्षेत्रीय प्रयोगशाला के संयुक्त निदेशक बने"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "राज्य विधि विज्ञान प्रयोगशाला देहरादून ने 2006 में काम शुरू किया, रुद्रपुर में क्षेत्रीय प्रयोगशाला",
-     "t": "g"
-    }
-   ],
-   "refs": [
-    {
-     "title": "देहरादून: पहली बार पुलिस से पूरी तरह से अलग हुआ फोरेंसिक विभाग, नए निदेशक बने डॉ. कपिल देव",
-     "link": "https://www.amarujala.com/dehradun/dehradun-forensic-department-becomes-completely-independent-of-police-for-the-first-time-2026-12-02",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "Forensic Laboratory Uttarakhand",
-     "link": "https://www.fsluttarakhand.uk.gov.in/",
-     "source": "FSL Uttarakhand"
-    }
-   ],
-   "quiz": {
-    "q": "दिसंबर 2026 में पुलिस से अलग हुए उत्तराखंड फोरेंसिक विभाग के निदेशक कौन बने?",
-    "a": "डॉ. कपिल देव"
-   },
-   "model": "manual-review",
-   "added": "2026-12-03T03:30:00.000Z"
-  },
-  {
-   "id": "720fe49048",
-   "date": "2026-12-02",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "UCC लिव-इन हाईकोर्ट",
-   "fact": "उत्तराखंड हाईकोर्ट ने समान नागरिक संहिता (UCC) के तहत लिव-इन संबंध का पंजीकरण न होने और पुरुष साथी के विवाह की न्यूनतम आयु (21 वर्ष) पूरी न करने के आधार पर एक युगल को पुलिस सुरक्षा देने से इनकार किया।",
-   "details": [
-    {
-     "k": "आदेश",
-     "v": "न्यायमूर्ति पंकज पुरोहित की एकल पीठ, 28 नवंबर 2026 (2 दिसंबर को सार्वजनिक), युगल में महिला 24 और पुरुष 20 वर्ष का"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "उत्तराखंड UCC 27 जनवरी 2025 से लागू, UCC लागू करने वाला स्वतंत्र भारत का पहला राज्य, इसमें लिव-इन संबंधों का पंजीकरण अनिवार्य",
-     "t": "g"
-    }
-   ],
-   "refs": [
-    {
-     "title": "Uttarakhand High Court Denies Protection To Couple, Notes Live-In Relationship Not Registered Under UCC",
-     "link": "https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-denies-protection-couple-livein-relationship-registered-ucc-560813",
-     "source": "Live Law"
-    },
-    {
-     "title": "Uttarakhand High Court Denies Police Protection to Couple Over Non-Registration of Live-in Relationship Under UCC",
-     "link": "https://lawtrend.in/uttarakhand-high-court-denies-police-protection-to-couple-over-non-registration-of-live-in-relationship-under-ucc/",
-     "source": "Law Trend"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-03T03:30:00.000Z"
   }
  ],
- "updated": "2026-12-03T03:30:00.000Z"
+ "updated": "2026-12-03T19:54:19.017Z"
 }
