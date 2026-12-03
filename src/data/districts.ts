@@ -1,11 +1,11 @@
-// "देवभूमि दर्पण" — the 13-district series. Order = part number. Set `live: true` when a page ships.
+// "देवभूमि दर्पण", the 13-district series. Order = part number. Set `live: true` when a page ships.
 const wm = (path: string, file: string, w = 500) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/${path}/${file}/${w}px-${file}`;
 
 export const SERIES = {
   name: 'देवभूमि दर्पण',
   nameEn: 'Devbhoomi Darpan',
   tagline: '13 ज़िले, 13 कहानियाँ',
-  blurb: 'उत्तराखंड के हर ज़िले का संपूर्ण परीक्षा-दर्पण — नाम की कहानी, इतिहास, भूगोल, जनजातियाँ, मेले, संस्थान, ट्रिक प्रश्न और क्विज़, एक ही पन्ने पर।',
+  blurb: 'उत्तराखंड के हर ज़िले का संपूर्ण परीक्षा-दर्पण, नाम की कहानी, इतिहास, भूगोल, जनजातियाँ, मेले, संस्थान, ट्रिक प्रश्न और क्विज़, एक ही पन्ने पर।',
   href: '/gk/districts/',
 };
 

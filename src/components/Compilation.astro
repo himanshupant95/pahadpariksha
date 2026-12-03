@@ -8,15 +8,15 @@ const top = items.filter((p) => p.imp >= 3).sort((a, b) => a.date.localeCompare(
 const groups = byCategory(items);
 const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
 ---
-<div class="print-brand"><span class="notranslate" translate="no">पहाड़ परीक्षा</span> · pahadpariksha.in — उत्तराखंड करेंट अफेयर्स</div>
+<div class="print-brand"><span class="notranslate" translate="no">पहाड़ परीक्षा</span>, pahadpariksha.in: उत्तराखंड करेंट अफेयर्स</div>
 <h1>उत्तराखंड करेंट अफेयर्स: {kind} संकलन <span class="sub">{label}</span></h1>
 <p class="lead">{items.length} परीक्षा-उपयोगी बिंदु, जिनमें <strong>{top.length} अति महत्वपूर्ण (★)</strong>। विषयवार क्रम में, हर बिंदु के साथ तिथि और स्रोत।</p>
 {kind === 'मासिक' ? (
 <p class="muted no-print">इस महीने की सुव्यवस्थित PDF महीने के अंत में जारी की जाएगी।</p>
 ) : (
 <div class="actions no-print">
-  <button type="button" class="pdf-btn" onclick="window.print()">⬇ PDF डाउनलोड / प्रिंट करें</button>
-  <small class="muted">बटन दबाकर "Save as PDF" चुनें — फ़ोन पर भी काम करता है।</small>
+  <button type="button" class="pdf-btn" onclick="window.print()">⬇ PDF डाउनलोड या प्रिंट करें</button>
+  <small class="muted">बटन दबाकर "Save as PDF" चुनें: फ़ोन पर भी काम करता है।</small>
 </div>
 )}
 
@@ -35,7 +35,7 @@ const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
   ))}
 
   {tags.length > 0 && (<section class="tags-sec">
-    <h2>त्वरित दोहराव — मुख्य शब्द</h2>
+    <h2>त्वरित दोहराव: मुख्य शब्द</h2>
     <p class="tags">{tags.map((t) => <span>{t}</span>)}</p>
   </section>)}
 </>)}
@@ -47,7 +47,7 @@ const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
   {next ? <a href={next.href}>{next.label} →</a> : <span />}
 </nav>
 <p class="note">बिंदु समाचार शीर्षकों से AI सहायता द्वारा संकलित हैं और मूल स्रोत से जुड़े हैं। परीक्षा में लिखने से पहले आधिकारिक स्रोत से पुष्टि करें।</p>
-<div class="print-brand foot">© <span class="notranslate" translate="no">पहाड़ परीक्षा</span> · pahadpariksha.in — मुफ़्त अध्ययन सामग्री, उत्तराखंड की परीक्षाओं के लिए</div>
+<div class="print-brand foot">© <span class="notranslate" translate="no">पहाड़ परीक्षा</span>, pahadpariksha.in: मुफ़्त अध्ययन सामग्री, उत्तराखंड की परीक्षाओं के लिए</div>
 
 <style>
   h1 .sub { display: block; font-size: 1.05rem; color: var(--muted); font-weight: 600; margin-top: 4px; }

@@ -15,7 +15,7 @@ interface Props {
 
 const { title, description = SITE.description, ogType = 'website', noindex = false, schema = [], image } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const fullTitle = Astro.url.pathname === '/' ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
+const fullTitle = Astro.url.pathname === '/' ? `${SITE.name}: ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const ogImage = new URL(image ?? '/og-default.jpg', SITE.url).href;
 
 const siteSchema = {
@@ -99,7 +99,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a href="/" class="brand" aria-label={SITE.name}>
+        <a href="/" class="brand">
           <img src="/images/logo-64.png" width="34" height="34" alt="" class="brand-logo" />
           <span class="brand-text notranslate" translate="no">{SITE.name}<small>{SITE.nameEn}</small></span>
         </a>
@@ -154,13 +154,13 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
         <div>
           <strong>Official Websites <span>· आधिकारिक</span></strong>
           <ul>
-            <li><a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">UKSSSC — sssc.uk.gov.in</a></li>
-            <li><a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">UKSSSC Apply — ukssscrecruitment.in</a></li>
-            <li><a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">UKPSC — psc.uk.gov.in</a></li>
+            <li><a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">UKSSSC: sssc.uk.gov.in</a></li>
+            <li><a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">UKSSSC Apply: ukssscrecruitment.in</a></li>
+            <li><a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">UKPSC: psc.uk.gov.in</a></li>
           </ul>
         </div>
       </div>
-      <p class="wrap copy">© {new Date().getFullYear()} <span class="notranslate" translate="no">{SITE.nameEn}</span>. An independent educational website, not affiliated with any government body. · यह एक स्वतंत्र शैक्षिक वेबसाइट है, किसी सरकारी संस्था से संबद्ध नहीं।</p>
+      <p class="wrap copy">© {new Date().getFullYear()} <span class="notranslate" translate="no">{SITE.nameEn}</span>. An independent educational website, not affiliated with any government body., यह एक स्वतंत्र शैक्षिक वेबसाइट है, किसी सरकारी संस्था से संबद्ध नहीं।</p>
     </footer>
     <script is:inline>
       // phones: tables with 3+ columns become labelled cards; keep the active menu item in view
@@ -172,7 +172,9 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
           Array.prototype.forEach.call(tr.children, function (td, i) { if (labels[i]) td.setAttribute('data-label', labels[i]); });
         });
         t.classList.add('stack');
-        if (labels[0].length <= 3) t.classList.add('numfirst'); // "#" / "क्र." serial column
+        // serial-number column only when the header says so and the first cells really are numbers
+        var firsts = Array.prototype.map.call(t.querySelectorAll('tbody tr > :first-child'), function (c) { return c.textContent.trim(); });
+        if (/^(#|क्र\.?|क्रम|सं\.?|S\.? ?No\.?)$/i.test(labels[0]) || (firsts.length && firsts.every(function (x) { return /^[0-9०-९]{1,3}\.?$/.test(x); }))) t.classList.add('numfirst');
       });
       var cur = document.querySelector('.site-header nav a[aria-current="page"]');
       if (cur && window.innerWidth <= 640) cur.scrollIntoView({ inline: 'center', block: 'nearest' });
@@ -279,7 +281,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
   th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
   .table-wrap { overflow-x: auto; }
   @media (max-width: 600px) {
-    table.stack { display: block; border: 0; background: none; font-size: .93rem; }
+    table.stack { display: block; border: 0; background: none; font-size: .93rem; min-width: 0 !important; width: 100% !important; }
     table.stack thead { display: none; }
     table.stack tbody, table.stack tr, table.stack td { display: block; width: 100%; }
     table.stack tr { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; padding: 6px 12px; }

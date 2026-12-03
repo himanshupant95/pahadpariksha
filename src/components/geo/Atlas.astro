@@ -4,9 +4,9 @@ interface Props { id?: string; preset?: string[] }
 const { id = 'atlas', preset = ['relief', 'districts', 'rivers', 'bounds', 'peaks', 'prayag', 'towns'] } = Astro.props;
 const layers = [
   ['relief', 'ऊँचाई (रिलीफ़)'], ['districts', 'ज़िले'], ['rivers', 'नदियाँ'], ['glaciers', 'हिमनद'], ['peaks', 'प्रमुख चोटियाँ'],
-  ['passes', 'दर्रे'], ['prayag', 'पंच प्रयाग'], ['towns', 'प्रमुख नगर'], ['protected', 'राष्ट्रीय उद्यान/अभयारण्य'],
+  ['passes', 'दर्रे'], ['prayag', 'पंच प्रयाग'], ['towns', 'प्रमुख नगर'], ['protected', 'राष्ट्रीय उद्यान या अभयारण्य'],
 ];
-const systems = [['yam', 'यमुना–टोंस', '#7c3aed'], ['bha', 'भागीरथी', '#0284c7'], ['ala', 'अलकनंदा', '#059669'], ['gan', 'गंगा', '#1d4ed8'], ['ram', 'रामगंगा–कोसी', '#d97706'], ['kal', 'काली–सरयू', '#dc2626']];
+const systems = [['yam', 'यमुना-टोंस', '#7c3aed'], ['bha', 'भागीरथी', '#0284c7'], ['ala', 'अलकनंदा', '#059669'], ['gan', 'गंगा', '#1d4ed8'], ['ram', 'रामगंगा-कोसी', '#d97706'], ['kal', 'काली-सरयू', '#dc2626']];
 ---
 <div class="atlas" id={id} data-preset={preset.join(',')}>
   <div class="atlas-ctl" role="group" aria-label="मानचित्र की परतें">
@@ -17,7 +17,7 @@ const systems = [['yam', 'यमुना–टोंस', '#7c3aed'], ['bha', '
     <button type="button" class="sysbtn all" data-sys="">सभी</button>
   </div>
   <div class="atlas-map" aria-live="polite"><p class="muted">मानचित्र लोड हो रहा है…</p></div>
-  <p class="atlas-cr">मानचित्र: पहाड़ परीक्षा · सीमाएँ: जनगणना 2011 / भारतीय सर्वेक्षण विभाग (DataMeet, CC BY 4.0) · © OpenStreetMap contributors (ODbL) · ऊँचाई: NASA SRTM · <a href="/maps/geo/atlas-layers.svg" target="_blank" rel="noopener">SVG खोलें</a></p>
+  <p class="atlas-cr">मानचित्र: पहाड़ परीक्षा, सीमाएँ: जनगणना 2011 और भारतीय सर्वेक्षण विभाग (DataMeet, CC BY 4.0), © OpenStreetMap contributors (ODbL), ऊँचाई: NASA SRTM, <a href="/maps/geo/atlas-layers.svg" target="_blank" rel="noopener">SVG खोलें</a></p>
 </div>
 
 <script>

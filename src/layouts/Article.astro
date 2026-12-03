@@ -54,7 +54,7 @@ if (faq.length) {
   <article class="article">
     <h1>{title}</h1>
     <p class="meta muted">
-      लेखक: <a href={SITE.author.url}>{SITE.author.name}</a> · अपडेट: <time datetime={updated}>{fmt(updated)}</time>
+      लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time>
     </p>
     {image && !p.hideHero && (
       <figure class="hero-img">
@@ -78,7 +78,7 @@ if (faq.length) {
 
 <style>
   .crumbs { font-size: .88rem; color: var(--muted); }
-  .crumbs a { text-decoration: none; }
+  .crumbs a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
   .article { max-width: 760px; }
   .meta { margin-top: -6px; }
   .hero-img { margin: 0 0 1.2em; }

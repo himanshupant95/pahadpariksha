@@ -8,16 +8,16 @@ const groups = [
 ];
 ---
 {groups.map((g) => (<>
-<p class={`sg-label ${g.cls}`}>{g.label} <small>({g.items.length} ज़िले · {g.items.filter((d) => d.live).length} प्रकाशित)</small></p>
+<p class={`sg-label ${g.cls}`}>{g.label} <small>({g.items.length} ज़िले, {g.items.filter((d) => d.live).length} प्रकाशित)</small></p>
 <ol class={`series-grid ${compact ? 'compact' : ''} ${g.cls}`}>
   {g.items.map((d) => d.live ? (
     <li class={`sd live ${d.division === 'कुमाऊँ' ? 'ku' : 'ga'}`}>
       <a href={districtHref(d)}>
-        <span class="sd-img">{d.img && <img src={d.img.replace(/\/\d+px-/, '/330px-')} srcset={`${d.img.replace(/\/\d+px-/, '/250px-')} 250w, ${d.img.replace(/\/\d+px-/, '/330px-')} 330w, ${d.img.replace(/\/\d+px-/, '/500px-')} 500w`} sizes="(max-width: 640px) 46vw, 270px" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="330" height="211" />}<b class="part">भाग {d.part}</b></span>
+        <span class="sd-img">{d.img && <img src={d.img.replace(/\/\d+px-/, '/330px-')} srcset={`${d.img.replace(/\/\d+px-/, '/250px-')} 250w, ${d.img.replace(/\/\d+px-/, '/330px-')} 330w, ${d.img.replace(/\/\d+px-/, '/500px-')} 500w`} sizes="(max-width: 640px) 46vw, 270px" alt={`${d.name} ज़िला`} loading="lazy" decoding="async" referrerpolicy="no-referrer" width="330" height="211" />}<b class="part">भाग {d.part}</b></span>
         <span class="sd-body">
           <strong>{d.name}</strong>
           {!compact && <em>{d.hook}</em>}
-          <span class="go">पढ़ें →</span>
+          <span class="go">पढ़ें से </span>
         </span>
       </a>
     </li>

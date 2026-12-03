@@ -118,7 +118,7 @@ a.pch:hover { border-color: #4f46e5; }
 .lv.must { background: #fee2e2; color: #991b1b; } .lv.pre { background: #fef3c7; color: #92400e; } .lv.mains { background: #e0e7ff; color: #3730a3; } .lv.adv { background: #fae8ff; color: #86198f; } .lv.bg { background: #f1f5f9; color: #475569; }
 .ex-card.done .num::after { content: ' ✓'; color: #16a34a; }
 .ex-body { padding: 0 14px 12px; border-top: 1px dashed var(--line); }
-.ex-body h4 { margin: 10px 0 2px; font-size: .86rem; color: #3730a3; }
+.ex-body h4, .ex-body h3.exh { margin: 10px 0 2px; font-size: .86rem; color: #3730a3; }
 .ex-body p, .ex-body ul { margin: 2px 0; font-size: .94rem; }
 .ex-body ul { padding-left: 18px; }
 .ex-body .ukb { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 6px 10px; border-radius: 6px; }

@@ -28,7 +28,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
       {['UKPSC', 'UKSSSC', 'UPSC'].map((x) => <button type="button" class="chip" data-f="x" data-v={x} aria-pressed="false">{x}</button>)}
     </div>
     <div class="ex-meta">
-      <span aria-live="polite"><b id="ex-count">{ARTICLES.length}</b> / {ARTICLES.length} अनुच्छेद · पढ़े: <b id="ex-done">0</b></span>
+      <span aria-live="polite"><b id="ex-count">{ARTICLES.length}</b> / {ARTICLES.length} अनुच्छेद, पढ़े: <b id="ex-done">0</b></span>
       <span class="ex-opts">
         <label><input type="checkbox" id="ex-beg" /> सिर्फ़ आसान बातें दिखाएँ</label>
         <label><input type="checkbox" id="ex-unread" /> केवल अपठित</label>
@@ -42,17 +42,17 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
       <details class="ex-card" id={aid(a.n)} data-g={a.g} data-l={isMains(a) && a.lvl !== 'mains' ? `${a.lvl} mains` : a.lvl} data-x={a.ex.join(' ')} data-q={hay(a)}>
         <summary>
           <span class="num">{label(a.n)}</span>
-          <span class="hd">{a.h}<small lang="en">{a.en} · भाग {a.part}</small></span>
+          <span class="hd">{a.h}<small lang="en">{a.en}, भाग {a.part}</small></span>
           <span class={`lv ${a.lvl}`}>{LEVELS[a.lvl]}</span>{isMains(a) && a.lvl !== 'mains' && <span class="lv mains">मुख्य</span>}
         </summary>
         <div class="ex-body">
-          <h4>आसान भाषा में</h4>
+          <h3 class="exh">आसान भाषा में</h3>
           <p set:html={a.s} />
-          {a.cl && (<div class="adv-only"><h4>खंड-दर-खंड</h4><ul>{a.cl.map((c) => <li set:html={c} />)}</ul></div>)}
-          {a.uk && (<><h4>उत्तराखंड में उदाहरण</h4><p class="ukb" set:html={a.uk} /></>)}
-          {a.amd && (<div class="adv-only"><h4>संशोधन</h4><p set:html={a.amd} /></div>)}
-          {a.jud && (<div class="adv-only"><h4>अदालत के फ़ैसले</h4><p set:html={a.jud} /></div>)}
-          {a.trap && (<><h4>परीक्षा में ध्यान दें</h4><p class="trp" set:html={a.trap} /></>)}
+          {a.cl && (<div class="adv-only"><h3 class="exh">खंड-दर-खंड</h3><ul>{a.cl.map((c) => <li set:html={c} />)}</ul></div>)}
+          {a.uk && (<><h3 class="exh">उत्तराखंड में उदाहरण</h3><p class="ukb" set:html={a.uk} /></>)}
+          {a.amd && (<div class="adv-only"><h3 class="exh">संशोधन</h3><p set:html={a.amd} /></div>)}
+          {a.jud && (<div class="adv-only"><h3 class="exh">अदालत के फ़ैसले</h3><p set:html={a.jud} /></div>)}
+          {a.trap && (<><h3 class="exh">परीक्षा में ध्यान दें</h3><p class="trp" set:html={a.trap} /></>)}
           <div class="ex-foot">
             <span class="exams">{a.ex.map((x) => <span>{x}</span>)}</span>
             <span class="muted">समूह: {GROUPS[a.g]}</span>

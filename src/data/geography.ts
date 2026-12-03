@@ -1,29 +1,29 @@
-// "उत्तराखंड का भूगोल" — chapter series (pillar: /geography/). Set `live: true` when a chapter ships.
+// "उत्तराखंड का भूगोल", chapter series (pillar: /geography/). Set `live: true` when a chapter ships.
 export const GSERIES = {
   name: 'उत्तराखंड का भूगोल',
   nameEn: 'Uttarakhand Geography',
-  tagline: 'शून्य से UPSC/UKPSC स्तर तक — मानचित्रों के साथ, अध्याय-दर-अध्याय',
-  blurb: 'स्थिति और हिमालय के निर्माण से लेकर नदियों, हिमनदों, जलवायु, वन, जनसंख्या, आपदाओं और परीक्षा-अभ्यास तक — भारतीय सर्वेक्षण विभाग, GSI, वाडिया संस्थान, जनगणना जैसे आधिकारिक व वैज्ञानिक स्रोतों पर आधारित, अपने बनाए मानचित्रों के साथ।',
+  tagline: 'शून्य से UPSC/UKPSC स्तर तक: मानचित्रों के साथ, अध्याय-दर-अध्याय',
+  blurb: 'स्थिति और हिमालय के निर्माण से लेकर नदियों, हिमनदों, जलवायु, वन, जनसंख्या, आपदाओं और परीक्षा-अभ्यास तक: भारतीय सर्वेक्षण विभाग, GSI, वाडिया संस्थान, जनगणना जैसे आधिकारिक व वैज्ञानिक स्रोतों पर आधारित, अपने बनाए मानचित्रों के साथ।',
   href: '/geography/',
 };
 
 export interface GChapter { part: number; slug: string; title: string; unit: string; hook: string; live?: boolean; img?: string; see?: [string, string] }
 
 export const UNITS = [
-  { id: 'I', name: 'भाग I — भौगोलिक आधार' },
-  { id: 'II', name: 'भाग II — अपवाह तंत्र व जल' },
-  { id: 'III', name: 'भाग III — जलवायु व पारिस्थितिकी' },
-  { id: 'IV', name: 'भाग IV — मानव व आर्थिक भूगोल' },
-  { id: 'V', name: 'भाग V — भौगोलिक चुनौतियाँ (आपदाएँ)' },
-  { id: 'VII', name: 'भाग VI — परीक्षा-तैयारी' },
+  { id: 'I', name: 'भाग I: भौगोलिक आधार' },
+  { id: 'II', name: 'भाग II: अपवाह तंत्र व जल' },
+  { id: 'III', name: 'भाग III: जलवायु व पारिस्थितिकी' },
+  { id: 'IV', name: 'भाग IV: मानव व आर्थिक भूगोल' },
+  { id: 'V', name: 'भाग V: भौगोलिक चुनौतियाँ (आपदाएँ)' },
+  { id: 'VII', name: 'भाग VI: परीक्षा-तैयारी' },
 ];
 
 export const GCHAPTERS: GChapter[] = [
   { part: 1, slug: 'location-extent-boundaries', unit: 'I', title: 'स्थिति, विस्तार और सीमाएँ', hook: 'अक्षांश-देशांतर, क्षेत्रफल, पड़ोसी राज्य-देश, 13 ज़िले, सामरिक महत्त्व', live: true, img: '/maps/geo/g01-extent-800.webp' },
   { part: 2, slug: 'himalaya-formation-geology', unit: 'I', title: 'हिमालय का निर्माण और भूगर्भीय संरचना', hook: 'पृथ्वी की परतें, प्लेट विवर्तनिकी, टेथिस, MBT-MCT, उत्तराखंड की चट्टानें', live: true, img: '/maps/geo/g03-profile-garhwal-800.webp' },
   { part: 3, slug: 'physiographic-divisions', unit: 'I', title: 'भौतिक विभाजन: तराई से टेथिस तक', hook: 'तराई, भाबर, शिवालिक, दून, लघु व वृहत हिमालय, घाटियाँ, दर्रे, चोटियाँ', live: true, img: '/maps/geo/g03-profile-kumaon-800.webp' },
-  { part: 4, slug: 'rivers-drainage', unit: 'II', title: 'नदियाँ और अपवाह तंत्र', hook: 'यमुना, भागीरथी, अलकनंदा, रामगंगा, काली-सरयू; पंच प्रयाग; बाँध; झीलें', live: true, img: '/maps/geo/g04-river-systems-800.webp' },
-  { part: 5, slug: 'glaciers', unit: 'II', title: 'हिमनद और हिमनदीय भू-आकृतियाँ', hook: 'गंगोत्री, सतोपंथ, मिलम, पिंडारी; मोरेन, सर्क; पीछे हटते हिमनद; GLOF', live: true, img: '/maps/geo/g05-glaciers-800.webp' },
+  { part: 4, slug: 'rivers-drainage', unit: 'II', title: 'नदियाँ और अपवाह तंत्र', hook: 'यमुना, भागीरथी, अलकनंदा, रामगंगा, काली-सरयू, पंच प्रयाग, बाँध, झीलें', live: true, img: '/maps/geo/g04-river-systems-800.webp' },
+  { part: 5, slug: 'glaciers', unit: 'II', title: 'हिमनद और हिमनदीय भू-आकृतियाँ', hook: 'गंगोत्री, सतोपंथ, मिलम, पिंडारी, मोरेन, सर्क, पीछे हटते हिमनद, GLOF', live: true, img: '/maps/geo/g05-glaciers-800.webp' },
   { part: 6, slug: 'climate', unit: 'III', title: 'जलवायु', hook: 'मानसून, पश्चिमी विक्षोभ, पर्वतीय वर्षा, बादल फटना, ऊँचाई और तापमान', live: true, img: '/maps/geo/g06-district-rainfall-800.webp' },
   { part: 7, slug: 'soils-vegetation', unit: 'III', title: 'मिट्टियाँ और प्राकृतिक वनस्पति', hook: 'ऊँचाई के अनुसार वन, बुग्याल, मिट्टी के प्रकार व अपरदन', live: true, img: '/maps/geo/g07-vegetation-belts-800.webp' },
   { part: 8, slug: 'biodiversity-protected-areas', unit: 'III', title: 'जैव विविधता और संरक्षित क्षेत्र', hook: 'कॉर्बेट, राजाजी, नंदा देवी, फूलों की घाटी, गंगोत्री, अभयारण्य', live: true, img: '/maps/geo/g08-protected-areas-800.webp' },

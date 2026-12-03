@@ -15,7 +15,7 @@ const dmy = (d: string) => d.split('-').reverse().join('/');
         <span class="left" data-end={recruitExpiry(r)}></span>
       </div>
       <strong class="r-title">{r.title}</strong>
-      <div class="r-dates">आवेदन: {dmy(r.start)} – <b>{dmy(r.end)}</b> <a class="apply" href={r.apply} target="_blank" rel="noopener nofollow">आवेदन करें / विज्ञापन देखें →</a></div>
+      <div class="r-dates">आवेदन: {dmy(r.start)}: <b>{dmy(r.end)}</b> <a class="apply" href={r.apply} target="_blank" rel="noopener nofollow">आवेदन करें या विज्ञापन देखें से </a></div>
     </li>
   ))}
 </ul>

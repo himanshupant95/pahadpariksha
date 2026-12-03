@@ -1,6 +1,6 @@
 ---
 import { dailyPool, dayIndex } from '../lib/daily-pool';
-// "आज का प्रश्न" — one question per day from all quiz files (rotates daily, same for everyone).
+// "आज का प्रश्न", one question per day from all quiz files (rotates daily, same for everyone).
 // Only today's question is inlined (build day, IST); the full pool (/daily-questions.json) is fetched
 // only if the visitor's date differs from the build date. Keeps the home page HTML small.
 const pool = dailyPool();

@@ -1,6 +1,6 @@
 ---
 // Reusable district template: hero, sticky TOC, fact box, and shared styles for
-// tags (इतिहास / पौराणिक / परीक्षा बिंदु), timelines and tables. Content goes in the slot.
+// tags (इतिहास या पौराणिक या परीक्षा बिंदु), timelines and tables. Content goes in the slot.
 import Base from './Base.astro';
 import '../styles/longform.css';
 import { SITE } from '../data/site';
@@ -47,10 +47,10 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
   <header class="d-hero">
     {p.image && <img src={p.image} srcset={p.heroSrcset ?? (p.image.endsWith('.webp') ? `${p.image.replace(/\.webp$/, '-800.webp')} 800w, ${p.image} 1200w` : undefined)} sizes="(max-width: 1040px) 100vw, 1040px" alt={p.imageAlt ?? ''} width="1200" height="630" fetchpriority="high" referrerpolicy="no-referrer" />}
     <div class="d-hero-in">
-      <p class="d-kicker">{me ? <a class="series-pill" href={SERIES.href}>{SERIES.name} · भाग {me.part}/13</a> : null} {p.division} मंडल · उत्तराखंड का जिला</p>
+      <p class="d-kicker">{me ? <a class="series-pill" href={SERIES.href}>{SERIES.name}, भाग {me.part}/13</a> : null} {p.division} मंडल, उत्तराखंड का जिला</p>
       <h1>{p.name} <span>जिला</span></h1>
-      <p class="d-sub">{p.nameEn} District — इतिहास, भूगोल, समाज, मेले, संस्थान और परीक्षा बिंदु</p>
-      <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a> · अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
+      <p class="d-sub">{p.nameEn} District: इतिहास, भूगोल, समाज, मेले, संस्थान और परीक्षा बिंदु</p>
+      <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
       <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">🌐 Read this page in English</span><span class="lbl-hi">🌐 हिंदी में पढ़ें</span></a>
     </div>
     {p.heroCredit && <p class="d-credit">चित्र: {p.heroCredit.url ? <a href={p.heroCredit.url} target="_blank" rel="noopener nofollow">{p.heroCredit.text}</a> : p.heroCredit.text}</p>}
@@ -62,6 +62,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
         <summary>इस पेज पर</summary>
         <ol>{p.toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol>
       </details>
+      <script is:inline>if (matchMedia('(max-width: 860px)').matches) document.getElementById('toc-details').removeAttribute('open');</script>
     </aside>
 
     <article class="d-body">
@@ -72,7 +73,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
 
       <div class="legend">
         <span class="tag hist">ऐतिहासिक तथ्य</span>
-        <span class="tag myth">पौराणिक / जनश्रुति</span>
+        <span class="tag myth">पौराणिक या जनश्रुति</span>
         <span class="tag exam">परीक्षा बिंदु</span>
         <span class="tag trap">सावधान: ट्रिक प्रश्न</span>
       </div>
@@ -87,24 +88,20 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       )}
 
       <nav class="series-nav" aria-label={SERIES.name}>
-        <p class="sn-title"><a href={SERIES.href}>{SERIES.name}</a> — {SERIES.tagline}</p>
+        <p class="sn-title"><a href={SERIES.href}>{SERIES.name}</a>: {SERIES.tagline}</p>
         <div class="sn-row">
           {prevD ? <a class="sn prev" href={districtHref(prevD)}><small>← पिछला भाग {prevD.part}</small><strong>{prevD.name}</strong></a> : <span />}
           {nextD ? <a class="sn next" href={districtHref(nextD)}><small>अगला भाग {nextD.part} →</small><strong>{nextD.name}</strong></a>
-            : nextSoon ? <span class="sn next soon"><small>अगला भाग {nextSoon.part} · जल्द</small><strong>{nextSoon.name}</strong></span> : <span />}
+            : nextSoon ? <span class="sn next soon"><small>अगला भाग {nextSoon.part}, जल्द</small><strong>{nextSoon.name}</strong></span> : <span />}
         </div>
       </nav>
 
       <section id="sources" class="d-sources">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} जिला — https://pahadpariksha.in/gk/districts/${p.slug}/`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ — हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
+        <p class="report"><a class="report-btn" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} जिला: https://pahadpariksha.in/gk/districts/${p.slug}/`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
       </section>
     </article>
   </div>
 </Base>
 
-<script>
-  // collapse the contents list on phones so the article starts sooner
-  if (window.matchMedia('(max-width: 860px)').matches) document.getElementById('toc-details')?.removeAttribute('open');
-</script>

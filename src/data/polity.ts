@@ -1,8 +1,8 @@
-// "उत्तराखंड राजव्यवस्था" — series data (pillar: /polity/). Set `live: true` + `img` when a chapter ships.
+// "उत्तराखंड राजव्यवस्था", series data (pillar: /polity/). Set `live: true` + `img` when a chapter ships.
 // Every changeable fact carries: what kind of fact it is (kind), source, and the date we last checked it.
 // Refresh VERIFIED_ON and the OFFICE list whenever an office-holder changes.
 // Language rule (owner, 20 Nov 2026): simple everyday Hindi in full sentences; keep a constitutional term only
-// where the exam uses it, and explain it in brackets. Avoid telegraphic notes, symbols (→ ≠ ·) and stacked semicolons.
+// where the exam uses it, and explain it in brackets. Avoid telegraphic notes, symbols (आगे ≠ ·) and stacked semicolons.
 
 export const VERIFIED_ON = '2026-12-03';
 
@@ -29,31 +29,31 @@ export const PUNITS = [
   { id: 'VI', name: 'भाग 6: परीक्षा की तैयारी' },
 ];
 
-// Module 1 (A–D) of the brief is already covered in depth by the history series — link, don't duplicate.
+// Module 1 (A–D) of the brief is already covered in depth by the history series, link, don't duplicate.
 export const HISTORY_LINKS = [
   { href: '/history/kartikeyapur-katyuri/', t: 'कत्यूरी शासन', d: 'पुराने समय में राज कैसे चलता था, ताम्रपत्र और अधिकारी' },
   { href: '/history/chand-dynasty/', t: 'चंद राजवंश (कुमाऊँ)', d: 'लगान व्यवस्था, गाँव का प्रबंध और राज्य के पदाधिकारी' },
-  { href: '/history/parmar-dynasty/', t: 'परमार/पंवार राजवंश (गढ़वाल)', d: '52 गढ़ और एक राजा के अधीन गढ़वाल' },
-  { href: '/history/gorkha-rule/', t: 'गोरखा शासन (1790–1815)', d: 'सैनिक शासन और सुगौली संधि तक की कहानी' },
+  { href: '/history/parmar-dynasty/', t: 'परमार या पंवार राजवंश (गढ़वाल)', d: '52 गढ़ और एक राजा के अधीन गढ़वाल' },
+  { href: '/history/gorkha-rule/', t: 'गोरखा शासन (1790-1815)', d: 'सैनिक शासन और सुगौली संधि तक की कहानी' },
   { href: '/history/british-rule/', t: 'ब्रिटिश कुमाऊँ और टिहरी रियासत', d: 'कमिश्नरी, भूमि बंदोबस्त, जंगलों पर नियंत्रण, और अंग्रेज़ी इलाके व रियासत में फ़र्क़' },
   { href: '/history/freedom-struggle/', t: 'जन-आंदोलन और आज़ादी की लड़ाई', d: 'कुली बेगार, वन आंदोलन, प्रजामंडल, तिलाड़ी, टिहरी का विलय (1949)' },
   { href: '/history/statehood-movement/', t: 'राज्य आंदोलन और राज्य का बनना', d: 'उक्रांद, कौशिक समिति, 1994 के गोलीकांड, 9 नवंबर 2000' },
 ];
 
 export const PCHAPTERS: PChapter[] = [
-  { part: 1, unit: 'I', slug: 'state-formation-constitutional-process', title: 'राज्य बनने की संवैधानिक प्रक्रिया', hook: 'अनुच्छेद 2, 3 और 4, पहली और चौथी अनुसूची, उत्तर प्रदेश पुनर्गठन अधिनियम 2000 की हर ज़रूरी धारा, और 2007 में नाम बदलना', arts: 'अनुच्छेद 1–4', live: true, img: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg' },
+  { part: 1, unit: 'I', slug: 'state-formation-constitutional-process', title: 'राज्य बनने की संवैधानिक प्रक्रिया', hook: 'अनुच्छेद 2, 3 और 4, पहली और चौथी अनुसूची, उत्तर प्रदेश पुनर्गठन अधिनियम 2000 की हर ज़रूरी धारा, और 2007 में नाम बदलना', arts: 'अनुच्छेद 1-4', live: true, img: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg' },
   { part: 2, unit: 'I', slug: 'political-evolution', title: 'राजाओं के शासन से लोकतंत्र तक: संस्थाएँ कैसे बदलीं', hook: 'कत्यूरी, चंद और परमार शासन, ब्रिटिश कमिश्नरी और टिहरी रियासत की तुलना आज की संस्थाओं से (इतिहास शृंखला पर आधारित)', arts: 'पृष्ठभूमि', live: true, img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Royal_Palace_of_Narendra_Nagar%2C_Uttarakhand_WTK20150913-DSC00029.jpg/960px-Royal_Palace_of_Narendra_Nagar%2C_Uttarakhand_WTK20150913-DSC00029.jpg' },
-  { part: 3, unit: 'II', slug: 'governor', title: 'राज्यपाल', hook: 'नियुक्ति, कार्यकाल, शक्तियाँ, अपने विवेक से लिए जाने वाले फ़ैसले, अध्यादेश, विधेयकों पर मंज़ूरी, और 2016 का राष्ट्रपति शासन', arts: 'अनुच्छेद 153–162, 200, 201, 213, 361', live: true },
-  { part: 4, unit: 'II', slug: 'chief-minister-council-of-ministers', title: 'मुख्यमंत्री, मंत्रिपरिषद और महाधिवक्ता', hook: 'मंत्रिपरिषद की साझा ज़िम्मेदारी, उत्तराखंड में ज़्यादा से ज़्यादा 12 मंत्री क्यों, और 6 महीने का नियम (2021–22 के उदाहरण)', arts: 'अनुच्छेद 163–167, 177', live: true },
-  { part: 5, unit: 'II', slug: 'legislative-assembly', title: 'उत्तराखंड विधानसभा: बनावट और पदाधिकारी', hook: 'एक सदन वाली विधानसभा, 70 सीटें, आरक्षण, विधायक बनने की योग्यता और अयोग्यता, अध्यक्ष-उपाध्यक्ष, विशेषाधिकार, और दो जगह सत्र', arts: 'अनुच्छेद 168–195', live: true },
-  { part: 6, unit: 'II', slug: 'legislative-process-budget', title: 'कानून कैसे बनता है, बजट और सदन के तरीक़े', hook: 'विधेयक से कानून तक, धन विधेयक, बजट के चरण, प्रश्नकाल और शून्यकाल, प्रस्ताव, समितियाँ, और दल-बदल कानून', arts: 'अनुच्छेद 196–212, दसवीं अनुसूची', live: true },
-  { part: 7, unit: 'II', slug: 'judiciary', title: 'उत्तराखंड उच्च न्यायालय और निचली अदालतें', hook: 'नैनीताल का उच्च न्यायालय, रिट, जनहित याचिका, अनुच्छेद 32 और 226 का फ़र्क़, ज़िला अदालतें, लोक अदालत और मुफ़्त कानूनी मदद', arts: 'अनुच्छेद 214–237, 39A', live: true },
-  { part: 8, unit: 'III', slug: 'panchayati-raj', title: 'पंचायती राज', hook: '73वाँ संशोधन, उत्तराखंड पंचायती राज अधिनियम 2016, तीन स्तर, महिलाओं को 50% आरक्षण, और पहाड़ी गाँवों की मुश्किलें', arts: 'भाग IX, अनुच्छेद 243–243O, 11वीं अनुसूची', live: true },
+  { part: 3, unit: 'II', slug: 'governor', title: 'राज्यपाल', hook: 'नियुक्ति, कार्यकाल, शक्तियाँ, अपने विवेक से लिए जाने वाले फ़ैसले, अध्यादेश, विधेयकों पर मंज़ूरी, और 2016 का राष्ट्रपति शासन', arts: 'अनुच्छेद 153-162, 200, 201, 213, 361', live: true },
+  { part: 4, unit: 'II', slug: 'chief-minister-council-of-ministers', title: 'मुख्यमंत्री, मंत्रिपरिषद और महाधिवक्ता', hook: 'मंत्रिपरिषद की साझा ज़िम्मेदारी, उत्तराखंड में ज़्यादा से ज़्यादा 12 मंत्री क्यों, और 6 महीने का नियम (2021-22 के उदाहरण)', arts: 'अनुच्छेद 163-167, 177', live: true },
+  { part: 5, unit: 'II', slug: 'legislative-assembly', title: 'उत्तराखंड विधानसभा: बनावट और पदाधिकारी', hook: 'एक सदन वाली विधानसभा, 70 सीटें, आरक्षण, विधायक बनने की योग्यता और अयोग्यता, अध्यक्ष-उपाध्यक्ष, विशेषाधिकार, और दो जगह सत्र', arts: 'अनुच्छेद 168-195', live: true },
+  { part: 6, unit: 'II', slug: 'legislative-process-budget', title: 'कानून कैसे बनता है, बजट और सदन के तरीक़े', hook: 'विधेयक से कानून तक, धन विधेयक, बजट के चरण, प्रश्नकाल और शून्यकाल, प्रस्ताव, समितियाँ, और दल-बदल कानून', arts: 'अनुच्छेद 196-212, दसवीं अनुसूची', live: true },
+  { part: 7, unit: 'II', slug: 'judiciary', title: 'उत्तराखंड उच्च न्यायालय और निचली अदालतें', hook: 'नैनीताल का उच्च न्यायालय, रिट, जनहित याचिका, अनुच्छेद 32 और 226 का फ़र्क़, ज़िला अदालतें, लोक अदालत और मुफ़्त कानूनी मदद', arts: 'अनुच्छेद 214-237, 39A', live: true },
+  { part: 8, unit: 'III', slug: 'panchayati-raj', title: 'पंचायती राज', hook: '73वाँ संशोधन, उत्तराखंड पंचायती राज अधिनियम 2016, तीन स्तर, महिलाओं को 50% आरक्षण, और पहाड़ी गाँवों की मुश्किलें', arts: 'भाग IX, अनुच्छेद 243-243O, 11वीं अनुसूची', live: true },
   { part: 9, unit: 'III', slug: 'urban-local-bodies', title: 'नगर निकाय', hook: '74वाँ संशोधन, 11 नगर निगम, नगर पालिका और नगर पंचायत, वार्ड समिति, ज़िला योजना समिति, और पहाड़ी शहरों की समस्याएँ', arts: 'भाग IXA, अनुच्छेद 243P–243ZG, 12वीं अनुसूची', live: true },
-  { part: 10, unit: 'IV', slug: 'elections-parties', title: 'चुनाव, राजनीतिक दल और दल-बदल', hook: 'भारत निर्वाचन आयोग और राज्य निर्वाचन आयोग में फ़र्क़, मुख्य निर्वाचन अधिकारी, परिसीमन, आरक्षित सीटें, चुनाव याचिका, और क्षेत्रीय दल', arts: 'अनुच्छेद 324–329, 332, 334, लोक प्रतिनिधित्व अधिनियम 1950/51', live: true },
-  { part: 11, unit: 'IV', slug: 'centre-state-relations', title: 'केंद्र-राज्य संबंध', hook: 'तीन सूचियाँ, अनुच्छेद 254(2) और UCC, वित्त आयोग, GST परिषद, अनुच्छेद 356, और सीमा से लगे पहाड़ी राज्य के मुद्दे', arts: 'अनुच्छेद 245–263, 280, 293, 356, सातवीं अनुसूची', live: true },
-  { part: 12, unit: 'V', slug: 'constitutional-statutory-bodies', title: 'संवैधानिक और कानूनी आयोग', hook: 'लोक सेवा आयोग, राज्य निर्वाचन आयोग, राज्य वित्त आयोग, सूचना आयोग, लोकायुक्त, मानवाधिकार, महिला और बाल आयोग, आपदा प्रबंधन प्राधिकरण', arts: 'अनुच्छेद 243I, 243K, 315–323', live: true },
-  { part: 13, unit: 'V', slug: 'administrative-structure', title: 'सचिवालय से गाँव तक प्रशासन', hook: 'मुख्य सचिव, मंडल, ज़िलाधिकारी, SDM, तहसील और विकासखंड, साथ में राजस्व, पुलिस, विकास और आपदा प्रशासन', arts: 'अनुच्छेद 154, 166, 309–312', live: true },
+  { part: 10, unit: 'IV', slug: 'elections-parties', title: 'चुनाव, राजनीतिक दल और दल-बदल', hook: 'भारत निर्वाचन आयोग और राज्य निर्वाचन आयोग में फ़र्क़, मुख्य निर्वाचन अधिकारी, परिसीमन, आरक्षित सीटें, चुनाव याचिका, और क्षेत्रीय दल', arts: 'अनुच्छेद 324-329, 332, 334, लोक प्रतिनिधित्व अधिनियम 1950/51', live: true },
+  { part: 11, unit: 'IV', slug: 'centre-state-relations', title: 'केंद्र-राज्य संबंध', hook: 'तीन सूचियाँ, अनुच्छेद 254(2) और UCC, वित्त आयोग, GST परिषद, अनुच्छेद 356, और सीमा से लगे पहाड़ी राज्य के मुद्दे', arts: 'अनुच्छेद 245-263, 280, 293, 356, सातवीं अनुसूची', live: true },
+  { part: 12, unit: 'V', slug: 'constitutional-statutory-bodies', title: 'संवैधानिक और कानूनी आयोग', hook: 'लोक सेवा आयोग, राज्य निर्वाचन आयोग, राज्य वित्त आयोग, सूचना आयोग, लोकायुक्त, मानवाधिकार, महिला और बाल आयोग, आपदा प्रबंधन प्राधिकरण', arts: 'अनुच्छेद 243I, 243K, 315-323', live: true },
+  { part: 13, unit: 'V', slug: 'administrative-structure', title: 'सचिवालय से गाँव तक प्रशासन', hook: 'मुख्य सचिव, मंडल, ज़िलाधिकारी, SDM, तहसील और विकासखंड, साथ में राजस्व, पुलिस, विकास और आपदा प्रशासन', arts: 'अनुच्छेद 154, 166, 309-312', live: true },
   { part: 14, unit: 'V', slug: 'land-revenue-system', title: 'भूमि व्यवस्था और राजस्व प्रशासन', hook: 'गोरखा और अंग्रेज़ी भू-बंदोबस्त, थोकदार-पधान-पटवारी, वन पंचायत, सिविल-सोयम वन, बेनाप, नजूल, नयाबाद, ज़मींदारी उन्मूलन, चकबंदी, राजस्व पुलिस और भू-कानून 2025', arts: 'अनुच्छेद 31A, 300A, सातवीं अनुसूची (राज्य सूची 18, 45)', live: true },
   { part: 15, unit: 'V', slug: 'special-laws', title: 'उत्तराखंड के ख़ास कानून', hook: 'समान नागरिक संहिता 2024, भू-कानून संशोधन 2025, सेवा का अधिकार 2011, लोकायुक्त 2014, आरक्षण के कानून और राजभाषा', arts: 'अनुच्छेद 44, 254(2), 345', live: true },
   { part: 16, unit: 'V', slug: 'contemporary-governance', title: 'आज के शासन के मुद्दे', hook: 'पलायन, आपदा प्रबंधन, बिजली परियोजनाएँ, वन अधिकार, इंसान और जंगली जानवरों का टकराव, पर्यटन, ई-गवर्नेंस और सामाजिक अंकेक्षण', arts: 'अनुच्छेद 21, 48A, 51A(g)', live: true },
@@ -65,45 +65,45 @@ export const pHref = (c: Pick<PChapter, 'slug'>) => `/polity/${c.slug}/`;
 
 export interface Fact { k: string; v: string; kind: Kind; src: { t: string; u: string } }
 
-// "एक नज़र में" — structural facts that change rarely.
+// "एक नज़र में", structural facts that change rarely.
 export const DASH: Fact[] = [
   { k: 'राज्य कब बना', v: '<b>9 नवंबर 2000</b> को, भारत के 27वें राज्य के रूप में। तब नाम "उत्तरांचल" था।', kind: 'वैधानिक', src: { t: 'India Code: UP पुनर्गठन अधिनियम, 2000 (अधिनियम सं. 29), लागू 09-11-2000', u: 'https://www.indiacode.nic.in/handle/123456789/15644' } },
   { k: 'किस आधार पर बना', v: 'संसद ने <b>अनुच्छेद 3</b> के तहत कानून बनाया। राष्ट्रपति ने <b>25 अगस्त 2000</b> को मंज़ूरी दी।', kind: 'संवैधानिक', src: { t: 'India Code: अधिनियम की तारीख़ 2000-08-25', u: 'https://www.indiacode.nic.in/handle/123456789/15644' } },
   { k: 'नाम बदला', v: '<b>1 जनवरी 2007</b> से "उत्तराखंड"। यह उत्तरांचल (नाम परिवर्तन) अधिनियम, 2006 से हुआ।', kind: 'वैधानिक', src: { t: 'India Code: Uttaranchal (Alteration of Name) Act, 2006', u: 'https://www.indiacode.nic.in/handle/123456789/2047' } },
-  { k: 'सदन', v: '<b>एक ही सदन</b> है: विधानसभा। विधान परिषद नहीं है।', kind: 'संवैधानिक', src: { t: 'संविधान, अनुच्छेद 168; उत्तराखंड विधानसभा', u: 'https://ukvidhansabha.uk.gov.in/' } },
+  { k: 'सदन', v: '<b>एक ही सदन</b> है: विधानसभा। विधान परिषद नहीं है।', kind: 'संवैधानिक', src: { t: 'संविधान, अनुच्छेद 168, उत्तराखंड विधानसभा', u: 'https://ukvidhansabha.uk.gov.in/' } },
   { k: 'विधानसभा', v: '<b>70</b> सीटें। इनमें <b>13</b> अनुसूचित जाति और <b>2</b> अनुसूचित जनजाति (चकराता, नानकमत्ता) के लिए आरक्षित। सीमाएँ 2008 के परिसीमन से।', kind: 'वैधानिक', src: { t: 'मुख्य निर्वाचन अधिकारी, उत्तराखंड: विधानसभा क्षेत्रों की सूची', u: 'https://ceo.uk.gov.in/pages/view/55-backgroundinformation2009' } },
   { k: 'संसद में', v: 'लोकसभा की <b>5</b> सीटें (अल्मोड़ा SC के लिए आरक्षित) और राज्यसभा की <b>3</b>।', kind: 'वैधानिक', src: { t: 'UP पुनर्गठन अधिनियम, धारा 7 (चौथी अनुसूची) और 9', u: 'https://www.indiacode.nic.in/handle/123456789/15644' } },
-  { k: 'उच्च न्यायालय', v: '<b>नैनीताल</b> में, 9 नवंबर 2000 से। न्यायाधीशों के <b>11</b> स्वीकृत पद (9 स्थायी, 2 अपर)।', kind: 'वैधानिक', src: { t: 'उत्तराखंड उच्च न्यायालय; न्याय विभाग की न्यायाधीश-सूची (1-12-2025)', u: 'https://highcourtofuttarakhand.gov.in/' } },
-  { k: 'मंडल और ज़िले', v: '<b>2</b> मंडल (गढ़वाल और कुमाऊँ) और <b>13</b> ज़िले।', kind: 'प्रशासनिक', src: { t: 'UP पुनर्गठन अधिनियम, धारा 3; उत्तराखंड सरकार', u: 'https://uk.gov.in/' } },
+  { k: 'उच्च न्यायालय', v: '<b>नैनीताल</b> में, 9 नवंबर 2000 से। न्यायाधीशों के <b>11</b> स्वीकृत पद (9 स्थायी, 2 अपर)।', kind: 'वैधानिक', src: { t: 'उत्तराखंड उच्च न्यायालय, न्याय विभाग की न्यायाधीश-सूची (1-12-2025)', u: 'https://highcourtofuttarakhand.gov.in/' } },
+  { k: 'मंडल और ज़िले', v: '<b>2</b> मंडल (गढ़वाल और कुमाऊँ) और <b>13</b> ज़िले।', kind: 'प्रशासनिक', src: { t: 'UP पुनर्गठन अधिनियम, धारा 3, उत्तराखंड सरकार', u: 'https://uk.gov.in/' } },
   { k: 'पंचायतें', v: '<b>तीन स्तर</b>: ग्राम पंचायत, क्षेत्र पंचायत और ज़िला पंचायत। कानून: उत्तराखंड पंचायती राज अधिनियम, <b>2016</b>।', kind: 'वैधानिक', src: { t: 'India Code: Uttarakhand Panchayati Raj Act, 2016', u: 'https://www.indiacode.nic.in/handle/123456789/4679' } },
-  { k: 'नगर निकाय', v: 'कुल <b>108</b>: 11 नगर निगम, 46 नगर पालिका परिषद और 51 नगर पंचायत (2026 में सिरौली कलां नई नगर पालिका बनी; नवंबर 2026 में सभी 108 निकाय ODF घोषित)।', kind: 'प्रशासनिक', src: { t: 'Drishti IAS (नवंबर 2026) — सभी 108 नगरीय निकाय ODF; राज्य निर्वाचन आयोग 2026 उपचुनाव (किच्छा, सिरौली कलां)', u: 'https://www.drishtiias.com/hindi/pdf/1794487967.pdf' } },
+  { k: 'नगर निकाय', v: 'कुल <b>108</b>: 11 नगर निगम, 46 नगर पालिका परिषद और 51 नगर पंचायत (2026 में सिरौली कलां नई नगर पालिका बनी, नवंबर 2026 में सभी 108 निकाय ODF घोषित)।', kind: 'प्रशासनिक', src: { t: 'Drishti IAS (नवंबर 2026): सभी 108 नगरीय निकाय ODF। राज्य निर्वाचन आयोग 2026 उपचुनाव (किच्छा, सिरौली कलां)', u: 'https://www.drishtiias.com/hindi/pdf/1794487967.pdf' } },
   { k: 'राजधानी', v: '<b>देहरादून</b> (अस्थायी राजधानी) और <b>भराड़ीसैंण, गैरसैंण</b> (ग्रीष्मकालीन राजधानी)।', kind: 'प्रशासनिक', src: { t: 'उत्तराखंड विधानसभा: परिचय', u: 'https://ukvidhansabha.uk.gov.in/?p=345' } },
   { k: 'राजभाषा', v: '<b>हिंदी</b>, और दूसरी राजभाषा <b>संस्कृत</b>। कानून: उत्तराखंड राजभाषा अधिनियम, 2009।', kind: 'वैधानिक', src: { t: 'उत्तराखंड उच्च न्यायालय: Official Language Act, 2009 (PDF)', u: 'https://highcourtofuttarakhand.gov.in/files/Official_Language_Act,_2009.pdf' } },
 ];
 
 export interface Office { post: string; name: string; since: string; src: { t: string; u: string }; note?: string }
 
-// Present-day office-holders — kept separate from historical facts, as the brief requires.
+// Present-day office-holders: kept separate from historical facts, as the brief requires.
 export const OFFICE: Office[] = [
   { post: 'राज्यपाल', name: 'डॉ. ढाल सिंह बिसेन', since: '19 अक्टूबर 2026 को शपथ ली', src: { t: 'लोक भवन, उत्तराखंड', u: 'https://governoruk.gov.in/' } },
-  { post: 'मुख्यमंत्री', name: 'पुष्कर सिंह धामी', since: '4 जुलाई 2021 से; दूसरा कार्यकाल 23 मार्च 2022 से', src: { t: 'मुख्यमंत्री कार्यालय', u: 'https://cm.uk.gov.in/' } },
+  { post: 'मुख्यमंत्री', name: 'पुष्कर सिंह धामी', since: '4 जुलाई 2021 से। दूसरा कार्यकाल 23 मार्च 2022 से', src: { t: 'मुख्यमंत्री कार्यालय', u: 'https://cm.uk.gov.in/' } },
   { post: 'विधानसभा अध्यक्ष', name: 'ऋतु खंडूड़ी भूषण', since: '26 मार्च 2022 से। राज्य की पहली महिला अध्यक्ष', src: { t: 'उत्तराखंड विधानसभा', u: 'https://ukvidhansabha.uk.gov.in/dpages/speaker' } },
   { post: 'नेता प्रतिपक्ष', name: 'यशपाल आर्य', since: '2022 से', src: { t: 'लोक भवन प्रेस नोट, 9 मार्च 2026', u: 'https://governoruk.gov.in/?p=57600' } },
-  { post: 'मुख्य न्यायाधीश, उच्च न्यायालय', name: 'न्यायमूर्ति मनोज कुमार तिवारी (कार्यवाहक)', since: '9 अक्टूबर 2026 से (मुख्य न्यायाधीश मनोज कुमार गुप्ता 8 अक्टूबर 2026 को सेवानिवृत्त; कॉलेजियम ने 26 अक्टूबर 2026 को न्यायमूर्ति सुधीर सिंह की सिफ़ारिश की, नियुक्ति बाकी)', src: { t: 'SCC Online (8 अक्टूबर 2026): केंद्र की 6 अक्टूबर 2026 की अधिसूचना, अनुच्छेद 223', u: 'https://www.scconline.com/blog/post/2026/10/08/manoj-kumar-tiwari-appointed-acting-chief-justice-uttaranchal-high-court/' }, note: 'कार्यवाहक' },
-  { post: 'राज्य निर्वाचन आयुक्त', name: 'सुशील कुमार', since: '—', src: { t: 'राज्य निर्वाचन आयोग, उत्तराखंड', u: 'https://sec.uk.gov.in/' } },
+  { post: 'मुख्य न्यायाधीश, उच्च न्यायालय', name: 'न्यायमूर्ति मनोज कुमार तिवारी (कार्यवाहक)', since: '9 अक्टूबर 2026 से (मुख्य न्यायाधीश मनोज कुमार गुप्ता 8 अक्टूबर 2026 को सेवानिवृत्त, कॉलेजियम ने 26 अक्टूबर 2026 को न्यायमूर्ति सुधीर सिंह की सिफ़ारिश की, नियुक्ति बाकी)', src: { t: 'SCC Online (8 अक्टूबर 2026): केंद्र की 6 अक्टूबर 2026 की अधिसूचना, अनुच्छेद 223', u: 'https://www.scconline.com/blog/post/2026/10/08/manoj-kumar-tiwari-appointed-acting-chief-justice-uttaranchal-high-court/' }, note: 'कार्यवाहक' },
+  { post: 'राज्य निर्वाचन आयुक्त', name: 'सुशील कुमार', since: '', src: { t: 'राज्य निर्वाचन आयोग, उत्तराखंड', u: 'https://sec.uk.gov.in/' } },
   { post: 'छठा राज्य वित्त आयोग (अध्यक्ष)', name: 'एन. रविशंकर', since: 'सिफ़ारिशें 1 अप्रैल 2026 से 5 साल के लिए', src: { t: 'लोक भवन प्रेस नोट, 31 मार्च 2026', u: 'https://governoruk.gov.in/?p=58515' } },
   { post: 'मुख्य सचिव', name: 'आनंद बर्द्धन', since: '31 मार्च 2025 से। राज्य के 19वें मुख्य सचिव', src: { t: 'लोक भवन प्रेस नोट, 22 जुलाई 2026', u: 'https://governoruk.gov.in/?p=62073' } },
   { post: 'पुलिस महानिदेशक', name: 'दीपम सेठ', since: 'नवंबर 2024 से। राज्य के 13वें DGP', src: { t: 'लोक भवन प्रेस नोट, 1 अगस्त 2026', u: 'https://governoruk.gov.in/?p=62402' } },
   { post: 'अध्यक्ष, उत्तराखंड लोक सेवा आयोग', name: 'ले. जन. गजेंद्र जोशी (से.नि.)', since: 'जुलाई 2026 से', src: { t: 'लोक भवन प्रेस नोट, 23 जुलाई 2026', u: 'https://governoruk.gov.in/?p=62110' } },
   { post: 'मुख्य सूचना आयुक्त', name: 'राधा रतूड़ी', since: 'अप्रैल 2025 से। इस पद पर पहली महिला', src: { t: 'लोक भवन प्रेस नोट, 24 सितंबर 2025', u: 'https://governoruk.gov.in/?p=52534' } },
-  { post: 'विधानसभा उपाध्यक्ष', name: 'पद ख़ाली (2022 से)', since: '—', src: { t: 'दूसरे स्रोतों से; विधानसभा की वेबसाइट से पुष्टि बाकी', u: 'https://ukvidhansabha.uk.gov.in/' }, note: 'पुष्टि बाकी' },
+  { post: 'विधानसभा उपाध्यक्ष', name: 'पद ख़ाली (2022 से)', since: '', src: { t: 'दूसरे स्रोतों से। विधानसभा की वेबसाइट से पुष्टि बाकी', u: 'https://ukvidhansabha.uk.gov.in/' }, note: 'पुष्टि बाकी' },
 ];
 
 export interface TL { d: string; e: string; kind: Kind }
 export const TIMELINE: TL[] = [
   { d: '26 जनवरी 1950', e: 'संविधान लागू हुआ। तब यह इलाका उत्तर प्रदेश का हिस्सा था। टिहरी रियासत 1 अगस्त 1949 को ही संयुक्त प्रांत में मिल चुकी थी।', kind: 'संवैधानिक' },
   { d: '1967', e: 'एक संवैधानिक आदेश से भोटिया, बुक्सा, जौनसारी, राजी और थारू को अनुसूचित जनजाति का दर्जा मिला।', kind: 'संवैधानिक' },
-  { d: '1992–93', e: '73वें और 74वें संशोधन से पंचायतों और नगर निकायों को संविधान में जगह मिली (भाग IX और IXA)।', kind: 'संवैधानिक' },
+  { d: '1992-93', e: '73वें और 74वें संशोधन से पंचायतों और नगर निकायों को संविधान में जगह मिली (भाग IX और IXA)।', kind: 'संवैधानिक' },
   { d: '1 और 10 अगस्त 2000', e: 'उत्तर प्रदेश पुनर्गठन विधेयक 1 अगस्त को लोकसभा में और 10 अगस्त को राज्यसभा में (कुछ बदलावों के साथ) पास हुआ।', kind: 'वैधानिक' },
   { d: '25 अगस्त 2000', e: 'राष्ट्रपति ने विधेयक को मंज़ूरी दी। यह अधिनियम सं. 29, 2000 बना।', kind: 'वैधानिक' },
   { d: '9 नवंबर 2000', e: 'उत्तरांचल राज्य बना। उसी दिन अस्थायी विधानसभा (22 विधायक और विधान परिषद के 9 सदस्य) और नैनीताल में उच्च न्यायालय भी शुरू हुए।', kind: 'वैधानिक' },
@@ -123,7 +123,7 @@ export const TIMELINE: TL[] = [
   { d: '25 जुलाई 2019', e: 'पंचायत चुनाव लड़ने के लिए दो से ज़्यादा संतान न होने और न्यूनतम पढ़ाई की शर्त जुड़ी। उच्च न्यायालय ने कहा कि संतान वाली शर्त इसी तारीख़ के बाद से लागू होगी।', kind: 'न्यायिक' },
   { d: '25 जनवरी 2020', e: '104वें संशोधन के बाद विधानसभा में एंग्लो-इंडियन सदस्य का मनोनयन ख़त्म हुआ (2002 से 2020 तक एक मनोनीत सदस्य होता था)।', kind: 'संवैधानिक' },
   { d: '8 जून 2020', e: 'भराड़ीसैंण (गैरसैंण) को ग्रीष्मकालीन राजधानी घोषित किया गया।', kind: 'प्रशासनिक' },
-  { d: '2–4 जुलाई 2021', e: 'छह महीने में विधायक न बन पाने के कारण (अनुच्छेद 164(4)) मुख्यमंत्री तीरथ सिंह रावत ने इस्तीफ़ा दिया, और पुष्कर सिंह धामी मुख्यमंत्री बने।', kind: 'संवैधानिक' },
+  { d: '2-4 जुलाई 2021', e: 'छह महीने में विधायक न बन पाने के कारण (अनुच्छेद 164(4)) मुख्यमंत्री तीरथ सिंह रावत ने इस्तीफ़ा दिया, और पुष्कर सिंह धामी मुख्यमंत्री बने।', kind: 'संवैधानिक' },
   { d: '2023', e: 'सरकारी नौकरियों में राज्य की महिलाओं को 30% क्षैतिज आरक्षण का कानून आया।', kind: 'वैधानिक' },
   { d: '7 फ़रवरी 2024', e: 'समान नागरिक संहिता विधेयक विधानसभा में पास हुआ। इसे राष्ट्रपति के पास भेजा गया, और मार्च 2024 में मंज़ूरी मिली।', kind: 'वैधानिक' },
   { d: '23 जनवरी 2025', e: '11 नगर निगमों समेत नगर निकायों के चुनाव हुए।', kind: 'समसामयिक' },
@@ -139,13 +139,13 @@ export const TIMELINE: TL[] = [
   { d: '19 अक्टूबर 2026', e: 'डॉ. ढाल सिंह बिसेन ने राज्यपाल पद की शपथ ली।', kind: 'समसामयिक' },
 ];
 
-// Places where sources disagree — shown, never silently resolved.
+// Places where sources disagree: shown, never silently resolved.
 export const CONFLICTS: { topic: string; a: string; b: string; take: string }[] = [
   { topic: 'अस्थायी विधानसभा में कितने सदस्य थे (2000)', a: 'अधिनियम की धारा 14 में: 22 विधायक और विधान परिषद के <b>9</b> सदस्य, यानी 31', b: 'कई गाइड और वेबसाइटें: 22 और 8, यानी 30', take: 'कानून का पाठ ही मूल स्रोत है, इसलिए <b>22 और 9</b>। अगर प्रश्न में सिर्फ़ "30" विकल्प हो, तो सोच-समझकर उत्तर दें।' },
-  { topic: 'समान नागरिक संहिता को राष्ट्रपति की मंज़ूरी किस दिन मिली', a: '11 मार्च 2024 (कई कानूनी लेख)', b: '12 मार्च 2024 (कुछ कोचिंग स्रोत)। मुख्यमंत्री ने 13–14 मार्च को घोषणा की', take: 'राजपत्र देखे बिना सिर्फ़ "मार्च 2024" लिखें। पास होने (7 फ़रवरी 2024) और लागू होने (27 जनवरी 2025) की तारीख़ें पक्की हैं।' },
+  { topic: 'समान नागरिक संहिता को राष्ट्रपति की मंज़ूरी किस दिन मिली', a: '11 मार्च 2024 (कई कानूनी लेख)', b: '12 मार्च 2024 (कुछ कोचिंग स्रोत)। मुख्यमंत्री ने 13-14 मार्च को घोषणा की', take: 'राजपत्र देखे बिना सिर्फ़ "मार्च 2024" लिखें। पास होने (7 फ़रवरी 2024) और लागू होने (27 जनवरी 2025) की तारीख़ें पक्की हैं।' },
   { topic: 'UP पुनर्गठन अधिनियम को मंज़ूरी', a: '25 अगस्त 2000 (India Code)', b: '28 अगस्त 2000 (कई गाइड, विकिपीडिया)', take: '<b>25 अगस्त 2000</b>, क्योंकि यही सरकारी रिकॉर्ड में है।' },
   { topic: 'पंचायतों में महिलाओं को 50% आरक्षण देने वाला पहला राज्य?', a: '2008 की कुछ ख़बरों में उत्तराखंड को पहला राज्य कहा गया', b: 'पंचायती राज मंत्रालय के अनुसार बिहार ने 2006 में ही 50% आरक्षण दे दिया था', take: 'उत्तराखंड को "पहला राज्य" न कहें। यह 2008 में ऐसा करने वाले शुरुआती राज्यों में से एक था।' },
-  { topic: 'नगर निकायों की संख्या', a: 'अब 108 (11 नगर निगम, 46 नगर पालिका, 51 नगर पंचायत); पहले शहरी विकास विभाग की सूची में 107', b: 'जनवरी 2025 की चुनाव सूचना: 100 निकायों में चुनाव (11, 43, 46); बाकी के चुनाव बाद में', take: '"कुल कितने निकाय हैं" और "किनमें चुनाव हुए" अलग सवाल हैं। नए निकाय बनने से कुल संख्या बदलती रहती है।' },
+  { topic: 'नगर निकायों की संख्या', a: 'अब 108 (11 नगर निगम, 46 नगर पालिका, 51 नगर पंचायत)। पहले शहरी विकास विभाग की सूची में 107', b: 'जनवरी 2025 की चुनाव सूचना: 100 निकायों में चुनाव (11, 43, 46)। बाकी के चुनाव बाद में', take: '"कुल कितने निकाय हैं" और "किनमें चुनाव हुए" अलग सवाल हैं। नए निकाय बनने से कुल संख्या बदलती रहती है।' },
   { topic: 'उच्च न्यायालय में न्यायाधीश', a: 'स्वीकृत पद 11 (9 स्थायी, 2 अपर)', b: 'काम कर रहे न्यायाधीश अलग-अलग समय पर 6 से 8 के बीच', take: 'प्रश्न में "स्वीकृत पद" पूछा हो तो 11। काम कर रहे न्यायाधीशों की संख्या तारीख़ के साथ ही सही मानी जाएगी।' },
 ];
 
@@ -198,38 +198,38 @@ export const GLOSSARY: [string, string, string][] = [
 ];
 
 export const SOURCES: { t: string; u: string; tier: 1 | 2 | 3; note?: string }[] = [
-  { tier: 1, t: 'भारत का संविधान (2024 संस्करण, हिंदी-अंग्रेज़ी) — विधायी विभाग, विधि और न्याय मंत्रालय', u: 'https://legislative.gov.in/constitution-of-india' },
-  { tier: 1, t: 'The Uttar Pradesh Reorganisation Act, 2000 (अधि. सं. 29) — India Code', u: 'https://www.indiacode.nic.in/handle/123456789/15644' },
-  { tier: 1, t: 'The Uttaranchal (Alteration of Name) Act, 2006 — India Code', u: 'https://www.indiacode.nic.in/handle/123456789/2047' },
-  { tier: 1, t: 'Uttarakhand Panchayati Raj Act, 2016 (अधि. सं. 11) — India Code', u: 'https://www.indiacode.nic.in/handle/123456789/4679' },
-  { tier: 1, t: 'Uttarakhand Right to Service Act, 2011 (अधि. सं. 20) — India Code', u: 'https://www.indiacode.nic.in/handle/123456789/5035' },
-  { tier: 1, t: 'Uttarakhand Lokayukta Act, 2014 (संशोधित) — उच्च न्यायालय की वेबसाइट पर अधिनियम', u: 'https://highcourtofuttarakhand.gov.in/files/Lokayukta_Act,_2014.pdf' },
-  { tier: 1, t: 'Uttarakhand Official Language Act, 2009 — उच्च न्यायालय की वेबसाइट', u: 'https://highcourtofuttarakhand.gov.in/files/Official_Language_Act,_2009.pdf' },
-  { tier: 1, t: 'Uttarakhand Public Services (Horizontal Reservation for Women) Act, 2022 (अधि. सं. 1, 2023) — India Code', u: 'https://www.indiacode.nic.in/bitstream/123456789/19384/1/women_reservation_2023_engl.pdf' },
-  { tier: 1, t: 'Uttarakhand State Commission for Women Act, 2005 — उच्च न्यायालय की वेबसाइट', u: 'https://highcourtofuttarakhand.gov.in/files/State_Commission_for_Women_Act,_2005.pdf' },
-  { tier: 1, t: 'उत्तराखंड विधानसभा — परिचय, अध्यक्ष', u: 'https://ukvidhansabha.uk.gov.in/?p=345' },
-  { tier: 1, t: 'मुख्य निर्वाचन अधिकारी, उत्तराखंड — निर्वाचन क्षेत्रों की सूचियाँ', u: 'https://ceo.uk.gov.in/pages/view/55-backgroundinformation2009' },
-  { tier: 1, t: 'राज्य निर्वाचन आयोग, उत्तराखंड — परिचय, अधिनियम व नियम', u: 'https://sec.uk.gov.in/?p=345' },
-  { tier: 1, t: 'उत्तराखंड उच्च न्यायालय — परिचय, स्वीकृत पद', u: 'https://highcourtofuttarakhand.gov.in/' },
-  { tier: 1, t: 'न्याय विभाग — उत्तराखंड उच्च न्यायालय न्यायाधीश-सूची (1-12-2025)', u: 'https://cdnbbsr.s3waas.gov.in/s35d6646aad9bcc0be55b2c82f69750387/uploads/2025/12/20251202709717920.pdf' },
-  { tier: 1, t: 'उत्तराखंड लोक सेवा आयोग — संक्षिप्त परिचय', u: 'https://psc.uk.gov.in/brief-introduction' },
-  { tier: 1, t: 'शहरी विकास विभाग, उत्तराखंड — नगरीय निकाय', u: 'https://udd.uk.gov.in/?p=345' },
-  { tier: 1, t: 'लोक भवन (राज्यपाल), उत्तराखंड — प्रेस नोट', u: 'https://governoruk.gov.in/' },
-  { tier: 1, t: 'जनजातीय कार्य मंत्रालय — पाँचवीं अनुसूची के क्षेत्र', u: 'https://tribal.nic.in/Clm.aspx' },
-  { tier: 1, t: 'सर्वोच्च न्यायालय — Special Reference No. 1 of 2025 (2025 INSC 1333), 20 नवंबर 2025', u: 'https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf' },
-  { tier: 1, t: 'पंचायती राज मंत्रालय — राज्य पंचायती राज अधिनियम व महिला आरक्षण', u: 'https://panchayat.gov.in/?p=6663' },
-  { tier: 2, t: 'Indian Kanoon — UP पुनर्गठन अधिनियम धारा 14 (अस्थायी विधानसभा) का पाठ', u: 'https://future.indiankanoon.org/doc/1706517/' },
-  { tier: 2, t: 'Indian Kanoon — Pinki Devi बनाम उत्तराखंड (WP 2302/2019) — दो-संतान नियम', u: 'https://future.indiankanoon.org/doc/176199913/' },
-  { tier: 2, t: 'Indian Kanoon — सर्वोच्च न्यायालय आदेश (SLP 11567/2016), अनु. 356 मामला', u: 'https://future.indiankanoon.org/doc/151502678/' },
-  { tier: 2, t: 'ELAW — Salim v. State of Uttarakhand (PIL 126/2014) सार', u: 'https://elaw.org/resource/salim-v-state-uttarakhand-writ-petition-pil-no126-2014-december-5-2016-and-march-20-2017' },
-  { tier: 3, t: 'LiveLaw — UCC लागू (27 जनवरी 2025); लोकायुक्त PIL (2023)', u: 'https://livelaw.in/news-updates/uniform-civil-code-uttarakhand-first-state-pushkar-dhami-282149' },
-  { tier: 3, t: 'Scroll / The Statesman — भू-कानून संशोधन विधेयक 2025', u: 'https://scroll.in/latest/1079495/uttarakhand-assembly-clears-bill-to-restrict-outsiders-from-buying-agricultural-land' },
-  { tier: 3, t: 'Business Standard / LiveLaw — 2016 का राष्ट्रपति शासन और उच्च न्यायालय का निर्णय', u: 'https://www.livelaw.in/uttarakhand-hc-strikes-presidents-rule-rawat-restored-cm-floor-test-april-29' },
-  { tier: 3, t: 'The Print / Deccan Herald — तीरथ सिंह रावत का त्यागपत्र और अनु. 164(4)', u: 'https://theprint.in/judiciary/what-is-the-constitutional-crisis-that-forced-uttarakhand-cm-tirath-singh-rawat-to-resign/689414' },
-  { tier: 3, t: 'The Week — पंचायती राज अध्यादेश 2025 के प्रमुख संशोधन', u: 'https://www.theweek.in/news/india/2025/08/20/explained-key-amendments-to-uttarakhand-s-panchayati-raj-act.html' },
+  { tier: 1, t: 'भारत का संविधान (2024 संस्करण, हिंदी-अंग्रेज़ी): विधायी विभाग, विधि और न्याय मंत्रालय', u: 'https://legislative.gov.in/constitution-of-india' },
+  { tier: 1, t: 'The Uttar Pradesh Reorganisation Act, 2000 (अधि. सं. 29): India Code', u: 'https://www.indiacode.nic.in/handle/123456789/15644' },
+  { tier: 1, t: 'The Uttaranchal (Alteration of Name) Act, 2006: India Code', u: 'https://www.indiacode.nic.in/handle/123456789/2047' },
+  { tier: 1, t: 'Uttarakhand Panchayati Raj Act, 2016 (अधि. सं. 11): India Code', u: 'https://www.indiacode.nic.in/handle/123456789/4679' },
+  { tier: 1, t: 'Uttarakhand Right to Service Act, 2011 (अधि. सं. 20): India Code', u: 'https://www.indiacode.nic.in/handle/123456789/5035' },
+  { tier: 1, t: 'Uttarakhand Lokayukta Act, 2014 (संशोधित): उच्च न्यायालय की वेबसाइट पर अधिनियम', u: 'https://highcourtofuttarakhand.gov.in/files/Lokayukta_Act,_2014.pdf' },
+  { tier: 1, t: 'Uttarakhand Official Language Act, 2009: उच्च न्यायालय की वेबसाइट', u: 'https://highcourtofuttarakhand.gov.in/files/Official_Language_Act,_2009.pdf' },
+  { tier: 1, t: 'Uttarakhand Public Services (Horizontal Reservation for Women) Act, 2022 (अधि. सं. 1, 2023): India Code', u: 'https://www.indiacode.nic.in/bitstream/123456789/19384/1/women_reservation_2023_engl.pdf' },
+  { tier: 1, t: 'Uttarakhand State Commission for Women Act, 2005: उच्च न्यायालय की वेबसाइट', u: 'https://highcourtofuttarakhand.gov.in/files/State_Commission_for_Women_Act,_2005.pdf' },
+  { tier: 1, t: 'उत्तराखंड विधानसभा: परिचय, अध्यक्ष', u: 'https://ukvidhansabha.uk.gov.in/?p=345' },
+  { tier: 1, t: 'मुख्य निर्वाचन अधिकारी, उत्तराखंड: निर्वाचन क्षेत्रों की सूचियाँ', u: 'https://ceo.uk.gov.in/pages/view/55-backgroundinformation2009' },
+  { tier: 1, t: 'राज्य निर्वाचन आयोग, उत्तराखंड: परिचय, अधिनियम व नियम', u: 'https://sec.uk.gov.in/?p=345' },
+  { tier: 1, t: 'उत्तराखंड उच्च न्यायालय: परिचय, स्वीकृत पद', u: 'https://highcourtofuttarakhand.gov.in/' },
+  { tier: 1, t: 'न्याय विभाग: उत्तराखंड उच्च न्यायालय न्यायाधीश-सूची (1-12-2025)', u: 'https://cdnbbsr.s3waas.gov.in/s35d6646aad9bcc0be55b2c82f69750387/uploads/2025/12/20251202709717920.pdf' },
+  { tier: 1, t: 'उत्तराखंड लोक सेवा आयोग: संक्षिप्त परिचय', u: 'https://psc.uk.gov.in/brief-introduction' },
+  { tier: 1, t: 'शहरी विकास विभाग, उत्तराखंड: नगरीय निकाय', u: 'https://udd.uk.gov.in/?p=345' },
+  { tier: 1, t: 'लोक भवन (राज्यपाल), उत्तराखंड: प्रेस नोट', u: 'https://governoruk.gov.in/' },
+  { tier: 1, t: 'जनजातीय कार्य मंत्रालय: पाँचवीं अनुसूची के क्षेत्र', u: 'https://tribal.nic.in/Clm.aspx' },
+  { tier: 1, t: 'सर्वोच्च न्यायालय: Special Reference No. 1 of 2025 (2025 INSC 1333), 20 नवंबर 2025', u: 'https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf' },
+  { tier: 1, t: 'पंचायती राज मंत्रालय: राज्य पंचायती राज अधिनियम व महिला आरक्षण', u: 'https://panchayat.gov.in/?p=6663' },
+  { tier: 2, t: 'Indian Kanoon: UP पुनर्गठन अधिनियम धारा 14 (अस्थायी विधानसभा) का पाठ', u: 'https://future.indiankanoon.org/doc/1706517/' },
+  { tier: 2, t: 'Indian Kanoon: Pinki Devi बनाम उत्तराखंड (WP 2302/2019), दो-संतान नियम', u: 'https://future.indiankanoon.org/doc/176199913/' },
+  { tier: 2, t: 'Indian Kanoon: सर्वोच्च न्यायालय आदेश (SLP 11567/2016), अनु. 356 मामला', u: 'https://future.indiankanoon.org/doc/151502678/' },
+  { tier: 2, t: 'ELAW: Salim v. State of Uttarakhand (PIL 126/2014) सार', u: 'https://elaw.org/resource/salim-v-state-uttarakhand-writ-petition-pil-no126-2014-december-5-2016-and-march-20-2017' },
+  { tier: 3, t: 'LiveLaw: UCC लागू (27 जनवरी 2025), लोकायुक्त PIL (2023)', u: 'https://livelaw.in/news-updates/uniform-civil-code-uttarakhand-first-state-pushkar-dhami-282149' },
+  { tier: 3, t: 'Scroll / The Statesman: भू-कानून संशोधन विधेयक 2025', u: 'https://scroll.in/latest/1079495/uttarakhand-assembly-clears-bill-to-restrict-outsiders-from-buying-agricultural-land' },
+  { tier: 3, t: 'Business Standard / LiveLaw: 2016 का राष्ट्रपति शासन और उच्च न्यायालय का निर्णय', u: 'https://www.livelaw.in/uttarakhand-hc-strikes-presidents-rule-rawat-restored-cm-floor-test-april-29' },
+  { tier: 3, t: 'The Print / Deccan Herald: तीरथ सिंह रावत का त्यागपत्र और अनु. 164(4)', u: 'https://theprint.in/judiciary/what-is-the-constitutional-crisis-that-forced-uttarakhand-cm-tirath-singh-rawat-to-resign/689414' },
+  { tier: 3, t: 'The Week: पंचायती राज अध्यादेश 2025 के प्रमुख संशोधन', u: 'https://www.theweek.in/news/india/2025/08/20/explained-key-amendments-to-uttarakhand-s-panchayati-raj-act.html' },
 ];
 
-// Research gaps — shown openly on the hub until filled.
+// Research gaps: shown openly on the hub until filled.
 export const GAPS: string[] = [
   'उत्तराखंड लोक सेवा अधिकरण किस मूल कानून से चलता है: उत्तर प्रदेश के 1976 वाले कानून के बदले हुए रूप से, या राज्य के अपने कानून से? राजपत्र से पुष्टि बाकी है।',
   'विधानसभा उपाध्यक्ष का पद 2022 से ख़ाली है, इसकी पुष्टि विधानसभा की आधिकारिक सूची से बाकी है।',

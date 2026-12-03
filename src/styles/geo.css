@@ -22,6 +22,7 @@
 
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 12px 0; }
 .table-wrap table { margin: 0; min-width: 560px; }
+.table-wrap table:not(:has(tr > :nth-child(3))) { min-width: 0; }
 
 /* atlas */
 .atlas { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 10px; margin: 14px 0; }
@@ -33,7 +34,7 @@
 .sysbtn.all { --c: #334155; }
 .atlas-map svg { width: 100%; height: auto; display: block; border-radius: 8px; }
 .atlas-map { min-height: 280px; }
-.atlas-cr { font-size: .72rem; color: var(--muted); margin: 6px 2px 0; }
+.atlas-cr { font-size: .78rem; color: var(--muted); margin: 6px 2px 0; }
 
 /* chapter end */
 .ch-end { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 4px 18px 10px; }

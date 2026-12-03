@@ -27,7 +27,7 @@ const text = `${s.name} ${s.en ?? ''} ${s.aim} ${s.who} ${s.benefit} ${s.ut ?? '
     <dt>🎯 किसके लिए</dt><dd>{s.who}</dd>
     <dt>{central ? '⚙️ क्या है' : '💰 क्या लाभ'}</dt><dd class={central ? '' : 'ben'}>{s.benefit}</dd>
   </dl>
-  {s.ut && <div class="ut"><b>📍 उत्तराखंड में — परीक्षा के तथ्य</b><p>{s.ut}</p></div>}
+  {s.ut && <div class="ut"><b>📍 उत्तराखंड में: परीक्षा के तथ्य</b><p>{s.ut}</p></div>}
   {s.note && <p class="note"><b>ध्यान दें:</b> {s.note}</p>}
   <details class="src"><summary>स्रोत ({s.src.length})</summary>
     <ul>{s.src.map((x) => <li>{x.u ? <a href={x.u} target="_blank" rel="noopener nofollow">{x.t}</a> : x.t}</li>)}</ul>
