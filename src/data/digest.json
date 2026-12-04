@@ -997,125 +997,126 @@
  ],
  "points": [
   {
-   "id": "8a8ad2d6ca",
+   "id": "kjsd03dec26",
    "date": "2026-12-03",
-   "fact": "डॉ. प्रमोद कुमार जैन को पद्म श्री गौरव सम्मान से सम्मानित किया गया।",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 3,
-   "tag": "पद्म श्री गौरव",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Rishikesh News: डॉ. प्रमोद कुमार जैन को मिला पद्म श्री गौरव सम्मान",
-     "link": "https://www.amarujala.com/uttarakhand/rishikesh/dr-pramod-kumar-jain-receives-the-padma-shri-honour-rishikesh-news-c-5-1-drn1027-1125479-2026-12-03",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-03T19:52:37.847Z",
-   "details": [
-    {
-     "k": "समारोह स्थान",
-     "v": "कॉन्स्टीट्यूशन क्लब, नई दिल्ली"
-    },
-    {
-     "k": "समारोह तिथि",
-     "v": "27 नवंबर"
-    },
-    {
-     "k": "सम्मान का आधार",
-     "v": "सामाजिक एवं जनसेवा के क्षेत्र में योगदान"
-    }
-   ],
-   "sum": "जैन समाज के अध्यक्ष डॉ. प्रमोद कुमार जैन को सामाजिक सेवा के योगदान के लिए दिल्ली में पद्म श्री गौरव सम्मान से सम्मानित किया गया।",
-   "quiz": {
-    "q": "डॉ. प्रमोद कुमार जैन को किस स्थान पर आयोजित समारोह में पद्म श्री गौरव सम्मान दिया गया?",
-    "a": "कॉन्स्टीट्यूशन क्लब, नई दिल्ली"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "fc531418d9",
-   "date": "2026-12-03",
-   "fact": "हुनर योजना से अल्पसंख्यक महिलाओं और छात्राओं को कौशल विकास प्रशिक्षण मिलेगा।",
    "cat": "योजना/नीति",
    "imp": 3,
-   "tag": "हुनर योजना",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "मुख्यमंत्री हुनर योजना से अल्पसंख्यक महिलाओं और छात्राओं को मिलेगा कौशल विकास प्रशिक्षण - uttarakhand skill development for minority women students",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjU0pNcUFfOWtxSXVDWDFPcE5nc1hoeVJZMnZSQTZXaDFzTFhFY3N0YnFMM2VJRkZHRDNWX0pPQnlrVGc2VGhaMm1oNXJRTXZIT3hwMEx2X0JueTcwMF9rUDVfU3dMYm9Kb01BVC1n?oc=5",
-     "source": "Head Topics"
-    }
-   ],
-   "added": "2026-12-03T20:45:15.260Z",
+   "tag": "किसान-जवान सम्मान दिवस",
+   "fact": "किसान-जवान सम्मान दिवस-2026 (हाथीबड़कला, देहरादून) पर मुख्यमंत्री धामी ने प्रधानमंत्री फसल बीमा योजना के तहत 1,18,623 से अधिक किसानों के खातों में ₹550.38 करोड़ भेजे और राज्य मौनपालन नीति, मुख्यमंत्री समृद्धि योजना और कृषि उपज की ऑनलाइन खरीद के लिए ई-प्रोक्योरमेंट पोर्टल शुरू किया।",
    "details": [
     {
-     "k": "लाभार्थी वर्ग",
-     "v": "अल्पसंख्यक महिलाएँ और छात्राएँ"
+     "k": "मौनपालन नीति",
+     "v": "₹111.41 करोड़ का कार्यक्रम, मधुमक्खी पालन पर किसानों को 50 से 90 प्रतिशत तक अनुदान"
     },
     {
-     "k": "घोषणाकर्ता",
-     "v": "मुख्यमंत्री ने योजना की घोषणा की"
+     "k": "मुख्यमंत्री समृद्धि योजना",
+     "v": "किसानों को आधुनिक खेती, उपज की गुणवत्ता और बेहतर बाज़ार से जोड़ने का निःशुल्क प्रशिक्षण"
+    },
+    {
+     "k": "सुरक्षा बलों से खरीद",
+     "v": "ITBP के साथ समझौते में स्थानीय कृषि उपज की खरीद का कोटा 25 से बढ़ाकर 50 प्रतिशत, SSB की आठ इकाइयों से फल-सब्ज़ी आपूर्ति का समझौता"
+    },
+    {
+     "k": "सेब भंडारण",
+     "v": "CA स्टोर, छँटाई और ग्रेडिंग इकाइयों के लिए ₹144.55 करोड़ की योजना, व्यक्तिगत किसान को 50% और समूह को 70% अनुदान"
     }
    ],
-   "sum": "मुख्यमंत्री ने हुनर योजना के तहत अल्पसंख्यक महिलाओं व छात्राओं को कौशल प्रशिक्षण देने का निर्णय लिया, जिससे उनका रोजगार‑संधान बढ़ेगा।",
+   "refs": [
+    {
+     "title": "उत्तराखंड के 1.18 लाख किसानों को 550 करोड़ रुपये की फसल बीमा राशि जारी, धामी ने शुरू की नई योजनाएं",
+     "link": "https://hindi.theprint.in/report/crop-insurance-payouts-totaling-rs-550-crore-released-to-1-18-lakh-farmers-in-uttarakhand/1068169/",
+     "source": "ThePrint हिंदी"
+    },
+    {
+     "title": "किसानों के खाते में आए 550 करोड़ रुपये : धामी सरकार ने खोला योजनाओं और सब्सिडी का पिटारा",
+     "link": "https://www.gaonjunction.com/khabar-junction/550-crore-rupees-deposited-in-farmers-accounts-dhami-government-opens-a-plethora-of-schemes-and-subsidies",
+     "source": "Gaon Junction"
+    }
+   ],
    "quiz": {
-    "q": "हुनर योजना के तहत किन समूहों को कौशल विकास प्रशिक्षण मिलेगा?",
-    "a": "अल्पसंख्यक महिलाएँ और छात्राएँ"
+    "q": "3 दिसंबर 2026 को उत्तराखंड में किस अवसर पर राज्य मौनपालन नीति शुरू की गई?",
+    "a": "किसान-जवान सम्मान दिवस-2026"
    },
-   "depth": "headlines"
+   "model": "manual-review",
+   "added": "2026-12-04T05:00:00.000Z"
   },
   {
-   "id": "3e05f103cb",
+   "id": "divy03dec26",
    "date": "2026-12-03",
-   "fact": "मोहान सफारी गेट 15 दिसंबर से खुलेगा, वन विभाग ने तैयारियां तेज कीं।",
-   "cat": "पर्यावरण",
+   "cat": "पुरस्कार/सम्मान",
    "imp": 2,
-   "tag": "मोहान सफारी",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Almora News: मोहान सफारी गेट 15 दिसंबर से खुल सकता है, वन विभाग ने तेज कीं तैयारियां",
-     "link": "https://www.amarujala.com/uttarakhand/almora/mohan-safari-gate-may-open-from-december-15-forest-department-has-stepped-up-preparations-almora-news-c-232-1-alm1019-151736-2026-12-03",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-03T19:52:37.847Z",
+   "tag": "अंतरराष्ट्रीय दिव्यांगजन दिवस",
+   "fact": "अंतरराष्ट्रीय दिव्यांगजन दिवस (3 दिसंबर) पर मुख्यमंत्री धामी ने मुख्य सेवक सदन, देहरादून में 25 प्रतिभाशाली दिव्यांगजनों को राज्य स्तरीय पुरस्कार दिए और समाज कल्याण विभाग की पेंशन योजनाओं के 10 लाख से अधिक लाभार्थियों को नवंबर की पेंशन के ₹148 करोड़ से अधिक एक क्लिक से भेजे।",
    "details": [
     {
-     "k": "बंद होने की वजह",
-     "v": "3 मई को महिपाल सिंह की मौत के बाद 4 मई से बंद"
+     "k": "और",
+     "v": "समाज कल्याण विभाग में चयनित 9 वाहन चालकों को नियुक्ति पत्र"
     },
     {
-     "k": "प्रशिक्षण प्राप्तकर्ता",
-     "v": "40 अभ्यर्थियों को नेचर गाइड का प्रशिक्षण"
-    },
-    {
-     "k": "सुरक्षा व्यवस्था",
-     "v": "करीब नौ किलोमीटर सोलर फेंसिंग और गांवों में सोलर लाइटें"
-    },
-    {
-     "k": "स्थान",
-     "v": "मौलेखाल, अल्मोड़ा जिला",
+     "k": "पृष्ठभूमि",
+     "v": "संयुक्त राष्ट्र ने 1992 से 3 दिसंबर को अंतरराष्ट्रीय दिव्यांगजन दिवस घोषित किया",
      "t": "g"
     }
    ],
-   "sum": "अल्मोड़ा के मोहान सफारी गेट को 15 दिसंबर से फिर खोलने की तैयारी की जा रही है, जिससे स्थानीय लोगों को रोजगार मिलेगा।",
+   "refs": [
+    {
+     "title": "उत्तराखंड: दिव्यांगजनों को 148 करोड़ की पेंशन जारी, सीएम ने 25 प्रतिभाओं को राज्य स्तरीय पुरस्कार से नवाजा",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-148-crore-in-pensions-released-for-persons-with-disabilities-cm-confers-awards-25-individuals-2026-12-03",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "दिव्यांगजन दिवस पर मुख्यमंत्री धामी ने 25 प्रतिभाशाली दिव्यांगजनों को राज्य स्तरीय पुरस्कार से किया सम्मानित",
+     "link": "https://hindi.oneindia.com/news/india/uttarakhand-cm-announces-disability-empowerment-schemes-and-awards-012-1696741.html",
+     "source": "Oneindia Hindi"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-04T05:00:00.000Z"
+  },
+  {
+   "id": "deli03dec26",
+   "date": "2026-12-03",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "परिसीमन विधेयक राज्यसभा",
+   "fact": "राज्यसभा ने 3 दिसंबर 2026 को संविधान (132वाँ संशोधन) विधेयक, परिसीमन (द्वितीय) विधेयक और केंद्रशासित प्रदेश कानून (संशोधन) द्वितीय विधेयक 177 पक्ष और 65 विपक्ष से पारित किए। इससे उत्तराखंड विधानसभा 70 से 105 सीटों की होने और 33% महिला आरक्षण का रास्ता खुला।",
+   "details": [
+    {
+     "k": "आगे",
+     "v": "संविधान संशोधन होने से आधे राज्यों के अनुसमर्थन और राष्ट्रपति की स्वीकृति के बाद लागू, सीटों की सीमाएँ परिसीमन आयोग तय करेगा"
+    },
+    {
+     "k": "उत्तराखंड",
+     "v": "105 सीटों में लगभग 35 महिलाओं के लिए, विधानसभा के विशेष सत्र की चर्चा"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Rajya Sabha passes Delimitation Bill with two-thirds majority, 177 MPs vote in favour",
+     "link": "https://www.onmanorama.com/news/india/2026/12/03/delimitation-bill-rajya-sabha-vote-live.html",
+     "source": "Onmanorama"
+    },
+    {
+     "title": "Parliament Clears Delimitation Package",
+     "link": "https://www.outlookindia.com/national/breaking-news-india-live-updates-parliament-session-delimitation-bill-rajya-sabha-lok-sabha-women-reservation-bill-voting-pm-modi-dmk-india-bloc-amit-shah-ncp-dec-3",
+     "source": "Outlook"
+    }
+   ],
    "quiz": {
-    "q": "मोहान सफारी गेट किस तारीख से फिर खुल सकता है?",
-    "a": "15 दिसंबर"
+    "q": "राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026 किस तारीख को पारित किया?",
+    "a": "3 दिसंबर 2026"
    },
-   "depth": "article"
+   "model": "manual-review",
+   "added": "2026-12-04T05:00:00.000Z"
   },
   {
    "id": "aef2e1fba0",
    "date": "2026-12-03",
-   "fact": "रीप योजना के तहत अब 18‑35 वर्ष के युवाओं को भी उद्यम हेतु 30 % अनुदान मिलेगा।",
+   "fact": "ग्रामीण उद्यम वेग वृद्धि परियोजना (रीप) के तहत अब महिलाओं के साथ 18 से 35 वर्ष के युवाओं को भी अपना उद्यम शुरू करने के लिए 30% अनुदान मिलेगा।",
    "cat": "योजना/नीति",
    "imp": 2,
    "tag": "रीप योजना",
-   "model": "groq/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
      "title": "उत्तराखंड: रीप योजना, अब महिलाओं के साथ ही युवाओं को भी मिलेगा उद्यम शुरू करने के लिए 30% अनुदान",
@@ -1126,12 +1127,8 @@
    "added": "2026-12-03T19:52:37.847Z",
    "details": [
     {
-     "k": "ऋण सीमा",
-     "v": "एक से तीन लाख रुपये"
-    },
-    {
-     "k": "स्वयं की हिस्सेदारी",
-     "v": "उद्यमी को 20% धनराशि स्वयं लगानी होगी"
+     "k": "परियोजना लागत",
+     "v": "एक से तीन लाख रुपये तक के उद्यम, 30% अनुदान, 20% राशि उद्यमी स्वयं लगाएगा, शेष बैंक ऋण"
     }
    ],
    "sum": "रीप योजना में बदलाव के तहत अब 18-35 वर्ष के युवाओं को भी उद्यम हेतु ऋण पर 30% अनुदान मिलेगा।",
@@ -1140,104 +1137,6 @@
     "a": "एक से तीन लाख रुपये"
    },
    "depth": "article"
-  },
-  {
-   "id": "765b9c3b05",
-   "date": "2026-12-03",
-   "fact": "मुख्यमंत्री ने देहरादून में विश्व आपदा प्रबंधन सम्मेलन‑2026 का उद्घाटन किया।",
-   "cat": "पर्यावरण",
-   "imp": 2,
-   "tag": "विश्व आपदा सम्मेलन",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand Chief Minister inaugurates World Disaster Management Summit 2026 in Dehradun",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1pwZ1J1ZUNGdFVkY3NleWVfaTZ2VWdSdnI5NUxSSWdJcVRwTTZMenI1SU5MdTgwZmJPdTBpRUwzZ1B2RnZ0OFdUcGotZVlOSnRmLXNDLV82bm1CZy0yS09YSElQMnVpc08taU4tZV9MTjZ4UzIweTNKZEJSSE13R3h3QlJPZGZ4d0xlei1rSkFUMUx5S3F3N1FWc0h0NFNfSUJUd2pLUFEtdHBqMWpLSVhR?oc=5",
-     "source": "GK Today"
-    }
-   ],
-   "added": "2026-12-03T19:52:37.847Z",
-   "details": [
-    {
-     "k": "सम्मेलन",
-     "v": "World Disaster Management Summit 2026"
-    }
-   ],
-   "quiz": {
-    "q": "विश्व आपदा प्रबंधन सम्मेलन‑2026 का उद्घाटन किसने किया?",
-    "a": "मुख्यमंत्री ने"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "86265513ff",
-   "date": "2026-12-03",
-   "fact": "धामी ने मधुमक्खी पालन नीति और ई‑प्रोक्योरमेंट पोर्टल लॉन्च किया।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "मधुमक्खी पालन नीति",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand Farmers Get Rs 550 Crore Relief As CM Dhami Launches Beekeeping Policy, E-Procurement Portal",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUNZMFFfeWt3bHJtbEJmWHQyZ2t5VWFJcWkwY3ZaNF95a1lCbEk0M3ZMTVBtWXhITUJSRjdtWXZXLUw4OUtiYnhob19rODBsV19Rc1NtVU1DUk5OU3RTMk5ZV0N6cXlsWmMwWm1GLXIyQkpWWVlQN1lxU1REUm10Q2FGOER1YS1pakhkbnppN3lOLWVORzh3YzVQaC1xQUd6QXpWRnd4ZjlsZEMxdV9mZ0ptaXE4QVpnS0FMbXFZM3huWnVxSS1kU21mT1d1NGhab3JMWDRvVnAxbEFmNGVuS3dzd3hIU2xkeVQyRThQV3NxamRfc0FiWi1B0gH_AUFVX3lxTE9mSEtLQXRPemI5cVM5Y1hoVkowMU5HSTM1NkxOOVRsOG9Yb3o3YjhteUxuam9QNFBLamZ6b2Q5ZU9kUFRjMFhaNFlOTlBmb3Rad0JrdXQ5ZFlJNHhzLVBBeHVBNWhVT1dYWVlWQnFfT1U5Mnk3dFEzWDlpdDVXWXYxcVBrRmsyLU51Z2U0ZldEYWxKRlJyc2pDNFIwT0RxM0V0V2lQY3E2eFlkOFlfZFhaZERXTHA5MVdqbkdqU2xPcV80eUlPLWtYUnlYNU4yNGMyWWlMdVJUUTlKbFc0NFhRWUkzSzY4c2FCQ2x6VnBuREhGa1AyTUxpQ3lTdE5OVQ?oc=5",
-     "source": "Asianet Newsable"
-    }
-   ],
-   "added": "2026-12-03T19:52:37.847Z",
-   "details": [
-    {
-     "k": "राशि",
-     "v": "550 करोड़ रुपये"
-    },
-    {
-     "k": "लाभार्थी",
-     "v": "किसानों को"
-    }
-   ],
-   "sum": "धामी ने मधुमक्खी पालन नीति और ई‑प्रोक्योरमेंट पोर्टल लॉन्च किया, जिससे किसानों को 550 करोड़ रुपये की राहत मिली।",
-   "quiz": {
-    "q": "धामी ने किस नई नीति का शुभारम्भ किया?",
-    "a": "मधुमक्खी पालन नीति"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "12775bd235",
-   "date": "2026-12-03",
-   "fact": "धामी ने किसानों को 550 करोड़ की फसल बीमा क्षतिपूर्ति राहत प्रदान की।",
-   "cat": "अर्थव्यवस्था",
-   "imp": 2,
-   "tag": "फसल बीमा राहत",
-   "model": "groq/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड के 1.18 लाख किसान खातों में आएंगे ₹550 करोड़: पहली बार एक साथ मिलेगी फसल बीमा क्षतिपूर्ति; धामी क...",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0pLMnoyRDdpb1JmUTdaZGduWVVlMGp4eDczM0VpQ0xhSFRVWFF1UF9aWmNadVBYaU1GdkJUZENpQlJnY0IwUUhhNzZpUXNnUEhIVDlLX0s3SHZqcXZtLWxQVkRWWkdSNUJZTExwSFFOZlNRWXB4STZ4bzgySVJ4NEJ6SkkwZ0xZcU9LVVNJZVhYY2FZX2pkOTdGVFZNb1BWcUx1aGk1dDdsWGVwd1NkdlpSTGZuaTU1MUVVNnlzZU5lMElZTkHSAcsBQVVfeXFMTWpmNEdaaExfZ05ha2dMNXByT3lObXoySmt5T09pMHN4clJ2OHNMRXdMTkFoMFlBWGJNaFNQS1B0Q2Z6Z0lzRngzdjduVzMyUVBaNG9nX3V6VGVjcXhOVnhnbEp0NXRhUHhQN1BSNXNVbklWU0w5aTFXb1ZXR1F1ZzIyUVQ4OU05MWlCTTFOcWUyc0c2REJrLTUwbWJCdEdOanFJaUJSRVR0TTZVaF9BR2VseF9kZUZRbHptX2xWYnFfalJ2ZkFyLTFKTnc?oc=5",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "उत्तराखंड के किसानों को मिली 550 करोड़ की सौगात, धामी ने शुरू की नई योजनाएं",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUjJBbG5Tcm0zUkdvRW43ZFI5elhuUU4xOWpqY3hleDlJTUM3bFlnSG5BNFYtMlI1NHdzNHlWYXRaUlpwMmdVZE1QWlJqc29wTE5JUjIwVGFTb3hoNHg4M0NqRUpvQmM4aDFYakpmampWOExndTBSZlNXczg3bDhuVUhyVnNSa2VmeXU1cTRVTjEwVVRoZmhhZVdoSkhkd1FCWGpqVkV6amx3amk4d3prWXVfUjgta3VvQTNEYnd5SQ?oc=5",
-     "source": "Jagran"
-    }
-   ],
-   "added": "2026-12-03T19:52:37.847Z",
-   "details": [
-    {
-     "k": "लाभार्थी",
-     "v": "1.18 लाख किसान"
-    },
-    {
-     "k": "भुगतान विधि",
-     "v": "डायरेक्ट बेनिफिट ट्रांसफर (DBT)"
-    }
-   ],
-   "quiz": {
-    "q": "धामी ने किसानों को कितनी फसल बीमा राशि प्रदान की?",
-    "a": "550 करोड़"
-   },
-   "depth": "headlines"
   },
   {
    "id": "35ef17f666",
@@ -1547,7 +1446,7 @@
     },
     {
      "k": "स्थिति",
-     "v": "2 दिसंबर को राज्यसभा में चर्चा शुरू हुई, वहाँ भी दो-तिहाई बहुमत ज़रूरी, अप्रैल 2026 में 131वाँ संशोधन विधेयक लोकसभा में गिर गया था"
+     "v": "राज्यसभा ने 3 दिसंबर 2026 को तीनों विधेयक 177 पक्ष और 65 विपक्ष से पारित किए, इसके बाद संसद के दोनों सदन अनिश्चितकाल के लिए स्थगित, अप्रैल 2026 में 131वाँ संशोधन विधेयक लोकसभा में गिर गया था"
     }
    ],
    "refs": [
