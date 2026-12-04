@@ -48,10 +48,10 @@ const news = points().slice(0, 5);
 const caDay = news[0]?.date;
 
 const paths = [
-  { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: '293 पद, आवेदन 11 दिसंबर से' },
-  { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: 'प्रारंभिक 27 दिसंबर' },
-  { href: '/exams/uttarakhand-police-si/', t: 'पुलिस SI', s: 'उत्तराखंड खंड की तैयारी' },
-  { href: '/hindi/', t: 'सामान्य हिंदी', s: `${hindiLive.length} अध्याय, नया` },
+  { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: '293 पद, आवेदन 11 दिसंबर से', te: 'UKSSSC Graduate Level', se: '293 posts, apply from 11 Dec' },
+  { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: 'Prelims on 27 Dec' },
+  { href: '/exams/uttarakhand-police-si/', t: 'पुलिस SI', s: 'उत्तराखंड खंड की तैयारी', te: 'Police SI', se: 'Uttarakhand GK section' },
+  { href: '/hindi/', t: 'सामान्य हिंदी', s: `${hindiLive.length} अध्याय, नया`, te: 'General Hindi', se: `${hindiLive.length} chapters, new` },
 ];
 
 const gk: [string, string, string][] = [
@@ -108,20 +108,20 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
   <section class="hero" aria-labelledby="hero-h">
     <div class="hw hero-grid">
       <div class="hero-main">
-        <p class="hero-pre">UKSSSC, UKPSC और उत्तराखंड की हर सरकारी परीक्षा के लिए</p>
-        <h1 id="hero-h" class="dsp"><span>पहाड़ की परीक्षा,</span> <span>पहाड़ जैसी तैयारी</span></h1>
-        <p class="hero-sub">उत्तराखंड GK, सामान्य हिंदी, पिछले प्रश्नपत्र, रोज़ की करेंट अफेयर्स और क्विज़। सब हिंदी में, सब मुफ्त।</p>
+        <p class="hero-pre"><span class="hi-only">UKSSSC, UKPSC और उत्तराखंड की हर सरकारी परीक्षा के लिए</span><span class="en-only notranslate" translate="no" lang="en">For UKSSSC, UKPSC and every Uttarakhand government exam</span></p>
+        <h1 id="hero-h" class="dsp"><span class="hi-only"><span class="ln">पहाड़ की परीक्षा,</span> <span class="ln hl">पहाड़ जैसी तैयारी</span></span><span class="en-only notranslate" translate="no" lang="en"><span class="ln">Pahad Pariksha:</span> <span class="ln hl">preparation as solid as the Himalaya</span></span></h1>
+        <p class="hero-sub"><span class="hi-only">उत्तराखंड GK, सामान्य हिंदी, पिछले प्रश्नपत्र, रोज़ की करेंट अफेयर्स और क्विज़। सब हिंदी में, सब मुफ्त।</span><span class="en-only notranslate" translate="no" lang="en">Uttarakhand GK, General Hindi, previous papers, daily current affairs and quizzes. All in Hindi, all free.</span></p>
         <form class="find" action="/search/" method="get" role="search">
           <label for="q" class="sr">पूरी साइट में खोजें</label>
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
           <input id="q" name="q" type="search" placeholder="चिपको आंदोलन, संधि, पटवारी सिलेबस…" autocomplete="off" enterkeyhint="search" />
           <button type="submit">खोजें</button>
         </form>
-        <p class="paths-l" id="paths-l">अपनी परीक्षा चुनें</p>
+        <p class="paths-l" id="paths-l"><span class="hi-only">अपनी परीक्षा चुनें</span><span class="en-only notranslate" translate="no" lang="en">Pick your exam</span></p>
         <ul class="paths" aria-labelledby="paths-l">
-          {paths.map((p) => <li><a href={p.href}><b>{p.t}</b><small>{p.s}</small></a></li>)}
+          {paths.map((p) => <li><a href={p.href}><b><span class="hi-only">{p.t}</span><span class="en-only notranslate" translate="no" lang="en">{p.te}</span></b><small><span class="hi-only">{p.s}</span><span class="en-only notranslate" translate="no" lang="en">{p.se}</span></small></a></li>)}
         </ul>
-        <p class="hero-count">{fmtN(chapters)}+ अध्याय, {fmtN(quizTotal)} क्विज़ प्रश्न और UKPSC के {fmtN(PS.total)} पिछले प्रश्न, उत्तर और व्याख्या के साथ।</p>
+        <p class="hero-count"><span class="hi-only">{fmtN(chapters)}+ अध्याय, {fmtN(quizTotal)} क्विज़ प्रश्न और UKPSC के {fmtN(PS.total)} पिछले प्रश्न, उत्तर और व्याख्या के साथ।</span><span class="en-only notranslate" translate="no" lang="en">{fmtN(chapters)}+ chapters, {fmtN(quizTotal)} quiz questions and {fmtN(PS.total)} UKPSC previous questions with answers and explanations.</span></p>
       </div>
 
       <aside class="ahead" aria-labelledby="ahead-h">
@@ -249,6 +249,14 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
 </Base>
 
 <script is:inline>
+  // translated page: hand-written English search hint (Google renders संधि as "Treaty")
+  (function () {
+    var q = document.getElementById('q'), h = document.documentElement;
+    function sync() { if (q) q.placeholder = h.classList.contains('translated-ltr') ? 'Chipko Movement, Sandhi, Patwari syllabus…' : 'चिपको आंदोलन, संधि, पटवारी सिलेबस…'; }
+    new MutationObserver(sync).observe(h, { attributes: true, attributeFilter: ['class'] }); sync();
+  })();
+</script>
+<script is:inline>
   // keep "आगे क्या है" honest between rebuilds: recount days, drop past rows
   (function () {
     var M = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
@@ -279,8 +287,9 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
   .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 44px; padding-bottom: 8px; }
   .hero-pre { margin: 0 0 10px; color: #a7d3c2; font-size: .98rem; }
   .hero h1 { margin: 0; color: #fff; font-size: clamp(2.6rem, 7.4vw, 5.4rem); line-height: 1.12; border: 0; }
-  .hero h1 span { display: block; }
-  .hero h1 span + span { color: var(--mari); }
+  .hero h1 .ln { display: block; }
+  .hero h1 .hl { color: var(--mari); }
+  :global(html.translated-ltr) .hero h1 { font-size: clamp(2.2rem, 6vw, 4.4rem); }
   .hero-sub { margin: 18px 0 22px; max-width: 34em; font-size: 1.08rem; color: #d3e8df; }
   .find { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 16px; padding: 6px 6px 6px 16px; max-width: 600px; color: var(--mut); box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .55); }
   .find input { flex: 1; min-width: 0; border: 0; font: inherit; font-size: 1.05rem; padding: 10px 0; color: var(--ink2); background: transparent; }
