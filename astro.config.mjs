@@ -10,7 +10,7 @@ const MOVED = new Set(['/gk/uttarakhand-rivers/', '/gk/uttarakhand-districts/', 
 export default defineConfig({
   site: 'https://pahadpariksha.in',
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [
     sitemap({
       filter: (page) => !page.includes('/404') && !page.includes('/search/') && !THIN.has(page) && !MOVED.has(page),

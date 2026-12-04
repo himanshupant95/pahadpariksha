@@ -373,3 +373,12 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Layout: src/layouts/HindiChapter.astro + src/styles/hindi.css (indigo hero with glyph watermark, sticky TOC, rule cards, .cw wrong/right, .vs sentence rows, .idc idiom cards, .flip, .key).
 - Each chapter: numbered h2 (`<span class="n">N</span>`), MatchSeries (12), Quiz (15) in src/data/quizzes/hindi-*.json, wired in quiz-index.ts (group 'सामान्य हिंदी') and related.ts.
 - Live: sandhi, samas, vartani-vakya-shuddhi, muhavare-lokoktiyan. Next: shabd-bhandar (5) onward.
+
+## Home page redesign (Dec 2026)
+- src/pages/index.astro uses `<Base bleed>`: main has no .wrap, header turns deodar (#0f3b2c) to merge with the hero. Page sets its own `.hw` container (1160px).
+- Tokens (on `main.bleed`): --deo #0f3b2c, --geru #a3301c (Aipan), --snow #f5f8f6, --glacier #dcefea, --mari #f4b400.
+- Headings with class `.dsp` use "Anek Display" = public/fonts/anek-display.woff2 (~9 KB, preloaded). It contains ONLY the glyphs of current .dsp text + digits + Hindi months. After changing any .dsp text: `npm run build && python3 scripts/display-font.py && npm run build` (script verifies shaping against the full font with HarfBuzz; needs fonttools brotli uharfbuzz).
+- Ridgeline SVG (Kamet 7,756 m, Nanda Devi 7,816 m, Panchachuli 6,904 m) is generated in frontmatter; draws once, off under reduced motion.
+- "आगे क्या है" = MILESTONES (hand-added UKSSSC dates) + UKPSC_CAL; browser recounts days and drops past rows. Add new exam dates there.
+- astro.config: build.inlineStylesheets 'always' (sitewide, removes render-blocking CSS). WebSite schema now has SearchAction (/search/?q=).
+- Lighthouse (local, gzip): mobile 100/100/100/100.
