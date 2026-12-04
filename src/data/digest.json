@@ -993,7 +993,10 @@
   "18dd46287bcf",
   "a2f250687e0c",
   "19d78d6439ce",
-  "699d35ec95fc"
+  "699d35ec95fc",
+  "e4085e8158da",
+  "3ce3d2aaf27d",
+  "d8732130af8e"
  ],
  "points": [
   {
@@ -1041,39 +1044,6 @@
    "added": "2026-12-04T05:00:00.000Z"
   },
   {
-   "id": "divy03dec26",
-   "date": "2026-12-03",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 2,
-   "tag": "अंतरराष्ट्रीय दिव्यांगजन दिवस",
-   "fact": "अंतरराष्ट्रीय दिव्यांगजन दिवस (3 दिसंबर) पर मुख्यमंत्री धामी ने मुख्य सेवक सदन, देहरादून में 25 प्रतिभाशाली दिव्यांगजनों को राज्य स्तरीय पुरस्कार दिए और समाज कल्याण विभाग की पेंशन योजनाओं के 10 लाख से अधिक लाभार्थियों को नवंबर की पेंशन के ₹148 करोड़ से अधिक एक क्लिक से भेजे।",
-   "details": [
-    {
-     "k": "और",
-     "v": "समाज कल्याण विभाग में चयनित 9 वाहन चालकों को नियुक्ति पत्र"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "संयुक्त राष्ट्र ने 1992 से 3 दिसंबर को अंतरराष्ट्रीय दिव्यांगजन दिवस घोषित किया",
-     "t": "g"
-    }
-   ],
-   "refs": [
-    {
-     "title": "उत्तराखंड: दिव्यांगजनों को 148 करोड़ की पेंशन जारी, सीएम ने 25 प्रतिभाओं को राज्य स्तरीय पुरस्कार से नवाजा",
-     "link": "https://www.amarujala.com/dehradun/uttarakhand-148-crore-in-pensions-released-for-persons-with-disabilities-cm-confers-awards-25-individuals-2026-12-03",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "दिव्यांगजन दिवस पर मुख्यमंत्री धामी ने 25 प्रतिभाशाली दिव्यांगजनों को राज्य स्तरीय पुरस्कार से किया सम्मानित",
-     "link": "https://hindi.oneindia.com/news/india/uttarakhand-cm-announces-disability-empowerment-schemes-and-awards-012-1696741.html",
-     "source": "Oneindia Hindi"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-04T05:00:00.000Z"
-  },
-  {
    "id": "deli03dec26",
    "date": "2026-12-03",
    "cat": "प्रशासन",
@@ -1106,6 +1076,72 @@
     "q": "राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026 किस तारीख को पारित किया?",
     "a": "3 दिसंबर 2026"
    },
+   "model": "manual-review",
+   "added": "2026-12-04T05:00:00.000Z"
+  },
+  {
+   "id": "ac6669c42f",
+   "date": "2026-12-03",
+   "fact": "उत्तराखंड उच्च न्यायालय ने वन विभाग के दैनिक वेतन कर्मचारियों के नियमितीकरण और बकाया वेतन के भुगतान को मंजूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "उच्च न्यायालय नियमितीकरण",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "High Court of Uttarakhand Allows Writ Petitions for Regularization of Daily Wage Employees in Forest Department. Court directed consideration of regularization and payment of back wages in accordance with Supreme Court's judgment and Recruitment Rule",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CeFp2eUVHQTFVUXhRNHNWMVFFdDVzWl9vRXZrZElNTUZOZnhqeTJjc2tVeDcza2FTWkJVZm5kXzJjV3YwLXJmWHl1NzJ6MjBZeHdMOXBGZ0NYZzMwWW9PdGxkZkk1QQ?oc=5",
+     "source": "Lawtext"
+    }
+   ],
+   "added": "2026-12-04T10:27:08.094Z",
+   "details": [
+    {
+     "k": "आदेश का आधार",
+     "v": "सुप्रीम कोर्ट के पूर्व निर्णय के अनुरूप"
+    },
+    {
+     "k": "भर्ती नियम",
+     "v": "भर्ती नियम के अनुसार नियमितीकरण पर विचार किया गया"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "उत्तराखंड उच्च न्यायालय का गठन 2000 में हुआ",
+     "t": "g"
+    }
+   ],
+   "depth": "headlines"
+  },
+  {
+   "id": "divy03dec26",
+   "date": "2026-12-03",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "अंतरराष्ट्रीय दिव्यांगजन दिवस",
+   "fact": "अंतरराष्ट्रीय दिव्यांगजन दिवस (3 दिसंबर) पर मुख्यमंत्री धामी ने मुख्य सेवक सदन, देहरादून में 25 प्रतिभाशाली दिव्यांगजनों को राज्य स्तरीय पुरस्कार दिए और समाज कल्याण विभाग की पेंशन योजनाओं के 10 लाख से अधिक लाभार्थियों को नवंबर की पेंशन के ₹148 करोड़ से अधिक एक क्लिक से भेजे।",
+   "details": [
+    {
+     "k": "और",
+     "v": "समाज कल्याण विभाग में चयनित 9 वाहन चालकों को नियुक्ति पत्र"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "संयुक्त राष्ट्र ने 1992 से 3 दिसंबर को अंतरराष्ट्रीय दिव्यांगजन दिवस घोषित किया",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड: दिव्यांगजनों को 148 करोड़ की पेंशन जारी, सीएम ने 25 प्रतिभाओं को राज्य स्तरीय पुरस्कार से नवाजा",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-148-crore-in-pensions-released-for-persons-with-disabilities-cm-confers-awards-25-individuals-2026-12-03",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "दिव्यांगजन दिवस पर मुख्यमंत्री धामी ने 25 प्रतिभाशाली दिव्यांगजनों को राज्य स्तरीय पुरस्कार से किया सम्मानित",
+     "link": "https://hindi.oneindia.com/news/india/uttarakhand-cm-announces-disability-empowerment-schemes-and-awards-012-1696741.html",
+     "source": "Oneindia Hindi"
+    }
+   ],
    "model": "manual-review",
    "added": "2026-12-04T05:00:00.000Z"
   },
@@ -6353,5 +6389,5 @@
    "sum": "मुख्यमंत्री धामी ने ₹805 करोड़ से अधिक की स्वीकृति दी, जिसमें UJVNL के छह बाँधों और बैराजों की सुरक्षा के लिए विश्व बैंक पोषित परियोजना में ₹398.30 करोड़ शामिल हैं।"
   }
  ],
- "updated": "2026-12-03T22:10:39.105Z"
+ "updated": "2026-12-04T10:27:13.773Z"
 }
