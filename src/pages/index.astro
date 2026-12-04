@@ -321,9 +321,9 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
   .peak text { fill: #cfe7dd; font-size: 15px; font-family: 'Noto Sans Devanagari', system-ui, sans-serif; font-weight: 600; }
   .peak tspan { fill: #8fbfad; font-weight: 400; }
   @media (prefers-reduced-motion: no-preference) {
-    .rl { stroke-dashoffset: 1; animation: draw 2.4s cubic-bezier(.3, .6, .2, 1) forwards; }
-    .r1 { animation-delay: .15s; } .r2 { animation-delay: .3s; } .r3 { animation-delay: .45s; }
-    .peak { opacity: 0; animation: up .6s 1.6s forwards; }
+    .rl { stroke-dashoffset: 1; animation: draw 1s cubic-bezier(.3, .6, .2, 1) forwards; }
+    .r1 { animation-delay: .08s; } .r2 { animation-delay: .16s; } .r3 { animation-delay: .24s; }
+    .peak { opacity: 0; animation: up .3s .9s forwards; }
   }
   @keyframes draw { to { stroke-dashoffset: 0; } }
   @keyframes up { to { opacity: 1; } }
