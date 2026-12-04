@@ -1,0 +1,99 @@
+---
+// "सामान्य हिंदी" chapter template (hub /hindi/). Own visual system (src/styles/hindi.css): indigo hero with a large
+// Devanagari watermark, sticky TOC, fact strip, chapter navigation. Content goes in the slot.
+import Base from './Base.astro';
+import '../styles/boxes.css';
+import '../styles/hindi.css';
+import { SITE } from '../data/site';
+import { HSERIES, HCHAPTERS, hHref } from '../data/hindi';
+
+interface Toc { id: string; label: string }
+interface Fact { k: string; v: string }
+interface Props {
+  slug: string; title: string; description: string; sub: string; glyph: string;
+  published: string; updated?: string; toc: Toc[]; facts: Fact[]; minutes: number;
+  faq?: { q: string; a: string }[]; sources: { label: string; url?: string }[];
+}
+const p = Astro.props;
+const me = HCHAPTERS.find((c) => c.slug === p.slug)!;
+const live = HCHAPTERS.filter((c) => c.live);
+const i = live.findIndex((c) => c.slug === p.slug);
+const prev = i > 0 ? live[i - 1] : undefined;
+const next = i >= 0 && i < live.length - 1 ? live[i + 1] : undefined;
+const soon = HCHAPTERS.find((c) => !c.live);
+const updated = p.updated ?? p.published;
+const url = new URL(Astro.url.pathname, SITE.url).href;
+const fmt = (d: string) => new Date(d).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+const schema: Record<string, unknown>[] = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, inLanguage: 'hi-IN',
+    datePublished: p.published, dateModified: updated, mainEntityOfPage: url,
+    about: { '@type': 'Thing', name: `Hindi grammar: ${me.title}` },
+    isPartOf: { '@type': 'CreativeWorkSeries', name: 'सामान्य हिंदी (General Hindi)', url: SITE.url + HSERIES.href },
+    educationalLevel: 'UKSSSC, UKPSC', learningResourceType: 'chapter',
+    author: { '@type': 'Person', name: SITE.author.nameEn, url: SITE.url + SITE.author.url },
+    publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png' } } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'सामान्य हिंदी', item: SITE.url + HSERIES.href },
+    { '@type': 'ListItem', position: 3, name: me.title, item: url } ] },
+];
+if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+---
+<Base title={p.title} description={p.description} ogType="article" schema={schema}>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>सामान्य हिंदी</a> › <span>{me.title}</span></nav>
+
+  <header class="hh">
+    <span class="hh-glyph" aria-hidden="true">{p.glyph}</span>
+    <div class="hh-in">
+      <p class="hh-chips">
+        <a href={HSERIES.href} class="hh-chip">सामान्य हिंदी · अध्याय {me.part}</a>
+        <span class="hh-chip soft">UKSSSC समूह ग · 20 अंक</span>
+        <span class="hh-chip soft">⏱ {p.minutes} मिनट</span>
+      </p>
+      <h1>{me.title}</h1>
+      <p class="hh-sub">{p.sub}</p>
+      <p class="hh-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a> · अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
+    </div>
+  </header>
+
+  <div class="hg">
+    <aside class="h-toc" aria-label="इस पेज पर">
+      <details open id="toc-details">
+        <summary>इस पेज पर</summary>
+        <ol>{p.toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol>
+      </details>
+      <script is:inline>if (matchMedia('(max-width: 900px)').matches) document.getElementById('toc-details').removeAttribute('open');</script>
+    </aside>
+
+    <article class="h-body">
+      <section class="h-facts" id="ek-nazar">
+        <h2>एक नज़र में</h2>
+        <dl>{p.facts.map((f) => <div><dt>{f.k}</dt><dd set:html={f.v} /></div>)}</dl>
+      </section>
+
+      <slot />
+
+      {p.faq && p.faq.length > 0 && (
+        <section id="faq">
+          <h2>अक्सर पूछे जाने वाले सवाल</h2>
+          {p.faq.map((f) => (<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
+        </section>
+      )}
+
+      <nav class="h-nav" aria-label="सामान्य हिंदी के अध्याय">
+        <p class="h-nav-t"><a href={HSERIES.href}>सामान्य हिंदी</a>: {HSERIES.tagline}</p>
+        <div class="h-nav-row">
+          {prev ? <a class="h-nb" href={hHref(prev)}><small>← अध्याय {prev.part}</small><strong>{prev.title}</strong></a> : <span />}
+          {next ? <a class="h-nb nx" href={hHref(next)}><small>अध्याय {next.part} →</small><strong>{next.title}</strong></a>
+            : soon ? <span class="h-nb nx soon"><small>अध्याय {soon.part}, जल्द</small><strong>{soon.title}</strong></span> : <span />}
+        </div>
+      </nav>
+
+      <section id="srot" class="h-src">
+        <h2>स्रोत</h2>
+        <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण ग़लत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+      </section>
+    </article>
+  </div>
+</Base>

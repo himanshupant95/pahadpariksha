@@ -367,3 +367,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Commons thumbnails: only standard widths work now (330/500/960 OK, 360 FAILS). Portrait cards use 330px.
 - Anil Chauhan was CDS 30.09.2022 to 30.05.2026; Gen N.S. Raja Subramani is the 3rd CDS. Pauri district page wording "दूसरे CDS" is still correct.
 - Wired: quiz-index (QUIZ_URL + QUIZ_GROUPS vishesh), related.ts (labels, own lists, backlinks from freedom-struggle, statehood, disasters, culture 2, economy), /gk/ hub cards, homepage latest, LSS unit 6 (vibhutiyan card) and unit 10 (shiksha card), economy page link.
+
+## सामान्य हिंदी series (/hindi/), Dec 2026
+- Data: src/data/hindi.ts (HCHAPTERS, set `live: true` when a chapter ships; hub, prev/next and UKSSSC block read it).
+- Layout: src/layouts/HindiChapter.astro + src/styles/hindi.css (indigo hero with glyph watermark, sticky TOC, rule cards, .cw wrong/right, .vs sentence rows, .idc idiom cards, .flip, .key).
+- Each chapter: numbered h2 (`<span class="n">N</span>`), MatchSeries (12), Quiz (15) in src/data/quizzes/hindi-*.json, wired in quiz-index.ts (group 'सामान्य हिंदी') and related.ts.
+- Live: sandhi, samas, vartani-vakya-shuddhi, muhavare-lokoktiyan. Next: shabd-bhandar (5) onward.

@@ -1,0 +1,27 @@
+// "सामान्य हिंदी" series (pillar: /hindi/). UKSSSC graduate level and other Group C exams: 20 of 100 marks.
+// Chapters follow the official UKSSSC graduate-level syllabus (approved 25 Aug 2026), section 01 सामान्य हिंदी.
+// Set `live: true` when a chapter ships. Standard references: कामता प्रसाद गुरु (हिंदी व्याकरण), NCERT व्याकरण,
+// केंद्रीय हिंदी निदेशालय की मानक वर्तनी। Where books differ, the page says so.
+
+export const HSERIES = {
+  name: 'सामान्य हिंदी',
+  tagline: '20 अंक, जो पूरी तैयारी से पक्के होते हैं',
+  href: '/hindi/',
+};
+
+export interface HChapter { part: number; slug: string; title: string; syl: string; hook: string; icon: string; live?: boolean }
+
+export const HCHAPTERS: HChapter[] = [
+  { part: 1, slug: 'sandhi', title: 'संधि और संधि-विच्छेद', syl: 'संधि एवं संधि विच्छेद', hook: 'स्वर, व्यंजन और विसर्ग संधि के सारे नियम, सूत्र और जाल', icon: 'अ+इ', live: true },
+  { part: 2, slug: 'samas', title: 'समास और समास-विग्रह', syl: 'शब्द संरचना: समास', hook: 'छह समास, पहचान की एक कुंजी और एक शब्द के दो समास', icon: 'नील+कंठ', live: true },
+  { part: 3, slug: 'vartani-vakya-shuddhi', title: 'वर्तनी और वाक्य-शुद्धि', syl: 'हिंदी वर्तनी, विराम चिह्न, वाक्य-शुद्धि', hook: 'मानक वर्तनी, 60 अशुद्ध-शुद्ध शब्द और वाक्य की सात आम गलतियाँ', icon: 'शुद्ध', live: true },
+  { part: 4, slug: 'muhavare-lokoktiyan', title: 'मुहावरे और लोकोक्तियाँ', syl: 'मुहावरे एवं लोकोक्तियाँ', hook: 'अंगों से जुड़े मुहावरे, 30 लोकोक्तियाँ, अर्थ और प्रयोग', icon: 'नौ दो ग्यारह', live: true },
+  { part: 5, slug: 'shabd-bhandar', title: 'शब्द-भंडार', syl: 'तत्सम, तद्भव, देशज, आगत, पर्यायवाची, विलोम, अनेकार्थी', hook: 'शब्दों के स्रोत और अर्थ के आधार पर भेद', icon: 'शब्द' },
+  { part: 6, slug: 'shabd-sanrachna', title: 'संज्ञा से क्रिया तक, उपसर्ग और प्रत्यय', syl: 'संज्ञा, सर्वनाम, विशेषण, क्रिया, लिंग, वचन, कारक, उपसर्ग, प्रत्यय', hook: 'शब्द रचना और व्याकरण के भेद', icon: 'पद' },
+  { part: 7, slug: 'varn-vichar', title: 'हिंदी भाषा, देवनागरी और वर्ण-विचार', syl: 'भाषा, बोलियाँ, देवनागरी, वर्ण और ध्वनि', hook: 'हिंदी का विकास, पहाड़ी बोलियाँ और स्वर-व्यंजन', icon: 'क' },
+  { part: 8, slug: 'vakya-parichay', title: 'वाक्य परिचय', syl: 'वाक्य की परिभाषा, अंग, प्रकार', hook: 'सरल, संयुक्त और मिश्र वाक्य', icon: 'वाक्य' },
+  { part: 9, slug: 'patra-lekhan', title: 'पत्र-लेखन और कार्यालयी हिंदी', syl: 'टिप्पण, प्रारूपण, विज्ञप्ति, सरकारी और अर्धसरकारी पत्र', hook: 'सरकारी पत्रों के प्रारूप और भेद', icon: 'पत्र' },
+  { part: 10, slug: 'jansanchar-computer', title: 'जनसंचार और हिंदी में कंप्यूटर', syl: 'जनसंचार के माध्यम, हिंदी में कंप्यूटर का अनुप्रयोग', hook: 'माध्यम, यूनिकोड और हिंदी टाइपिंग', icon: 'यूनिकोड' },
+];
+
+export const hHref = (c: HChapter) => `/hindi/${c.slug}/`;
