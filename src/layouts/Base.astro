@@ -188,7 +188,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
         if (!i.dataset.retry && /wikimedia\.org/.test(i.currentSrc || i.src)) {
           i.dataset.retry = '1';
           i.removeAttribute('srcset');
-          i.src = (i.currentSrc || i.src).replace('://thumb.', '://upload.').replace(/\/(?:1280|1920|3840)px-/, '/960px-');
+          i.src = (i.currentSrc || i.src).replace('://thumb.', '://upload.').replace(/\/(?:1280|1920|3840)px-/, '/' + 960 + 'px-');
         } else {
           i.classList.add('img-failed');
         }

@@ -102,7 +102,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <section id="sources" class="d-sources">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name}: https://pahadpariksha.in/polity/${p.slug}/`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य ग़लत लगे तो स्रोत के साथ बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name}: https://pahadpariksha.in/polity/${p.slug}/`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य ग़लत लगे तो स्रोत के साथ बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
       </section>
     </article>
   </div>

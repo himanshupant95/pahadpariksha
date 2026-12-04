@@ -277,7 +277,7 @@ const mustCount = ARTICLES.filter((a) => a.lvl === 'must').length;
     <h3>स्रोतों की सूची</h3>
     <p class="muted" style="font-size:.85rem"><span class="tierlbl t1">स्तर 1</span> संविधान, कानून, सरकारी और अदालत की वेबसाइटें। <span class="tierlbl t2">स्तर 2</span> कानूनी डेटाबेस और शोध। <span class="tierlbl t3">स्तर 3</span> भरोसेमंद अख़बार, सिर्फ़ संदर्भ के लिए।</p>
     <ul class="src-list">{SOURCES.map((s) => <li><span class={`tierlbl t${s.tier}`}>स्तर {s.tier}</span><a href={s.u} target="_blank" rel="noopener nofollow">{s.t}</a></li>)}</ul>
-    <p class="report"><a class="report-btn" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`उत्तराखंड राजव्यवस्था: ${url}`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य ग़लत लगे तो स्रोत के साथ हमें बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+    <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`उत्तराखंड राजव्यवस्था: ${url}`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य ग़लत लगे तो स्रोत के साथ हमें बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
   </section>
 
   <section id="faq">
