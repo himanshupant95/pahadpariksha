@@ -1,0 +1,239 @@
+---
+import Article from '../../layouts/Article.astro';
+import '../../styles/boxes.css';
+import Quiz from '../../components/Quiz.astro';
+import MatchSeries from '../../components/MatchSeries.astro';
+import questions from '../../data/quizzes/uttarakhand-vibhutiyan.json';
+import { CATS, PEOPLE, UPADHI, NAAM, type Img } from '../../data/vibhutiyan';
+
+const base = 'https://upload.wikimedia.org/wikipedia/commons';
+// छोटा चित्र: मूल 400px से चौड़ा हो तो 330px (Commons केवल मानक चौड़ाइयाँ देता है) का थंबनेल, नहीं तो मूल फ़ाइल।
+const imgSrc = (m: Img) => {
+  const name = m.f.split('/').pop()!;
+  return m.w > 400 ? `${base}/thumb/${m.f}/330px-${name}` : `${base}/${m.f}`;
+};
+const filePage = (m: Img) => `https://commons.wikimedia.org/wiki/File:${m.f.split('/').pop()}`;
+const total = PEOPLE.length;
+const withImg = PEOPLE.filter((p) => p.img).length;
+
+const SRC: { tier: 1 | 2 | 3 | 4; t: string; u: string }[] = [
+  { tier: 1, t: 'Wikimedia Commons: हर चित्र का लेखक और लाइसेंस कार्ड के नीचे लिखा है (भारत सरकार के चित्र GODL-India, बाकी CC या पब्लिक डोमेन)', u: 'https://commons.wikimedia.org/' },
+  { tier: 1, t: 'लोक भवन उत्तराखंड: उत्तराखंड गौरव सम्मान 2025 (प्रेस नोट 07.11.2025)', u: 'https://governoruk.gov.in/?p=53777' },
+  { tier: 1, t: 'युवा कार्यक्रम एवं खेल मंत्रालय: अर्जुन पुरस्कार विजेताओं की सूची', u: 'https://sports.yas.gov.in/national-sports-awards/arjuna-award-173' },
+  { tier: 1, t: 'आकाशवाणी समाचार (09.05.2026): एन.एस. राजा सुब्रमणि नए CDS, जनरल अनिल चौहान का कार्यकाल 30 मई 2026 तक', u: 'https://www.newsonair.gov.in/lieutenant-general-n-s-raja-subramani-appointed-new-chief-of-defence-staff/' },
+  { tier: 1, t: 'cm.uk.gov.in: उत्तराखंड के मुख्यमंत्रियों की सूची', u: 'https://cm.uk.gov.in/' },
+  { tier: 2, t: 'डॉ. अजय सिंह रावत, "उत्तराखण्ड का राजनीतिक इतिहास", उत्तराखण्ड मुक्त विश्वविद्यालय: परमार वंश, स्वतंत्रता संग्राम (तथ्य हमारे इतिहास अध्यायों में मिलाए गए)', u: '/history/' },
+  { tier: 2, t: 'डॉ. शेखर पाठक: कुमाऊँ परिषद और कुली बेगार पर लेखन (हमारे स्वतंत्रता संग्राम अध्याय में)', u: '/history/freedom-struggle/' },
+  { tier: 3, t: 'Deccan Chronicle (30.05.2026): जनरल अनिल चौहान सेवानिवृत्त, जन्म 18 मई 1961, 1981 में 11 गोरखा राइफ़ल्स', u: 'https://www.deccanchronicle.com/amp/nation/gen-chauhan-retires-as-chief-of-defence-staff-1960187' },
+  { tier: 3, t: 'ThePrint या PTI: पद्मश्री 2025 (राधा भट्ट), पद्मश्री 2022 (माधुरी बड़थ्वाल)', u: 'https://theprint.in/india/my-hard-work-finally-rewarded-padma-awardee-madhuri-barthwal/813764' },
+  { tier: 3, t: 'ThePrint: सुमित्रानंदन पंत (कौसानी, ज्ञानपीठ 1968)', u: 'https://theprint.in/feature/sumitranandan-pant-the-beloved-hindi-poet-inspired-by-lakshman-and-napoleon/425063' },
+  { tier: 3, t: 'नैनीताल समाचार: कल्याण सिंह रावत और मैती आंदोलन', u: 'https://nainitalsamachar.org/kaun-hai-kalyan-singh-rawat/' },
+  { tier: 4, t: 'Wikipedia (अंग्रेज़ी): व्यक्तियों के जन्म-मृत्यु वर्ष, जहाँ ऊपर के स्रोतों में नहीं मिले', u: 'https://en.wikipedia.org/wiki/Category:People_from_Uttarakhand' },
+  { tier: 4, t: 'GKToday (14.11.2026): उत्तराखंड गौरव सम्मान 2026 के 15 नाम', u: 'https://www.gktoday.in/fifteen-selected-for-uttarakhand-gaurav-samman-2026/' },
+];
+const TIER_NAME = { 1: 'स्तर 1: सरकारी और आधिकारिक स्रोत', 2: 'स्तर 2: मानक पुस्तकें, विद्वान और धरोहर संस्थाएँ', 3: 'स्तर 3: प्रतिष्ठित समाचार एजेंसियाँ और अख़बार', 4: 'स्तर 4: अन्य संदर्भ (जहाँ ऊपर के स्रोत नहीं मिले)' };
+const TIERS = [1, 2, 3, 4] as const;
+
+const milan = [
+  { topic: 'उपाधि', clue: 'कुमाऊँ केसरी', answer: 'बद्रीदत्त पांडे', options: ['हरगोविंद पंत', 'बद्रीदत्त पांडे', 'अनुसूया प्रसाद बहुगुणा', 'हर्षदेव ओली'], note: 'बागेश्वर, उत्तरायणी 1921 में यह उपाधि मिली।' },
+  { topic: 'उपाधि', clue: 'गढ़ केसरी', answer: 'अनुसूया प्रसाद बहुगुणा', options: ['मुकुंदीलाल', 'अनुसूया प्रसाद बहुगुणा', 'चंद्र सिंह गढ़वाली', 'जयानंद भारती'], note: 'ककोड़ाखाल (1921) में बेगार-विरोध।' },
+  { topic: 'उपाधि', clue: 'उत्तराखंड के गांधी', answer: 'इंद्रमणि बडोनी', options: ['डी.डी. पंत', 'सुंदरलाल बहुगुणा', 'इंद्रमणि बडोनी', 'चंडी प्रसाद भट्ट'], note: 'पौड़ी अनशन, 2 अगस्त 1994।' },
+  { topic: 'उपाधि', clue: 'हिमालय पुत्र', answer: 'हेमवती नंदन बहुगुणा', options: ['गोविंद बल्लभ पंत', 'हेमवती नंदन बहुगुणा', 'नारायण दत्त तिवारी', 'भक्त दर्शन'], note: 'उत्तर प्रदेश के मुख्यमंत्री 1973 से 1975।' },
+  { topic: 'उपाधि', clue: 'शेर-ए-काली कुमाऊँ', answer: 'हर्षदेव ओली', options: ['कालू सिंह महरा', 'हर्षदेव ओली', 'बद्रीदत्त पांडे', 'केसरी चंद'], note: 'उन्हें कुमाऊँ का मुसोलिनी भी कहा गया।' },
+  { topic: 'उपाधि', clue: 'वृक्ष मानव', answer: 'विश्वेश्वर दत्त सकलानी', options: ['सुंदरलाल बहुगुणा', 'कल्याण सिंह रावत', 'विश्वेश्वर दत्त सकलानी', 'धूम सिंह नेगी'], note: 'टिहरी के सकलाना क्षेत्र में लाखों पेड़।' },
+  { topic: 'घटना', clue: '23 अप्रैल 1930, पेशावर', answer: 'चंद्र सिंह गढ़वाली', options: ['दरबान सिंह नेगी', 'चंद्र सिंह गढ़वाली', 'गबर सिंह नेगी', 'केसरी चंद'], note: 'गढ़वाली सीज़ फ़ायर। डाक टिकट 1994।' },
+  { topic: 'घटना', clue: '84 दिन का अनशन, 25 जुलाई 1944', answer: 'श्रीदेव सुमन', options: ['नागेंद्र सकलानी', 'श्रीदेव सुमन', 'इंद्रमणि बडोनी', 'मोलू भरदारी'], note: 'टिहरी जेल, शव भिलंगना में बहाया गया।' },
+  { topic: 'घटना', clue: '1857, लोहाघाट की बैरकें', answer: 'कालू सिंह महरा', options: ['कालू सिंह महरा', 'हर्षदेव ओली', 'बद्रीदत्त पांडे', 'हरगोविंद पंत'], note: 'कुमाऊँ का पहला स्वतंत्रता सेनानी।' },
+  { topic: 'घटना', clue: 'कीर्तिनगर, 11 जनवरी 1948', answer: 'नागेंद्र सकलानी और मोलू भरदारी', options: ['बेलमती चौहान और हंसा धनाई', 'नागेंद्र सकलानी और मोलू भरदारी', 'दरबान सिंह और गबर सिंह', 'हरिकृष्ण उप्रेती और हीरामणि बडोला'], note: 'तीन दिन बाद टिहरी में रियासत का समर्पण।' },
+  { topic: 'सेना', clue: 'फ़ेस्टूबर्ट (फ़्रांस), 1914, VC', answer: 'दरबान सिंह नेगी', options: ['गबर सिंह नेगी', 'दरबान सिंह नेगी', 'जसवंत सिंह रावत', 'चंद्र सिंह गढ़वाली'], note: 'गबर सिंह नेगी: न्यूव शैपल, 1915, मरणोपरांत VC।' },
+  { topic: 'सेना', clue: 'नूरानांग (अरुणाचल), 1962', answer: 'जसवंत सिंह रावत', options: ['बिपिन रावत', 'जसवंत सिंह रावत', 'गबर सिंह नेगी', 'अनिल चौहान'], note: 'महावीर चक्र (मरणोपरांत), स्मारक जसवंतगढ़।' },
+  { topic: 'पर्यावरण', clue: 'रैणी, 26 मार्च 1974', answer: 'गौरा देवी', options: ['सरला बहन', 'गौरा देवी', 'राधा भट्ट', 'बसंती बिष्ट'], note: 'चिपको की सबसे प्रसिद्ध घटना।' },
+  { topic: 'पर्यावरण', clue: 'मंडल 1973, रेमन मैग्सेसे 1982', answer: 'चंडी प्रसाद भट्ट', options: ['सुंदरलाल बहुगुणा', 'चंडी प्रसाद भट्ट', 'अनिल प्रकाश जोशी', 'धूम सिंह नेगी'], note: 'दशोली ग्राम स्वराज्य संघ (1964)।' },
+  { topic: 'पर्यावरण', clue: 'लक्ष्मी आश्रम, कौसानी, 1946', answer: 'सरला बहन', options: ['राधा भट्ट', 'सरला बहन', 'मीरा बहन', 'गौरा देवी'], note: 'मूल नाम कैथरीन मैरी हेलमैन।' },
+  { topic: 'पर्यावरण', clue: 'मैती आंदोलन, ग्वालदम 1995', answer: 'कल्याण सिंह रावत', options: ['कल्याण सिंह रावत', 'विश्वेश्वर दत्त सकलानी', 'जगत सिंह', 'चंडी प्रसाद भट्ट'], note: 'शादी में दुल्हन मायके में पौधा लगाती है।' },
+  { topic: 'खोज', clue: 'ल्हासा की स्थिति और ऊँचाई, माला के 100 मनके', answer: 'नैन सिंह रावत', options: ['किशन सिंह रावत', 'नैन सिंह रावत', 'जिम कॉर्बेट', 'चंद्रप्रभा ऐतवाल'], note: 'मिलम (जोहार), RGS का गोल्ड मेडल 1877।' },
+  { topic: 'साहित्य', clue: 'हिंदी में देश के पहले D.Litt (1933)', answer: 'पीतांबर दत्त बड़थ्वाल', options: ['सुमित्रानंदन पंत', 'पीतांबर दत्त बड़थ्वाल', 'शैलेश मटियानी', 'मनोहर श्याम जोशी'], note: 'काशी हिंदू विश्वविद्यालय, निर्गुण काव्य-धारा।' },
+  { topic: 'साहित्य', clue: 'कृष्णकली, चौदह फेरे', answer: 'शिवानी', options: ['शिवानी', 'मनोहर श्याम जोशी', 'शैलेश मटियानी', 'मृणाल पांडे'], note: 'असली नाम गौरा पंत, पद्मश्री 1982।' },
+  { topic: 'साहित्य', clue: 'हम लोग (1984), क्याप', answer: 'मनोहर श्याम जोशी', options: ['मनोहर श्याम जोशी', 'शिवानी', 'सुमित्रानंदन पंत', 'मंगलेश डबराल'], note: 'क्याप पर साहित्य अकादमी 2005।' },
+  { topic: 'राजनीति', clue: 'दो राज्यों के मुख्यमंत्री', answer: 'नारायण दत्त तिवारी', options: ['हेमवती नंदन बहुगुणा', 'नारायण दत्त तिवारी', 'गोविंद बल्लभ पंत', 'भगत सिंह कोश्यारी'], note: 'उत्तर प्रदेश (तीन बार) और उत्तराखंड (2002-07)।' },
+  { topic: 'राजनीति', clue: 'राज्य के पहले मुख्यमंत्री (9 नवंबर 2000)', answer: 'नित्यानंद स्वामी', options: ['भगत सिंह कोश्यारी', 'नित्यानंद स्वामी', 'एन.डी. तिवारी', 'बी.सी. खंडूड़ी'], note: 'पहले निर्वाचित मुख्यमंत्री एन.डी. तिवारी (2002)।' },
+];
+
+const faq = [
+  { q: 'कुमाऊँ केसरी और गढ़ केसरी किन्हें कहा जाता है?', a: 'कुमाऊँ केसरी बद्रीदत्त पांडे को (कुली बेगार आंदोलन, बागेश्वर 1921) और गढ़ केसरी अनुसूया प्रसाद बहुगुणा को (ककोड़ाखाल, 1921)।' },
+  { q: 'उत्तराखंड के गांधी किसे कहते हैं?', a: 'इंद्रमणि बडोनी (1925 से 1999) को। 1988 की 105 दिन की पदयात्रा और 2 अगस्त 1994 के पौड़ी अनशन से उन्होंने राज्य आंदोलन को दिशा दी।' },
+  { q: 'पेशावर कांड के नायक कौन थे?', a: 'वीर चंद्र सिंह गढ़वाली। 23 अप्रैल 1930 को उन्होंने निहत्थे पठानों पर गोली चलाने से मना कर दिया। 1994 में उन पर डाक टिकट जारी हुआ।' },
+  { q: 'उत्तराखंड के किन सैनिकों को विक्टोरिया क्रॉस मिला?', a: 'पहले विश्वयुद्ध में गढ़वाल राइफ़ल्स के नायक दरबान सिंह नेगी (फ़ेस्टूबर्ट, नवंबर 1914) और राइफ़लमैन गबर सिंह नेगी (न्यूव शैपल, मार्च 1915, मरणोपरांत) को।' },
+  { q: 'भारत के पहले CDS कौन थे और उनका उत्तराखंड से क्या संबंध है?', a: 'जनरल बिपिन रावत (1 जनवरी 2020)। उनका पैतृक गाँव सैंणा, द्वारीखाल (पौड़ी गढ़वाल) में है। दूसरे CDS जनरल अनिल चौहान (2022 से 2026) भी पौड़ी मूल के हैं।' },
+];
+---
+<Article
+  title="उत्तराखंड की प्रमुख विभूतियाँ: 50+ व्यक्तित्व, चित्रों सहित"
+  description="उत्तराखंड के प्रसिद्ध व्यक्तित्व आसान हिंदी में: तीलू रौतेली से श्रीदेव सुमन, चंद्र सिंह गढ़वाली, गौरा देवी, बछेंद्री पाल, पंत तक। उपाधियाँ, परीक्षा बिंदु और क्विज़।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }]}
+  published="2026-12-04"
+  hideHero={true}
+  faq={faq}
+>
+  <div class="keypoints">
+    <h2>इस पेज में</h2>
+    <ul>
+      <li><b>{total} व्यक्तित्व</b>, आठ श्रेणियों में। {withImg} के मुफ़्त और लाइसेंस-जाँचे चित्र (Wikimedia Commons)।</li>
+      <li>हर कार्ड में: जीवनकाल, गाँव या ज़िला, आसान भाषा में कहानी, <b>परीक्षा बिंदु</b> और आगे पढ़ने का लिंक।</li>
+      <li>नीचे <a href="#upadhi">उपाधियों की तालिका</a>, <a href="#naam">किसके नाम पर क्या</a>, 22 कार्ड की <a href="#milan">मिलान शृंखला</a> और 20 प्रश्नों का <a href="#quiz">क्विज़</a>।</li>
+      <li><b>पाठ्यक्रम में कहाँ:</b> UKSSSC स्नातक स्तरीय पाठ्यक्रम का बिंदु "उत्तराखंड के प्रमुख स्वतंत्रता सेनानी और प्रसिद्ध व्यक्तित्व"। लोअर PCS और पुलिस परीक्षाओं में भी यह खंड नियमित रूप से पूछा जाता है।</li>
+    </ul>
+  </div>
+
+  <p>किसी भी राज्य की पहचान उसके लोगों से बनती है। उत्तराखंड ने देश को पहले CDS, एवरेस्ट पर पहुँचने वाली पहली भारतीय महिला, हिंदी को पहला ज्ञानपीठ दिलाने वाले कवि और चिपको जैसा आंदोलन दिया। परीक्षा में इनसे जुड़े प्रश्न तीन तरह से आते हैं: <b>उपाधि</b> (कुमाऊँ केसरी कौन), <b>घटना</b> (पेशावर कांड का नायक) और <b>किसके नाम पर</b> (भरसार विश्वविद्यालय किसके नाम पर)। इस पेज को इन्हीं तीनों के हिसाब से बनाया गया है।</p>
+
+  <div class="vb-tools" id="vb-tools">
+    <label class="vb-search"><span>🔍</span><input type="search" id="vb-q" placeholder="नाम, गाँव या उपाधि खोजें (जैसे केसरी, पौड़ी, चिपको)" aria-label="विभूति खोजें" /></label>
+    <div class="vb-chips" role="group" aria-label="श्रेणी चुनें">
+      <button type="button" class="vb-chip on" data-cat="all">सभी <small>{total}</small></button>
+      {CATS.map((c) => <button type="button" class="vb-chip" data-cat={c.id}>{c.i} {c.t} <small>{PEOPLE.filter((p) => p.cat === c.id).length}</small></button>)}
+    </div>
+    <p class="vb-none" id="vb-none" hidden>कोई व्यक्तित्व नहीं मिला। दूसरा शब्द आज़माएँ।</p>
+  </div>
+
+  {CATS.map((c) => (
+    <section class="vb-sec" id={`cat-${c.id}`} data-sec={c.id}>
+      <h2><span class="vb-ic">{c.i}</span> {c.t}</h2>
+      <p class="vb-sub">{c.d}</p>
+      <div class="vb-grid">
+        {PEOPLE.filter((p) => p.cat === c.id).map((p) => (
+          <article class="vb-card" id={p.id} data-cat={p.cat} data-text={`${p.n} ${p.u} ${p.s} ${p.j} ${p.e}`.toLowerCase()}>
+            <div class="vb-top">
+              {p.img ? (
+                <figure class="vb-ph">
+                  <img src={imgSrc(p.img)} alt={`${p.n}${p.img.note ? ', ' + p.img.note : ''}`} loading="lazy" decoding="async" referrerpolicy="no-referrer" width="120" height="140" />
+                </figure>
+              ) : (
+                <div class={`vb-ph vb-mono c-${c.id}`} aria-hidden="true">{p.n.replace(/^(डॉ\.|प्रो\.|पंडित|जनरल|नायक|राइफ़लमैन|वीर|बैरिस्टर)\s+/, '').slice(0, 1)}</div>
+              )}
+              <div class="vb-head">
+                <h3>{p.n}</h3>
+                <p class="vb-u">{p.u}</p>
+                <p class="vb-meta"><span>🗓️ {p.j}</span><span>📍 {p.s}</span></p>
+              </div>
+            </div>
+            <p class="vb-k" set:html={p.k} />
+            <p class="vb-e"><b>परीक्षा बिंदु:</b> {p.e}</p>
+            <div class="vb-foot">
+              {p.more && <a href={p.more.h}>आगे पढ़ें: {p.more.t} →</a>}
+              {p.img && <span class="vb-cr">चित्र{p.img.note ? ` (${p.img.note})` : ''}: <a href={filePage(p.img)} target="_blank" rel="noopener nofollow">{p.img.a}, {p.img.l}, Wikimedia Commons</a></span>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <h2 id="upadhi">लोकप्रिय उपाधियाँ: एक तालिका</h2>
+  <p>उपाधि वाले प्रश्न सबसे आसान अंक हैं, बशर्ते मिलते-जुलते नाम (केसरी, पुत्र, गांधी) भ्रमित न करें।</p>
+  <table>
+    <thead><tr><th>उपाधि</th><th>व्यक्तित्व</th></tr></thead>
+    <tbody>{UPADHI.map((u) => <tr><td>{u[0]}</td><td><b>{u[1]}</b></td></tr>)}</tbody>
+  </table>
+  <div class="box-trap">
+    <strong>परीक्षा का जाल</strong>
+    <b>कुमाऊँ केसरी</b> (बद्रीदत्त पांडे) और <b>गढ़ केसरी</b> (अनुसूया प्रसाद बहुगुणा) को अदल-बदलकर पूछा जाता है। <b>उत्तराखंड की गोल्डन गर्ल</b> रेस-वॉक एथलीट मानसी नेगी हैं, विकल्प में एकता बिष्ट भी आ सकती हैं। <b>तीलू रौतेली</b> गढ़वाल (चौंदकोट, पौड़ी) की हैं, कुमाऊँ की नहीं।
+  </div>
+
+  <h2 id="naam">किसके नाम पर क्या</h2>
+  <table>
+    <thead><tr><th>व्यक्तित्व</th><th>संस्था, योजना या पुरस्कार</th></tr></thead>
+    <tbody>{NAAM.map((n) => <tr><td><b>{n[0]}</b></td><td>{n[1]}</td></tr>)}</tbody>
+  </table>
+  <p class="small">विश्वविद्यालयों की पूरी जानकारी: <a href="/gk/uttarakhand-shiksha/">उत्तराखंड में शिक्षा</a>। राज्य के सम्मान (उत्तराखंड गौरव, तीलू रौतेली पुरस्कार) और लोक कलाकार, साहित्यकार, खिलाड़ियों की लंबी सूचियाँ: <a href="/gk/uttarakhand-veshbhusha-vadya-sahitya/">संस्कृति भाग 2</a>।</p>
+
+  <h2 id="milan">दोहराने के लिए मिलान शृंखला</h2>
+  <p>22 कार्ड, एक बार में एक। सही विकल्प चुनें, साथ में छोटा नोट मिलेगा। अंत में गलत वाले दोबारा कर सकते हैं।</p>
+  <MatchSeries id="milan-series" title="उत्तराखंड की विभूतियाँ: झटपट दोहराव" items={milan} />
+
+  <h2 id="quiz">अभ्यास क्विज़ (20 प्रश्न)</h2>
+  <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</p>
+  <Quiz id="uttarakhand-vibhutiyan" title="उत्तराखंड की विभूतियाँ क्विज़" questions={questions} />
+
+  <h2 id="srot">स्रोत</h2>
+  <p class="small">ज़्यादातर तथ्य हमारे इतिहास, भूगोल, ज़िला और संस्कृति अध्यायों से लिए गए हैं, जहाँ हर तथ्य का अलग स्रोत दिया है। हर कार्ड के आगे पढ़ें लिंक से वह अध्याय खुलता है।</p>
+  {TIERS.map((tier) => (
+    <>
+      <h3 class="tier-h">{TIER_NAME[tier]}</h3>
+      <ul class="sources">
+        {SRC.map((s) => s.tier === tier && (
+          <li>{s.t}: <a href={s.u} rel={s.u.startsWith('/') ? undefined : 'nofollow noopener'} target={s.u.startsWith('/') ? undefined : '_blank'}>{s.u.startsWith('/') ? 'pahadpariksha.in' + s.u : new URL(s.u).hostname.replace(/^www\./, '')}</a></li>
+        ))}
+      </ul>
+    </>
+  ))}
+</Article>
+
+<script is:inline>
+(() => {
+  const q = document.getElementById('vb-q');
+  const chips = [...document.querySelectorAll('.vb-chip')];
+  const cards = [...document.querySelectorAll('.vb-card')];
+  const secs = [...document.querySelectorAll('.vb-sec')];
+  const none = document.getElementById('vb-none');
+  if (!q || !chips.length) return;
+  let cat = 'all';
+  const apply = () => {
+    const t = q.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach((c) => {
+      const ok = (cat === 'all' || c.dataset.cat === cat) && (!t || c.dataset.text.includes(t));
+      c.hidden = !ok; if (ok) shown++;
+    });
+    secs.forEach((s) => { s.hidden = !s.querySelector('.vb-card:not([hidden])'); });
+    none.hidden = shown > 0;
+  };
+  chips.forEach((b) => b.addEventListener('click', () => {
+    chips.forEach((x) => x.classList.toggle('on', x === b));
+    cat = b.dataset.cat; apply();
+  }));
+  q.addEventListener('input', apply);
+})();
+</script>
+
+<style>
+  .sources { font-size: .85rem; line-height: 1.6; list-style: none; padding-left: 0; }
+  .sources li { margin: 3px 0; }
+  .tier-h { font-size: 1rem; margin: 16px 0 4px; }
+  .vb-tools { padding: 10px 0 8px; margin: 18px 0 6px; border-bottom: 1px solid var(--border, #e5e7eb); }
+  .vb-search { display: flex; align-items: center; gap: 8px; border: 1px solid #cbd5e1; border-radius: 12px; padding: 6px 12px; background: #fff; }
+  .vb-search input { border: 0; outline: 0; flex: 1; font: inherit; background: transparent; min-width: 0; }
+  .vb-chips { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 2px; scrollbar-width: thin; }
+  .vb-chip { flex: none; border: 1px solid #cbd5e1; background: #fff; border-radius: 20px; padding: 4px 12px; font: inherit; font-size: .85rem; cursor: pointer; white-space: nowrap; color: inherit; }
+  .vb-chip small { color: #64748b; margin-left: 2px; }
+  .vb-chip.on { background: #134e4a; border-color: #134e4a; color: #fff; }
+  .vb-chip.on small { color: #ccfbf1; }
+  .vb-none { color: #991b1b; font-size: .9rem; margin: 6px 0 0; }
+  .vb-sec { scroll-margin-top: 130px; }
+  .vb-sec h2 { display: flex; align-items: center; gap: 8px; margin-bottom: 2px; }
+  .vb-sub { color: var(--muted); margin-top: 0; }
+  .vb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin: 12px 0 26px; }
+  .vb-card { display: flex; flex-direction: column; border: 1px solid var(--border, #e5e7eb); border-radius: 16px; padding: 14px; background: var(--card, #fff); box-shadow: 0 2px 10px rgba(15, 23, 42, .05); scroll-margin-top: 130px; }
+  .vb-card[hidden], .vb-sec[hidden] { display: none; }
+  .vb-top { display: flex; gap: 12px; align-items: flex-start; }
+  .vb-ph { flex: none; width: 88px; height: 104px; margin: 0; border-radius: 12px; overflow: hidden; background: #f1f5f9; }
+  .vb-ph img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
+  .vb-mono { display: grid; place-items: center; font-size: 2.4rem; font-weight: 700; color: #fff; }
+  .c-veer { background: linear-gradient(150deg, #b91c1c, #7f1d1d); }
+  .c-swatantrata { background: linear-gradient(150deg, #ea580c, #9a3412); }
+  .c-sena { background: linear-gradient(150deg, #4d7c0f, #365314); }
+  .c-andolan { background: linear-gradient(150deg, #be185d, #831843); }
+  .c-paryavaran { background: linear-gradient(150deg, #15803d, #14532d); }
+  .c-khoj { background: linear-gradient(150deg, #0369a1, #0c4a6e); }
+  .c-kala { background: linear-gradient(150deg, #7c3aed, #4c1d95); }
+  .c-rajniti { background: linear-gradient(150deg, #475569, #1e293b); }
+  .vb-head h3 { margin: 0; font-size: 1.08rem; line-height: 1.3; }
+  .vb-u { margin: 3px 0 4px; color: #0f766e; font-weight: 600; font-size: .88rem; line-height: 1.35; }
+  .vb-meta { margin: 0; display: flex; flex-direction: column; gap: 1px; font-size: .8rem; color: var(--muted); }
+  .vb-k { font-size: .93rem; line-height: 1.65; margin: 10px 0 8px; }
+  .vb-e { font-size: .88rem; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 8px; padding: 6px 10px; margin: 0 0 8px; }
+  .vb-foot { margin-top: auto; display: flex; flex-direction: column; gap: 4px; font-size: .84rem; }
+  .vb-cr { font-size: .72rem; color: var(--muted); }
+  .vb-cr a { color: inherit; }
+  @media (max-width: 420px) { .vb-grid { grid-template-columns: 1fr; } .vb-ph { width: 76px; height: 92px; } }
+</style>
