@@ -389,3 +389,7 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - The big OG image is no longer shown on the page (still used for social previews).
 - Size control: full cards only for the newest FULL_DAYS (7) days; days 8-30 are a headline list linking to /current-affairs/week/<key>/#p-<id> (compilations render anchors via PointList `anchors`). Archive panel shows 4 weeks + 6 months; everything else lives on /current-affairs/archive/ (grouped by year). Page stays ~45 KB gzipped however long the site runs.
 - scripts/display-font.py now reads every page in PAGES; add a page there if it uses .dsp headings.
+
+## GK hub redesign (Dec 2026)
+- /gk/ uses `<Base bleed>`: hero with search, popular topics and the "राज्य परिचय पत्र" ID card (glance facts), sticky jump bar, exam paths, subject panels (h-<tone> palette), syllabus units, PYQ chart + live 3-question widget in the Aipan chowki, districts by division, colour-coded tiles (TONE map in frontmatter), feed of latest CA, one-liners, FAQ.
+- Emoji icons from the old page are no longer rendered (fields kept in data arrays, unused).

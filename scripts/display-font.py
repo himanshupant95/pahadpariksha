@@ -16,7 +16,7 @@ from fontTools.varLib import instancer
 from fontTools import subset
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['dist/index.html', 'dist/current-affairs/index.html']  # every page that uses .dsp headings
+PAGES = ['dist/index.html', 'dist/current-affairs/index.html', 'dist/gk/index.html']  # every page that uses .dsp headings
 texts = []
 for rel in PAGES:
     page = open(os.path.join(root, rel), encoding='utf-8').read()

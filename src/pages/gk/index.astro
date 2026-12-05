@@ -99,13 +99,13 @@ const jump = [['#raasta', 'परीक्षा-रास्ता'], ['#pathya
 const popular = ['पंच प्रयाग', 'चिपको आंदोलन', 'गोरखा शासन', 'GI टैग', 'बजट 2026-27', 'लोकायुक्त', 'भोटिया'];
 
 const paths = [
-  { t: 'लोअर PCS 2026', tag: 'UKPSC', c: '#0f766e', href: '/exams/lower-pcs-2026/', steps: [
+  { t: 'लोअर PCS 2026', tag: 'UKPSC', c: '#0d6b63', href: '/exams/lower-pcs-2026/', steps: [
     ['पाठ्यक्रम की इकाई 5–10 देखें', '/exams/lower-pcs-2026/'], ['इतिहास और भूगोल के अध्याय क्रम से', '/history/'],
     ['विषयवार PYQ से अभ्यास', '/pyq/series/'], ['रोज़ के करेंट अफेयर्स', '/current-affairs/']] },
   { t: 'Upper PCS', tag: 'UKPSC', c: '#4338ca', href: '/exams/upper-pcs-2026-prelims-analysis/', steps: [
     ['2026 पेपर का विश्लेषण: क्या बदला', '/exams/upper-pcs-2026-prelims-analysis/'], ['अर्थव्यवस्था: बजट, FRBM, मानव विकास', '/gk/uttarakhand-arthvyavastha/#bajat'],
     ['इतिहास के गहरे तथ्य (कुणिंद से टिहरी)', '/history/'], ['सभी PYQ, आधिकारिक कुंजी सहित', '/pyq/series/']] },
-  { t: 'UKSSSC / पुलिस SI', tag: 'UKSSSC', c: '#b45309', href: '/exams/uttarakhand-police-si/', steps: [
+  { t: 'UKSSSC / पुलिस SI', tag: 'UKSSSC', c: '#a1460a', href: '/exams/uttarakhand-police-si/', steps: [
     ['13 ज़िलों के पेज: तथ्य और ट्रिक', '/gk/districts/'], ['जनजातियाँ, मेले, लोक-संस्कृति', '/gk/uttarakhand-sanskriti-janjatiyan/'],
     ['योजनाएँ और वर्ष 2025–26', '/gk/uttarakhand-yojanayen/'], ['क्विज़ और वन-लाइनर', '/quiz/']] },
 ];
@@ -115,118 +115,158 @@ const pyqMax = Math.max(...pyqRows.map((g) => g.n));
 const pool = PQALL.filter((q) => q.status === 'official' && q.a !== null && !q.st && !q.m && !q.tail && q.q.length < 150 && q.o.every((o) => o.length < 60))
   .map((q) => ({ q: q.q, o: q.o, a: q.a, e: q.e, s: q.src.short, g: q.g }));
 const ca = points().slice(0, 4);
+const chapterN = HLIVE.length + GLIVE.length + PLIVE.length;
+// tile accent by topic group (same palette as the current-affairs categories)
+const TONE: Record<string, string> = {
+  '/gk/uttarakhand-sanskriti-janjatiyan/': 'geru', '/gk/uttarakhand-veshbhusha-vadya-sahitya/': 'geru', '/gk/uttarakhand-vibhutiyan/': 'pink',
+  '/gk/uttarakhand-shiksha/': 'sky', '/gk/uttarakhand-arthvyavastha/': 'violet', '/gk/uttarakhand-tulnatmak-talikayen/': 'blue',
+  '/gk/uttarakhand-yojanayen/': 'teal', '/gk/districts/#suchi': 'green', '/gk/uttarakhand-maps/': 'green', '/gk/uttarakhand-rivers/': 'blue', '/gk/uttarakhand-districts/': 'green',
+};
+const SUBJ_TONE: Record<string, string> = { amber: 'amber', teal: 'teal', indigo: 'blue' };
+const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का रास्ता'], ['#mukhya', 'मुख्य विषय'], ['#pathyakram', 'पाठ्यक्रम'], ['#pyq', 'PYQ'], ['#zile', '13 ज़िले'], ['#vishesh', 'विशेष विषय'], ['#update', 'ताज़ा'], ['#abhyas', 'अभ्यास'], ['#oneliner', 'वन-लाइनर'], ['#faq', 'FAQ']];
 ---
-<Base title="Uttarakhand GK in Hindi: उत्तराखंड सामान्य ज्ञान 2026" description="Uttarakhand GK in Hindi: इतिहास, भूगोल, जनसंख्या-पलायन, आपदाएँ, राजव्यवस्था, 13 ज़िले, योजनाएँ, वन-लाइनर, क्विज़ और पिछले प्रश्नपत्र। UKSSSC, UKPSC लोअर PCS के लिए।" schema={faqSchema}>
-  <section class="hero">
-    <p class="kick">UKSSSC · UKPSC · उत्तराखंड खंड</p>
-    <h1>उत्तराखंड सामान्य ज्ञान</h1>
-    <p>उत्तराखंड GK की पूरी तैयारी एक जगह: अध्याय, 13 ज़िले, योजनाएँ, करेंट अफेयर्स, और UKPSC के {PS.total} असली प्रश्न। अपनी परीक्षा चुनें, रास्ता हम बता देंगे।</p>
-    <form class="srch" action="/search/" method="get" role="search">
-      <input name="q" type="search" placeholder="कोई भी टॉपिक खोजें, जैसे: पंच प्रयाग" aria-label="खोजें" />
-      <button type="submit">खोजें</button>
-    </form>
-    <p class="pop">लोकप्रिय: {popular.map((t) => <a href={`/search/?q=${encodeURIComponent(t)}`}>{t}</a>)}</p>
-    <div class="stats">{stats.map(([n, l]) => <div><b>{n}</b><span>{l}</span></div>)}</div>
+<Base title="Uttarakhand GK in Hindi: उत्तराखंड सामान्य ज्ञान 2026" description="Uttarakhand GK in Hindi: इतिहास, भूगोल, जनसंख्या-पलायन, आपदाएँ, राजव्यवस्था, 13 ज़िले, योजनाएँ, वन-लाइनर, क्विज़ और पिछले प्रश्नपत्र। UKSSSC, UKPSC लोअर PCS के लिए।" schema={faqSchema} bleed>
+  <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
+
+  <section class="gh" aria-labelledby="gh-h">
+    <div class="gw gh-grid">
+      <div class="gh-main">
+        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <span aria-current="page">उत्तराखंड GK</span></nav>
+        <h1 id="gh-h" class="dsp">उत्तराखंड सामान्य ज्ञान</h1>
+        <p class="gh-sub">UKSSSC और UKPSC के उत्तराखंड खंड की पूरी तैयारी एक जगह: {chapterN} अध्याय, 13 ज़िलों के पेज, योजनाएँ, करेंट अफेयर्स और UKPSC के {PS.total} असली प्रश्न।</p>
+        <form class="find" action="/search/" method="get" role="search">
+          <label for="gq" class="sr">उत्तराखंड GK में खोजें</label>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input id="gq" name="q" type="search" placeholder="कोई भी टॉपिक, जैसे पंच प्रयाग" autocomplete="off" enterkeyhint="search" />
+          <button type="submit">खोजें</button>
+        </form>
+        <p class="pop-l" id="pop-l">लोग अक्सर खोजते हैं</p>
+        <ul class="pop" aria-labelledby="pop-l">{popular.map((t) => <li><a href={`/search/?q=${encodeURIComponent(t)}`}>{t}</a></li>)}</ul>
+      </div>
+      <aside class="idcard" aria-labelledby="id-h">
+        <div class="id-top"><h2 id="id-h">उत्तराखंड एक नज़र में</h2><span>राज्य परिचय पत्र</span></div>
+        <dl>{glance.map(([k, v]) => <div><dt>{k}</dt><dd>{v.replace(/\s+—\s+/g, ', ')}</dd></div>)}</dl>
+      </aside>
+    </div>
   </section>
 
-  <nav class="jump" aria-label="इस पेज पर">{jump.map(([h, l]) => <a href={h}>{l}</a>)}</nav>
+  <nav class="jump" aria-label="इस पेज पर"><div class="gw"><div class="jump-in">{jumpPlain.map(([h, l]) => <a href={h}>{l}</a>)}</div></div></nav>
 
-  <h2 id="raasta" class="sec">🧭 आपकी परीक्षा, आपका रास्ता</h2>
-  <div class="paths">
-    {paths.map((p) => (
-      <div class="path" style={`--c:${p.c}`}>
-        <a class="ph" href={p.href}><small>{p.tag}</small><b>{p.t}</b></a>
-        <ol>{p.steps.map(([l, h]) => <li><a href={h}>{l}</a></li>)}</ol>
-        <a class="go" href={p.href}>परीक्षा पेज →</a>
+  <div class="gw">
+    <section aria-labelledby="raasta">
+      <h2 id="raasta" class="dsp sec">आपकी परीक्षा, आपका रास्ता</h2>
+      <p class="lead">अपनी परीक्षा चुनें और इसी क्रम में पढ़ें।</p>
+      <div class="paths">
+        {paths.map((p) => (
+          <article class="path" style={`--c:${p.c}`}>
+            <a class="ph" href={p.href}><small>{p.tag}</small><b>{p.t}</b></a>
+            <ol>{p.steps.map(([l, h]) => <li><a href={h}>{l}</a></li>)}</ol>
+            <a class="go" href={p.href}>परीक्षा का पूरा पेज</a>
+          </article>
+        ))}
       </div>
-    ))}
-  </div>
+    </section>
 
-  <h2 id="pathyakram" class="sec">📋 पाठ्यक्रम से सीधे पेज <small>(लोअर PCS, इकाई 5–10)</small></h2>
-  <div class="units">
-    {units.map((u) => (
-      <a href={`/exams/lower-pcs-2026/#${u.id}`}>
-        <span class="un">{u.n}</span>
-        <span class="ut"><b>{u.name}</b><small>{u.live} पेज तैयार</small></span>
-        <span class="um"><i style={`width:${(u.live / u.cards.length) * 100}%`}></i></span>
-      </a>
-    ))}
-  </div>
-
-  <h2 id="nazar" class="sec">🧭 उत्तराखंड एक नज़र में</h2>
-  <div class="glance">{glance.map(([k, v]) => <div><span>{k}</span><b>{v}</b></div>)}</div>
-
-  <h2 id="mukhya" class="sec">📚 मुख्य विषय</h2>
-  <div class="subjects">
-    {subjects.map((s) => (
-      <div class={`subject ${s.tone}`}>
-        <a class="subject-head" href={s.href}>
-          <span class="ic">{s.icon}</span>
-          <span><b>{s.t}</b><small>{s.d}</small></span>
-        </a>
-        <ol>{s.ch.map(([h, l]) => <li><a href={h}>{l}</a></li>)}</ol>
-        <a class="more" href={s.href}>पूरा विषय देखें →</a>
+    <section aria-labelledby="mukhya">
+      <h2 id="mukhya" class="dsp sec">मुख्य विषय</h2>
+      <div class="subjects">
+        {subjects.map((s) => (
+          <article class={`subj h-${SUBJ_TONE[s.tone] ?? 'slate'}`}>
+            <a class="subj-h" href={s.href}><b class="dsp">{s.t}</b><small>{s.d}</small><span class="n">{s.ch.length} अध्याय</span></a>
+            <ol>{s.ch.map(([h, l]) => <li><a href={h}>{l}</a></li>)}</ol>
+            <a class="more" href={s.href}>{s.t} के सभी अध्याय</a>
+          </article>
+        ))}
       </div>
-    ))}
-  </div>
+    </section>
 
-  <h2 id="pyq" class="sec">🎯 UKPSC क्या पूछता है: PYQ सीरीज़</h2>
-  <div class="pyqwrap">
-    <div class="pyqchart">
-      <p class="lead2">{PS.papers} प्रश्नपत्रों के <b>{PS.total}</b> उत्तराखंड प्रश्न, विषयवार। विषय पर टैप करें और अभ्यास शुरू करें।</p>
-      {pyqRows.map((g) => (
-        <a class="prow" href={seriesHref(g.id)} style={`--c:${g.c}`}>
-          <span class="pl">{g.icon} {g.short}</span>
-          <span class="pt"><i style={`width:${(g.n / pyqMax) * 100}%`}></i></span>
-          <b>{g.n}</b>
-        </a>
-      ))}
-      <a class="cta" href="/pyq/series/">पूरी PYQ सीरीज़ खोलें →</a>
-    </div>
-    <div class="daily" id="daily">
-      <p class="dh">⚡ अभी 3 प्रश्न हल करें <small>(असली PYQ)</small></p>
-      <div id="dq"></div>
-      <p class="dfoot"><button type="button" id="dnext">नए प्रश्न</button> <a href="/pyq/series/">और अभ्यास →</a></p>
-      <noscript><p><a href="/pyq/series/">PYQ सीरीज़ से अभ्यास करें →</a></p></noscript>
-    </div>
-  </div>
-  <script type="application/json" id="pool" set:html={JSON.stringify(pool)}></script>
+    <section aria-labelledby="pathyakram">
+      <h2 id="pathyakram" class="dsp sec">पाठ्यक्रम से सीधे पेज</h2>
+      <p class="lead">लोअर PCS 2026 की इकाई 5 से 10, और हर इकाई के लिए कितने पेज तैयार हैं।</p>
+      <div class="units">
+        {units.map((u) => (
+          <a href={`/exams/lower-pcs-2026/#${u.id}`}>
+            <span class="un">{u.n}</span>
+            <span class="ut"><b>{u.name}</b><small>{u.live} में से {u.cards.length} पेज तैयार</small></span>
+            <span class="um" aria-hidden="true"><i style={`width:${(u.live / u.cards.length) * 100}%`}></i></span>
+          </a>
+        ))}
+      </div>
+    </section>
 
-  <h2 id="zile" class="sec">🏞️ देवभूमि दर्पण: 13 ज़िले, 13 कहानियाँ</h2>
-  <p class="lead">हर ज़िले का पूरा परीक्षा-दर्पण: इतिहास, भूगोल, मेले, संस्थान, ट्रिक प्रश्न और क्विज़। <a href="/gk/districts/">पूरी शृंखला →</a></p>
-  <div class="divisions">
-    {[['गढ़वाल मंडल', garhwal], ['कुमाऊँ मंडल', kumaon]].map(([name, list]) => (
-      <div class="division">
-        <h3>{name as string} <small>({(list as typeof DISTRICTS).length} ज़िले)</small></h3>
-        <ul>
-          {(list as typeof DISTRICTS).map((d) => (
-            <li><a href={districtHref(d)}><span class="part">{d.part}</span><span class="dn"><b>{d.name}</b><small>{d.hook}</small></span></a></li>
+    <section aria-labelledby="pyq">
+      <h2 id="pyq" class="dsp sec">UKPSC क्या पूछता है</h2>
+      <div class="pyqwrap">
+        <div class="pyqchart">
+          <p class="lead2">{PS.papers} प्रश्नपत्रों के <b>{PS.total}</b> उत्तराखंड प्रश्न, विषय के हिसाब से। किसी विषय पर टैप करके उसी का अभ्यास शुरू करें।</p>
+          {pyqRows.map((g) => (
+            <a class="prow" href={seriesHref(g.id)} style={`--c:${g.c}`}>
+              <span class="pl">{g.short}</span>
+              <span class="pt" aria-hidden="true"><i style={`width:${(g.n / pyqMax) * 100}%`}></i></span>
+              <b>{g.n}</b>
+            </a>
           ))}
-        </ul>
+          <a class="cta" href="/pyq/series/">पूरी PYQ सीरीज़ खोलें</a>
+        </div>
+        <div class="chowki" id="daily">
+          <p class="dsp ch-h">अभी 3 प्रश्न हल करें</p>
+          <p class="ch-sub">UKPSC के असली प्रश्न, आधिकारिक उत्तर कुंजी से। हर बार नए।</p>
+          <div id="dq"></div>
+          <p class="dfoot"><button type="button" id="dnext">नए प्रश्न</button> <a href="/pyq/series/">और अभ्यास करें</a></p>
+          <noscript><p><a href="/pyq/series/">PYQ सीरीज़ से अभ्यास करें</a></p></noscript>
+        </div>
       </div>
-    ))}
+      <script type="application/json" id="pool" set:html={JSON.stringify(pool)}></script>
+    </section>
+
+    <section aria-labelledby="zile">
+      <div class="head-row">
+        <h2 id="zile" class="dsp sec">13 ज़िले, 13 कहानियाँ</h2>
+        <p>हर ज़िले का इतिहास, भूगोल, मेले, संस्थान, ट्रिक प्रश्न और क्विज़। <a href="/gk/districts/">पूरी शृंखला</a></p>
+      </div>
+      <div class="divisions">
+        {[['गढ़वाल मंडल', garhwal], ['कुमाऊँ मंडल', kumaon]].map(([name, list]) => (
+          <article class="division">
+            <h3>{name as string} <small>{(list as typeof DISTRICTS).length} ज़िले</small></h3>
+            <ul>{(list as typeof DISTRICTS).map((d) => <li><a href={districtHref(d)}><b>{d.name}</b><small>{d.hook}</small></a></li>)}</ul>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="vishesh">
+      <h2 id="vishesh" class="dsp sec">विशेष विषय</h2>
+      <div class="tiles">{special.map((x) => <a class={`tile h-${TONE[x.href] ?? 'slate'}`} href={x.href}><b>{x.t}</b><small>{x.d.replace(/\s+—\s+/g, ', ')}</small></a>)}</div>
+    </section>
+
+    <section aria-labelledby="update">
+      <h2 id="update" class="dsp sec">ताज़ा अपडेट</h2>
+      <div class="upd-grid">
+        {ca.length > 0 && (
+          <div class="feed-box">
+            <div class="fb-h"><h3>उत्तराखंड करेंट अफेयर्स</h3><a href="/current-affairs/">सभी देखें</a></div>
+            <ul>{ca.map((p) => <li><a href={`/current-affairs/#p-${p.id}`}><small>{fmtShort(p.date)}</small>{p.fact}</a></li>)}</ul>
+          </div>
+        )}
+        <div class="tiles one">{updates.map((x) => <a class="tile h-amber" href={x.href}><b>{x.t.replace(/–/g, '-')}</b><small>{x.d}</small></a>)}</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="abhyas">
+      <h2 id="abhyas" class="dsp sec">अभ्यास और औज़ार</h2>
+      <div class="tiles">{practice.map((x) => <a class="tile h-blue" href={x.href}><b>{x.t}</b><small>{x.d.replace(/–/g, '-')}</small></a>)}</div>
+    </section>
+
+    <section aria-labelledby="oneliner">
+      <h2 id="oneliner" class="dsp sec">परीक्षा से पहले: {oneLiners.length} वन-लाइनर</h2>
+      <ol class="ol1">{oneLiners.map((t) => <li>{t.replace(/\s+—\s+/g, ', ')}</li>)}</ol>
+    </section>
+
+    <section aria-labelledby="faq">
+      <h2 id="faq" class="dsp sec">अक्सर पूछे जाने वाले प्रश्न</h2>
+      <div class="faq">{hubFaq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+    </section>
   </div>
-
-  <h2 id="vishesh" class="sec">⭐ विशेष विषय</h2>
-  <div class="tiles">{special.map((x) => <a class="tile" href={x.href}><span class="ic">{x.icon}</span><span><b>{x.t}</b><small>{x.d}</small></span></a>)}</div>
-
-  <h2 id="update" class="sec">🆕 ताज़ा अपडेट</h2>
-  {ca.length > 0 && (
-    <div class="ca">
-      <p class="cah">आज के उत्तराखंड करेंट अफेयर्स <a href="/current-affairs/">सभी देखें →</a></p>
-      <ul>{ca.map((p) => <li><span class="cd">{fmtShort(p.date)}</span><span class="ct">{p.tag}</span> {p.fact}</li>)}</ul>
-    </div>
-  )}
-  <div class="tiles">{updates.map((x) => <a class="tile hot" href={x.href}><span class="ic">{x.icon}</span><span><b>{x.t}</b><small>{x.d}</small></span></a>)}</div>
-
-  <h2 id="abhyas" class="sec">✅ अभ्यास और औज़ार</h2>
-  <div class="tiles">{practice.map((x) => <a class="tile" href={x.href}><span class="ic">{x.icon}</span><span><b>{x.t}</b><small>{x.d}</small></span></a>)}</div>
-
-  <h2 id="oneliner" class="sec">⚡ परीक्षा से पहले: {oneLiners.length} वन-लाइनर</h2>
-  <ol class="ol1">{oneLiners.map((t) => <li>{t}</li>)}</ol>
-
-  <h2 id="faq" class="sec">❓ अक्सर पूछे जाने वाले प्रश्न</h2>
-  <div class="faq">{hubFaq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
 </Base>
 
 <script>
@@ -238,7 +278,7 @@ const ca = points().slice(0, 4);
     const pick = [...pool].sort(() => Math.random() - .5).slice(0, 3);
     box.innerHTML = pick.map((x, k) => `<div class="dqi" data-a="${x.a}"><p class="dqq"><b>${k + 1}.</b> ${esc(x.q)}</p>
       <div class="dop">${x.o.map((o, i) => `<button type="button" data-i="${i}">(${L[i]}) ${esc(o)}</button>`).join('')}</div>
-      <p class="dex" hidden>${esc(x.e)} <small>— ${esc(x.s)}</small></p></div>`).join('');
+      <p class="dex" hidden>${esc(x.e)} <small>स्रोत: ${esc(x.s)}</small></p></div>`).join('');
   };
   box.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest('button'); if (!b) return;
@@ -251,130 +291,185 @@ const ca = points().slice(0, 4);
 </script>
 
 <style>
-  .hero { background: linear-gradient(135deg, #14532d, #166534 55%, #0f766e); color: #ecfdf5; border-radius: 18px; padding: 26px 24px 20px; margin: 8px 0 14px; }
-  .hero h1 { color: #fff; margin: 0 0 8px; }
-  .hero p { margin: 0 0 16px; max-width: 760px; color: #d1fae5; }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-  .stats div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 10px 12px; }
-  .stats b { display: block; font-size: 1.5rem; color: #fff; line-height: 1.1; }
-  .stats span { font-size: .82rem; color: #d1fae5; }
+  @font-face { font-family: 'Anek Display'; src: url('/fonts/anek-display.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+  :global(main.bleed) { --deo: #0f3b2c; --geru: #a3301c; --snow: #f5f8f6; --glacier: #dcefea; --mari: #f4b400; --ink2: #142019; --mut: #4b5b54; }
+  :global(body:has(main.bleed)) { background: #f5f8f6; }
+  :global(main.bleed :focus-visible) { outline: 3px solid #f4b400; outline-offset: 2px; }
+  .gw { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+  .dsp { font-family: 'Anek Display', 'Noto Sans Devanagari', system-ui, sans-serif; font-weight: 700; letter-spacing: -.01em; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  /* tones (also used by tiles and subject panels) */
+  .h-teal { --c: #0d6b63; --t: #e6f4f2; } .h-blue { --c: #1d4ed8; --t: #eaf0fd; } .h-amber { --c: #a1460a; --t: #fdf1e4; }
+  .h-violet { --c: #6d28d9; --t: #f1ebfd; } .h-pink { --c: #be185d; --t: #fcebf3; } .h-green { --c: #166534; --t: #e8f5ec; }
+  .h-geru { --c: #a3301c; --t: #fbece8; } .h-sky { --c: #0369a1; --t: #e6f2f9; } .h-slate { --c: #475569; --t: #eef1f5; }
 
-  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; padding: 4px 0; }
-  .jump a { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; text-decoration: none; color: var(--green); font-size: .92rem; }
-  .jump a:hover { border-color: var(--green-2); background: var(--green-soft); }
+  /* hero */
+  .gh { background: var(--deo); color: #e8f3ee; position: relative; overflow: hidden; }
+  .gh::before { content: ''; position: absolute; inset: 0; background: radial-gradient(55% 90% at 95% 0%, rgba(244, 180, 0, .13), transparent 60%); pointer-events: none; }
+  .gh-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; padding-top: 22px; padding-bottom: 40px; align-items: start; }
+  .crumbs { font-size: .88rem; color: #a7d3c2; margin: 0 0 14px; }
+  .crumbs a { color: #e8f3ee; }
+  .gh h1 { margin: 0; color: #fff; font-size: clamp(2.3rem, 6vw, 4.4rem); line-height: 1.15; border: 0; padding: 0; }
+  .gh-sub { margin: 12px 0 20px; max-width: 34em; line-height: 1.7; color: #d3e8df; font-size: 1.05rem; }
+  .find { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 16px; padding: 6px 6px 6px 16px; max-width: 560px; color: var(--mut); box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .55); }
+  .find input { flex: 1; min-width: 0; border: 0; font: inherit; font-size: 1.05rem; padding: 10px 0; color: var(--ink2); background: transparent; }
+  .find input:focus { outline: none; }
+  .find:focus-within { outline: 3px solid var(--mari); outline-offset: 2px; }
+  .find button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 20px; background: var(--deo); color: #fff; cursor: pointer; min-height: 46px; }
+  .find button:hover { background: var(--geru); }
+  .pop-l { margin: 20px 0 8px; font-size: .92rem; color: #a7d3c2; }
+  .pop { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .pop a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid rgba(220, 239, 234, .35); color: #fff; text-decoration: none; font-size: .92rem; }
+  .pop a:hover { border-color: var(--mari); background: rgba(255, 255, 255, .06); }
+  /* state ID card */
+  .idcard { background: #fbfcfb; color: var(--ink2); border-radius: 20px; overflow: hidden; box-shadow: 0 24px 50px -24px rgba(0, 0, 0, .6); }
+  .id-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 14px 18px 12px; background: var(--geru); color: #fff; position: relative; }
+  .id-top::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 3px; height: 6px; background: radial-gradient(circle, #fff 1.4px, transparent 2px) 0 50% / 12px 6px repeat-x; opacity: .85; }
+  .id-top h2 { margin: 0; font-size: 1.1rem; color: #fff; border: 0; padding: 0; }
+  .id-top span { font-size: .8rem; color: #ffe1d9; }
+  .idcard dl { margin: 0; padding: 6px 18px 12px; }
+  .idcard dl > div { display: grid; grid-template-columns: 112px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px dashed #d9e5e0; }
+  .idcard dl > div:last-child { border-bottom: 0; }
+  .idcard dt { font-size: .82rem; font-weight: 700; color: var(--geru); }
+  .idcard dd { margin: 0; font-size: .9rem; line-height: 1.5; }
 
-  h2.sec { margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--green-soft); scroll-margin-top: 130px; }
-  .lead { margin: -4px 0 12px; color: var(--muted); }
+  /* jump bar */
+  .jump { position: sticky; top: var(--hdr, 0px); z-index: 4; background: rgba(245, 248, 246, .94); backdrop-filter: blur(8px); border-bottom: 1px solid #d9e5e0; }
+  .jump-in { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; }
+  .jump-in::-webkit-scrollbar { display: none; }
+  .jump a { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #cfe0d8; background: #fff; color: var(--deo); font-weight: 700; font-size: .88rem; text-decoration: none; white-space: nowrap; }
+  .jump a:hover { background: var(--deo); border-color: var(--deo); color: #fff; }
 
-  .subjects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-  .subject { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
-  .subject-head { display: flex; gap: 12px; align-items: center; padding: 14px 16px; text-decoration: none; color: inherit; }
-  .subject-head .ic { font-size: 1.9rem; }
-  .subject-head b { display: block; font-size: 1.2rem; }
-  .subject-head small { color: var(--muted); font-size: .85rem; }
-  .subject.amber .subject-head { background: #fffbeb; } .subject.amber b { color: #92400e; }
-  .subject.teal .subject-head { background: #f0fdfa; } .subject.teal b { color: #115e59; }
-  .subject.indigo .subject-head { background: #eef2ff; } .subject.indigo b { color: #3730a3; }
-  .subject ol { margin: 8px 0 4px; padding: 0 16px 0 2.2em; flex: 1; }
-  .subject ol li { margin: 3px 0; font-size: .95rem; }
-  .subject ol a { text-decoration: none; color: var(--ink); }
-  .subject ol a:hover { color: var(--green-2); text-decoration: underline; }
-  .subject .more { padding: 8px 16px 12px; font-size: .9rem; font-weight: 600; text-decoration: none; color: var(--green-2); }
+  section { scroll-margin-top: calc(var(--hdr, 0px) + 70px); }
+  .sec { font-size: clamp(1.8rem, 4.2vw, 2.5rem); line-height: 1.3; color: var(--deo); margin: 48px 0 6px; border: 0; padding: 0; }
+  .lead { margin: 0 0 16px; color: var(--mut); }
 
-  .divisions { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .division { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; }
-  .division h3 { margin: 2px 0 8px; color: var(--green); font-size: 1.05rem; }
-  .division h3 small { color: var(--muted); font-weight: 400; }
-  .division ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 2px 8px; }
-  .division li a { display: flex; gap: 10px; align-items: flex-start; padding: 7px 6px; border-radius: 10px; text-decoration: none; color: inherit; }
-  .division li a:hover { background: var(--green-soft); }
-  .part { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--green); color: #fff; font-size: .8rem; display: grid; place-items: center; margin-top: 2px; }
-  .dn b { display: block; color: var(--ink); }
-  .dn small { color: var(--muted); font-size: .84rem; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
-
-  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
-  .tile { display: flex; gap: 12px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-decoration: none; color: inherit; transition: transform .15s, border-color .15s, box-shadow .15s; }
-  .tile:hover, .subject:hover, .division:hover { border-color: var(--green-2); }
-  .tile:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(20,83,45,.08); }
-  .tile .ic { font-size: 1.6rem; line-height: 1; }
-  .tile b { display: block; color: var(--green); margin-bottom: 2px; }
-  .tile small { color: var(--muted); font-size: .88rem; }
-  .tile.hot { background: linear-gradient(180deg, #fff, #fff7ed); border-color: #fed7aa; }
-  .tile.hot b { color: #9a3412; }
-
-  .glance { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
-  .glance div { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--green-2); border-radius: 10px; padding: 9px 12px; }
-  .glance span { display: block; font-size: .78rem; font-weight: 700; color: var(--muted); }
-  .glance b { font-weight: 600; font-size: .95rem; color: var(--ink); }
-  .ol1 { columns: 2; column-gap: 28px; padding-left: 1.6em; margin: 0; }
-  .ol1 li { break-inside: avoid; margin: 0 0 8px; font-size: .95rem; }
-  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; }
-  .faq summary { font-weight: 700; cursor: pointer; color: var(--green); }
-  .faq p { margin: 8px 0 0; }
-  @media (max-width: 860px) {
-    .ol1 { columns: 1; }
-    .subjects { grid-template-columns: 1fr; }
-    .divisions { grid-template-columns: 1fr; }
-    .subject ol { columns: 2; column-gap: 24px; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-  }
-  .kick { margin: 0 0 4px; font-size: .78rem; letter-spacing: .08em; font-weight: 700; color: #a7f3d0; }
-  .srch { display: flex; gap: 8px; max-width: 620px; margin: 0 0 8px; }
-  .srch input { flex: 1; font: inherit; border: 0; border-radius: 12px; padding: 10px 14px; font-size: 1rem; }
-  .srch button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 0 18px; background: #facc15; color: #422006; cursor: pointer; }
-  .pop { font-size: .85rem; margin: 0 0 14px; color: #a7f3d0; }
-  .pop a { color: #fff; margin: 0 4px; text-decoration: none; border-bottom: 1px dotted rgba(255,255,255,.6); }
-  h2.sec small { font-size: .8rem; color: var(--muted); font-weight: 400; }
-  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-  .path { background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; }
-  .ph { text-decoration: none; }
-  .ph small { display: block; font-size: .72rem; font-weight: 700; color: var(--c); letter-spacing: .05em; }
-  .ph b { font-size: 1.2rem; color: var(--ink); }
+  /* exam paths */
+  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .path { background: #fff; border: 1px solid #d9e5e0; border-radius: 20px; padding: 0 18px 16px; display: flex; flex-direction: column; overflow: hidden; }
+  .ph { display: block; margin: 0 -18px 4px; padding: 14px 18px; background: var(--c); color: #fff; text-decoration: none; }
+  .ph small { display: block; font-size: .8rem; font-weight: 700; }
+  .ph b { font-size: 1.25rem; }
   .path ol { list-style: none; counter-reset: s; padding: 0; margin: 10px 0; flex: 1; }
-  .path li { counter-increment: s; position: relative; padding: 5px 0 5px 32px; font-size: .93rem; }
-  .path li::before { content: counter(s); position: absolute; left: 0; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: var(--c); color: #fff; font-size: .75rem; font-weight: 700; display: grid; place-items: center; }
-  .path li:not(:last-child)::after { content: ''; position: absolute; left: 10px; top: 28px; bottom: -6px; width: 2px; background: color-mix(in srgb, var(--c) 25%, #fff); }
-  .path li a { color: var(--ink); text-decoration: none; }
+  .path li { counter-increment: s; position: relative; padding: 7px 0 7px 36px; }
+  .path li::before { content: counter(s); position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; background: var(--c); color: #fff; font-size: .78rem; font-weight: 700; display: grid; place-items: center; }
+  .path li:not(:last-child)::after { content: ''; position: absolute; left: 11px; top: 32px; bottom: -6px; width: 2px; background: color-mix(in srgb, var(--c) 25%, #fff); }
+  .path li a { color: var(--ink2); text-decoration: none; line-height: 1.5; }
   .path li a:hover { color: var(--c); text-decoration: underline; }
-  .go { font-weight: 600; color: var(--c); text-decoration: none; font-size: .9rem; }
-  .units { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-  .units a { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; text-decoration: none; color: inherit; }
-  .units a:hover { border-color: var(--green-2); }
-  .un { grid-row: span 2; width: 34px; height: 34px; border-radius: 10px; background: var(--green-soft); color: var(--green); font-weight: 800; display: grid; place-items: center; }
-  .ut b { display: block; font-size: .93rem; color: var(--ink); line-height: 1.3; }
-  .ut small { color: var(--muted); font-size: .78rem; }
-  .um { height: 5px; background: #f1f5f9; border-radius: 3px; overflow: hidden; }
-  .um i { display: block; height: 100%; background: var(--green-2); }
-  .pyqwrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
-  .pyqchart, .daily { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
-  .lead2 { margin: 0 0 8px; font-size: .92rem; color: #475569; }
-  .prow { display: grid; grid-template-columns: 118px 1fr 34px; gap: 8px; align-items: center; margin: 7px 0; text-decoration: none; color: inherit; font-size: .9rem; }
-  .pt { height: 16px; background: #f1f5f9; border-radius: 5px; overflow: hidden; }
-  .pt i { display: block; height: 100%; background: var(--c); border-radius: 5px; }
+  .go { font-weight: 700; color: var(--c); font-size: .92rem; }
+
+  /* subjects */
+  .subjects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .subj { background: #fff; border: 1px solid #d9e5e0; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+  .subj-h { display: block; padding: 18px 18px 14px; background: var(--t); text-decoration: none; color: var(--ink2); border-bottom: 3px solid var(--c); }
+  .subj-h b { display: block; font-size: 2rem; line-height: 1.2; color: var(--c); }
+  .subj-h small { display: block; margin-top: 4px; font-size: .9rem; line-height: 1.5; color: #26332d; }
+  .subj-h .n { display: inline-block; margin-top: 8px; font-size: .8rem; font-weight: 700; color: #fff; background: var(--c); border-radius: 999px; padding: 2px 10px; }
+  .subj ol { margin: 10px 0 6px; padding: 0 18px 0 2.4em; flex: 1; }
+  .subj li { margin: 0; padding: 5px 0; line-height: 1.5; }
+  .subj li::marker { color: var(--c); font-weight: 700; }
+  .subj ol a { color: var(--ink2); text-decoration: none; }
+  .subj ol a:hover { color: var(--c); text-decoration: underline; }
+  .subj .more { padding: 6px 18px 16px; font-weight: 700; font-size: .92rem; color: var(--c); }
+
+  /* syllabus units */
+  .units { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .units a { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; background: #fff; border: 1px solid #d9e5e0; border-radius: 16px; padding: 12px 14px; text-decoration: none; color: inherit; }
+  .units a:hover { border-color: var(--deo); }
+  .un { grid-row: span 2; width: 40px; height: 40px; border-radius: 12px; background: var(--deo); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  .ut b { display: block; font-size: .95rem; color: var(--ink2); line-height: 1.35; }
+  .ut small { color: var(--mut); font-size: .8rem; }
+  .um { height: 6px; background: #e3ece8; border-radius: 3px; overflow: hidden; }
+  .um i { display: block; height: 100%; background: var(--mari); }
+
+  /* PYQ */
+  .pyqwrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; align-items: start; margin-top: 12px; }
+  .pyqchart { background: #fff; border: 1px solid #d9e5e0; border-radius: 20px; padding: 18px; }
+  .lead2 { margin: 0 0 10px; font-size: .95rem; color: var(--mut); line-height: 1.6; }
+  .prow { display: grid; grid-template-columns: 126px 1fr 36px; gap: 10px; align-items: center; min-height: 34px; text-decoration: none; color: var(--ink2); font-size: .92rem; }
+  .pt { height: 12px; background: #eef3f1; border-radius: 6px; overflow: hidden; }
+  .pt i { display: block; height: 100%; background: var(--c); border-radius: 6px; }
   .prow b { text-align: right; }
-  .prow:hover .pl { color: var(--c); }
-  .cta { display: inline-block; margin-top: 8px; background: var(--green); color: #fff; border-radius: 999px; padding: 6px 16px; text-decoration: none; font-weight: 600; font-size: .92rem; }
-  .daily { background: linear-gradient(180deg, #fffbeb, #fff 40%); border-color: #fde68a; }
-  .dh { margin: 0 0 6px; font-weight: 700; color: #92400e; }
-  .dh small { font-weight: 400; color: var(--muted); }
-  #dq :global(.dqi) { border-bottom: 1px dashed var(--line); padding: 6px 0 8px; }
-  #dq :global(.dqq) { margin: 2px 0 6px; font-size: .93rem; font-weight: 600; }
-  #dq :global(.dop) { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
-  #dq :global(.dop button) { font: inherit; font-size: .86rem; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; cursor: pointer; color: var(--ink); }
-  #dq :global(.dop button:hover:not(:disabled)) { border-color: #f59e0b; }
-  #dq :global(.dop button.ok) { background: #dcfce7; border-color: #22c55e; }
-  #dq :global(.dop button.no) { background: #fee2e2; border-color: #ef4444; }
-  #dq :global(.dex) { font-size: .84rem; color: #334155; margin: 6px 0 0; }
-  .dfoot { margin: 8px 0 0; font-size: .9rem; display: flex; gap: 12px; align-items: center; }
-  .dfoot button { font: inherit; border: 1px solid #f59e0b; background: #fff; color: #92400e; border-radius: 999px; padding: 3px 12px; cursor: pointer; }
-  .ca { background: #fff; border: 1px solid #fed7aa; border-radius: 14px; padding: 10px 14px; margin-bottom: 12px; }
-  .cah { margin: 0 0 6px; font-weight: 700; color: #9a3412; display: flex; justify-content: space-between; gap: 8px; }
-  .cah a { font-weight: 600; font-size: .88rem; }
-  .ca ul { list-style: none; margin: 0; padding: 0; }
-  .ca li { padding: 6px 0; border-top: 1px dashed #fde4cf; font-size: .93rem; line-height: 1.5; }
-  .cd { font-size: .78rem; font-weight: 700; color: #9a3412; margin-right: 6px; }
-  .ct { font-size: .75rem; background: #fff7ed; border-radius: 999px; padding: 1px 8px; color: #9a3412; }
-  @media (max-width: 860px) { .units { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 700px) { .paths, .pyqwrap { grid-template-columns: 1fr; } }
-  @media (max-width: 520px) { .units { grid-template-columns: 1fr; } #dq :global(.dop) { grid-template-columns: 1fr; } }
+  .prow:hover .pl { color: var(--c); text-decoration: underline; }
+  .cta { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; background: var(--deo); color: #fff; border-radius: 999px; padding: 0 18px; text-decoration: none; font-weight: 700; }
+  .cta:hover { background: var(--geru); color: #fff; }
+  .chowki { position: relative; background: var(--geru); color: #fff; border-radius: 22px; padding: 30px 20px 22px; isolation: isolate; }
+  .chowki::before, .chowki::after { content: ''; position: absolute; left: 14px; right: 14px; height: 10px; z-index: -1; background: radial-gradient(circle, #fff 1.7px, transparent 2.3px) 0 50% / 14px 10px repeat-x; opacity: .9; }
+  .chowki::before { top: 10px; } .chowki::after { bottom: 10px; }
+  .ch-h { margin: 0; font-size: 1.9rem; line-height: 1.25; }
+  .ch-sub { margin: 2px 0 12px; color: #ffe9e3; font-size: .92rem; }
+  .chowki :global(.dqi) { background: #fff; color: var(--ink2); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
+  .chowki :global(.dqq) { margin: 0 0 8px; font-weight: 600; line-height: 1.55; }
+  .chowki :global(.dop) { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .chowki :global(.dop button) { font: inherit; font-size: .88rem; text-align: left; min-height: 40px; padding: 6px 10px; border-radius: 10px; border: 1.5px solid #d9e5e0; background: #fff; color: var(--ink2); cursor: pointer; line-height: 1.35; }
+  .chowki :global(.dop button:hover:not(:disabled)) { border-color: var(--geru); }
+  .chowki :global(.dop button.ok) { background: #e8f5ec; border-color: #166534; color: #14532d; font-weight: 700; }
+  .chowki :global(.dop button.no) { background: #fbece8; border-color: var(--geru); color: #7f1d1d; }
+  .chowki :global(.dop button:disabled) { cursor: default; }
+  .chowki :global(.dex) { margin: 8px 0 0; font-size: .88rem; line-height: 1.6; color: #26332d; }
+  .chowki :global(.dex small) { color: var(--mut); }
+  .dfoot { margin: 4px 0 0; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .dfoot button { font: inherit; font-weight: 700; min-height: 42px; padding: 0 18px; border-radius: 999px; border: 0; background: #fff; color: var(--geru); cursor: pointer; }
+  .dfoot a { color: #fff; font-weight: 700; }
+
+  /* districts */
+  .head-row { display: flex; justify-content: space-between; align-items: end; gap: 10px 24px; flex-wrap: wrap; }
+  .head-row p { margin: 0 0 6px; max-width: 30em; color: var(--mut); }
+  .head-row a { color: var(--geru); font-weight: 700; }
+  .divisions { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .division { background: #fff; border: 1px solid #d9e5e0; border-radius: 20px; padding: 16px 18px; }
+  .division h3 { margin: 0 0 10px; font-size: 1.15rem; color: var(--deo); }
+  .division h3 small { color: var(--mut); font-weight: 400; font-size: .85rem; margin-left: 6px; }
+  .division ul { list-style: none; margin: 0; padding: 0; }
+  .division li + li { border-top: 1px solid #e3ece8; }
+  .division a { display: block; padding: 9px 4px; text-decoration: none; color: var(--ink2); border-radius: 8px; }
+  .division a:hover { background: #f0f7f4; }
+  .division a b { display: block; }
+  .division a:hover b { color: var(--geru); }
+  .division a small { display: block; color: var(--mut); font-size: .86rem; line-height: 1.5; }
+
+  /* tiles */
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 12px; }
+  .tiles.one { grid-template-columns: 1fr 1fr; margin-top: 0; }
+  .tile { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 1px solid #d9e5e0; border-left: 5px solid var(--c, #475569); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: inherit; }
+  .tile:hover { background: var(--t, #f1f5f9); }
+  .tile b { color: var(--c, var(--ink2)); font-size: 1.02rem; }
+  .tile small { color: #26332d; font-size: .88rem; line-height: 1.55; }
+  .upd-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; margin-top: 12px; align-items: start; }
+  .feed-box { background: #fff; border: 1px solid #d9e5e0; border-radius: 20px; padding: 14px 18px; }
+  .fb-h { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--deo); padding-bottom: 6px; }
+  .fb-h h3 { margin: 0; font-size: 1.05rem; color: var(--ink2); }
+  .fb-h a { color: var(--geru); font-weight: 700; font-size: .9rem; }
+  .feed-box ul { list-style: none; margin: 0; padding: 0; }
+  .feed-box li + li { border-top: 1px solid #e3ece8; }
+  .feed-box li a { display: block; padding: 10px 0; color: var(--ink2); text-decoration: none; line-height: 1.55; font-weight: 600; font-size: .94rem; }
+  .feed-box li a:hover { color: var(--geru); }
+  .feed-box li small { display: block; font-weight: 400; color: var(--mut); font-size: .8rem; }
+
+  /* one-liners and faq */
+  .ol1 { counter-reset: o; list-style: none; columns: 2; column-gap: 20px; padding: 0; margin: 12px 0 0; }
+  .ol1 li { counter-increment: o; break-inside: avoid; position: relative; background: #fff; border: 1px solid #d9e5e0; border-radius: 14px; padding: 12px 14px 12px 50px; margin: 0 0 10px; line-height: 1.6; }
+  .ol1 li::before { content: counter(o); position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 8px; background: var(--glacier); color: var(--deo); font-weight: 800; font-size: .82rem; display: grid; place-items: center; }
+  .faq { display: grid; gap: 8px; margin: 12px 0 10px; }
+  .faq details { background: #fff; border: 1px solid #d9e5e0; border-radius: 14px; padding: 0 16px; }
+  .faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; color: var(--ink2); }
+  .faq p { margin: 0 0 14px; line-height: 1.75; color: #26332d; }
+
+  @media (max-width: 960px) {
+    .gh-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+    .paths, .subjects { grid-template-columns: minmax(0, 1fr); }
+    .units { grid-template-columns: 1fr 1fr; }
+    .pyqwrap, .upd-grid { grid-template-columns: minmax(0, 1fr); }
+    .subj ol { columns: 2; column-gap: 28px; }
+  }
+  @media (max-width: 640px) {
+    .gw { padding: 0 16px; }
+    .units, .divisions, .tiles.one { grid-template-columns: minmax(0, 1fr); }
+    .ol1 { columns: 1; }
+    .subj ol { columns: 1; }
+    .idcard dl > div { grid-template-columns: 1fr; gap: 2px; }
+    .chowki :global(.dop) { grid-template-columns: 1fr; }
+    .prow { grid-template-columns: 100px 1fr 32px; }
+    .find button { padding: 10px 14px; }
+  }
 </style>
