@@ -404,3 +404,5 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Article.astro now uses the deodar bleed hero from longform.css (h1.dsp, d-sub, d-meta). Affects 9 GK topic pages, /pyq/ pages and Lower PCS mock test. uttarakhand-yojanayen.astro converted by hand to the same hero.
 - display-font.py PAGES now also globs gk/, pyq/ and exams/lower-pcs-2026/. Rerun after any .dsp text change.
 - Hindi chapters 5 (shabd-bhandar) and 6 (shabd-sanrachna) live, quizzes in src/data/quizzes/hindi-shabd-*.json. New `.pr` pair grid in hindi.css. hindi.css gradients and scheme sector colours darkened for contrast (all Hindi pages Lighthouse a11y 100).
+
+- English mode: Hindi chapter titles, glyphs and chapter bodies are translate="no"; English glosses come from `en` in src/data/hindi.ts (shown via .en-only). Chapter pages show a short English note explaining why.

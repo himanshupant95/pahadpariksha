@@ -71,7 +71,7 @@ const garhwal = DISTRICTS.filter((d) => d.division === 'गढ़वाल');
 const kumaon = DISTRICTS.filter((d) => d.division === 'कुमाऊँ');
 
 const latest = [
-  { href: '/hindi/', tag: 'सामान्य हिंदी', t: 'संधि, समास, वर्तनी और मुहावरे: 4 अध्याय, 60 क्विज़ प्रश्न', img: '/images/mountain-study-thumb.webp' },
+  { href: '/hindi/', tag: 'सामान्य हिंदी', t: `संधि से उपसर्ग-प्रत्यय तक: ${hindiLive.length} अध्याय, ${hindiLive.length * 15} क्विज़ प्रश्न`, img: '/images/mountain-study-thumb.webp' },
   { href: '/gk/uttarakhand-vibhutiyan/', tag: 'उत्तराखंड GK', t: 'प्रमुख विभूतियाँ: 60+ व्यक्तित्व, चित्र, उपाधियाँ और परीक्षा बिंदु', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Sumitranandan_Pant_2015_stamp_of_India.jpg/330px-Sumitranandan_Pant_2015_stamp_of_India.jpg' },
   { href: '/gk/uttarakhand-shiksha/', tag: 'उत्तराखंड GK', t: 'उत्तराखंड में शिक्षा: बोर्ड, विश्वविद्यालय, IIT से FRI तक', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/ThomasonCollegeOfEngineeringRoorkeeEst1847.jpg/330px-ThomasonCollegeOfEngineeringRoorkeeEst1847.jpg' },
   { href: '/current-affairs/abhyas/2026-11/', tag: 'मासिक टेस्ट', t: 'करेंट अफेयर्स नवंबर 2026: 90 प्रश्नों का टेस्ट और PDF पत्रिका', img: '/images/river-confluence-thumb.webp' },
@@ -195,7 +195,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
       </article>
       <article class="pane hindi">
         <header><h3 class="dsp">सामान्य हिंदी</h3><span class="marks">20 अंक</span></header>
-        <ul class="mini">{hindiLive.map((c) => <li><a href={hHref(c)}><span class="glyph" aria-hidden="true">{c.icon}</span>{c.title}</a></li>)}</ul>
+        <ul class="mini">{hindiLive.map((c) => <li><a href={hHref(c)}><span class="glyph notranslate" translate="no" aria-hidden="true">{c.icon}</span><span class="ht"><span class="notranslate" translate="no" lang="hi">{c.title}</span><small class="en-only notranslate" translate="no" lang="en">{c.en}</small></span></a></li>)}</ul>
         <a class="pane-all" href="/hindi/">सामान्य हिंदी के सभी अध्याय</a>
       </article>
       <article class="pane ca">
@@ -391,6 +391,8 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
   .mini li a { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-top: 1px solid #e3ece8; color: var(--ink2); text-decoration: none; font-weight: 600; line-height: 1.4; }
   .mini li:first-child a { border-top: 0; }
   .mini a:hover { color: var(--geru); }
+  .ht small { display: block; font-weight: 500; font-size: .82rem; color: var(--mut); }
+  html.translated-ltr .ht small { display: block; }
   .glyph { flex: none; min-width: 64px; text-align: center; font-size: .85rem; font-weight: 700; color: #3730a3; background: #eef2ff; border-radius: 8px; padding: 2px 6px; }
   .pane.hindi { grid-row: span 2; }
 

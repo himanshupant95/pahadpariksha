@@ -132,3 +132,6 @@
 .h-src .report { font-size: .85rem; }
 .h-src .report-btn { display: inline-block; border: 1px solid #fecaca; background: var(--bad-soft); color: var(--bad); border-radius: 999px; padding: 3px 12px; text-decoration: none; font-weight: 600; margin-right: 6px; }
 @media (max-width: 560px) { .h-nav-row { grid-template-columns: 1fr; } .h-nb.nx { text-align: left; } .hh { padding: 24px 18px 20px; } }
+.hh-en { color: #e0e7ff; font-weight: 600; margin: 0 0 10px; }
+.h-ennote { background: var(--hi-soft); border: 1px solid #c7d2fe; border-radius: 14px; padding: 10px 14px; font-size: .92rem; color: var(--hi-ink); }
+html.translated-ltr .h-ennote { display: block; }

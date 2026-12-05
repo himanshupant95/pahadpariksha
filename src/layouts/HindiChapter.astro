@@ -40,17 +40,18 @@ const schema: Record<string, unknown>[] = [
 if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
 <Base title={p.title} description={p.description} ogType="article" schema={schema}>
-  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>सामान्य हिंदी</a> › <span>{me.title}</span></nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>सामान्य हिंदी</a> › <span class="notranslate" translate="no">{me.title}</span></nav>
 
   <header class="hh">
-    <span class="hh-glyph" aria-hidden="true">{p.glyph}</span>
+    <span class="hh-glyph notranslate" translate="no" aria-hidden="true">{p.glyph}</span>
     <div class="hh-in">
       <p class="hh-chips">
         <a href={HSERIES.href} class="hh-chip">सामान्य हिंदी, अध्याय {me.part}</a>
         <span class="hh-chip soft">UKSSSC समूह ग, 20 अंक</span>
         <span class="hh-chip soft">{p.minutes} मिनट में पढ़ें</span>
       </p>
-      <h1>{me.title}</h1>
+      <h1 class="notranslate" translate="no">{me.title}</h1>
+      <p class="hh-en en-only notranslate" translate="no" lang="en">General Hindi, chapter {me.part}: {me.en}</p>
       <p class="hh-sub">{p.sub}</p>
       <p class="hh-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
     </div>
@@ -60,18 +61,21 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
     <aside class="h-toc" aria-label="इस पेज पर">
       <details open id="toc-details">
         <summary>इस पेज पर</summary>
-        <ol>{p.toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol>
+        <ol class="notranslate" translate="no">{p.toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol>
       </details>
       <script is:inline>if (matchMedia('(max-width: 900px)').matches) document.getElementById('toc-details').removeAttribute('open');</script>
     </aside>
 
     <article class="h-body">
+      <p class="h-ennote en-only notranslate" translate="no" lang="en">This chapter teaches Hindi grammar for the General Hindi paper, so its content stays in Hindi. Machine translation would change the very words and rules being taught.</p>
+      <div class="notranslate" translate="no">
       <section class="h-facts" id="ek-nazar">
         <h2>एक नज़र में</h2>
         <dl>{p.facts.map((f) => <div><dt>{f.k}</dt><dd set:html={f.v} /></div>)}</dl>
       </section>
 
       <slot />
+      </div>
 
       {p.faq && p.faq.length > 0 && (
         <section id="faq">
@@ -83,9 +87,9 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <nav class="h-nav" aria-label="सामान्य हिंदी के अध्याय">
         <p class="h-nav-t"><a href={HSERIES.href}>सामान्य हिंदी</a>: {HSERIES.tagline}</p>
         <div class="h-nav-row">
-          {prev ? <a class="h-nb" href={hHref(prev)}><small>पिछला: अध्याय {prev.part}</small><strong>{prev.title}</strong></a> : <span />}
-          {next ? <a class="h-nb nx" href={hHref(next)}><small>अगला: अध्याय {next.part}</small><strong>{next.title}</strong></a>
-            : soon ? <span class="h-nb nx soon"><small>अध्याय {soon.part}, जल्द</small><strong>{soon.title}</strong></span> : <span />}
+          {prev ? <a class="h-nb" href={hHref(prev)}><small>पिछला: अध्याय {prev.part}</small><strong class="notranslate" translate="no">{prev.title}</strong></a> : <span />}
+          {next ? <a class="h-nb nx" href={hHref(next)}><small>अगला: अध्याय {next.part}</small><strong class="notranslate" translate="no">{next.title}</strong></a>
+            : soon ? <span class="h-nb nx soon"><small>अध्याय {soon.part}, जल्द</small><strong class="notranslate" translate="no">{soon.title}</strong></span> : <span />}
         </div>
       </nav>
 

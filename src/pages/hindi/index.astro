@@ -35,8 +35,8 @@ const plan: [string, string, string][] = [
     <h2 class="hub-h">अध्याय</h2>
     <div class="hub-g">
       {HCHAPTERS.map((c) => c.live
-        ? <a class="hub-c on" href={hHref(c)}><span class="hub-i">{c.icon}</span><small>अध्याय {c.part}, उपलब्ध</small><strong>{c.title}</strong><p>{c.hook}</p><em>पाठ्यक्रम: {c.syl}</em><span class="hub-go">पढ़ें →</span></a>
-        : <div class="hub-c"><span class="hub-i">{c.icon}</span><small>अध्याय {c.part}, जल्द</small><strong>{c.title}</strong><p>{c.hook}</p><em>पाठ्यक्रम: {c.syl}</em></div>)}
+        ? <a class="hub-c on" href={hHref(c)}><span class="hub-i notranslate" translate="no">{c.icon}</span><small>अध्याय {c.part}, उपलब्ध</small><strong class="notranslate" translate="no">{c.title}</strong><small class="en-only notranslate" translate="no" lang="en">{c.en}</small><p>{c.hook}</p><em>पाठ्यक्रम: <span class="notranslate" translate="no">{c.syl}</span></em><span class="hub-go">पढ़ें</span></a>
+        : <div class="hub-c"><span class="hub-i notranslate" translate="no">{c.icon}</span><small>अध्याय {c.part}, जल्द</small><strong class="notranslate" translate="no">{c.title}</strong><small class="en-only notranslate" translate="no" lang="en">{c.en}</small><p>{c.hook}</p><em>पाठ्यक्रम: <span class="notranslate" translate="no">{c.syl}</span></em></div>)}
     </div>
 
     <h2 class="hub-h">तीन सप्ताह की योजना</h2>
