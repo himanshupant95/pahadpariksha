@@ -1,8 +1,8 @@
 {
- "daily": "2026-12-03",
+ "daily": "2026-12-04",
  "weekly": "",
  "monthly": "2026-11",
- "quiz": "2026-12-03",
+ "quiz": "2026-12-05",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -14,7 +14,8 @@
   "geo-location#3",
   "nainital#8",
   "geo-climate#0",
-  "uttarkashi#1"
+  "uttarkashi#1",
+  "polity-special-laws#10"
  ],
  "pyq": {
   "start": "2026-12-06",
