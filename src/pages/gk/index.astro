@@ -182,13 +182,12 @@ const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का
 
     <section aria-labelledby="pathyakram">
       <h2 id="pathyakram" class="dsp sec">पाठ्यक्रम से सीधे पेज</h2>
-      <p class="lead">लोअर PCS 2026 की इकाई 5 से 10, और हर इकाई के लिए कितने पेज तैयार हैं।</p>
+      <p class="lead">लोअर PCS 2026 की इकाई 5 से 10: हर इकाई में क्या आता है, और उस पर पढ़ने के पेज।</p>
       <div class="units">
         {units.map((u) => (
           <a href={`/exams/lower-pcs-2026/#${u.id}`}>
             <span class="un">{u.n}</span>
-            <span class="ut"><b>{u.name}</b><small>{u.live} में से {u.cards.length} पेज तैयार</small></span>
-            <span class="um" aria-hidden="true"><i style={`width:${(u.live / u.cards.length) * 100}%`}></i></span>
+            <span class="ut"><b>{u.name}</b><small>{u.syl}</small><em>{u.live === u.cards.length ? `${u.live} पेज` : `${u.live} पेज, ${u.cards.length - u.live} जल्द`}</em></span>
           </a>
         ))}
       </div>
@@ -374,13 +373,12 @@ const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का
 
   /* syllabus units */
   .units { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .units a { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; background: #fff; border: 1px solid #d9e5e0; border-radius: 16px; padding: 12px 14px; text-decoration: none; color: inherit; }
+  .units a { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: start; background: #fff; border: 1px solid #d9e5e0; border-radius: 16px; padding: 12px 14px; text-decoration: none; color: inherit; }
   .units a:hover { border-color: var(--deo); }
-  .un { grid-row: span 2; width: 40px; height: 40px; border-radius: 12px; background: var(--deo); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  .un { width: 40px; height: 40px; border-radius: 12px; background: var(--deo); color: #fff; font-weight: 800; display: grid; place-items: center; }
   .ut b { display: block; font-size: .95rem; color: var(--ink2); line-height: 1.35; }
-  .ut small { color: var(--mut); font-size: .8rem; }
-  .um { height: 6px; background: #e3ece8; border-radius: 3px; overflow: hidden; }
-  .um i { display: block; height: 100%; background: var(--mari); }
+  .ut small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--mut); font-size: .8rem; line-height: 1.5; margin-top: 2px; }
+  .ut em { display: inline-block; margin-top: 6px; font-style: normal; font-size: .75rem; font-weight: 700; color: var(--deo); background: #e8f1ed; border-radius: 999px; padding: 1px 9px; }
 
   /* PYQ */
   .pyqwrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; align-items: start; margin-top: 12px; }
