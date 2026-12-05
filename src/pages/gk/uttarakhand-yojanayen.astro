@@ -71,12 +71,13 @@ const kendraLiners = [
   ['PRASHAD की 3 परियोजनाएँ', 'केदारनाथ (2015-16), बद्रीनाथ (2018-19), गंगोत्री-यमुनोत्री (2021-22)'],
 ];
 ---
-<Base title="उत्तराखंड की प्रमुख योजनाएँ 2000-2026: लाभ और पात्रता" description="उत्तराखंड की प्रमुख सरकारी योजनाएँ (2000-2026): किसके लिए, कितना लाभ, कब शुरू हुई और अभी की स्थिति। फ़िल्टर, समयरेखा और क्विज़।" schema={schema}>
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › प्रमुख योजनाएँ</nav>
-
-  <header class="yh">
-    <p class="kick">उत्तराखंड GK, Government Schemes of Uttarakhand</p>
-    <h1>उत्तराखंड की प्रमुख योजनाएँ <span>राज्य गठन (2000) से 2026 तक, राज्य सरकार की योजनाएँ + उत्तराखंड से जुड़ी केंद्रीय योजनाएँ व परियोजनाएँ</span></h1>
+<Base title="उत्तराखंड की प्रमुख योजनाएँ 2000-2026: लाभ और पात्रता" description="उत्तराखंड की प्रमुख सरकारी योजनाएँ (2000-2026): किसके लिए, कितना लाभ, कब शुरू हुई और अभी की स्थिति। फ़िल्टर, समयरेखा और क्विज़।" schema={schema} bleed>
+  <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
+  <header class="lh yh">
+   <div class="lw">
+    <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <a href="/gk/">उत्तराखंड GK</a> <span aria-hidden="true">/</span> <span>प्रमुख योजनाएँ</span></nav>
+    <h1 class="dsp">उत्तराखंड की प्रमुख योजनाएँ</h1>
+    <p class="d-sub">राज्य गठन (2000) से 2026 तक: राज्य सरकार की योजनाएँ और उत्तराखंड से जुड़ी केंद्रीय योजनाएँ व परियोजनाएँ।</p>
     <p>हर योजना एक कार्ड में: <b>कब शुरू हुई, किसने शुरू की, किसके लिए, क्या लाभ, आज की स्थिति</b>: और स्रोत। केंद्रीय कार्डों में अलग से <b>“उत्तराखंड में”</b> वाले तथ्य, परीक्षा में वही पूछे जाते हैं। नीचे राज्य या केंद्र, विषय या काल चुनकर छाँटिए, या नाम से खोजिए।</p>
     <div class="stats">
       <div><b>{progs.length}</b><span>राज्य की योजनाएँ</span></div>
@@ -86,7 +87,9 @@ const kendraLiners = [
       <div><b>{list.filter((s) => s.status === 'active').length}</b><span>2025-26 स्रोतों में चालू</span></div>
     </div>
     <p class="upd">अंतिम अद्यतन: {updated}</p>
+   </div>
   </header>
+  <div class="lw yb">
 
   <div class="box-exam"><strong><span class="tag exam">इस पृष्ठ का उपयोग कैसे करें</span></strong>
     <ul class="how">
@@ -228,6 +231,7 @@ const kendraLiners = [
   </section>
 
   <p class="muted">संबंधित: <a href="/history/statehood-movement/">राज्य आंदोलन और 2000 के बाद का उत्तराखंड</a>, <a href="/geography/">उत्तराखंड का भूगोल</a>, <a href="/current-affairs/">करेंट अफेयर्स</a></p>
+  </div>
 </Base>
 
 <script>
@@ -267,15 +271,15 @@ const kendraLiners = [
 
 <style>
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
-  .yh { background: linear-gradient(135deg, #1e1b4b, #0f766e); color: #fff; border-radius: 18px; padding: 24px; }
-  .yh .kick { margin: 0; color: #a7f3d0; font-weight: 700; font-size: .82rem; }
-  .yh h1 { color: #fff; margin: 4px 0 8px; }
-  .yh h1 span { display: block; font-size: 1.05rem; color: #ccfbf1; font-weight: 600; }
-  .yh p { color: #ecfeff; max-width: 780px; }
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 14px; }
-  .stats div { background: rgba(255,255,255,.12); border-radius: 12px; padding: 10px 12px; }
-  .stats b { display: block; font-size: 1.6rem; color: #fde68a; line-height: 1.1; }
-  .stats span { font-size: .85rem; }
+  .yh .lw { position: relative; padding-top: 22px; padding-bottom: 30px; }
+  .yh p:not(.d-sub):not(.upd) { color: #c3ddd2; max-width: 46em; line-height: 1.75; }
+  .yh p b { color: #fff; }
+  .yb { padding-top: 22px; }
+  .yh .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 16px; }
+  .yh .stats div { background: rgba(4, 24, 17, .45); border: 1px solid rgba(220, 239, 234, .18); border-radius: 14px; padding: 10px 12px; }
+  .yh .stats b { display: block; font-size: 1.6rem; color: #f4b400; line-height: 1.2; }
+  .yh .stats span { font-size: .82rem; color: #c3ddd2; }
+  @media (max-width: 720px) { .yh .stats { grid-template-columns: 1fr 1fr; } }
   .yh .upd { font-size: .8rem; opacity: .85; margin: 10px 0 0; }
   .how { margin: 4px 0 0; padding-left: 18px; font-size: .92rem; }
   .flt { background: var(--bg, #fff); padding: 10px 0; border-bottom: 1px solid var(--line); margin: 18px 0 8px; }

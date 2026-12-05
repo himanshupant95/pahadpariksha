@@ -16,8 +16,8 @@ from fontTools.varLib import instancer
 from fontTools import subset
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['dist/index.html', 'dist/current-affairs/index.html', 'dist/gk/index.html'] + sorted(
-    os.path.relpath(f, root) for d in ('gk/districts', 'history', 'geography', 'polity') for f in glob.glob(os.path.join(root, 'dist', d, '*', 'index.html')))  # every page that uses .dsp headings
+PAGES = ['dist/index.html', 'dist/current-affairs/index.html', 'dist/gk/index.html', 'dist/pyq/index.html'] + sorted(
+    os.path.relpath(f, root) for d in ('gk', 'gk/districts', 'history', 'geography', 'polity', 'exams/uksssc-snatak-star-2026', 'exams/lower-pcs-2026', 'pyq') for f in glob.glob(os.path.join(root, 'dist', d, '*', 'index.html')))  # every page that uses .dsp headings
 texts = []
 for rel in PAGES:
     page = open(os.path.join(root, rel), encoding='utf-8').read()

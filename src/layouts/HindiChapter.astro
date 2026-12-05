@@ -46,13 +46,13 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
     <span class="hh-glyph" aria-hidden="true">{p.glyph}</span>
     <div class="hh-in">
       <p class="hh-chips">
-        <a href={HSERIES.href} class="hh-chip">सामान्य हिंदी · अध्याय {me.part}</a>
-        <span class="hh-chip soft">UKSSSC समूह ग · 20 अंक</span>
-        <span class="hh-chip soft">⏱ {p.minutes} मिनट</span>
+        <a href={HSERIES.href} class="hh-chip">सामान्य हिंदी, अध्याय {me.part}</a>
+        <span class="hh-chip soft">UKSSSC समूह ग, 20 अंक</span>
+        <span class="hh-chip soft">{p.minutes} मिनट में पढ़ें</span>
       </p>
       <h1>{me.title}</h1>
       <p class="hh-sub">{p.sub}</p>
-      <p class="hh-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a> · अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
+      <p class="hh-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
     </div>
   </header>
 
@@ -83,8 +83,8 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <nav class="h-nav" aria-label="सामान्य हिंदी के अध्याय">
         <p class="h-nav-t"><a href={HSERIES.href}>सामान्य हिंदी</a>: {HSERIES.tagline}</p>
         <div class="h-nav-row">
-          {prev ? <a class="h-nb" href={hHref(prev)}><small>← अध्याय {prev.part}</small><strong>{prev.title}</strong></a> : <span />}
-          {next ? <a class="h-nb nx" href={hHref(next)}><small>अध्याय {next.part} →</small><strong>{next.title}</strong></a>
+          {prev ? <a class="h-nb" href={hHref(prev)}><small>पिछला: अध्याय {prev.part}</small><strong>{prev.title}</strong></a> : <span />}
+          {next ? <a class="h-nb nx" href={hHref(next)}><small>अगला: अध्याय {next.part}</small><strong>{next.title}</strong></a>
             : soon ? <span class="h-nb nx soon"><small>अध्याय {soon.part}, जल्द</small><strong>{soon.title}</strong></span> : <span />}
         </div>
       </nav>
@@ -92,7 +92,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <section id="srot" class="h-src">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण ग़लत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण ग़लत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
       </section>
     </article>
   </div>

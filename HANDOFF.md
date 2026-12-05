@@ -398,3 +398,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - District, HistoryChapter, GeographyChapter, PolityChapter now share the home-page system: `<Base bleed>`, deodar hero (.lh) with display-font h1 and the photo framed on the right (.lh-photo > .lh-img fixed 4:3 box, so a slow/failed image never shifts the page; no photo = full-width headline), content in .lw (1160px).
 - Contents list (.d-toc) is numbered and highlights the section in view (components/TocSpy.astro). Facts box is the geru "ID card". Boxes, tags, timeline, tables, series nav and sources restyled in src/styles/longform.css (also used by GK topic pages).
 - scripts/display-font.py globs all district/history/geography/polity pages for .dsp text (font ~14 KB). Rebuild the font after adding a chapter or district page.
+
+## 5 Dec 2026: apply guide, Article layout, Hindi 5 and 6
+- New: /exams/uksssc-snatak-star-2026/aavedan-kaise-karen/ (application guide, age calculator, HowTo + FAQ schema). Facts from the official advt PDF pages 15-23.
+- Article.astro now uses the deodar bleed hero from longform.css (h1.dsp, d-sub, d-meta). Affects 9 GK topic pages, /pyq/ pages and Lower PCS mock test. uttarakhand-yojanayen.astro converted by hand to the same hero.
+- display-font.py PAGES now also globs gk/, pyq/ and exams/lower-pcs-2026/. Rerun after any .dsp text change.
+- Hindi chapters 5 (shabd-bhandar) and 6 (shabd-sanrachna) live, quizzes in src/data/quizzes/hindi-shabd-*.json. New `.pr` pair grid in hindi.css. hindi.css gradients and scheme sector colours darkened for contrast (all Hindi pages Lighthouse a11y 100).

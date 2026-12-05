@@ -15,17 +15,17 @@ export interface Scheme {
 }
 
 export const SECTORS: Record<Sector, { label: string; icon: string; color: string }> = {
-  women: { label: 'महिला एवं बालिका', icon: '👧', color: '#db2777' },
-  self: { label: 'स्वरोजगार व उद्योग', icon: '🏭', color: '#7c3aed' },
-  tourism: { label: 'पर्यटन', icon: '🏔️', color: '#0891b2' },
-  agri: { label: 'कृषि, बाग़वानी, पशुपालन', icon: '🌾', color: '#65a30d' },
-  health: { label: 'स्वास्थ्य', icon: '🏥', color: '#dc2626' },
-  edu: { label: 'शिक्षा व युवा', icon: '🎓', color: '#2563eb' },
-  social: { label: 'सामाजिक सुरक्षा व पेंशन', icon: '🤝', color: '#ea580c' },
-  food: { label: 'खाद्य व ईंधन', icon: '🍚', color: '#ca8a04' },
-  forest: { label: 'वन व पर्यावरण', icon: '🌲', color: '#15803d' },
-  rural: { label: 'ग्रामीण विकास व आजीविका', icon: '🏡', color: '#0d9488' },
-  infra: { label: 'सड़क, रेल, रोपवे', icon: '🛤️', color: '#b45309' },
+  women: { label: 'महिला एवं बालिका', icon: '👧', color: '#be185d' },
+  self: { label: 'स्वरोजगार व उद्योग', icon: '🏭', color: '#6d28d9' },
+  tourism: { label: 'पर्यटन', icon: '🏔️', color: '#0e7490' },
+  agri: { label: 'कृषि, बाग़वानी, पशुपालन', icon: '🌾', color: '#4d7c0f' },
+  health: { label: 'स्वास्थ्य', icon: '🏥', color: '#b91c1c' },
+  edu: { label: 'शिक्षा व युवा', icon: '🎓', color: '#1d4ed8' },
+  social: { label: 'सामाजिक सुरक्षा व पेंशन', icon: '🤝', color: '#c2410c' },
+  food: { label: 'खाद्य व ईंधन', icon: '🍚', color: '#a16207' },
+  forest: { label: 'वन व पर्यावरण', icon: '🌲', color: '#166534' },
+  rural: { label: 'ग्रामीण विकास व आजीविका', icon: '🏡', color: '#0f766e' },
+  infra: { label: 'सड़क, रेल, रोपवे', icon: '🛤️', color: '#92400e' },
   water: { label: 'जल, नदी व बाँध', icon: '💧', color: '#0369a1' },
   law: { label: 'प्रमुख कानून व नीतियाँ', icon: '⚖️', color: '#475569' },
 };

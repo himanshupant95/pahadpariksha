@@ -1,0 +1,346 @@
+---
+// How to apply: UKSSSC graduate-level recruitment, Advt 87/2026 (293 posts).
+// Every rule here is from the official notification (pages 15-23): dates, age clause, eligibility
+// condition, fee table, five form steps, upload sizes, correction and cancel rules, reservation.
+import Base from '../../../layouts/Base.astro';
+import { GRAD_POSTS } from '../../../data/exams';
+import { SITE } from '../../../data/site';
+
+const total = GRAD_POSTS.reduce((s, p) => s + p[2], 0);
+const url = new URL('/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', SITE.url).href;
+const title = 'UKSSSC स्नातक स्तर 2026 आवेदन कैसे करें: फ़ॉर्म, शुल्क, दस्तावेज़, आयु';
+const description = `UKSSSC स्नातक स्तरीय भर्ती 2026 (${total} पद, विज्ञापन 87/2026) का ऑनलाइन फ़ॉर्म भरने का पूरा तरीका: 11 दिसंबर 2026 से 10 जनवरी 2027, शुल्क, ज़रूरी दस्तावेज़, आयु कैलकुलेटर और आम गलतियाँ।`;
+
+const steps = [
+  { t: 'पंजीकरण और व्यक्तिगत विवरण', d: 'आधार नंबर से पंजीकरण करें। एक आधार से एक ही बार पंजीकरण हो सकता है। अपना ही मोबाइल नंबर और ई-मेल डालें, पंजीकरण नंबर और पासवर्ड लिखकर रखें: आगे हर लॉग-इन में यही लगेगा।' },
+  { t: 'शैक्षिक और अन्य विवरण', d: 'स्नातक का विवरण, पद के हिसाब से ज़रूरी अतिरिक्त योग्यता (टंकण, कंप्यूटर प्रमाणपत्र आदि), आरक्षण की श्रेणी और उपश्रेणी, पदों और परीक्षा केंद्र की वरीयता भरें। आरक्षण का दावा फ़ॉर्म में नहीं किया तो बाद में लाभ नहीं मिलेगा।' },
+  { t: 'फ़ोटो, हस्ताक्षर और अंगूठा', d: 'फ़ोटो पहले से अपलोड नहीं होती: वेबकैम या मोबाइल कैमरे से लाइव फ़ोटो खिंचेगी और चेहरा पहचान से उसकी जाँच होगी, इसलिए अच्छी रोशनी में कैमरे के सामने रहें। हस्ताक्षर और बाएँ हाथ के अंगूठे का निशान 150×100 पिक्सेल की JPG या JPEG फ़ाइल में अपलोड करें।' },
+  { t: 'शुल्क का भुगतान', d: 'केवल क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग या UPI से। तकनीकी कारण से भुगतान "Failed" हो जाए तो कटा हुआ पैसा वापस आ जाएगा, तब दोबारा भुगतान करें।' },
+  { t: 'आवेदन का प्रिंट', d: 'फ़ॉर्म तभी पूरा माना जाएगा जब आवेदन के Status में "Completed" लिखा दिखे। अंतिम तिथि से पहले Submit दबाएँ और फ़ॉर्म का प्रिंट संभालकर रखें: आयोग से हर पत्राचार में यही लगेगा।' },
+];
+
+const docs: [string, string][] = [
+  ['आधार कार्ड', 'पंजीकरण इसी से होगा'],
+  ['अपना मोबाइल नंबर और ई-मेल', 'OTP और आगे की सूचनाएँ इसी पर'],
+  ['हाईस्कूल का प्रमाणपत्र', 'नाम, माता-पिता का नाम और जन्मतिथि इसी के अनुसार भरें'],
+  ['स्नातक की अंकतालिका या डिग्री', 'अंतिम तिथि (10 जनवरी 2027) तक योग्यता पूरी होनी चाहिए'],
+  ['पद के अनुसार अतिरिक्त प्रमाणपत्र', 'टंकण, CCC या कंप्यूटर डिप्लोमा, खादी प्रशिक्षण आदि, जो आपके चुने पद में माँगा है'],
+  ['स्थायी निवास या सेवायोजन पंजीकरण', 'पात्रता की शर्त, नीचे देखें'],
+  ['जाति प्रमाणपत्र (SC, ST, OBC)', 'OBC प्रमाणपत्र जारी होने से 3 वर्ष तक मान्य'],
+  ['EWS प्रमाणपत्र', '1 अप्रैल 2026 से 10 जनवरी 2027 के बीच जारी होना चाहिए'],
+  ['क्षैतिज आरक्षण के प्रमाणपत्र', 'महिला, पूर्व सैनिक, दिव्यांग, खिलाड़ी, अनाथ, स्वतंत्रता सेनानी आश्रित, राज्य आंदोलनकारी: जो लागू हो'],
+  ['हस्ताक्षर और अंगूठे की स्कैन फ़ाइल', '150×100 पिक्सेल, JPG या JPEG'],
+  ['नौकरी कर रहे हैं तो', 'अपने विभाग को सूचना और अनापत्ति प्रमाणपत्र (दस्तावेज़ जाँच के समय माँगा जा सकता है)'],
+];
+
+const fees: [string, string][] = [
+  ['अनारक्षित और उत्तराखंड OBC', '₹300'],
+  ['उत्तराखंड SC, ST और EWS', '₹150'],
+  ['उत्तराखंड के दिव्यांग', '₹150'],
+  ['अनाथ', 'कोई शुल्क नहीं'],
+];
+
+const mistakes = [
+  'एक ही पद के लिए दो फ़ॉर्म भरना। ऐसा करने पर उस पद के सभी आवेदन रद्द हो जाते हैं।',
+  'नाम या जन्मतिथि में अक्षर या अंक बदलकर एक से ज़्यादा फ़ॉर्म भरना। इस पर कानूनी कार्रवाई होती है।',
+  'आरक्षण या उपश्रेणी का विकल्प फ़ॉर्म में न चुनना। बाद में उसका लाभ नहीं मिलता।',
+  'EWS का पुराना प्रमाणपत्र लगाना। यह 1 अप्रैल 2026 या उसके बाद का होना चाहिए।',
+  'आयु या नाम हाईस्कूल प्रमाणपत्र से अलग भरना। सुधार के समय भी नाम, माता-पिता का नाम, आयु और परीक्षा केंद्र नहीं बदले जा सकते।',
+  'भुगतान के बाद Status देखे बिना छोड़ देना। "Completed" न दिखे तो फ़ॉर्म अधूरा है।',
+  'आख़िरी दिन का इंतज़ार करना। वेबसाइट धीमी होती है और भुगतान अटक सकता है।',
+  'किसी और का मोबाइल नंबर या ई-मेल देना। पासवर्ड और सूचनाएँ उसी पर जाएँगी।',
+];
+
+const faq = [
+  { q: 'UKSSSC स्नातक स्तर 2026 का फ़ॉर्म कब से कब तक भरा जाएगा?', a: 'ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक आयोग की वेबसाइट sssc.uk.gov.in पर। आवेदन में सुधार का एक मौका 13 से 15 जनवरी 2027 तक मिलेगा।' },
+  { q: 'आवेदन शुल्क कितना है?', a: 'अनारक्षित और उत्तराखंड OBC के लिए ₹300; उत्तराखंड SC, ST, EWS और दिव्यांग के लिए ₹150; अनाथ अभ्यर्थियों के लिए कोई शुल्क नहीं। भुगतान केवल कार्ड, नेट बैंकिंग या UPI से।' },
+  { q: 'क्या दूसरे राज्य के अभ्यर्थी आवेदन कर सकते हैं?', a: 'इन पदों के लिए तीन में से एक शर्त पूरी होनी चाहिए: अंतिम तिथि तक उत्तराखंड के किसी सेवायोजन कार्यालय में पंजीकरण, या उत्तराखंड का मूल या स्थायी निवास प्रमाणपत्र, या हाईस्कूल और इंटर उत्तराखंड के मान्यता प्राप्त संस्थान से। आरक्षण का लाभ केवल उत्तराखंड के अभ्यर्थियों को मिलता है।' },
+  { q: 'पटवारी के लिए जन्मतिथि कब से कब तक होनी चाहिए?', a: 'पटवारी के लिए जन्म 2 जुलाई 1998 से 1 जुलाई 2005 के बीच होना चाहिए (आयु की गणना 1 जुलाई 2026 को, 21 से 28 वर्ष)। लेखपाल के लिए 2 जुलाई 1991 से और बाकी पदों के लिए 2 जुलाई 1984 से। उत्तराखंड SC, ST, OBC को 5 वर्ष और दिव्यांग को 10 वर्ष की छूट।' },
+  { q: 'फ़ॉर्म भरने के बाद गलती दिखे तो क्या करें?', a: '13 से 15 जनवरी 2027 के बीच एक बार सुधार का मौका मिलेगा, पर नाम, माता-पिता का नाम, आयु और परीक्षा केंद्र नहीं बदले जा सकते। अंतिम तिथि से पहले आवेदन रद्द (cancel) करके नया भी भर सकते हैं, लेकिन पहले जमा शुल्क न लौटेगा, न नए आवेदन में जुड़ेगा।' },
+  { q: 'फ़ोटो किस साइज़ में अपलोड करनी है?', a: 'इस बार फ़ोटो अपलोड नहीं होती: फ़ॉर्म भरते समय कैमरे से लाइव फ़ोटो खिंचती है और चेहरा पहचान से जाँची जाती है। केवल हस्ताक्षर और बाएँ अंगूठे का निशान 150×100 पिक्सेल JPG या JPEG में अपलोड करना है।' },
+];
+
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'HowTo', name: title, description, inLanguage: 'hi-IN', url,
+    totalTime: 'PT30M', estimatedCost: { '@type': 'MonetaryAmount', currency: 'INR', value: '300' },
+    supply: docs.map(([n]) => ({ '@type': 'HowToSupply', name: n })),
+    step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.t, text: s.d })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: SITE.url + '/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'UKSSSC स्नातक स्तरीय भर्ती 2026', item: SITE.url + '/exams/uksssc-snatak-star-2026/' },
+    { '@type': 'ListItem', position: 4, name: 'आवेदन कैसे करें', item: url } ] },
+];
+---
+<Base {title} {description} {schema} bleed>
+  <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
+
+  <header class="ah">
+    <div class="aw ah-grid">
+      <div>
+        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <a href="/exams/">परीक्षाएँ</a> <span aria-hidden="true">/</span> <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a> <span aria-hidden="true">/</span> <span>आवेदन</span></nav>
+        <p class="pill">विज्ञापन 87/उ0अ0से0च0आ0/2026, {total} पद</p>
+        <h1 class="dsp">UKSSSC स्नातक स्तर 2026: आवेदन कैसे करें</h1>
+        <p class="sub">फ़ॉर्म भरने से पहले पात्रता जाँचें, दस्तावेज़ तैयार रखें और पाँच चरणों में बिना गलती आवेदन करें। हर नियम आयोग की आधिकारिक विज्ञप्ति से।</p>
+        <p class="cta-row"><a class="btn" href="https://sssc.uk.gov.in/" target="_blank" rel="noopener">आयोग की वेबसाइट खोलें</a><a class="btn ghost" href="/exams/uksssc-snatak-star-2026/">पद, वेतन और पाठ्यक्रम</a></p>
+      </div>
+      <aside class="dates" aria-labelledby="d-h">
+        <h2 id="d-h">ज़रूरी तिथियाँ</h2>
+        <ol>
+          <li data-iso="2026-12-11"><b>11 दिसंबर 2026</b><span>ऑनलाइन आवेदन शुरू</span><em class="dl"></em></li>
+          <li data-iso="2027-01-10"><b>10 जनवरी 2027</b><span>आवेदन और शुल्क की अंतिम तिथि</span><em class="dl"></em></li>
+          <li data-iso="2027-01-13"><b>13 से 15 जनवरी 2027</b><span>फ़ॉर्म में सुधार का एक मौका</span><em class="dl"></em></li>
+          <li data-iso="2027-05-23"><b>23 मई 2027</b><span>लिखित परीक्षा (संभावित)</span><em class="dl"></em></li>
+        </ol>
+      </aside>
+    </div>
+  </header>
+
+  <nav class="jump" aria-label="इस पेज पर"><div class="aw"><div class="jump-in">
+    <a href="#patrata">पात्रता</a><a href="#aayu">आयु कैलकुलेटर</a><a href="#dastavez">दस्तावेज़</a><a href="#shulk">शुल्क</a><a href="#charan">5 चरण</a><a href="#sudhar">सुधार</a><a href="#galtiyan">आम गलतियाँ</a><a href="#aarakshan">आरक्षण</a><a href="#faq">FAQ</a>
+  </div></div></nav>
+
+  <div class="aw body">
+    <section aria-labelledby="patrata">
+      <h2 id="patrata" class="dsp sec">पहले जाँचें: क्या आप पात्र हैं</h2>
+      <div class="cards3">
+        <div class="ck"><b>स्नातक</b><p>किसी मान्यता प्राप्त विश्वविद्यालय से, आवेदन की अंतिम तिथि तक पूरा। कुछ पदों पर टंकण, कंप्यूटर या विषय की अतिरिक्त शर्त है: <a href="/exams/uksssc-snatak-star-2026/#yogyata">पदवार योग्यता देखें</a>।</p></div>
+        <div class="ck"><b>आयु</b><p>1 जुलाई 2026 को। पटवारी 21 से 28, लेखपाल 21 से 35, बाकी सभी पद 21 से 42 वर्ष। नीचे के कैलकुलेटर में अपनी जन्मतिथि डालकर देखें।</p></div>
+        <div class="ck key"><b>उत्तराखंड से जुड़ाव (तीन में से एक ज़रूरी)</b>
+          <ol>
+            <li>अंतिम तिथि तक उत्तराखंड के किसी सेवायोजन कार्यालय में पंजीकरण, या</li>
+            <li>उत्तराखंड का मूल या स्थायी निवास प्रमाणपत्र, या</li>
+            <li>हाईस्कूल और इंटर (या समकक्ष) उत्तराखंड के मान्यता प्राप्त संस्थान से।</li>
+          </ol>
+          <p class="note">सैन्य बलों, राज्य सेवा या उत्तराखंड में तैनात केंद्रीय कर्मियों और उनके बच्चों के लिए अलग छूट है। जिला सैनिक कल्याण कार्यालय में पंजीकृत पूर्व सैनिकों को अलग से सेवायोजन पंजीकरण नहीं चाहिए।</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="aayu">
+      <h2 id="aayu" class="dsp sec">आयु कैलकुलेटर</h2>
+      <div class="calc">
+        <div class="calc-in">
+          <label for="dob">आपकी जन्मतिथि</label>
+          <input id="dob" type="date" min="1970-01-01" max="2010-12-31" />
+          <label for="cat">छूट की श्रेणी</label>
+          <select id="cat">
+            <option value="0">कोई छूट नहीं (अनारक्षित, EWS, या दूसरे राज्य के)</option>
+            <option value="5">उत्तराखंड SC, ST या OBC (5 वर्ष)</option>
+            <option value="10">उत्तराखंड के दिव्यांग (10 वर्ष)</option>
+            <option value="5">उत्तराखंड के स्वतंत्रता सेनानी आश्रित (5 वर्ष)</option>
+          </select>
+          <p class="hint">पूर्व सैनिकों की आयु का नियम अलग है (सेना की सेवा घटाकर गणना), इसलिए विज्ञप्ति देखें।</p>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p class="age" id="age">जन्मतिथि चुनें, नतीजा यहाँ दिखेगा।</p>
+          <ul id="res">
+            <li data-max="28"><b>पटवारी</b><span>21 से 28 वर्ष</span><i></i></li>
+            <li data-max="35"><b>लेखपाल</b><span>21 से 35 वर्ष</span><i></i></li>
+            <li data-max="42"><b>बाकी सभी पद</b><span>21 से 42 वर्ष</span><i></i></li>
+          </ul>
+        </div>
+      </div>
+      <p class="small">विज्ञप्ति का नियम: 1 जुलाई 2026 को न्यूनतम आयु हो जानी चाहिए और अधिकतम आयु नहीं होनी चाहिए। यानी जन्म 1 जुलाई 2005 या उससे पहले, और पटवारी के लिए 2 जुलाई 1998, लेखपाल के लिए 2 जुलाई 1991 तथा बाकी पदों के लिए 2 जुलाई 1984 या उसके बाद।</p>
+    </section>
+
+    <section aria-labelledby="dastavez">
+      <h2 id="dastavez" class="dsp sec">ये दस्तावेज़ पहले से तैयार रखें</h2>
+      <ul class="docs">{docs.map(([d, n]) => <li><label><input type="checkbox" /> <b>{d}</b></label><span>{n}</span></li>)}</ul>
+      <p class="small">टिक लगाकर अपनी तैयारी जाँचें। आरक्षण और योग्यता के सभी प्रमाणपत्र आवेदन की अंतिम तिथि तक आपके पास होने चाहिए; इनकी जाँच लिखित परीक्षा के बाद दस्तावेज़ सत्यापन में होगी।</p>
+    </section>
+
+    <section aria-labelledby="shulk">
+      <h2 id="shulk" class="dsp sec">आवेदन शुल्क</h2>
+      <div class="fees">{fees.map(([c, f]) => <div><span>{c}</span><b>{f}</b></div>)}</div>
+      <p class="small">भुगतान केवल क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग या UPI से। अंतिम तिथि तक शुल्क आयोग के खाते में न पहुँचे या कम जमा हो, तो आवेदन अपने आप रद्द हो जाता है।</p>
+    </section>
+
+    <section aria-labelledby="charan">
+      <h2 id="charan" class="dsp sec">फ़ॉर्म भरने के 5 चरण</h2>
+      <ol class="steps">{steps.map((s) => <li><b>{s.t}</b><p>{s.d}</p></li>)}</ol>
+    </section>
+
+    <section aria-labelledby="sudhar">
+      <h2 id="sudhar" class="dsp sec">फ़ॉर्म में गलती हो जाए तो</h2>
+      <div class="two">
+        <div class="box-exam"><strong>13 से 15 जनवरी 2027: सुधार का एक मौका</strong>आवेदन की अंतिम तिथि के बाद एक बार सुधार (Edit) हो सकेगा। लेकिन <b>नाम, माता-पिता का नाम, आयु और परीक्षा केंद्र</b> नहीं बदले जा सकते।</div>
+        <div class="box-trap"><strong>अंतिम तिथि से पहले: रद्द करके नया फ़ॉर्म</strong>भुगतान के बाद गलती दिखे तो 10 जनवरी से पहले आवेदन रद्द (cancel) करके दोबारा भर सकते हैं। पर पहले जमा शुल्क <b>न लौटेगा, न नए आवेदन में जुड़ेगा</b>।</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="galtiyan">
+      <h2 id="galtiyan" class="dsp sec">ये गलतियाँ न करें</h2>
+      <ol class="mist">{mistakes.map((m) => <li>{m}</li>)}</ol>
+    </section>
+
+    <section aria-labelledby="aarakshan">
+      <h2 id="aarakshan" class="dsp sec">आरक्षण एक नज़र में</h2>
+      <div class="two">
+        <div class="res"><h3>ऊर्ध्वाधर (वर्ग के आधार पर)</h3>
+          <dl><div><dt>उत्तराखंड SC</dt><dd>19%</dd></div><div><dt>उत्तराखंड ST</dt><dd>4%</dd></div><div><dt>उत्तराखंड OBC</dt><dd>14%</dd></div><div><dt>EWS</dt><dd>10%</dd></div></dl></div>
+        <div class="res"><h3>क्षैतिज (हर वर्ग के भीतर)</h3>
+          <dl><div><dt>उत्तराखंड की महिलाएँ</dt><dd>30%</dd></div><div><dt>राज्य आंदोलनकारी (चिह्नित)</dt><dd>10%</dd></div><div><dt>पूर्व सैनिक</dt><dd>5%</dd></div><div><dt>अनाथ बच्चे</dt><dd>5%</dd></div><div><dt>दिव्यांग</dt><dd>4%</dd></div><div><dt>कुशल खिलाड़ी</dt><dd>4%</dd></div><div><dt>स्वतंत्रता सेनानी आश्रित</dt><dd>2%</dd></div></dl></div>
+      </div>
+      <p class="small">EWS का लाभ केवल उन्हें, जिन्हें SC, ST या OBC का आरक्षण नहीं मिलता। जिस श्रेणी में आवेदन करेंगे, परिणाम उसी में घोषित होगा, जब तक अनारक्षित मेरिट में जगह न बने।</p>
+    </section>
+
+    <section aria-labelledby="faq">
+      <h2 id="faq" class="dsp sec">अक्सर पूछे जाने वाले प्रश्न</h2>
+      <div class="faq-l">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+    </section>
+
+    <section class="next" aria-labelledby="next-h">
+      <h2 id="next-h" class="dsp sec">फ़ॉर्म भर दिया? अब तैयारी</h2>
+      <div class="nx">
+        <a href="/exams/uksssc-snatak-star-2026/#adhyay"><b>उत्तराखंड GK (40 अंक)</b><span>पाठ्यक्रम के हर टॉपिक का अध्याय</span></a>
+        <a href="/hindi/"><b>सामान्य हिंदी (20 अंक)</b><span>संधि, समास, वर्तनी, मुहावरे और आगे</span></a>
+        <a href="/pyq/series/"><b>पिछले वर्षों के प्रश्न</b><span>विषय के हिसाब से अभ्यास</span></a>
+      </div>
+      <p class="disc">यह पेज UKSSSC की आधिकारिक विज्ञप्ति (विज्ञापन 87/2026, 1 दिसंबर 2026) पर आधारित है। आवेदन से पहले आयोग की वेबसाइट <a href="https://sssc.uk.gov.in/" target="_blank" rel="noopener">sssc.uk.gov.in</a> पर पूरी विज्ञप्ति ज़रूर पढ़ें। तकनीकी सहायता: chayanayog@gmail.com</p>
+    </section>
+  </div>
+</Base>
+
+<script is:inline>
+  (function () {
+    // days left on the key dates
+    var t = new Date(), today = Date.UTC(t.getFullYear(), t.getMonth(), t.getDate());
+    document.querySelectorAll('.dates li[data-iso]').forEach(function (li) {
+      var n = Math.round((Date.parse(li.getAttribute('data-iso')) - today) / 864e5), em = li.querySelector('.dl');
+      if (n > 0) em.textContent = n + ' दिन बाकी'; else if (n === 0) em.textContent = 'आज'; else { li.classList.add('past'); em.textContent = 'बीत गई'; }
+      if (n >= 0 && n <= 7) li.classList.add('soon');
+    });
+    // age on 1 July 2026; eligible if born on/before 1 Jul 2005 and on/after 2 Jul (2026 - max - relaxation)
+    var dob = document.getElementById('dob'), cat = document.getElementById('cat'), out = document.getElementById('age');
+    function calc() {
+      if (!dob.value) return;
+      var p = dob.value.split('-').map(Number), y = p[0], m = p[1], d = p[2], r = Number(cat.value);
+      var yrs = 2026 - y, mo = 7 - m, dd = 1 - d;
+      if (dd < 0) { mo -= 1; dd += new Date(2026, 6, 0).getDate(); }
+      if (mo < 0) { yrs -= 1; mo += 12; }
+      out.textContent = '1 जुलाई 2026 को आपकी आयु: ' + yrs + ' वर्ष ' + mo + ' माह ' + dd + ' दिन';
+      var born = Date.UTC(y, m - 1, d), minOk = born <= Date.UTC(2005, 6, 1);
+      document.querySelectorAll('#res li').forEach(function (li) {
+        var max = Number(li.getAttribute('data-max')), ok = minOk && born >= Date.UTC(2026 - max - r, 6, 2);
+        li.className = ok ? 'ok' : 'no';
+        li.querySelector('i').textContent = ok ? 'पात्र' : (minOk ? 'आयु सीमा से अधिक' : '21 वर्ष से कम');
+      });
+    }
+    dob.addEventListener('change', calc); cat.addEventListener('change', calc);
+  })();
+</script>
+
+<style>
+  @font-face { font-family: 'Anek Display'; src: url('/fonts/anek-display.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+  :global(main.bleed) { --deo: #0f3b2c; --geru: #a3301c; --mari: #f4b400; --glacier: #dcefea; --ink2: #142019; --mut: #4b5b54; }
+  :global(body:has(main.bleed)) { background: #f5f8f6; }
+  :global(main.bleed :focus-visible) { outline: 3px solid #f4b400; outline-offset: 2px; }
+  .aw { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+  .dsp { font-family: 'Anek Display', 'Noto Sans Devanagari', system-ui, sans-serif; font-weight: 700; letter-spacing: -.01em; }
+  .ah { background: var(--deo); color: #e8f3ee; position: relative; overflow: hidden; }
+  .ah::before { content: ''; position: absolute; inset: 0; background: radial-gradient(55% 90% at 95% 0%, rgba(244, 180, 0, .13), transparent 60%); pointer-events: none; }
+  .ah-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 36px; padding-top: 22px; padding-bottom: 36px; align-items: start; }
+  .crumbs { font-size: .86rem; color: #a7d3c2; margin: 0 0 14px; }
+  .crumbs a { color: #e8f3ee; }
+  .pill { display: inline-flex; min-height: 30px; align-items: center; margin: 0 0 10px; padding: 0 12px; border-radius: 999px; background: var(--mari); color: #2b1d00; font-weight: 700; font-size: .86rem; }
+  .ah h1 { margin: 0; color: #fff; font-size: clamp(2.1rem, 5.2vw, 3.6rem); line-height: 1.18; border: 0; padding: 0; }
+  .sub { margin: 12px 0 18px; max-width: 34em; line-height: 1.7; color: #d3e8df; font-size: 1.05rem; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+  .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 999px; background: #fff; color: var(--deo); font-weight: 700; text-decoration: none; }
+  .btn:hover { background: var(--mari); color: #2b1d00; }
+  .btn.ghost { background: transparent; color: #fff; border: 1.5px solid rgba(220, 239, 234, .45); }
+  .btn.ghost:hover { border-color: var(--mari); color: #fff; background: transparent; }
+  .dates { background: #fbfcfb; color: var(--ink2); border-radius: 20px; overflow: hidden; box-shadow: 0 24px 50px -24px rgba(0, 0, 0, .6); }
+  .dates h2 { margin: 0; padding: 14px 18px 18px; background: var(--geru); color: #fff; font-size: 1.1rem; border: 0; position: relative; }
+  .dates h2::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 5px; height: 6px; background: radial-gradient(circle, #fff 1.4px, transparent 2px) 0 50% / 12px 6px repeat-x; opacity: .85; }
+  .dates ol { list-style: none; margin: 0; padding: 6px 18px 12px; }
+  .dates li { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 10px 0; border-bottom: 1px dashed #d9e5e0; }
+  .dates li:last-child { border-bottom: 0; }
+  .dates b { color: var(--ink2); }
+  .dates span { grid-column: 1; color: var(--mut); font-size: .9rem; }
+  .dates .dl { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-style: normal; font-weight: 700; font-size: .82rem; color: var(--deo); background: var(--glacier); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+  .dates li.soon .dl { background: var(--mari); color: #2b1d00; }
+  .dates li.past { opacity: .55; }
+  .jump { position: sticky; top: var(--hdr, 0px); z-index: 4; background: rgba(245, 248, 246, .94); backdrop-filter: blur(8px); border-bottom: 1px solid #d9e5e0; }
+  .jump-in { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; }
+  .jump-in::-webkit-scrollbar { display: none; }
+  .jump a { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #cfe0d8; background: #fff; color: var(--deo); font-weight: 700; font-size: .88rem; text-decoration: none; }
+  .jump a:hover { background: var(--deo); color: #fff; border-color: var(--deo); }
+  .body { padding-bottom: 20px; }
+  section { scroll-margin-top: calc(var(--hdr, 0px) + 70px); }
+  .sec { font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.3; color: var(--deo); margin: 44px 0 14px; border: 0; padding: 0; }
+  .small { font-size: .9rem; color: var(--mut); line-height: 1.7; }
+  .cards3 { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 14px; }
+  .ck { background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 16px 18px; }
+  .ck b { display: block; color: var(--deo); font-size: 1.08rem; margin-bottom: 6px; }
+  .ck p, .ck li { margin: 0; line-height: 1.7; font-size: .95rem; }
+  .ck ol { margin: 6px 0 8px; padding-left: 1.3em; }
+  .ck.key { border: 2px solid var(--mari); background: #fffbea; }
+  .ck .note { font-size: .85rem; color: var(--mut); }
+  .ck a { color: var(--geru); font-weight: 700; }
+  .calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0; background: #fff; border: 1px solid #d9e5e0; border-radius: 20px; overflow: hidden; }
+  .calc-in { padding: 18px; display: flex; flex-direction: column; gap: 6px; background: var(--glacier); }
+  .calc-in label { font-weight: 700; color: var(--deo); margin-top: 6px; }
+  .calc-in input, .calc-in select { font: inherit; font-size: 1rem; min-height: 46px; padding: 0 12px; border-radius: 12px; border: 1.5px solid #b9d1c7; background: #fff; color: var(--ink2); }
+  .hint { margin: 6px 0 0; font-size: .82rem; color: var(--mut); }
+  .calc-out { padding: 18px; }
+  .age { margin: 0 0 10px; font-weight: 700; color: var(--ink2); }
+  #res { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  #res li { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; padding: 10px 14px; border-radius: 12px; border: 1.5px solid #d9e5e0; }
+  #res li span { grid-column: 1; font-size: .85rem; color: var(--mut); }
+  #res li i { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-style: normal; font-weight: 700; font-size: .9rem; }
+  #res li.ok { border-color: #166534; background: #e8f5ec; } #res li.ok i { color: #14532d; }
+  #res li.no { border-color: #a3301c; background: #fbece8; } #res li.no i { color: #8f2a18; }
+  .docs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .docs li { background: #fff; border: 1px solid #d9e5e0; border-radius: 14px; padding: 10px 14px; }
+  .docs label { display: flex; gap: 10px; align-items: center; cursor: pointer; }
+  .docs input { width: 20px; height: 20px; accent-color: #0f3b2c; flex: none; }
+  .docs span { display: block; margin: 2px 0 0 30px; font-size: .86rem; color: var(--mut); line-height: 1.55; }
+  .docs li:has(input:checked) { background: #e8f5ec; border-color: #166534; }
+  .fees { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .fees div { background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+  .fees span { font-size: .9rem; color: var(--mut); line-height: 1.5; }
+  .fees b { font-size: 1.6rem; color: var(--deo); }
+  .steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .steps li { counter-increment: s; position: relative; background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 16px 18px 16px 70px; }
+  .steps li::before { content: counter(s); position: absolute; left: 18px; top: 16px; width: 36px; height: 36px; border-radius: 12px; background: var(--deo); color: var(--mari); font-weight: 800; display: grid; place-items: center; font-size: 1.1rem; }
+  .steps b { color: var(--ink2); font-size: 1.08rem; }
+  .steps p { margin: 4px 0 0; line-height: 1.75; color: #26332d; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .two :global(.box-exam), .two :global(.box-trap) { margin: 0; }
+  .box-exam, .box-trap { border-radius: 16px; padding: 14px 18px; border: 1px solid; line-height: 1.75; }
+  .box-exam { background: #fffbea; border-color: #f2d98a; } .box-trap { background: #fff6f4; border-color: #f0c4ba; }
+  .box-exam strong, .box-trap strong { display: block; margin-bottom: 4px; }
+  .mist { list-style: none; counter-reset: m; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .mist li { counter-increment: m; position: relative; background: #fff; border: 1px solid #f0c4ba; border-radius: 14px; padding: 12px 14px 12px 50px; line-height: 1.65; }
+  .mist li::before { content: counter(m); position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 8px; background: #fbece8; color: #8f2a18; font-weight: 800; font-size: .85rem; display: grid; place-items: center; }
+  .res { background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 14px 18px; }
+  .res h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--deo); }
+  .res dl { margin: 0; }
+  .res dl div { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px dashed #d9e5e0; }
+  .res dl div:last-child { border-bottom: 0; }
+  .res dt { color: #26332d; } .res dd { margin: 0; font-weight: 800; color: var(--geru); }
+  .faq-l { display: grid; gap: 8px; }
+  .faq-l details { background: #fff; border: 1px solid #d9e5e0; border-radius: 14px; padding: 0 16px; }
+  .faq-l summary { cursor: pointer; font-weight: 700; padding: 14px 0; }
+  .faq-l p { margin: 0 0 14px; line-height: 1.75; }
+  .nx { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .nx a { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 18px; background: var(--deo); color: #fff; text-decoration: none; }
+  .nx a:nth-child(2) { background: #312e81; } .nx a:nth-child(3) { background: var(--geru); }
+  .nx b { font-size: 1.08rem; } .nx span { font-size: .9rem; opacity: .9; }
+  .nx a:hover b { text-decoration: underline; }
+  .disc { margin: 18px 0 0; font-size: .88rem; color: var(--mut); line-height: 1.7; }
+  .disc a { color: var(--geru); font-weight: 700; }
+  @media (max-width: 960px) {
+    .ah-grid, .calc { grid-template-columns: minmax(0, 1fr); }
+    .cards3 { grid-template-columns: 1fr 1fr; } .ck.key { grid-column: span 2; }
+    .fees { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    .aw { padding: 0 16px; }
+    .cards3, .docs, .two, .mist, .nx { grid-template-columns: minmax(0, 1fr); }
+    .ck.key { grid-column: auto; }
+  }
+</style>

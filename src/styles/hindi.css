@@ -42,9 +42,9 @@
 .h-type b { display: block; font-size: 1.12rem; }
 .h-type small { display: block; opacity: .9; font-size: .85rem; line-height: 1.45; margin-top: 2px; }
 .h-type .big { font-size: 1.5rem; font-weight: 800; display: block; margin-bottom: 4px; }
-.t1 { background: linear-gradient(140deg, #4338ca, #6366f1); } .t2 { background: linear-gradient(140deg, #c2410c, #f97316); }
-.t3 { background: linear-gradient(140deg, #047857, #10b981); } .t4 { background: linear-gradient(140deg, #be185d, #ec4899); }
-.t5 { background: linear-gradient(140deg, #0e7490, #06b6d4); } .t6 { background: linear-gradient(140deg, #6d28d9, #a78bfa); }
+.t1 { background: linear-gradient(140deg, #3730a3, #4338ca); } .t2 { background: linear-gradient(140deg, #9a3412, #c2410c); }
+.t3 { background: linear-gradient(140deg, #065f46, #047857); } .t4 { background: linear-gradient(140deg, #9d174d, #be185d); }
+.t5 { background: linear-gradient(140deg, #155e75, #0e7490); } .t6 { background: linear-gradient(140deg, #5b21b6, #6d28d9); }
 
 /* rule card */
 .rule { border: 1px solid var(--line); border-radius: 18px; background: var(--card); margin: 16px 0; overflow: hidden; box-shadow: 0 3px 12px rgba(30, 27, 75, .05); }
@@ -55,12 +55,18 @@
 .rule-b > p { margin: 6px 0 10px; }
 .f { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0; font-size: 1.05rem; }
 .f .k { display: inline-grid; place-items: center; min-width: 38px; height: 38px; padding: 0 10px; border-radius: 10px; font-weight: 700; background: var(--hi-soft); color: var(--hi-ink); border: 1px solid #c7d2fe; }
-.f .k.r { background: var(--sa); color: #fff; border-color: var(--sa); }
+.f .k.r { background: #c2410c; color: #fff; border-color: #c2410c; }
 .f .op { color: var(--muted); font-weight: 700; }
 .f .lbl { font-size: .82rem; color: var(--muted); margin-left: 6px; }
 .ex { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin: 10px 0 4px; }
 .ex div { background: #fafaff; border: 1px dashed #c7d2fe; border-radius: 12px; padding: 8px 12px; font-size: 1rem; }
-.ex b { color: var(--sa); }
+.ex b { color: #c2410c; }
+
+/* pair grid (तत्सम-तद्भव, विलोम, लिंग) */
+.pr { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 8px; margin: 12px 0; }
+.pr div { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; background: var(--card); font-size: 1.02rem; }
+.pr span { color: var(--hi-ink); }
+.pr b { color: #c2410c; text-align: right; }
 
 /* correct / wrong pairs */
 .cw { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; margin: 12px 0; }
@@ -103,6 +109,7 @@
 .h-body th { background: var(--hi-ink); color: #fff; text-align: left; padding: 9px 12px; font-weight: 600; }
 .h-body td { padding: 8px 12px; border-top: 1px solid var(--line); vertical-align: top; }
 .h-body tr:nth-child(even) td { background: #fafaff; }
+@media (min-width: 720px) { .h-body table { display: table; } }
 .sym { display: inline-grid; place-items: center; min-width: 34px; height: 30px; border-radius: 8px; background: var(--hi-soft); color: var(--hi-ink); font-weight: 800; font-size: 1.1rem; }
 
 /* key-idea banner */
@@ -119,7 +126,8 @@
 .h-nb:hover { border-color: var(--hi); }
 .h-nb small { display: block; color: var(--hi); font-weight: 600; }
 .h-nb.nx { text-align: right; }
-.h-nb.soon { opacity: .7; }
+.h-nb.soon { background: #f6f6fa; border-style: dashed; }
+.h-nb.soon small, .h-nb.soon strong { color: #4b5563; }
 .h-src ul { font-size: .86rem; line-height: 1.6; padding-left: 18px; }
 .h-src .report { font-size: .85rem; }
 .h-src .report-btn { display: inline-block; border: 1px solid #fecaca; background: var(--bad-soft); color: var(--bad); border-radius: 999px; padding: 3px 12px; text-decoration: none; font-weight: 600; margin-right: 6px; }
