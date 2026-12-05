@@ -1,0 +1,64 @@
+---
+// Every weekly and monthly compilation, grouped by year (newest first). /current-affairs/ links here,
+// so its own archive panel can stay short however many months pile up.
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../data/site';
+import { weeks, months, weekLabel, monthLabel } from '../../lib/digest';
+
+const ws = weeks();
+const ms = months();
+const years = [...new Set(ms.map((m) => m.key.slice(0, 4)))];
+const wl = (a: string, b: string) => weekLabel(a, b).replace(/\s*[–-]\s*/, ' से ');
+const total = ms.reduce((n, m) => n + m.items.length, 0);
+
+const title = 'उत्तराखंड करेंट अफेयर्स संग्रह: सभी साप्ताहिक और मासिक संकलन';
+const description = `उत्तराखंड करेंट अफेयर्स के सभी ${ms.length} मासिक और ${ws.length} साप्ताहिक संकलन, साल के हिसाब से। कुल ${total} परीक्षा बिंदु, UKSSSC और UKPSC के लिए।`;
+const url = new URL('/current-affairs/archive/', SITE.url).href;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url, inLanguage: 'hi-IN',
+    hasPart: ms.map((m) => ({ '@type': 'WebPage', name: `उत्तराखंड करेंट अफेयर्स ${monthLabel(m.key)}`, url: new URL(`/current-affairs/month/${m.key}/`, SITE.url).href })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'करेंट अफेयर्स', item: new URL('/current-affairs/', SITE.url).href },
+    { '@type': 'ListItem', position: 3, name: 'संग्रह', item: url } ] },
+];
+---
+<Base {title} {description} {schema}>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> / <a href="/current-affairs/">करेंट अफेयर्स</a> / <span aria-current="page">संग्रह</span></nav>
+  <h1>उत्तराखंड करेंट अफेयर्स संग्रह</h1>
+  <p class="lead">{ms.length} महीनों के {total} परीक्षा बिंदु। हर महीने के संकलन में बिंदु विषय के हिसाब से हैं, और उसी महीने के सप्ताह नीचे अलग से। ताज़ा संस्करण के लिए <a href="/current-affairs/">दैनिक करेंट अफेयर्स</a> देखें।</p>
+
+  {years.map((y) => (
+    <section class="yr" aria-labelledby={`y-${y}`}>
+      <h2 id={`y-${y}`}>{y}</h2>
+      <div class="mgrid">
+        {ms.filter((m) => m.key.startsWith(y)).map((m) => {
+          const mw = ws.filter((w) => w.start.slice(0, 7) === m.key || w.end.slice(0, 7) === m.key);
+          return (
+            <article class="mon">
+              <h3><a href={`/current-affairs/month/${m.key}/`}>{monthLabel(m.key)}</a></h3>
+              <p class="cnt">{m.items.length} बिंदु</p>
+              {mw.length > 0 && <ul>{mw.map((w) => <li><a href={`/current-affairs/week/${w.key}/`}>{wl(w.start, w.end)}</a> <small>{w.items.length}</small></li>)}</ul>}
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .crumbs { font-size: .88rem; color: var(--muted); margin-top: 6px; }
+  .lead { max-width: 46em; line-height: 1.7; }
+  .yr h2 { margin-top: 28px; }
+  .mgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+  .mon { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px 10px; }
+  .mon h3 { margin: 0; font-size: 1.15rem; }
+  .mon h3 a { color: var(--green); text-decoration: none; }
+  .mon h3 a:hover { text-decoration: underline; }
+  .cnt { margin: 2px 0 8px; font-size: .85rem; color: var(--muted); }
+  .mon ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .mon li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+  .mon li:last-child { border-bottom: 0; }
+  .mon li small { color: var(--muted); }
+</style>

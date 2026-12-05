@@ -30,7 +30,7 @@ const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
   {groups.map(([cat, list]) => (
     <section class="cat-sec">
       <h3>{cat} <small class="muted">({list.length})</small></h3>
-      <PointList items={list} showDate showCat={false} numbered />
+      <PointList items={list} showDate showCat={false} numbered anchors />
     </section>
   ))}
 

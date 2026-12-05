@@ -387,4 +387,5 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - /current-affairs/ uses `<Base bleed>` like the home page: deodar hero (edition, summary, share, "एक नज़र में"), sticky tools bar (date chips + colour-coded category filters), one section per day with a calendar-page date stamp (sticky on desktop), today's quiz as an Aipan chowki.
 - Cards: src/components/CaCards.astro (category colour = class h-<hue>; HUE map is in the component and repeated in the page for filter chips: keep them in sync when adding a category). PointList.astro is still used by the weekly/monthly compilations.
 - The big OG image is no longer shown on the page (still used for social previews).
+- Size control: full cards only for the newest FULL_DAYS (7) days; days 8-30 are a headline list linking to /current-affairs/week/<key>/#p-<id> (compilations render anchors via PointList `anchors`). Archive panel shows 4 weeks + 6 months; everything else lives on /current-affairs/archive/ (grouped by year). Page stays ~45 KB gzipped however long the site runs.
 - scripts/display-font.py now reads every page in PAGES; add a page there if it uses .dsp headings.
