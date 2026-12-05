@@ -1,0 +1,114 @@
+---
+// Current-affairs card list for /current-affairs/ (2026-12 redesign).
+// Each point: category colour stripe + label, fact as the card title; opening it shows
+// what happened, exam facts (key/value grid), linked permanent GK, a practice question and sources.
+// Keeps the contract the page script relies on: li[data-cat], id="p-<id>", one <details> per card.
+import type { Point } from '../lib/digest';
+interface Props { items: Point[]; open?: boolean }
+const { items, open = false } = Astro.props;
+
+// colour per category (text colours pass WCAG AA on white and on their own tint)
+const HUE: Record<string, string> = {
+  'योजना/नीति': 'teal', 'प्रशासन': 'blue', 'नियुक्ति': 'blue', 'परियोजना/अवसंरचना': 'amber',
+  'अर्थव्यवस्था': 'violet', 'रिपोर्ट/रैंकिंग': 'violet', 'पुरस्कार/सम्मान': 'pink', 'खेल': 'pink',
+  'पर्यावरण': 'green', 'पर्यटन/पर्यावरण': 'green', 'संस्कृति/धर्म': 'geru', 'विज्ञान/शिक्षा': 'sky',
+};
+const hue = (c: string) => HUE[c] ?? 'slate';
+const uniq = (refs: Point['refs']) => refs.filter((r, i, a) => a.findIndex((x) => x.source === r.source) === i);
+const href = (r: Point['refs'][number]) => r.read || r.link;
+---
+<ul class="cac">
+  {items.map((p) => {
+    const F = (p.details || []).filter((d) => d.t !== 'g');
+    const G = (p.details || []).filter((d) => d.t === 'g');
+    const srcs = uniq(p.refs).slice(0, 4);
+    return (
+      <li class={`cc h-${hue(p.cat)}${p.imp >= 3 ? ' imp' : ''}`} data-cat={p.cat} id={`p-${p.id}`}>
+        <details open={open}>
+          <summary>
+            <span class="cc-top">
+              <span class="cc-cat">{p.cat}</span>
+              {p.imp >= 3 && <span class="cc-star">ज़रूर पढ़ें</span>}
+              {p.tag && <span class="cc-tag">#{p.tag}</span>}
+            </span>
+            <span class="cc-fact">{p.fact}</span>
+            <span class="cc-hint" aria-hidden="true"><span class="o">विवरण देखें</span><span class="c">बंद करें</span></span>
+          </summary>
+          <div class="cc-body">
+            {p.sum && <section class="blk"><h3>क्या हुआ</h3><p>{p.sum}</p></section>}
+            {F.length > 0 && (
+              <section class="blk"><h3>परीक्षा के लिए तथ्य</h3>
+                <dl class="kv">{F.map((d) => <><dt>{d.k}</dt><dd>{d.v}</dd></>)}</dl>
+              </section>
+            )}
+            {G.length > 0 && (
+              <section class="blk gk"><h3>जुड़ा हुआ स्थायी ज्ञान</h3>
+                <dl class="kv">{G.map((d) => <><dt>{d.k}</dt><dd>{d.v}</dd></>)}</dl>
+              </section>
+            )}
+            {p.quiz && (
+              <section class="blk qz"><h3>अभ्यास प्रश्न</h3>
+                <p class="q">{p.quiz.q}</p>
+                <details class="ans"><summary>उत्तर देखें</summary><p>{p.quiz.a}</p></details>
+              </section>
+            )}
+            {srcs.length > 0 && (
+              <p class="src"><span>स्रोत</span>{srcs.map((r) => <a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'}</a>)}</p>
+            )}
+          </div>
+        </details>
+      </li>
+    );
+  })}
+</ul>
+
+<style is:global>
+  .cac { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .cc { --c: #475569; --t: #f1f5f9; position: relative; background: #fff; border: 1px solid #d9e5e0; border-radius: 16px; overflow: hidden; scroll-margin-top: calc(var(--hdr, 0px) + 120px); }
+  .cc::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--c); }
+  .h-teal { --c: #0f766e; --t: #e6f4f2; } .h-blue { --c: #1d4ed8; --t: #eaf0fd; } .h-amber { --c: #a1460a; --t: #fdf1e4; }
+  .h-violet { --c: #6d28d9; --t: #f1ebfd; } .h-pink { --c: #be185d; --t: #fcebf3; } .h-green { --c: #15803d; --t: #e8f5ec; }
+  .h-geru { --c: #a3301c; --t: #fbece8; } .h-sky { --c: #0369a1; --t: #e6f2f9; } .h-slate { --c: #475569; --t: #eef1f5; }
+  .cc > details > summary { list-style: none; cursor: pointer; display: block; padding: 14px 18px 12px 22px; }
+  .cc > details > summary::-webkit-details-marker { display: none; }
+  .cc > details > summary:focus-visible { outline: 3px solid #f4b400; outline-offset: -3px; border-radius: 16px; }
+  .cc-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 6px; }
+  .cc-cat { font-size: .78rem; font-weight: 700; color: var(--c); background: var(--t); border-radius: 999px; padding: 2px 10px; }
+  .cc-star { font-size: .78rem; font-weight: 700; color: #4a3400; background: #fde68a; border-radius: 999px; padding: 2px 10px; }
+  .cc-tag { font-size: .8rem; color: #4b5b54; }
+  .cc-fact { display: block; font-weight: 600; font-size: 1.03rem; line-height: 1.6; color: #142019; }
+  .cc > details > summary:hover .cc-fact { color: var(--c); }
+  .cc-hint { display: inline-block; margin-top: 8px; font-size: .82rem; font-weight: 700; color: var(--c); }
+  .cc-hint .c, .cc > details[open] .cc-hint .o { display: none; }
+  .cc > details[open] .cc-hint .c { display: inline; }
+  .cc-body { padding: 2px 18px 16px 22px; display: grid; gap: 12px; }
+  .blk h3 { margin: 0 0 6px; font-size: .82rem; font-weight: 700; color: var(--c); }
+  .blk > p { margin: 0; line-height: 1.75; color: #142019; }
+  .kv { margin: 0; display: grid; grid-template-columns: minmax(110px, max-content) 1fr; border-top: 1px solid #e3ece8; }
+  .kv dt, .kv dd { margin: 0; padding: 8px 0; border-bottom: 1px solid #e3ece8; line-height: 1.6; font-size: .94rem; }
+  .kv dt { font-weight: 700; color: #142019; padding-right: 16px; }
+  .kv dd { color: #26332d; }
+  .blk.gk { background: #dcefea; border-radius: 12px; padding: 12px 14px 6px; }
+  .blk.gk h3 { color: #0f3b2c; }
+  .blk.gk .kv, .blk.gk .kv dt, .blk.gk .kv dd { border-color: rgba(15, 59, 44, .15); }
+  .blk.gk .kv { border-top: 0; }
+  .blk.gk .kv dt:last-of-type, .blk.gk .kv dd:last-of-type { border-bottom: 0; }
+  .blk.qz { border: 1.5px dashed var(--c); border-radius: 12px; padding: 12px 14px; }
+  .blk.qz .q { margin: 0; font-weight: 600; line-height: 1.6; }
+  .ans { margin-top: 8px; }
+  .ans summary { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; background: var(--c); color: #fff; font-size: .85rem; font-weight: 700; cursor: pointer; list-style: none; }
+  .ans summary::-webkit-details-marker { display: none; }
+  .ans[open] summary { background: #fff; color: var(--c); border: 1.5px solid var(--c); }
+  .ans p { margin: 8px 0 0; font-weight: 700; color: #142019; }
+  .src { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .82rem; }
+  .src span { color: #4b5b54; margin-right: 2px; }
+  .src a { color: #142019; text-decoration: none; border: 1px solid #d9e5e0; border-radius: 999px; padding: 3px 10px; }
+  .src a:hover { border-color: var(--c); color: var(--c); }
+  @media (max-width: 560px) {
+    .kv { grid-template-columns: 1fr; }
+    .kv dt { padding-bottom: 0; border-bottom: 0; }
+    .cc > details > summary { padding: 12px 14px 10px 18px; }
+    .cc-body { padding: 2px 14px 14px 18px; }
+  }
+  @media print { .cc > details > .cc-body { display: grid; } }
+</style>

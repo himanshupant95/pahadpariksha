@@ -16,10 +16,14 @@ from fontTools.varLib import instancer
 from fontTools import subset
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-page = open(os.path.join(root, 'dist/index.html'), encoding='utf-8').read()
-page = re.sub(r'<span class="en-only[^"]*"[^>]*>(?:[^<]|<span[^>]*>[^<]*</span>)*</span>', '', page)  # English stand-ins use the body font
-texts = [html.unescape(re.sub(r'<[^>]+>', '', t)) for _, t in re.findall(r'<(\w+)[^>]*class="[^"]*\bdsp\b[^"]*"[^>]*>(.*?)</\1>', page, re.S)]
-strings = texts + 'जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर आज 0123456789 , . : + -'.split()
+PAGES = ['dist/index.html', 'dist/current-affairs/index.html']  # every page that uses .dsp headings
+texts = []
+for rel in PAGES:
+    page = open(os.path.join(root, rel), encoding='utf-8').read()
+    page = re.sub(r'<span class="en-only[^"]*"[^>]*>(?:[^<]|<span[^>]*>[^<]*</span>)*</span>', '', page)  # English stand-ins use the body font
+    texts += [html.unescape(re.sub(r'<[^>]+>', '', t)) for _, t in re.findall(r'<(\w+)[^>]*class="[^"]*\bdsp\b[^"]*"[^>]*>(.*?)</\1>', page, re.S)]
+texts = list(dict.fromkeys(texts))
+strings = texts + 'सोमवार मंगलवार बुधवार गुरुवार शुक्रवार शनिवार रविवार जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर आज 0123456789 , . : + -'.split()
 
 tmp = tempfile.mkdtemp()
 subprocess.run(['npm', 'pack', '@fontsource-variable/anek-devanagari', '--silent'], cwd=tmp, check=True, capture_output=True)

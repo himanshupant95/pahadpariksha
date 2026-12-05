@@ -2,7 +2,7 @@
 // Daily Uttarakhand current affairs — ONE page for every day's edition (newest first), rolling 30-day window.
 // Older days live on in the weekly/monthly compilations linked at the bottom.
 import Base from '../../layouts/Base.astro';
-import PointList from '../../components/PointList.astro';
+import CaCards from '../../components/CaCards.astro';
 import { SITE } from '../../data/site';
 import { recentDays, weeks, months, weekLabel, monthLabel, fmtDay, fmtDayEn, weekdayHi, dayAnchor, digestUpdated, weekOf, CA_WINDOW_DAYS } from '../../lib/digest';
 
@@ -78,102 +78,112 @@ const schema: Record<string, unknown>[] = [
 const shareText = latest ? `उत्तराखंड करेंट अफेयर्स ${fmtDay(latest)} — ${latestItems.length} परीक्षा बिंदु, तथ्य व क्विज़ (UKSSSC/UKPSC):` : 'उत्तराखंड करेंट अफेयर्स (UKSSSC/UKPSC):';
 const wa = `https://wa.me/?text=${encodeURIComponent(`${shareText} ${url}`)}`;
 const tg = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(shareText)}`;
+const wl = (a: string, b: string) => weekLabel(a, b).replace(/\s*[–-]\s*/, ' से ');
 const short = (d: string) => fmtDay(d).replace(/ \d{4}$/, '');
+const stamp = (d: string) => { const [dd, mm, yy] = fmtDay(d).split(' '); return { dd, mm, yy }; };
+const HUE: Record<string, string> = { 'योजना/नीति': 'teal', 'प्रशासन': 'blue', 'नियुक्ति': 'blue', 'परियोजना/अवसंरचना': 'amber', 'अर्थव्यवस्था': 'violet', 'रिपोर्ट/रैंकिंग': 'violet', 'पुरस्कार/सम्मान': 'pink', 'खेल': 'pink', 'पर्यावरण': 'green', 'पर्यटन/पर्यावरण': 'green', 'संस्कृति/धर्म': 'geru', 'विज्ञान/शिक्षा': 'sky' };
+const catCount = (c: string) => days.reduce((n, [, l]) => n + l.filter((p) => p.cat === c).length, 0);
 ---
-<Base {title} {description} ogType="article" {schema} {image}>
-  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <span aria-current="page">करेंट अफेयर्स</span></nav>
+<Base {title} {description} ogType="article" {schema} {image} bleed>
+  <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
 
-  <header class="ca-head">
-    <p class="kick"><span class="live">● दैनिक</span> Daily Uttarakhand Current Affairs · UKSSSC · UKPSC</p>
-    <h1>उत्तराखंड करेंट अफेयर्स</h1>
-    {latest && <p class="edition">आज का संस्करण: <strong>{fmtDay(latest)}</strong> ({weekdayHi(latest)}) <span class="en">· Uttarakhand Current Affairs {fmtDayEn(latest)}</span></p>}
-    <p class="intro">रोज़ की सैकड़ों ख़बरों में से केवल वे बिंदु जो <strong>UKSSSC और UKPSC परीक्षा में पूछे जा सकते हैं</strong> — हर बिंदु के साथ <strong>क्या हुआ</strong>, <strong>परीक्षा के तथ्य</strong>, <strong>जुड़ा स्थायी GK</strong> और <strong>अभ्यास प्रश्न</strong>। आज का संस्करण पूरा खुला है; पिछले दिनों के बिंदु पर क्लिक करते ही उसके तथ्य खुल जाते हैं। <strong>★</strong> वाले बिंदु सबसे महत्वपूर्ण हैं।</p>
-    <p class="intro"><a href="/current-affairs/national/">🇮🇳🌍 साप्ताहिक राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स (PDF सहित) →</a></p>
-    <div class="meta-row">
-      {upd && <span class="muted">अंतिम अपडेट: <time datetime={updIso}>{upd}</time> · हर रात नया संस्करण</span>}
-      <span class="share">
-        <a class="sh wa" href={wa} target="_blank" rel="noopener">WhatsApp पर भेजें</a>
-        <a class="sh tg" href={tg} target="_blank" rel="noopener">Telegram</a>
-        <button type="button" class="sh cp" data-url={url}>लिंक कॉपी</button>
-      </span>
+  <section class="cah" aria-labelledby="cah-h">
+    <div class="cw cah-grid">
+      <div class="cah-main">
+        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <span aria-current="page">करेंट अफेयर्स</span></nav>
+        <h1 id="cah-h" class="dsp">उत्तराखंड करेंट अफेयर्स</h1>
+        {latest && <p class="ed"><b>{fmtDay(latest)}</b> का संस्करण, {weekdayHi(latest)}</p>}
+        {latest && <p class="ed-sum">आज {latestItems.length} बिंदु{starN > 0 && <>, जिनमें {starN} ज़रूर पढ़ें</>}{todayQuiz.length > 0 && <>, और {todayQuiz.length} अभ्यास प्रश्न</>}। रोज़ की ख़बरों में से केवल वही, जिन पर UKSSSC और UKPSC में प्रश्न बन सकता है।</p>}
+        <div class="share">
+          <a class="sh wa" href={wa} target="_blank" rel="noopener">WhatsApp पर भेजें</a>
+          <a class="sh tg" href={tg} target="_blank" rel="noopener">Telegram पर भेजें</a>
+          <button type="button" class="sh cp" data-url={url}>लिंक कॉपी करें</button>
+        </div>
+        {upd && <p class="upd">अंतिम अपडेट <time datetime={updIso}>{upd}</time>, हर रात नया संस्करण जुड़ता है</p>}
+      </div>
+      {latest && (
+        <aside class="glance" aria-labelledby="gl-h">
+          <h2 id="gl-h">एक नज़र में</h2>
+          <ol>{latestItems.map((p) => <li><a href={`#p-${p.id}`}>{p.fact}</a></li>)}</ol>
+          <p class="gl-more"><a href="/current-affairs/national/">राष्ट्रीय और अंतरराष्ट्रीय करेंट अफेयर्स</a></p>
+        </aside>
+      )}
     </div>
-  </header>
+  </section>
 
-  {latest && (
-    <figure class="ca-hero">
-      <img src={image} width="1200" height="630" fetchpriority="high" decoding="async"
-        alt={`उत्तराखंड करेंट अफेयर्स ${fmtDay(latest)}: ${latestItems.length} परीक्षा बिंदु — ${topTags.join(', ')}`} />
-    </figure>
-  )}
-
-  {latest && (
-    <ul class="stats" aria-label="आज के संस्करण का सार">
-      <li><b>{latestItems.length}</b><span>आज के बिंदु</span></li>
-      <li><b>{starN}</b><span>अति महत्वपूर्ण ★</span></li>
-      <li><b>{todayQuiz.length}</b><span>अभ्यास प्रश्न</span></li>
-      <li><b>{totalPoints}</b><span>पिछले {days.length} दिन में</span></li>
-    </ul>
-  )}
-
-  {days.length === 0 ? <p class="muted">बिंदु जल्द यहाँ दिखेंगे।</p> : (<>
-    <nav class="datebar" aria-label="तिथि चुनें">
-      {days.map(([d, l], i) => <a href={`#${dayAnchor(d)}`} class={i === 0 ? 'on' : undefined}>{i === 0 ? 'आज · ' : ''}{short(d)} <small>({l.length})</small></a>)}
-    </nav>
-
-    <div class="filters">
-      <button type="button" class="on" data-c="">सभी विषय</button>
-      {cats.map((c) => <button type="button" data-c={c}>{c}</button>)}
-      <button type="button" class="toggle-all" aria-pressed="false">सभी खोलें ▾</button>
+  {days.length === 0 ? <p class="cw muted">बिंदु जल्द यहाँ दिखेंगे।</p> : (<>
+    <div class="tools">
+      <div class="cw">
+        <nav class="datebar" aria-label="तिथि चुनें">
+          {days.map(([d, l], i) => <a href={`#${dayAnchor(d)}`} class={i === 0 ? 'on' : undefined}>{i === 0 ? 'नवीनतम, ' : ''}{short(d)} <small>{l.length}</small></a>)}
+        </nav>
+        <div class="filters" role="group" aria-label="विषय चुनें">
+          <button type="button" class="on" data-c="" aria-pressed="true">सभी विषय</button>
+          {cats.map((c) => <button type="button" data-c={c} class={`h-${HUE[c] ?? 'slate'}`} aria-pressed="false"><i aria-hidden="true"></i>{c} <small>{catCount(c)}</small></button>)}
+          <button type="button" class="toggle-all" aria-pressed="false">सभी खोलें</button>
+        </div>
+      </div>
     </div>
 
-    {days.map(([d, list], i) => (
-      <section class={`day ${i === 0 ? 'today' : ''}`} id={dayAnchor(d)}>
-        <h2>
-          <a href={`#${dayAnchor(d)}`} class="anc">{fmtDay(d)} करेंट अफेयर्स</a>
-          {i === 0 && <span class="new">नवीनतम</span>}
-          <small class="muted"> · {weekdayHi(d)} · {list.length} बिंदु</small>
-        </h2>
-        {i === 0 && (
-          <div class="glance">
-            <h3>एक नज़र में — {fmtDay(d)}</h3>
-            <ol>{list.map((p) => <li><a href={`#p-${p.id}`}>{p.fact}</a>{p.imp >= 3 && <span class="st"> ★</span>}</li>)}</ol>
-          </div>
-        )}
-        <PointList items={list} collapsible open={i === 0} />
-        {i === 0 && todayQuiz.length > 0 && (
-          <div class="dquiz">
-            <h3>आज का क्विज़: {fmtDay(d)} ({todayQuiz.length} प्रश्न)</h3>
-            <p class="muted">पहले स्वयं उत्तर सोचें, फिर "उत्तर देखें" दबाएँ।</p>
-            <ol>{todayQuiz.map((p) => <li><p class="q">{p.quiz!.q}</p><details><summary>उत्तर देखें</summary><p class="a">{p.quiz!.a}</p></details></li>)}</ol>
-          </div>
-        )}
-        {i === 0 && (
-          <p class="wk">इस सप्ताह के सभी बिंदु एक साथ: <a href={`/current-affairs/week/${weekOf(d).key}/`}>साप्ताहिक संकलन ({weekLabel(weekOf(d).start, weekOf(d).end)}) →</a></p>
-        )}
-      </section>
-    ))}
+    <div class="cw days">
+      {days.map(([d, list], i) => {
+        const st = stamp(d);
+        return (
+          <section class={`day${i === 0 ? ' today' : ''}`} id={dayAnchor(d)} aria-labelledby={`h-${dayAnchor(d)}`}>
+            <header class="stamp">
+              <h2 id={`h-${dayAnchor(d)}`}>
+                <a href={`#${dayAnchor(d)}`}><span class="dd dsp">{st.dd}</span><span class="mm dsp">{st.mm} {st.yy}</span><span class="sr"> करेंट अफेयर्स</span></a>
+              </h2>
+              <p class="wd">{weekdayHi(d)}</p>
+              <p class="cnt">{list.length} बिंदु</p>
+              {i === 0 && <p class="newest">नवीनतम</p>}
+            </header>
+            <div class="day-body">
+              <CaCards items={list} open={i === 0} />
+              {i === 0 && todayQuiz.length > 0 && (
+                <div class="dquiz">
+                  <h3 class="dsp">आज का क्विज़</h3>
+                  <p class="dq-sub">{fmtDay(d)} के {todayQuiz.length} प्रश्न। पहले खुद उत्तर सोचें, फिर उत्तर खोलें।</p>
+                  <ol>{todayQuiz.map((p) => <li><p class="q">{p.quiz!.q}</p><details><summary>उत्तर देखें</summary><p class="a">{p.quiz!.a}</p></details></li>)}</ol>
+                </div>
+              )}
+              {i === 0 && (
+                <p class="wk"><a href={`/current-affairs/week/${weekOf(d).key}/`}>इस सप्ताह ({wl(weekOf(d).start, weekOf(d).end)}) के सभी बिंदु एक साथ पढ़ें</a></p>
+              )}
+            </div>
+          </section>
+        );
+      })}
+    </div>
   </>)}
 
-  <h2 id="archive">पुराने करेंट अफेयर्स (संग्रह)</h2>
-  <p class="muted">यह पेज पिछले {CA_WINDOW_DAYS} दिन के संस्करण दिखाता है। इससे पुराने बिंदु साप्ताहिक और मासिक संकलन में विषयवार उपलब्ध हैं।</p>
-  <div class="arch">
-    <div><h3>साप्ताहिक संकलन</h3><ul>{ws.map((w) => <li><a href={`/current-affairs/week/${w.key}/`}>{weekLabel(w.start, w.end)}</a> <small class="muted">({w.items.length})</small></li>)}</ul></div>
-    <div><h3>मासिक संकलन</h3><ul>{ms.map((m) => <li><a href={`/current-affairs/month/${m.key}/`}>{monthLabel(m.key)}</a> <small class="muted">({m.items.length})</small></li>)}</ul></div>
-  </div>
+  <section class="cw arch-wrap" aria-labelledby="archive">
+    <h2 id="archive" class="dsp sec">पुराने संस्करण</h2>
+    <p class="muted">यह पेज पिछले {CA_WINDOW_DAYS} दिन दिखाता है। पुराने बिंदु साप्ताहिक और मासिक संकलन में विषय के हिसाब से मिलेंगे।</p>
+    <div class="arch">
+      <div><h3>साप्ताहिक संकलन</h3><ul class="chips">{ws.map((w) => <li><a href={`/current-affairs/week/${w.key}/`}>{wl(w.start, w.end)} <small>{w.items.length}</small></a></li>)}</ul></div>
+      <div><h3>मासिक संकलन</h3><ul class="chips">{ms.map((m) => <li><a href={`/current-affairs/month/${m.key}/`}>{monthLabel(m.key)} <small>{m.items.length}</small></a></li>)}</ul></div>
+    </div>
+  </section>
 
-  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
-  <div class="faq">
-    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
-  </div>
+  <section class="cw more" aria-labelledby="more-h">
+    <h2 id="more-h" class="dsp sec">और अभ्यास</h2>
+    <div class="more-grid">
+      <a class="mc m1" href="/current-affairs/abhyas/"><b>मासिक टेस्ट और PDF</b><span>हर महीने के उत्तराखंड करेंट अफेयर्स पर UKPSC स्तर के प्रश्न, गलत उत्तर पर चौथाई अंक कटते हैं</span></a>
+      <a class="mc m2" href="/current-affairs/national/"><b>राष्ट्रीय और अंतरराष्ट्रीय</b><span>हर सप्ताह के परीक्षा बिंदु, क्विज़ और PDF</span></a>
+      <a class="mc m3" href="/gk/uttarakhand-varsh-2025-26/"><b>उत्तराखंड वर्ष 2025-26</b><span>बजट, अर्थव्यवस्था, सूचकांक और साल की प्रमुख घटनाएँ</span></a>
+    </div>
+  </section>
 
-  <div class="note"><b>मासिक टेस्ट और PDF:</b> <a href="/current-affairs/abhyas/">हर महीने के उत्तराखंड करेंट अफेयर्स पर UKPSC स्तर के प्रश्न और मासिक PDF पत्रिका →</a></div>
-  <div class="note"><b>राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स:</b> <a href="/current-affairs/national/">हर सप्ताह के राष्ट्रीय व अंतरराष्ट्रीय परीक्षा बिंदु, क्विज़ और PDF →</a></div>
-  <div class="note"><b>पूरे वर्ष का सार:</b> <a href="/gk/uttarakhand-varsh-2025-26/">उत्तराखंड वर्ष 2025–26 (अर्थव्यवस्था, बजट, सूचकांक, प्रमुख घटनाएँ) →</a></div>
-  <div class="note">बिंदु देशभर के समाचार स्रोतों से चुने और संक्षेपित किए जाते हैं; हर बिंदु मूल ख़बर से जुड़ा है। परीक्षा में लिखने से पहले आधिकारिक स्रोत (सरकारी विज्ञप्ति/PIB) से पुष्टि करें। कोई त्रुटि दिखे तो <a href="/contact/?topic=करेंट अफेयर्स में त्रुटि&page=/current-affairs/">हमें बताएँ</a>।</div>
+  <section class="cw faq-wrap" aria-labelledby="faq">
+    <h2 id="faq" class="dsp sec">अक्सर पूछे जाने वाले प्रश्न</h2>
+    <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+    <p class="disc">बिंदु देशभर के समाचार स्रोतों से चुनकर संक्षेप में लिखे जाते हैं, और हर बिंदु के साथ मूल ख़बर का लिंक है। परीक्षा से पहले आधिकारिक स्रोत (सरकारी विज्ञप्ति, PIB) से पुष्टि कर लें। कोई गलती दिखे तो <a href="/contact/?topic=करेंट अफेयर्स में त्रुटि&page=/current-affairs/">हमें बताएँ</a>।</p>
+  </section>
 </Base>
 
 <script>
-  // the site header is sticky on desktop only: keep the date bar just below it
+  // the site header is sticky on desktop only: keep the tools bar just below it
   const hdr = document.querySelector<HTMLElement>('.site-header');
   const setHdr = () => document.documentElement.style.setProperty('--hdr', hdr && getComputedStyle(hdr).position === 'sticky' ? `${hdr.offsetHeight}px` : '0px');
   setHdr(); addEventListener('resize', setHdr);
@@ -181,22 +191,22 @@ const short = (d: string) => fmtDay(d).replace(/ \d{4}$/, '');
   const tog = document.querySelector<HTMLButtonElement>('.toggle-all');
   tog?.addEventListener('click', () => {
     const open = tog.getAttribute('aria-pressed') !== 'true';
-    document.querySelectorAll<HTMLDetailsElement>('.points.coll details').forEach((d) => { if (!d.classList.contains('ans')) d.open = open; });
+    document.querySelectorAll<HTMLDetailsElement>('.cc > details').forEach((d) => { d.open = open; });
     tog.setAttribute('aria-pressed', String(open));
-    tog.textContent = open ? 'सभी बंद करें ▴' : 'सभी खोलें ▾';
+    tog.textContent = open ? 'सभी बंद करें' : 'सभी खोलें';
   });
   btns.forEach((b) => b.addEventListener('click', () => {
-    btns.forEach((x) => x.classList.toggle('on', x === b));
+    btns.forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
     const c = b.dataset.c;
     document.querySelectorAll<HTMLElement>('.day').forEach((sec) => {
       let shown = 0;
-      sec.querySelectorAll<HTMLElement>('.points > li[data-cat]').forEach((li) => { li.hidden = !!c && li.dataset.cat !== c; if (!li.hidden) shown++; });
+      sec.querySelectorAll<HTMLElement>('.cc[data-cat]').forEach((li) => { li.hidden = !!c && li.dataset.cat !== c; if (!li.hidden) shown++; });
       sec.hidden = shown === 0;
     });
   }));
-  // a link to one point (#p-…) or one day opens it
+  // a link to one point (#p-…) opens it
   const openHash = () => {
-    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
     const det = el?.querySelector('details');
     if (det && el!.id.startsWith('p-')) det.open = true;
   };
@@ -206,79 +216,141 @@ const short = (d: string) => fmtDay(d).replace(/ \d{4}$/, '');
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (!e.isIntersecting) return;
     chips.forEach((a, id) => a.classList.toggle('on', id === e.target.id));
-    chips.get(e.target.id)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    const a = chips.get(e.target.id), bar = a?.parentElement;
+    if (a && bar) bar.scrollTo({ left: a.offsetLeft - bar.clientWidth / 2 + a.clientWidth / 2, behavior: 'smooth' });
   }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('.day').forEach((s) => io.observe(s));
   document.querySelector<HTMLButtonElement>('.sh.cp')?.addEventListener('click', async (e) => {
     const b = e.currentTarget as HTMLButtonElement;
-    try { await navigator.clipboard.writeText(b.dataset.url!); b.textContent = 'कॉपी हो गया ✓'; } catch { prompt('लिंक कॉपी करें:', b.dataset.url); }
+    try { await navigator.clipboard.writeText(b.dataset.url!); b.textContent = 'लिंक कॉपी हो गया'; } catch { prompt('लिंक कॉपी करें:', b.dataset.url); }
   });
 </script>
 
 <style>
-  .crumbs { font-size: .85rem; color: var(--muted); margin-top: 6px; }
-  .ca-head .kick { margin: 8px 0 0; font-size: .82rem; color: var(--muted); font-weight: 600; letter-spacing: .01em; }
-  .ca-head .live { color: #b91c1c; margin-right: 4px; }
-  .ca-head h1 { margin-bottom: .1em; }
-  .edition { margin: 0 0 8px; font-size: 1.08rem; }
-  .edition strong { color: var(--accent); }
-  .edition .en { color: var(--muted); font-size: .88rem; }
-  .intro { line-height: 1.75; }
-  .meta-row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; font-size: .85rem; }
-  .share { display: flex; gap: 6px; flex-wrap: wrap; }
-  .sh { font: inherit; font-size: .82rem; font-weight: 600; border-radius: 20px; padding: 4px 12px; text-decoration: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
-  .sh.wa { background: #16a34a; border-color: #16a34a; color: #fff; }
-  .sh.tg { background: #0284c7; border-color: #0284c7; color: #fff; }
-  .sh:hover { filter: brightness(.95); color: inherit; }
-  .sh.wa:hover, .sh.tg:hover { color: #fff; }
-  .ca-hero { margin: 14px 0 10px; }
-  .ca-hero img { width: 100%; height: auto; border-radius: 14px; display: block; box-shadow: 0 4px 18px rgba(20, 83, 45, .18); }
-  .stats { list-style: none; padding: 0; margin: 10px 0 4px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-  .stats li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; text-align: center; }
-  .stats b { display: block; font-size: 1.35rem; color: var(--green); line-height: 1.2; }
-  .stats span { font-size: .78rem; color: var(--muted); }
-  .datebar { position: sticky; top: var(--hdr, 0px); z-index: 3; display: flex; gap: 6px; overflow-x: auto; padding: 8px 2px; margin: 10px 0 2px; background: var(--bg); scrollbar-width: thin; }
-  .datebar a { flex: 0 0 auto; text-decoration: none; font-size: .85rem; font-weight: 600; border: 1px solid var(--line); background: var(--card); color: var(--green-2); border-radius: 20px; padding: 4px 12px; white-space: nowrap; }
-  .datebar a small { color: var(--muted); font-weight: 400; }
-  .datebar a.on { background: var(--green); border-color: var(--green); color: #fff; }
-  .datebar a.on small { color: #d1fae5; }
-  .filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 4px; }
-  .filters button { font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--card); border-radius: 20px; padding: 3px 12px; cursor: pointer; color: var(--ink); }
-  .filters button.on { background: var(--green-2); color: #fff; border-color: var(--green-2); }
-  .filters .toggle-all { margin-left: auto; border-color: var(--green-2); color: var(--green-2); font-weight: 600; }
-  .day { scroll-margin-top: calc(var(--hdr, 0px) + 56px); }
-  .day h2 { font-size: 1.15rem; margin-top: 26px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
-  .day h2 .anc { color: var(--green); text-decoration: none; }
-  .day h2 .anc:hover { text-decoration: underline; }
-  .day h2 small { font-size: .82rem; font-weight: 400; }
-  .new { background: var(--accent); color: #fff; font-size: .72rem; font-weight: 700; border-radius: 20px; padding: 1px 9px; }
-  .today h2 { font-size: 1.35rem; }
-  .glance { background: var(--green-soft); border-radius: 12px; padding: 10px 14px 6px; margin: 6px 0 12px; }
-  .glance h3 { margin: 2px 0 6px; font-size: 1rem; color: var(--green); }
-  .glance ol { margin: 0; padding-left: 22px; }
-  .glance li { margin: 0 0 6px; line-height: 1.55; font-size: .93rem; }
-  .glance a { color: var(--ink); text-decoration: none; }
-  .glance a:hover { color: var(--green-2); text-decoration: underline; }
-  .glance .st { color: var(--accent); font-weight: 700; }
-  :global(.points > li[id]) { scroll-margin-top: calc(var(--hdr, 0px) + 60px); }
-  .dquiz { border: 2px solid var(--green-soft); border-radius: 12px; padding: 10px 16px 8px; margin: 14px 0 6px; background: var(--card); }
-  .dquiz h3 { margin: 4px 0 2px; color: var(--green); font-size: 1.05rem; }
-  .dquiz ol { padding-left: 22px; margin: 8px 0 0; }
-  .dquiz li { margin-bottom: 10px; }
-  .dquiz .q { margin: 0; font-weight: 600; line-height: 1.55; }
-  .dquiz summary { cursor: pointer; color: var(--green-2); font-size: .85rem; font-weight: 600; }
-  .dquiz .a { margin: 4px 0 0; color: var(--accent); font-weight: 600; }
-  .wk { font-size: .92rem; margin: 10px 0 0; }
-  .arch { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
-  .faq details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; margin-bottom: 8px; }
-  .faq summary { cursor: pointer; font-weight: 600; }
-  .faq p { margin: 6px 0 2px; line-height: 1.7; }
-  @media (max-width: 640px) {
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .meta-row { flex-direction: column; align-items: flex-start; }
-    .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
-    .filters::-webkit-scrollbar { display: none; }
-    .filters button { flex: 0 0 auto; white-space: nowrap; }
-    .filters .toggle-all { margin-left: 0; order: -1; }
+  @font-face { font-family: 'Anek Display'; src: url('/fonts/anek-display.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+  :global(main.bleed) { --deo: #0f3b2c; --geru: #a3301c; --snow: #f5f8f6; --glacier: #dcefea; --mari: #f4b400; --ink2: #142019; --mut: #4b5b54; }
+  :global(body:has(main.bleed)) { background: #f5f8f6; }
+  :global(main.bleed :focus-visible) { outline: 3px solid #f4b400; outline-offset: 2px; }
+  .cw { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+  .dsp { font-family: 'Anek Display', 'Noto Sans Devanagari', system-ui, sans-serif; font-weight: 700; letter-spacing: -.01em; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .muted { color: var(--mut); }
+
+  /* hero */
+  .cah { background: var(--deo); color: #e8f3ee; position: relative; overflow: hidden; }
+  .cah::before { content: ''; position: absolute; inset: 0; background: radial-gradient(55% 90% at 90% 0%, rgba(244, 180, 0, .13), transparent 60%); pointer-events: none; }
+  .cah-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; padding-top: 22px; padding-bottom: 36px; align-items: start; }
+  .crumbs { font-size: .88rem; color: #a7d3c2; margin: 0 0 14px; }
+  .crumbs a { color: #e8f3ee; }
+  .cah h1 { margin: 0; color: #fff; font-size: clamp(2.3rem, 6vw, 4.2rem); line-height: 1.15; border: 0; padding: 0; }
+  .ed { margin: 10px 0 0; font-size: 1.2rem; color: #d3e8df; }
+  .ed b { color: var(--mari); }
+  .ed-sum { margin: 10px 0 18px; max-width: 36em; line-height: 1.7; color: #c3ddd2; }
+  .share { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sh { font: inherit; font-size: .9rem; font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; text-decoration: none; cursor: pointer; border: 1.5px solid rgba(220, 239, 234, .4); background: transparent; color: #fff; }
+  .sh:hover { border-color: var(--mari); color: #fff; }
+  .sh.wa { background: #fff; color: var(--deo); border-color: #fff; }
+  .sh.wa:hover { background: var(--mari); border-color: var(--mari); color: #2b1d00; }
+  .upd { margin: 14px 0 0; font-size: .85rem; color: #9cc6b5; }
+  .glance { background: rgba(4, 24, 17, .45); border: 1px solid rgba(220, 239, 234, .18); border-radius: 22px; padding: 18px 20px 14px; }
+  .glance h2 { margin: 0 0 6px; color: #fff; font-size: 1.1rem; border: 0; padding: 0; }
+  .glance ol { margin: 0; padding: 0; list-style: none; counter-reset: g; }
+  .glance li { counter-increment: g; display: grid; grid-template-columns: 26px 1fr; gap: 8px; padding: 9px 0; border-top: 1px solid rgba(220, 239, 234, .14); font-size: .93rem; line-height: 1.55; }
+  .glance li:first-child { border-top: 0; }
+  .glance li::before { content: counter(g); color: var(--mari); font-weight: 700; }
+  .glance a { color: #e8f3ee; text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .glance a:hover { color: var(--mari); }
+  .gl-more { margin: 8px 0 0; }
+  .gl-more a { color: var(--mari); font-weight: 700; font-size: .9rem; }
+
+  /* sticky tools */
+  .tools { position: sticky; top: var(--hdr, 0px); z-index: 4; background: rgba(245, 248, 246, .94); backdrop-filter: blur(8px); border-bottom: 1px solid #d9e5e0; }
+  .datebar { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 6px; scrollbar-width: none; }
+  .datebar::-webkit-scrollbar, .filters::-webkit-scrollbar { display: none; }
+  .datebar a { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px; border-radius: 999px; font-size: .88rem; font-weight: 700; text-decoration: none; color: var(--deo); background: #fff; border: 1.5px solid #cfe0d8; white-space: nowrap; }
+  .datebar a small { font-weight: 600; color: var(--mut); }
+  .datebar a.on { background: var(--deo); border-color: var(--deo); color: #fff; }
+  .datebar a.on small { color: #a7d3c2; }
+  .filters { display: flex; gap: 6px; overflow-x: auto; padding: 0 0 10px; scrollbar-width: none; }
+  .filters button { flex: none; font: inherit; font-size: .84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px; border-radius: 999px; border: 1px solid #d9e5e0; background: #fff; color: var(--ink2); cursor: pointer; white-space: nowrap; }
+  .filters button i { width: 9px; height: 9px; border-radius: 50%; background: var(--c, #475569); }
+  .filters button small { color: var(--mut); font-weight: 400; }
+  .filters button.on { background: var(--c, var(--deo)); border-color: var(--c, var(--deo)); color: #fff; }
+  .filters button.on i { background: #fff; }
+  .filters button.on small { color: rgba(255, 255, 255, .8); }
+  .filters .toggle-all { margin-left: auto; border: 1.5px solid var(--deo); color: var(--deo); font-weight: 700; }
+
+  /* days */
+  .days { padding-top: 26px; }
+  .day { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 28px; padding: 6px 0 30px; scroll-margin-top: calc(var(--hdr, 0px) + 100px); }
+  .day + .day { border-top: 1px solid #d9e5e0; padding-top: 30px; }
+  .stamp { position: sticky; top: calc(var(--hdr, 0px) + 112px); align-self: start; background: #fff; border-radius: 18px; border: 1px solid #d9e5e0; overflow: hidden; text-align: center; }
+  .stamp h2 { margin: 0; border: 0; padding: 0; }
+  .stamp h2 a { display: block; text-decoration: none; color: var(--ink2); }
+  .stamp .dd { display: block; font-size: 3.4rem; line-height: 1.05; padding-top: 12px; color: var(--deo); }
+  .stamp .mm { display: block; font-size: 1.02rem; line-height: 1.4; padding-bottom: 6px; }
+  .stamp::before { content: ''; display: block; height: 10px; background: var(--deo); }
+  .today .stamp::before { background: var(--geru); }
+  .today .stamp .dd { color: var(--geru); }
+  .wd, .cnt { margin: 0; font-size: .85rem; color: var(--mut); }
+  .cnt { padding: 4px 0 12px; font-weight: 700; color: var(--ink2); }
+  .newest { margin: 0; background: var(--geru); color: #fff; font-size: .82rem; font-weight: 700; padding: 6px 0; }
+
+  /* today's quiz: Aipan chowki, like the home page daily question */
+  .dquiz { position: relative; margin-top: 18px; background: var(--geru); color: #fff; border-radius: 22px; padding: 30px 26px 22px; isolation: isolate; }
+  .dquiz::before, .dquiz::after { content: ''; position: absolute; left: 14px; right: 14px; height: 10px; z-index: -1; background: radial-gradient(circle, #fff 1.7px, transparent 2.3px) 0 50% / 14px 10px repeat-x; opacity: .9; }
+  .dquiz::before { top: 10px; } .dquiz::after { bottom: 10px; }
+  .dquiz h3 { margin: 0; font-size: 1.8rem; color: #fff; }
+  .dq-sub { margin: 4px 0 12px; color: #ffe9e3; }
+  .dquiz ol { margin: 0; padding: 0; list-style: none; counter-reset: q; display: grid; gap: 10px; }
+  .dquiz li { counter-increment: q; background: #fff; color: var(--ink2); border-radius: 14px; padding: 12px 14px 12px 48px; position: relative; }
+  .dquiz li::before { content: counter(q); position: absolute; left: 14px; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: var(--geru); color: #fff; font-size: .8rem; font-weight: 700; display: grid; place-items: center; }
+  .dquiz .q { margin: 0; font-weight: 600; line-height: 1.6; }
+  .dquiz summary { display: inline-flex; align-items: center; min-height: 36px; margin-top: 6px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--geru); color: var(--geru); font-weight: 700; font-size: .85rem; cursor: pointer; list-style: none; }
+  .dquiz summary::-webkit-details-marker { display: none; }
+  .dquiz .a { margin: 8px 0 0; font-weight: 700; color: var(--geru); }
+  .wk { margin: 16px 0 0; }
+  .wk a { font-weight: 700; color: var(--geru); }
+
+  /* archive, more, faq */
+  .sec { font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.3; color: var(--deo); margin: 0 0 8px; border: 0; padding: 0; }
+  .arch-wrap, .more, .faq-wrap { margin-top: 44px; }
+  .arch { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .arch > div { background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 16px 18px; }
+  .arch h3 { margin: 0 0 10px; font-size: 1.05rem; color: var(--ink2); }
+  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--deo); color: var(--deo); text-decoration: none; font-weight: 600; font-size: .9rem; }
+  .chips a small { color: var(--mut); font-weight: 400; }
+  .chips a:hover { background: var(--deo); color: #fff; }
+  .chips a:hover small { color: #a7d3c2; }
+  .more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+  .mc { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border-radius: 18px; text-decoration: none; color: #fff; min-height: 120px; }
+  .mc b { font-size: 1.12rem; }
+  .mc span { font-size: .9rem; line-height: 1.55; opacity: .92; }
+  .mc:hover b { text-decoration: underline; }
+  .m1 { background: var(--deo); } .m2 { background: #1e3a8a; } .m3 { background: var(--geru); }
+  .faq { display: grid; gap: 8px; margin-top: 12px; }
+  .faq details { background: #fff; border: 1px solid #d9e5e0; border-radius: 14px; padding: 0 16px; }
+  .faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; color: var(--ink2); }
+  .faq p { margin: 0 0 14px; line-height: 1.75; color: #26332d; }
+  .disc { margin: 18px 0 0; font-size: .88rem; color: var(--mut); line-height: 1.7; }
+
+  @media (max-width: 900px) {
+    .cah-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .day { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .stamp { position: static; display: flex; align-items: center; gap: 12px; text-align: left; padding: 0 14px 0 0; }
+    .stamp::before { width: 8px; height: auto; align-self: stretch; }
+    .stamp h2 a { display: flex; align-items: baseline; gap: 8px; }
+    .stamp .dd { font-size: 2.2rem; padding: 6px 0; }
+    .stamp .mm { padding: 0; }
+    .cnt { padding: 0; margin-left: auto; }
+    .newest { padding: 4px 10px; border-radius: 999px; }
   }
+  @media (max-width: 720px) {
+    .arch, .more-grid { grid-template-columns: minmax(0, 1fr); }
+    .mc { min-height: 0; }
+    .wd { display: none; }
+    .dquiz { padding: 28px 14px 20px; }
+  }
+  @media (max-width: 480px) { .cw { padding: 0 16px; } }
 </style>

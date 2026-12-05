@@ -382,3 +382,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - "आगे क्या है" = MILESTONES (hand-added UKSSSC dates) + UKPSC_CAL; browser recounts days and drops past rows. Add new exam dates there.
 - astro.config: build.inlineStylesheets 'always' (sitewide, removes render-blocking CSS). WebSite schema now has SearchAction (/search/?q=).
 - Lighthouse (local, gzip): mobile 100/100/100/100.
+
+## Current affairs page redesign (Dec 2026)
+- /current-affairs/ uses `<Base bleed>` like the home page: deodar hero (edition, summary, share, "एक नज़र में"), sticky tools bar (date chips + colour-coded category filters), one section per day with a calendar-page date stamp (sticky on desktop), today's quiz as an Aipan chowki.
+- Cards: src/components/CaCards.astro (category colour = class h-<hue>; HUE map is in the component and repeated in the page for filter chips: keep them in sync when adding a category). PointList.astro is still used by the weekly/monthly compilations.
+- The big OG image is no longer shown on the page (still used for social previews).
+- scripts/display-font.py now reads every page in PAGES; add a page there if it uses .dsp headings.
