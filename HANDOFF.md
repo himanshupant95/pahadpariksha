@@ -408,3 +408,11 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - English mode: Hindi chapter titles, glyphs and chapter bodies are translate="no"; English glosses come from `en` in src/data/hindi.ts (shown via .en-only). Chapter pages show a short English note explaining why.
 
 - Lower PCS mocks: template is src/components/LpcsMock.astro; each mock = src/data/mock/lpcs-mock-N.json + 4-line page mock-test-N.astro. Hub CTA and series nav find mocks by glob. Plan: 5 new mocks (2-6), 60 non-overlapping Qs each, answers cross-checked against site pages.
+
+## Sep and Oct 2026 CA backfill (5 Dec 2026)
+- 30 hand-verified points added to `src/data/digest.json` (11 Sep, 19 Oct), `model: "manual-backfill"`, each with 2+ sources, details, summary and quiz. Single-source items (ropeway list, apple mission, Chandrabhaga bridge, Seepu, first snowfall, HC Mussoorie order) were left out on purpose.
+- Practice sets: `src/data/ca-practice/2026-09.json` (18 Q) and `2026-10.json` (21 Q). PDFs: `public/pdf/uttarakhand-ca-2026-09.pdf`, `-10.pdf`.
+- New rule in `src/lib/digest.ts`: `isThinMonth()`. A month under 30 points is still indexed if it has 10+ points and 80%+ of them carry `sum` and `details` (curated backfill). Used by the month page and the sitemap filter.
+- `Compilation.astro` takes `hasPdf`; the "PDF at month end" note is hidden once a month has a practice set and PDF.
+- `scripts/monthly-ca-pdf.py`: question counts on cover, TOC and quiz intro are now computed (were hard-coded 25); range uses "से" instead of a dash. Needs `pip install qrcode`.
+- Next backfill: August 2026, then back to January, one month per session, same 2-source rule.

@@ -40,10 +40,17 @@ export const monthLabel = (m: string) => `${MONTHS[Number(m.slice(5, 7)) - 1]} $
  *  until they fill up (both flip back automatically on the next build). */
 export const MIN_WEEK_POINTS = 12;
 export const MIN_MONTH_POINTS = 30;
+// A hand-curated month (backfilled compilations: every point has a summary and details) is substantive with fewer points.
+export const MIN_CURATED_MONTH_POINTS = 10;
+export const isThinMonth = (items: Point[]) => {
+  if (items.length >= MIN_MONTH_POINTS) return false;
+  const curated = items.filter((p) => p.sum && p.details?.length).length;
+  return !(items.length >= MIN_CURATED_MONTH_POINTS && curated >= items.length * 0.8);
+};
 export function thinPaths(): string[] {
   return [
     ...weeks().filter((w) => w.items.length < MIN_WEEK_POINTS).map((w) => `/current-affairs/week/${w.key}/`),
-    ...months().filter((m) => m.items.length < MIN_MONTH_POINTS).map((m) => `/current-affairs/month/${m.key}/`),
+    ...months().filter((m) => isThinMonth(m.items)).map((m) => `/current-affairs/month/${m.key}/`),
   ];
 }
 

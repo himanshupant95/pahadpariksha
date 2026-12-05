@@ -6531,6 +6531,1500 @@
    "added": "2026-12-01T18:00:00.000Z",
    "depth": "article",
    "sum": "मुख्यमंत्री धामी ने ₹805 करोड़ से अधिक की स्वीकृति दी, जिसमें UJVNL के छह बाँधों और बैराजों की सुरक्षा के लिए विश्व बैंक पोषित परियोजना में ₹398.30 करोड़ शामिल हैं।"
+  },
+  {
+   "id": "bacfbb42c5",
+   "date": "2026-10-30",
+   "fact": "मुख्य सचिव आनंद बर्द्धन की अध्यक्षता में व्यय वित्त समिति (EFC) ने लगभग ₹769 करोड़ की पाँच परियोजनाएँ मंज़ूर कीं, जिनमें नैनीताल ज़िले की ₹382.40 करोड़ की खैरना बैराज पेयजल परियोजना सबसे बड़ी है।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "खैरना बैराज पेयजल परियोजना",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Govt Approves Five Development Projects Worth ₹769 Crore, Khairna Barrage Gets Green Light",
+     "link": "https://indianmasterminds.com/news/uttarakhand-govt-approves-five-development-projects-worth-rs-769-crore-khairna-barrage-246835/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Approves Development Projects Including Khairna Barrage",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-approves-development-projects-including-khairna-barrage",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "खैरना बैराज",
+     "v": "₹382.40 करोड़, नैनीताल ज़िला, दीर्घकालीन पेयजल आपूर्ति"
+    },
+    {
+     "k": "पं. श्यामा प्रसाद मुखर्जी जलाशय",
+     "v": "₹326.64 करोड़, सहसपुर (देहरादून), पेयजल और सिंचाई"
+    },
+    {
+     "k": "अन्य",
+     "v": "कैंची धाम बाईपास सड़क सुधार (लोक निर्माण विभाग), कुंभ 2027 की स्वच्छता हेतु ₹25 करोड़"
+    },
+    {
+     "k": "EFC",
+     "v": "आठ में से पाँच प्रस्ताव मंज़ूर"
+    }
+   ],
+   "sum": "EFC बड़ी परियोजनाओं की लागत और औचित्य जाँचकर उन्हें आगे की स्वीकृति के लिए भेजती है।",
+   "quiz": {
+    "q": "खैरना बैराज पेयजल परियोजना किस ज़िले में है?",
+    "a": "नैनीताल"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b119117574",
+   "date": "2026-10-30",
+   "fact": "UJVN लिमिटेड की 72 मेगावाट त्यूणी-पलासु जलविद्युत परियोजना को 30 अक्टूबर को केंद्रीय पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय से अंतिम वन स्वीकृति मिली। परियोजना देहरादून ज़िले की त्यूणी तहसील में टोंस नदी पर है।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "त्यूणी-पलासु जलविद्युत परियोजना",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Tiyuni-Plasu hydropower project receives final forest clearance",
+     "link": "https://www.gktoday.in/tiyuni-plasu-hydropower-project-receives-final-forest-clearance/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand's 72 MW Tyuni-Plasu Project Gets Forest Clearance",
+     "link": "https://www.constructionworld.in/policy-updates-and-economic-news/uttarakhands-72-mw-tyuni-plasu-project-gets-forest-clearance/99878",
+     "source": "Construction World"
+    },
+    {
+     "title": "Uttarakhand's 72 MW Tyuni-Plasu Hydropower Project gets much-awaited centre's nod",
+     "link": "https://www.uniindia.com/north-india/admin-utk-tyuni-plasu-hydro-project-gets-nod/231135",
+     "source": "UNI"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "क्षमता",
+     "v": "72 MW (2 x 36 MW, सतही पावर हाउस)"
+    },
+    {
+     "k": "नदी",
+     "v": "टोंस, पब्बर नदी के संगम से 200 मीटर नीचे बैराज"
+    },
+    {
+     "k": "कंपनी",
+     "v": "उत्तराखंड जल विद्युत निगम (UJVNL), प्रबंध निदेशक अजय कुमार सिंह"
+    },
+    {
+     "k": "वन स्वीकृति",
+     "v": "दो चरण: चरण-I सैद्धांतिक, चरण-II अंतिम। यह पर्यावरण स्वीकृति (EIA) से अलग प्रक्रिया है",
+     "t": "g"
+    }
+   ],
+   "sum": "अंतिम वन स्वीकृति के बाद निर्माण शुरू हो सकेगा। सर्दियों में बिजली की कमी झेलने वाले राज्य के लिए यह अहम है।",
+   "quiz": {
+    "q": "त्यूणी-पलासु जलविद्युत परियोजना किस नदी पर है?",
+    "a": "टोंस नदी (72 MW)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "a9fe1cb59f",
+   "date": "2026-10-30",
+   "fact": "बद्रीनाथ से देहरादून के सहस्रधारा हेलीपोर्ट जा रहा ट्रांस भारत एविएशन का हेलिकॉप्टर (VT-HCX) 30 अक्टूबर को चमोली ज़िले में जोशीमठ के पास चाई गाँव के निकट दुर्घटनाग्रस्त हुआ, जिसमें पायलट सहित सभी छह लोगों की मृत्यु हुई।",
+   "cat": "अन्य",
+   "imp": 3,
+   "tag": "जोशीमठ हेलिकॉप्टर दुर्घटना",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Helicopter Crash: All Six On Board Killed Near Joshimath",
+     "link": "https://www.outlookindia.com/national/uttarakhand-helicopter-crash-six-killed-joshimath-badrinath",
+     "source": "Outlook"
+    },
+    {
+     "title": "Uttarakhand Helicopter Crash: All 6 On Board, Including Pilot, Killed Near Joshimath",
+     "link": "https://www.freepressjournal.in/india/uttarakhand-helicopter-crash-all-6-on-board-including-pilot-killed-near-joshimath",
+     "source": "Free Press Journal"
+    },
+    {
+     "title": "Chopper crashes near Joshimath, all 6 onboard dead",
+     "link": "https://www.siasat.com/uttarakhand-chopper-with-6-onboard-crashes-near-joshimath-3567146/amp/",
+     "source": "PTI via Siasat"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कंपनी",
+     "v": "ट्रांस भारत एविएशन प्रा. लि., कॉल साइन VT-HCX"
+    },
+    {
+     "k": "मार्ग",
+     "v": "बद्रीनाथ से सहस्रधारा (देहरादून), उड़ान दोपहर 1:14 बजे"
+    },
+    {
+     "k": "मृतक",
+     "v": "6: पायलट और बेंगलुरु के पाँच यात्री"
+    },
+    {
+     "k": "कार्रवाई",
+     "v": "UCADA ने कंपनी का पूरा बेड़ा एहतियातन ज़मीन पर उतारा, मुख्यमंत्री ने जाँच के आदेश दिए"
+    },
+    {
+     "k": "UCADA",
+     "v": "उत्तराखंड नागरिक उड्डयन विकास प्राधिकरण",
+     "t": "g"
+    }
+   ],
+   "sum": "उस दिन चमोली के लिए मौसम विभाग का ऑरेंज अलर्ट था, पर दुर्घटना का कारण जाँच के बाद ही तय होगा।",
+   "quiz": {
+    "q": "30 अक्टूबर 2026 का हेलिकॉप्टर हादसा किस कंपनी के हेलिकॉप्टर से हुआ?",
+    "a": "ट्रांस भारत एविएशन"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "52ab46675c",
+   "date": "2026-10-28",
+   "fact": "उत्तराखंड विधानसभा ने 28 अक्टूबर को भराड़ीसैंण में ₹7,844.18 करोड़ का अनुपूरक बजट विपक्ष के हंगामे के बीच पारित किया और सत्र अनिश्चित काल के लिए स्थगित हुआ।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "अनुपूरक बजट पारित",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand House Passes ₹7,844.18 Crore Budget Amid Uproar",
+     "link": "https://www.deccanchronicle.com/amp/nation/uttarakhand-house-passes-784418-crore-budget-amid-uproar-1999793",
+     "source": "Deccan Chronicle"
+    },
+    {
+     "title": "Uttarakhand Tables ₹7,844 Crore Supplementary Budget, Targets Developed State Status by 2047",
+     "link": "https://indianmasterminds.com/tag/uttarakhand-supplementary-budget-2026-27/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "सत्र",
+     "v": "27-28 अक्टूबर 2026, विधानसभा भवन भराड़ीसैंण, गैरसैंण (चमोली)"
+    },
+    {
+     "k": "परिणाम",
+     "v": "अनुपूरक बजट पारित, सदन अनिश्चित काल के लिए स्थगित"
+    },
+    {
+     "k": "गैरसैंण",
+     "v": "2020 से राज्य की ग्रीष्मकालीन राजधानी",
+     "t": "g"
+    }
+   ],
+   "sum": "विपक्ष चर्चा की माँग पर अड़ा रहा, पर अध्यक्ष ने आगे स्थगन न करते हुए तय कार्यसूची पूरी कराई।",
+   "quiz": {
+    "q": "उत्तराखंड विधानसभा का अक्टूबर 2026 सत्र कहाँ हुआ?",
+    "a": "भराड़ीसैंण, गैरसैंण"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "ef4fbe0fb0",
+   "date": "2026-10-27",
+   "fact": "मुख्यमंत्री धामी ने 27 अक्टूबर को भराड़ीसैंण (गैरसैंण) में विधानसभा के दो दिवसीय सत्र के पहले दिन 2026-27 की पहली अनुपूरक माँगें ₹7,844.18 करोड़ की पेश कीं, जिनमें ₹4,164.32 करोड़ पूँजीगत और ₹3,679.86 करोड़ राजस्व व्यय है।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "अनुपूरक बजट 2026-27",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Tables ₹7,844.18 Crore Supplementary Budget",
+     "link": "https://www.gktoday.in/uttarakhand-tables-%e2%82%b97844-18-crore-supplementary-budget/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand tables Rs 7,844-crore supplementary budget, prioritises capital spending",
+     "link": "https://psuwatch.com/newsupdates/uttarakhand-tables-rs-7844-crore-supplementary-budget-prioritises-capital-spending",
+     "source": "PSU Watch"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कुल",
+     "v": "₹7,844.18 करोड़ (पहली अनुपूरक माँगें, 2026-27)"
+    },
+    {
+     "k": "पूँजीगत",
+     "v": "₹4,164.32 करोड़ (आधे से अधिक)"
+    },
+    {
+     "k": "राजस्व",
+     "v": "₹3,679.86 करोड़"
+    },
+    {
+     "k": "प्रावधान",
+     "v": "कृषि, स्वास्थ्य, शिक्षा, पेयजल, अवसंरचना, कुंभ 2027 की तैयारी, नगर निकायों को करों में अधिक हिस्सा"
+    },
+    {
+     "k": "अनुच्छेद 205",
+     "v": "अनुपूरक अनुदान; अनुच्छेद 203 के तहत सदन माँग घटा या अस्वीकार कर सकता है, बढ़ा नहीं सकता",
+     "t": "g"
+    }
+   ],
+   "sum": "अनुपूरक बजट 28 अक्टूबर को हंगामे के बीच पारित हुआ और सदन अनिश्चित काल के लिए स्थगित हो गया।",
+   "quiz": {
+    "q": "उत्तराखंड का 2026-27 का पहला अनुपूरक बजट कितने का था?",
+    "a": "₹7,844.18 करोड़"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "6604738657",
+   "date": "2026-10-26",
+   "fact": "सर्वोच्च न्यायालय कॉलेजियम ने 26 अक्टूबर को पटना उच्च न्यायालय के न्यायाधीश सुधीर सिंह को उत्तराखंड उच्च न्यायालय का मुख्य न्यायाधीश बनाने की सिफ़ारिश की।",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "उच्च न्यायालय मुख्य न्यायाधीश",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "SC collegium recommends four judges for appointment as high court chief justices",
+     "link": "https://theprint.in/india/sc-collegium-recommends-four-judges-for-appointment-as-high-court-chief-justices/3082540/",
+     "source": "PTI via ThePrint"
+    },
+    {
+     "title": "Supreme Court Collegium Recommends Chief Justices for Four High Courts",
+     "link": "https://theleaflet.in/leaflet-reports/supreme-court-collegium-recommends-chief-justices-for-four-high-courts",
+     "source": "The Leaflet"
+    },
+    {
+     "title": "SC Collegium Recommends Judges for Appointment as High Court Chief Justices",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/sc-collegium-recommends-judges-for-appointment-as-high-court-chief-justices",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कॉलेजियम",
+     "v": "CJI सूर्यकांत, न्यायमूर्ति विक्रम नाथ और बी. वी. नागरत्ना"
+    },
+    {
+     "k": "मूल उच्च न्यायालय",
+     "v": "पटना (न्यायाधीश 15 अप्रैल 2015 से)"
+    },
+    {
+     "k": "सेवानिवृत्ति",
+     "v": "10 दिसंबर 2027"
+    },
+    {
+     "k": "साथ की सिफ़ारिशें",
+     "v": "दिल्ली, गुजरात और तेलंगाना उच्च न्यायालयों के मुख्य न्यायाधीश"
+    },
+    {
+     "k": "स्थिति",
+     "v": "यह सिफ़ारिश है; नियुक्ति केंद्र की अधिसूचना से होती है"
+    },
+    {
+     "k": "उत्तराखंड उच्च न्यायालय",
+     "v": "नैनीताल में, 9 नवंबर 2000 को स्थापित",
+     "t": "g"
+    }
+   ],
+   "sum": "उच्च न्यायालय के मुख्य न्यायाधीश की नियुक्ति अनुच्छेद 217 के तहत राष्ट्रपति करते हैं, कॉलेजियम की सिफ़ारिश पर।",
+   "quiz": {
+    "q": "अक्टूबर 2026 में उत्तराखंड उच्च न्यायालय के मुख्य न्यायाधीश के लिए किसके नाम की सिफ़ारिश हुई?",
+    "a": "न्यायमूर्ति सुधीर सिंह (पटना उच्च न्यायालय)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "4173d9876d",
+   "date": "2026-10-22",
+   "fact": "उत्तराखंड कैबिनेट ने 22 अक्टूबर को 'समान नागरिक संहिता, उत्तराखंड (संशोधन) अधिनियम, 2026' के प्रावधान लागू करने के लिए 'नागरिक संहिता (संशोधन) नियमावली, उत्तराखंड, 2026' अधिसूचित करने सहित 25 प्रस्ताव मंज़ूर किए।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "UCC नियमावली संशोधन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet approves changes in UCC Rules, 24 other proposals",
+     "link": "https://theprint.in/india/uttarakhand-cabinet-approves-changes-in-ucc-rules-24-other-proposals/3079174/",
+     "source": "PTI via ThePrint"
+    },
+    {
+     "title": "Uttarakhand Cabinet approves changes in UCC Rules, 24 other proposals",
+     "link": "https://dailypioneer.com/india/uttarakhand-cabinet-approves-changes-in-ucc-rules-24-other-proposals",
+     "source": "The Pioneer"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "UCC",
+     "v": "नागरिक संहिता (संशोधन) नियमावली, उत्तराखंड, 2026"
+    },
+    {
+     "k": "नया निगम",
+     "v": "उत्तराखंड साहसिक पर्यटन निगम लिमिटेड की स्थापना"
+    },
+    {
+     "k": "अन्य",
+     "v": "स्टांप शुल्क के लंबित मामलों के लिए एकमुश्त समाधान योजना, निजी विश्वविद्यालयों के लिए स्थायी निधि जमा करने की शर्त हटाने का प्रस्ताव"
+    },
+    {
+     "k": "GST",
+     "v": "3 सितंबर को लाए गए उत्तराखंड GST संशोधन अध्यादेश पर चर्चा"
+    },
+    {
+     "k": "UCC",
+     "v": "उत्तराखंड स्वतंत्र भारत में UCC लागू करने वाला पहला राज्य, 27 जनवरी 2025 से",
+     "t": "g"
+    }
+   ],
+   "sum": "संशोधन अधिनियम पहले पारित हो चुका था; उसे ज़मीन पर लागू करने के लिए नियमावली में बदलाव ज़रूरी थे।",
+   "quiz": {
+    "q": "22 अक्टूबर 2026 की कैबिनेट ने किस नए निगम की स्थापना को मंज़ूरी दी?",
+    "a": "उत्तराखंड साहसिक पर्यटन निगम लिमिटेड"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "0dc3c079ed",
+   "date": "2026-10-19",
+   "fact": "डॉ. ढाल सिंह बिसेन ने 19 अक्टूबर को देहरादून के लोक भवन में उत्तराखंड के 9वें राज्यपाल के रूप में शपथ ली। शपथ उत्तराखंड उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश मनोज कुमार तिवारी ने दिलाई।",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "राज्यपाल शपथ",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Dhal Singh Bisen Takes Oath as Uttarakhand Governor",
+     "link": "https://www.gktoday.in/dhal-singh-bisen-takes-oath-as-uttarakhand-governor/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Bisen Takes Oath As Uttarakhand Governor",
+     "link": "https://www.deccanchronicle.com/amp/nation/bisen-takes-oath-as-uttarakhand-governor-1997286",
+     "source": "Deccan Chronicle"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "लोक भवन, देहरादून"
+    },
+    {
+     "k": "शपथ दिलाई",
+     "v": "कार्यवाहक मुख्य न्यायाधीश मनोज कुमार तिवारी, उत्तराखंड उच्च न्यायालय"
+    },
+    {
+     "k": "शपथ",
+     "v": "अनुच्छेद 159 के तहत, राज्य उच्च न्यायालय के मुख्य न्यायाधीश (या वरिष्ठतम न्यायाधीश) द्वारा",
+     "t": "g"
+    },
+    {
+     "k": "पहले राज्यपाल",
+     "v": "सुरजीत सिंह बरनाला (2000)",
+     "t": "g"
+    }
+   ],
+   "sum": "उच्च न्यायालय में उस समय स्थायी मुख्य न्यायाधीश नहीं थे, इसलिए शपथ कार्यवाहक मुख्य न्यायाधीश ने दिलाई। स्थायी मुख्य न्यायाधीश की सिफ़ारिश 26 अक्टूबर को हुई।",
+   "quiz": {
+    "q": "राज्यपाल ढाल सिंह बिसेन को शपथ किसने दिलाई?",
+    "a": "कार्यवाहक मुख्य न्यायाधीश मनोज कुमार तिवारी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "2abf10c5e5",
+   "date": "2026-10-13",
+   "fact": "उत्तराखंड में तंबाकू या निकोटीन युक्त गुटखा, पान मसाला और ऐसे सभी खाद्य उत्पादों के निर्माण, भंडारण, वितरण और बिक्री पर 13 अक्टूबर से एक वर्ष का प्रतिबंध लगाया गया।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "गुटखा-पान मसाला प्रतिबंध",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Public health first: Uttarakhand imposes one-year ban on gutkha, paan masala",
+     "link": "https://news24online.com/india/public-health-first-uttarakhand-imposes-one-year-ban-on-gutkha-paan-masala-with-immediate-effect/942496/",
+     "source": "News24"
+    },
+    {
+     "title": "Ban Imposed on Tobacco, Gutka, Pan Masala for a Year",
+     "link": "https://www.deccanchronicle.com/nation/uttarakhand-ban-imposed-on-tobacco-gutka-pan-masala-for-a-year-1995672",
+     "source": "Deccan Chronicle"
+    },
+    {
+     "title": "Uttarakhand Renews Gutkha Ban For a Year",
+     "link": "https://openthemagazine.com/india/uttarakhand-renews-gutkha-ban-for-a-year-why-not-make-it-permanent",
+     "source": "Open"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "आदेश",
+     "v": "खाद्य सुरक्षा एवं औषधि प्रशासन (FSDA) आयुक्त विनय शंकर पांडे"
+    },
+    {
+     "k": "अवधि",
+     "v": "एक वर्ष, पूरे राज्य में, किसी भी ब्रांड नाम से"
+    },
+    {
+     "k": "क़ानूनी आधार",
+     "v": "खाद्य सुरक्षा एवं मानक अधिनियम 2006 की धारा 30(2)(a) और FSS विनियम 2.3.4 (खाद्य में तंबाकू-निकोटीन वर्जित)"
+    },
+    {
+     "k": "अन्य राज्य",
+     "v": "कर्नाटक (अगस्त 2026), तमिलनाडु (मई 2026) ने भी ऐसे ही एक-वर्षीय प्रतिबंध लगाए"
+    }
+   ],
+   "sum": "खाद्य सुरक्षा आयुक्त ऐसा प्रतिबंध एक बार में अधिकतम एक वर्ष के लिए लगा सकता है, इसलिए राज्य इसे हर वर्ष नए आदेश से दोहराते हैं।",
+   "quiz": {
+    "q": "गुटखा-पान मसाला पर एक वर्ष का प्रतिबंध किस अधिनियम की धारा 30(2)(a) के तहत लगाया जाता है?",
+    "a": "खाद्य सुरक्षा एवं मानक अधिनियम, 2006"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "3d3957f225",
+   "date": "2026-10-13",
+   "fact": "चमोली के वसुंधरा ताल पर राज्य की पहली हिमनद झील पूर्व चेतावनी प्रणाली का पहला चरण 13 अक्टूबर को पूरा हुआ। यह राष्ट्रीय GLOF जोखिम न्यूनीकरण कार्यक्रम के तहत लगी पायलट प्रणाली है।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "वसुंधरा ताल चेतावनी प्रणाली",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand successfully installs first early-warning system to monitor glacial lake water levels",
+     "link": "https://theprint.in/india/uttarakhand-successfully-installs-first-early-warning-system-to-monitor-glacial-lake-water-levels/3070877/",
+     "source": "PTI via ThePrint"
+    },
+    {
+     "title": "Uttarakhand installs early warning system at Vasundhara Tal to monitor glacial lake risks",
+     "link": "https://www.devdiscourse.com/article/headlines/3991713-uttarakhand-installs-early-warning-system-at-vasundhara-tal-to-monitor-glacial-lake-risks",
+     "source": "Devdiscourse"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "संस्था",
+     "v": "USDMA, सचिव आपदा प्रबंधन विनोद कुमार सुमन"
+    },
+    {
+     "k": "उपकरण",
+     "v": "जल-स्तर सेंसर और मौसम सेंसर, सौर ऊर्जा, उपग्रह संचार"
+    },
+    {
+     "k": "राज्य में संवेदनशील हिमनद झीलें",
+     "v": "13 चिह्नित",
+     "t": "g"
+    }
+   ],
+   "sum": "29 सितंबर को रवाना हुए दल ने लगभग दो सप्ताह में उपकरण लगाए। आगे सरस्वती ताल और केदारताल पर ऐसी ही प्रणाली की योजना है।",
+   "quiz": {
+    "q": "वसुंधरा ताल पर पूर्व चेतावनी प्रणाली किस संस्था ने लगाई?",
+    "a": "उत्तराखंड राज्य आपदा प्रबंधन प्राधिकरण (USDMA)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "fd4f9203cf",
+   "date": "2026-10-12",
+   "fact": "राष्ट्रपति द्रौपदी मुर्मू ने 12 अक्टूबर को डॉ. ढाल सिंह बिसेन को उत्तराखंड का नया राज्यपाल नियुक्त किया। वे लेफ्टिनेंट जनरल गुरमीत सिंह (सेवानिवृत्त) का स्थान लेंगे।",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "राज्यपाल नियुक्ति",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Dr Dhal Singh Bisen Appointed as the New Governor of Uttarakhand",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/dr-dhal-singh-bisen-appointed-as-the-new-governor-of-uttarakhand",
+     "source": "Drishti IAS"
+    },
+    {
+     "title": "Dr. Dhal Singh Bisen Takes Oath as the New Governor of Uttarakhand",
+     "link": "https://utkarsh.com/current-affairs/state/state-news/dr-dhal-singh-bisen-takes-oath-as-the-new-governor-of-uttarakhand",
+     "source": "Utkarsh"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "नए राज्यपाल",
+     "v": "डॉ. ढाल सिंह बिसेन, उत्तराखंड के 9वें राज्यपाल"
+    },
+    {
+     "k": "पूर्ववर्ती",
+     "v": "ले. जन. गुरमीत सिंह (सेवानिवृत्त), 15 सितंबर 2021 से"
+    },
+    {
+     "k": "नियुक्ति",
+     "v": "अनुच्छेद 155 के तहत राष्ट्रपति द्वारा",
+     "t": "g"
+    },
+    {
+     "k": "कार्यकाल",
+     "v": "अनुच्छेद 156, राष्ट्रपति के प्रसादपर्यंत, सामान्यतः 5 वर्ष",
+     "t": "g"
+    }
+   ],
+   "sum": "गुरमीत सिंह ने 15 सितंबर 2026 को अपने पाँच वर्ष पूरे किए थे। राज्यपाल का आधिकारिक निवास अब 'लोक भवन' कहलाता है।",
+   "quiz": {
+    "q": "उत्तराखंड के 9वें राज्यपाल कौन हैं?",
+    "a": "डॉ. ढाल सिंह बिसेन"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "e45b98f1a2",
+   "date": "2026-10-12",
+   "fact": "उत्तराखंड कैबिनेट ने 12 अक्टूबर को हरिद्वार में अपनी पहली बैठक में 13 प्रस्ताव पास किए, जिनमें 'उत्तराखंड बाढ़ मैदान परिक्षेत्रण नियमावली, 2026' (Floodplain Zoning Rules) और पूर्व अग्निवीरों के क्षैतिज आरक्षण की नियमावली शामिल हैं।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "हरिद्वार कैबिनेट बैठक",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Approves 13 Proposals",
+     "link": "https://www.gktoday.in/uttarakhand-cabinet-approves-13-proposals/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Cabinet Approves Uttarakhand Floodplain Zoning Rules To Regulate Land Use In Flood-Prone Areas",
+     "link": "https://www.outlookindia.com/national/cabinet-approves-uttarakhand-floodplain-zoning-rules-to-regulate-land-use-in-flood-prone-areas",
+     "source": "Outlook"
+    },
+    {
+     "title": "Uttarakhand Cabinet Clears 13 Proposals at First Meeting in Haridwar, Approves Second Medical College",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-decisions-13-proposals-haridwar-241549/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "बाढ़ मैदान नियमावली",
+     "v": "2012 के उत्तराखंड बाढ़ मैदान परिक्षेत्रण अधिनियम को लागू करने की विस्तृत प्रक्रिया, नदी किनारे निर्माण पर नियंत्रण"
+    },
+    {
+     "k": "पूर्व अग्निवीर",
+     "v": "सीधी भर्ती वाले चिह्नित वर्दीधारी समूह-ग पदों पर क्षैतिज आरक्षण की नियमावली (10% आरक्षण का निर्णय अगस्त 2025 में हुआ था)"
+    },
+    {
+     "k": "अन्य",
+     "v": "हरिद्वार में दूसरा मेडिकल कॉलेज और ESI मेडिकल कॉलेज, 'मुख्यमंत्री राज्य बाल वीरता पुरस्कार योजना'"
+    },
+    {
+     "k": "सत्र",
+     "v": "विधानसभा का सत्र बुलाने की मंज़ूरी (27 अक्टूबर से भराड़ीसैंण में)"
+    }
+   ],
+   "sum": "बनबसा के बाद यह ज़िलों में होने वाली दूसरी कैबिनेट बैठक थी। उसी दिन मुख्यमंत्री ने हरिद्वार में कुंभ 2027 का लोगो भी जारी किया।",
+   "quiz": {
+    "q": "उत्तराखंड बाढ़ मैदान परिक्षेत्रण नियमावली किस वर्ष के अधिनियम को लागू करने के लिए बनी?",
+    "a": "2012 का उत्तराखंड बाढ़ मैदान परिक्षेत्रण अधिनियम"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7bab16c3f1",
+   "date": "2026-10-12",
+   "fact": "मुख्यमंत्री धामी ने 12 अक्टूबर को हरिद्वार के मेला नियंत्रण भवन (CCR) में हरिद्वार कुंभ मेला-2027 का आधिकारिक लोगो, वेबसाइट और गीत जारी किया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 3,
+   "tag": "कुंभ 2027 लोगो",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Haridwar Kumbh 2027 gets new identity as Uttarakhand CM Dhami unveils logo, website and anthem",
+     "link": "https://www.indiatvnews.com/news/india/haridwar-kumbh-mela-2027-to-gets-new-identity-as-uttarakhand-cm-pushkar-singh-dhami-unveils-logo-website-and-anthem-2026-10-12-1056762",
+     "source": "India TV"
+    },
+    {
+     "title": "Haridwar Kumbh-2027: CM Pushkar Singh Dhami Unveils Official Logo, Website And Anthem",
+     "link": "https://freepressjournal.in/uttar-pradesh/haridwar-kumbh-2027-cm-pushkar-singh-dhami-unveils-official-logo-website-and-anthem",
+     "source": "Free Press Journal"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "मेला नियंत्रण भवन (CCR), हरिद्वार"
+    },
+    {
+     "k": "लोगो",
+     "v": "गंगा, हर की पौड़ी और सनातन परंपरा के प्रतीक, खुली प्रतियोगिता से चुना गया"
+    },
+    {
+     "k": "जारी",
+     "v": "लोगो, वेबसाइट और आधिकारिक गीत"
+    },
+    {
+     "k": "कुंभ 2027",
+     "v": "हरिद्वार में 14 जनवरी से 20 अप्रैल 2027 तक प्रस्तावित",
+     "t": "g"
+    }
+   ],
+   "sum": "लोगो खुली प्रतियोगिता से चुना गया। वेबसाइट से देश-विदेश के श्रद्धालुओं तक कुंभ की सूचनाएँ एक जगह पहुँचाने की योजना है।",
+   "quiz": {
+    "q": "हरिद्वार कुंभ 2027 का आधिकारिक लोगो कब जारी हुआ?",
+    "a": "12 अक्टूबर 2026"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "1d699e579e",
+   "date": "2026-10-10",
+   "fact": "उत्तरकाशी ज़िले में 10 अक्टूबर को रात 8:07 बजे 4.2 तीव्रता का भूकंप आया, जिसकी गहराई 11 किमी थी। उत्तरकाशी नगर और यमुनोत्री घाटी में झटके महसूस हुए, कोई नुक़सान नहीं हुआ।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "उत्तरकाशी भूकंप",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarkashi hit by 4.2 earthquake; residents rush outdoors in panic",
+     "link": "https://telanganatoday.com/uttarkashi-hit-by-4-2-earthquake-residents-rush-outdoors-in-panic",
+     "source": "IANS via Telangana Today"
+    },
+    {
+     "title": "4.2-Magnitude Earthquake Hits Uttarakhand's Uttarkashi",
+     "link": "https://www.indiablooms.com/news/42-magnitude-earthquake-hits-uttarakhands-uttarkashi/details",
+     "source": "IBNS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "तीव्रता",
+     "v": "4.2"
+    },
+    {
+     "k": "गहराई",
+     "v": "11 किमी (NCS)"
+    },
+    {
+     "k": "समय",
+     "v": "रात 8:07 बजे"
+    },
+    {
+     "k": "असर",
+     "v": "उत्तरकाशी नगर और यमुनोत्री घाटी, कोई क्षति नहीं"
+    }
+   ],
+   "sum": "6 अक्टूबर के चमोली भूकंप के चार दिन बाद यह दूसरा 4 से अधिक तीव्रता का झटका था।",
+   "quiz": {
+    "q": "10 अक्टूबर 2026 को उत्तरकाशी में आए भूकंप की तीव्रता कितनी थी?",
+    "a": "4.2"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "8205769a25",
+   "date": "2026-10-06",
+   "fact": "चमोली ज़िले में 6 अक्टूबर की रात लगभग 10:20 बजे 4.9 तीव्रता का भूकंप आया, जिसके झटके दिल्ली और आसपास तक महसूस हुए।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "चमोली भूकंप",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "4.2-Magnitude Earthquake Hits Uttarkashi (mentions 4.9 Chamoli quake on 6 Oct)",
+     "link": "https://www.republicworld.com/india/uttarakhand-earthquake-42-magnitude-tremor-hits-uttarkashi-district-2026-10-10-138663",
+     "source": "Republic"
+    },
+    {
+     "title": "4.2-magnitude earthquake hits Uttarkashi, second in Uttarakhand in 4 days",
+     "link": "https://theprint.in/india/4-2-magnitude-earthquake-hits-uttarkashi-second-in-uttarakhand-in-4-days/3068014/",
+     "source": "PTI via ThePrint"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "तीव्रता",
+     "v": "4.9"
+    },
+    {
+     "k": "स्रोत",
+     "v": "राष्ट्रीय भूकंप विज्ञान केंद्र (NCS)"
+    },
+    {
+     "k": "भूकंपीय क्षेत्र",
+     "v": "उत्तराखंड का बड़ा भाग ज़ोन IV और V में, चमोली उच्च जोखिम वाले ज़िलों में",
+     "t": "g"
+    },
+    {
+     "k": "NCS",
+     "v": "पृथ्वी विज्ञान मंत्रालय के अधीन",
+     "t": "g"
+    }
+   ],
+   "sum": "चार दिन के भीतर राज्य में 4 से अधिक तीव्रता के दो भूकंप आए। दूसरा 10 अक्टूबर को उत्तरकाशी में।",
+   "quiz": {
+    "q": "6 अक्टूबर 2026 को 4.9 तीव्रता का भूकंप उत्तराखंड के किस ज़िले में आया?",
+    "a": "चमोली"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "02f32db87b",
+   "date": "2026-10-04",
+   "fact": "उत्तराखंड कैबिनेट ने 4 अक्टूबर को चंपावत ज़िले के बनबसा में NHPC परिसर में बैठक कर 24 प्रस्ताव पास किए। चंपावत ज़िले में यह पहली कैबिनेट बैठक थी।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "बनबसा कैबिनेट बैठक",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Approves ₹200 Crore Skill Scheme, Land Rights and Other Reforms in Banbasa Meeting",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-decisions-2026-banbasa-239743/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Cabinet Clears 24 Proposals at Banbasa Meeting",
+     "link": "https://www.constructionworld.in/policy-updates-and-economic-news/uttarakhand-cabinet-clears-24-proposals-at-banbasa-meeting/98561",
+     "source": "Construction World"
+    },
+    {
+     "title": "Uttarakhand Cabinet clears 24 proposals on jobs, education, land revenue",
+     "link": "https://www.orissapost.com/uttarakhand-cabinet-clears-24-proposals-on-jobs-education-land-revenue/",
+     "source": "IANS via OrissaPOST"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "NHPC परिसर, बनबसा (भारत-नेपाल सीमा के पास, मुख्यमंत्री का गृह क्षेत्र)"
+    },
+    {
+     "k": "प्रस्ताव",
+     "v": "24"
+    },
+    {
+     "k": "भूमि",
+     "v": "नज़ूल भूमि का नियमितीकरण (खटीमा, बनबसा, चंपावत), वर्ग-3 और वर्ग-4 पट्टाधारकों को भूमिधरी अधिकार"
+    },
+    {
+     "k": "पंतनगर हवाई अड्डा",
+     "v": "विस्तार हेतु सिडकुल और तराई विकास निगम को ₹66.29 करोड़"
+    },
+    {
+     "k": "अन्य",
+     "v": "कर्मचारियों के लिए संपत्ति घोषणा के नए नियम, रेज़िडेंट डॉक्टरों का स्टाइपेंड बढ़ा"
+    }
+   ],
+   "sum": "सरकार ने राजधानी के बाहर अलग-अलग ज़िलों में कैबिनेट बैठकें शुरू कीं। बनबसा के बाद अगली बैठक 12 अक्टूबर को हरिद्वार में हुई।",
+   "quiz": {
+    "q": "अक्टूबर 2026 में उत्तराखंड कैबिनेट की बैठक चंपावत ज़िले में कहाँ हुई?",
+    "a": "बनबसा (NHPC परिसर)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "97674738a8",
+   "date": "2026-10-04",
+   "fact": "बनबसा कैबिनेट ने 'मुख्यमंत्री उच्च शिक्षा कौशल संवर्धन योजना-2026' मंज़ूर की, जिस पर पाँच वर्ष में लगभग ₹200 करोड़ ख़र्च होंगे और लगभग 1.19 लाख विद्यार्थियों को कौशल डिप्लोमा पाठ्यक्रमों का लाभ मिलेगा।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "उच्च शिक्षा कौशल संवर्धन योजना",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Approves ₹200 Crore Skill Scheme in Banbasa Meeting",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-decisions-2026-banbasa-239743/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Cabinet clears 24 proposals, Rs 200 crore skill scheme",
+     "link": "https://www.newkerala.com/news/a/ukhand-cabinet-clears-24-proposals-approves-rs-200-934.htm",
+     "source": "IANS via NewKerala"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "राशि",
+     "v": "लगभग ₹200 करोड़, पाँच वर्ष में"
+    },
+    {
+     "k": "लाभार्थी",
+     "v": "लगभग 1.19 लाख विद्यार्थी, सरकारी और निजी विश्वविद्यालयों व संबद्ध महाविद्यालयों के"
+    },
+    {
+     "k": "स्वरूप",
+     "v": "नियमित पढ़ाई के साथ कौशल डिप्लोमा पाठ्यक्रम"
+    },
+    {
+     "k": "विभाग",
+     "v": "उच्च शिक्षा विभाग"
+    }
+   ],
+   "sum": "योजना का उद्देश्य उच्च शिक्षा को रोज़गार से जोड़ना है, ताकि डिग्री के साथ विद्यार्थी के पास कोई काम का कौशल भी हो।",
+   "quiz": {
+    "q": "मुख्यमंत्री उच्च शिक्षा कौशल संवर्धन योजना-2026 पर कितनी राशि ख़र्च होगी?",
+    "a": "लगभग ₹200 करोड़, पाँच वर्ष में"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "94f69b2a74",
+   "date": "2026-10-04",
+   "fact": "बनबसा कैबिनेट ने पुराने 'उत्तरी भारत नहर और जल निकास अधिनियम, 1873' को निरस्त कर 'उत्तराखंड सिंचाई एवं जल निकास विधेयक, 2026' लाने और छठे राज्य वित्त आयोग की रिपोर्ट विधानसभा में रखने को मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "सिंचाई एवं जल निकास विधेयक",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Clears 24 Proposals at Banbasa Meeting",
+     "link": "https://www.constructionworld.in/policy-updates-and-economic-news/uttarakhand-cabinet-clears-24-proposals-at-banbasa-meeting/98561",
+     "source": "Construction World"
+    },
+    {
+     "title": "Uttarakhand Cabinet meets in Banbasa for first time, clears 24 key proposals",
+     "link": "https://www.ghanamma.com/?p=79480",
+     "source": "Ghanamma"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "निरस्त",
+     "v": "Northern India Canal and Drainage Act, 1873"
+    },
+    {
+     "k": "नया",
+     "v": "उत्तराखंड सिंचाई एवं जल निकास विधेयक, 2026"
+    },
+    {
+     "k": "वित्त आयोग",
+     "v": "छठे राज्य वित्त आयोग की रिपोर्ट विधानसभा में रखने की मंज़ूरी"
+    },
+    {
+     "k": "राज्य वित्त आयोग",
+     "v": "अनुच्छेद 243-I और 243-Y के तहत हर पाँच वर्ष में, पंचायतों और नगर निकायों को राज्य के करों में हिस्से की सिफ़ारिश करता है",
+     "t": "g"
+    }
+   ],
+   "sum": "1873 का कानून अविभाजित संयुक्त प्रांत के मैदानी नहर तंत्र के लिए बना था। नया विधेयक पहाड़ी राज्य की ज़रूरत के हिसाब से सिंचाई क़ानून बनाने की दिशा में है।",
+   "quiz": {
+    "q": "बनबसा कैबिनेट ने किस वर्ष के नहर और जल निकास अधिनियम को निरस्त करने को मंज़ूरी दी?",
+    "a": "1873 (उत्तरी भारत नहर और जल निकास अधिनियम)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "da76a61c68",
+   "date": "2026-10-03",
+   "fact": "उत्तराखंड पर्यटन विकास परिषद ने वित्त वर्ष 2026-27 का संशोधित पर्यटन कार्यक्रम कैलेंडर जारी किया, जिसमें 20 आयोजन हैं और परिषद द्वारा स्वीकृत कुल बजट ₹21.35 करोड़ है।",
+   "cat": "अन्य",
+   "imp": 2,
+   "tag": "पर्यटन कार्यक्रम कैलेंडर",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Beyond Char Dham: Uttarakhand Unveils New Tourism Calendar for Year-Round Travel",
+     "link": "https://indianmasterminds.com/news/uttarakhand-tourism-calendar-2026-27-239001/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Current Affairs October 2026: Revised Tourism Events Calendar",
+     "link": "https://www.gktoday.in/uttarakhand-current-affairs-october-2026/",
+     "source": "GKToday"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "आयोजन",
+     "v": "20, जिनमें साहसिक, शीतकालीन, ट्रेकिंग, ग्रामीण और वन्यजीव पर्यटन"
+    },
+    {
+     "k": "बजट",
+     "v": "₹21.35 करोड़, तीन नए आयोजनों को अलग से राशि"
+    },
+    {
+     "k": "नया आयोजन",
+     "v": "'वेडिंग्स इन उत्तराखंड' कॉन्क्लेव, रामनगर (नैनीताल), 15 से 20 दिसंबर"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "चारधाम से आगे साल भर पर्यटन, कम ज्ञात स्थलों को बढ़ावा"
+    }
+   ],
+   "sum": "कैलेंडर का लक्ष्य पर्यटन को चारधाम यात्रा के कुछ महीनों से निकालकर पूरे साल फैलाना है। वेडिंग टूरिज़्म को अलग पहचान देने के लिए नया कॉन्क्लेव जोड़ा गया।",
+   "quiz": {
+    "q": "उत्तराखंड के संशोधित पर्यटन कैलेंडर 2026-27 में कितने आयोजन हैं?",
+    "a": "20 आयोजन, बजट ₹21.35 करोड़"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c11cd3ecf6",
+   "date": "2026-09-30",
+   "fact": "मुख्यमंत्री धामी ने राज्य के सकल पर्यावरण उत्पाद (GEP) की 2023-24 और 2024-25 की तकनीकी रिपोर्टें जारी कीं और विज्ञान, प्रौद्योगिकी एवं नवाचार (STI) नीति 2026 में कार्बन क्रेडिट शामिल करने के निर्देश दिए।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 3,
+   "tag": "सकल पर्यावरण उत्पाद (GEP)",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Unveils STI Policy 2026, Releases GEP Reports for Environment-Based Planning",
+     "link": "https://indianmasterminds.com/news/uttarakhand-sti-policy-2026-gep-reports-237887/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Releases Science, Technology and Innovation Policy 2026",
+     "link": "https://www.drishtiias.com/pdf/1794223299.pdf",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "रिपोर्टें",
+     "v": "GEP 2023-24 और 2024-25"
+    },
+    {
+     "k": "आकलन",
+     "v": "वन, जल, जैव विविधता, मृदा संरक्षण और कार्बन अवशोषण से मिलने वाली सेवाएँ"
+    },
+    {
+     "k": "निर्देश",
+     "v": "STI नीति 2026 में कार्बन क्रेडिट जोड़ना, नीति-निर्माण में पर्यावरणीय आँकड़ों का उपयोग"
+    },
+    {
+     "k": "GEP सूचकांक",
+     "v": "वायु-GEP + जल-GEP + मृदा-GEP + वन-GEP। GEP मापने की पहल करने वाला उत्तराखंड देश का पहला राज्य है",
+     "t": "g"
+    }
+   ],
+   "sum": "GEP बताता है कि राज्य की प्रकृति हर वर्ष कितनी पर्यावरणीय सेवाएँ देती है, ताकि विकास की योजना बनाते समय GDP के साथ प्रकृति का मूल्य भी गिना जाए।",
+   "quiz": {
+    "q": "सितंबर 2026 में उत्तराखंड ने GEP की किन वर्षों की रिपोर्टें जारी कीं?",
+    "a": "2023-24 और 2024-25"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "1d899ac648",
+   "date": "2026-09-29",
+   "fact": "चमोली ज़िले के वसुंधरा ताल पर राज्य की पहली हिमनद झील पूर्व चेतावनी प्रणाली लगाने के लिए 29 सितंबर को वैज्ञानिक दल रवाना हुआ।",
+   "cat": "पर्यावरण",
+   "imp": 3,
+   "tag": "वसुंधरा ताल",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Installs First Glacial Lake Early-Warning System",
+     "link": "https://www.gktoday.in/uttarakhand-installs-first-glacial-lake-early-warning-system/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand's First Glacial Lake Early Warning System at Vasundhara Tal",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/uttarakhands-first-glacial-lake-early-warning-system-at-vasundhara-tal",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "वसुंधरा ताल, चमोली (लगभग 4,700 मीटर)"
+    },
+    {
+     "k": "संस्था",
+     "v": "उत्तराखंड राज्य आपदा प्रबंधन प्राधिकरण (USDMA)"
+    },
+    {
+     "k": "तकनीक",
+     "v": "सौर ऊर्जा से चलने वाले सेंसर, आँकड़े उपग्रह से (वहाँ मोबाइल नेटवर्क नहीं)"
+    },
+    {
+     "k": "सर्वे",
+     "v": "छह झीलों का बैथिमेट्रिक सर्वे: वसुंधरा ताल और सरस्वती ताल (चमोली), केदारताल (उत्तरकाशी) और पिथौरागढ़ की तीन झीलें"
+    },
+    {
+     "k": "GLOF",
+     "v": "हिमनद झील का प्राकृतिक बाँध (मोरेन) टूटने से आने वाली अचानक बाढ़",
+     "t": "g"
+    }
+   ],
+   "sum": "प्रणाली झील का जल-स्तर, मौसम, बर्फ़ और ज़मीन की हलचल लगातार मापेगी। पहला चरण 13 अक्टूबर को पूरा हुआ (देखें अक्टूबर)।",
+   "quiz": {
+    "q": "उत्तराखंड की पहली हिमनद झील पूर्व चेतावनी प्रणाली किस झील पर लगाई गई?",
+    "a": "वसुंधरा ताल (चमोली)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "0510b3a947",
+   "date": "2026-09-26",
+   "fact": "उत्तराखंड सरकार ने असाधारण साहस दिखाने वाले बच्चों के लिए राज्य-स्तरीय बाल वीरता पुरस्कार शुरू करने का निर्णय लिया। हर वर्ष हर ज़िले से एक, यानी 13 बच्चों को ₹51,000 और प्रमाणपत्र मिलेगा।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "बाल वीरता पुरस्कार",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "13 Districts, 13 Bravehearts: Uttarakhand to Give ₹51,000 Bal Veerata Award Every Year",
+     "link": "https://indianmasterminds.com/news/uttarakhand-bal-veerata-award-51000-237129/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand to Confer ₹51,000 Bal Veerata Award Annually",
+     "link": "https://www.drishtiias.com/pdf/1790801252.pdf",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "पुरस्कार",
+     "v": "₹51,000 और प्रमाणपत्र"
+    },
+    {
+     "k": "संख्या",
+     "v": "हर वर्ष 13 बच्चे, हर ज़िले से एक"
+    },
+    {
+     "k": "नोडल विभाग",
+     "v": "महिला सशक्तिकरण एवं बाल विकास विभाग"
+    },
+    {
+     "k": "मंज़ूरी",
+     "v": "12 अक्टूबर 2026 की हरिद्वार कैबिनेट ने 'मुख्यमंत्री राज्य बाल वीरता पुरस्कार योजना' को मंज़ूरी दी"
+    },
+    {
+     "k": "भ्रम न करें",
+     "v": "तीलू रौतेली पुरस्कार महिलाओं के लिए है (राशि अगस्त 2026 से ₹75,000)",
+     "t": "g"
+    }
+   ],
+   "sum": "अब तक बहादुर बच्चों को राष्ट्रीय स्तर पर ही सम्मान मिलता था। राज्य-स्तरीय पुरस्कार से हर ज़िले के एक बच्चे को हर साल पहचान मिलेगी।",
+   "quiz": {
+    "q": "उत्तराखंड के बाल वीरता पुरस्कार में हर चयनित बच्चे को कितनी राशि मिलेगी?",
+    "a": "₹51,000 और प्रमाणपत्र"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "2649932d15",
+   "date": "2026-09-22",
+   "fact": "मुख्यमंत्री धामी ने 22 सितंबर को नैनीताल के नंदा-सुनंदा महोत्सव में भाग लिया और 'विरासत के साथ विकास' पर ज़ोर दिया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "नंदा-सुनंदा महोत्सव",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Development with heritage: Uttarakhand CM attends Nanda-Sunanda Mahotsav in Nainital",
+     "link": "https://news.webindia123.com/news/articles/india/20260922/4502159.html",
+     "source": "ANI via WebIndia123"
+    },
+    {
+     "title": "Nanda-Sunanda Mahotsav in Uttarakhand",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/nanda-sunanda-mahotsav-in-uttarakhand",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "नैनीताल (मुख्य कार्यक्रम नैना देवी मंदिर परिसर में)"
+    },
+    {
+     "k": "लोक-विधाएँ",
+     "v": "झोड़ा-चाँचरी, ढोल-दमाऊँ"
+    },
+    {
+     "k": "महोत्सव",
+     "v": "भाद्रपद शुक्ल अष्टमी (नंदाष्टमी) के आसपास अल्मोड़ा, नैनीताल, कोट, भवाली आदि में",
+     "t": "g"
+    },
+    {
+     "k": "परंपरा",
+     "v": "नंदा देवी चंद राजाओं की कुलदेवी मानी जाती हैं। मूर्तियाँ कदली (केले) के पेड़ से बनती हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री ने महोत्सव को केवल मेला नहीं, बल्कि पीढ़ियों से चली आ रही आस्था और परंपरा का उत्सव बताया।",
+   "quiz": {
+    "q": "नंदा-सुनंदा की मूर्तियाँ परंपरागत रूप से किस पेड़ से बनाई जाती हैं?",
+    "a": "कदली (केले) के पेड़ से"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f896fb77a5",
+   "date": "2026-09-21",
+   "fact": "भारत-मंगोलिया संयुक्त सैन्य अभ्यास 'नोमैडिक एलीफेंट' का 18वाँ संस्करण 21 सितंबर को पिथौरागढ़ के विदेशी प्रशिक्षण नोड (Foreign Training Node) में शुरू हुआ, जो 3 अक्टूबर 2026 तक चला।",
+   "cat": "अन्य",
+   "imp": 3,
+   "tag": "नोमैडिक एलीफेंट 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Military Exercise 'Nomadic Elephant' Begins in Pithoragarh",
+     "link": "https://www.drishtiias.com/statepcs/23-09-2026/uttarakhand",
+     "source": "Drishti IAS"
+    },
+    {
+     "title": "India-Mongolia joint military exercise Nomadic Elephant 2026 commences in Pithoragarh",
+     "link": "https://ddindia.co.in/2026/09/india-mongolia-joint-military-exercise-nomadic-elephant-2026-commences-in-uttarakhands-pithoragarh/",
+     "source": "DD India"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "संस्करण",
+     "v": "18वाँ"
+    },
+    {
+     "k": "स्थान",
+     "v": "विदेशी प्रशिक्षण नोड, पिथौरागढ़"
+    },
+    {
+     "k": "सैनिक",
+     "v": "भारतीय सेना और मंगोलियाई सशस्त्र बल, दोनों ओर से 45-45"
+    },
+    {
+     "k": "फ़ोकस",
+     "v": "संयुक्त राष्ट्र अधिदेश के तहत अर्ध-शहरी और पहाड़ी इलाक़ों में आतंकवाद-रोधी अभियान"
+    },
+    {
+     "k": "पिछला संस्करण",
+     "v": "17वाँ, उलानबाटार (मंगोलिया), मई-जून 2025"
+    },
+    {
+     "k": "स्वरूप",
+     "v": "वार्षिक, प्लाटून-स्तर, बारी-बारी से भारत और मंगोलिया में (2006 से)",
+     "t": "g"
+    }
+   ],
+   "sum": "अभ्यास में कॉर्डन एंड सर्च, रूम इंटरवेंशन, हेलिबोर्न ऑपरेशन और साइबर सुरक्षा का प्रशिक्षण हुआ। समापन समारोह 3 अक्टूबर को पिथौरागढ़ में हुआ।",
+   "quiz": {
+    "q": "भारत-मंगोलिया सैन्य अभ्यास नोमैडिक एलीफेंट 2026 कहाँ आयोजित हुआ?",
+    "a": "विदेशी प्रशिक्षण नोड, पिथौरागढ़"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b02f36dfb5",
+   "date": "2026-09-15",
+   "fact": "टोंस नदी पर प्रस्तावित किशाऊ बहुउद्देशीय परियोजना के समझौते (MoA) पर 15 सितंबर को नई दिल्ली में छह राज्यों उत्तराखंड, हिमाचल प्रदेश, उत्तर प्रदेश, हरियाणा, राजस्थान और दिल्ली के मुख्यमंत्रियों ने गृह मंत्री अमित शाह और जल शक्ति मंत्री सी. आर. पाटिल की उपस्थिति में हस्ताक्षर किए।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "किशाऊ बहुउद्देशीय परियोजना",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Six states sign agreement for rejuvenation of Yamuna River",
+     "link": "https://newsonair.gov.in/six-states-sign-agreement-for-rejuvenation-of-yamuna-river/",
+     "source": "आकाशवाणी समाचार"
+    },
+    {
+     "title": "Kishau Multipurpose Project Agreement Signed by Six States",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/kishau-multipurpose-project-agreement-signed-by-six-states",
+     "source": "Drishti IAS"
+    },
+    {
+     "title": "Six states sign Kishau water agreement, but experts question dam's risks and utility",
+     "link": "https://www.downtoearth.org.in/water/six-states-sign-kishau-water-agreement-but-experts-question-dams-risks-and-utility",
+     "source": "Down To Earth"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "नदी",
+     "v": "टोंस (यमुना की सबसे बड़ी सहायक नदी), उत्तराखंड-हिमाचल सीमा पर"
+    },
+    {
+     "k": "बाँध",
+     "v": "232.6 मीटर ऊँचा कंक्रीट ग्रैविटी बाँध"
+    },
+    {
+     "k": "लागत-भागीदारी",
+     "v": "लगभग 90% केंद्र, 10% राज्य (1994 के यमुना जल समझौते के अनुसार बँटवारा)"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "16 जून 2026 को छहों राज्य सहमत हुए थे। अमित शाह के अनुसार यह 2014 के बाद सुलझा 10वाँ जल विवाद है"
+    },
+    {
+     "k": "मत-भेद",
+     "v": "बिजली क्षमता अधिकतर स्रोतों में 660 MW, पर पर्यावरण मंत्रालय की विशेषज्ञ समिति के दस्तावेज़ में 422 MW। लागत भी स्रोतों में अलग-अलग"
+    },
+    {
+     "k": "ऊपरी यमुना की अन्य परियोजनाएँ",
+     "v": "लखवाड़ (उत्तराखंड) और रेणुकाजी (हिमाचल)",
+     "t": "g"
+    }
+   ],
+   "sum": "यह परियोजना लगभग दो दशक से राज्यों के बीच लागत और पानी के बँटवारे पर अटकी थी। इससे पेयजल, सिंचाई, बिजली और दिल्ली की जल-सुरक्षा जुड़ी है।",
+   "quiz": {
+    "q": "किशाऊ बहुउद्देशीय परियोजना किस नदी पर प्रस्तावित है?",
+    "a": "टोंस नदी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f5f19d7209",
+   "date": "2026-09-11",
+   "fact": "पंतनगर विश्वविद्यालय के एकेडमिक डेयरी फ़ार्म में 11 सितंबर को ओवम पिक-अप और इन विट्रो फ़र्टिलाइज़ेशन (OPU-IVF) तकनीक से बद्री नस्ल की बछिया का जन्म हुआ। बद्री भ्रूण को साहीवाल गाय में प्रत्यारोपित किया गया था।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 3,
+   "tag": "बद्री गाय OPU-IVF",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "OPU-IVF Calf Born in Badri Cattle in Major Indigenous Breed Conservation Milestone",
+     "link": "https://www.gktoday.in/opu-ivf-calf-born-in-badri-cattle-in-major-indigenous-breed-conservation-milestone/",
+     "source": "GKToday"
+    },
+    {
+     "title": "OPU-IVF Calf Born in Badri Cattle",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/opu-ivf-calf-born-in-badri-cattle",
+     "source": "Drishti IAS"
+    },
+    {
+     "title": "Uttarakhand's indigenous Badri cattle breed marks IVF breakthrough",
+     "link": "https://swarajyamag.com/science/uttarakhands-indigenous-badri-cattle-breed-marks-ivf-breakthrough-with-birth-of-female-calf-at-pantnagar-university",
+     "source": "Swarajya"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "संस्थाएँ",
+     "v": "ICAR-राष्ट्रीय डेयरी अनुसंधान संस्थान (NDRI), करनाल और G.B. पंत कृषि एवं प्रौद्योगिकी विश्वविद्यालय, पंतनगर"
+    },
+    {
+     "k": "सरोगेट माँ",
+     "v": "साहीवाल गाय"
+    },
+    {
+     "k": "वित्तीय सहायता",
+     "v": "उत्तराखंड जैव प्रौद्योगिकी परिषद, हल्दी"
+    },
+    {
+     "k": "शोध अवधि",
+     "v": "लगभग तीन वर्ष (2023 से)"
+    },
+    {
+     "k": "OPU-IVF",
+     "v": "श्रेष्ठ गाय से अंडाणु निकालकर प्रयोगशाला में निषेचन, फिर भ्रूण को दूसरी गाय में प्रत्यारोपण"
+    },
+    {
+     "k": "ध्यान दें",
+     "v": "कुछ समाचार बद्री को राज्य पशु लिखते हैं, पर उत्तराखंड का राज्य पशु कस्तूरी मृग है। बद्री राज्य की पहली पंजीकृत गोवंश नस्ल है",
+     "t": "g"
+    }
+   ],
+   "sum": "इस तकनीक से एक श्रेष्ठ बद्री गाय से कम समय में कई बछड़े पाए जा सकते हैं, जिससे पहाड़ की इस छोटी पर मज़बूत नस्ल का संरक्षण तेज़ होगा।",
+   "quiz": {
+    "q": "OPU-IVF से जन्मी बद्री बछिया के भ्रूण को किस नस्ल की गाय में प्रत्यारोपित किया गया था?",
+    "a": "साहीवाल"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b21e89b8b0",
+   "date": "2026-09-11",
+   "fact": "मुख्यमंत्री धामी ने 11 सितंबर को घोषणा की कि 17 सितंबर (प्रधानमंत्री का जन्मदिन) से 17 अक्टूबर 2026 तक पूरे राज्य में 'सेवा संकल्प अभियान' चलेगा, जो सेवा, संवाद और जनभागीदारी से लोगों को विकसित भारत 2047 के लक्ष्य से जोड़ेगा।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "सेवा संकल्प अभियान",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Seva Sankalp Campaign To Be Organised Across Uttarakhand From September 17 To October 17, 2026",
+     "link": "https://www.outlookindia.com/announcements/news-media-wire/seva-sankalp-campaign-to-be-organised-across-uttarakhand-from-september-17-to-october-17-2026-chief-minister-dhami",
+     "source": "Outlook"
+    },
+    {
+     "title": "Uttarakhand to Organise Seva Sankalp Campaign 2026",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-to-organise-seva-sankalp-campaign-2026",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "अवधि",
+     "v": "17 सितंबर से 17 अक्टूबर 2026"
+    },
+    {
+     "k": "दायरा",
+     "v": "सभी 13 ज़िले, ज़िला प्रभारी मंत्रियों की भागीदारी"
+    },
+    {
+     "k": "स्वरूप",
+     "v": "बहुउद्देशीय शिविर, शिकायत निवारण, योजनाओं का लाभ सीधे लोगों तक"
+    }
+   ],
+   "sum": "यह अभियान देशव्यापी सेवा संकल्प अभियान के साथ चला। अक्टूबर में देहरादून के तपोवन रोड पर लगे शिविर में मुख्यमंत्री ने स्वयं भाग लिया।",
+   "quiz": {
+    "q": "उत्तराखंड का सेवा संकल्प अभियान 2026 किस अवधि में चला?",
+    "a": "17 सितंबर से 17 अक्टूबर 2026"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "759ecc4616",
+   "date": "2026-09-10",
+   "fact": "राज्य के पहले रामसर स्थल आसन वेटलैंड (देहरादून) में ईको-टूरिज़्म और पक्षी-दर्शन बढ़ाने के लिए रामपुर मंडी के वानिकी प्रशिक्षण केंद्र परिसर में लगभग 1 किमी लंबी झील और उसके चारों ओर नेचर ट्रेल विकसित की जा रही है।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "आसन वेटलैंड",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand's Asan Wetland to Boost Eco-Tourism",
+     "link": "https://www.drishtiias.com/statepcs/10-09-2026/uttarakhand",
+     "source": "Drishti IAS"
+    },
+    {
+     "title": "Uttarakhand's Asan Wetland to Get New Lake, Nature Trail and Bird-Watching Facilities",
+     "link": "https://indianmasterminds.com/news/asan-wetland-new-lake-nature-trail-eco-tourism-231215/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "क्रियान्वयन",
+     "v": "चकराता वन प्रभाग"
+    },
+    {
+     "k": "खुलने का अनुमान",
+     "v": "फरवरी में विश्व आर्द्रभूमि दिवस (2 फरवरी) के आसपास"
+    },
+    {
+     "k": "आसन वेटलैंड",
+     "v": "444.4 हेक्टेयर, आसन नदी और यमुना के संगम पर, ढालीपुर के पास",
+     "t": "g"
+    },
+    {
+     "k": "दर्जा",
+     "v": "2005 में वन्यजीव (संरक्षण) अधिनियम की धारा 36A के तहत संरक्षण आरक्षित, 2020 में उत्तराखंड का पहला रामसर स्थल",
+     "t": "g"
+    },
+    {
+     "k": "पक्षी",
+     "v": "सुर्ख़ाब (रूडी शेलडक) यहाँ का सबसे अधिक दिखने वाला प्रवासी पक्षी",
+     "t": "g"
+    }
+   ],
+   "sum": "आसन देश का पहला संरक्षण आरक्षित (Conservation Reserve) भी है। नई झील और ट्रेल से पर्यटक पक्षियों को परेशान किए बिना देख सकेंगे।",
+   "quiz": {
+    "q": "आसन वेटलैंड किन दो नदियों के संगम पर है?",
+    "a": "आसन और यमुना"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7595902385",
+   "date": "2026-09-07",
+   "fact": "मुख्यमंत्री धामी ने 7 सितंबर को देहरादून में 'मुख्यमंत्री युवा भविष्य निर्माण योजना' शुरू की, जिसमें विद्यार्थियों को प्रतियोगी परीक्षाओं की निःशुल्क ऑनलाइन कोचिंग मिलेगी।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "मुख्यमंत्री युवा भविष्य निर्माण योजना",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami launches Yuva Bhavishya Nirman Yojana for free online coaching",
+     "link": "https://www.newkerala.com/news/a/uttarakhand-cm-dhami-launches-yuva-bhavishya-nirman-yojana-599.htm",
+     "source": "IANS via NewKerala"
+    },
+    {
+     "title": "Uttarakhand launches scheme for free coaching for competitive exams",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-launches-scheme-for-free-coaching-for-competitive-exams-articleshow-wcgidz4",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "शुरुआत",
+     "v": "7 सितंबर 2026, देहरादून"
+    },
+    {
+     "k": "लाभ",
+     "v": "प्रतियोगी परीक्षाओं की निःशुल्क ऑनलाइन कोचिंग"
+    },
+    {
+     "k": "लाभार्थी",
+     "v": "राज्य विश्वविद्यालयों और अनुदानित महाविद्यालयों के विद्यार्थी, दूरस्थ पहाड़ी क्षेत्रों पर विशेष ध्यान"
+    }
+   ],
+   "sum": "कोचिंग के लिए देहरादून या दिल्ली जाना पहाड़ के ज़्यादातर विद्यार्थियों के लिए महँगा पड़ता है। यह योजना पढ़ाई ऑनलाइन लाकर उसी दूरी को पाटने के लिए बनी है।",
+   "quiz": {
+    "q": "उत्तराखंड की किस योजना में विद्यार्थियों को प्रतियोगी परीक्षाओं की निःशुल्क ऑनलाइन कोचिंग दी जाती है?",
+    "a": "मुख्यमंत्री युवा भविष्य निर्माण योजना"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "17acbc31fe",
+   "date": "2026-09-04",
+   "fact": "मुख्यमंत्री धामी ने 4 सितंबर को सामाजिक सुरक्षा पेंशन की अगस्त 2026 की किस्त के ₹147.05 करोड़ एक क्लिक से 9,91,914 लाभार्थियों के बैंक खातों में भेजे।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "सामाजिक सुरक्षा पेंशन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Social Security Pension: Rs 147 Crore Released For Over 9.91 Lakh Beneficiaries",
+     "link": "https://www.outlookmoney.com/news/uttarakhand-social-security-pension-rs-147-crore-released-for-over-991-lakh-beneficiaries-check-details",
+     "source": "Outlook Money"
+    },
+    {
+     "title": "Uttarakhand CM Dhami transfers Rs 147 crore pension instalment to over 9.91 lakh beneficiaries",
+     "link": "https://news.webindia123.com/news/Articles/India/20260904/4494619.html",
+     "source": "ANI via WebIndia123"
+    }
+   ],
+   "added": "2026-12-05T10:00:00.000Z",
+   "details": [
+    {
+     "k": "राशि",
+     "v": "₹147.05 करोड़ (अगस्त 2026 की किस्त)"
+    },
+    {
+     "k": "लाभार्थी",
+     "v": "9,91,914, जिनमें 7,77,203 राज्य सरकार की योजनाओं से"
+    },
+    {
+     "k": "अगस्त में नए लाभार्थी",
+     "v": "5,605"
+    },
+    {
+     "k": "योजनाएँ",
+     "v": "वृद्धावस्था, विधवा, दिव्यांग, किसान, परित्यक्ता, भरण-पोषण, तीलू रौतेली, बौना पेंशन आदि"
+    },
+    {
+     "k": "विभाग",
+     "v": "समाज कल्याण विभाग"
+    }
+   ],
+   "sum": "पेंशन की मासिक किस्त अब मुख्यमंत्री कैंप कार्यालय से एक क्लिक में सीधे खातों में जाती है। मुख्यमंत्री ने बिना आधार वाले पात्र लोगों को खाते के ज़रिए भुगतान की व्यवस्था करने को भी कहा।",
+   "quiz": {
+    "q": "अगस्त 2026 की सामाजिक सुरक्षा पेंशन किस्त में कितनी राशि जारी की गई?",
+    "a": "₹147.05 करोड़, 9.91 लाख से अधिक लाभार्थियों को"
+   },
+   "depth": "article"
   }
  ],
  "updated": "2026-12-05T04:30:27.741Z"

@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Compilation from '../../../components/Compilation.astro';
 import { caSet, caPdf } from '../../../lib/ca-practice';
-import { months, monthLabel, MIN_MONTH_POINTS } from '../../../lib/digest';
+import { months, monthLabel, isThinMonth } from '../../../lib/digest';
 export function getStaticPaths() {
   const all = months();
   return all.map((m, i) => ({ params: { m: m.key }, props: { m, prev: all[i + 1], next: all[i - 1] } }));
@@ -12,7 +12,7 @@ const label = monthLabel(m.key);
 const set = caSet(m.key);
 const link = (x: any) => x && { href: `/current-affairs/month/${x.key}/`, label: monthLabel(x.key) };
 ---
-<Base title={`उत्तराखंड करेंट अफेयर्स ${label}: मासिक संकलन`} description={`${label} के उत्तराखंड करेंट अफेयर्स — ${m.items.length} परीक्षा-उपयोगी बिंदु, विषयवार। UKSSSC/UKPSC के लिए।`} noindex={m.items.length < MIN_MONTH_POINTS}>
+<Base title={`उत्तराखंड करेंट अफेयर्स ${label}: मासिक संकलन`} description={`${label} के उत्तराखंड करेंट अफेयर्स — ${m.items.length} परीक्षा-उपयोगी बिंदु, विषयवार। UKSSSC/UKPSC के लिए।`} noindex={isThinMonth(m.items)}>
   {set && (
     <aside class="ca-pr">
       <div><b>{label}: मासिक PDF पत्रिका और UKPSC स्तर का टेस्ट</b><span>{set.questions.length} प्रश्न, कथन-आधारित और सुमेलन, +1 / −¼ अंक-पद्धति</span></div>
@@ -20,7 +20,7 @@ const link = (x: any) => x && { href: `/current-affairs/month/${x.key}/`, label:
       <a class="p" href={caPdf(m.key)} download>⬇ PDF</a>
     </aside>
   )}
-  <Compilation kind="मासिक" label={label} items={m.items} prev={link(prev)} next={link(next)} />
+  <Compilation kind="मासिक" label={label} items={m.items} hasPdf={!!set} prev={link(prev)} next={link(next)} />
 </Base>
 <style>
   .ca-pr { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; border-radius: 14px; padding: 14px 18px; margin: 0 0 18px; color: #fff; background: linear-gradient(135deg, #4338ca, #14532d); }

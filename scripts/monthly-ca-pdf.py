@@ -64,8 +64,14 @@ def build(month):
     pts.sort(key=lambda p: p['date'])
     prac = json.loads((ROOT / 'src/data/ca-practice' / f'{month}.json').read_text())
     qs = prac['questions']
+    # up to 25 for print: a UKPSC-like mix, about half statement or match based, in date order
+    hard = [q for q in qs if q.get('st') or q.get('m')]
+    easy = [q for q in qs if not (q.get('st') or q.get('m'))]
+    pick = hard[::max(1, len(hard) // 12)][:12]
+    pick += easy[::max(1, len(easy) // 13)][:25 - len(pick)]
+    pick.sort(key=lambda q: q['date'])
     first, last = pts[0]['date'], pts[-1]['date']
-    rng = f'{int(first[8:])}–{int(last[8:])} {MON[int(m) - 1]} {y}'
+    rng = f'{int(first[8:])} से {int(last[8:])} {MON[int(m) - 1]} {y}'
 
     groups = [(c, [p for p in pts if p['cat'] == c]) for c in ORDER]
     groups = [(c, l) for c, l in groups if l]
@@ -89,7 +95,7 @@ def build(month):
     <div><b>{len(pts)}</b><span>महत्वपूर्ण बिंदु</span></div>
     <div><b>{len(groups)}</b><span>विषय-खंड</span></div>
     <div><b>{len(top)}</b><span>बड़ी ख़बरें</span></div>
-    <div><b>25</b><span>अभ्यास प्रश्न + कुंजी</span></div>
+    <div><b>{len(pick)}</b><span>अभ्यास प्रश्न + कुंजी</span></div>
   </div>
 </section>
 <section class="toc-page">
@@ -98,7 +104,7 @@ def build(month):
     <li class="hl"><i></i><span>महीने की बड़ी ख़बरें</span><b>{len(top)}</b></li>
     {toc}
     <li class="hl"><i></i><span>तालिकाओं में महीना (पुरस्कार, परियोजनाएँ, योजनाएँ, संख्याएँ)</span><b>4</b></li>
-    <li class="hl"><i></i><span>अभ्यास प्रश्नोत्तरी (UKPSC पैटर्न) और उत्तर-कुंजी</span><b>25</b></li>
+    <li class="hl"><i></i><span>अभ्यास प्रश्नोत्तरी (UKPSC पैटर्न) और उत्तर-कुंजी</span><b>{len(pick)}</b></li>
   </ul>
   <div class="how">
     <div><b>कैसे पढ़ें</b><p>हर बिंदु में पहले मुख्य घटना है, फिर उससे जुड़े परीक्षा-योग्य तथ्य। रंगीन पट्टी विषय बताती है और बाईं ओर तारीख़। पहले बड़ी ख़बरें पढ़ें, फिर विषयवार दोहराएँ, अंत में प्रश्न हल करें।</p></div>
@@ -150,11 +156,6 @@ def build(month):
     # ---------- quiz ----------
     L = 'ABCD'
     # 25 for print: a UKPSC-like mix, about half statement or match based, in date order
-    hard = [q for q in qs if q.get('st') or q.get('m')]
-    easy = [q for q in qs if not (q.get('st') or q.get('m'))]
-    pick = hard[::max(1, len(hard) // 12)][:12]
-    pick += easy[::max(1, len(easy) // 13)][:25 - len(pick)]
-    pick.sort(key=lambda q: q['date'])
     def qhtml(n, q):
         st = ''.join(f'<li>{e(s)}</li>' for s in q.get('st', []))
         mm = ''
@@ -167,7 +168,7 @@ def build(month):
     grid = ''.join(f'<span><i>{n + 1}</i>{L[q["answer"]]}</span>' for n, q in enumerate(pick))
     keys = ''.join(f'<li><b>{n + 1}. ({L[q["answer"]]})</b> {e(q["explain"])}</li>' for n, q in enumerate(pick))
     quiz = f'''<section class="sec"><h2 class="ph">अभ्यास प्रश्नोत्तरी: UKPSC पैटर्न</h2>
-<p class="lead">25 प्रश्न, सीधे तथ्य, कथन-आधारित और सुमेलन, जैसे आयोग पूछता है। समय: 20 मिनट। अंक: सही पर +1, गलत पर −¼। पूरा {len(qs)} प्रश्नों का ऑनलाइन टेस्ट: pahadpariksha.in/current-affairs/abhyas/{month}/</p>
+<p class="lead">{len(pick)} प्रश्न, सीधे तथ्य, कथन-आधारित और सुमेलन, जैसे आयोग पूछता है। समय: {round(len(pick) * 0.8)} मिनट। अंक: सही पर +1, गलत पर −¼। पूरा {len(qs)} प्रश्नों का ऑनलाइन टेस्ट: pahadpariksha.in/current-affairs/abhyas/{month}/</p>
 <ol class="qs">{qlist}</ol></section>
 <section class="sec"><h2 class="ph">उत्तर-कुंजी और व्याख्या</h2><div class="grid">{grid}</div><ol class="keys">{keys}</ol></section>'''
 
