@@ -996,9 +996,220 @@
   "699d35ec95fc",
   "e4085e8158da",
   "3ce3d2aaf27d",
-  "d8732130af8e"
+  "d8732130af8e",
+  "fe9d0ad0f346",
+  "aef7349677bf",
+  "5f872ac9ce2e",
+  "df632d618505",
+  "e25e9bb79bd6",
+  "5a761d267211",
+  "cbd2a6d1dc4e",
+  "04fec5e58e9f",
+  "891ca57a8ef2",
+  "197b2a44eb3a",
+  "fe9c31b7458e",
+  "a27cea5d200f",
+  "48304fc9ed53",
+  "ff3b9fc48111",
+  "72abef653d2b",
+  "d5894abc4ce3",
+  "d4ec34e49ee3",
+  "e94ec7a20a7a",
+  "23a73b37a9ef",
+  "66caa9de0223",
+  "b2dcc5dfb97a",
+  "0195a848cde9",
+  "6b0c226e065a",
+  "1613e4929b3d",
+  "5568219e973b",
+  "d91e800c1507",
+  "499efe654c08",
+  "522631cd25ab",
+  "9fba4ec20b0f",
+  "7c434575685a",
+  "b3607beda22f",
+  "8542ad21cc4a",
+  "99ee9912e6d4",
+  "951d680d9cc0",
+  "d79c07d2fb1e",
+  "75ebf2ea18ef",
+  "32fabdce60e5",
+  "0333f13c95eb",
+  "5474ecc231b2",
+  "ed7384be9b42",
+  "294eeefb2ceb",
+  "f5f38e615b61",
+  "1cd18e0f33e9",
+  "fc55de7b985e",
+  "1d44fb6bc28f",
+  "0ab855f21bf5",
+  "544ce7b19d06",
+  "7bc86748ab1e",
+  "3a4cb9554d62",
+  "8b91cc985013",
+  "f2099f2304f8",
+  "0d7ae947d1e9",
+  "d368f5efea62"
  ],
  "points": [
+  {
+   "id": "48e69df916",
+   "date": "2026-12-04",
+   "fact": "लखपति दीदी योजना के तहत 3.5 लाख महिलाओं को लाखपति बनाया गया",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "लखपति दीदी योजना",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "लखपति दीदी योजना महिलाओं की आत्मनिर्भरता का आधार… बागेश्वर में बोले CM पुष्कर धामी",
+     "link": "https://www.tv9hindi.com/india/pushkar-dhami-in-bageshwar-lakhpati-didi-scheme-women-empowerment-cm-mahalakshmi-kit-scheme-3983355.html",
+     "source": "TV9 Bharatvarsh"
+    },
+    {
+     "title": "3.5 Lakh Women In Uttarakhand Become Lakhpati Under Government Scheme, Says CM Dhami",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNakZvYzFRbWlJVktDN18zeG9YeV8tR0NZakhwWHc4OEJHX1Z5ODk0X25PSVhMVzVOcDRNRUM4V3liWUhKMEpPb1dkQzA2bzJCY1ZvVDNGRWJ0Y2dwZ1BZLTdPODBKS3lqZEJTN0V4TjkyMUUwdU5CWnlxRjlFajg3bmRNcDM2NFpEZkhGdXpreVhHdUlSdXJNUWhCWkN0QWlaemlSclpzdTBXRFB1R05sY2h5LWhxOUROb2J5RUtJRHZER0pOeGpLOU5qWnU1LTZ3S0p30gHYAUFVX3lxTE9aS0lUaV9DbHd0dGcxVm9wOF9INTdtZkFVUG5TbFhqWHU3T1ZGNGFKLWNnMk55NlI4dlBRMG9JQXMtdVNkUEszR3JvZ3hxQmRGMjZMOW51aTRxdGlFSkFCdjZBMWdiMzEwM1B6WU5BWGpBeXA2TktsX2Z6bjBkVFZaaWdTWkN4NTM5c0poVXVBam9fd3BFZEFCZ1h2YV9IdUIzck9MaGp2bUpaelZOcUt0WVJmS2FUT0pUYW94Z3h6RDYtV2d3WnVuRUFnRUx5aXR5N0hBZldtNw?oc=5",
+     "source": "ABP Live English"
+    }
+   ],
+   "added": "2026-12-05T02:41:29.554Z",
+   "details": [
+    {
+     "k": "कार्यक्रम स्थान",
+     "v": "बागेश्वर"
+    },
+    {
+     "k": "कार्यक्रम का नाम",
+     "v": "मातृशक्ति सम्मेलन"
+    },
+    {
+     "k": "नई मंजूर योजना",
+     "v": "बैणी-भुली योजना"
+    },
+    {
+     "k": "मानदेय वृद्धि",
+     "v": "आशा और आंगनबाड़ी कार्यकर्ताओं के लिए"
+    },
+    {
+     "k": "संबंधित अन्य योजना",
+     "v": "मुख्यमंत्री महालक्ष्मी किट योजना"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने बागेश्वर में आयोजित मातृशक्ति सम्मेलन में बताया कि लखपति दीदी योजना से 3.5 लाख महिलाएं लखपति बनी हैं।",
+   "quiz": {
+    "q": "लखपति दीदी योजना के तहत कितनी महिलाएं लखपति बनी हैं?",
+    "a": "3.5 लाख महिलाएं"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7a5c68d410",
+   "date": "2026-12-04",
+   "fact": "तुमड़िया डैम उत्तराखंड में नया टूरिस्ट स्पॉट बनेगा, 172 करोड़ की लागत से हाई‑टेक जलसंरक्षण होगा",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "तुमड़िया डैम",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड का 'तुमड़िया डैम' बनेगा नया टूरिस्ट स्पॉट, 172 करोड़ से होगा हाईटेक... 15 हजार हेक्टेयर जमीन की बुझेगी प्यास - uttarakhands tumaria dam gets 172 cr hightech upgrade",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2t3aUlOLWFXZ0lralRXQlZWVVo3ZmtiaFJGR3BYQzhGbU5zdlp2Y0Jrd3ZFWXp4QWVxdDBVVUFiSGFXWGh5ajZBTG10X29xSU1SNnVKdjNFVVBPMjFHclN2U0RNS2lvb2k3T3d0eGt0ZFZlQU5vTXdkdnhyMUszZEdwbTBYZ2hMNWFCM1FYRVBpaDlEdlROUmUyUlN4ODFwdEpHNVlWdmxERUlVZExDTWR3dV91QTVXN2Y0?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-05T02:41:29.554Z",
+   "details": [
+    {
+     "k": "लाभार्थी क्षेत्र",
+     "v": "15 हजार हेक्टेयर जमीन"
+    }
+   ],
+   "sum": "उत्तराखंड में तुमड़िया डैम को 172 करोड़ रुपये की लागत से हाई-टेक जलसंरक्षण प्रोजेक्ट में बदला जाएगा, जिससे यह नया पर्यटन स्थल भी बनेगा।",
+   "quiz": {
+    "q": "तुमड़िया डैम के हाई-टेक जलसंरक्षण प्रोजेक्ट की कुल लागत कितनी है?",
+    "a": "172 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "dab31a5def",
+   "date": "2026-12-04",
+   "fact": "NH‑309 चार‑लेन राजमार्ग परियोजना उत्तराखंड में शीघ्र शुरू होने को तैयार है",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "NH-309 चार लेन",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "NH-309 Four-Lane Project Nears Start in Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52eF9UVjl3MTFyQjFfNGZIVnJRRnFaU3JuOXBMYlhoSDZPZnFNb0ZoZk4yQ3FyVUNPWDk4QjhMeHlIWEVxc1JPS3ViYjdZRF9qYlVGZzVDM2JTZ2ZUT2VPUGhPR3V3RWU5VTh6NFNSN0J2b1NJY2JEZw?oc=5",
+     "source": "Urban Acres"
+    }
+   ],
+   "added": "2026-12-05T02:41:29.554Z",
+   "details": [
+    {
+     "k": "लंबाई",
+     "v": "18.26 किमी"
+    },
+    {
+     "k": "अनुमानित लागत",
+     "v": "494 करोड़ रुपये"
+    },
+    {
+     "k": "स्थान",
+     "v": "धनौरी‑रामनगर के बीच"
+    },
+    {
+     "k": "उम्मीदित यात्रा समय",
+     "v": "दिल्ली‑जिम कॉर्बेट 280 किमी अब 3.5‑4 घंटे में तय होगी"
+    },
+    {
+     "k": "राष्ट्रीय राजमार्ग",
+     "v": "NH‑309 उत्तराखंड में स्थित राष्ट्रीय राजमार्ग है",
+     "t": "g"
+    }
+   ],
+   "sum": "NH‑309 के 18.26 किमी लंबा चार‑लेन हाईवे, जिसकी लागत 494 करोड़ रुपये है, धनौरी‑रामनगर के बीच जल्द शुरू होने को तैयार है, जिससे दिल्ली‑जिम कॉर्बेट यात्रा समय घटेगा।",
+   "quiz": {
+    "q": "NH‑309 चार‑लेन परियोजना की अनुमानित लागत कितनी है?",
+    "a": "494 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "93ee3d806f",
+   "date": "2026-12-04",
+   "fact": "उत्तराखंड वन आरक्षी भर्ती में अधिकतम आयु सीमा 25 से बढ़ाकर 28 वर्ष कर दी गई",
+   "cat": "परीक्षा/भर्ती",
+   "imp": 2,
+   "tag": "वन आरक्षी आयु सीमा",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "UKSSSC Recruitment 2026: उत्तराखंड वन आरक्षी भर्ती में संशोधन, अधिकतम आयु सीमा बढ़ी, 8 दिसंबर से आवेदन",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbUw3Zk9VeDh2R0R4LU1qZVZDUDVtaHl6UjFJM3B0M0wwVE1zYmROSTdmTHQ2dXVSWWQ4SExQNDZvSDVMZXVFSVVwVFdJcXBqRWJsVUEtQUxWR1FwMDFKcTV3UHRvNlVzVXU5OUpPSk9MWWVnLXdiSHducklyNm94SDMwc3NyaDZjVGJPVXpBczNkVV8xTGphQmllUlF5RjJwSS1JUVc0WE5FZGtfb042WkFOdlJpT1c4YS1sU0ZDb25wVFh1LV8zSWxnUTU3VzNlQ1o1aDRLSDYyRE1IUjE1X1d1MDVOc19rVjlj0gHwAUFVX3lxTE4yYkJuRHVlX2VsZ294eUFnV1dodkFOdGhTN1pWNEx2WlVpZFhoNnJCUGpRbng2YUV0aDM5dk9OUWR6TkhpRDZTWW4xdVo3QnpXTFpzSHlOdE5XOVU3RWZGLXZIckRfUUN4aC10TjZOdXpESGlYSkJNV1E0RXdsVi1JbDFtcklmRG9XM0tnNzJ2ejRWV2xtaUdSWmlpZG9EWWhxY3hLWmZYUkRmR2w2ODZkXzF4U2Y3U0NCTXJHVVRycHA5R3NacEd0bzdaVTVPN2VoZGVnaXZZNzlva3hCZTIwZjg1eWt1bE1ZbkNNWjM0SQ?oc=5",
+     "source": "Careers360"
+    }
+   ],
+   "added": "2026-12-05T02:41:29.554Z",
+   "details": [
+    {
+     "k": "आवेदन तिथि",
+     "v": "8 दिसंबर 2026"
+    },
+    {
+     "k": "भर्ती एजेंसी",
+     "v": "UKSSSC"
+    },
+    {
+     "k": "संक्षिप्त नाम",
+     "v": "UKSSSC उत्तराखंड सबऑर्डिनेट सेवा चयन आयोग है",
+     "t": "g"
+    }
+   ],
+   "depth": "headlines"
+  },
   {
    "id": "kjsd03dec26",
    "date": "2026-12-03",
@@ -6389,5 +6600,5 @@
    "sum": "मुख्यमंत्री धामी ने ₹805 करोड़ से अधिक की स्वीकृति दी, जिसमें UJVNL के छह बाँधों और बैराजों की सुरक्षा के लिए विश्व बैंक पोषित परियोजना में ₹398.30 करोड़ शामिल हैं।"
   }
  ],
- "updated": "2026-12-05T01:14:34.993Z"
+ "updated": "2026-12-05T02:43:08.608Z"
 }
