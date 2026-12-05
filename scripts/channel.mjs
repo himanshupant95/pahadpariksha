@@ -234,14 +234,14 @@ else if (mode === 'pyq') await pyq(state);
 else if (mode === 'weekly') await weekly(state);
 else if (mode === 'monthly') await monthly(state);
 else if (mode === 'auto') {
-  const n = istNow(); const h = n.getUTCHours();
+  const n = istNow(); const h = n.getUTCHours(); const today = isoDay(n);
   // GitHub delays scheduled runs by hours at busy times (4-5 Dec: evening runs fired at 2:41 AM, morning run at 4:38 PM),
   // so each post has a wide catch-up window; channel-state.json keeps every post once a day.
   if (h >= 6 && h < 23) {
     await daily(state);
     if (n.getUTCDay() === 0) await weekly(state);
     if (n.getUTCDate() <= 2) await monthly(state);
-    if (h >= 12) await pyq(state);
+    if (h >= 12 && today >= (state.pyq?.start || '')) await pyq(state); // explicit `pyq` mode ignores start
     if (h >= 17) await quiz(state);
   } else console.log('auto: outside posting hours', h);
 } else { console.log('usage: channel.mjs daily|pyq|quiz|weekly|monthly|notices|auto'); process.exit(1); }

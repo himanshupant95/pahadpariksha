@@ -15,8 +15,7 @@ export const SITE = {
   },
   // Contact is via the form on /contact/ (Google Forms backend). Set contactEmail once mail forwarding works.
   contactEmail: '',
-  // TODO: add once the Telegram channel exists, e.g. 'https://t.me/pahadpariksha'
-  telegram: '',
+  telegram: 'https://t.me/pahadpariksha',
   gaId: 'G-ENLSJ7JMPL',
 };
 
