@@ -1,5 +1,6 @@
 // Public Telegram channel (t.me/pahadpariksha) autoposter.
 //   node scripts/channel.mjs daily    — morning: latest edition's current-affairs points + one question (answer in spoiler)
+//   node scripts/channel.mjs pyq      — afternoon: daily PYQ test, next 10 questions of the real UKPSC/UKSSSC papers in src/data/pyq as quiz polls
 //   node scripts/channel.mjs quiz     — evening: one practice question from the chapter quiz bank as a Telegram quiz poll
 //   node scripts/channel.mjs weekly   — Sunday: link to this week's compilation
 //   node scripts/channel.mjs monthly  — 1st of month: link to last month's compilation
@@ -113,6 +114,84 @@ async function quiz(state) {
   console.log('quiz: posted', q.key);
 }
 
+// ---------- daily PYQ test: 10 real past-paper questions as quiz polls ----------
+const PYQ_SET = 10;
+const sleep = (ms) => (DRY ? null : new Promise((r) => setTimeout(r, ms)));
+async function pyqBank() {
+  const papers = [];
+  for (const f of (await readdir('src/data/pyq')).filter((f) => f.endsWith('.json'))) papers.push(JSON.parse(await readFile(`src/data/pyq/${f}`, 'utf8')));
+  papers.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+  const bank = [];
+  for (const p of papers) p.questions.forEach((q, i) => { if (q.a !== null && q.a !== undefined) bank.push({ key: `${p.slug}#${q.n}`, p, q, pos: i + 1 }); });
+  return bank;
+}
+// Statements, match lists and the closing line, as plain text (used inside the poll if short, else as a message before it).
+function pyqBody(q) {
+  let b = q.q;
+  if (q.st) b += '\n' + q.st.map(([k, v]) => `${/[.:)]$/.test(k) ? k : k + ':'} ${v}`).join('\n');
+  if (q.m) b += `\nसूची-I (${q.m.h[0]}): ` + q.m.a.join(', ') + `\nसूची-II (${q.m.h[1]}): ` + q.m.b.join(', ');
+  if (q.tail) b += '\n' + q.tail;
+  return b;
+}
+async function pyq(state) {
+  const today = isoDay(istNow());
+  const st = state.pyq || (state.pyq = { no: 0, posted: [] });
+  if (st.done === today) return console.log('pyq: already posted today');
+  const bank = await pyqBank();
+  if (!bank.length) return console.log('pyq: empty bank');
+  let posted = new Set(st.posted);
+  // resume a set that a failed run left half-posted today, else start the next one
+  let set = st.cur && st.cur.date === today ? st.cur : null;
+  if (!set && st.cur) { for (const k of st.cur.keys.slice(0, st.cur.sent)) posted.add(k); st.no = st.cur.no; delete st.cur; } // stale half set from an earlier day: keep what went out
+  if (!set) {
+    if (bank.every((x) => posted.has(x.key))) { posted = new Set(); st.round = (st.round || 1) + 1; } // all papers used: next round
+    const first = bank.find((x) => !posted.has(x.key));
+    const rest = bank.filter((x) => x.p.slug === first.p.slug && !posted.has(x.key));
+    const take = rest.length - PYQ_SET < 4 ? rest.length : PYQ_SET; // don't leave a 1-3 question tail of a paper for the next day
+    set = { date: today, no: st.no + 1, keys: rest.slice(0, take).map((x) => x.key), sent: 0, intro: false };
+    st.cur = set; st.posted = [...posted];
+  }
+  const items = set.keys.map((k) => bank.find((x) => x.key === k)).filter(Boolean);
+  const p = items[0].p, N = items.length;
+  const pageUrl = `${SITE}/pyq/${p.slug}/#q${items[0].pos}`;
+  if (!set.intro) {
+    await tg('sendMessage', {
+      text: `📝 <b>दैनिक PYQ टेस्ट #${set.no}</b>\n${esc(p.title)}\n${esc(p.paper)}, परीक्षा: ${esc(p.examDate)}\n\nआज इस पेपर के उत्तराखंड से जुड़े ${N} असली प्रश्न। हर पोल में उत्तर चुनें, सही उत्तर और छोटी व्याख्या तुरंत दिखेगी। उत्तर आयोग की ${esc(p.keyType)} के अनुसार।`,
+      parse_mode: 'HTML', link_preview_options: { is_disabled: true },
+    });
+    set.intro = true; await saveState(state);
+  }
+  for (let i = set.sent; i < N; i++) {
+    const { q } = items[i];
+    const head = `प्रश्न ${i + 1}/${N} (मूल क्र. ${q.n})`;
+    const body = pyqBody(q);
+    let question = `${head}\n${body}`;
+    if (question.length > 300) { // long statement/match question: full text first, then a short poll
+      await tg('sendMessage', { text: `<b>${esc(head)}</b>\n${esc(body)}`, parse_mode: 'HTML' });
+      await sleep(2500);
+      question = `${head}: ऊपर दिए प्रश्न का सही विकल्प चुनें`;
+    }
+    let explain = String(q.e || '');
+    if (explain.length > 200) explain = explain.slice(0, 197) + '…';
+    await tg('sendPoll', {
+      question, options: q.o.map((o) => ({ text: String(o).slice(0, 100) })),
+      type: 'quiz', correct_option_id: q.a, is_anonymous: true, ...(explain ? { explanation: explain } : {}),
+    });
+    set.sent = i + 1; await saveState(state); // progress saved per poll, so a re-run never repeats a question
+    await sleep(3500);
+  }
+  const left = bank.filter((x) => !posted.has(x.key) && !set.keys.includes(x.key));
+  const nxt = left[0] ? (left[0].p.slug === p.slug ? `कल: इसी पेपर के अगले प्रश्न।` : `कल से: ${esc(left[0].p.short)}।`) : 'कल से सभी पेपर का दूसरा दौर।';
+  await tg('sendMessage', {
+    text: `✅ आज के ${N} PYQ पूरे। पूरा प्रश्नपत्र, उत्तर-कुंजी और हर प्रश्न से जुड़ा अध्याय यहाँ:\n${pageUrl}\n\n${nxt}\n\n${TAGS} #PYQ`,
+    parse_mode: 'HTML', link_preview_options: { url: pageUrl, prefer_large_media: false },
+  });
+  for (const k of set.keys) posted.add(k);
+  st.posted = [...posted]; st.no = set.no; st.done = today; delete st.cur;
+  await saveState(state);
+  console.log('pyq: posted set', set.no, p.slug, set.keys.join(' '));
+}
+
 async function weekly(state) {
   const lastWeekDay = new Date(istNow().getTime() - 864e5); // Sunday morning → the week that ends today
   const wk = isoWeek(lastWeekDay);
@@ -151,15 +230,19 @@ const state = await loadState();
 if (mode === 'notices') await notices();
 else if (mode === 'daily') await daily(state);
 else if (mode === 'quiz') await quiz(state);
+else if (mode === 'pyq') await pyq(state);
 else if (mode === 'weekly') await weekly(state);
 else if (mode === 'monthly') await monthly(state);
 else if (mode === 'auto') {
   const n = istNow(); const h = n.getUTCHours();
-  if (h >= 6 && h < 12) {
+  // GitHub delays scheduled runs by hours at busy times (4-5 Dec: evening runs fired at 2:41 AM, morning run at 4:38 PM),
+  // so each post has a wide catch-up window; channel-state.json keeps every post once a day.
+  if (h >= 6 && h < 23) {
     await daily(state);
     if (n.getUTCDay() === 0) await weekly(state);
     if (n.getUTCDate() <= 2) await monthly(state);
-  } else if (h >= 17 && h < 23) await quiz(state);
-  else console.log('auto: outside posting hours', h);
-} else { console.log('usage: channel.mjs daily|quiz|weekly|monthly|notices|auto'); process.exit(1); }
+    if (h >= 12) await pyq(state);
+    if (h >= 17) await quiz(state);
+  } else console.log('auto: outside posting hours', h);
+} else { console.log('usage: channel.mjs daily|pyq|quiz|weekly|monthly|notices|auto'); process.exit(1); }
 await writeFile('channel-changed', changed ? '1' : '0');

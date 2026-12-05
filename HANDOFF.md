@@ -416,3 +416,8 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - `Compilation.astro` takes `hasPdf`; the "PDF at month end" note is hidden once a month has a practice set and PDF.
 - `scripts/monthly-ca-pdf.py`: question counts on cover, TOC and quiz intro are now computed (were hard-coded 25); range uses "से" instead of a dash. Needs `pip install qrcode`.
 - Next backfill: August 2026, then back to January, one month per session, same 2-source rule.
+
+## Telegram daily PYQ test (5 Dec 2026)
+- `scripts/channel.mjs pyq`: each afternoon posts the next 10 Uttarakhand questions from `src/data/pyq/*.json` (papers in `order`), as quiz polls in @pahadpariksha: intro, 10 polls, closing link to `/pyq/<slug>/#qN`. A paper's last 1-3 questions are folded into the previous set. Long statement/match questions (>300 chars) go as a message plus a short poll.
+- State in `channel-state.json` under `pyq` (`no`, `posted`, `cur` with per-poll progress, `done`). Re-runs resume, never repeat. After all 274 questions, it starts a second round. New paper files join the queue automatically.
+- `auto` now posts with wide catch-up windows (daily 6 AM to 11 PM IST, PYQ from 12 PM, quiz from 5 PM), because GitHub delayed scheduled runs by up to 8 hours on 4-5 Dec and posts were skipped. New crons: 12:37 PM and 3:11 PM (PYQ), 9:21 PM (quiz catch-up).

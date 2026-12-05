@@ -2,6 +2,7 @@ name: Telegram channel autopost
 
 # Public channel t.me/pahadpariksha, posted by the existing review bot (must be a channel admin).
 # Morning: latest current-affairs edition (+ Sunday weekly, 1st/2nd monthly compilation).
+# Afternoon: daily PYQ test, 10 real past-paper questions as quiz polls.
 # Evening: one practice question as a Telegram quiz poll.
 # Second cron of each pair is a safety net: channel-state.json makes repeats a no-op.
 on:
@@ -10,10 +11,13 @@ on:
     - cron: '13 4 * * *'   # 9:43 AM IST (safety net)
     - cron: '43 12 * * *'  # 6:13 PM IST
     - cron: '19 14 * * *'  # 7:49 PM IST (safety net)
+    - cron: '7 7 * * *'    # 12:37 PM IST: daily PYQ test (also catches up a delayed morning post)
+    - cron: '41 9 * * *'   # 3:11 PM IST (PYQ safety net)
+    - cron: '51 15 * * *'  # 9:21 PM IST (catch-up for the evening quiz)
   workflow_dispatch:
     inputs:
       mode:
-        description: 'daily | quiz | weekly | monthly | auto'
+        description: 'daily | pyq | quiz | weekly | monthly | auto'
         default: auto
 
 permissions:
