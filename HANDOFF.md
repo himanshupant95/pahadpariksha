@@ -406,3 +406,5 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Hindi chapters 5 (shabd-bhandar) and 6 (shabd-sanrachna) live, quizzes in src/data/quizzes/hindi-shabd-*.json. New `.pr` pair grid in hindi.css. hindi.css gradients and scheme sector colours darkened for contrast (all Hindi pages Lighthouse a11y 100).
 
 - English mode: Hindi chapter titles, glyphs and chapter bodies are translate="no"; English glosses come from `en` in src/data/hindi.ts (shown via .en-only). Chapter pages show a short English note explaining why.
+
+- Lower PCS mocks: template is src/components/LpcsMock.astro; each mock = src/data/mock/lpcs-mock-N.json + 4-line page mock-test-N.astro. Hub CTA and series nav find mocks by glob. Plan: 5 new mocks (2-6), 60 non-overlapping Qs each, answers cross-checked against site pages.

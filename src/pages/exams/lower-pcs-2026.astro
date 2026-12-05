@@ -19,6 +19,7 @@ const schema = [
     { '@type': 'Question', name: 'लोअर PCS प्रारंभिक में उत्तराखंड से कौन-सी इकाइयाँ हैं?', acceptedAnswer: { '@type': 'Answer', text: 'सामान्य अध्ययन की इकाई 5 से 10: सामयिक घटनाएँ, उत्तराखंड का इतिहास, संस्कृति, भूगोल व जनांकिकी, आर्थिक-राजनीतिक-प्रशासनिक परिवेश, और आर्थिक व प्राकृतिक संसाधन।' } },
   ] },
 ];
+const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')).map((p) => Number(p.match(/mock-test-(\d+)/)![1])).sort((a, b) => a - b);
 ---
 <Base title="लोअर PCS 2026: उत्तराखंड खंड की तैयारी और पाठ्यक्रम" description="UKPSC लोअर PCS 2026: परीक्षा पैटर्न, तिथियाँ, उत्तराखंड की इकाइयाँ 5 से 10, और हर विषय का अध्याय, आधिकारिक स्रोतों और क्विज़ के साथ।" schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › लोअर PCS 2026</nav>
@@ -38,12 +39,12 @@ const schema = [
     </div>
   </header>
 
-  <a class="mock-cta" href="/exams/lower-pcs-2026/mock-test-1/">
-    <span class="mc-tag">नया, मुफ़्त</span>
-    <b>मॉक टेस्ट 1: उत्तराखंड खंड</b>
-    <span>60 प्रश्न, 48 मिनट, असली अंक योजना (+1, −0.25), टाइमर, इकाई-वार स्कोर और हर उत्तर की व्याख्या</span>
-    <span class="mc-go">टेस्ट दीजिए →</span>
-  </a>
+  <section class="mock-cta" aria-labelledby="mock-h">
+    <span class="mc-tag">मुफ़्त मॉक टेस्ट शृंखला</span>
+    <b id="mock-h">उत्तराखंड खंड के मॉक टेस्ट</b>
+    <span>हर टेस्ट में 60 नए प्रश्न, 48 मिनट, असली अंक योजना (+1, −0.25), टाइमर, इकाई-वार स्कोर और हर उत्तर की व्याख्या</span>
+    <div class="mc-list">{MOCKS.map((m) => <a href={`/exams/lower-pcs-2026/mock-test-${m}/`}>मॉक टेस्ट {m}</a>)}</div>
+  </section>
 
   <nav class="ujump" aria-label="इकाइयाँ">
     {LSS_UNITS.map((u) => { const l = u.cards.filter((c) => c.href).length; return <a href={`#${u.id}`}><b>इकाई {u.n}</b><span>{u.name}</span><small>{l}/{u.cards.length} तैयार</small></a>; })}
@@ -150,5 +151,6 @@ const schema = [
   .mock-cta { display: grid; gap: 4px; text-decoration: none; color: var(--ink); background: linear-gradient(135deg, #ecfdf3, #fff7ed); border: 1px solid #bbf7d0; border-radius: 14px; padding: 14px 16px; margin: 14px 0; }
   .mock-cta b { font-size: 1.15rem; color: var(--green); }
   .mock-cta .mc-tag { justify-self: start; font-size: .75rem; font-weight: 700; background: #c2410c; color: #fff; border-radius: 999px; padding: 2px 10px; }
-  .mock-cta .mc-go { font-weight: 700; color: var(--green-2); }
+  .mc-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .mc-list a { background: #0f3b2c; color: #fff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 8px 16px; min-height: 40px; display: inline-flex; align-items: center; }
 </style>
