@@ -2,6 +2,7 @@
 // Geography-chapter template (series "उत्तराखंड का भूगोल"), modelled on HistoryChapter: hero, sticky TOC,
 // fact box, tags, chapter navigation. Content goes in the slot.
 import Base from './Base.astro';
+import TocSpy from '../components/TocSpy.astro';
 import '../styles/longform.css';
 import '../styles/geo.css';
 import { SITE } from '../data/site';
@@ -44,21 +45,28 @@ const schema: Record<string, unknown>[] = [
 ];
 if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
-<Base title={p.title} description={p.description} ogType="article" schema={schema} image={p.image}>
-  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › <a href={HSERIES.href}>भूगोल</a> › <span>{p.name}</span></nav>
-
-  <header class="d-hero">
-    {p.image && <img class={p.heroContain ? 'contain' : undefined} src={p.image} srcset={p.heroSrcset ?? (p.image.endsWith('.webp') ? `${p.image.replace(/\.webp$/, '-800.webp')} 800w, ${p.image} 1200w` : undefined)} sizes="(max-width: 1040px) 100vw, 1040px" alt={p.imageAlt ?? ''} width="1200" height="630" fetchpriority="high" referrerpolicy="no-referrer" />}
-    <div class="d-hero-in">
-      <p class="d-kicker">{me ? <a class="series-pill" href={HSERIES.href}>{HSERIES.name}, अध्याय {me.part}</a> : null} </p>
-      <h1>{p.name}</h1>
-      <p class="d-sub">{p.sub}</p>
-      <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
-      <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">🌐 Read this page in English</span><span class="lbl-hi">🌐 हिंदी में पढ़ें</span></a>
+<Base title={p.title} description={p.description} ogType="article" schema={schema} image={p.image} bleed>
+  <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
+  <header class="lh">
+    <div class="lw lh-grid">
+      <div class="lh-main">
+        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <a href="/gk/">उत्तराखंड GK</a> <span aria-hidden="true">/</span> <a href={HSERIES.href}>भूगोल</a> <span aria-hidden="true">/</span> <span>{p.name}</span></nav>
+        <p class="d-kicker">{me ? <a class="series-pill" href={HSERIES.href}>{HSERIES.name}, अध्याय {me.part}</a> : null} </p>
+        <h1 class="dsp">{p.name}</h1>
+        <p class="d-sub">{p.sub}</p>
+        <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
+        <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">Read this page in English</span><span class="lbl-hi">हिंदी में पढ़ें</span></a>
+      </div>
+      {p.image && (
+        <figure class={`lh-photo${(p as any).heroContain ? ' contain' : ''}`}>
+          <span class="lh-img"><img class={p.heroContain ? 'contain' : undefined} src={p.image} srcset={p.heroSrcset ?? (p.image.endsWith('.webp') ? `${p.image.replace(/\.webp$/, '-800.webp')} 800w, ${p.image} 1200w` : undefined)} sizes="(max-width: 900px) 100vw, 520px" alt={p.imageAlt ?? ''} width="1200" height="630" fetchpriority="high" referrerpolicy="no-referrer" /></span>
+          {p.heroCredit && <figcaption>चित्र: {p.heroCredit.url ? <a href={p.heroCredit.url} target="_blank" rel="noopener nofollow">{p.heroCredit.text}</a> : p.heroCredit.text}</figcaption>}
+        </figure>
+      )}
     </div>
-    {p.heroCredit && <p class="d-credit">चित्र: {p.heroCredit.url ? <a href={p.heroCredit.url} target="_blank" rel="noopener nofollow">{p.heroCredit.text}</a> : p.heroCredit.text}</p>}
   </header>
 
+  <div class="lw">
   <div class="d-grid">
     <aside class="d-toc" aria-label="इस पेज पर">
       <details open id="toc-details">
@@ -93,8 +101,8 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <nav class="series-nav" aria-label={HSERIES.name}>
         <p class="sn-title"><a href={HSERIES.href}>{HSERIES.name}</a>: {HSERIES.tagline}</p>
         <div class="sn-row">
-          {prevD ? <a class="sn prev" href={chapterHref(prevD)}><small>← पिछला अध्याय {prevD.part}</small><strong>{prevD.title}</strong></a> : <span />}
-          {nextD ? <a class="sn next" href={chapterHref(nextD)}><small>अगला अध्याय {nextD.part} →</small><strong>{nextD.title}</strong></a>
+          {prevD ? <a class="sn prev" href={chapterHref(prevD)}><small>पिछला अध्याय {prevD.part}</small><strong>{prevD.title}</strong></a> : <span />}
+          {nextD ? <a class="sn next" href={chapterHref(nextD)}><small>अगला अध्याय {nextD.part}</small><strong>{nextD.title}</strong></a>
             : nextSoon ? <span class="sn next soon"><small>अगला अध्याय {nextSoon.part}, जल्द</small><strong>{nextSoon.title}</strong></span> : <span />}
         </div>
       </nav>
@@ -111,9 +119,11 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
         ) : (
           <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
         )}
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name}: https://pahadpariksha.in/geography/${p.slug}/`)}`}>⚠ त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name}: https://pahadpariksha.in/geography/${p.slug}/`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
       </section>
     </article>
   </div>
+  </div>
+  <TocSpy />
 </Base>
 

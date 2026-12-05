@@ -393,3 +393,8 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 ## GK hub redesign (Dec 2026)
 - /gk/ uses `<Base bleed>`: hero with search, popular topics and the "राज्य परिचय पत्र" ID card (glance facts), sticky jump bar, exam paths, subject panels (h-<tone> palette), syllabus units, PYQ chart + live 3-question widget in the Aipan chowki, districts by division, colour-coded tiles (TONE map in frontmatter), feed of latest CA, one-liners, FAQ.
 - Emoji icons from the old page are no longer rendered (fields kept in data arrays, unused).
+
+## Long-form layouts redesign (Dec 2026)
+- District, HistoryChapter, GeographyChapter, PolityChapter now share the home-page system: `<Base bleed>`, deodar hero (.lh) with display-font h1 and the photo framed on the right (.lh-photo > .lh-img fixed 4:3 box, so a slow/failed image never shifts the page; no photo = full-width headline), content in .lw (1160px).
+- Contents list (.d-toc) is numbered and highlights the section in view (components/TocSpy.astro). Facts box is the geru "ID card". Boxes, tags, timeline, tables, series nav and sources restyled in src/styles/longform.css (also used by GK topic pages).
+- scripts/display-font.py globs all district/history/geography/polity pages for .dsp text (font ~14 KB). Rebuild the font after adding a chapter or district page.
