@@ -81,6 +81,7 @@ const { id, title, items } = Astro.props;
       bar.style.width = '100%';
       count.textContent = 'शृंखला पूरी';
       const pct = Math.round((score / order.length) * 100);
+      (window as any).gtag?.('event', 'revision_complete', { series_id: root.id || root.dataset.id || location.pathname, score, total: order.length, percent: pct });
       end.querySelector<HTMLElement>('[data-final]')!.textContent = String(score);
       end.querySelector<HTMLElement>('small')!.textContent = `/ ${order.length}`;
       end.querySelector<HTMLElement>('[data-ring]')!.style.setProperty('--p', String(pct));

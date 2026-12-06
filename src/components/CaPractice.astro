@@ -123,6 +123,7 @@ const schema = {
     const submit = () => {
       if (submitted) return;
       submitted = true; clearInterval(timer);
+      (window as any).gtag?.('event', 'ca_practice_complete', { page: location.pathname, answered: picked.size, total: items.length });
       let r = 0, w = 0;
       const byCat = new Map<string, [number, number]>();
       items.forEach((el) => {

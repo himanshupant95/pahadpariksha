@@ -295,6 +295,8 @@ const faq = [
     st.done = true; st.fin = Math.min(Date.now(), st.end); clearInterval(tick); save();
     confirmBox.hidden = true; pal.hidden = true; bar.hidden = true;
     showResult(timeUp);
+    const right = D.q.filter((q, i) => st.ans[i] === q.a).length, wrong = D.q.filter((q, i) => st.ans[i] !== null && st.ans[i] !== q.a).length;
+    (window as any).gtag?.('event', 'mock_complete', { mock_no: D.n, score: right - wrong * 0.25, attempted: right + wrong, total: N, time_up: timeUp });
   }
 
   function showResult(timeUp: boolean) {

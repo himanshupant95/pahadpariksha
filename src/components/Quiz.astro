@@ -64,6 +64,7 @@ const letters = ['A', 'B', 'C', 'D', 'E'];
           done++;
           item.querySelector<HTMLElement>('.explain')!.hidden = false;
           update();
+          if (done === total) (window as any).gtag?.('event', 'quiz_complete', { quiz_id: quiz.dataset.quiz, score, total, percent: Math.round((score / total) * 100) });
         });
       });
     });

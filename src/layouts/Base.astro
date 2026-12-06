@@ -86,6 +86,11 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
           if (off) { window['ga-disable-' + gaId] = true; } else {
           gtag('js', new Date());
           gtag('config', gaId);
+          // Key event: someone opens our Telegram channel from any page
+          document.addEventListener('click', (e) => {
+            const a = e.target instanceof Element ? e.target.closest('a[href*="t.me/"]') : null;
+            if (a) gtag('event', 'join_telegram', { link_url: a.href, page: location.pathname });
+          }, { capture: true });
           // Load the analytics library after the page is ready (or on first interaction) so it doesn't
           // compete with the page itself; the queued commands above are sent once it arrives.
           let loaded = false;
