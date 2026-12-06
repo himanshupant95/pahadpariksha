@@ -8260,6 +8260,1053 @@
     "a": "₹147.05 करोड़, 9.91 लाख से अधिक लाभार्थियों को"
    },
    "depth": "article"
+  },
+  {
+   "id": "69432da2b3",
+   "date": "2026-08-25",
+   "fact": "कैबिनेट ने 25 अगस्त 2026 को राज्य की पहली उत्तराखंड राज्य सहकारिता नीति 2026 को मंज़ूरी दी, जो राष्ट्रीय सहकारिता नीति 2025 के अनुरूप 2026 से 2036 तक का रोडमैप है। इसी बैठक में उपनल कर्मियों को चरणबद्ध समान वेतन और सेवामुक्त अग्निवीरों के लिए अलग प्रकोष्ठ को भी मंज़ूरी मिली।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "सहकारिता नीति 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Decisions 2026: Cooperative Policy (17 proposals, 25 August)",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-decisions-2026-cooperative-policy-228035/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves State Cooperative Policy 2026",
+     "link": "https://www.gktoday.in/uttarakhand-cabinet-approves-state-cooperative-policy-2026/",
+     "source": "GKToday"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट के 17 बड़े फैसलों पर लगी मुहर, सहकारी नीति से लेकर 1320 MW बिजली खरीद तक",
+     "link": "https://navbharatlive.com/uttarakhand/uttarakhand-cabinet-decisions-cooperative-policy-power-purchase",
+     "source": "नवभारत"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "सहकारिता नीति",
+     "v": "सात मिशन, PACS को बहुउद्देशीय ग्रामीण सेवा केंद्र बनाना, प्रसंस्करण, पर्यटन और डिजिटल सेवाओं में सहकारिता"
+    },
+    {
+     "k": "उपनल",
+     "v": "समान कार्य-समान वेतन तीन चरणों में, दूसरा चरण 9 नवंबर से"
+    },
+    {
+     "k": "अग्निवीर",
+     "v": "सेवामुक्त अग्निवीरों के पुनर्रोज़गार के लिए समर्पित प्रकोष्ठ"
+    },
+    {
+     "k": "ऊर्जा",
+     "v": "अडानी पावर से 1,320 MW कोयला आधारित बिजली ख़रीद"
+    },
+    {
+     "k": "अन्य",
+     "v": "लोकायुक्त खोजबीन समिति 2026, आबादी सर्वेक्षण अभिलेख नियमावली 2026, हाइब्रिड वाहन कर छूट से बाहर"
+    }
+   ],
+   "sum": "राज्य को पहली बार अपनी सहकारिता नीति मिली, जो अगले दस वर्षों का खाका है।",
+   "quiz": {
+    "q": "उत्तराखंड राज्य सहकारिता नीति 2026 किस अवधि का रोडमैप है?",
+    "a": "2026 से 2036"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "0c307a15bc",
+   "date": "2026-08-25",
+   "fact": "राज्य सरकार ने 25 अगस्त 2026 को मज़दूरी संहिता, 2019 की धारा 67 के तहत उत्तराखंड मज़दूरी संहिता नियमावली, 2026 अधिसूचित की, जो राजपत्र में प्रकाशन की तिथि से लागू हुई।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "मज़दूरी संहिता नियमावली",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Code on Wages Rules, 2026 (notified 25 August 2026)",
+     "link": "https://teamleaseregtech.com/updates/article/59884/uttarakhand-code-on-wages-rules-2026",
+     "source": "TeamLease RegTech"
+    },
+    {
+     "title": "Dhami Cabinet approves Uttarakhand Wage Code Rules, 2026",
+     "link": "https://freepressjournal.in/india/dhami-cabinet-takes-historic-decisions-to-boost-public-welfare-employment-education-labour-welfare-infrastructure-development",
+     "source": "Free Press Journal"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "क्रम",
+     "v": "मसौदा मार्च 2026, कैबिनेट मंज़ूरी 7 अगस्त, अधिसूचना 25 अगस्त 2026"
+    },
+    {
+     "k": "प्रावधान",
+     "v": "मज़दूरी से जुड़े रिकॉर्ड, रिटर्न की इलेक्ट्रॉनिक फ़ाइलिंग, घोषणा और नामांकन के प्रपत्र"
+    },
+    {
+     "k": "तथ्य",
+     "v": "मज़दूरी संहिता, 2019 केंद्र की चार श्रम संहिताओं में से एक है। बाक़ी तीन: औद्योगिक संबंध, सामाजिक सुरक्षा, व्यावसायिक सुरक्षा-स्वास्थ्य",
+     "t": "g"
+    }
+   ],
+   "sum": "केंद्र की श्रम संहिता को राज्य में लागू करने के लिए नियम अधिसूचित हुए।",
+   "quiz": {
+    "q": "उत्तराखंड मज़दूरी संहिता नियमावली 2026 किस केंद्रीय कानून के तहत बनी?",
+    "a": "मज़दूरी संहिता, 2019"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "642019b55a",
+   "date": "2026-08-22",
+   "fact": "राज्य सरकार के अनुसार 21 अगस्त 2026 तक 125 दिनों में 48,04,897 श्रद्धालु चारधाम पहुँचे। यमुनोत्री में 6,68,163 श्रद्धालुओं के साथ पहली बार किसी सीज़न का नया रिकॉर्ड बना।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 3,
+   "tag": "चारधाम यात्रा रिकॉर्ड",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Char Dham Yatra crosses 4.8 million pilgrims in 125 days: Uttarakhand govt (ANI)",
+     "link": "https://news.webindia123.com/news/Articles/India/20260822/4489807.html",
+     "source": "ANI"
+    },
+    {
+     "title": "Char Dham Yatra crosses 4.8 million pilgrims in 125 days",
+     "link": "https://www.newkerala.com/news/a/char-dham-yatra-crosses-48-million-pilgrims-125-699.htm",
+     "source": "NewKerala"
+    },
+    {
+     "title": "Uttarakhand aims to be world's spiritual capital, says CM Dhami",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-aims-to-be-world-s-spiritual-capital-says-cm-dhami-articleshow-ssxqkzg",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "बदरीनाथ",
+     "v": "16,54,263 (सबसे अधिक)"
+    },
+    {
+     "k": "केदारनाथ",
+     "v": "14,65,370"
+    },
+    {
+     "k": "गंगोत्री",
+     "v": "7,47,671"
+    },
+    {
+     "k": "यमुनोत्री",
+     "v": "6,68,163, जबकि 2025 के पूरे सीज़न में 6,44,637"
+    },
+    {
+     "k": "तथ्य",
+     "v": "यात्रा 19 अप्रैल 2026 (अक्षय तृतीया) को गंगोत्री-यमुनोत्री के कपाट खुलने से शुरू हुई",
+     "t": "g"
+    }
+   ],
+   "sum": "कठिन पैदल मार्ग के बावजूद यमुनोत्री ने इस वर्ष अगस्त में ही अपना सर्वकालिक रिकॉर्ड तोड़ दिया।",
+   "quiz": {
+    "q": "अगस्त 2026 में किस धाम ने श्रद्धालुओं की संख्या का सर्वकालिक रिकॉर्ड बनाया?",
+    "a": "यमुनोत्री"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "731052feba",
+   "date": "2026-08-17",
+   "fact": "मुख्यमंत्री धामी ने अगस्त 2026 में देहरादून के हिमाद्रि आइस रिंक में एशियन ओपन शॉर्ट ट्रैक स्पीड स्केटिंग ट्रॉफ़ी 2026 का उद्घाटन किया। आकाशवाणी के अनुसार इसमें 14 एशियाई देशों के 272 खिलाड़ी (130 भारतीय) शामिल हुए।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "एशियन ओपन स्पीड स्केटिंग",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM inaugurates Asian Open Short Track Speed Skating Trophy 2026",
+     "link": "https://newsonair.gov.in/uttarakhand-cm-inaugurates-asian-open-short-track-speed-skating-trophy-2026-in-dehradun/",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Phl speed skaters post historic finishes (Himadri Ice Rink, Dehradun)",
+     "link": "https://tribune.net.ph/2026/08/29/phl-speed-skaters-post-historic-finishes-2",
+     "source": "Daily Tribune (Philippines)"
+    },
+    {
+     "title": "India to Host Asian Open Short Track Speed Skating Trophy 2025 for the first time",
+     "link": "https://www.newsonair.gov.in/india-to-host-asian-open-short-track-speed-skating-trophy-2025-for-the-first-time",
+     "source": "News On AIR"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "हिमाद्रि आइस रिंक, महाराणा प्रताप स्पोर्ट्स कॉलेज परिसर, रायपुर (देहरादून)"
+    },
+    {
+     "k": "भागीदारी",
+     "v": "14 देश, 272 खिलाड़ी, जिनमें 130 भारतीय"
+    },
+    {
+     "k": "पिछला",
+     "v": "भारत ने पहली बार यह ट्रॉफ़ी 20 से 23 अगस्त 2025 को देहरादून में ही आयोजित की थी"
+    },
+    {
+     "k": "तथ्य",
+     "v": "हिमाद्रि आइस रिंक देश का एकमात्र ओलंपिक आकार का आइस रिंक माना जाता है",
+     "t": "g"
+    }
+   ],
+   "sum": "देहरादून लगातार दूसरे वर्ष इस अंतरराष्ट्रीय शीतकालीन खेल प्रतियोगिता का मेज़बान बना।",
+   "quiz": {
+    "q": "एशियन ओपन शॉर्ट ट्रैक स्पीड स्केटिंग ट्रॉफ़ी 2026 देहरादून के किस आइस रिंक में हुई?",
+    "a": "हिमाद्रि आइस रिंक"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "d5f81b0ff5",
+   "date": "2026-08-11",
+   "fact": "30 जुलाई से 11 अगस्त 2026 तक चली कांवड़ यात्रा में रिकॉर्ड लगभग 4.43 करोड़ श्रद्धालु हरिद्वार से गंगाजल लेकर लौटे। पुलिस के अनुसार अकेले 10 अगस्त को लगभग 63.60 लाख कांवड़िये हरिद्वार पहुँचे।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 3,
+   "tag": "कांवड़ यात्रा 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Kanwar Yatra witnesses record turnout of around 4.43 cr devotees (PTI)",
+     "link": "https://theprint.in/india/kanwar-yatra-witnesses-record-turnout-of-around-4-43-cr-devotees/3011054/",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "Kanwar Yatra concludes as devotees offer holy Ganga water to Lord Shiva",
+     "link": "https://newsonair.gov.in/kanwar-yatra-concludes-as-devotees-offer-holy-ganga-water-to-lord-shiva/",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Flowers showered on kanwariyas in Haridwar, CM Dhami welcomes them",
+     "link": "https://www.deccanherald.com/amp/story/india/uttarakhand/flowers-showered-on-kanwariyas-in-haridwar-cm-dhami-welcomes-them-by-washing-their-feet-4099322",
+     "source": "Deccan Herald"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "अवधि",
+     "v": "30 जुलाई (श्रावण आरंभ) से 11 अगस्त (सावन शिवरात्रि) 2026"
+    },
+    {
+     "k": "संख्या",
+     "v": "10 अगस्त की शाम तक 4,43,78,000 से अधिक श्रद्धालु गंगाजल लेकर रवाना"
+    },
+    {
+     "k": "स्वागत",
+     "v": "4 अगस्त को मुख्यमंत्री ने चरण प्रक्षालन किया, हेलिकॉप्टर से पुष्पवर्षा हुई"
+    },
+    {
+     "k": "तथ्य",
+     "v": "गंगाजल भरने का मुख्य स्थल हर की पैड़ी, हरिद्वार। यात्रा श्रावण मास में होती है",
+     "t": "g"
+    }
+   ],
+   "sum": "इस वर्ष कांवड़ यात्रा ने हरिद्वार में श्रद्धालुओं की संख्या का नया रिकॉर्ड बनाया।",
+   "quiz": {
+    "q": "कांवड़ यात्रा 2026 में हरिद्वार से लगभग कितने श्रद्धालु गंगाजल लेकर गए?",
+    "a": "लगभग 4.43 करोड़"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "854e1a83c6",
+   "date": "2026-08-08",
+   "fact": "मुख्यमंत्री धामी ने 8 अगस्त 2026 को जुलाई की ₹146.32 करोड़ की सामाजिक सुरक्षा पेंशन DBT से 9,87,017 लाभार्थियों को भेजी।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "पेंशन की दरें",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand govt disburses Rs 146.32 crore in pension benefits",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-govt-disburses-rs-146-32-crore-in-pension-benefits-articleshow-arc0fsh",
+     "source": "Asianet Newsable"
+    },
+    {
+     "title": "Uttarakhand sends ₹146-cr pension aid to 9.87 lakh",
+     "link": "https://newsarenaindia.com/states/uttarakhand-sends-146-cr-pension-aid-to-9-87-lakh/84135",
+     "source": "News Arena India"
+    },
+    {
+     "title": "Uttarakhand CM Dhami Transfers ₹146.32 Crore to 9.87 Lakh Pension Beneficiaries",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cm-dhami-transfers-rs-146-crore-pension-beneficiaries-222704/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "वृद्धावस्था",
+     "v": "6,15,628 लाभार्थी, ₹1,500 प्रति माह"
+    },
+    {
+     "k": "विधवा",
+     "v": "2,36,983 लाभार्थी, ₹1,500 प्रति माह"
+    },
+    {
+     "k": "दिव्यांग",
+     "v": "89,128 लाभार्थी, ₹1,500 प्रति माह"
+    },
+    {
+     "k": "किसान पेंशन",
+     "v": "27,288 लाभार्थी, ₹1,200 प्रति माह"
+    },
+    {
+     "k": "तथ्य",
+     "v": "राष्ट्रीय सामाजिक सहायता कार्यक्रम (NSAP) के भुगतान SNA-SPARSH प्रणाली से",
+     "t": "g"
+    }
+   ],
+   "sum": "वृद्धावस्था, विधवा और दिव्यांग पेंशन ₹1,500 तथा किसान पेंशन ₹1,200 प्रति माह है।",
+   "quiz": {
+    "q": "उत्तराखंड में किसान पेंशन की मासिक राशि कितनी है?",
+    "a": "₹1,200"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "1e3120c315",
+   "date": "2026-08-07",
+   "fact": "7 अगस्त 2026 की कैबिनेट ने उत्तराखंड मज़दूरी संहिता नियमावली 2026, सामान्य वर्ग के पशुपालकों को गाय-भैंस ख़रीद पर अनुदान, राज्य खेल विश्वविद्यालय के 122 पद, हल्द्वानी उच्च न्यायालय परिसर के लिए भूमि और गंगा एक्सप्रेसवे को हरिद्वार तक बढ़ाने के MoU को मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "कैबिनेट 7 अगस्त",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Dhami Cabinet Takes Historic Decisions To Boost Public Welfare, Employment, Education, Labour Welfare",
+     "link": "https://freepressjournal.in/india/dhami-cabinet-takes-historic-decisions-to-boost-public-welfare-employment-education-labour-welfare-infrastructure-development",
+     "source": "Free Press Journal"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Ganga Expressway Extension, HC Land for Haldwani",
+     "link": "https://www.newkerala.com/news/a/ganga-expressway-extension-hc-land-allotment-cm-dhami-510.htm",
+     "source": "NewKerala / ANI"
+    },
+    {
+     "title": "Uttarakhand Approves High Court Relocation to Haldwani",
+     "link": "https://www.gktoday.in/uttarakhand-approves-high-court-relocation-to-haldwani/",
+     "source": "GKToday"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "श्रम",
+     "v": "मज़दूरी संहिता, 2019 के तहत उत्तराखंड मज़दूरी संहिता नियमावली 2026"
+    },
+    {
+     "k": "पशुपालन",
+     "v": "सामान्य वर्ग के पशुपालकों को अनुदान, पहले वर्ष लगभग 2,128 को लाभ"
+    },
+    {
+     "k": "शिक्षा",
+     "v": "अनुसूचित जाति-जनजाति छात्रावास प्रबंधन नियमावली 2026, राज्य खेल विश्वविद्यालय के 122 पद"
+    },
+    {
+     "k": "न्यायपालिका",
+     "v": "हल्द्वानी के लामाचौड़ में उच्च न्यायालय परिसर के लिए वन भूमि हस्तांतरण"
+    },
+    {
+     "k": "संपर्क",
+     "v": "गंगा एक्सप्रेसवे को हरिद्वार तक बढ़ाने के लिए MoU"
+    }
+   ],
+   "sum": "इस बैठक के बाद उच्च न्यायालय को हल्द्वानी ले जाने और गंगा एक्सप्रेसवे को हरिद्वार तक लाने की प्रक्रिया आगे बढ़ी।",
+   "quiz": {
+    "q": "7 अगस्त 2026 की कैबिनेट ने किस एक्सप्रेसवे को हरिद्वार तक बढ़ाने के MoU को मंज़ूरी दी?",
+    "a": "गंगा एक्सप्रेसवे"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "fb0f6b8670",
+   "date": "2026-08-01",
+   "fact": "पिथौरागढ़ के लिपुलेख दर्रे से भारत-तिब्बत (चीन) सीमा व्यापार 1 अगस्त 2026 को लगभग छह वर्ष बाद फिर शुरू हुआ। पहले दिन 16 भारतीय व्यापारी और 4 सहायक तकलाकोट (पुरांग) पहुँचे।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "लिपुलेख व्यापार",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "India, China begin trade through Lipulekh Pass despite Nepal’s territorial objections",
+     "link": "https://kathmandupost.com/national/2026/08/05/india-china-begin-trade-through-lipulekh-pass-despite-nepal-s-territorial-objections",
+     "source": "The Kathmandu Post"
+    },
+    {
+     "title": "छह वर्षों बाद भारत-चीन व्यापार की शुरुआत, लिपुलेख दर्रे से व्यापारियों का पहला दल तकलाकोट पहुंचा",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/the-first-group-of-indo-chinese-traders-reached-taklakot-2026-08-01",
+     "source": "अमर उजाला"
+    },
+    {
+     "title": "India-China Border Trade Resumes: Nathu La, Lipulekh and Shipki La Passes Reopen",
+     "link": "https://www.businesstoday.in/bt-tv/whats-hot/video/india-china-border-trade-resumes-nathu-la-lipulekh-shipki-la-passes-reopen-546280-2026-07-30",
+     "source": "Business Today"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "बंद था",
+     "v": "2019 से, कोविड महामारी के कारण"
+    },
+    {
+     "k": "परमिट",
+     "v": "पिथौरागढ़ प्रशासन ने 134 व्यापारियों को तिब्बत जाने की अनुमति दी"
+    },
+    {
+     "k": "पहला दल",
+     "v": "सामान नहीं ले गया, 2019 से तकलाकोट के गोदामों में पड़ा माल देखा"
+    },
+    {
+     "k": "साथ में",
+     "v": "सिक्किम का नाथू ला और हिमाचल का शिपकी ला भी 1 अगस्त से खुले"
+    },
+    {
+     "k": "तथ्य",
+     "v": "लिपुलेख कैलास मानसरोवर यात्रा का भी मार्ग है। नेपाल इस क्षेत्र पर अपना दावा जताता है",
+     "t": "g"
+    }
+   ],
+   "sum": "कुमाऊँ के सीमांत व्यापारियों का सदियों पुराना तिब्बत व्यापार छह वर्ष बाद फिर खुला।",
+   "quiz": {
+    "q": "अगस्त 2026 में लिपुलेख से व्यापार फिर शुरू होने पर भारतीय व्यापारी तिब्बत के किस बाज़ार पहुँचे?",
+    "a": "तकलाकोट (पुरांग)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "cb646ca43a",
+   "date": "2026-08-01",
+   "fact": "इंदिरा गांधी राष्ट्रीय वन अकादमी (IGNFA), देहरादून के 1 अगस्त 2026 के दीक्षांत समारोह में 111 प्रशिक्षु अधिकारी उत्तीर्ण हुए: भारतीय वन सेवा 2024 बैच के 109 परिवीक्षाधीन और भूटान के 2 अधिकारी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "IGNFA दीक्षांत",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "111 Forest Service Officers Graduate from IGNFA in Dehradun",
+     "link": "https://www.devdiscourse.com/article/law-order/3958431-111-forest-service-officers-graduate-from-ignfa-in-dehradun",
+     "source": "Devdiscourse"
+    },
+    {
+     "title": "Bhupender Yadav attends convocation ceremony of 111 IFS officer trainees (ANI)",
+     "link": "https://www.latestly.com/agency-news/india-news-dehradun-union-environment-minister-bhupender-yadav-attends-convocation-ceremony-of-111-ifs-officer-trainees-7541526.html",
+     "source": "LatestLY / ANI"
+    },
+    {
+     "title": "Bhupender Yadav Addresses Convocation of 2024 Indian Forest Service Batch at IGNFA",
+     "link": "https://ddindia.co.in/2026/08/bhupender-yadav-addresses-convocation-of-2024-indian-forest-service-batch-at-ignfa/",
+     "source": "DD India"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "मुख्य अतिथि",
+     "v": "केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव"
+    },
+    {
+     "k": "स्थान",
+     "v": "वन अनुसंधान संस्थान (FRI) का दीक्षांत सभागार, देहरादून"
+    },
+    {
+     "k": "बैच",
+     "v": "2024-26, 20 महीने का प्रशिक्षण, 21 महिला अधिकारी"
+    },
+    {
+     "k": "तथ्य",
+     "v": "IGNFA भारतीय वन सेवा का प्रशिक्षण संस्थान है और देहरादून में है",
+     "t": "g"
+    }
+   ],
+   "sum": "देहरादून स्थित IGNFA से भारतीय वन सेवा का नया बैच सेवा में आया।",
+   "quiz": {
+    "q": "अगस्त 2026 में IGNFA से कितने प्रशिक्षु अधिकारी उत्तीर्ण हुए?",
+    "a": "111"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f645bdc6eb",
+   "date": "2026-08-01",
+   "fact": "प्रवर्तन निदेशालय (ED) के देहरादून उप-आंचलिक कार्यालय ने 1 अगस्त 2026 को UKSSSC परीक्षा पेपर लीक मामले में धन शोधन निवारण अधिनियम (PMLA), 2002 के तहत आरोपी हाकम सिंह रावत की ₹63.30 लाख की संपत्ति अस्थायी रूप से कुर्क की।",
+   "cat": "परीक्षा/भर्ती",
+   "imp": 3,
+   "tag": "UKSSSC पेपर लीक",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "ED, Dehradun Provisionally Attaches Properties worth Rs. 63.30 Lakh in UKSSSC Examination Paper Leak Case",
+     "link": "https://enforcementdirectorate.gov.in/media/press-release-documents/2b82b39e-34e8-4865-90b1-5d255560d2b1_PRESS%20RELEASE%20UKSSSC%20PAO%20182026_3.pdf",
+     "source": "प्रवर्तन निदेशालय"
+    },
+    {
+     "title": "Dehradun: ED attaches properties worth Rs 63.30 lakh in UKSSSC exam paper leak (IANS)",
+     "link": "https://www.socialnews.xyz/2026/08/01/dehradun-ed-attaches-properties-worth-rs-63-30-lakh-in-uksssc-exam-paper-leak/",
+     "source": "IANS"
+    },
+    {
+     "title": "UKSSSC पेपर लीक केस में ED का बड़ा एक्शन",
+     "link": "https://www.aajtak.in/india/uttarakhand/story/uksssc-paper-leak-ed-action-hakam-singh-rawat-property-seizure-ntc-drmt-rptc-2613465-2026-08-02",
+     "source": "आज तक"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "राशि",
+     "v": "₹63.30 लाख की चल और अचल संपत्ति"
+    },
+    {
+     "k": "जाँच",
+     "v": "ED के अनुसार रावत को अभ्यर्थियों से वसूली गई रक़म में से लगभग ₹95 लाख मिले"
+    },
+    {
+     "k": "मूल मामला",
+     "v": "रायपुर थाना (देहरादून) की FIR, स्नातक स्तरीय (VDO/VPDO) परीक्षा 2021 का पेपर लीक"
+    },
+    {
+     "k": "तथ्य",
+     "v": "PMLA के तहत ED संपत्ति कुर्क कर सकता है। UKSSSC: उत्तराखंड अधीनस्थ सेवा चयन आयोग",
+     "t": "g"
+    }
+   ],
+   "sum": "2021 की स्नातक स्तरीय भर्ती के पेपर लीक में धन शोधन की जाँच के तहत यह कार्रवाई हुई।",
+   "quiz": {
+    "q": "अगस्त 2026 में ED ने UKSSSC पेपर लीक में कितनी संपत्ति कुर्क की?",
+    "a": "₹63.30 लाख"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "363de16cfc",
+   "date": "2026-07-24",
+   "fact": "मुख्यमंत्री की अध्यक्षता में 24 जुलाई 2026 को राज्य वन्यजीव बोर्ड की 23वीं बैठक में कॉर्बेट और राजाजी टाइगर रिज़र्व के लिए विशेष बाघ संरक्षण बल (STPF) बनाने का निर्णय हुआ।",
+   "cat": "पर्यावरण",
+   "imp": 3,
+   "tag": "विशेष बाघ संरक्षण बल",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami Approves Tiger Protection Force, AI Monitoring",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cm-dhami-approves-tiger-protection-force-ai-wildlife-monitoring-219307/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Prepare plan to minimise human-wildlife conflict: Uttarakhand CM to officials (PTI)",
+     "link": "https://theprint.in/india/prepare-plan-to-minimise-human-wildlife-conflict-uttarakhand-cm-to-officials/2996203/",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "Uttarakhand Board Decides to Form Tiger Forces for Corbett and Rajaji",
+     "link": "https://www.gktoday.in/topics/uttarakhand-state-wildlife-board/",
+     "source": "GKToday"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "बैठक",
+     "v": "राज्य वन्यजीव बोर्ड की 23वीं बैठक और राज्य स्तरीय टाइगर स्टीयरिंग कमेटी, सचिवालय देहरादून"
+    },
+    {
+     "k": "निर्णय",
+     "v": "कॉर्बेट और राजाजी टाइगर रिज़र्व के लिए STPF, AI से वन्यजीव निगरानी"
+    },
+    {
+     "k": "निर्देश",
+     "v": "संरक्षण और विकास कार्यों में तालमेल से मानव-वन्यजीव संघर्ष घटाने की योजना"
+    },
+    {
+     "k": "तथ्य",
+     "v": "राज्य वन्यजीव बोर्ड के अध्यक्ष मुख्यमंत्री होते हैं। कॉर्बेट देश का पहला राष्ट्रीय उद्यान (1936, हेली) है",
+     "t": "g"
+    }
+   ],
+   "sum": "बाघों की बढ़ती संख्या और शिकार के ख़तरे को देखते हुए दोनों टाइगर रिज़र्व को अलग सुरक्षा बल मिलेगा।",
+   "quiz": {
+    "q": "जुलाई 2026 में किन दो टाइगर रिज़र्व के लिए विशेष बाघ संरक्षण बल बनाने का निर्णय हुआ?",
+    "a": "कॉर्बेट और राजाजी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b5658711c2",
+   "date": "2026-07-23",
+   "fact": "मुख्यमंत्री धामी ने 23 जुलाई 2026 को उत्तराखंड भवन एवं अन्य सन्निर्माण कर्मकार कल्याण बोर्ड के तहत पंजीकृत निर्माण श्रमिकों के लिए पोषण, शिक्षण सामग्री और स्वच्छता से जुड़ी नई योजनाएँ शुरू कीं और दो मोबाइल मेडिकल वैन को हरी झंडी दिखाई।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "निर्माण श्रमिक कल्याण योजनाएँ",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami launches new welfare schemes for registered construction workers (ANI)",
+     "link": "https://www.indiasnews.net/news/279206075/uttarakhand-cm-dhami-launches-new-welfare-schemes-for-registered-construction-workers",
+     "source": "ANI"
+    },
+    {
+     "title": "Dhami Launches Major Welfare Package for Construction Workers in Uttarakhand",
+     "link": "https://www.ctnewj.com/news/28304",
+     "source": "CT News"
+    },
+    {
+     "title": "Uttarakhand launches new health, welfare schemes for construction workers",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-launches-new-health-welfare-schemes-for-construction-workers-articleshow-kdg2lzp",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "योजनाएँ",
+     "v": "मुख्यमंत्री पोषण योजना, मुख्यमंत्री शिक्षण सामग्री योजना, स्वच्छता सामग्री वितरण कार्यक्रम"
+    },
+    {
+     "k": "स्वास्थ्य",
+     "v": "मुख्यमंत्री स्वास्थ्य योजना के तहत दो मोबाइल मेडिकल वैन"
+    },
+    {
+     "k": "स्थान",
+     "v": "मुख्य सेवक सदन, मुख्यमंत्री कैंप कार्यालय, देहरादून"
+    },
+    {
+     "k": "बोर्ड",
+     "v": "BOCW कल्याण बोर्ड भवन एवं अन्य सन्निर्माण कर्मकार अधिनियम, 1996 के तहत बनता है",
+     "t": "g"
+    }
+   ],
+   "sum": "पंजीकृत निर्माण श्रमिकों और उनके परिवारों के पोषण, बच्चों की पढ़ाई और स्वास्थ्य जाँच के लिए नई सुविधाएँ शुरू हुईं।",
+   "quiz": {
+    "q": "जुलाई 2026 में निर्माण श्रमिकों के लिए शुरू हुई योजनाएँ किस बोर्ड के तहत हैं?",
+    "a": "भवन एवं अन्य सन्निर्माण कर्मकार कल्याण बोर्ड"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "09f1b07f5b",
+   "date": "2026-07-16",
+   "fact": "उत्तराखंड में 16 जुलाई 2026 को लोकपर्व हरेला मनाया गया। राज्यपाल ने लोक भवन में पौधा लगाया और पंतनगर कृषि विश्वविद्यालय में 16 से 31 जुलाई तक चलने वाले \"हरित यज्ञ\" वृक्षारोपण अभियान का शुभारंभ किया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "हरेला 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Harela Festival Celebrated with Traditional Enthusiasm at Lok Bhavan",
+     "link": "https://governoruk.gov.in/?p=61835",
+     "source": "लोक भवन उत्तराखंड"
+    },
+    {
+     "title": "Governor and Chancellor participated in the launch of the 15-day 'Harit Yagya' at GBPU&AT, Pantnagar",
+     "link": "https://governoruk.gov.in/?p=62004",
+     "source": "लोक भवन उत्तराखंड"
+    },
+    {
+     "title": "Pantnagar University to celebrate Harela as Green Yajna (16 to 31 July 2026)",
+     "link": "https://gbpuat.ac.in/news/news-09-07-26.pdf",
+     "source": "GBPUAT"
+    },
+    {
+     "title": "Harela 2026: CM Dhami, Baba Ramdev lead mega tree plantation drive",
+     "link": "https://newsable.asianetnews.com/career/harela-2026-cm-dhami-baba-ramdev-lead-mega-tree-plantation-drive-at-dhanvantari-dham-articleshow-qegy73l",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "तिथि",
+     "v": "16 जुलाई 2026, श्रावण मास के आगमन पर"
+    },
+    {
+     "k": "हरित यज्ञ",
+     "v": "गोविंद बल्लभ पंत कृषि एवं प्रौद्योगिक विश्वविद्यालय, पंतनगर में 16 से 31 जुलाई तक वृक्षारोपण"
+    },
+    {
+     "k": "मुख्यमंत्री",
+     "v": "बाबा रामदेव के साथ यमकेश्वर (पौड़ी) के धन्वंतरि धाम में पौधारोपण"
+    },
+    {
+     "k": "परंपरा",
+     "v": "हरेला से लगभग दस दिन पहले टोकरी में अनाज बोए जाते हैं और पर्व के दिन उनके अंकुर (हरेला) काटे जाते हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "हरेला उत्तराखंड का हरियाली और प्रकृति संरक्षण का पर्व है, जिसे राज्य वृक्षारोपण अभियान के रूप में मनाता है।",
+   "quiz": {
+    "q": "पंतनगर विश्वविद्यालय ने हरेला 2026 को किस नाम से अभियान के रूप में मनाया?",
+    "a": "हरित यज्ञ"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b0596ad688",
+   "date": "2026-07-15",
+   "fact": "सर्वोच्च न्यायालय ने 15 जुलाई 2026 को उत्तराखंड उच्च न्यायालय को नैनीताल से हल्द्वानी ले जाने का रास्ता साफ़ किया और उच्च न्यायालय का 2024 का वह आदेश रद्द कर दिया जिसमें वकीलों और जनता के बीच जनमत संग्रह की बात थी।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "उच्च न्यायालय हल्द्वानी स्थानांतरण",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Supreme Court Paves Way For Shifting Of Uttarakhand High Court To Haldwani",
+     "link": "https://www.livelaw.in/top-stories/supreme-court-uttarakhand-high-court-to-shift-to-haldwani-land-to-be-handed-over-hc-decision-on-relocation-referendum-set-aside-541390",
+     "source": "LiveLaw"
+    },
+    {
+     "title": "Supreme Court Clears Uttarakhand High Court Shift From Nainital To Haldwani",
+     "link": "https://www.freepressjournal.in/india/supreme-court-clears-uttarakhand-high-court-shift-from-nainital-to-haldwani-sets-aside-referendum-order",
+     "source": "Free Press Journal"
+    },
+    {
+     "title": "Uttarakhand Approves High Court Relocation to Haldwani",
+     "link": "https://www.gktoday.in/uttarakhand-approves-high-court-relocation-to-haldwani/",
+     "source": "GKToday"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "पीठ",
+     "v": "मुख्य न्यायाधीश सूर्यकांत, न्यायमूर्ति जॉयमाल्य बागची और न्यायमूर्ति वी. मोहना"
+    },
+    {
+     "k": "मामला",
+     "v": "हाई कोर्ट बार एसोसिएशन बनाम उत्तराखंड राज्य"
+    },
+    {
+     "k": "निर्देश",
+     "v": "हल्द्वानी में चिह्नित भूमि जल्द से जल्द उच्च न्यायालय को सौंपी जाए"
+    },
+    {
+     "k": "आगे",
+     "v": "7 अगस्त 2026 को कैबिनेट ने हल्द्वानी के लामाचौड़ में वन भूमि हस्तांतरण मंज़ूर किया"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "राज्य कैबिनेट ने 2022 में स्थानांतरण को सैद्धांतिक मंज़ूरी दी थी। उच्च न्यायालय 9 नवंबर 2000 से नैनीताल में है",
+     "t": "g"
+    }
+   ],
+   "sum": "सर्वोच्च न्यायालय ने कहा कि ऐसे प्रश्न प्रशासनिक स्तर पर तय होते हैं, न्यायिक आदेश से नहीं।",
+   "quiz": {
+    "q": "उत्तराखंड उच्च न्यायालय को हल्द्वानी ले जाने का रास्ता सर्वोच्च न्यायालय ने कब साफ़ किया?",
+    "a": "15 जुलाई 2026"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "513e6a8eca",
+   "date": "2026-07-14",
+   "fact": "हल्द्वानी की उत्तराखंड वन प्रशिक्षण अकादमी (FTA) में राज्य की पहली भौगोलिक संकेतक (GI) उत्पाद गैलरी स्थापित की गई, जिसमें राज्य के 30 से अधिक GI उत्पाद दिखाए गए हैं।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "पहली GI उत्पाद गैलरी",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand: First Gallery of GI Products Established in Haldwani (ANI)",
+     "link": "https://www.latestly.com/agency-news/india-news-uttarakhand-first-gallery-of-gi-products-established-in-haldwani-7515678.html",
+     "source": "LatestLY / ANI"
+    },
+    {
+     "title": "Uttarakhand Opens First GI Products Gallery",
+     "link": "https://www.gktoday.in/uttarakhand-opens-first-gi-products-gallery/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand Opens First Dedicated GI Products Gallery in Haldwani",
+     "link": "https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-opens-first-dedicated-gi-products-gallery-in-haldwan",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "उत्तराखंड वन प्रशिक्षण अकादमी (FTA), हल्द्वानी (नैनीताल)"
+    },
+    {
+     "k": "प्रदर्शित",
+     "v": "तेजपात, मुनस्यारी सफ़ेद राजमा, कुमाऊँ च्यूरा तेल, अल्मोड़ा लखोरी मिर्च, बेरीनाग चाय, काला भट, रामनगर लीची, रामगढ़ आड़ू, बेड़ू"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "प्रशिक्षुओं, अधिकारियों और आगंतुकों को राज्य की कृषि-जैव विविधता और शिल्प से परिचित कराना"
+    },
+    {
+     "k": "GI तथ्य",
+     "v": "दिसंबर 2023 में उत्तराखंड को एक ही दिन में 18 GI टैग मिले थे",
+     "t": "g"
+    }
+   ],
+   "sum": "राज्य के GI उत्पादों को एक जगह दिखाने वाली यह पहली समर्पित गैलरी है।",
+   "quiz": {
+    "q": "उत्तराखंड की पहली GI उत्पाद गैलरी कहाँ स्थापित हुई?",
+    "a": "वन प्रशिक्षण अकादमी, हल्द्वानी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "33c4096bcd",
+   "date": "2026-07-08",
+   "fact": "राज्यपाल की 8 जुलाई 2026 की स्वीकृति के बाद उत्तराखंड ULLAS कार्यक्रम के तहत देश का छठा पूर्ण साक्षर राज्य बना। राज्य मंत्रिमंडल ने यह प्रस्ताव 18 जून 2026 को मंज़ूर किया था।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 3,
+   "tag": "पूर्ण साक्षर राज्य",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand becomes country's sixth fully literate State",
+     "link": "https://newsonair.gov.in/uttarakhand-becomes-countrys-sixth-fully-literate-state/",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Uttarakhand cabinet clears 20 pc insurance premium subsidy for Char Dham equines (fully literate proposal)",
+     "link": "https://theprint.in/india/uttarakhand-cabinet-clears-20-pc-insurance-premium-subsidy-for-char-dham-equines/2963728/",
+     "source": "ThePrint / PTI"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कार्यक्रम",
+     "v": "ULLAS: Understanding of Lifelong Learning for All in Society, नव भारत साक्षरता कार्यक्रम"
+    },
+    {
+     "k": "आधार",
+     "v": "राष्ट्रीय शिक्षा नीति 2020 और शिक्षा मंत्रालय के स्कूल शिक्षा एवं साक्षरता विभाग के वयस्क साक्षरता मानक"
+    },
+    {
+     "k": "क्रम",
+     "v": "कैबिनेट 18 जून 2026, राज्यपाल की स्वीकृति 8 जुलाई 2026"
+    },
+    {
+     "k": "पहले से",
+     "v": "पहले पूर्ण साक्षर घोषित राज्यों में मिज़ोरम, गोवा, त्रिपुरा और हिमाचल प्रदेश शामिल हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "वयस्क साक्षरता के तय मानक पूरे करने पर उत्तराखंड देश का छठा पूर्ण साक्षर राज्य बना।",
+   "quiz": {
+    "q": "ULLAS के तहत उत्तराखंड देश का कौन-सा पूर्ण साक्षर राज्य बना?",
+    "a": "छठा"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "df80226085",
+   "date": "2026-07-08",
+   "fact": "मुख्यमंत्री धामी ने समाज कल्याण विभाग की समीक्षा में जून 2026 की ₹145.42 करोड़ की पेंशन किस्त DBT से लगभग 9.81 लाख लाभार्थियों को भेजी और निर्देश दिया कि 60 वर्ष पूरे होते ही पात्र लोगों को वृद्धावस्था पेंशन अपने आप मिले।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "सामाजिक सुरक्षा पेंशन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Directs Social Welfare Schemes to Be Future-Ready for 25 Years",
+     "link": "https://www.newkerala.com/news/a/uttarakhand-cm-reviews-functioning-social-welfare-department-530.htm",
+     "source": "NewKerala / ANI"
+    },
+    {
+     "title": "Uttarakhand CM orders future-ready welfare schemes, hostels for SCs",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-cm-orders-future-ready-welfare-schemes-hostels-for-scs-articleshow-qesmoaa",
+     "source": "Asianet Newsable"
+    },
+    {
+     "title": "CM Dhami Releases ₹145.42 Crore Pension Benefits to 9.8 Lakh Beneficiaries",
+     "link": "https://indianmasterminds.com/news/cm-dhami-dbt-pension-benefits-145-crore-uttarakhand-215553/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "किस्त",
+     "v": "जून 2026, ₹145.42 करोड़, \"वन क्लिक\" DBT"
+    },
+    {
+     "k": "बड़ा हिस्सा",
+     "v": "वृद्धावस्था पेंशन: 6,11,245 लाभार्थियों को ₹91.69 करोड़"
+    },
+    {
+     "k": "निर्देश",
+     "v": "60 वर्ष पूरे होते ही स्वतः वृद्धावस्था पेंशन, अक्टूबर तक तीन बाबू जगजीवन राम छात्रावास पूरे हों"
+    }
+   ],
+   "sum": "पेंशन के लिए आवेदन की झंझट घटाने के लिए 60 वर्ष पर स्वतः पेंशन की दिशा में कदम बढ़ा।",
+   "quiz": {
+    "q": "जुलाई 2026 में मुख्यमंत्री ने किस आयु पर स्वतः वृद्धावस्था पेंशन देने का निर्देश दिया?",
+    "a": "60 वर्ष"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "9aa39e8a96",
+   "date": "2026-07-06",
+   "fact": "रेल मंत्री अश्विनी वैष्णव ने 6 जुलाई 2026 को टनकपुर (चंपावत) से हज़ूर साहिब नांदेड़ (महाराष्ट्र) तक नई साप्ताहिक एक्सप्रेस को वर्चुअल हरी झंडी दिखाई और टनकपुर-पीलीभीत ट्रेन को शाहजहाँपुर तक बढ़ाया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "टनकपुर-नांदेड़ एक्सप्रेस",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Union Railways Minister inaugurates a new train service between Uttarakhand and Maharashtra",
+     "link": "https://newsonair.gov.in/union-railways-minister-ashwini-vaishnaw-inaugurates-a-new-train-service-between-uttarakhand-and-maharashtra/",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Vaishnaw flags off Nanded-Mumbai, Tanakpur-Nanded express trains",
+     "link": "https://www.business-standard.com/india-news/vaishnaw-flags-off-nanded-mumbai-tanakpur-nanded-express-trains-126070600474_1.html",
+     "source": "Business Standard"
+    },
+    {
+     "title": "Railways Launches New Express Trains To Boost Pilgrimage",
+     "link": "https://www.etvbharat.com/en/bharat/railways-launches-new-express-trains-to-boost-pilgrimage-travel-across-three-states-enn26070604735",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "ट्रेन",
+     "v": "17631/17632 नांदेड़-टनकपुर-नांदेड़ साप्ताहिक एक्सप्रेस"
+    },
+    {
+     "k": "जोड़ती है",
+     "v": "माँ पूर्णागिरि धाम का प्रवेशद्वार टनकपुर और सिखों के पाँच तख़्तों में से एक, तख़्त श्री हज़ूर साहिब"
+    },
+    {
+     "k": "साथ में",
+     "v": "टनकपुर-पीलीभीत सेवा शाहजहाँपुर तक बढ़ी, टनकपुर-आगरा ट्रेन नियमित हुई"
+    },
+    {
+     "k": "लाभ",
+     "v": "तराई (ऊधम सिंह नगर, चंपावत) के सिख समुदाय की पुरानी माँग पूरी",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड के तराई क्षेत्र को पहली बार हज़ूर साहिब नांदेड़ से सीधी रेल मिली।",
+   "quiz": {
+    "q": "जुलाई 2026 में शुरू हुई साप्ताहिक एक्सप्रेस उत्तराखंड के किस स्टेशन को हज़ूर साहिब नांदेड़ से जोड़ती है?",
+    "a": "टनकपुर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "190bf0c9c0",
+   "date": "2026-07-04",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 4 जुलाई 2026 को पद पर पाँच वर्ष पूरे किए। इस अवसर पर राज्यपाल और मुख्यमंत्री ने \"सेवा, सुशासन और समर्पण: जन-जन की सरकार, जन-जन के द्वार\" थीम पर सेवा पखवाड़ा शुरू किया।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "धामी सरकार के पाँच वर्ष",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami completes 5 years in office, launches Jan Jan Ki Sarkar, Jan Jan Ke Dwar phase 2",
+     "link": "https://www.indiatvnews.com/news/india/uttarakhand-cm-pushkar-singh-dhami-completes-5-years-in-office-launches-jan-jan-ki-sarkar-jan-jan-ke-dwar-phase-2-2026-07-04-1047100",
+     "source": "India TV"
+    },
+    {
+     "title": "Governor and CM inaugurated the Service Fortnight Programme",
+     "link": "https://governoruk.gov.in/?p=61448",
+     "source": "लोक भवन उत्तराखंड"
+    },
+    {
+     "title": "CM Dhami Launches 'Seva Pakhwada', Reaffirms Goal of Making Uttarakhand a Developed State by 2035",
+     "link": "https://indianmasterminds.com/news/cm-dhami-launches-seva-pakhwada-rishikesh-developed-uttarakhand-2035-214794/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "शपथ",
+     "v": "4 जुलाई 2021 को राज्य के 10वें मुख्यमंत्री बने, मार्च 2022 में दूसरी बार"
+    },
+    {
+     "k": "अभियान",
+     "v": "सेवा पखवाड़ा और \"जन-जन की सरकार, जन-जन के द्वार\" का दूसरा चरण"
+    },
+    {
+     "k": "लक्ष्य",
+     "v": "राज्य सरकार ने 2035 तक उत्तराखंड को विकसित राज्य बनाने का लक्ष्य दोहराया"
+    },
+    {
+     "k": "तथ्य",
+     "v": "धामी राज्य में सबसे लंबे समय तक लगातार मुख्यमंत्री रहने वाले नेता हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "पाँच वर्ष पूरे होने पर सरकार ने सेवा पखवाड़े के ज़रिए योजनाओं को लोगों के द्वार तक ले जाने का अभियान शुरू किया।",
+   "quiz": {
+    "q": "धामी पहली बार किस तिथि को उत्तराखंड के मुख्यमंत्री बने?",
+    "a": "4 जुलाई 2021"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f8dc094d02",
+   "date": "2026-07-01",
+   "fact": "1 जुलाई 2026 से उत्तराखंड राज्य अल्पसंख्यक शिक्षा प्राधिकरण लागू हो गया और मदरसा शिक्षा बोर्ड समाप्त हो गया। मुख्यमंत्री धामी ने शुभारंभ पर अल्पसंख्यक शिक्षण संस्थानों को मान्यता प्रमाणपत्र दिए।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "अल्पसंख्यक शिक्षा प्राधिकरण",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand replaces Madrasa Board with unified Minority Education Authority (PTI)",
+     "link": "https://news.careers360.com/uttarakhand-abolishes-madrasa-board-gets-common-authority-for-all-minority-educational-institutions",
+     "source": "Careers360 / PTI"
+    },
+    {
+     "title": "Uttarakhand Minority Education Authority comes into existence replacing Madrasa Board",
+     "link": "https://newsonair.gov.in/uttarakhand-minority-education-authority-comes-into-existence-replacing-madrasa-board/",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Uttarakhand launches Minority Education Authority",
+     "link": "https://organiser.org/2026/07/01/360593/bharat/uttarakhand-launches-minority-education-authority-on-principle-of-one-nation-one-education-madarsa-board-abolished/",
+     "source": "Organiser"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "क़ानून",
+     "v": "उत्तराखंड अल्पसंख्यक शिक्षा अधिनियम, 2025"
+    },
+    {
+     "k": "समाप्त",
+     "v": "मदरसा शिक्षा बोर्ड अधिनियम 2016 और गैर-सरकारी अरबी-फ़ारसी मदरसा मान्यता नियमावली 2019"
+    },
+    {
+     "k": "दायरा",
+     "v": "सभी छह अधिसूचित अल्पसंख्यक समुदाय: मुस्लिम, सिख, जैन, बौद्ध, ईसाई और पारसी। पहले मान्यता केवल मुस्लिम समुदाय के संस्थानों तक सीमित थी"
+    },
+    {
+     "k": "प्रक्रिया",
+     "v": "पहले उत्तराखंड विद्यालयी शिक्षा परिषद से संबद्धता, फिर प्राधिकरण से ऑनलाइन मान्यता"
+    }
+   ],
+   "sum": "सभी अल्पसंख्यक समुदायों के शिक्षण संस्थानों के लिए अब एक ही मान्यता संस्था है और मदरसों को भी राज्य शिक्षा बोर्ड से संबद्धता लेनी होगी।",
+   "quiz": {
+    "q": "उत्तराखंड में मदरसा बोर्ड की जगह अल्पसंख्यक शिक्षा प्राधिकरण किस तिथि से लागू हुआ?",
+    "a": "1 जुलाई 2026"
+   },
+   "depth": "article"
   }
  ],
  "updated": "2026-12-06T04:03:46.413Z"
