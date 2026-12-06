@@ -272,6 +272,7 @@ async function ask(user, system = SYSTEM) {
       if (res.status === 404) { gone.add(model); logErr(`${model}: not found (retired or renamed) — skipped for the rest of this run`); break; }
       if (res.status === 400 && /reasoning/i.test(body) && !noEffort.has(model)) { noEffort.add(model); continue; }
       if (res.status === 429 && /quota/i.test(body)) { geminiDown = !!GROQ; break; } // daily quota gone: retrying only burns minutes
+      if (res.status === 403 && /free tier is not available|billing/i.test(body)) { geminiDown = !!GROQ; break; } // project lost free-tier access (Dec 2026): Groq for the rest of the run
       if (res.status === 0) { slow.add(model); if (slow.size >= MODELS.length) geminiDown = !!GROQ; break; } // every model timed out → Groq for the rest // timeout: try the next (older/faster) Gemini model, not Groq straight away
       if (res.status === 429 || res.status >= 500) await new Promise((r) => setTimeout(r, 20000 * (attempt + 1)));
       else break; // 4xx other than 429 → try next model
@@ -282,7 +283,7 @@ async function ask(user, system = SYSTEM) {
   if (GROQ) {
     const geminiErr = lastErr; // keep it: Groq retries below overwrite lastErr
     for (const model of await groqModels()) {
-      for (let attempt = 0; attempt < 2; attempt++) {
+      for (let attempt = 0; attempt < 4; attempt++) {
         const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
           method: 'POST',
           headers: { Authorization: `Bearer ${GROQ}`, 'Content-Type': 'application/json' },
@@ -296,10 +297,14 @@ async function ask(user, system = SYSTEM) {
           try { console.log(`  (Gemini failed → used Groq ${model}; last Gemini error: ${geminiErr})`); return { model: 'groq/' + model, out: JSON.parse(m ? m[0] : txt) }; }
           catch { lastErr = `groq ${model}: bad content`; continue; }
         }
-        const gErr = `groq ${model}: HTTP ${res.status} ${apiErr(await res.text())}`;
+        const gText = await res.text();
+        const gErr = `groq ${model}: HTTP ${res.status} ${apiErr(gText)}`;
         logErr(`Groq error — ${gErr}`);
         lastErr = gErr;
-        if (res.status === 429 || res.status >= 500) await new Promise((r) => setTimeout(r, 20000)); else break;
+        if (res.status === 413 || /request too large/i.test(gText)) break; // too big for this model's per-minute cap: waiting won't help
+        // Free tier is capped per minute (TPM): wait as long as Groq asks (retry-after header or "try again in 12.3s"), else 30 to 60 s.
+        const hint = Number(res.headers?.get?.('retry-after')) || Number((gText.match(/try again in ([\d.]+)s/i) || [])[1]);
+        if (res.status === 429 || res.status >= 500) await new Promise((r) => setTimeout(r, Math.min(90, (hint || 30 * (attempt + 1)) + 2) * 1000)); else break;
       }
     }
   }
