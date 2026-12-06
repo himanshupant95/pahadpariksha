@@ -1,9 +1,10 @@
 // AI editor for the current-affairs feed.
 // Reads candidate headlines (src/data/news.json), sends the ones not yet reviewed to an LLM
 // and keeps only exam-worthy facts, rewritten as one-line Hindi exam points, in src/data/digest.json.
-// AI order (6 Dec 2026): 1) GitHub Models via the workflow's own GITHUB_TOKEN (free, needs `permissions: models: read`),
+// AI order (6 Dec 2026): 1) Cloudflare Workers AI through our Worker (free daily allocation; key derived from TELEGRAM_BOT_TOKEN),
 // 2) Google Gemini (free tier refused for this account since Dec 2026: fails fast with 403, kept in case it returns),
-// 3) Groq free tier. Env: GH_MODELS_TOKEN (= GITHUB_TOKEN), GEMINI_API_KEY, GROQ_API_KEY; any one is enough.
+// 3) Groq free tier (8k tokens/min). The fact-checker uses Groq, or another Workers AI model than the writer.
+// Env: TELEGRAM_BOT_TOKEN, GEMINI_API_KEY, GROQ_API_KEY; any one is enough. (GitHub Models was tried and is retired.)
 // Run: node scripts/digest-news.mjs
 import { fixPoint } from './hindi-fix.mjs';
 import { articleText, readable } from './article-text.mjs';
@@ -191,9 +192,9 @@ async function verify(list, writer = '') { // filters .sum/.details/.quiz in pla
     if (GROQ && !writer.startsWith('groq/')) { try { out = (await askGroq(user, VERIFY)).out; } catch (e) { console.log(`  verify (groq) failed: ${e.message}`); } }
     if (!out) { // fallback: another model than the writer
       const other = MODELS.filter((m) => m !== writer);
-      const keep = MODELS; MODELS = other; ghExclude = writer;
+      const keep = MODELS; MODELS = other; cfExclude = writer;
       try { out = (await ask(user, VERIFY)).out; } catch (e) { console.log(`  verify (fallback) failed: ${e.message}`); }
-      MODELS = keep; ghExclude = null;
+      MODELS = keep; cfExclude = null;
     }
     if (!out) { p.unverified = true; continue; } // shown as ⚠ in the owner's review
     const verdict = new Map((out.v || []).map((x) => [String(x.id).trim().toUpperCase(), x]));
@@ -247,59 +248,45 @@ let geminiDown = false; // set once Gemini runs out of daily quota: the rest of 
 const slow = new Set(); // Gemini models that timed out this run
 const gone = new Set(); // Gemini models that answered 404 (retired/renamed): skipped for the rest of this run
 const noEffort = new Set(); // Gemini models that reject reasoning_effort
-// GitHub Models (free, rate-limited per day; about 8k input tokens per request). Repo variable GH_MODELS can reorder or
-// replace the list, e.g. "openai/gpt-4.1-mini,openai/gpt-4o".
-const GHM_TOKEN = process.env.GH_MODELS_TOKEN;
-const GH_MODELS = (process.env.GH_MODELS || 'openai/gpt-4.1-mini,openai/gpt-4o-mini,openai/gpt-4o').split(',').map((x) => x.trim()).filter(Boolean);
-const ghGone = new Set(); // models out of daily quota / unknown / refused this run
-let ghDown = !GHM_TOKEN;
-let ghExclude = null; // the fact-checker must not be the writer model
-async function askGitHub(user, system) {
+// Cloudflare Workers AI (free 10,000 neurons/day on the owner's Cloudflare account), reached through our own Worker's /ai
+// endpoint (cloudflare/telegram-worker.js, AI binding), so no Cloudflare API token is needed. The Worker checks a key derived
+// from TELEGRAM_BOT_TOKEN, which both sides already have. A night's edition uses roughly 2–3k neurons on gpt-oss-120b.
+const CF_WORKER = 'https://pahad-telegram.himanshu-pant-professional.workers.dev';
+const CF_KEY = process.env.TELEGRAM_BOT_TOKEN ? createHash('sha256').update(`${process.env.TELEGRAM_BOT_TOKEN}:ai`).digest('hex') : '';
+const CF_MODELS = (process.env.CF_AI_MODELS || '@cf/openai/gpt-oss-120b,@cf/qwen/qwen3.8-27b,@cf/meta/llama-3.3-70b-instruct-fp8-fast').split(',').map((x) => x.trim()).filter(Boolean);
+const cfGone = new Set();
+let cfDown = !CF_KEY;
+let cfExclude = null; // the fact-checker must not be the writer model
+async function askCF(user, system) {
   let lastErr = '';
-  for (const model of GH_MODELS) {
-    if (ghDown) break;
-    if (ghGone.has(model) || 'github/' + model === ghExclude) continue;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const res = await fetch('https://models.github.ai/inference/chat/completions', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${GHM_TOKEN}`, 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ model, temperature: 0.1, max_tokens: 4000, response_format: { type: 'json_object' },
-          messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
-        signal: AbortSignal.timeout(150000),
-      }).catch((e) => ({ ok: false, status: 0, text: async () => String(e), headers: new Headers() }));
-      if (res.ok) {
-        const raw = await res.text();
-        let j = {}; try { j = JSON.parse(raw); } catch {}
-        const ch = j.choices?.[0] || {};
-        const txt = ch.message?.content ?? '';
+  for (const model of CF_MODELS) {
+    if (cfDown) break;
+    if (cfGone.has(model) || 'cf/' + model === cfExclude) continue;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const res = await fetch(`${CF_WORKER}/ai`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Key': CF_KEY },
+        body: JSON.stringify({ model, temperature: 0.1, max_tokens: 6000, json: true, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+        signal: AbortSignal.timeout(240000),
+      }).catch((e) => ({ ok: false, status: 0, text: async () => String(e) }));
+      const raw = await res.text();
+      let j = {}; try { j = JSON.parse(raw); } catch {}
+      if (res.ok && j.ok) {
+        const txt = String(j.content || '');
         const m = txt.match(/\{[\s\S]*\}/);
-        try { return { model: 'github/' + model, out: JSON.parse(m ? m[0] : txt) }; }
-        catch {
-          lastErr = `github ${model}: bad content (finish: ${ch.finish_reason || '?'}${ch.message?.refusal ? ', refusal: ' + ch.message.refusal : ''}): ${(txt || raw).slice(0, 300)}`;
-          logErr(`GitHub Models error — ${lastErr}`);
-          if (ch.finish_reason === 'content_filter') break; // this request trips the provider's filter: the next model behaves the same way
-          continue;
-        }
+        try { return { model: 'cf/' + model, out: JSON.parse(m ? m[0] : txt) }; } catch { lastErr = `cf ${model}: bad content: ${txt.slice(0, 200)}`; logErr(`Workers AI error — ${lastErr}`); continue; }
       }
-      const body = await res.text();
-      lastErr = `github ${model}: HTTP ${res.status} ${apiErr(body)}`;
-      logErr(`GitHub Models error — ${lastErr}`);
-      if (res.status === 401 || res.status === 403) { if (/models/i.test(body) || res.status === 401) ghDown = true; else ghGone.add(model); break; } // no models permission
-      if (res.status === 404 || res.status === 400 && /unknown model|not found/i.test(body)) { ghGone.add(model); break; }
-      if (res.status === 413 || /tokens_limit_reached|too large|maximum context/i.test(body)) break; // request too big for this model: try the next
-      if (res.status === 429) {
-        const wait = Number(res.headers.get('retry-after')) || 0;
-        if (!wait || wait > 90 || /per day|daily|UserByModelByDay/i.test(body)) { ghGone.add(model); break; } // daily quota used up
-        await new Promise((r) => setTimeout(r, (wait + 2) * 1000)); continue;
-      }
-      if (res.status === 0 || res.status >= 500) { await new Promise((r) => setTimeout(r, 15000 * (attempt + 1))); continue; }
-      break;
+      lastErr = `cf ${model}: HTTP ${res.status} ${(j.error || raw).toString().slice(0, 300)}`;
+      logErr(`Workers AI error — ${lastErr}`);
+      if (res.status === 403 || res.status === 503) { cfDown = true; break; } // bad key / no AI binding
+      if (/daily|neuron|allocation|quota|4006/i.test(lastErr)) { cfDown = true; break; } // free daily allocation used up
+      if (res.status === 0 || res.status >= 500) { await new Promise((r) => setTimeout(r, 10000)); continue; }
+      cfGone.add(model); break; // model refused this request (unknown model, too long…): try the next one
     }
   }
-  throw new Error(lastErr || 'GitHub Models unavailable');
+  throw new Error(lastErr || 'Workers AI unavailable');
 }
 async function ask(user, system = SYSTEM) {
-  if (!ghDown) { try { return await askGitHub(user, system); } catch (e) { logErr(`GitHub Models failed → next AI (${e.message})`); } }
+  if (!cfDown) { try { return await askCF(user, system); } catch (e) { logErr(`Workers AI failed → next AI (${e.message})`); } }
   let lastErr = geminiDown ? 'Gemini unavailable earlier this run' : 'no Gemini model';
   for (const model of (geminiDown ? [] : [...MODELS.filter((m) => !slow.has(m)), ...MODELS.filter((m) => slow.has(m))])) { // models that timed out earlier in this run go last
     if (gone.has(model)) continue;
@@ -380,10 +367,10 @@ async function groqModels() { // prefer the big open models; picked at run time 
   return _groq;
 }
 
-if (!KEY && !GHM_TOKEN && !GROQ) { console.log('digest: no AI configured (GH_MODELS_TOKEN / GEMINI_API_KEY / GROQ_API_KEY) — skipping AI step'); await writeFile('new-digest.json', JSON.stringify({ added: 0, calls: 0, errors: [] })); process.exit(0); }
+if (!KEY && !CF_KEY && !GROQ) { console.log('digest: no AI configured (TELEGRAM_BOT_TOKEN for Workers AI / GEMINI_API_KEY / GROQ_API_KEY) — skipping AI step'); await writeFile('new-digest.json', JSON.stringify({ added: 0, calls: 0, errors: [] })); process.exit(0); }
 if (KEY) MODELS = await pickModels().catch((e) => { console.log(`gemini: ${e.message}`); return []; });
 if (!MODELS.length) geminiDown = true;
-console.log('models:', [...(GHM_TOKEN ? GH_MODELS.map((m) => 'github/' + m) : []), ...MODELS, ...(GROQ ? ['groq (backup)'] : [])].join(', '));
+console.log('models:', [...(CF_KEY ? CF_MODELS.map((m) => 'cf/' + m) : []), ...MODELS, ...(GROQ ? ['groq (backup)'] : [])].join(', '));
 const news = JSON.parse(await readFile(NEWS, 'utf8')).items;
 const dg = JSON.parse(await readFile(DIGEST, 'utf8').catch(() => '{"reviewed":[],"points":[]}'));
 const reviewed = new Set(dg.reviewed);

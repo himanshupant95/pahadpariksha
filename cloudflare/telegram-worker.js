@@ -33,6 +33,8 @@
 //     approved at once and the person gets the welcome privately. Plain joins of a public channel can't be greeted:
 //     Telegram does not let a bot message anyone who has not started it.
 //   The owner (CHAT_ID) keeps every review command; owner /start shows the student menu too.
+// Free AI for the nightly current affairs (added 6 Dec 2026): POST /ai with header X-Key = sha256(BOT_TOKEN + ':ai'),
+// body {model, messages, max_tokens, temperature, json} → {ok, content}. Uses the Workers AI binding AI (free 10,000 neurons/day).
 // Score collector for the answer-key / cutoff pages (/answer-key/<exam>/, added 6 Dec 2026). Needs a D1 database bound as SCORES
 // (Settings → Bindings → D1); the table is created on first use. Without the binding the pages simply hide the live section.
 //   POST /scores  body {exam, score, cat}  → one anonymous entry per exam per device (a hash, no IP is stored); resubmitting replaces it
@@ -112,6 +114,32 @@ async function handleScores(req, env, url, ctx) {
   const res = sjson(req, body, 200, { 'Cache-Control': 'public, max-age=60' });
   ctx?.waitUntil?.(cache.put(ck, res.clone()));
   return res;
+}
+
+// ---- Workers AI relay for scripts/digest-news.mjs ----
+const AI_MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b', '@cf/qwen/qwen3.8-27b', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/google/gemma-4-26b-a4b-it', '@cf/mistralai/mistral-small-3.1-24b-instruct'];
+async function handleAI(req, env) {
+  const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
+  if (req.method !== 'POST') return json({ ok: false, error: 'POST only' }, 405);
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${env.BOT_TOKEN}:ai`));
+  const want = [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  if (!env.BOT_TOKEN || req.headers.get('X-Key') !== want) return json({ ok: false, error: 'bad key' }, 403);
+  if (!env.AI) return json({ ok: false, error: 'AI binding missing' }, 503);
+  const b = await req.json().catch(() => ({}));
+  const model = AI_MODELS.includes(b.model) ? b.model : AI_MODELS[0];
+  const messages = (b.messages || []).filter((m) => m && typeof m.content === 'string').slice(0, 20);
+  if (!messages.length) return json({ ok: false, error: 'no messages' }, 400);
+  const input = { messages, max_tokens: Math.min(Number(b.max_tokens) || 4000, 8000), temperature: Number.isFinite(b.temperature) ? b.temperature : 0.1 };
+  if (b.json) input.response_format = { type: 'json_object' };
+  let r;
+  try { r = await env.AI.run(model, input); }
+  catch (e) {
+    if (input.response_format) { try { delete input.response_format; r = await env.AI.run(model, input); } catch (e2) { return json({ ok: false, error: String(e2.message || e2) }, 502); } } // some models reject JSON mode
+    else return json({ ok: false, error: String(e.message || e) }, 502);
+  }
+  let content = r?.response ?? r?.choices?.[0]?.message?.content ?? r?.output_text ?? (Array.isArray(r?.output) ? r.output.flatMap((o) => o.content || []).map((c) => c.text || '').join('') : '');
+  if (content && typeof content === 'object') content = JSON.stringify(content);
+  return json({ ok: true, model, content: String(content || ''), usage: r?.usage || null });
 }
 
 // ---- student bot ----
@@ -305,6 +333,7 @@ export default {
     }
 
     if (url.pathname === '/scores') return handleScores(req, env, url, ctx);
+    if (url.pathname === '/ai') return handleAI(req, env);
 
     // scheduler check: shows what the cron would start, without starting anything
     if (url.pathname === '/cron') {
