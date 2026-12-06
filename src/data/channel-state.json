@@ -1,6 +1,6 @@
 {
- "daily": "2026-12-04",
- "weekly": "",
+ "daily": "2026-12-05",
+ "weekly": "2026-w49",
  "monthly": "2026-11",
  "quiz": "2026-12-05",
  "quizPosted": [
@@ -19,7 +19,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 1,
+  "no": 2,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -30,8 +30,18 @@
    "upper-pcs-2025-pre#24",
    "upper-pcs-2025-pre#25",
    "upper-pcs-2025-pre#26",
-   "upper-pcs-2025-pre#27"
+   "upper-pcs-2025-pre#27",
+   "upper-pcs-2025-pre#44",
+   "upper-pcs-2025-pre#46",
+   "upper-pcs-2025-pre#47",
+   "upper-pcs-2025-pre#48",
+   "upper-pcs-2025-pre#49",
+   "upper-pcs-2025-pre#50",
+   "upper-pcs-2025-pre#51",
+   "upper-pcs-2025-pre#64",
+   "upper-pcs-2025-pre#65",
+   "upper-pcs-2025-pre#67"
   ],
-  "done": "2026-12-05"
+  "done": "2026-12-06"
  }
 }
