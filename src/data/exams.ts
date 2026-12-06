@@ -45,6 +45,7 @@ export const LSS_UNITS: LssUnit[] = [
     { t: 'मासिक टेस्ट और PDF: नवंबर 2026', d: '90 प्रश्न UKPSC स्तर के, कथन-आधारित और सुमेलन, साथ में 35 पेज की PDF', href: '/current-affairs/abhyas/2026-11/', tag: 'करेंट' },
     { t: 'UKPSC प्रश्नपत्रों से निकले तथ्य', d: 'हाल के पेपरों में आए उत्तराखंड के ख़ास तथ्य, स्रोत सहित', href: '/gk/uttarakhand-pariksha-tathya/', tag: 'परीक्षा-तथ्य' },
     { t: 'उत्तराखंड वर्ष 2025-26', d: 'बजट, सूचकांक, कानून, नियुक्तियाँ और प्रमुख घटनाएँ', href: '/gk/uttarakhand-varsh-2025-26/', tag: 'वर्ष की समीक्षा' },
+    { t: 'पहली बार, दिवस और संस्थान', d: 'राज्य के पहले व्यक्ति, विशेष दिवस, संस्थान, अभियान और जनगणना 2011 के अनंतिम बनाम अंतिम आँकड़े', href: '/gk/uttarakhand-pratham-sansthan-niti/', tag: 'तथ्य' },
   ] },
   { id: 'ikai-6', n: '6', name: 'उत्तराखंड का इतिहास', syl: 'प्रागैतिहासिक काल से राज्य निर्माण तक, समाज सुधार आंदोलन', cards:
     HCH.map((c) => ({ t: c.title, d: `${c.period}: ${c.hook}`, href: c.live ? chapterHref(c) : undefined, tag: `इतिहास, अध्याय ${c.part}` })).concat([{ t: 'प्रमुख विभूतियाँ', d: 'स्वतंत्रता सेनानी, वीर, आंदोलनकारी, पर्यावरणविद, खिलाड़ी, साहित्यकार: 60+ व्यक्तित्व चित्रों सहित', href: '/gk/uttarakhand-vibhutiyan/', tag: 'व्यक्तित्व' }]) },
@@ -66,6 +67,7 @@ export const LSS_UNITS: LssUnit[] = [
     { t: 'सभी 29 GI टैग', d: 'उत्पाद, ज़िले और वर्ष', href: '/gk/uttarakhand-arthvyavastha/#gi', tag: 'अर्थव्यवस्था' },
     { t: 'उत्तराखंड में शिक्षा', d: 'बोर्ड, 11 राज्य विश्वविद्यालय, IIT, NIT, IIM, AIIMS, शोध संस्थान, NEP और नई पहलें', href: '/gk/uttarakhand-shiksha/', tag: 'शिक्षा' },
     { t: 'प्रमुख योजनाएँ 2000-2026', d: 'राज्य सरकार की योजनाएँ: लाभ और पात्रता', href: '/gk/uttarakhand-yojanayen/', tag: 'योजनाएँ' },
+    { t: 'परियोजनाएँ: जलविद्युत, बाँध, परिवहन', d: '19 चालू जलविद्युत केंद्र नदी, ज़िला और संस्था सहित, निर्माणाधीन परियोजनाएँ, बाँध-बैराज', href: '/gk/uttarakhand-pariyojanayen/', tag: 'संसाधन' },
     { t: 'कृषि मंडियाँ और विपणन', d: 'मंडी अधिनियम 2011, मंडी परिषद रुद्रपुर, e-NAM', href: '/geography/agriculture-land-use/#mandi', tag: 'भूगोल, अध्याय 10' },
     ...geo(['resources-industries']),
   ] },
