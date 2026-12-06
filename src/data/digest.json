@@ -1090,9 +1090,415 @@
   "a6f62d78869e",
   "49af4b765bb6",
   "abfce7177196",
-  "9b00f24c31f6"
+  "9b00f24c31f6",
+  "85f3efa46bc1",
+  "d2e9adfdd043",
+  "dfeff540daab",
+  "fd4c21baeea5",
+  "9ecc5b5120f4",
+  "9f628a29b0f7",
+  "9bfc2e346299",
+  "d0cd3d479781",
+  "25abb5bef2d2",
+  "ae000790db83",
+  "92ef36c58a6e",
+  "fd05b0c76712",
+  "56cceb39005f",
+  "c6d1b63496bd",
+  "7a725b409783",
+  "e63ac65eda56",
+  "a9653f5a2171",
+  "4151a296fefb",
+  "d0cc8d9524f4",
+  "56514b2e4e4f",
+  "9e007576f324",
+  "6080d48a29e7",
+  "3af3cd576cac",
+  "f885c030d00c",
+  "ed4989e404de",
+  "5e65a52aaa5c",
+  "4f497c83b68f",
+  "c723506b5bca",
+  "7862b9f07d81",
+  "d4ae1064e4eb",
+  "9f0663231506",
+  "382a48088a07",
+  "66161ade6d68",
+  "584951c6e008",
+  "b754cbb0e607",
+  "e7e770fc423e",
+  "1d3f48081333",
+  "82c76153b085",
+  "dc1b09b5e89e",
+  "e4e062662d4e",
+  "b8b6e516f1b9"
  ],
  "points": [
+  {
+   "id": "0a453473e8",
+   "date": "2026-12-06",
+   "fact": "PM आवास योजना 2.0 के तहत उत्तराखंड में 50,000 नए आवास बनेंगे।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "PM आवास योजना 2.0",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड को मिलेगी बड़ी सौगात, पीएम आवास योजना 2.0 में मिलेंगे 50 हजार नए आवास",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDY0VWs1d2hmbTZ3aU5CWTkyQzRYbFkxN2hWQzIxMnEzTGQ1NHRjX0dmaXhDVUR5UkJKbXFZVTNlWmdqd2hibHJ3dEhNaW4zTTU2QlBxZkRPcHRkVkdacHBKYS1pSkVISXd0aUVfNWFjTmE2eG04Q01UazhmYzFsZHoycVpaYWNIZGNTVXc3QVJuME1TVTRVZ245Vm1vT2doM0p3TWplSTlpNlFSLVZ1aTdjVlZaYV94aU1xQw?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "कुल पात्र",
+     "v": "1.91 लाख पात्र परिवार"
+    },
+    {
+     "k": "भुगतान राशि",
+     "v": "प्रत्येक लाभार्थी को कुल 1.20 लाख रुपये"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "शहरी गरीबों को किफायती आवास प्रदान करना",
+     "t": "g"
+    }
+   ],
+   "sum": "प्रधानमंत्री आवास योजना 2.0 के तहत उत्तराखंड में 50,000 नए घर बनाए जाएंगे, जिससे पात्र परिवारों को आवास मिलेगा।",
+   "quiz": {
+    "q": "PM आवास योजना 2.0 के तहत उत्तराखंड में कितने नए आवास बनेंगे?",
+    "a": "50,000"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "35261e7195",
+   "date": "2026-12-06",
+   "fact": "SASCI 2026-27 'प्राइड ऑफ हिल्स' भाग‑X के तहत उत्तराखंड को 1,176.40 करोड़ रुपये की दूसरी किस्त स्वीकृत हुई।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "SASCI प्राइड ऑफ हिल्स",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड की विकास परियोजनाओं के लिए ₹1,176.40 करोड़ की दूसरी किस्त स्वीकृत, मुख्यमंत्री धामी ने प्रधानमंत्री का जताया आभार",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOQWxwalZDZ1NVLUt1SDd0WkpRcDV4Q3BuUVJqSVRTM2xyLU5KeE5PcGZLS2c3bFRUbTBUbkZhVVJYT0psd28zVmRma1g5TUs4M1dLeU15dEQ2VVotZzNlNkJzczhmUjZ1WjI2MkdYRU5CR0UzYUR0UVUwVlZMdUhwb0pJT1ZfY0d3bGY2ZHc2UzlqU1ppUkszcmNUNXM2c1JXRDgyQ2liX3VzME1kNFkyMjNfY3lTTVhVWUFHQWRQLTkzVHZKYWVnOUhKSm5CYVcwV1J6SzdkVHpJZndneVJ6WFRmYlc4NllkQkI0Nmt6R1o3akd2OTVxWG9mWUFyOEV6aDNaOUp2QjhHb3RNa3Y1SU41djV6a1I0R0YwcUdR?oc=5",
+     "source": "liveskgnews"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "मुख्यमंत्री",
+     "v": "धामी ने प्रधानमंत्री को आभार व्यक्त किया"
+    }
+   ],
+   "quiz": {
+    "q": "SASCI 2026-27 'प्राइड ऑफ हिल्स' भाग‑X के तहत उत्तराखंड को स्वीकृत दूसरी किस्त की राशि कितनी है?",
+    "a": "1,176.40 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "e63009d43d",
+   "date": "2026-12-06",
+   "fact": "हरिद्वार ने पुलिस वैज्ञानिक अनुसंधान में 6 में से 2 श्रेणियों में प्रथम स्थान प्राप्त किया।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 2,
+   "tag": "हरिद्वार पुलिस विज्ञान प्रथम",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar News: पुलिस वैज्ञानिक अनुसंधान में हरिद्वार ने मारी बाजी, छह में से दो में प्रथम",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/haridwar-wins-in-police-scientific-research-first-in-two-out-of-six-haridwar-news-c-35-1-sdrn1005-157527-2026-12-06",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "प्रतिभागी संख्या",
+     "v": "कुल 10 टीमों के 66 प्रतिभागियों ने प्रतियोगिता में भाग लिया"
+    },
+    {
+     "k": "आयोजन स्थल",
+     "v": "प्रतियोगिता 40वीं वाहिनी पीएसी परिसर में आयोजित हुई"
+    },
+    {
+     "k": "मुख्य अतिथि",
+     "v": "सेना नायक आयुष अग्रवाल ने विजेताओं को सम्मानित किया"
+    },
+    {
+     "k": "अन्य विजेता",
+     "v": "40वीं वाहिनी पीएसी ने फोटोग्राफी और कंप्यूटर में प्रथम स्थान प्राप्त किया"
+    },
+    {
+     "k": "भौगोलिक स्थिति",
+     "v": "हरिद्वार उत्तराखंड के हरिद्वार जिले में स्थित है",
+     "t": "g"
+    },
+    {
+     "k": "धार्मिक महत्व",
+     "v": "हरिद्वार गंगा नदी के तट पर स्थित पवित्र शहर है",
+     "t": "g"
+    }
+   ],
+   "sum": "हरिद्वार पुलिस ने 6 श्रेणियों में से वैज्ञानिक अनुसंधान और एंटी‑सबोटाज में प्रथम स्थान हासिल किया, जिससे उनकी तकनीकी दक्षता सिद्ध हुई।",
+   "depth": "article"
+  },
+  {
+   "id": "5a576775f4",
+   "date": "2026-12-06",
+   "fact": "पिथौरागढ़ में 60 से अधिक गांवों के लिए केंद्र ने 20 नई सड़क परियोजनाओं की स्वीकृति दी।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "पिथौरागढ़ रोड परियोजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पिथौरागढ़ के 60 से ज्यादा गांव भरेंगे रफ्तार, केंद्र से मिली 20 सड़कों की सौगात - gangolihat road construction centre approves 20 new projects",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XQzZqcEtoQUYwa2VxRXE1LUlXZGFRU1hDYnJMcnJhZlVhX1FzZC13NUQxUTRlSWpyam96eHdLcHdlY0I3VWVmMDg3RzlzLUZjcU9jVldIMzl1ZG9mTXNZOUFURUt1QzJRZWc4UGh3?oc=5",
+     "source": "Head Topics"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "स्वीकृति निकाय",
+     "v": "गंगोलिहाट रोड कंस्ट्रक्शन सेंटर ने परियोजनाओं को मंजूरी दी"
+    },
+    {
+     "k": "स्थान",
+     "v": "पिथौरागढ़ उत्तराखंड के उत्तर‑पूर्वी भाग में स्थित एक जिला है",
+     "t": "g"
+    },
+    {
+     "k": "सीमा",
+     "v": "पिथौरागढ़ की सीमा नेपाल और चीन (तिब्बत) से लगती है",
+     "t": "g"
+    }
+   ],
+   "sum": "केंद्र ने पिथौरागढ़ में 60 से अधिक गांवों को जोड़ने के लिये 20 नई सड़क परियोजनाओं को मंजूरी दी, जिससे क्षेत्रीय कनेक्टिविटी में सुधार होगा।",
+   "quiz": {
+    "q": "पिथौरागढ़ में केंद्र द्वारा स्वीकृत नई सड़क परियोजनाओं की संख्या कितनी है?",
+    "a": "20"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "0926259e24",
+   "date": "2026-12-06",
+   "fact": "अल्मोड़ा के मेलाडूंगरी में नया स्वरूप हेलीपैड तैयार किया जाएगा।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "मेलाडूंगरी हेलीपैड",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Almora News: मेलाडूंगरी हेलीपैड नए स्वरूप में नजर आएगा",
+     "link": "https://www.amarujala.com/uttarakhand/almora/meladungri-helipad-will-appear-in-a-new-look-garud-news-c-231-1-bgs1001-129796-2026-12-06",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "कुल लागत",
+     "v": "53.25 लाख रुपये"
+    },
+    {
+     "k": "सुरक्षा फेंसिंग",
+     "v": "500 मीटर लंबी चैन लिंक फेंसिंग"
+    },
+    {
+     "k": "नवीन सुविधाएँ",
+     "v": "आधुनिक वेटिंग रूम, एटीएफ कक्ष, प्रवेश द्वार, गार्ड रूम"
+    },
+    {
+     "k": "क्रियान्वयन एजेंसी",
+     "v": "ग्रामीण निर्माण विभाग"
+    },
+    {
+     "k": "विभाग का कार्य",
+     "v": "ग्रामीण निर्माण विभाग ग्रामीण बुनियादी ढाँचे के निर्माण के लिये जिम्मेदार है",
+     "t": "g"
+    }
+   ],
+   "sum": "मेलाडूंगरी हेलीपैड को आधुनिक सुविधाओं के साथ नया रूप दिया जा रहा है, जिसमें 53.25 लाख रुपये खर्च हो रहे हैं।",
+   "quiz": {
+    "q": "मेलाडूंगरी हेलीपैड के नवीनीकरण में कुल कितना खर्च किया जा रहा है?",
+    "a": "53.25 लाख रुपये"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "ef06caba1c",
+   "date": "2026-12-06",
+   "fact": "सीएम धामी ने पिथौरागढ़ के मुनस्यारी महोत्सव में 12 विकास परियोजनाओं की आधारशिला रखी।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "मुनस्यारी 12 परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पिथौरागढ़: 'मुनस्यारी महोत्सव' में पहुंचे सीएम धामी, हुआ भव्य स्वागत, कई परियोजनाओं की रखी आधारशिला",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/pithoragarh-cm-dhami-arrives-at-munsyari-mahotsav-lays-the-foundation-stone-for-several-projects-2026-12-06",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "CM Dhami lays foundation stone for 12 projects in Uttarakhand's Pithoragarh",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUHUzT1JBQm9DZ3prYWE3d1RwY0NuNnhYbWFIZGt3TVdCa2JwZV9CNl9obDJhSzJNRFhCTW1DZFJ3R3lraVRhV3dZTXh3R1dXdDZ5UDMwR2ZCTmNhOEpldi1YalpzT3Mxa3lma2ZpTjZKaTJOMkJHSGViUzJCeGp2dlVHTVp3QjBrQlFsdGhmZjgzcC1aNkdQanM3cnA4b0Y5dC1XSi14Vnc0eXVTMExPS3NmMDFOQUdpLXBUSUtjTTl0X1VzZDJfUnNNcG0zSGNSWGfSAdcBQVVfeXFMTWx3Nl9DUVFuZHdWVmhVMkdNdkRJVlAxVkZmaHl3d2hFckowVXgxWC1WeERlVnR2eVZGMGhtOFBiRU5xcVVfS0pSa2RhOWh5T2VSS05fdzZZMGUtTnllNmxQSkNiaGt1b0tZdTFPVUR3VFpoTlBudkh1ZVllR2ZCTDNGLVp2QWFadWhqSElRN0RiRWFPUzFITm9BYjNhazJCUFpoeGpZdHJ3a0M4c3l1REhrT3Z2cl90WGZVdTJpbFd4Z01aQVZQQlo2U1dPNlNnaDVNNkI0Q3c?oc=5",
+     "source": "The Week"
+    },
+    {
+     "title": "मुनस्यारी में CM धामी का बड़ा ऐलान, 25.74 करोड़ की 12 योजनाओं की रखी नींव, 5 नई घोषणाएं | News Track in...",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObzZIcUwtQTBiY0F1d2pQa1RVYjlkZXZsMDlxVDJWZDdzQ0c1Y0VCQ3pGNE94ZlhRZDhLU0t4Ungwc3g1emtEalcxeFZpYnctX0theDZTd2QxTVRmcFR0MmhneFQxRm9uTWRBam51MVgzbTcwT2FGN05qWEQ0dUs0RnNlQkJrSlZBZ01tYjhkWjZJMkVCY1hfNmhXX3RmbExKUVhieDhQdXNqdTM5UTJFOHFkR2ZmaHJJT0tqVi1KX1lMRVdNbHdiZGhtbmtoVDI4cXA4MdIB1AFBVV95cUxObzZIcUwtQTBiY0F1d2pQa1RVYjlkZXZsMDlxVDJWZDdzQ0c1Y0VCQ3pGNE94ZlhRZDhLU0t4Ungwc3g1emtEalcxeFZpYnctX0theDZTd2QxTVRmcFR0MmhneFQxRm9uTWRBam51MVgzbTcwT2FGN05qWEQ0dUs0RnNlQkJrSlZBZ01tYjhkWjZJMkVCY1hfNmhXX3RmbExKUVhieDhQdXNqdTM5UTJFOHFkR2ZmaHJJT0tqVi1KX1lMRVdNbHdiZGhtbmtoVDI4cXA4MQ?oc=5",
+     "source": "Newstrack"
+    },
+    {
+     "title": "पिथौरागढ़ के मुनस्यारी महोत्सव में शामिल हुए सीएम धामी, 25.74 करोड़ की विकास योजनाओं की दी सौगात- uttarakhand cm pushkar singh dhami attends munsiyari mahotsav pithoragarh inaugurates projects worth 25 crore",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNXJrT0NzVGVRQVp5endZVjREMGkxMXdZX2J1LWNVR08tQnllTjkzQkNDVUdtdTNic0FVb0pSUDU3TVVBdW4xUWhFblRpWVNkaDZpMHFFSUlVcmE4azBCQTNwc09RaEJjNzFDRkdWdUk1R0x6eE9zSTJaLXFiTU9JTVBLQkFWUUZNSGRBRlM5OFBZbXFiWFZ2Y05hcUxJS0YtdUFUTUNGTzYyUDRuYk1sN0xtbEtuYjYxcnVyMDdJTWlfUVpBLU9fNGN5eGdNcFQwZDZacVF1aFQxeUo3MjZ2SzBmVXNBZ295a1kxTHRZYi1lSlI0RGZ2SUx30gH6AUFVX3lxTFA1cmtPQ3NUZVFBWnl6d1lWNEQwaTExd1lfYnUtY1VHTy1CeWVOOTNCQ0NVR211M2JzQVVvSlJQNTdNVUF1bjFRaEVuVGlZU2RoNmkwcUVJSVVyYThrMEJBM3BzT1FoQmM3MUNGR1Z1STVHTHp4T3NJMlotcWJNT0lNUEtCQVZRRk1IZEFGUzk4UFltcWJYVnZjTmFxTElLRi11QVRNQ0ZPNjJQNG5iTWw3TG1sS25iNjFydXIwN0lNaV9RWkEtT180Y3l4Z01wVDBkNlpxUXVoVDF5SjcyNnZLMGZVc0Fnb3lrWTFMdFliLWVKUjREZnZJTHc?oc=5",
+     "source": "Newsnation",
+     "read": "https://www.amarujala.com/uttarakhand/pithoragarh/cm-dhami-inaugurates-munsyari-mahotsav-gifts-development-projects-worth-rs-26-crore-pithoragarh-news-c-230-1-alm1001-149649-2026-12-06"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "कुल लागत",
+     "v": "25.74 करोड़ रुपये"
+    },
+    {
+     "k": "महोत्सव सहायता",
+     "v": "15 लाख रुपये"
+    },
+    {
+     "k": "एक प्रमुख कार्य",
+     "v": "पिथौरागढ़‑झूलाघाट मोटर पुल को क्लास‑ए क्षमता में अपग्रेड किया जाएगा"
+    },
+    {
+     "k": "जिला परिचय",
+     "v": "पिथौरागढ़ जिला उत्तराखंड का एक पहाड़ी जिला है, जिला मुख्यालय पिथौरागढ़ शहर है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने मुनस्यारी महोत्सव में 12 विकास कार्यों की आधारशिला रखी, कुल लागत 25.74 करोड़ रुपये और महोत्सव के लिये 15 लाख रुपये सहायता दी।",
+   "quiz": {
+    "q": "मुनस्यारी महोत्सव में मुख्यमंत्री धामी ने कितनी विकास परियोजनाओं की आधारशिला रखी?",
+    "a": "12"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "20c1b61412",
+   "date": "2026-12-06",
+   "fact": "सीएम धामी ने उत्तराखंड में 5 एआई और डिजिटल परियोजनाओं का अनावरण किया।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 2,
+   "tag": "AI डिजिटल परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand News: CM Dhami Unveils 5 AI and Digital Projects, Focus on Jobs and Smart Governance",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNTc3YWl3UHhfaTZIc1k2aThBRGt2eTRPUy1IM2ltRjlTLUozUV9PaE43OVJsR19WV1NtbXV2NlJ0NFNlQnZwVHAwLTExNXBBbWd3dHRYRnU1akExa3JlSDdFbGZYZVVjQ0hfb1F0NlBCeFBuTHg2cDFZN3dZemtVZzBPSWIxNXB0WUI1ZUNlUWVSNDhmSUltWWxxMTc1OFZBZ2tIZ2FUX0plOUFMdTZYUTB0cHk1WEpua2lSVEItWkFOOHNTaElGUEVvSS03cXlMeFV0cDRqbGtYX0pWc09jaW9tT0RLcmxI0gHuAUFVX3lxTFBhLW1IRTlkRk9XcUhzX2pJX1NHWkNMOTd4Z1NadDRRZjA0M1o2Q3E3bWEwaWMzeUd1WFFEc2NVdUdEZUFUUHZXVWQ3LUxXOTk0VUJyb1U5bk5OSG44TDdlOW53OUx5d1ZYN0JrVFluWGh1N2pzSjhTZWktSHVZTEl0bU5YUnhJbktUdXFJOHl1TWtfa3hUWEJmeElvTFhPdmw3bkl0T2tqNW9va0RwSmdaUDlQbW9HeFFFS2Q4Vkd1R3h3a1RiR3AycFNyNS1FQlVnUWtGQUFRSmlBOTRCTWQzQTlIS0VxZEhGNXQwZGc?oc=5",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "घोषणा करने वाला",
+     "v": "मुख्यमंत्री पुश्कर सिंह धामी"
+    },
+    {
+     "k": "परियोजनाओं की संख्या",
+     "v": "पाँच"
+    },
+    {
+     "k": "मुख्य क्षेत्र",
+     "v": "कृत्रिम बुद्धिमत्ता और डिजिटल तकनीक"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "रोजगार सृजन और स्मार्ट गवर्नेंस"
+    },
+    {
+     "k": "मुख्यमंत्री का कार्यकाल",
+     "v": "पुश्कर सिंह धामी जुलाई 2021 से उत्तराखंड के मुख्यमंत्री",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने उत्तराखंड में पाँच नई एआई व डिजिटल योजनाएँ घोषित कीं, जिससे रोजगार सृजन और स्मार्ट प्रशासन को बढ़ावा मिलेगा।",
+   "quiz": {
+    "q": "उत्तarakंड में सीएम धामी द्वारा अनावरण किए गए एआई और डिजिटल परियोजनाओं की संख्या क्या है?",
+    "a": "पाँच"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "c8fdd2ed6d",
+   "date": "2026-12-06",
+   "fact": "त्रिभुवन सिंह बिष्ट को उत्तराखंड अंडर‑17 फुटबॉल टीम के कोच नियुक्त किया गया।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "त्रिभुवन सिंह बिष्ट कोच",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "त्रिभुवन सिंह बिष्ट उत्तराखंड की अंडर-17 टीम के कोच नियुक्त: ग्वालियर में 10 से 15 दिसंबर तक होगी 70वीं राष...",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRmVnTUMwdGlFbzZDNGtzcUV4OEdhbjNqU1hTUDVMU3RPRjU0ejBPNXU0eG9Xc25DSmI2S0RET2F0bEFPaWI2d2lIcGpMNW1MaFB4OFp0LWdjUm0tYlJqLTBqMzlYWmxwc1VBR1ZMR2xwRVlCbF9mSlZWSVU0SUxmdlVING9scXNDcFotVEJJSVdqd05QS3F5M2RzTE85cUVVSXBGZVdwVXZsUWpWWFlQZndlNnNjUllnUFpFbmozSTNMTllZdlBjQVFBZzM5d0VQak1NMjVzTErSAd4BQVVfeXFMTk1zU19MdVRGZlBDZVc0Y2tORlYxMVI4M2xWMTNMdHR0bmY2eXE5WHNzTW5yV292U3ZPcXFUVTBxREQ2UFZreXJKYTdjMDlqUzlyanhGRTZraFVVN1ZoV200NHZnTVNfekZieDdETEtFeVlMRDZpY1Q5UjBSQUZBdHBLRUExeUQ2aVNhcW5TSGxDQlRWTFFzYldrd21hX0lJc0oxd0VNZHhPNXFGVWNfQjdpSDVCTUpGN1VGaExIZkVGU0ZVYm5PelNDbi1paTFLQWJ1M1ZwYXZYbWNRVjZ3?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "आगामी प्रतियोगिता",
+     "v": "ग्वालियर में 10‑15 दिसंबर तक 70वीं राष्ट्रीय प्रतियोगिता"
+    },
+    {
+     "k": "अंडर‑17 परिभाषा",
+     "v": "अंडर‑17 फुटबॉल टीम में 16 वर्ष से कम आयु के खिलाड़ी होते हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "त्रिभुवन सिंह बिष्ट को उत्तराखंड की अंडर‑17 फुटबॉल टीम के कोच के रूप में नियुक्त किया गया, टीम ग्वालियर में होने वाले टूर्नामेंट की तैयारी करेगी।",
+   "quiz": {
+    "q": "त्रिभुवन सिंह बिष्ट को किस टीम के कोच के रूप में नियुक्त किया गया?",
+    "a": "उत्तarakंड अंडर‑17 फुटबॉल टीम"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "d4efa589b4",
+   "date": "2026-12-06",
+   "fact": "उत्तarakंड की तीन जोड़ियों ने राष्ट्रीय सब‑जूनियर बैडमिंटन चैंपियनशिप में कांस्य पदक जीते।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "बैडमिंटन कांस्य पदक",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड की तीन जोड़ियों ने कांस्य पदक जीते: राष्ट्रीय सब जूनियर बैडमिंटन चैंपियनशिप में अंडर-17 गर्ल्स और...",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3FadHplTGdEZkZqaWtXeG9BaFl0UWxjVmVyUloxSzgtQ05neHZtUnkxRE1xRGw1WmNveHBMd0RPWjdRWDFkcGQ2RGNtb3RONldEOFF6NldET2M0U0Z6UUUxbnFjWlRzeUJIbmdfc05IcG9mRjVILXpLR2hYMUoxUXk2S05OZWJXb3NWSmRHbVFSUHFBVmxhdktSU3hhLWNSbVBMeGV3LV9tQTU3U0IwaTdoWVdmZmtweGhFb2pUS1VTQWRzdzBPbkd4NTVRMUlmVGh5MWp30gHbAUFVX3lxTE9hbVg5ZEt3MXF6enFLTjB6aXg3eU83OFhEUXFkR1kxeGxYMzZ0ZG9nR2ZIRmZhbVJEemNhRW0yRkRfNV9NTGpmNkIzUHRGTXB4TG9lcUptVE5tbng4bEk3UnRfUy1kc0l2Zm5Jbmowb2RHU1hURXhKWGRpbkcyXzZhcXdHNmMtSVJjdzdFQW1tb2NaTU0xUlVNTk1nX2xoSWZ2MWxqZjR1U1FzamFveHZSNy1hUlEweWhQcEtqQm9BQmIxUjRuS2RDQ3JvbEJ5UUUyNGQ3YmpqWDVZMA?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-06T18:37:21.339Z",
+   "details": [
+    {
+     "k": "श्रेणी",
+     "v": "अंडर‑17 गर्ल्स"
+    }
+   ],
+   "sum": "उत्तarakंड की तीन जोड़ियों ने राष्ट्रीय सब‑जूनियर बैडमिंटन चैंपियनशिप में कांस्य पदक हासिल किए, जिससे राज्य की युवा खेल प्रतिभा का सम्मान हुआ।",
+   "quiz": {
+    "q": "उत्तarakंड की कितनी जोड़ियों ने राष्ट्रीय सब‑जूनियर बैडमिंटन चैंपियनशिप में कांस्य पदक जीते",
+    "a": "तीन"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "741f057ec9",
    "date": "2026-12-05",
@@ -8687,58 +9093,6 @@
    "depth": "article"
   },
   {
-   "id": "cb646ca43a",
-   "date": "2026-08-01",
-   "fact": "इंदिरा गांधी राष्ट्रीय वन अकादमी (IGNFA), देहरादून के 1 अगस्त 2026 के दीक्षांत समारोह में 111 प्रशिक्षु अधिकारी उत्तीर्ण हुए: भारतीय वन सेवा 2024 बैच के 109 परिवीक्षाधीन और भूटान के 2 अधिकारी।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "IGNFA दीक्षांत",
-   "model": "manual-backfill",
-   "refs": [
-    {
-     "title": "111 Forest Service Officers Graduate from IGNFA in Dehradun",
-     "link": "https://www.devdiscourse.com/article/law-order/3958431-111-forest-service-officers-graduate-from-ignfa-in-dehradun",
-     "source": "Devdiscourse"
-    },
-    {
-     "title": "Bhupender Yadav attends convocation ceremony of 111 IFS officer trainees (ANI)",
-     "link": "https://www.latestly.com/agency-news/india-news-dehradun-union-environment-minister-bhupender-yadav-attends-convocation-ceremony-of-111-ifs-officer-trainees-7541526.html",
-     "source": "LatestLY / ANI"
-    },
-    {
-     "title": "Bhupender Yadav Addresses Convocation of 2024 Indian Forest Service Batch at IGNFA",
-     "link": "https://ddindia.co.in/2026/08/bhupender-yadav-addresses-convocation-of-2024-indian-forest-service-batch-at-ignfa/",
-     "source": "DD India"
-    }
-   ],
-   "added": "2026-12-06T10:00:00.000Z",
-   "details": [
-    {
-     "k": "मुख्य अतिथि",
-     "v": "केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव"
-    },
-    {
-     "k": "स्थान",
-     "v": "वन अनुसंधान संस्थान (FRI) का दीक्षांत सभागार, देहरादून"
-    },
-    {
-     "k": "बैच",
-     "v": "2024-26, 20 महीने का प्रशिक्षण, 21 महिला अधिकारी"
-    },
-    {
-     "k": "तथ्य",
-     "v": "IGNFA भारतीय वन सेवा का प्रशिक्षण संस्थान है और देहरादून में है",
-     "t": "g"
-    }
-   ],
-   "sum": "देहरादून स्थित IGNFA से भारतीय वन सेवा का नया बैच सेवा में आया।",
-   "quiz": {
-    "q": "अगस्त 2026 में IGNFA से कितने प्रशिक्षु अधिकारी उत्तीर्ण हुए?",
-    "a": "111"
-   },
-   "depth": "article"
-  },
-  {
    "id": "f645bdc6eb",
    "date": "2026-08-01",
    "fact": "प्रवर्तन निदेशालय (ED) के देहरादून उप-आंचलिक कार्यालय ने 1 अगस्त 2026 को UKSSSC परीक्षा पेपर लीक मामले में धन शोधन निवारण अधिनियम (PMLA), 2002 के तहत आरोपी हाकम सिंह रावत की ₹63.30 लाख की संपत्ति अस्थायी रूप से कुर्क की।",
@@ -8787,6 +9141,58 @@
    "quiz": {
     "q": "अगस्त 2026 में ED ने UKSSSC पेपर लीक में कितनी संपत्ति कुर्क की?",
     "a": "₹63.30 लाख"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "cb646ca43a",
+   "date": "2026-08-01",
+   "fact": "इंदिरा गांधी राष्ट्रीय वन अकादमी (IGNFA), देहरादून के 1 अगस्त 2026 के दीक्षांत समारोह में 111 प्रशिक्षु अधिकारी उत्तीर्ण हुए: भारतीय वन सेवा 2024 बैच के 109 परिवीक्षाधीन और भूटान के 2 अधिकारी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "IGNFA दीक्षांत",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "111 Forest Service Officers Graduate from IGNFA in Dehradun",
+     "link": "https://www.devdiscourse.com/article/law-order/3958431-111-forest-service-officers-graduate-from-ignfa-in-dehradun",
+     "source": "Devdiscourse"
+    },
+    {
+     "title": "Bhupender Yadav attends convocation ceremony of 111 IFS officer trainees (ANI)",
+     "link": "https://www.latestly.com/agency-news/india-news-dehradun-union-environment-minister-bhupender-yadav-attends-convocation-ceremony-of-111-ifs-officer-trainees-7541526.html",
+     "source": "LatestLY / ANI"
+    },
+    {
+     "title": "Bhupender Yadav Addresses Convocation of 2024 Indian Forest Service Batch at IGNFA",
+     "link": "https://ddindia.co.in/2026/08/bhupender-yadav-addresses-convocation-of-2024-indian-forest-service-batch-at-ignfa/",
+     "source": "DD India"
+    }
+   ],
+   "added": "2026-12-06T10:00:00.000Z",
+   "details": [
+    {
+     "k": "मुख्य अतिथि",
+     "v": "केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव"
+    },
+    {
+     "k": "स्थान",
+     "v": "वन अनुसंधान संस्थान (FRI) का दीक्षांत सभागार, देहरादून"
+    },
+    {
+     "k": "बैच",
+     "v": "2024-26, 20 महीने का प्रशिक्षण, 21 महिला अधिकारी"
+    },
+    {
+     "k": "तथ्य",
+     "v": "IGNFA भारतीय वन सेवा का प्रशिक्षण संस्थान है और देहरादून में है",
+     "t": "g"
+    }
+   ],
+   "sum": "देहरादून स्थित IGNFA से भारतीय वन सेवा का नया बैच सेवा में आया।",
+   "quiz": {
+    "q": "अगस्त 2026 में IGNFA से कितने प्रशिक्षु अधिकारी उत्तीर्ण हुए?",
+    "a": "111"
    },
    "depth": "article"
   },
@@ -9309,5 +9715,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-06T04:03:46.413Z"
+ "updated": "2026-12-06T18:40:24.854Z"
 }
