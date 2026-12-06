@@ -268,9 +268,18 @@ async function askGitHub(user, system) {
         signal: AbortSignal.timeout(150000),
       }).catch((e) => ({ ok: false, status: 0, text: async () => String(e), headers: new Headers() }));
       if (res.ok) {
-        const txt = (await res.json().catch(() => ({}))).choices?.[0]?.message?.content ?? '';
+        const raw = await res.text();
+        let j = {}; try { j = JSON.parse(raw); } catch {}
+        const ch = j.choices?.[0] || {};
+        const txt = ch.message?.content ?? '';
         const m = txt.match(/\{[\s\S]*\}/);
-        try { return { model: 'github/' + model, out: JSON.parse(m ? m[0] : txt) }; } catch { lastErr = `github ${model}: bad content: ${txt.slice(0, 160)}`; continue; }
+        try { return { model: 'github/' + model, out: JSON.parse(m ? m[0] : txt) }; }
+        catch {
+          lastErr = `github ${model}: bad content (finish: ${ch.finish_reason || '?'}${ch.message?.refusal ? ', refusal: ' + ch.message.refusal : ''}): ${(txt || raw).slice(0, 300)}`;
+          logErr(`GitHub Models error — ${lastErr}`);
+          if (ch.finish_reason === 'content_filter') break; // this request trips the provider's filter: the next model behaves the same way
+          continue;
+        }
       }
       const body = await res.text();
       lastErr = `github ${model}: HTTP ${res.status} ${apiErr(body)}`;
