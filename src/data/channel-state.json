@@ -2,7 +2,7 @@
  "daily": "2026-12-05",
  "weekly": "2026-w49",
  "monthly": "2026-11",
- "quiz": "2026-12-05",
+ "quiz": "2026-12-06",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -15,7 +15,8 @@
   "nainital#8",
   "geo-climate#0",
   "uttarkashi#1",
-  "polity-special-laws#10"
+  "polity-special-laws#10",
+  "hindi-sandhi#3"
  ],
  "pyq": {
   "start": "2026-12-06",
