@@ -56,6 +56,8 @@ export const GET: APIRoute = () => {
     link('ज़िलों की तुलनात्मक तालिकाएँ', '/gk/uttarakhand-tulnatmak-talikayen/', 'Census 2011 and ISFR 2023 district rankings'),
     link('उत्तराखंड वर्ष 2025–26', '/gk/uttarakhand-varsh-2025-26/', 'year in review: economy, budget, laws, appointments'),
     link('उत्तराखंड की योजनाएँ', '/gk/uttarakhand-yojanayen/', 'state schemes 2000-2026'),
+    link('उत्तराखंड की परियोजनाएँ', '/gk/uttarakhand-pariyojanayen/', 'all 19 operating hydro stations (CEA 2026) with river, district, agency; projects under construction; dams and barrages'),
+    link('पहली बार, दिवस और संस्थान', '/gk/uttarakhand-pratham-sansthan-niti/', 'state firsts, special days, research institutions, campaigns, census 2011 provisional vs final'),
     link('पिछले प्रश्नपत्र (आधिकारिक उत्तर-कुंजी)', '/pyq/', 'UKPSC papers with official answer keys'),
     link('उत्तराखंड का मानचित्र', '/gk/uttarakhand-maps/', 'political and physical maps'),
     '',
