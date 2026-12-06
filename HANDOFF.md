@@ -428,3 +428,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Fixed error: Chilla HEP canal is from Pashulok (Virbhadra) barrage on the Ganga, not the Shakti canal (Shakti canal is Yamuna side, Asan barrage to Kulhal).
 - Added: Kumaon Parishad first session president (Jaidutt Joshi), Dandi marchers Jyotiram and Bhairav Dutt, Sin La pass, Doon as structural valleys, Himalaya extent (Nanga Parbat, Namcha Barwa), cross-links.
 - Not added (could not verify on reliable sources): Tehri state taxes (Paun-Tuti, Tihar), ornaments Tilhari/Dhagula, Samta newspaper year, Jwaladutt Joshi at 1886 Congress, mining policy 2001. Verify before adding.
+
+## 6 Dec 2026: Hindi chapters 7, 8, 9
+- Live: /hindi/varn-vichar/ (7: Hindi's development, upbhashas, Pahadi groups per Grierson, Constitution Part XVII, Devanagari, CHD 2024 standard alphabet 11+33+4+2, uccharan sthan, ghosh/pran), /hindi/vakya-parichay/ (8: tatva, uddeshya-vidhey, padbandh, upvakya, saral/sanyukt/mishra with yojak lists, ashrit types, 8 arth types, rupantaran), /hindi/patra-lekhan/ (9: OL Act 1963 s.3(3), OL Rules 1976 regions, 11 forms of communication per CSMOP/MCRHRDI, 4 letter specimens, noting/drafting, 24 admin terms, informal letter salutations).
+- Quizzes: src/data/quizzes/hindi-varn-vichar.json, hindi-vakya-parichay.json, hindi-patra-lekhan.json (15 each). Wired in quiz-index, related.ts, hindi.ts (live), llms.txt now lists the Hindi series.
+- hindi.css: `.vs-row .rp` (neutral full-width row for sentence conversions) and `.ltr-g/.ltr` letter specimen cards (h3 inside for heading order).
+- Remaining: chapter 10 (jansanchar-computer).

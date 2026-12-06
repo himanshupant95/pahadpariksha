@@ -6,6 +6,7 @@ import { DISTRICTS, SERIES, districtHref } from '../data/districts';
 import { CHAPTERS, HSERIES, chapterHref } from '../data/history';
 import { GCHAPTERS, GSERIES, gHref } from '../data/geography';
 import { PCHAPTERS, PSERIES, pHref } from '../data/polity';
+import { HCHAPTERS, HSERIES as HINDI, hHref } from '../data/hindi';
 
 const u = (path: string) => `${SITE.url}${path}`;
 const link = (title: string, path: string, note = '') => `- [${title}](${u(path)})${note ? `: ${note}` : ''}`;
@@ -60,6 +61,10 @@ export const GET: APIRoute = () => {
     link('पहली बार, दिवस और संस्थान', '/gk/uttarakhand-pratham-sansthan-niti/', 'state firsts, special days, research institutions, campaigns, census 2011 provisional vs final'),
     link('पिछले प्रश्नपत्र (आधिकारिक उत्तर-कुंजी)', '/pyq/', 'UKPSC papers with official answer keys'),
     link('उत्तराखंड का मानचित्र', '/gk/uttarakhand-maps/', 'political and physical maps'),
+    '',
+    '## सामान्य हिंदी (General Hindi)',
+    link(HINDI.name, HINDI.href, 'UKSSSC graduate-level General Hindi, chapter by chapter'),
+    ...HCHAPTERS.filter((c) => c.live).map((c) => link(`${c.part}. ${c.title}`, hHref(c), c.en)),
     '',
     '## Practice and tools',
     link('उत्तराखंड GK क्विज़', '/quiz/', 'free MCQ practice'),

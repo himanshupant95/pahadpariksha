@@ -18,9 +18,9 @@ export const HCHAPTERS: HChapter[] = [
   { part: 4, slug: 'muhavare-lokoktiyan', title: 'मुहावरे और लोकोक्तियाँ', syl: 'मुहावरे एवं लोकोक्तियाँ', hook: 'अंगों से जुड़े मुहावरे, 30 लोकोक्तियाँ, अर्थ और प्रयोग', icon: 'नौ दो ग्यारह', en: 'Idioms (muhavare) and proverbs (lokoktiyan)', live: true },
   { part: 5, slug: 'shabd-bhandar', title: 'शब्द-भंडार', syl: 'तत्सम, तद्भव, देशज, आगत, पर्यायवाची, विलोम, अनेकार्थी', hook: '45 तत्सम-तद्भव जोड़े, विदेशी शब्द, पर्याय, विलोम और एक शब्द', icon: 'शब्द', en: 'Vocabulary: word origins, synonyms, antonyms', live: true },
   { part: 6, slug: 'shabd-sanrachna', title: 'संज्ञा से क्रिया तक, उपसर्ग और प्रत्यय', syl: 'संज्ञा, सर्वनाम, विशेषण, क्रिया, लिंग, वचन, कारक, उपसर्ग, प्रत्यय', hook: 'पद के आठ भेद, आठ कारक, 22 उपसर्ग और कृत्-तद्धित प्रत्यय', icon: 'पद', en: 'Parts of speech, case, prefixes and suffixes', live: true },
-  { part: 7, slug: 'varn-vichar', title: 'हिंदी भाषा, देवनागरी और वर्ण-विचार', syl: 'भाषा, बोलियाँ, देवनागरी, वर्ण और ध्वनि', hook: 'हिंदी का विकास, पहाड़ी बोलियाँ और स्वर-व्यंजन', icon: 'क', en: 'Hindi language, Devanagari and phonetics' },
-  { part: 8, slug: 'vakya-parichay', title: 'वाक्य परिचय', syl: 'वाक्य की परिभाषा, अंग, प्रकार', hook: 'सरल, संयुक्त और मिश्र वाक्य', icon: 'वाक्य', en: 'Sentence types' },
-  { part: 9, slug: 'patra-lekhan', title: 'पत्र-लेखन और कार्यालयी हिंदी', syl: 'टिप्पण, प्रारूपण, विज्ञप्ति, सरकारी और अर्धसरकारी पत्र', hook: 'सरकारी पत्रों के प्रारूप और भेद', icon: 'पत्र', en: 'Letter writing and official Hindi' },
+  { part: 7, slug: 'varn-vichar', title: 'हिंदी भाषा, देवनागरी और वर्ण-विचार', syl: 'भाषा, बोलियाँ, देवनागरी, वर्ण और ध्वनि', hook: 'हिंदी का विकास, पहाड़ी बोलियाँ, मानक वर्णमाला और उच्चारण स्थान', icon: 'क', en: 'Hindi language, Devanagari and phonetics', live: true },
+  { part: 8, slug: 'vakya-parichay', title: 'वाक्य परिचय', syl: 'वाक्य की परिभाषा, अंग, प्रकार', hook: 'उद्देश्य-विधेय, उपवाक्य, सरल-संयुक्त-मिश्र और अर्थ के आठ भेद', icon: 'वाक्य', en: 'Sentence types', live: true },
+  { part: 9, slug: 'patra-lekhan', title: 'पत्र-लेखन और कार्यालयी हिंदी', syl: 'टिप्पण, प्रारूपण, विज्ञप्ति, सरकारी और अर्धसरकारी पत्र', hook: 'चार प्रारूप, 11 रूपों का अंतर, राजभाषा नियम और 24 प्रशासनिक शब्द', icon: 'पत्र', en: 'Letter writing and official Hindi', live: true },
   { part: 10, slug: 'jansanchar-computer', title: 'जनसंचार और हिंदी में कंप्यूटर', syl: 'जनसंचार के माध्यम, हिंदी में कंप्यूटर का अनुप्रयोग', hook: 'माध्यम, यूनिकोड और हिंदी टाइपिंग', icon: 'यूनिकोड', en: 'Mass media and Hindi computing' },
 ];
 
