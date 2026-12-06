@@ -21,7 +21,7 @@ export const HCHAPTERS: HChapter[] = [
   { part: 7, slug: 'varn-vichar', title: 'हिंदी भाषा, देवनागरी और वर्ण-विचार', syl: 'भाषा, बोलियाँ, देवनागरी, वर्ण और ध्वनि', hook: 'हिंदी का विकास, पहाड़ी बोलियाँ, मानक वर्णमाला और उच्चारण स्थान', icon: 'क', en: 'Hindi language, Devanagari and phonetics', live: true },
   { part: 8, slug: 'vakya-parichay', title: 'वाक्य परिचय', syl: 'वाक्य की परिभाषा, अंग, प्रकार', hook: 'उद्देश्य-विधेय, उपवाक्य, सरल-संयुक्त-मिश्र और अर्थ के आठ भेद', icon: 'वाक्य', en: 'Sentence types', live: true },
   { part: 9, slug: 'patra-lekhan', title: 'पत्र-लेखन और कार्यालयी हिंदी', syl: 'टिप्पण, प्रारूपण, विज्ञप्ति, सरकारी और अर्धसरकारी पत्र', hook: 'चार प्रारूप, 11 रूपों का अंतर, राजभाषा नियम और 24 प्रशासनिक शब्द', icon: 'पत्र', en: 'Letter writing and official Hindi', live: true },
-  { part: 10, slug: 'jansanchar-computer', title: 'जनसंचार और हिंदी में कंप्यूटर', syl: 'जनसंचार के माध्यम, हिंदी में कंप्यूटर का अनुप्रयोग', hook: 'माध्यम, यूनिकोड और हिंदी टाइपिंग', icon: 'यूनिकोड', en: 'Mass media and Hindi computing', live: true },
+  { part: 10, slug: 'jansanchar-computer', title: 'जनसंचार और हिंदी में कंप्यूटर', syl: 'जनसंचार के माध्यम, हिंदी में कंप्यूटर का अनुप्रयोग', hook: 'माध्यम, यूनिकोड, हिंदी टाइपिंग और AI', icon: 'यूनिकोड', en: 'Mass media and Hindi computing', live: true },
 ];
 
 export const hHref = (c: HChapter) => `/hindi/${c.slug}/`;
