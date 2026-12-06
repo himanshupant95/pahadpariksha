@@ -1,8 +1,10 @@
 // AI editor for the current-affairs feed.
 // Reads candidate headlines (src/data/news.json), sends the ones not yet reviewed to an LLM
-// (Google Gemini API, free tier, via its OpenAI-compatible endpoint), and keeps only exam-worthy
-// facts, rewritten as one-line Hindi exam points, in src/data/digest.json.
-// Needs env GEMINI_API_KEY (GitHub secret). Run: node scripts/digest-news.mjs
+// and keeps only exam-worthy facts, rewritten as one-line Hindi exam points, in src/data/digest.json.
+// AI order (6 Dec 2026): 1) GitHub Models via the workflow's own GITHUB_TOKEN (free, needs `permissions: models: read`),
+// 2) Google Gemini (free tier refused for this account since Dec 2026: fails fast with 403, kept in case it returns),
+// 3) Groq free tier. Env: GH_MODELS_TOKEN (= GITHUB_TOKEN), GEMINI_API_KEY, GROQ_API_KEY; any one is enough.
+// Run: node scripts/digest-news.mjs
 import { fixPoint } from './hindi-fix.mjs';
 import { articleText, readable } from './article-text.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
@@ -134,8 +136,8 @@ async function enrich(list) { // list: [{fact, day, q, qen, imp, titles:[], urls
     p.art = texts.sort((a, b) => b.length - a.length)[0] || '';
   }
   let n = 0;
-  for (let i = 0; i < list.length; i += 3) { // 3 points per call keeps the reply well inside the token limit
-    const part = list.slice(i, i + 3);
+  for (let i = 0; i < list.length; i += 2) { // 2 points per call keeps each request inside free-tier token limits (GitHub Models ~8k, Groq 8k/min)
+    const part = list.slice(i, i + 2);
     const user = part.map((p, k) => `POINT ${k + 1}: ${p.fact}\nDATE: ${p.day}\nDEPTH: ${p.art.length > 600 && (p.imp || 2) >= 3 ? 'full' : 'short'}\n` +
       `ARTICLE:\n${p.art || '(not available)'}\nRELATED HEADLINES:\n${p.ctx.map((t) => '- ' + t).join('\n') || '(none)'}`).join('\n\n=====\n\n');
     const { out } = await ask(user, ENRICH);
@@ -189,7 +191,9 @@ async function verify(list, writer = '') { // filters .sum/.details/.quiz in pla
     if (GROQ && !writer.startsWith('groq/')) { try { out = (await askGroq(user, VERIFY)).out; } catch (e) { console.log(`  verify (groq) failed: ${e.message}`); } }
     if (!out) { // fallback: another model than the writer
       const other = MODELS.filter((m) => m !== writer);
-      if (other.length) { const keep = MODELS; MODELS = other; try { out = (await ask(user, VERIFY)).out; } catch (e) { console.log(`  verify (gemini) failed: ${e.message}`); } MODELS = keep; }
+      const keep = MODELS; MODELS = other; ghExclude = writer;
+      try { out = (await ask(user, VERIFY)).out; } catch (e) { console.log(`  verify (fallback) failed: ${e.message}`); }
+      MODELS = keep; ghExclude = null;
     }
     if (!out) { p.unverified = true; continue; } // shown as ⚠ in the owner's review
     const verdict = new Map((out.v || []).map((x) => [String(x.id).trim().toUpperCase(), x]));
@@ -243,7 +247,50 @@ let geminiDown = false; // set once Gemini runs out of daily quota: the rest of 
 const slow = new Set(); // Gemini models that timed out this run
 const gone = new Set(); // Gemini models that answered 404 (retired/renamed): skipped for the rest of this run
 const noEffort = new Set(); // Gemini models that reject reasoning_effort
+// GitHub Models (free, rate-limited per day; about 8k input tokens per request). Repo variable GH_MODELS can reorder or
+// replace the list, e.g. "openai/gpt-4.1-mini,openai/gpt-4o".
+const GHM_TOKEN = process.env.GH_MODELS_TOKEN;
+const GH_MODELS = (process.env.GH_MODELS || 'openai/gpt-4.1-mini,openai/gpt-4o-mini,openai/gpt-4o').split(',').map((x) => x.trim()).filter(Boolean);
+const ghGone = new Set(); // models out of daily quota / unknown / refused this run
+let ghDown = !GHM_TOKEN;
+let ghExclude = null; // the fact-checker must not be the writer model
+async function askGitHub(user, system) {
+  let lastErr = '';
+  for (const model of GH_MODELS) {
+    if (ghDown) break;
+    if (ghGone.has(model) || 'github/' + model === ghExclude) continue;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const res = await fetch('https://models.github.ai/inference/chat/completions', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${GHM_TOKEN}`, 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ model, temperature: 0.1, max_tokens: 4000, response_format: { type: 'json_object' },
+          messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+        signal: AbortSignal.timeout(150000),
+      }).catch((e) => ({ ok: false, status: 0, text: async () => String(e), headers: new Headers() }));
+      if (res.ok) {
+        const txt = (await res.json().catch(() => ({}))).choices?.[0]?.message?.content ?? '';
+        const m = txt.match(/\{[\s\S]*\}/);
+        try { return { model: 'github/' + model, out: JSON.parse(m ? m[0] : txt) }; } catch { lastErr = `github ${model}: bad content: ${txt.slice(0, 160)}`; continue; }
+      }
+      const body = await res.text();
+      lastErr = `github ${model}: HTTP ${res.status} ${apiErr(body)}`;
+      logErr(`GitHub Models error — ${lastErr}`);
+      if (res.status === 401 || res.status === 403) { if (/models/i.test(body) || res.status === 401) ghDown = true; else ghGone.add(model); break; } // no models permission
+      if (res.status === 404 || res.status === 400 && /unknown model|not found/i.test(body)) { ghGone.add(model); break; }
+      if (res.status === 413 || /tokens_limit_reached|too large|maximum context/i.test(body)) break; // request too big for this model: try the next
+      if (res.status === 429) {
+        const wait = Number(res.headers.get('retry-after')) || 0;
+        if (!wait || wait > 90 || /per day|daily|UserByModelByDay/i.test(body)) { ghGone.add(model); break; } // daily quota used up
+        await new Promise((r) => setTimeout(r, (wait + 2) * 1000)); continue;
+      }
+      if (res.status === 0 || res.status >= 500) { await new Promise((r) => setTimeout(r, 15000 * (attempt + 1))); continue; }
+      break;
+    }
+  }
+  throw new Error(lastErr || 'GitHub Models unavailable');
+}
 async function ask(user, system = SYSTEM) {
+  if (!ghDown) { try { return await askGitHub(user, system); } catch (e) { logErr(`GitHub Models failed → next AI (${e.message})`); } }
   let lastErr = geminiDown ? 'Gemini unavailable earlier this run' : 'no Gemini model';
   for (const model of (geminiDown ? [] : [...MODELS.filter((m) => !slow.has(m)), ...MODELS.filter((m) => slow.has(m))])) { // models that timed out earlier in this run go last
     if (gone.has(model)) continue;
@@ -324,10 +371,10 @@ async function groqModels() { // prefer the big open models; picked at run time 
   return _groq;
 }
 
-if (!KEY) { console.log('digest: GEMINI_API_KEY not set — skipping AI step'); await writeFile('new-digest.json', JSON.stringify({ added: 0, calls: 0, errors: [] })); process.exit(0); }
-MODELS = await pickModels();
-console.log('models:', MODELS.join(', '));
-if (!MODELS.length) throw new Error('No Gemini Flash model available');
+if (!KEY && !GHM_TOKEN && !GROQ) { console.log('digest: no AI configured (GH_MODELS_TOKEN / GEMINI_API_KEY / GROQ_API_KEY) — skipping AI step'); await writeFile('new-digest.json', JSON.stringify({ added: 0, calls: 0, errors: [] })); process.exit(0); }
+if (KEY) MODELS = await pickModels().catch((e) => { console.log(`gemini: ${e.message}`); return []; });
+if (!MODELS.length) geminiDown = true;
+console.log('models:', [...(GHM_TOKEN ? GH_MODELS.map((m) => 'github/' + m) : []), ...MODELS, ...(GROQ ? ['groq (backup)'] : [])].join(', '));
 const news = JSON.parse(await readFile(NEWS, 'utf8')).items;
 const dg = JSON.parse(await readFile(DIGEST, 'utf8').catch(() => '{"reviewed":[],"points":[]}'));
 const reviewed = new Set(dg.reviewed);

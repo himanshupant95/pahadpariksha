@@ -477,3 +477,6 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Discussion group: each new member gets one welcome (previous one deleted). Bot must be a group admin.
 - Channel: plain joins can't be greeted (Telegram rule). Owner `/joinlink` creates an approval invite link; joins through it are approved instantly and greeted privately. Put that link on the site if wanted.
 - Hourly (minute 3, Cloudflare cron) the Worker makes sure the webhook receives callback_query/chat_member/chat_join_request and sets the bot's description and command list.
+
+## Current-affairs AI provider (6 Dec 2026)
+- Gemini's free tier is refused for this account (403 "free tier is not available for this project", also for new projects). `scripts/digest-news.mjs` now tries **GitHub Models first** (workflow's own GITHUB_TOKEN, `permissions: models: read`, env `GH_MODELS_TOKEN`; models `openai/gpt-4.1-mini`, `gpt-4o-mini`, `gpt-4o`, override with repo variable `GH_MODELS`), then Gemini (fails fast), then Groq. The fact-checker uses Groq, or another GitHub model than the writer. Enrichment goes 2 points per call to stay under ~8k-token request limits.
