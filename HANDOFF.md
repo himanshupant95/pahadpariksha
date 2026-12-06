@@ -456,11 +456,11 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 ## On-time scheduler (Cloudflare cron, 6 Dec 2026)
 - GitHub ran scheduled jobs hours late (notices tracker ~4×/day instead of every 30 min; 6 Dec contest started 7:22 PM instead of 10:07 AM).
 - `cloudflare/telegram-worker.js` now has a `scheduled()` handler. A Cloudflare Cron Trigger `* * * * *` checks the IST clock and fires `repository_dispatch` (existing `GH_TOKEN`, Contents: Read and write):
-  - `cron-notices` at :11 and :41 every hour
+  - `cron-notices` at 12:00 PM and 10:00 PM only (owner's choice: commission sites rarely change; no GitHub schedule for notices, so the Worker is its only timer)
   - `cron-news` at 12:11 PM (`mode: collect`) and 12:05 AM (`mode: edition`)
   - `cron-channel` at 8:07 AM, 12:37 PM, 6:13 PM
   - `cron-contest` on Sunday at 10:07 AM and 9:07 PM
-- The GitHub `schedule:` lines stay as safety nets (every job is a no-op when repeated).
+- The GitHub `schedule:` lines (except notices) stay as safety nets (every job is a no-op when repeated).
 - Check: `https://<worker>.workers.dev/cron?key=<WEBHOOK_SECRET>` lists today's slots without starting anything.
 - If GitHub refuses a dispatch, the Worker sends the owner one Telegram alert per day (KV key `cronerr:<date>`).
 - To change a time, edit `SCHEDULE` in the Worker and paste the code into the Cloudflare dashboard again.

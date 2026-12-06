@@ -17,8 +17,7 @@
 // GET /contest?key=<sha256(BOT_TOKEN + ':contest')>&polls=<id,id,…> returns the answers; &ensure=1 first
 // makes sure the webhook also receives poll_answer updates (no manual /setup needed after this change).
 //
-// On-time scheduler (added 6 Dec 2026): GitHub runs scheduled workflows hours late (notices tracker ran ~4×/day
-// instead of every 30 min; the 6 Dec contest started at 7:22 PM instead of 10:07 AM). Cloudflare Cron Triggers fire
+// On-time scheduler (added 6 Dec 2026): GitHub runs scheduled workflows hours late (notices tracker ran hours late; the 6 Dec contest started at 7:22 PM instead of 10:07 AM). Cloudflare Cron Triggers fire
 // on the minute, so this Worker now starts those workflows itself with repository_dispatch (same GH_TOKEN, no new
 // secret). The GitHub cron lines stay as safety nets; every job is already a no-op when repeated.
 // One-time: Worker → Settings → Triggers → Cron Triggers → add  * * * * *  (every minute).
@@ -32,7 +31,7 @@ const HELP = 'सुधार के आदेश (एक पंक्ति म
 // IST clock times (HH:MM) → repository_dispatch event_type (+ optional client_payload).
 // Each workflow file lists its event_type under on.repository_dispatch.types.
 const SCHEDULE = [
-  { at: (h, m) => m === 11 || m === 41, event: 'cron-notices' },                          // exam notices, every 30 min
+  { at: (h, m) => (h === 12 || h === 22) && m === 0, event: 'cron-notices' },            // exam notices: 12 PM and 10 PM only (commission sites rarely change)
   { at: (h, m) => h === 12 && m === 11, event: 'cron-news', payload: { mode: 'collect' } }, // headlines only
   { at: (h, m) => h === 0 && m === 5, event: 'cron-news', payload: { mode: 'edition' } },   // AI daily edition + deploy
   { at: (h, m) => (h === 8 && m === 7) || (h === 12 && m === 37) || (h === 18 && m === 13), event: 'cron-channel' }, // morning, PYQ, evening quiz
