@@ -1,6 +1,8 @@
 name: Exam notices tracker
 
 on:
+  repository_dispatch:
+    types: [cron-notices]   # on-time start from the Cloudflare Worker cron (cloudflare/telegram-worker.js)
   schedule:
     # every 30 min, off the busy :00/:30 marks (GitHub drops many top-of-hour scheduled runs)
     - cron: '11,41 * * * *'

@@ -6,6 +6,8 @@ name: Telegram channel autopost
 # Evening: one practice question as a Telegram quiz poll.
 # Second cron of each pair is a safety net: channel-state.json makes repeats a no-op.
 on:
+  repository_dispatch:
+    types: [cron-channel]   # on-time start from the Cloudflare Worker cron (cloudflare/telegram-worker.js)
   schedule:
     - cron: '37 2 * * *'   # 8:07 AM IST
     - cron: '13 4 * * *'   # 9:43 AM IST (safety net)

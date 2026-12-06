@@ -16,13 +16,65 @@
 // Telegram sends each answer here as a poll_answer update and it is kept in KV (60 days).
 // GET /contest?key=<sha256(BOT_TOKEN + ':contest')>&polls=<id,id,…> returns the answers; &ensure=1 first
 // makes sure the webhook also receives poll_answer updates (no manual /setup needed after this change).
+//
+// On-time scheduler (added 6 Dec 2026): GitHub runs scheduled workflows hours late (notices tracker ran ~4×/day
+// instead of every 30 min; the 6 Dec contest started at 7:22 PM instead of 10:07 AM). Cloudflare Cron Triggers fire
+// on the minute, so this Worker now starts those workflows itself with repository_dispatch (same GH_TOKEN, no new
+// secret). The GitHub cron lines stay as safety nets; every job is already a no-op when repeated.
+// One-time: Worker → Settings → Triggers → Cron Triggers → add  * * * * *  (every minute).
+// GET /cron?key=<WEBHOOK_SECRET> lists today's IST schedule and what fires now (nothing is started).
 
 const HELP = 'सुधार के आदेश (एक पंक्ति में एक; एक संदेश में कई भी चलेंगे):\n' +
   '/remove P2 — पूरा बिंदु हटाएँ\n/remove P2.3 — तथ्य हटाएँ\n/remove P2.Q — प्रश्न हटाएँ\n/edit P2 नया शीर्षक\n/edit P2.3 नया पाठ\n' +
   '/edit P2.S … — "क्या हुआ"\n/edit P2.Q … — प्रश्न\n/edit P2.A … — उत्तर\n/add P2 बजट: 450 करोड़ रुपये — नया तथ्य (कोई भी शीर्षक)\n/add P2 स्थायी पिरान कलियर: हरिद्वार ज़िला — 📚 स्थायी ज्ञान\n/ok — सब ठीक है\n' +
   'साइट लगभग 1–2 मिनट में अपडेट होती है; पूरा होने पर बॉट बताएगा।';
 
+// IST clock times (HH:MM) → repository_dispatch event_type (+ optional client_payload).
+// Each workflow file lists its event_type under on.repository_dispatch.types.
+const SCHEDULE = [
+  { at: (h, m) => m === 11 || m === 41, event: 'cron-notices' },                          // exam notices, every 30 min
+  { at: (h, m) => h === 12 && m === 11, event: 'cron-news', payload: { mode: 'collect' } }, // headlines only
+  { at: (h, m) => h === 0 && m === 5, event: 'cron-news', payload: { mode: 'edition' } },   // AI daily edition + deploy
+  { at: (h, m) => (h === 8 && m === 7) || (h === 12 && m === 37) || (h === 18 && m === 13), event: 'cron-channel' }, // morning, PYQ, evening quiz
+  { at: (h, m, d) => d === 0 && ((h === 10 && m === 7) || (h === 21 && m === 7)), event: 'cron-contest' }, // Sunday start / results
+];
+const istNow = (t = Date.now()) => { const d = new Date(t + 330 * 60e3); return { h: d.getUTCHours(), m: d.getUTCMinutes(), d: d.getUTCDay(), date: d.toISOString().slice(0, 10) }; };
+const due = (t) => { const { h, m, d } = istNow(t); return SCHEDULE.filter((s) => s.at(h, m, d)); };
+
+async function dispatch(env, event, payload = {}) {
+  const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/dispatches`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'pahadpariksha-cron-worker', 'Content-Type': 'application/json' },
+    body: JSON.stringify({ event_type: event, client_payload: { ...payload, source: 'cloudflare-cron' } }),
+  });
+  return r.status;
+}
+
 export default {
+  async scheduled(controller, env0, ctx) {
+    const env = Object.fromEntries(Object.entries(env0).map(([k, v]) => [k, typeof v === 'string' ? v.trim() : v]));
+    const jobs = due(controller.scheduledTime);
+    if (!jobs.length) return;
+    const failed = [];
+    for (const j of jobs) {
+      let status = await dispatch(env, j.event, j.payload).catch(() => 0);
+      if (status !== 204) status = await dispatch(env, j.event, j.payload).catch(() => 0); // one retry
+      console.log(`${j.event} ${JSON.stringify(j.payload || {})} -> ${status}`);
+      if (status !== 204) failed.push(`${j.event} (HTTP ${status})`);
+    }
+    // tell the owner, at most once a day, if GitHub refuses (expired GH_TOKEN etc.)
+    if (failed.length && env.BOT_TOKEN && env.CHAT_ID) {
+      const key = `cronerr:${istNow(controller.scheduledTime).date}`;
+      if (!env.CONTEST || !(await env.CONTEST.get(key))) {
+        if (env.CONTEST) await env.CONTEST.put(key, '1', { expirationTtl: 2 * 864e2 });
+        await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/sendMessage`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ chat_id: env.CHAT_ID, text: `⚠️ Cloudflare शेड्यूलर GitHub वर्कफ़्लो शुरू नहीं कर पाया: ${failed.join(', ')}। GH_TOKEN की समय-सीमा जाँचें। (GitHub के अपने cron बैकअप के रूप में चलते रहेंगे।)` }),
+        }).catch(() => {});
+      }
+    }
+  },
+
   async fetch(req, env0) {
     // values pasted into the dashboard often carry a stray space/newline — trim them all
     const env = Object.fromEntries(Object.entries(env0).map(([k, v]) => [k, typeof v === 'string' ? v.trim() : v]));
@@ -59,6 +111,18 @@ export default {
         } while (cursor);
       }
       return json({ ok: true, answers });
+    }
+
+    // scheduler check: shows what the cron would start, without starting anything
+    if (url.pathname === '/cron') {
+      if (!env.WEBHOOK_SECRET || url.searchParams.get('key') !== env.WEBHOOK_SECRET) return new Response('forbidden', { status: 403 });
+      const now = istNow(); const day = [];
+      for (let i = 0; i < 1440; i++) {
+        const t = Date.parse(`${now.date}T00:00:00+05:30`) + i * 60e3;
+        for (const j of due(t)) day.push(`${String(Math.floor(i / 60)).padStart(2, '0')}:${String(i % 60).padStart(2, '0')} ${j.event}${j.payload ? ' ' + JSON.stringify(j.payload) : ''}`);
+      }
+      const lines = [`IST now: ${now.date} ${String(now.h).padStart(2, '0')}:${String(now.m).padStart(2, '0')}`, `GH_TOKEN set: ${!!env.GH_TOKEN} · GH_REPO: ${env.GH_REPO || '(missing)'}`, '', 'Today (IST):', ...day];
+      return new Response(lines.join('\n'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
     }
 
     // one-time setup: point Telegram at this Worker

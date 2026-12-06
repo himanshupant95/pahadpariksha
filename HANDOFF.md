@@ -452,3 +452,15 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Left out on purpose (single source or conflicting): 11 July cabinet "Arabia madrasa grants end", Anganwadi 3,211 posts, Surya Devbhoomi 2.0 (April, not July), Nanda Raj Jat (disputed), skating dates (AIR says 17 Aug start, ISU-member notice said 23-26 Aug, so point says "अगस्त 2026").
 - Practice sets: `src/data/ca-practice/2026-07.json` and `2026-08.json` (18 Q each). PDFs: `public/pdf/uttarakhand-ca-2026-07.pdf` (14 pp), `-08.pdf` (13 pp). Both months pass `isThinMonth()` (10 curated points) and are in the sitemap.
 - CA coverage now: Jul, Aug, Sep, Oct (backfill), Nov (full), Dec (daily). Next backfill: June 2026, then back to January.
+
+## On-time scheduler (Cloudflare cron, 6 Dec 2026)
+- GitHub ran scheduled jobs hours late (notices tracker ~4×/day instead of every 30 min; 6 Dec contest started 7:22 PM instead of 10:07 AM).
+- `cloudflare/telegram-worker.js` now has a `scheduled()` handler. A Cloudflare Cron Trigger `* * * * *` checks the IST clock and fires `repository_dispatch` (existing `GH_TOKEN`, Contents: Read and write):
+  - `cron-notices` at :11 and :41 every hour
+  - `cron-news` at 12:11 PM (`mode: collect`) and 12:05 AM (`mode: edition`)
+  - `cron-channel` at 8:07 AM, 12:37 PM, 6:13 PM
+  - `cron-contest` on Sunday at 10:07 AM and 9:07 PM
+- The GitHub `schedule:` lines stay as safety nets (every job is a no-op when repeated).
+- Check: `https://<worker>.workers.dev/cron?key=<WEBHOOK_SECRET>` lists today's slots without starting anything.
+- If GitHub refuses a dispatch, the Worker sends the owner one Telegram alert per day (KV key `cronerr:<date>`).
+- To change a time, edit `SCHEDULE` in the Worker and paste the code into the Cloudflare dashboard again.

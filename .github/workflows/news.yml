@@ -3,6 +3,8 @@ name: Uttarakhand current-affairs tracker
 # Daily edition: headlines are collected at ~12:10 PM IST (no AI) and again just after midnight IST,
 # then ONE AI pass turns the previous day's headlines into exam points and the site is rebuilt.
 on:
+  repository_dispatch:
+    types: [cron-news]   # on-time start from the Cloudflare Worker cron (cloudflare/telegram-worker.js)
   schedule:
     - cron: '41 6 * * *'   # 12:11 PM IST — collect headlines only
     - cron: '35 18 * * *'  # 12:05 AM IST — collect + AI daily edition + deploy
@@ -30,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      MODE: ${{ github.event.schedule == '41 6 * * *' && 'collect' || (github.event.inputs.mode || 'edition') }}
+      MODE: ${{ github.event.schedule == '41 6 * * *' && 'collect' || (github.event.client_payload.mode || github.event.inputs.mode || 'edition') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

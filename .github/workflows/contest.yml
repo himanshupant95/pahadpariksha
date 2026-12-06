@@ -4,6 +4,8 @@ name: Weekly quiz contest
 # Answers are recorded by the Cloudflare Worker (cloudflare/telegram-worker.js, KV binding CONTEST).
 # Second cron of each pair is a safety net; src/data/contest-state.json makes repeats a no-op.
 on:
+  repository_dispatch:
+    types: [cron-contest]   # on-time start from the Cloudflare Worker cron (cloudflare/telegram-worker.js)
   schedule:
     - cron: '37 4 * * 0'   # Sun 10:07 AM IST start
     - cron: '13 6 * * 0'   # Sun 11:43 AM IST start (safety net)
