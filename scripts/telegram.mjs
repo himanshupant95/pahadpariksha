@@ -93,6 +93,33 @@ if (mode === 'send' || mode === 'test') {
 if (mode === 'apply') {
   await writeFile('review-changed', '0');
   const text = (process.env.TG_TEXT || '').replace(/^\/(\w+)@\w+/gm, '/$1');
+  // New-recruitment page drafts (scripts/advert-draft.mjs): /publish CODE or /reject CODE
+  const adv = text.match(/^\/(publish|reject)\s+([A-Za-z0-9]{3,8})\b/i);
+  if (adv) {
+    const { readdir, unlink } = await import('node:fs/promises');
+    const dir = 'src/data/adverts/'; const code = adv[2].toUpperCase();
+    let hit = null;
+    for (const f of (await readdir(dir).catch(() => [])).filter((x) => x.endsWith('.json'))) { const j = JSON.parse(await readFile(dir + f, 'utf8')); if (String(j.code).toUpperCase() === code) hit = { f, j }; }
+    let reply;
+    if (!hit) reply = `कोड ${code} का कोई ड्राफ़्ट नहीं मिला।`;
+    else if (adv[1].toLowerCase() === 'reject') { await unlink(dir + hit.f); reply = `🗑 ड्राफ़्ट हटा दिया: ${hit.j.short || hit.j.title}`; await writeFile('review-changed', '1'); }
+    else if (hit.j.status === 'live') reply = `यह पेज पहले से लाइव है: ${SITE}/bharti/${hit.j.slug}/`;
+    else {
+      hit.j.status = 'live'; hit.j.publishedOn = new Date().toISOString();
+      await writeFile(dir + hit.f, JSON.stringify(hit.j, null, 1) + '\n');
+      await writeFile('review-changed', '1');
+      // channel post goes out after the deploy (notify step), so the link works when people tap it
+      const d = hit.j.dates || {}; const dmy = (x) => (x ? x.split('-').reverse().join('/') : '');
+      await writeFile('advert-channel.txt', [`🆕 <b>${esc(hit.j.short || hit.j.title)}</b>${hit.j.advt_no ? ` (विज्ञापन ${esc(hit.j.advt_no)})` : ''}`,
+        hit.j.total_vacancies ? `कुल पद: <b>${hit.j.total_vacancies}</b>` : '',
+        d.apply_start || d.apply_end ? `आवेदन: ${dmy(d.apply_start)}${d.apply_end ? ` से ${dmy(d.apply_end)}` : ''}` : '',
+        `\nपद, योग्यता, आयु, शुल्क, पैटर्न और तैयारी, एक पेज पर:\n${SITE}/bharti/${hit.j.slug}/`, '#UKSSSC #UKPSC #उत्तराखंड_भर्ती'].filter(Boolean).join('\n'));
+      reply = `✅ पेज लाइव हो रहा है: ${SITE}/bharti/${hit.j.slug}/\nसाइट कुछ मिनट में अपडेट हो जाएगी।`;
+    }
+    await writeFile('review-reply.txt', reply);
+    console.log(reply);
+    process.exit(0);
+  }
   const dg = JSON.parse(await readFile(DIGEST, 'utf8'));
   const { map = {} } = JSON.parse(await readFile(MAP, 'utf8').catch(() => '{}'));
   const reply_to = Number(process.env.TG_MSG_ID) || undefined;
@@ -106,6 +133,8 @@ if (mode === 'apply') {
 }
 
 if (mode === 'notify') { // send review-reply.txt once the site is rebuilt
+  const post = await readFile('advert-channel.txt', 'utf8').catch(() => '');
+  if (post) await tg('sendMessage', { chat_id: process.env.TELEGRAM_CHANNEL || '@pahadpariksha', text: post, parse_mode: 'HTML' }).catch((e) => console.log('channel post failed:', e.message));
   const reply = await readFile('review-reply.txt', 'utf8').catch(() => '');
   if (reply) await tg('sendMessage', { chat_id: CHAT, text: reply.replace(/साइट कुछ मिनट में अपडेट हो जाएगी।/, '✅ साइट अपडेट हो गई।'), reply_to_message_id: Number(process.env.TG_MSG_ID) || undefined });
 }

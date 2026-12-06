@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { liveAdverts } from '../../lib/adverts';
+// /bharti/ exists only once at least one recruitment page is live (no empty, noindexed page in the sitemap)
+export function getStaticPaths() { return liveAdverts().length ? [{ params: { all: undefined } }] : []; }
+const list = liveAdverts();
+const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+const hi = (iso?: string | null) => { if (!iso) return ''; const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+---
+<Base title="उत्तराखंड सरकारी भर्ती 2026-27: UKSSSC और UKPSC की नई भर्तियाँ" description="UKSSSC और UKPSC की नई भर्तियाँ: पद, योग्यता, आयु, शुल्क, आवेदन तिथि और परीक्षा पैटर्न, आधिकारिक विज्ञापन से, हिंदी में।">
+  <nav class="crumbs"><a href="/">होम</a> › भर्तियाँ</nav>
+  <h1>उत्तराखंड की नई सरकारी भर्तियाँ</h1>
+  <p>UKSSSC और UKPSC के हर नए विज्ञापन का सार: पद, योग्यता, आयु, शुल्क और तिथियाँ, आधिकारिक PDF के लिंक के साथ। तैयारी पेज: <a href="/exams/">परीक्षाएँ</a> · तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · ताज़ा सूचनाएँ: <a href="/notices/">सूचनाएँ</a></p>
+  {list.length === 0 ? <p class="note">नई भर्तियों के पेज जल्द यहाँ दिखेंगे। तब तक <a href="/notices/">सूचनाएँ</a> देखें।</p> : (
+    <ul class="bl">{list.map((a) => (
+      <li><a href={`/bharti/${a.slug}/`}><small>{a.commission}{a.advt_no ? ` · विज्ञापन ${a.advt_no}` : ''}</small><b>{a.short || a.title}</b>
+        <span>{a.total_vacancies ? `${a.total_vacancies} पद` : ''}{a.dates?.apply_end ? ` · अंतिम तिथि ${hi(a.dates.apply_end)}` : ''}</span></a></li>
+    ))}</ul>
+  )}
+</Base>
+<style>
+  .bl { list-style: none; padding: 0; display: grid; gap: 10px; }
+  .bl a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; text-decoration: none; color: var(--ink); }
+  .bl small { color: var(--muted); font-weight: 600; } .bl b { display: block; font-size: 1.05rem; color: #14532d; } .bl span { font-size: .9rem; color: #3f3f46; }
+</style>

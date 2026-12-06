@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { storyDays } from '../../lib/stories';
+import { fmtDay } from '../../lib/digest';
+const days = storyDays();
+---
+<Base title="उत्तराखंड करेंट अफेयर्स वेब स्टोरी: रोज़ 1 मिनट में" description="हर दिन के उत्तराखंड करेंट अफेयर्स 1 मिनट की वेब स्टोरी में: मुख्य तथ्य, स्थायी GK और अभ्यास प्रश्न। UKSSSC और UKPSC की तैयारी के लिए, हिंदी में।">
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/current-affairs/">करेंट अफेयर्स</a> › वेब स्टोरी</nav>
+  <h1>उत्तराखंड करेंट अफेयर्स: वेब स्टोरी</h1>
+  <p>हर दिन के मुख्य बिंदु, स्लाइड-दर-स्लाइड, फ़ोन पर 1 मिनट में। विस्तार से पढ़ने के लिए <a href="/current-affairs/">दैनिक करेंट अफेयर्स</a> देखें।</p>
+  <ul class="st">
+    {days.map(([d, items]) => (
+      <li><a href={`/web-stories/${d}/`}><img src={`/stories/${d}.jpg`} width="720" height="960" alt={`उत्तराखंड करेंट अफेयर्स ${fmtDay(d)}`} loading="lazy" /><b>{fmtDay(d)}</b><span>{items.length} बिंदु</span></a></li>
+    ))}
+  </ul>
+</Base>
+<style>
+  .st { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+  .st a { display: block; text-decoration: none; color: var(--ink); }
+  .st img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .st b { display: block; margin-top: 6px; }
+  .st span { font-size: .85rem; color: var(--muted); }
+</style>

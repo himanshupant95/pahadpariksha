@@ -142,6 +142,7 @@ const schema = {
         .map(([c, [a, t]]) => `<tr><td>${c}</td><td>${a}</td><td>${t}</td></tr>`).join('');
       $('[data-submitbox]').hidden = true;
       const res = $('[data-result]'); res.hidden = false; stats();
+      document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: res, score: marks, total, label: document.querySelector('h1')?.textContent?.trim() || 'करेंट अफेयर्स अभ्यास' } }));
       res.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 

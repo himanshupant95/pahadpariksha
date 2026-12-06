@@ -340,6 +340,7 @@ const faq = [
         <button type="button" class="mt-mini" id="mt-again">दोबारा दें</button>
       </div>`;
     result.hidden = false;
+    document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: result, score, total: N, label: document.querySelector('h1')?.textContent?.trim() || 'लोअर PCS मॉक टेस्ट' } }));
     // Wire the "दोबारा दें" (retry) button in the result box.
     result.querySelector('#mt-again')!.addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch {} location.reload(); });
     // Filter buttons: show all, only wrong, or only skipped questions.

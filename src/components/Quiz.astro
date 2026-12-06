@@ -21,7 +21,7 @@ const schema = {
 const letters = ['A', 'B', 'C', 'D', 'E'];
 ---
 <script type="application/ld+json" set:html={JSON.stringify(schema)} />
-<div class="quiz" data-quiz={id} data-total={questions.length}>
+<div class="quiz" id={`quiz-${id}`} data-quiz={id} data-title={title} data-total={questions.length}>
   <ol class="qlist">
     {questions.map((x, qi) => (
       <li class="qitem" data-answer={x.answer}>
@@ -64,7 +64,10 @@ const letters = ['A', 'B', 'C', 'D', 'E'];
           done++;
           item.querySelector<HTMLElement>('.explain')!.hidden = false;
           update();
-          if (done === total) (window as any).gtag?.('event', 'quiz_complete', { quiz_id: quiz.dataset.quiz, score, total, percent: Math.round((score / total) * 100) });
+          if (done === total) {
+            (window as any).gtag?.('event', 'quiz_complete', { quiz_id: quiz.dataset.quiz, score, total, percent: Math.round((score / total) * 100) });
+            document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: quiz, score, total, label: quiz.dataset.title || document.title.split(' | ')[0] } }));
+          }
         });
       });
     });

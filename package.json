@@ -6,7 +6,7 @@
   "description": "पहाड़ परीक्षा — Uttarakhand UKSSSC/UKPSC exam preparation hub",
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/og-current-affairs.mjs && astro build && node scripts/localize-images.mjs && pagefind --site dist",
+    "build": "node scripts/og-current-affairs.mjs && node scripts/web-stories.mjs && astro build && node scripts/localize-images.mjs && pagefind --site dist",
     "preview": "astro preview"
   },
   "dependencies": {
@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "cheerio": "^1.2.0",
-    "pagefind": "^1.6.0"
+    "pagefind": "^1.6.0",
+    "unpdf": "^2.2.3"
   }
 }

@@ -1,0 +1,240 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ANSWER_KEYS, CAT_HI, type AnswerKeyExam } from '../../data/answer-keys';
+import contestCfg from '../../data/contests/config.json';
+import { SITE } from '../../data/site';
+
+export function getStaticPaths() { return ANSWER_KEYS.map((e) => ({ params: { slug: e.slug }, props: { e } })); }
+const { e } = Astro.props as { e: AnswerKeyExam };
+const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+const hiDate = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+const short = e.exam.replace(/^UKPSC |^UKSSSC /, '');
+const title = `${short}: उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ`;
+const description = `${e.exam} (${hiDate(e.examDate)}) के बाद अपना स्कोर तुरंत निकालें (${e.right > 0 ? '+' + e.right : e.right}, ${e.wrong}), दूसरे अभ्यर्थियों के स्कोर से अपनी स्थिति देखें और श्रेणीवार संभावित कटऑफ जानें। उत्तर कुंजी आते ही यहाँ।`;
+const series = e.key ? Object.keys(e.key) : [];
+const payload = JSON.stringify({ slug: e.slug, q: e.questions, r: e.right, w: e.wrong, max: e.maxMarks, open: e.examDate, key: e.key || null, worker: (contestCfg as any).worker || '', label: short });
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: SITE.url + '/exams/' },
+    { '@type': 'ListItem', position: 3, name: short, item: SITE.url + e.examPage },
+    { '@type': 'ListItem', position: 4, name: 'उत्तर कुंजी और कटऑफ', item: `${SITE.url}/answer-key/${e.slug}/` } ] },
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: `${short} स्कोर कैलकुलेटर`, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', inLanguage: 'hi-IN', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE.url}/answer-key/${e.slug}/` },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: `${short} में अंक कैसे गिने जाते हैं?`, acceptedAnswer: { '@type': 'Answer', text: `हर सही उत्तर पर ${e.right} अंक, हर ग़लत उत्तर पर ${Math.abs(e.wrong)} अंक कटता है और छोड़े गए प्रश्न पर कुछ नहीं। कुल ${e.questions} प्रश्न, ${e.maxMarks} अंक।` } },
+    { '@type': 'Question', name: `${short} की उत्तर कुंजी कब आएगी?`, acceptedAnswer: { '@type': 'Answer', text: `आयोग आमतौर पर परीक्षा के कुछ दिन बाद अनंतिम उत्तर कुंजी जारी करता है और आपत्तियों के बाद अंतिम कुंजी। जारी होते ही यह पेज अपडेट होगा, तब आप अपने उत्तर चुनकर सटीक अंक देख सकेंगे।` } },
+    { '@type': 'Question', name: 'संभावित कटऑफ कैसे निकाला जाता है?', acceptedAnswer: { '@type': 'Answer', text: 'यहाँ अभ्यर्थी अपना स्कोर गुमनाम रूप से जोड़ते हैं। पर्याप्त स्कोर आने पर स्कोर-वितरण, पदों की संख्या और पिछले वर्षों के रुझान से श्रेणीवार अनुमान दिया जाता है। यह अनुमान है; अंतिम कटऑफ आयोग के परिणाम से ही तय होता है।' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <a href={e.examPage}>{short}</a> › उत्तर कुंजी और कटऑफ</nav>
+  <h1>{short}: उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ</h1>
+  <p class="lead">परीक्षा: <b>{hiDate(e.examDate)}</b> · {e.pattern}{e.posts ? ` · ${e.posts} पद` : ''}</p>
+
+  <div class="ak-status" id="ak-status"></div>
+
+  <section class="ak-box" id="ak-calc">
+    <h2>1. अपना स्कोर निकालें</h2>
+    {e.key ? (
+      <div class="ak-tabs" role="tablist">
+        <button type="button" class="on" data-mode="key">उत्तर चुनकर (सटीक)</button>
+        <button type="button" data-mode="count">सही-ग़लत गिनकर</button>
+      </div>
+    ) : <p class="muted">आधिकारिक उत्तर कुंजी आने तक: किसी भी कुंजी से अपने <b>सही</b> और <b>ग़लत</b> उत्तर गिनें और नीचे भरें।</p>}
+
+    <div data-pane="count" hidden={!!e.key}>
+      <div class="ak-in">
+        <label>सही उत्तर <input id="ak-r" type="number" inputmode="numeric" min="0" max={e.questions} /></label>
+        <label>ग़लत उत्तर <input id="ak-w" type="number" inputmode="numeric" min="0" max={e.questions} /></label>
+      </div>
+    </div>
+
+    {e.key && (
+      <div data-pane="key">
+        <label class="ak-set">बुकलेट सीरीज़ <select id="ak-set">{series.map((s) => <option value={s}>{s}</option>)}</select></label>
+        <p class="muted">हर प्रश्न के आगे अपना चुना विकल्प दबाएँ; छोड़ा हो तो खाली रहने दें। अंक साथ-साथ बनते हैं।</p>
+        <ol class="ak-grid" id="ak-grid">
+          {Array.from({ length: e.questions }, (_, i) => (
+            <li data-i={i}><span>{i + 1}</span>{['A', 'B', 'C', 'D'].map((o) => <button type="button" data-o={o}>{o}</button>)}</li>
+          ))}
+        </ol>
+      </div>
+    )}
+
+    <div class="ak-result" id="ak-result" hidden>
+      <div class="ak-score"><b id="ak-score">0</b><span>{e.maxMarks} में से</span></div>
+      <p id="ak-break" class="muted"></p>
+    </div>
+  </section>
+
+  <section class="ak-box" id="ak-live">
+    <h2>2. दूसरों के मुक़ाबले आप कहाँ हैं</h2>
+    <p class="muted" id="ak-live-note">अपना स्कोर गुमनाम रूप से जोड़ें। नाम, फ़ोन या ईमेल नहीं लिया जाता; एक डिवाइस से एक ही स्कोर गिना जाता है (दोबारा भेजने पर पुराना बदल जाता है)।</p>
+    <div class="ak-send">
+      <label>श्रेणी <select id="ak-cat">{Object.entries(CAT_HI).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+      <button type="button" class="btn" id="ak-submit" disabled>मेरा स्कोर जोड़ें</button>
+    </div>
+    <p id="ak-me" class="ak-me" hidden></p>
+    <div id="ak-stats" class="ak-stats" hidden>
+      <div class="ak-nums"><div><b id="st-n">0</b><span>स्कोर जुड़े</span></div><div><b id="st-med">–</b><span>मध्य स्कोर (median)</span></div><div><b id="st-p90">–</b><span>टॉप 10% से ऊपर</span></div></div>
+      <div class="ak-hist" id="ak-hist" aria-label="स्कोर वितरण"></div>
+      <table class="ak-cats"><thead><tr><th>श्रेणी</th><th>स्कोर जुड़े</th><th>मध्य स्कोर</th><th>टॉप 10%</th></tr></thead><tbody id="st-cats"></tbody></table>
+    </div>
+  </section>
+
+  <section class="ak-box">
+    <h2>3. संभावित कटऑफ</h2>
+    {e.cutoff ? (
+      <>
+        <table class="ak-cats"><thead><tr><th>श्रेणी</th><th>संभावित कटऑफ</th></tr></thead><tbody>{e.cutoff.rows.map(([c, m]) => <tr><td>{c}</td><td><b>{m}</b></td></tr>)}</tbody></table>
+        <p class="muted">{e.cutoff.note}</p>
+      </>
+    ) : <p>पर्याप्त स्कोर (कुछ सौ) जुड़ने के बाद यहाँ श्रेणीवार संभावित कटऑफ दिया जाएगा, जो ऊपर के स्कोर-वितरण, पदों की संख्या और पिछले वर्षों के रुझान पर आधारित होगा। अंतिम कटऑफ आयोग के परिणाम से ही तय होता है।</p>}
+  </section>
+
+  <div class="note">
+    {e.keyUrl ? <>उत्तर कुंजी: <a href={e.keyUrl} target="_blank" rel="noopener">आयोग की आधिकारिक {e.keyStatus === 'final' ? 'अंतिम' : 'अनंतिम'} कुंजी</a>। </> : null}
+    यह कैलकुलेटर अनुमान के लिए है; अंक, कुंजी और कटऑफ के लिए आयोग की आधिकारिक सूचना ही अंतिम है। तैयारी: <a href={e.examPage}>{short} पेज</a> · <a href="/exams/calendar/">परीक्षा कैलेंडर</a>
+  </div>
+  <script type="application/json" id="ak-data" set:html={payload} />
+</Base>
+
+<script>
+  const D = JSON.parse(document.getElementById('ak-data')!.textContent!);
+  const $ = (id: string) => document.getElementById(id)!;
+  const fmt = (n: number) => String(Math.round(n * 100) / 100);
+  const todayIST = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+  const open = todayIST >= D.open;
+  const KEY = `pp-ak-${D.slug}`;
+  let st: { r: number; w: number; picks: Record<string, string>; set?: string; sent?: number } = { r: 0, w: 0, picks: {} };
+  try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+  let score: number | null = null;
+
+  const status = $('ak-status');
+  if (!open) {
+    const days = Math.round((Date.parse(D.open) - Date.parse(todayIST)) / 864e5);
+    status.innerHTML = `⏳ परीक्षा में <b>${days} दिन</b> बाक़ी। स्कोर जोड़ना परीक्षा के दिन से खुलेगा; तब तक ऊपर का कैलकुलेटर अभ्यास के लिए आज़मा सकते हैं।`;
+  } else status.innerHTML = D.key ? '✅ उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखें।' : '📝 परीक्षा हो चुकी है। अपने सही-ग़लत गिनकर स्कोर निकालें और नीचे जोड़ें।';
+
+  const show = (r: number, w: number, extra = '') => {
+    if (r + w > D.q) { $('ak-break').textContent = `सही + ग़लत मिलाकर ${D.q} से ज़्यादा नहीं हो सकते।`; $('ak-result').hidden = false; score = null; ($('ak-submit') as HTMLButtonElement).disabled = true; return; }
+    score = r * D.r + w * D.w;
+    $('ak-score').textContent = fmt(score);
+    $('ak-break').textContent = `सही ${r} (+${fmt(r * D.r)}), ग़लत ${w} (${fmt(w * D.w)}), छोड़े ${D.q - r - w}${extra}`;
+    $('ak-result').hidden = false;
+    ($('ak-submit') as HTMLButtonElement).disabled = !open || !D.worker;
+  };
+
+  // count mode
+  const ri = $('ak-r') as HTMLInputElement, wi = $('ak-w') as HTMLInputElement;
+  if (st.r || st.w) { ri.value = String(st.r); wi.value = String(st.w); }
+  const fromCounts = () => { const r = Math.max(0, Number(ri.value) || 0), w = Math.max(0, Number(wi.value) || 0); st.r = r; st.w = w; save(); if (ri.value !== '' || wi.value !== '') show(r, w); };
+  ri.addEventListener('input', fromCounts); wi.addEventListener('input', fromCounts);
+
+  // key mode
+  const grid = document.getElementById('ak-grid');
+  const setSel = document.getElementById('ak-set') as HTMLSelectElement | null;
+  const fromKey = () => {
+    if (!D.key || !setSel) return;
+    const k: string = D.key[setSel.value] || '';
+    let r = 0, w = 0, del = 0;
+    grid!.querySelectorAll<HTMLLIElement>('li').forEach((li) => {
+      const i = Number(li.dataset.i), pick = st.picks[i], ans = k[i];
+      li.classList.remove('ok', 'no');
+      if (ans === '-' ) { del++; if (pick) { r++; li.classList.add('ok'); } return; } // deleted question: commission usually awards marks to all who attempted; shown as right
+      if (!pick) return;
+      if (pick === ans) { r++; li.classList.add('ok'); } else { w++; li.classList.add('no'); }
+    });
+    show(r, w, del ? ` · ${del} प्रश्न आयोग ने रद्द किए` : '');
+  };
+  if (grid && setSel) {
+    if (st.set && D.key[st.set]) setSel.value = st.set;
+    const paint = () => grid.querySelectorAll<HTMLLIElement>('li').forEach((li) => li.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.classList.toggle('on', st.picks[li.dataset.i!] === b.dataset.o)));
+    grid.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('button[data-o]'); if (!b) return;
+      const i = b.closest('li')!.dataset.i!;
+      st.picks[i] = st.picks[i] === b.dataset.o ? '' : b.dataset.o!; if (!st.picks[i]) delete st.picks[i];
+      save(); paint(); fromKey();
+    });
+    setSel.addEventListener('change', () => { st.set = setSel.value; save(); fromKey(); });
+    paint(); if (Object.keys(st.picks).length) fromKey();
+    document.querySelectorAll<HTMLButtonElement>('.ak-tabs button').forEach((t) => t.addEventListener('click', () => {
+      document.querySelectorAll('.ak-tabs button').forEach((x) => x.classList.toggle('on', x === t));
+      document.querySelectorAll<HTMLElement>('[data-pane]').forEach((p) => { p.hidden = p.dataset.pane !== t.dataset.mode; });
+      t.dataset.mode === 'key' ? fromKey() : fromCounts();
+    }));
+  } else if (st.r || st.w) fromCounts();
+
+  // live stats
+  const W = D.worker ? D.worker.replace(/\/$/, '') : '';
+  let all: number[] = [];
+  const pctOf = (s: number) => all.length ? Math.round((all.filter((x) => x < s).length / all.length) * 100) : 0;
+  async function load() {
+    if (!W) { $('ak-live').hidden = true; return; }
+    try {
+      const j = await fetch(`${W}/scores?exam=${D.slug}`).then((r) => r.json());
+      if (!j.ok) { if (!open) return; $('ak-live-note').textContent = 'लाइव स्कोर अभी उपलब्ध नहीं। थोड़ी देर बाद देखें।'; return; }
+      all = j.scores || [];
+      if (!j.n) { $('ak-stats').hidden = true; return; }
+      $('ak-stats').hidden = false;
+      $('st-n').textContent = String(j.n); $('st-med').textContent = j.median == null ? '–' : fmt(j.median); $('st-p90').textContent = j.p90 == null ? '–' : fmt(j.p90);
+      const keys = Object.keys(j.hist).map(Number).sort((a, b) => a - b); const mx = Math.max(...keys.map((k) => j.hist[k]));
+      $('ak-hist').innerHTML = keys.map((k) => `<div title="${k} से ${k + 4.99}: ${j.hist[k]}"><i style="height:${Math.max(4, (j.hist[k] / mx) * 100)}%"${score != null && score >= k && score < k + 5 ? ' class="me"' : ''}></i><small>${k}</small></div>`).join('');
+      const CH: Record<string, string> = { UR: 'सामान्य', OBC: 'OBC', SC: 'SC', ST: 'ST', EWS: 'EWS' };
+      $('st-cats').innerHTML = Object.entries(j.cats).map(([c, v]: any) => `<tr><td>${CH[c] || c}</td><td>${v.n}</td><td>${fmt(v.median)}</td><td>${fmt(v.p90)}</td></tr>`).join('');
+      if (st.sent != null) { const me = $('ak-me'); me.hidden = false; me.innerHTML = `आपका स्कोर <b>${fmt(st.sent)}</b>: जोड़े गए स्कोरों में से <b>${pctOf(st.sent)}%</b> से ज़्यादा।`; }
+    } catch { /* worker unreachable: leave the section as is */ }
+  }
+  ($('ak-submit') as HTMLButtonElement).addEventListener('click', async (ev) => {
+    const b = ev.currentTarget as HTMLButtonElement; if (score == null || !open) return;
+    b.disabled = true; b.textContent = 'जोड़ा जा रहा है…';
+    try {
+      const j = await fetch(`${W}/scores`, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ exam: D.slug, score, cat: ($('ak-cat') as HTMLSelectElement).value }) }).then((r) => r.json());
+      if (j.ok) {
+        st.sent = score; save(); b.textContent = 'जुड़ गया ✓';
+        (window as any).gtag?.('event', 'score_submit', { exam: D.slug });
+        document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: $('ak-result'), score, total: D.max, label: D.label + ' (मेरा अनुमानित स्कोर)' } }));
+        setTimeout(load, 1500);
+      } else { b.textContent = 'नहीं जुड़ा, फिर कोशिश करें'; b.disabled = false; }
+    } catch { b.textContent = 'नहीं जुड़ा, फिर कोशिश करें'; b.disabled = false; }
+  });
+  load();
+</script>
+
+<style>
+  .lead { color: #3f3f46; }
+  .ak-status { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 10px 14px; margin: 10px 0 16px; }
+  .ak-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin: 0 0 16px; }
+  .ak-box h2 { margin-top: 0; font-size: 1.15rem; }
+  .ak-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+  .ak-tabs button { font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .ak-tabs button.on { background: #14532d; color: #fff; border-color: #14532d; }
+  .ak-in { display: flex; gap: 14px; flex-wrap: wrap; }
+  .ak-in label, .ak-send label, .ak-set { display: grid; gap: 4px; font-weight: 600; font-size: .92rem; }
+  .ak-in input { font: inherit; width: 140px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; font-size: 1.1rem; }
+  select { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .ak-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 14px; }
+  .ak-grid li { display: flex; align-items: center; gap: 4px; padding: 3px 6px; border-radius: 8px; }
+  .ak-grid li span { width: 32px; font-weight: 700; color: var(--muted); font-size: .85rem; }
+  .ak-grid button { font: inherit; width: 34px; height: 30px; border: 1px solid var(--line); background: #fff; border-radius: 8px; cursor: pointer; }
+  .ak-grid button.on { background: #14532d; color: #fff; }
+  .ak-grid li.ok { background: #dcfce7; } .ak-grid li.no { background: #fee2e2; }
+  .ak-result { margin-top: 14px; text-align: center; }
+  .ak-score b { font-size: 2.8rem; color: #14532d; display: block; line-height: 1.1; }
+  .ak-score span { color: var(--muted); }
+  .ak-send { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; }
+  .ak-send .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .ak-me { background: #f0fdf4; border-radius: 10px; padding: 8px 12px; }
+  .ak-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin: 12px 0; }
+  .ak-nums b { display: block; font-size: 1.5rem; color: #14532d; }
+  .ak-nums span { font-size: .8rem; color: var(--muted); }
+  .ak-hist { display: flex; align-items: flex-end; gap: 3px; height: 140px; border-bottom: 1px solid var(--line); padding-top: 6px; overflow-x: auto; }
+  .ak-hist div { flex: 1 0 18px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+  .ak-hist i { display: block; width: 100%; background: #86efac; border-radius: 4px 4px 0 0; }
+  .ak-hist i.me { background: #f59e0b; }
+  .ak-hist small { font-size: .62rem; color: var(--muted); }
+  .ak-cats { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: .92rem; }
+  .ak-cats th, .ak-cats td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+</style>

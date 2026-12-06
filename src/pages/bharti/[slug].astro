@@ -1,0 +1,133 @@
+---
+// Recruitment page drafted from the official advertisement (scripts/advert-draft.mjs) and approved by the owner (/publish on Telegram).
+import Base from '../../layouts/Base.astro';
+import { liveAdverts, type Advert } from '../../lib/adverts';
+import { SITE } from '../../data/site';
+
+export function getStaticPaths() { return liveAdverts().map((a) => ({ params: { slug: a.slug }, props: { a } })); }
+const { a } = Astro.props as { a: Advert };
+const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+const hi = (iso?: string | null) => { if (!iso) return ''; const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+const d = a.dates || ({} as Advert['dates']);
+const name = a.short || a.title;
+const title = `${a.commission} ${name}${a.total_vacancies ? `: ${a.total_vacancies} पद` : ''}, योग्यता, आयु, शुल्क और तिथियाँ`;
+const description = `${a.commission}${a.advt_no ? ` विज्ञापन ${a.advt_no}` : ''}: ${a.title.slice(0, 90)}। ${a.total_vacancies ? `कुल ${a.total_vacancies} पद, ` : ''}${d.apply_end ? `आवेदन की अंतिम तिथि ${hi(d.apply_end)}। ` : ''}पद, योग्यता, आयु, शुल्क, परीक्षा पैटर्न और तैयारी।`.slice(0, 300);
+const timeline = [
+  a.published && [a.published, 'विज्ञापन प्रकाशित'],
+  d.apply_start && [d.apply_start, 'ऑनलाइन आवेदन शुरू'],
+  d.apply_end && [d.apply_end, 'आवेदन की अंतिम तिथि'],
+  d.fee_end && d.fee_end !== d.apply_end && [d.fee_end, 'शुल्क जमा करने की अंतिम तिथि'],
+  d.correction_start && [d.correction_start, `आवेदन में सुधार${d.correction_end && d.correction_end !== d.correction_start ? ` (${hi(d.correction_end)} तक)` : ''}`],
+  d.exam && [d.exam, `परीक्षा${d.exam_tentative ? ' (संभावित)' : ''}`],
+].filter(Boolean) as [string, string][];
+const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+const portal = a.apply_url || (a.commission === 'UKSSSC' ? 'https://sssc.uk.gov.in/' : 'https://psc.uk.gov.in/');
+const faq = [
+  d.apply_end && { q: `${name} के लिए आवेदन की अंतिम तिथि क्या है?`, a: `${hi(d.apply_end)}।${d.apply_start ? ` आवेदन ${hi(d.apply_start)} से शुरू।` : ''}` },
+  a.total_vacancies && { q: `${name} में कुल कितने पद हैं?`, a: `कुल ${a.total_vacancies} पद, ${a.posts.length} पदनामों में।` },
+  a.age?.max && { q: 'आयु सीमा क्या है?', a: `${a.age.min ?? ''}${a.age.min ? '–' : 'अधिकतम '}${a.age.max} वर्ष${a.age.as_on ? `, ${hi(a.age.as_on)} को` : ''}।${a.age.relaxation ? ` ${a.age.relaxation}` : ''}` },
+  a.fee?.length && { q: 'आवेदन शुल्क कितना है?', a: a.fee.map((f) => `${f.category}: ${f.amount}`).join('; ') + '।' },
+].filter(Boolean) as { q: string; a: string }[];
+const schema: Record<string, unknown>[] = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'भर्तियाँ', item: SITE.url + '/bharti/' },
+    { '@type': 'ListItem', position: 3, name, item: `${SITE.url}/bharti/${a.slug}/` } ] },
+  ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+];
+// Google for Jobs: only while applications are open, with dates read from the advertisement
+if (d.apply_end && d.apply_end >= today) schema.push({
+  '@context': 'https://schema.org', '@type': 'JobPosting', title: name, description: `<p>${a.title}</p>${a.posts.map((p) => `<p>${p.post}${p.department ? `, ${p.department}` : ''}${p.vacancies ? `: ${p.vacancies} पद` : ''}</p>`).join('')}`,
+  datePosted: a.published || d.apply_start || a.publishedOn?.slice(0, 10), validThrough: `${d.apply_end}T23:59:59+05:30`, employmentType: 'FULL_TIME',
+  hiringOrganization: { '@type': 'Organization', name: a.commission === 'UKSSSC' ? 'उत्तराखंड अधीनस्थ सेवा चयन आयोग (UKSSSC)' : 'उत्तराखंड लोक सेवा आयोग (UKPSC)', sameAs: portal },
+  jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressRegion: 'Uttarakhand', addressCountry: 'IN' } },
+  ...(a.total_vacancies ? { totalJobOpenings: a.total_vacancies } : {}), directApply: false,
+});
+---
+<Base title={title} description={description} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/bharti/">भर्तियाँ</a> › {name}</nav>
+  <p class="kick">{a.commission}{a.advt_no ? ` · विज्ञापन ${a.advt_no}` : ''}{a.published ? ` · ${hi(a.published)}` : ''}</p>
+  <h1>{a.commission} {name}</h1>
+  <p class="sub">{a.title}</p>
+  <div class="stat">
+    {a.total_vacancies && <div><b>{a.total_vacancies}</b><small>कुल पद</small></div>}
+    {d.apply_end && <div><b>{hi(d.apply_end)}</b><small>आवेदन की अंतिम तिथि</small></div>}
+    {a.age?.max && <div><b>{a.age.min ? `${a.age.min}–` : ''}{a.age.max} वर्ष</b><small>आयु सीमा</small></div>}
+    {d.exam && <div><b>{hi(d.exam)}</b><small>परीक्षा{d.exam_tentative ? ' (संभावित)' : ''}</small></div>}
+  </div>
+  <div class="acts">
+    <a class="btn" href={portal} target="_blank" rel="noopener nofollow">आधिकारिक वेबसाइट पर आवेदन</a>
+    <a class="btn ghost" href={a.pdf} target="_blank" rel="noopener nofollow">विज्ञापन PDF</a>
+    <a class="btn ghost" href="/exams/calendar/">📅 तिथियाँ कैलेंडर में</a>
+  </div>
+
+  {timeline.length > 0 && <>
+    <h2>महत्वपूर्ण तिथियाँ</h2>
+    <ul class="tl">{timeline.map(([iso, t]) => <li><b>{hi(iso)}</b>{t}</li>)}</ul>
+  </>}
+
+  {a.posts.length > 0 && <>
+    <h2>पद और रिक्तियाँ</h2>
+    <div class="tw"><table>
+      <thead><tr><th>पद</th><th>विभाग</th><th>पद संख्या</th><th>वेतन</th><th>आयु</th></tr></thead>
+      <tbody>{a.posts.map((p) => <tr><td>{p.post}</td><td>{p.department || '—'}</td><td>{p.vacancies ?? '—'}</td><td>{p.pay || '—'}</td><td>{p.age || '—'}</td></tr>)}</tbody>
+    </table></div>
+  </>}
+
+  {(a.qualification?.length > 0 || a.posts.some((p) => p.qualification)) && <>
+    <h2>शैक्षिक योग्यता</h2>
+    <ul>{a.qualification.map((q) => <li>{q}</li>)}</ul>
+    {a.posts.some((p) => p.qualification) && <ul class="small">{a.posts.filter((p) => p.qualification).map((p) => <li><b>{p.post}:</b> {p.qualification}</li>)}</ul>}
+  </>}
+
+  {a.age && (a.age.max || a.age.relaxation) && <>
+    <h2>आयु सीमा</h2>
+    <p>{a.age.max ? <>न्यूनतम {a.age.min ?? '—'}, अधिकतम <b>{a.age.max} वर्ष</b>{a.age.as_on ? <>, गणना {hi(a.age.as_on)} को</> : null}। </> : null}{a.age.relaxation}</p>
+  </>}
+
+  {a.fee?.length > 0 && <>
+    <h2>आवेदन शुल्क</h2>
+    <ul>{a.fee.map((f) => <li><b>{f.category}:</b> {f.amount}</li>)}</ul>
+  </>}
+
+  {(a.selection?.length > 0 || a.pattern?.length > 0) && <>
+    <h2>चयन प्रक्रिया और परीक्षा पैटर्न</h2>
+    {a.selection?.length > 0 && <ol>{a.selection.map((s) => <li>{s}</li>)}</ol>}
+    {a.pattern?.length > 0 && <div class="tw"><table><thead><tr><th>भाग</th><th>प्रश्न</th><th>अंक</th><th>समय</th></tr></thead>
+      <tbody>{a.pattern.map((p) => <tr><td>{p.part}</td><td>{p.questions ?? '—'}</td><td>{p.marks ?? '—'}</td><td>{p.duration || '—'}</td></tr>)}</tbody></table></div>}
+    {a.negative_marking && <p><b>ऋणात्मक अंकन:</b> {a.negative_marking}</p>}
+  </>}
+
+  {a.syllabus?.length > 0 && <>
+    <h2>पाठ्यक्रम (मुख्य विषय)</h2>
+    <ul>{a.syllabus.map((s) => <li>{s}</li>)}</ul>
+    <p>उत्तराखंड GK की पूरी तैयारी: <a href="/history/">इतिहास</a> · <a href="/geography/">भूगोल</a> · <a href="/polity/">राजव्यवस्था</a> · <a href="/gk/uttarakhand-sanskriti-janjatiyan/">संस्कृति</a> · <a href="/gk/uttarakhand-arthvyavastha/">अर्थव्यवस्था</a> · <a href="/current-affairs/">करेंट अफेयर्स</a> · <a href="/hindi/">सामान्य हिंदी</a> · <a href="/pyq/">पिछले प्रश्नपत्र</a></p>
+  </>}
+
+  {(a.domicile || a.notes?.length > 0) && <>
+    <h2>ध्यान देने योग्य बातें</h2>
+    <ul>{a.domicile && <li>{a.domicile}</li>}{a.notes.map((n) => <li>{n}</li>)}</ul>
+  </>}
+
+  {faq.length > 0 && <>
+    <h2>अक्सर पूछे जाने वाले प्रश्न</h2>
+    <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  </>}
+
+  <div class="note">यह पेज आयोग के <a href={a.pdf} target="_blank" rel="noopener nofollow">आधिकारिक विज्ञापन</a> से तैयार किया गया है। आवेदन से पहले पूरा विज्ञापन ज़रूर पढ़ें; किसी अंतर की स्थिति में आयोग का विज्ञापन ही अंतिम है। कोई गलती दिखे तो <a href={`/contact/?topic=तथ्य में त्रुटि&page=/bharti/${a.slug}/`}>हमें बताएँ</a>।</div>
+</Base>
+<style>
+  .kick { color: var(--muted); font-weight: 600; margin: 0; }
+  .sub { color: #3f3f46; }
+  .stat { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 14px 0; }
+  .stat div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; }
+  .stat b { display: block; font-size: 1.15rem; color: #14532d; }
+  .stat small { color: var(--muted); }
+  .acts { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 10px; }
+  .btn.ghost { background: #fff; color: #14532d; border: 1px solid #14532d; }
+  .tl { list-style: none; padding: 0 0 0 16px; border-left: 3px solid #0f766e; }
+  .tl li { margin: 0 0 10px; } .tl b { display: block; color: #134e4a; }
+  .tw { overflow-x: auto; } table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; } th { background: #f0fdf4; }
+  .small { font-size: .92rem; }
+</style>

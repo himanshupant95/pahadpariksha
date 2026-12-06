@@ -1,6 +1,7 @@
 ---
 import { SITE, NAV } from '../data/site';
 import RelatedLinks from '../components/RelatedLinks.astro';
+import ShareScore from '../components/ShareScore.astro';
 import digest from '../data/digest.json';
 const latestMonth = (digest as any).points.map((p: any) => p.date).sort().at(-1)?.slice(0, 7);
 
@@ -130,6 +131,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
       </div>
     </main>
 
+    <ShareScore />
     <footer class="site-footer">
       <div class="wrap footer-grid">
         <div>

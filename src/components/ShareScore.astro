@@ -1,0 +1,115 @@
+---
+// Shareable score card + Telegram join prompt, shown under any finished quiz / mock test / revision set.
+// Components announce a result with:
+//   document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor, score, total, label } }))
+//   anchor: element the panel is placed after (replaced, not duplicated, on retries)
+//   score:  number (may be fractional, e.g. 37.75 with negative marking); total: max marks; label: what was attempted
+// The image is drawn on the student's own phone (canvas), so there is no server cost.
+import { SITE } from '../data/site';
+---
+<script is:inline define:vars={{ brand: SITE.name, tg: SITE.telegram }}>
+(() => {
+  const fmt = (n) => (Math.round(n * 100) / 100).toString();
+  const msgFor = (p) => (p >= 90 ? 'शानदार प्रदर्शन!' : p >= 70 ? 'बहुत बढ़िया!' : p >= 50 ? 'अच्छा प्रयास!' : 'तैयारी जारी है!');
+  const host = 'pahadpariksha.in';
+
+  function wrap(ctx, text, maxW) {
+    const words = String(text).split(/\s+/), lines = [];
+    let line = '';
+    for (const w of words) {
+      const t = line ? line + ' ' + w : w;
+      if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t;
+    }
+    if (line) lines.push(line);
+    return lines;
+  }
+
+  async function draw(d) {
+    const W = 1080, H = 1350, c = document.createElement('canvas');
+    c.width = W; c.height = H;
+    const x = c.getContext('2d');
+    const F = '"Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif';
+    try { await Promise.all([document.fonts.load(`700 60px "Noto Sans Devanagari"`), document.fonts.load(`400 40px "Noto Sans Devanagari"`)]); } catch {}
+    // background
+    const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#14532d'); g.addColorStop(1, '#052e16');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    // mountains
+    x.fillStyle = 'rgba(255,255,255,.06)';
+    x.beginPath(); x.moveTo(0, 1050); x.lineTo(220, 820); x.lineTo(380, 960); x.lineTo(600, 700); x.lineTo(820, 930); x.lineTo(1080, 760); x.lineTo(1080, H); x.lineTo(0, H); x.fill();
+    x.fillStyle = 'rgba(255,255,255,.09)';
+    x.beginPath(); x.moveTo(0, 1180); x.lineTo(300, 1000); x.lineTo(520, 1120); x.lineTo(760, 980); x.lineTo(1080, 1150); x.lineTo(1080, H); x.lineTo(0, H); x.fill();
+    x.textAlign = 'center'; x.fillStyle = '#fff';
+    // brand
+    x.font = `700 64px ${F}`; x.fillText('🏔️ ' + brand, W / 2, 150);
+    x.font = `400 34px ${F}`; x.fillStyle = '#bbf7d0'; x.fillText('UKSSSC · UKPSC · उत्तराखंड GK', W / 2, 205);
+    // label
+    x.fillStyle = '#fff'; x.font = `600 46px ${F}`;
+    const lines = wrap(x, d.label, 900).slice(0, 3);
+    lines.forEach((l, i) => x.fillText(l, W / 2, 320 + i * 62));
+    const y0 = 320 + lines.length * 62 + 40;
+    // score circle
+    const pct = Math.max(0, Math.min(100, d.total ? (d.score / d.total) * 100 : 0));
+    const cy = y0 + 200, r = 190;
+    x.lineWidth = 34; x.strokeStyle = 'rgba(255,255,255,.15)'; x.beginPath(); x.arc(W / 2, cy, r, 0, Math.PI * 2); x.stroke();
+    x.strokeStyle = '#facc15'; x.lineCap = 'round'; x.beginPath(); x.arc(W / 2, cy, r, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * pct) / 100); x.stroke();
+    x.fillStyle = '#fff'; x.font = `700 120px ${F}`; x.fillText(fmt(d.score), W / 2, cy + 30);
+    x.font = `400 40px ${F}`; x.fillStyle = '#d1fae5'; x.fillText(`${d.total} में से`, W / 2, cy + 90);
+    x.fillStyle = '#facc15'; x.font = `700 56px ${F}`; x.fillText(msgFor(pct), W / 2, cy + r + 110);
+    // footer
+    x.fillStyle = '#fff'; x.font = `600 44px ${F}`; x.fillText('आप भी मुफ़्त अभ्यास करें 👇', W / 2, H - 150);
+    x.font = `700 50px ${F}`; x.fillStyle = '#bbf7d0'; x.fillText(host, W / 2, H - 80);
+    return new Promise((res) => c.toBlob(res, 'image/png'));
+  }
+
+  const shareText = (d) => `मैंने "${d.label}" में ${fmt(d.score)}/${d.total} अंक पाए 🏔️ आप भी मुफ़्त में आज़माइए: ${location.origin}${location.pathname}`;
+
+  async function share(d, btn) {
+    btn.disabled = true; const old = btn.textContent; btn.textContent = 'कार्ड बन रहा है…';
+    try {
+      const blob = await draw(d);
+      const file = new File([blob], 'pahad-pariksha-score.png', { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file], text: shareText(d) }).catch(() => {});
+      } else {
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        btn.textContent = 'कार्ड डाउनलोड हो गया'; setTimeout(() => { btn.textContent = old; }, 2500);
+      }
+      window.gtag?.('event', 'score_share', { kind: 'image', label: d.label, page: location.pathname });
+    } finally { btn.disabled = false; if (btn.textContent === 'कार्ड बन रहा है…') btn.textContent = old; }
+  }
+
+  document.addEventListener('pp:result', (e) => {
+    const d = e.detail || {};
+    if (!d.anchor || !(d.total > 0)) return;
+    const prev = d.anchor.parentNode.querySelector(':scope > .pp-share[data-for="' + (d.anchor.id || '') + '"]');
+    (d.anchor.nextElementSibling?.classList.contains('pp-share') ? d.anchor.nextElementSibling : prev)?.remove();
+    const box = document.createElement('div');
+    box.className = 'pp-share'; box.dataset.for = d.anchor.id || '';
+    const wa = 'https://wa.me/?text=' + encodeURIComponent(shareText(d));
+    box.innerHTML =
+      '<p class="pp-share-h">अपना स्कोर दोस्तों के साथ साझा करें</p>' +
+      '<div class="pp-share-row"><button type="button" class="pp-btn pp-img">📸 स्कोर कार्ड शेयर करें</button>' +
+      '<a class="pp-btn pp-wa" target="_blank" rel="noopener" href="' + wa + '">WhatsApp पर भेजें</a></div>' +
+      '<a class="pp-tg" href="' + tg + '" target="_blank" rel="noopener"><b>✈️ Telegram चैनल जॉइन करें</b>' +
+      '<span>हर दिन 10 असली PYQ, उत्तराखंड करेंट अफेयर्स और अभ्यास प्रश्न सीधे फ़ोन पर, मुफ़्त।</span></a>';
+    box.querySelector('.pp-img').addEventListener('click', (ev) => share(d, ev.currentTarget));
+    box.querySelector('.pp-wa').addEventListener('click', () => window.gtag?.('event', 'score_share', { kind: 'whatsapp', label: d.label, page: location.pathname }));
+    box.querySelector('.pp-tg').addEventListener('click', () => window.gtag?.('event', 'telegram_join_click', { from: 'result', page: location.pathname }));
+    d.anchor.after(box);
+  });
+})();
+</script>
+
+<style is:global>
+  .pp-share { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 14px 16px; margin: 14px 0 18px; }
+  .pp-share-h { margin: 0 0 10px; font-weight: 700; color: #14532d; }
+  .pp-share-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pp-btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 9px 16px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; border: 0; }
+  .pp-img { background: #14532d; color: #fff; }
+  .pp-wa { background: #25d366; color: #052e16; }
+  .pp-btn:disabled { opacity: .7; cursor: progress; }
+  .pp-tg { display: block; margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: #e0f2fe; color: #0c4a6e; text-decoration: none; }
+  .pp-tg b { display: block; }
+  .pp-tg span { font-size: .9rem; }
+</style>

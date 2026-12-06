@@ -1,0 +1,101 @@
+---
+import Base from '../../layouts/Base.astro';
+import { calendarEvents, gcalLink, KIND_HI } from '../../lib/calendar';
+import { SITE } from '../../data/site';
+
+const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+const hiDate = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+const range = (a: string, b?: string) => (b && b !== a ? (a.slice(0, 7) === b.slice(0, 7) ? `${Number(a.slice(8))}–${hiDate(b)}` : `${hiDate(a)} – ${hiDate(b)}`) : hiDate(a));
+const all = calendarEvents();
+const byMonth = new Map<string, typeof all>();
+for (const e of all) { const k = e.date.slice(0, 7); if (!byMonth.has(k)) byMonth.set(k, []); byMonth.get(k)!.push(e); }
+const months = [...byMonth.keys()].sort();
+const monthHi = (k: string) => `${MONTHS[Number(k.slice(5)) - 1]} ${k.slice(0, 4)}`;
+
+const ics = `${SITE.url}/calendar.ics`;
+const webcal = ics.replace(/^https:/, 'webcal:');
+const gSub = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
+const title = 'UKSSSC और UKPSC परीक्षा कैलेंडर 2026-27: सभी तिथियाँ एक जगह';
+const description = 'उत्तराखंड की हर भर्ती की आवेदन शुरू, अंतिम तिथि, सुधार और परीक्षा तिथि एक कैलेंडर में। एक बार Google Calendar में जोड़ें, नई तिथियाँ अपने आप आती रहेंगी और एक दिन पहले फ़ोन पर रिमाइंडर मिलेगा।';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: SITE.url + '/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'परीक्षा कैलेंडर', item: SITE.url + '/exams/calendar/' } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'यह कैलेंडर अपने फ़ोन में कैसे जोड़ें?', acceptedAnswer: { '@type': 'Answer', text: 'ऊपर "Google Calendar में जोड़ें" दबाएँ और Add पर टैप करें। इसके बाद हर नई भर्ती की तिथियाँ आपके कैलेंडर में अपने आप जुड़ती रहेंगी और हर तिथि से एक दिन पहले रिमाइंडर आएगा।' } },
+    { '@type': 'Question', name: 'क्या ये तिथियाँ आधिकारिक हैं?', acceptedAnswer: { '@type': 'Answer', text: 'तिथियाँ UKSSSC और UKPSC के आधिकारिक विज्ञापनों और परीक्षा कैलेंडर से ली गई हैं। "संभावित" लिखी तिथियाँ आयोग बदल सकता है, इसलिए हमेशा आयोग की आधिकारिक सूचना को अंतिम मानें।' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › परीक्षा कैलेंडर</nav>
+  <h1>UKSSSC और UKPSC परीक्षा कैलेंडर</h1>
+  <p>उत्तराखंड की हर भर्ती की <b>आवेदन शुरू, अंतिम तिथि, सुधार और परीक्षा</b> की तिथियाँ एक जगह। नई भर्ती आते ही यह सूची अपने आप अपडेट होती है।</p>
+
+  <div class="sub">
+    <div>
+      <b>📅 एक बार जोड़ें, कोई तिथि न छूटे</b>
+      <span>अपने फ़ोन के कैलेंडर में जोड़ने पर हर नई तिथि अपने आप आएगी और एक दिन पहले रिमाइंडर मिलेगा।</span>
+    </div>
+    <div class="sub-btns">
+      <a class="b g" href={gSub} target="_blank" rel="noopener" data-cal="google">Google Calendar में जोड़ें</a>
+      <a class="b" href={webcal} data-cal="webcal">iPhone / अन्य कैलेंडर</a>
+      <a class="b ghost" href="/calendar.ics" download data-cal="file">.ics फ़ाइल</a>
+    </div>
+  </div>
+
+  {months.map((k) => (
+    <section class="mon" data-month={k}>
+      <h2>{monthHi(k)}</h2>
+      <ul class="ev">
+        {byMonth.get(k)!.map((e) => (
+          <li class={`k-${e.kind}`} data-end={e.end || e.date}>
+            <time datetime={e.date}>{range(e.date, e.end)}</time>
+            <div>
+              <span class={`tag ${e.source.toLowerCase()}`}>{e.source}</span> <span class="kind">{KIND_HI[e.kind]}</span>{e.tentative && <span class="tent">संभावित</span>}
+              <p>{e.href ? <a href={e.href}>{e.title}</a> : e.title}</p>
+              <a class="add" href={gcalLink(e, SITE.url)} target="_blank" rel="noopener nofollow">+ कैलेंडर में</a>
+              {e.official && <a class="add" href={e.official} target="_blank" rel="noopener nofollow">आधिकारिक</a>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <div class="note">तिथियाँ UKSSSC और UKPSC के आधिकारिक विज्ञापनों और <a href="/exams/#ukpsc-calendar">UKPSC परीक्षा कैलेंडर</a> से हैं। "संभावित" तिथियाँ आयोग बदल सकता है; आवेदन से पहले हमेशा आयोग की आधिकारिक सूचना देखें। नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>।</div>
+</Base>
+
+<script>
+  // past events fade, today is highlighted (the page is static, so this runs in the reader's browser)
+  const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+  document.querySelectorAll<HTMLLIElement>('.ev li').forEach((li) => { if ((li.dataset.end || '') < today) li.classList.add('past'); });
+  document.querySelectorAll<HTMLElement>('.mon').forEach((s) => { if ([...s.querySelectorAll('li')].every((li) => li.classList.contains('past'))) s.classList.add('past-month'); });
+  document.querySelector('.mon:not(.past-month)')?.scrollIntoView({ block: 'start' });
+  document.querySelectorAll<HTMLAnchorElement>('[data-cal]').forEach((a) => a.addEventListener('click', () => (window as any).gtag?.('event', 'calendar_subscribe', { via: a.dataset.cal })));
+</script>
+
+<style>
+  .sub { display: flex; gap: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 14px 16px; margin: 14px 0 20px; }
+  .sub b { display: block; color: #14532d; font-size: 1.05rem; }
+  .sub span { font-size: .92rem; color: #3f3f46; }
+  .sub-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .b { border-radius: 999px; padding: 8px 14px; font-weight: 600; text-decoration: none; background: #fff; border: 1px solid #14532d; color: #14532d; font-size: .92rem; }
+  .b.g { background: #14532d; color: #fff; }
+  .b.ghost { border-color: var(--line); color: var(--muted); }
+  .mon h2 { margin: 22px 0 8px; font-size: 1.15rem; }
+  .ev { list-style: none; padding: 0; margin: 0; border-left: 3px solid #0f766e; }
+  .ev li { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 10px 0 10px 16px; border-bottom: 1px dashed var(--line); }
+  .ev time { font-weight: 700; color: #134e4a; }
+  .ev p { margin: 4px 0; }
+  .ev .tag { font-size: .72rem; font-weight: 700; border-radius: 6px; padding: 1px 6px; background: #e0f2fe; color: #075985; }
+  .ev .tag.ukpsc { background: #fef3c7; color: #92400e; }
+  .ev .kind { font-size: .85rem; font-weight: 600; color: var(--muted); }
+  .ev .tent { font-size: .72rem; margin-left: 6px; color: #b45309; border: 1px solid #fcd34d; border-radius: 6px; padding: 0 5px; }
+  .k-exam time { color: #b91c1c; }
+  .k-apply-end time { color: #c2410c; }
+  .add { font-size: .82rem; margin-right: 12px; }
+  .past { opacity: .5; }
+  @media (max-width: 560px) { .ev li { grid-template-columns: 1fr; gap: 2px; } }
+</style>

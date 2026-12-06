@@ -22,6 +22,11 @@
 // secret). The GitHub cron lines stay as safety nets; every job is already a no-op when repeated.
 // One-time: Worker → Settings → Triggers → Cron Triggers → add  * * * * *  (every minute).
 // GET /cron?key=<WEBHOOK_SECRET> lists today's IST schedule and what fires now (nothing is started).
+//
+// Score collector for the answer-key / cutoff pages (/answer-key/<exam>/, added 6 Dec 2026). Needs a D1 database bound as SCORES
+// (Settings → Bindings → D1); the table is created on first use. Without the binding the pages simply hide the live section.
+//   POST /scores  body {exam, score, cat}  → one anonymous entry per exam per device (a hash, no IP is stored); resubmitting replaces it
+//   GET  /scores?exam=<id>                 → {n, hist, cats, mean, median, p90} (cached 60 s at the edge)
 
 const HELP = 'सुधार के आदेश (एक पंक्ति में एक; एक संदेश में कई भी चलेंगे):\n' +
   '/remove P2 — पूरा बिंदु हटाएँ\n/remove P2.3 — तथ्य हटाएँ\n/remove P2.Q — प्रश्न हटाएँ\n/edit P2 नया शीर्षक\n/edit P2.3 नया पाठ\n' +
@@ -49,6 +54,56 @@ async function dispatch(env, event, payload = {}) {
   return r.status;
 }
 
+
+// ---- answer-key score collector (D1 binding SCORES) ----
+const SCORE_ORIGINS = ['https://pahadpariksha.in', 'https://www.pahadpariksha.in'];
+const CATS = ['UR', 'OBC', 'SC', 'ST', 'EWS'];
+const cors = (req) => {
+  const o = req.headers.get('Origin') || '';
+  return { 'Access-Control-Allow-Origin': SCORE_ORIGINS.includes(o) ? o : SCORE_ORIGINS[0], 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', Vary: 'Origin' };
+};
+const sjson = (req, o, status = 200, extra = {}) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json', ...cors(req), ...extra } });
+let scoreTable = false;
+async function scoresDb(env) {
+  if (!env.SCORES) return null;
+  if (!scoreTable) {
+    await env.SCORES.prepare('CREATE TABLE IF NOT EXISTS scores (exam TEXT NOT NULL, voter TEXT NOT NULL, score REAL NOT NULL, cat TEXT NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY (exam, voter))').run();
+    scoreTable = true;
+  }
+  return env.SCORES;
+}
+async function handleScores(req, env, url, ctx) {
+  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(req) });
+  const db = await scoresDb(env).catch(() => null);
+  if (!db) return sjson(req, { ok: false, error: 'not configured' }, 503);
+  if (req.method === 'POST') {
+    const b = await req.json().catch(() => ({}));
+    const exam = String(b.exam || ''), score = Number(b.score), cat = CATS.includes(b.cat) ? b.cat : 'UR';
+    if (!/^[a-z0-9-]{3,60}$/.test(exam) || !Number.isFinite(score) || score < -200 || score > 1000) return sjson(req, { ok: false, error: 'bad input' }, 400);
+    const ip = req.headers.get('CF-Connecting-IP') || '', ua = req.headers.get('User-Agent') || '';
+    const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${exam}|${ip}|${ua}|${env.WEBHOOK_SECRET || 'pp'}`));
+    const voter = [...new Uint8Array(h)].slice(0, 12).map((x) => x.toString(16).padStart(2, '0')).join('');
+    await db.prepare('INSERT INTO scores (exam, voter, score, cat, ts) VALUES (?1, ?2, ?3, ?4, ?5) ON CONFLICT(exam, voter) DO UPDATE SET score = excluded.score, cat = excluded.cat, ts = excluded.ts')
+      .bind(exam, voter, Math.round(score * 100) / 100, cat, Date.now()).run();
+    return sjson(req, { ok: true });
+  }
+  const exam = url.searchParams.get('exam') || '';
+  if (!/^[a-z0-9-]{3,60}$/.test(exam)) return sjson(req, { ok: false, error: 'bad exam' }, 400);
+  const cache = caches.default, ck = new Request(`https://cache.local/scores?exam=${exam}`);
+  const hit = await cache.match(ck);
+  if (hit) { const r = new Response(hit.body, hit); Object.entries(cors(req)).forEach(([k, v]) => r.headers.set(k, v)); return r; }
+  const rows = (await db.prepare('SELECT score, cat FROM scores WHERE exam = ?1 ORDER BY score').bind(exam).all()).results || [];
+  const all = rows.map((r) => r.score);
+  const q = (arr, p) => (arr.length ? arr[Math.min(arr.length - 1, Math.floor(p * arr.length))] : null);
+  const hist = {}; for (const s of all) { const k = Math.floor(s / 5) * 5; hist[k] = (hist[k] || 0) + 1; }
+  const cats = {};
+  for (const c of CATS) { const a = rows.filter((r) => r.cat === c).map((r) => r.score); if (a.length) cats[c] = { n: a.length, median: q(a, 0.5), p90: q(a, 0.9) }; }
+  const body = { ok: true, n: all.length, hist, cats, mean: all.length ? Math.round((all.reduce((x, y) => x + y, 0) / all.length) * 100) / 100 : null, median: q(all, 0.5), p75: q(all, 0.75), p90: q(all, 0.9), scores: all.length <= 5000 ? all : undefined, at: Date.now() };
+  const res = sjson(req, body, 200, { 'Cache-Control': 'public, max-age=60' });
+  ctx?.waitUntil?.(cache.put(ck, res.clone()));
+  return res;
+}
+
 export default {
   async scheduled(controller, env0, ctx) {
     const env = Object.fromEntries(Object.entries(env0).map(([k, v]) => [k, typeof v === 'string' ? v.trim() : v]));
@@ -74,7 +129,7 @@ export default {
     }
   },
 
-  async fetch(req, env0) {
+  async fetch(req, env0, ctx) {
     // values pasted into the dashboard often carry a stray space/newline — trim them all
     const env = Object.fromEntries(Object.entries(env0).map(([k, v]) => [k, typeof v === 'string' ? v.trim() : v]));
     const url = new URL(req.url);
@@ -111,6 +166,8 @@ export default {
       }
       return json({ ok: true, answers });
     }
+
+    if (url.pathname === '/scores') return handleScores(req, env, url, ctx);
 
     // scheduler check: shows what the cron would start, without starting anything
     if (url.pathname === '/cron') {

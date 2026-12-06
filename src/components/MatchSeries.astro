@@ -89,6 +89,8 @@ const { id, title, items } = Astro.props;
         pct === 100 ? 'शानदार! पूरी तालिका याद है।' : pct >= 75 ? 'बहुत अच्छा। गलत वालों को एक बार और दोहरा लें।' : pct >= 50 ? 'ठीक है। ऊपर के अध्याय दोबारा पढ़कर फिर कोशिश करें।' : 'इस विषय को एक बार फिर पढ़ें, फिर शृंखला दोहराएँ।';
       end.querySelector<HTMLButtonElement>('[data-retry-wrong]')!.hidden = wrong.length === 0;
       end.hidden = false;
+      const h = root.querySelector('h2, h3, .ms-title')?.textContent?.trim();
+      document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: end, score, total: order.length, label: (h ? h + ' · ' : '') + 'मिलान अभ्यास' } }));
     };
     const start = (list: number[]) => { order = list; pos = 0; score = 0; wrong = []; scoreEl.textContent = '0'; show(); };
 

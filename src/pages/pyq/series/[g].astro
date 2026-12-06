@@ -123,6 +123,8 @@ const schema = [
     const li = b.closest('li')!, pick = Number(b.dataset.i), a = Number(li.dataset.a);
     if (a >= 0) { tried++; if (pick === a) right++; li.classList.add(pick === a ? 'right' : 'wrong'); }
     reveal(li, pick); paint();
+    const scored = items.filter((x) => Number(x.dataset.a) >= 0).length;
+    if (a >= 0 && tried === scored) document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: list, score: right, total: tried, label: document.querySelector('h1')?.textContent?.trim() || 'PYQ शृंखला' } }));
   });
   document.getElementById('reset')!.addEventListener('click', () => {
     right = tried = 0; paint();

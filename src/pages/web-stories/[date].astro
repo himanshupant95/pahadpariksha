@@ -1,0 +1,115 @@
+---
+// Google Web Story (AMP) for one day of Uttarakhand current affairs. Fully static: built from digest.json at deploy time,
+// the AMP runtime loads from Google's CDN, so it adds no load on our side. Poster: public/stories/<date>.jpg (scripts/web-stories.mjs).
+import { storyDays } from '../../lib/stories';
+import { fmtDay, dayAnchor, type Point } from '../../lib/digest';
+import { SITE } from '../../data/site';
+
+export function getStaticPaths() {
+  return storyDays().map(([date, items]) => ({ params: { date }, props: { date, items } }));
+}
+const { date, items } = Astro.props as { date: string; items: Point[] };
+const pts = items.slice().sort((a, b) => b.imp - a.imp).slice(0, 8);
+const quiz = items.filter((p) => p.quiz).slice(0, 3);
+const day = fmtDay(date);
+const url = `${SITE.url}/web-stories/${date}/`;
+const poster = `${SITE.url}/stories/${date}.jpg`;
+const title = `उत्तराखंड करेंट अफेयर्स ${day}: ${pts.slice(0, 2).map((p) => p.tag).join(', ')}`;
+const clip = (s: string, n: number) => { const a = [...s]; if (a.length <= n) return s; const cut = a.slice(0, n).join(''); return cut.slice(0, cut.lastIndexOf(' ') > n * 0.6 ? cut.lastIndexOf(' ') : cut.length) + '…'; };
+const src = (p: Point) => [...new Set(p.refs.map((r) => r.source))].slice(0, 2).join(', ');
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: clip(title, 110), inLanguage: 'hi-IN',
+  datePublished: date, dateModified: date, image: [poster],
+  author: { '@type': 'Person', name: SITE.author.nameEn, url: SITE.url + SITE.author.url },
+  publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: SITE.url + '/icon-192.png' } },
+  mainEntityOfPage: url,
+};
+const css = `
+amp-story { font-family: 'Noto Sans Devanagari', sans-serif; color: #fff; }
+amp-story-page { background: linear-gradient(170deg, #0b3a20 0%, #14532d 55%, #052e16 100%); }
+.pad { padding: 64px 26px 40px; display: flex; flex-direction: column; justify-content: flex-end; }
+.top { justify-content: flex-start; }
+.brand { font-size: 15px; color: #bbf7d0; font-weight: 600; letter-spacing: .2px; }
+.chip { display: inline-block; align-self: flex-start; background: #c2410c; color: #fff; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; }
+h1 { font-size: 36px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 27px; line-height: 1.3; margin: 0 0 12px; color: #fde68a; }
+p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
+.date { font-size: 30px; font-weight: 700; color: #fde68a; margin: 0 0 6px; }
+.muted { color: #d1fae5; font-size: 16px; }
+.kv { background: rgba(255,255,255,.1); border-radius: 12px; padding: 10px 14px; margin: 0 0 8px; font-size: 16px; line-height: 1.5; }
+.kv b { color: #bbf7d0; }
+.src { font-size: 13px; color: #a7f3d0; margin-top: 6px; }
+.q { background: #fff; color: #14532d; border-radius: 16px; padding: 16px; font-size: 20px; line-height: 1.5; font-weight: 600; }
+.a { background: #fde68a; color: #422006; border-radius: 14px; padding: 12px 16px; margin-top: 14px; font-size: 19px; font-weight: 700; }
+.shade { background: linear-gradient(to bottom, rgba(5,46,22,0) 35%, rgba(5,46,22,.85) 100%); }
+.cta { background: #fff; color: #14532d; border-radius: 16px; padding: 18px; }
+.cta b { display: block; font-size: 22px; margin-bottom: 6px; }
+.cta span { font-size: 16px; line-height: 1.5; }
+`;
+---
+<!doctype html>
+<html ⚡ lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <title>{title}</title>
+  <link rel="canonical" href={url} />
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1" />
+  <meta name="description" content={`${day} के उत्तराखंड करेंट अफेयर्स: ${pts.map((p) => p.tag).join(', ')}। UKSSSC और UKPSC परीक्षाओं के लिए तथ्य और अभ्यास प्रश्न, हिंदी में।`} />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script is:inline async src="https://cdn.ampproject.org/v0.js"></script>
+  <script is:inline async custom-element="amp-story" src="https://cdn.ampproject.org/v0/amp-story-1.0.js"></script>
+  <style is:inline amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style is:inline amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+  <style is:inline amp-custom set:html={css}></style>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+</head>
+<body>
+  <amp-story standalone title={title} publisher={SITE.name} publisher-logo-src={`${SITE.url}/icon-192.png`} poster-portrait-src={poster}>
+    <amp-story-page id="cover">
+      <amp-story-grid-layer template="fill">
+        <amp-img src={poster} width="720" height="960" layout="fill" alt={`उत्तराखंड करेंट अफेयर्स ${day}`}></amp-img>
+      </amp-story-grid-layer>
+    </amp-story-page>
+
+    {pts.map((p, i) => (
+      <amp-story-page id={`p${i + 1}`}>
+        <amp-story-grid-layer template="vertical" class="pad top">
+          <div class="brand">पहाड़ परीक्षा · {day}</div>
+        </amp-story-grid-layer>
+        <amp-story-grid-layer template="vertical" class="pad">
+          <span class="chip" animate-in="fade-in">{p.cat}</span>
+          <h2 animate-in="fly-in-bottom">{p.tag}</h2>
+          <p animate-in="fade-in" animate-in-delay="0.2s">{clip(p.sum || p.fact, 230)}</p>
+          {(p.details || []).filter((d) => d.t !== 'g').slice(0, 2).map((d) => <div class="kv" animate-in="fade-in" animate-in-delay="0.4s"><b>{d.k}:</b> {clip(d.v, 110)}</div>)}
+          {(p.details || []).filter((d) => d.t === 'g').slice(0, 1).map((d) => <div class="kv" animate-in="fade-in" animate-in-delay="0.5s"><b>📚 स्थायी GK, {d.k}:</b> {clip(d.v, 110)}</div>)}
+          {src(p) && <div class="src">स्रोत: {src(p)}</div>}
+        </amp-story-grid-layer>
+      </amp-story-page>
+    ))}
+
+    {quiz.map((p, i) => (
+      <amp-story-page id={`q${i + 1}`}>
+        <amp-story-grid-layer template="vertical" class="pad top">
+          <div class="brand">अभ्यास प्रश्न {i + 1} / {quiz.length}</div>
+        </amp-story-grid-layer>
+        <amp-story-grid-layer template="vertical" class="pad">
+          <div class="q" animate-in="fly-in-bottom">{p.quiz!.q}</div>
+          <div class="a" animate-in="fade-in" animate-in-delay="3s">उत्तर: {p.quiz!.a}</div>
+          <p class="muted" animate-in="fade-in" animate-in-delay="3s">सोचिए, उत्तर 3 सेकंड में दिखेगा।</p>
+        </amp-story-grid-layer>
+      </amp-story-page>
+    ))}
+
+    <amp-story-page id="end">
+      <amp-story-grid-layer template="vertical" class="pad">
+        <div class="date">{day}</div>
+        <h1>पूरा विस्तार, स्थायी GK और क्विज़</h1>
+        <div class="cta"><b>pahadpariksha.in</b><span>हर दिन के उत्तराखंड करेंट अफेयर्स, रोज़ 10 असली PYQ और मुफ़्त मॉक टेस्ट, हिंदी में। Telegram: t.me/pahadpariksha</span></div>
+      </amp-story-grid-layer>
+      <amp-story-page-outlink layout="nodisplay" cta-text="पूरा पढ़ें">
+        <a href={`${SITE.url}/current-affairs/#${dayAnchor(date)}`}>पूरा पढ़ें</a>
+      </amp-story-page-outlink>
+    </amp-story-page>
+  </amp-story>
+</body>
+</html>
