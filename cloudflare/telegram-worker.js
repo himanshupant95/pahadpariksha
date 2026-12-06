@@ -23,6 +23,16 @@
 // One-time: Worker → Settings → Triggers → Cron Triggers → add  * * * * *  (every minute).
 // GET /cron?key=<WEBHOOK_SECRET> lists today's IST schedule and what fires now (nothing is started).
 //
+// Student bot (added 6 Dec 2026): anyone can talk to the bot. Content comes from https://pahadpariksha.in/bot.json
+// (src/data/bot-menu.ts + the exam calendar), cached 1 hour, so the replies change with a normal site deploy.
+//   private /start, /menu, any text → welcome + exam buttons (UKSSSC, UKPSC, करेंट अफेयर्स, तिथियाँ); a button → that exam's links
+//     and its next dates. /start <key> deep links (t.me/<bot>?start=uksssc) open a track directly.
+//   discussion group: a new member gets one welcome with buttons that open the bot (the previous welcome is deleted, so the
+//     group stays tidy). Needs the bot to be an admin of the group.
+//   channel join requests (only through an invite link that asks for approval; owner sends /joinlink to make one):
+//     approved at once and the person gets the welcome privately. Plain joins of a public channel can't be greeted:
+//     Telegram does not let a bot message anyone who has not started it.
+//   The owner (CHAT_ID) keeps every review command; owner /start shows the student menu too.
 // Score collector for the answer-key / cutoff pages (/answer-key/<exam>/, added 6 Dec 2026). Needs a D1 database bound as SCORES
 // (Settings → Bindings → D1); the table is created on first use. Without the binding the pages simply hide the live section.
 //   POST /scores  body {exam, score, cat}  → one anonymous entry per exam per device (a hash, no IP is stored); resubmitting replaces it
@@ -104,9 +114,136 @@ async function handleScores(req, env, url, ctx) {
   return res;
 }
 
+// ---- student bot ----
+const SITE_URL = 'https://pahadpariksha.in';
+const CHANNEL = '@pahadpariksha';
+const ALL_UPDATES = ['message', 'poll_answer', 'callback_query', 'chat_join_request', 'chat_member'];
+let botMe = null;
+const BOT_PROFILE = {
+  description: 'पहाड़ परीक्षा: UKSSSC और UKPSC की मुफ़्त तैयारी, हिंदी में 🏔️\n\nStart दबाइए और अपनी परीक्षा चुनिए: उसके अध्याय, मॉक टेस्ट, पिछले प्रश्न और आगे की तिथियाँ यहीं मिलेंगी।\n\nवेबसाइट: pahadpariksha.in · चैनल: @pahadpariksha',
+  short: 'UKSSSC, UKPSC की मुफ़्त तैयारी: उत्तराखंड GK, करेंट अफेयर्स, PYQ, मॉक टेस्ट। pahadpariksha.in',
+  commands: [{ command: 'start', description: 'परीक्षा चुनें और तैयारी शुरू करें' }, { command: 'menu', description: 'UKSSSC / UKPSC / करेंट अफेयर्स / तिथियाँ' }],
+};
+const escH = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+async function menuData() {
+  try {
+    const r = await fetch(`${SITE_URL}/bot.json`, { cf: { cacheTtl: 3600, cacheEverything: true } });
+    if (r.ok) return await r.json();
+  } catch {}
+  return { site: SITE_URL, channel: 'https://t.me/pahadpariksha', welcome: 'पहाड़ परीक्षा में आपका स्वागत है 🏔️\nआप किसकी तैयारी कर रहे हैं?', tracks: [], events: [] };
+}
+const todayIST = () => new Date(Date.now() + 330 * 60e3).toISOString().slice(0, 10);
+function menuKeyboard(M) {
+  const b = M.tracks.map((t) => ({ text: t.button, callback_data: `t:${t.key}` }));
+  const rows = []; for (let i = 0; i < b.length; i += 2) rows.push(b.slice(i, i + 2));
+  rows.push([{ text: '🌐 वेबसाइट खोलें', url: M.site }, { text: '📢 चैनल जॉइन करें', url: M.channel }]);
+  return { inline_keyboard: rows };
+}
+function trackView(M, key) {
+  const t = M.tracks.find((x) => x.key === key);
+  if (!t) return null;
+  const today = todayIST();
+  const next = (M.events || []).filter((e) => e.end >= today && (key === 'dates' || (t.source && e.s === t.source))).slice(0, key === 'dates' ? 6 : 4);
+  const lines = [`<b>${escH(t.title)}</b>`, '', escH(t.intro)];
+  if (next.length) lines.push('', '<b>आगे की तिथियाँ:</b>', ...next.map((e) => `• ${escH(e.hi)}: ${escH(e.t.replace(/^(UKSSSC|UKPSC):\s*/, ''))}${e.tent ? ' (संभावित)' : ''}`));
+  lines.push('', '📢 रोज़ 10 असली PYQ, करेंट अफेयर्स और क्विज़ के लिए चैनल से जुड़े रहें।');
+  const kb = t.links.map((l) => [{ text: l.t, url: l.u }]);
+  kb.push([{ text: '📢 चैनल', url: M.channel }, { text: '⬅️ दूसरी परीक्षा', callback_data: 'menu' }]);
+  return { text: lines.join('\n'), reply_markup: { inline_keyboard: kb } };
+}
+async function rememberChoice(env, user, key) {
+  if (!env.CONTEST || !user) return;
+  await env.CONTEST.put(`u:${user.id}`, '', { metadata: { p: key, t: Date.now() } }).catch(() => {});
+}
+async function sendWelcome(tg, M, chatId, name) {
+  const hello = name ? `नमस्ते ${escH(name)}! ` : '';
+  return tg('sendMessage', { chat_id: chatId, text: hello + escH(M.welcome), parse_mode: 'HTML', reply_markup: menuKeyboard(M), disable_web_page_preview: true });
+}
+async function sendTrack(tg, env, M, chatId, key, user) {
+  const v = trackView(M, key);
+  if (!v) return sendWelcome(tg, M, chatId);
+  await rememberChoice(env, user, key);
+  return tg('sendMessage', { chat_id: chatId, ...v, parse_mode: 'HTML', disable_web_page_preview: true });
+}
+// group welcome: one message per new member, previous welcome removed so the chat stays clean
+async function groupWelcome(tg, env, M, chat, user) {
+  if (!user || user.is_bot) return;
+  if (env.CONTEST) {
+    const seen = `w:${chat.id}:${user.id}`;
+    if (await env.CONTEST.get(seen)) return;
+    await env.CONTEST.put(seen, '1', { expirationTtl: 3 * 864e2 });
+  }
+  if (!botMe) botMe = await tg('getMe', {}).then((r) => r.result).catch(() => null);
+  const deep = (k) => `https://t.me/${botMe?.username}?start=${k}`;
+  const name = [user.first_name, user.last_name].filter(Boolean).join(' ').slice(0, 40) || 'साथी';
+  const text = `🏔️ <a href="tg://user?id=${user.id}">${escH(name)}</a>, पहाड़ परीक्षा समूह में स्वागत है!\nयहाँ रविवार को क्विज़ प्रतियोगिता और रोज़ अभ्यास प्रश्नों पर चर्चा होती है।\n\nआप किसकी तैयारी कर रहे हैं? बटन दबाइए, आपकी परीक्षा के अध्याय, मॉक टेस्ट और तिथियाँ बॉट भेज देगा:`;
+  const kb = botMe?.username
+    ? { inline_keyboard: [M.tracks.slice(0, 2).map((t) => ({ text: t.button, url: deep(t.key) })), [{ text: '🌐 वेबसाइट', url: M.site }, { text: '📢 चैनल', url: M.channel }]] }
+    : menuKeyboard(M);
+  const sent = await tg('sendMessage', { chat_id: chat.id, text, parse_mode: 'HTML', reply_markup: kb, disable_web_page_preview: true });
+  if (env.CONTEST && sent?.ok) {
+    const prev = await env.CONTEST.get(`gw:${chat.id}`);
+    if (prev) await tg('deleteMessage', { chat_id: chat.id, message_id: Number(prev) }).catch(() => {});
+    await env.CONTEST.put(`gw:${chat.id}`, String(sent.result.message_id));
+  }
+}
+async function studentUpdate(update, env, tg) {
+  // channel join request (invite link with approval): approve and greet privately
+  const jr = update.chat_join_request;
+  if (jr) {
+    await tg('approveChatJoinRequest', { chat_id: jr.chat.id, user_id: jr.from.id }).catch(() => {});
+    const M = await menuData();
+    await sendWelcome(tg, M, jr.user_chat_id || jr.from.id, jr.from.first_name).catch(() => {});
+    return true;
+  }
+  // button presses
+  const cq = update.callback_query;
+  if (cq) {
+    const M = await menuData();
+    await tg('answerCallbackQuery', { callback_query_id: cq.id }).catch(() => {});
+    const chatId = cq.message?.chat?.id; if (!chatId) return true;
+    const data = String(cq.data || '');
+    if (data === 'menu') await sendWelcome(tg, M, chatId);
+    else if (data.startsWith('t:')) await sendTrack(tg, env, M, chatId, data.slice(2), cq.from);
+    return true;
+  }
+  // someone joined the discussion group (chat_member update; also the classic service message)
+  const cm = update.chat_member;
+  if (cm && (cm.chat.type === 'supergroup' || cm.chat.type === 'group')) {
+    const was = cm.old_chat_member?.status, now = cm.new_chat_member?.status;
+    if (['left', 'kicked'].includes(was) && ['member', 'restricted'].includes(now)) await groupWelcome(tg, env, await menuData(), cm.chat, cm.new_chat_member.user);
+    return true;
+  }
+  if (cm) return true;
+  const m = update.message;
+  if (m?.new_chat_members && m.chat.type !== 'private') {
+    const M = await menuData();
+    for (const u of m.new_chat_members) await groupWelcome(tg, env, M, m.chat, u);
+    return true;
+  }
+  return false;
+}
+
 export default {
   async scheduled(controller, env0, ctx) {
     const env = Object.fromEntries(Object.entries(env0).map(([k, v]) => [k, typeof v === 'string' ? v.trim() : v]));
+    // once an hour: make sure Telegram sends every update type the bot needs (button presses, joins)
+    if (new Date(controller.scheduledTime).getUTCMinutes() === 3 && env.BOT_TOKEN && env.WEBHOOK_SECRET) {
+      const api = (m, b) => fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${m}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }).then((r) => r.json()).catch(() => ({}));
+      const info = await api('getWebhookInfo', {});
+      const have = info.result?.allowed_updates || [];
+      if (info.result?.url && !ALL_UPDATES.every((u) => have.includes(u))) {
+        const r = await api('setWebhook', { url: info.result.url, secret_token: env.WEBHOOK_SECRET, allowed_updates: ALL_UPDATES });
+        console.log('webhook allowed_updates fixed:', r.ok);
+      }
+      // the bot's profile: text people see before they press Start, and the "/" command list
+      const want = BOT_PROFILE.description;
+      if ((await api('getMyDescription', {})).result?.description !== want) {
+        await api('setMyDescription', { description: want });
+        await api('setMyShortDescription', { short_description: BOT_PROFILE.short });
+        await api('setMyCommands', { commands: BOT_PROFILE.commands });
+      }
+    }
     const jobs = due(controller.scheduledTime);
     if (!jobs.length) return;
     const failed = [];
@@ -136,7 +273,7 @@ export default {
     const tg = (method, body) => fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
     }).then((r) => r.json());
-    const UPDATES = ['message', 'poll_answer'];
+    const UPDATES = ALL_UPDATES;
 
     // quiz contest: read stored answers (called by GitHub Actions)
     if (url.pathname === '/contest') {
@@ -208,15 +345,26 @@ export default {
       }
       return new Response('ok');
     }
+    if (await studentUpdate(update, env, tg).catch((e) => { console.log('student bot:', e.message); return true; })) return new Response('ok');
     const m = update.message;
     if (!m?.text) return new Response('ok');
-    if (m.chat.type !== 'private') return new Response('ok'); // group/channel messages: stay silent
-    if (String(m.chat.id) !== String(env.CHAT_ID)) {
-      await tg('sendMessage', { chat_id: m.chat.id, text: `यह निजी बॉट है। (आपकी Chat ID: ${m.chat.id})` });
+    if (m.chat.type !== 'private') return new Response('ok'); // other group/channel messages: stay silent
+    const text = m.text.trim();
+    const start = text.match(/^\/start(?:@\w+)?(?:\s+(\w+))?/i);
+    const isOwner = String(m.chat.id) === String(env.CHAT_ID);
+    if (!isOwner || start || /^\/menu\b/i.test(text)) { // students (and the owner's /start): the exam menu
+      const M = await menuData();
+      if (start?.[1]) await sendTrack(tg, env, M, m.chat.id, start[1].toLowerCase(), m.from);
+      else await sendWelcome(tg, M, m.chat.id, m.from?.first_name);
+      if (isOwner && start && !start[1]) await tg('sendMessage', { chat_id: m.chat.id, text: 'ऊपर छात्रों वाला मेन्यू है। समीक्षा आदेशों के लिए /help। चैनल का जॉइन-रिक्वेस्ट लिंक बनाने के लिए /joinlink।' });
       return new Response('ok');
     }
-    const text = m.text.trim();
-    if (/^\/(start|help)\b/i.test(text)) { await tg('sendMessage', { chat_id: m.chat.id, text: HELP }); return new Response('ok'); }
+    if (/^\/help\b/i.test(text)) { await tg('sendMessage', { chat_id: m.chat.id, text: HELP }); return new Response('ok'); }
+    if (/^\/joinlink\b/i.test(text)) { // owner: invite link that asks to join → bot approves and greets privately
+      const r = await tg('createChatInviteLink', { chat_id: CHANNEL, name: 'Website (welcome)', creates_join_request: true });
+      await tg('sendMessage', { chat_id: m.chat.id, text: r.ok ? `चैनल का स्वागत-लिंक:\n${r.result.invite_link}\n\nइस लिंक से आने वालों को बॉट तुरंत जोड़ेगा और निजी स्वागत संदेश भेजेगा। इसे वेबसाइट पर लगाना हो तो Claude को यह लिंक दें।` : `❌ लिंक नहीं बना: ${r.description} (बॉट चैनल का एडमिन हो और उसे "Invite users" अधिकार हो)` });
+      return new Response('ok');
+    }
     if (!text.startsWith('/')) { await tg('sendMessage', { chat_id: m.chat.id, text: 'आदेश / से शुरू करें — /help देखें।' }); return new Response('ok'); }
 
     const gh = await fetch(`https://api.github.com/repos/${env.GH_REPO}/dispatches`, {
