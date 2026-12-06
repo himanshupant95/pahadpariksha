@@ -434,3 +434,8 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Quizzes: src/data/quizzes/hindi-varn-vichar.json, hindi-vakya-parichay.json, hindi-patra-lekhan.json (15 each). Wired in quiz-index, related.ts, hindi.ts (live), llms.txt now lists the Hindi series.
 - hindi.css: `.vs-row .rp` (neutral full-width row for sentence conversions) and `.ltr-g/.ltr` letter specimen cards (h3 inside for heading order).
 - Remaining: chapter 10 (jansanchar-computer).
+
+## 6 Dec 2026: Hindi chapter 10, series complete
+- Live: /hindi/jansanchar-computer/ (10: communication elements and types, functions of mass media, media comparison, Hindi media timeline from Udant Martand 30 May 1826 to PRP Act 2023/PRGI, chhah kakar, inverted pyramid, journalism genres, TV news stages, ISCII and Unicode U+0900 to U+097F, Unicode vs legacy fonts, INSCRIPT/Remington/phonetic, Kanthasth 1.0 (2018) and 2.0 (14 Sep 2022), LILA, Bhashini (July 2022), TDIL). All 10 Hindi chapters now live.
+- Udant Martand closing date differs (DD News 4 Dec 1826, Wikipedia 4 Dec 1827), so the page says only "79 issues", with no closing date.
+- Quiz: src/data/quizzes/hindi-jansanchar-computer.json (15). `.h-src li` margin added in hindi.css (target-size fix, applies to all Hindi chapters). Lighthouse 100/100/100/100.
