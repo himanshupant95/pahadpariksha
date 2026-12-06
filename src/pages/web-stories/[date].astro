@@ -64,7 +64,7 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
   <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
 </head>
 <body>
-  <amp-story standalone title={title} publisher={SITE.name} publisher-logo-src={`${SITE.url}/icon-192.png`} poster-portrait-src={poster}>
+  <amp-story standalone="" title={title} publisher={SITE.name} publisher-logo-src={`${SITE.url}/icon-192.png`} poster-portrait-src={poster}>
     <amp-story-page id="cover">
       <amp-story-grid-layer template="fill">
         <amp-img src={poster} width="720" height="960" layout="fill" alt={`उत्तराखंड करेंट अफेयर्स ${day}`}></amp-img>
@@ -106,7 +106,7 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
         <h1>पूरा विस्तार, स्थायी GK और क्विज़</h1>
         <div class="cta"><b>pahadpariksha.in</b><span>हर दिन के उत्तराखंड करेंट अफेयर्स, रोज़ 10 असली PYQ और मुफ़्त मॉक टेस्ट, हिंदी में। Telegram: t.me/pahadpariksha</span></div>
       </amp-story-grid-layer>
-      <amp-story-page-outlink layout="nodisplay" cta-text="पूरा पढ़ें">
+      <amp-story-page-outlink layout="nodisplay">
         <a href={`${SITE.url}/current-affairs/#${dayAnchor(date)}`}>पूरा पढ़ें</a>
       </amp-story-page-outlink>
     </amp-story-page>
