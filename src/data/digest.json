@@ -1050,9 +1050,300 @@
   "f2099f2304f8",
   "0d7ae947d1e9",
   "d368f5efea62",
-  "5d18e023e7f8"
+  "5d18e023e7f8",
+  "19f99824ef30",
+  "24bc3fee0baf",
+  "2e2a9ce688e6",
+  "081d796dea49",
+  "7b893822c9bd",
+  "77879f33886d",
+  "58d5cfddd599",
+  "386d552dfdde",
+  "4b7c7ebf9bb5",
+  "f22ef32503e9",
+  "98f02ff8c317",
+  "be0a5d9b6b13",
+  "5e00c794280c",
+  "63060b4f24cf",
+  "10e63b7afa77",
+  "439a35249cae",
+  "fd8d959075eb",
+  "78d5b0fd475d",
+  "2f1748aa783c",
+  "00f64b24fadc",
+  "4e120b2185e5",
+  "db8a874d2110",
+  "16666843f34f",
+  "65110812ece4",
+  "c1a3bd54fc54",
+  "14450ea8ca80",
+  "d87920543561",
+  "407b1bc8d7cf",
+  "9691d1b21581",
+  "c2f2530eae8c",
+  "610194028188",
+  "0c16ff7fb67f",
+  "d5833aa559ba",
+  "1a28790f4ff5",
+  "87d8942e5dbc",
+  "2c49a8ce795c",
+  "a6f62d78869e",
+  "49af4b765bb6",
+  "abfce7177196",
+  "9b00f24c31f6"
  ],
  "points": [
+  {
+   "id": "741f057ec9",
+   "date": "2026-12-05",
+   "fact": "परिसीमन विधेयक के पारित होने से उत्तराखंड विधानसभा में 35 सीटें बढ़ेंगी, वार्षिक खर्च लगभग ₹191 करोड़ होगा",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "परिसीमन 35 सीटें",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "परिसीमन: उत्तराखंड विधानसभा में बढ़ेंगी 35 सीटें, हर साल 191 करोड़ का अतिरिक्त खर्च भी, खजाने पर बढ़ेगा बोझ",
+     "link": "https://www.amarujala.com/dehradun/delimitation-uttarakhand-assembly-seats-to-increase-from-70-to-105-raising-financial-burden-on-state-treasury-2026-12-05",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Delimitation Bill: 35 new MLAs to cost Uttarakhand exchequer ₹191 crore",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnRNaG8wUkJ2MXlHSW4yVk5GbGZZblhUbVFzUDZCWFdfOGp2TnV2YzVUcHZBNDVSTEtKVktaMDJkX0taQ0Z3MExRV090b05XX3BnbERqLUpOdTlnMERHa3E1QmM2Qm9VQ1pIOXNtdXZFWl9JbDRONU5nb1VIQVRYcXVqVFlfM3hXdnlVVHFsT0M1ZmozMWl3blhBRlpPVXpjbHRKYTduaUdnM2ZsM0szRjh2dGVtTVZDUzdPaHMtSmQybHNKWVRadHp3eXBJOWRYLVZCOdIB1AFBVV95cUxQUnRNaG8wUkJ2MXlHSW4yVk5GbGZZblhUbVFzUDZCWFdfOGp2TnV2YzVUcHZBNDVSTEtKVktaMDJkX0taQ0Z3MExRV090b05XX3BnbERqLUpOdTlnMERHa3E1QmM2Qm9VQ1pIOXNtdXZFWl9JbDRONU5nb1VIQVRYcXVqVFlfM3hXdnlVVHFsT0M1ZmozMWl3blhBRlpPVXpjbHRKYTduaUdnM2ZsM0szRjh2dGVtTVZDUzdPaHMtSmQybHNKWVRadHp3eXBJOWRYLVZCOQ?oc=5",
+     "source": "Business Standard"
+    },
+    {
+     "title": "Delimitation effect: Uttarakhand faces Rs 191 crore annual burden as assembly expands by 50%",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRFFUWjhIMTZDMmRxakM1cXRCNnA5bnlfRjlXSHp0dko2TTFidFdYNTN0bFRsYlF4TUFNNkZZNXlIc01TTVZ4bGlzbktDTFhtWkMzcGdja0VST3dXdnZNY1dBT3BHMGtOSnVHSERjMF9fTnczRllFN3BPVndXOHIxZU53b2tBVjVwWlVTbnJaa19uN3JUc1I1dW1nQllSUG1WaXQ5WWlzTTN5WHpSbXp4UHpYRDFKaEFZUWdLZFJSNm1mR2w2blN5OWFaUkRGNFV1emNXTUM4dVRORXZjYlludVlnTjZTQUtZT3A1N1Rfd9IB9AFBVV95cUxNdW5HcXBKaW9lWHZ6eThNYkk4eWhEQVVwUlJ2T1dxbUZYRVZocnlqMkZIX1FDR0tXREV1c1JxeEJ0M3lSTjlUanF0ajZOOXh2Y1M4UTZKZk10aTZSZTA4QXdBUVZERjlUS00zWC1YTU9Pc3dMekJ1eFdBRzBnM0c3dUFIM1BjUXRVSDJtUFNjTE1SWW9PenJyUmx6R2V0ZjVjeW5JYVBUci1uYjVSVVVOclVKakJGNTZsVmUzMGh4WUtOWVo3UXU3aE5NVG9RTV80SVlCUmJFZlVLYUNvUGpmNlZMUVdiS25FaHVnZlB3NXNTUldQ?oc=5",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Uttarakhand may need an extra Rs 192 crore a year if Assembly strength rises to 105",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZW9fS0JFUE5XRDVQdk1qYmZHMUkxbkZnZ3NJZW92UElWRjJkSmpxalUycjFfSldiOTBuLTFDLWtZXzhSbUR3ME5KcVpFMjF4MFI4ZEszNnl6cHNtYmR5MlZwRFJvM1VfOVRrdEl1Wm5xSHBPWWdGZDZnV3FTZXNldG44dHVFajBlRWswUXJCZkNRVDhSRnRDdC0xVGlDTG5MTHJBMHI2R2NpZjZPd094NnZrNkdSMjQtQ21zX0dHQl93YnA5WVZSTGVtaTdMS3PSAdwBQVVfeXFMTVRUWDAwSE1KZjVKMmlMV1V3X1R5RVlUb0xNeW9WdzBvM3pDLWE1TjZMNUh3ajBLRmN3SHpPVXlNVDkxX0dGb0FKMEcwV1EyLWVyZ2dDZk11dlN2OFlrQ0JNUmRYbGtUTkpoNlhjRk1uMzhEdGRTQWlacXFCQXFjN1lYczBpSXlGSVNSTEtEUlNuVTdoX3Zjbk5VRDV5Rl9TbFRFRXBzdWJ0QzVhWVNEODh5bnpZa18zLU9qR0hIb3E5YXpPVzQ0eHhYaUVnRFJ2QnpZZ2w4VXlMNWtFSA?oc=5",
+     "source": "The New Indian Express"
+    }
+   ],
+   "added": "2026-12-06T00:00:22.313Z",
+   "details": [
+    {
+     "k": "सीटों में वृद्धि",
+     "v": "उत्तराखंड विधानसभा की कुल सीटें 70 से बढ़कर 105 होंगी"
+    },
+    {
+     "k": "वार्षिक अतिरिक्त खर्च",
+     "v": "राज्य सरकार पर हर साल करीब 191 करोड़ रुपये का अतिरिक्त आर्थिक बोझ पड़ेगा"
+    },
+    {
+     "k": "खर्च के घटक",
+     "v": "अतिरिक्त खर्च में विधायकों के वेतन-भत्ते और क्षेत्रीय विकास निधि शामिल हैं"
+    },
+    {
+     "k": "मासिक मानदेय",
+     "v": "वर्तमान में एक विधायक को हर महीने करीब चार लाख रुपये मानदेय और भत्ते मिलते हैं"
+    },
+    {
+     "k": "रेलवे कूपन",
+     "v": "प्रत्येक विधायक को सालाना चार लाख रुपये का रेलवे यात्रा कूपन दिया जाता है"
+    },
+    {
+     "k": "मासिक औसत खर्च",
+     "v": "वेतन और रेलवे कूपन जोड़ने पर एक विधायक पर हर महीने औसतन करीब 4.25 लाख रुपये खर्च आता है"
+    },
+    {
+     "k": "मौजूदा वार्षिक खर्च",
+     "v": "मौजूदा 70 विधायकों के वेतन और भत्तों पर सरकार हर साल 33.60 करोड़ रुपये खर्च करती है"
+    }
+   ],
+   "sum": "संसद से परिसीमन विधेयक 2026 पारित होने के बाद उत्तराखंड विधानसभा की सीटें 70 से बढ़कर 105 होंगी, जिससे राज्य को हर साल लगभग 191 करोड़ रुपये का अतिरिक्त खर्च करना होगा।",
+   "quiz": {
+    "q": "परिसीमन विधेयक 2026 के पारित होने के बाद उत्तराखंड विधानसभा की कुल सीटें कितनी होंगी?",
+    "a": "105"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "37831a5021",
+   "date": "2026-12-05",
+   "fact": "वन आरक्षी और टाइगर गार्ड पदों की आयु सीमा 25 से बढ़ाकर 28 वर्ष कर दी गई",
+   "cat": "परीक्षा/भर्ती",
+   "imp": 2,
+   "tag": "वन आरक्षी आयु सीमा",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "देहरादून: वन आरक्षी और टाइगर गार्ड भर्ती में युवाओं को बड़ी राहत, आयु सीमा 25 से बढ़ाकर 28 वर्ष की गई",
+     "link": "https://www.amarujala.com/dehradun/forest-guard-and-tiger-guard-recruitment-grants-three-year-age-relaxation-uttarakhand-news-2026-12-05",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-06T00:00:22.313Z",
+   "details": [
+    {
+     "k": "आयु गणना तिथि",
+     "v": "एक जुलाई 2026"
+    },
+    {
+     "k": "कुल पद",
+     "v": "वन आरक्षी के 171 और टाइगर गार्ड्स के 75 पद"
+    },
+    {
+     "k": "आवेदन अवधि",
+     "v": "8 दिसंबर से 30 दिसंबर"
+    },
+    {
+     "k": "संशोधन अवधि",
+     "v": "31 दिसंबर से 2 जनवरी"
+    }
+   ],
+   "sum": "अधीनस्थ सेवा चयन आयोग ने वन आरक्षी और टाइगर गार्ड पदों की अधिकतम आयु सीमा 25 वर्ष से बढ़ाकर 28 वर्ष कर दी है।",
+   "quiz": {
+    "q": "वन आरक्षी और टाइगर गार्ड भर्ती में आयु की गणना किस तिथि के आधार पर की जाएगी?",
+    "a": "एक जुलाई 2026"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "6101041dc4",
+   "date": "2026-12-05",
+   "fact": "बागेश्वर में 44 सोपस्टोन खनन परियोजनाओं का पर्यावरण अनापत्ति प्रमाणपत्र शर्तों के साथ बहाल किया गया",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "सोपस्टोन अनापत्ति",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "बागेश्वर: 44 सोपस्टोन खनन परियोजनाओं का पर्यावरण अनापत्ति बहाल, शर्तों के सख्त पालन का आदेश",
+     "link": "https://www.amarujala.com/uttarakhand/bageshwar/environmental-clearance-suspension-of-44-soapstone-mining-units-in-bageshwar-restored-2026-12-05",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-06T00:00:22.313Z",
+   "details": [
+    {
+     "k": "प्राधिकरण",
+     "v": "पर्यावरण प्रभाव आकलन स्थायी प्राधिकरण (SEIAA) उत्तराखंड"
+    },
+    {
+     "k": "वर्तमान संचालन सहमति",
+     "v": "32 इकाइयों के पास वैध संचालन सहमति (CTO) है"
+    },
+    {
+     "k": "निषेध शर्त",
+     "v": "12 इकाइयों को वैध CTO और अन्य अनुमतियां मिलने तक खनन शुरू नहीं कर सकते"
+    },
+    {
+     "k": "भौगोलिक स्थिति",
+     "v": "बागेश्वर उत्तराखंड के उत्तर‑पूर्व में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "SEIAA उत्तराखंड ने बागेश्वर के 44 सोपस्टोन खनन परियोजनाओं के पर्यावरण अनापत्ति प्रमाणपत्र को शर्तों के साथ बहाल किया, जिससे वैध संचालन जारी रहेगा।",
+   "quiz": {
+    "q": "बागेश्वर में कितनी सोपस्टोन खनन परियोजनाओं का पर्यावरण अनापत्ति प्रमाणपत्र बहाल किया गया?",
+    "a": "44"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "3b2f0489b4",
+   "date": "2026-12-05",
+   "fact": "उत्तराखंड ने पेयजल, सौर जल हीटर और मंदिर नवीनीकरण के लिए निधि मंजूर की, देवप्रयाग को ₹26.44 करोड़ आवंटित",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "देवप्रयाग 26.44 करोड़",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Clears Funds for Drinking Water, Solar Water Heaters and Temple Renovation Projects; Devprayag Gets ₹26.44 Crore",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaXdnTFRVdmFyeXBZT0RWWmZMLUw1Mm1XY2tjT0FTUnRTQ3hwUnNfSmlxWVNJUDM0cjB4cU10MVVBRWplOEwyeHZ5NlBqNjhSVVlrVm1WenNoUmdfREFoSUNzeW5HUENaYnhkZ01UWFNJNF9SUGFkVWVuOGNuYWF0bllYQXZ0QUtHVzZKM080Zm1JVnRhWlhUYVZjNnJiR0U5Smt4OTdR?oc=5",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-06T00:00:22.313Z",
+   "details": [
+    {
+     "k": "कुल राशि",
+     "v": "29.61 करोड़ रुपये"
+    },
+    {
+     "k": "स्वीकृतिकर्ता",
+     "v": "मुख्यमंत्री धामी"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने उत्तराखंड में पेयजल, सौर जल हीटर और मंदिर नवीनीकरण के लिये कुल 29.61 करोड़ रुपये की वित्तीय स्वीकृति दी, जिसमें देवप्रयाग को 26.44 करोड़ रुपये मिलेंगे।",
+   "quiz": {
+    "q": "उत्तराखंड में पेयजल, सौर जल हीटर और मंदिर नवीनीकरण के लिये कुल कितनी राशि मंजूर की गई?",
+    "a": "29.61 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "adb5472ece",
+   "date": "2026-12-05",
+   "fact": "उत्तराखंड-पी.पी. सीमा पर 2 करोड़ रुपये लागत वाला भव्य स्वागत द्वार निर्माण होगा",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "सीमा स्वागत द्वार",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "यूपी-उत्तराखंड सीमा को मिलेगी नई पहचान, 2 करोड़ की लागत से बनेगा भव्य स्वागत द्वार; रात में भी जगमगाएगा बॉर्डर - up uttarakhand border welcome gate sirki jhabrera project gets funds",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeXdJcy1BQ1A4VEs2TndBdjk1UUg2UjdVWk1yU25weWVuNHpWS2I3ZHE0TlBhVThyRGEzRDBiMkJSU1pNRTFtd29OMzJtYXpMNWpLWllMVmtSWFhuOWQ3UXUyUVBzYUJpMEpsSE5GTUZ6eUJ4VFM1eUdoY3E2Y29UZkM3RlphWktUYTlyVFBtVXUtMWlZS0pXVHlmTkRGM0tRaS1oY1VtcDhMWnpYRjBzVDQ0NFhCVEJkODhrb1VkeXZQU0ZBV092cUl3?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-06T00:00:22.313Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "उत्तarakण्ड‑पी.पी. सीमा, सिरकी‑झाबर्रा क्षेत्र"
+    },
+    {
+     "k": "सिरकी स्थान",
+     "v": "हरिद्वार जिले में स्थित गाँव",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तarakण्ड‑पी.पी. सीमा पर 2 करोड़ रुपये की लागत से भव्य स्वागत द्वार बनाना तय हुआ, जो रात में जगमगाेगा।",
+   "quiz": {
+    "q": "उत्तarakण्ड‑पी.पी. सीमा पर स्वागत द्वार निर्माण की अनुमानित लागत कितनी है?",
+    "a": "2 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "a0a476b537",
+   "date": "2026-12-05",
+   "fact": "उत्तराखंड ने छोटे उद्योगों के लिए लेबर इंस्पेक्टर की जाँच समाप्त की, राज्य पहला बन गया",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "लेबर इंस्पेक्टर समाप्ति",
+   "model": "groq/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में छोटे उद्योगों पर लेबर इंस्पेक्टर राज खत्म: लेबर सेस में भी राहत; धामी का बड़ा फैसला, देश में ऐसी व्यवस्था लागू करने वाला पहला राज्य बनने का दावा",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0YkR1aG5CeHpsakRNcU91OEFMTmpLTFBlOEpKSnRIRE9zclJrOExwRUZKMDRZRWpXSDFfSTVRZWhBNDBpY0VRcHpGZTBGczNZLUM3Z09jbTNDN0JfZ3BRcGRWVkZKTld2blFSYmFB?oc=5",
+     "source": "Head Topics"
+    }
+   ],
+   "added": "2026-12-06T00:00:22.313Z",
+   "details": [
+    {
+     "k": "फैसला लेने वाला",
+     "v": "मुख्यमंत्री धामी"
+    },
+    {
+     "k": "अतिरिक्त राहत",
+     "v": "लेबर सेस में भी राहत"
+    },
+    {
+     "k": "राज्य की स्थिति",
+     "v": "देश में ऐसा करने वाला पहला राज्य"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने छोटे उद्योगों के लिए लेबर इंस्पेक्टर की जाँच समाप्त करने का ऐलान किया, जिससे राज्य देश में ऐसा करने वाला पहला राज्य बन गया है।",
+   "depth": "headlines"
+  },
   {
    "id": "48e69df916",
    "date": "2026-12-04",
@@ -8027,5 +8318,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-05T04:30:27.741Z"
+ "updated": "2026-12-06T00:03:41.237Z"
 }
