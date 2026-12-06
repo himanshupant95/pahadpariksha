@@ -34,9 +34,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_KEY: ${{ secrets.GROQ_API_KEY }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@pahadpariksha' }}
         run: |
           COUNT=$(node -e "const d=require('./new-notices.json');console.log(d.items.length)")
@@ -57,11 +54,6 @@ jobs:
           if [ "$COUNT" = "0" ]; then git push; gh workflow run deploy.yml --ref main; exit 0; fi
           git push
           if [ "$FIRST" != "true" ]; then
-            # new advertisement PDFs → draft exam pages, sent to the owner on Telegram (/publish CODE makes them live)
-            GEMINI_API_KEY="$GEMINI_KEY" GROQ_API_KEY="$GROQ_KEY" TELEGRAM_BOT_TOKEN="$TG_TOKEN" TELEGRAM_CHAT_ID="$TG_CHAT" node scripts/advert-draft.mjs new-notices.json || echo "advert draft failed (non-fatal)"
-            if [ "$(cat advert-drafted 2>/dev/null)" = "1" ]; then
-              git add -A src/data/adverts && git commit -m "Advert drafts [skip ci]" && for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
-            fi
             BODY=$(node -e "const d=require('./new-notices.json');console.log(d.items.map(i=>'- **'+i.source+'** · '+i.category+' — ['+i.title+']('+i.url+')').join('\n')+'\n\nसाइट पर: https://pahadpariksha.in/notices/')")
             gh label create notice --color 0e8a16 --force >/dev/null 2>&1 || true
             gh issue create --label notice --title "🔔 $COUNT नई सूचना ($(TZ=Asia/Kolkata date '+%d %b %H:%M'))" --body "$BODY"
