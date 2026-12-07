@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T18:36:02.005Z",
+ "updated": "2026-12-07T20:11:50.561Z",
  "items": [
+  {
+   "id": "c4bd0dfdc047",
+   "title": "Almora News: खो-खो में पिथौरागढ़ परिसर बना विजेता",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSkRtQjRsTzJ0VmRBZFVVWkZ1eVVVdTdVWjFCOFZZaWNGOUtCN3g1aTdFSUJCWGVPdDhDeTk0c2pfUS1ZNV9tNWVyZ3p0ZC1Ua2dybjl0c29Zamk1UXBkSUt3TG0wS1c3ekNoQVNpNzZaOU5KNmthUFliWFUtUE5TV1gzWW1JYWViTUFaN2lSVzRvcU5KXzdGVjdTNFZoVUlCc2dPanJJN2xnNkZOWGpkY1FHZzdNWmEwVWhOTTdyb2dRVk9TaS1mYzREOTVzWVZqZHpZN9IB2gFBVV95cUxQWDNYTTNETGJhQnhQOWJSaWczaExtdTZXdmRGNl90VlJNTGF1d2tXbmo5cFpaRVA2dXJaX1pDT3ZwZkpSZ2FERTB3NXowYmNVcTJ0bHg3TGRBb1R1SF9MOUxTaVAwTHBnLXNyVFEtVlFjZV8xSUU2NFVxXzRrVDJsdDAyTl9QT0xZZ0wyVWYwUlVyb09HN3FWbnhfRmdiMHRUeWd3VjRmbEhBcERiOUNOMTJtbXR4Tmx0Q0ZXSlpfV1ZieV93Wmt0SWZQV1BhN2MtanZ6ZFN5Y1hJZw?oc=5",
+   "source": "Amar Ujala",
+   "published": "2026-12-07T18:53:28.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-07T20:11:47.614Z"
+  },
+  {
+   "id": "414314784721",
+   "title": "उत्तराखंड की ‘मूंज ग्रास क्राफ्ट’ को राष्ट्रीय हस्तशिल्प पुरस्कारों की डिजाइन नवाचार श्रेणी में मिला स्थान",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVTFrbE1oaVJ3WGxGQjdub1lzYkR0R3hFV0VKYmwtSW5TcmoxTFNYYnUzLTZsQ3pwQi0wbjQzZGhNOEtGYmw3Y1lPWU1BWi1LeWZQc2hlNnl2X0FjTXFjaGxoTzc1OTVwQ1dQd0tXZ1BrQUowbEdtWjdCQjJYaWR0b01SLVAzVE1ib3J2a2NZLTRTYVpPdU01X3hHOE1HWXJiMlNwUzIxQ1lBSTZCc05nNjRFcEg5V1FZQnhnSGd4ZDI4dUNjUlkxMnM2VEdOeEloQlhQb21tN0JOeDg2clg4VkUtaGRFOG9iZ0hJ0gHrAUFVX3lxTE5VMWtsTWhpUndYbEZCN25vWXNiRHRHeEVXRUpibC1JblNyajFMU1hidTMtNmxDenBCLTBuNDNkaE04S0ZibDdjWU9ZTUFaLUt5ZlBzaGU2eXZfQWNNcWNobGhPNzU5NXBDV1B3S1dnUGtBSjBsR21aN0JCMlhpZHRvTVItUDNUTWJvcnZrY1ktNFNhWk91TTVfeEc4TUdZcmIyU3BTMjFDWUFJNkJzTmc2NEVwSDlXUVlCeGdIZ3hkMjh1Q2NSWTEyczZUR054SWhCWFBvbW03Qk54ODZyWDhWRS1oZEU4b2JnSEk?oc=5",
+   "source": "ThePrint Hindi",
+   "published": "2026-12-07T18:49:27.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-07T20:11:46.621Z"
+  },
   {
    "id": "7856c04819d8",
    "title": "Foundation Day celebrations of Uttarakhand, Jharkhand, Nagaland & Assam organised at Lok Niwas: Lieutenant Governor conveys the message of living together with love, coordination & participation; describes A&N Islands as a living example of ‘Mini India’",
@@ -36,8 +60,13 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-12-07T18:35:59.786Z"
+   "sources": [
+    "Navin Samachar",
+    "ETV Bharat"
+   ],
+   "firstSeen": "2026-12-07T18:35:59.786Z",
+   "summary": "संविधान संशोधन बिल को पारित कराने की दिशा में विधानसभा में विशेष प्रक्रिया अपनाई जाएगी।",
+   "read": "https://www.amarujala.com/dehradun/uttarakhand-assembly-special-session-on-december-10-to-pass-constitutional-amendment-bill-2026-12-07"
   },
   {
    "id": "d17d4dadf6de",
