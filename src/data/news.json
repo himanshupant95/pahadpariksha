@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:05:07.632Z",
+ "updated": "2026-12-07T04:21:25.640Z",
  "items": [
   {
    "id": "23bf1c682f50",
@@ -73,7 +73,11 @@
    "lang": "hi",
    "score": 4,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Navbharat Times",
+    "Khabar Fast",
+    "UPUKLive"
+   ],
    "firstSeen": "2026-12-07T02:05:06.154Z"
   },
   {
@@ -127,6 +131,18 @@
    "firstSeen": "2026-12-06T15:57:17.074Z"
   },
   {
+   "id": "c877be4d52f6",
+   "title": "CLAT-2027: यूपी-उत्तराखंड के 10 शहरों में 13,096 अभ्यर्थियों ने दी परीक्षा, 457 रहे अनुपस्थित",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY0xvTldjbnJpbmtkb1ZFNi1NdjVxY0oydERZMklzZXo1cS1DVDZiWGUzUkRSZDAwVkZNc0VXMEJGdUc1dFByYXpHdXhjdHIwMl9DckR5N3czc3VNS29CX2oxLV95aXdNd0hVSkpDNGFIOTg3RWFkMEVJSXZfbmFxWEw2OVVlV0xjM3RtVm4xLUFDaWllVG15dlloU0g3RWhVYWU5TGQ0ajNqLWN3bXpDSVBYOVVmY0pSYmpWd1dRRkFCMDk4ck1nZk04bVhKaElFdG5KOTRuV1R0WlFib0HSAeMBQVVfeXFMTVZzbmpSLVIwR1NXbjlKT05Yc3psMnA5Q1owTndYbWJHRXV3X1pOTUtDRU1sYkZZeGdjd2FuSDRsZHp2Wk9RRkNpNXc0MDE4RjB2c3FfYXdnYjBwYU5CQURkWlJuNWl5VHVOcWNHZENqN0VsYzR3dHVXVG1yanhUVnR3dU1wWXk4c0xaMzBvME5ST1ZZNVhLd0JmajE5eUZGS2taQjBxSXNrTzVjODdQWk50YmoxZ3BmRllVcWVVWGQ5MWd0Y1BzWjZVaHdXYVdDcHBLc1k4WVUzYzYxY256cXNyRnM?oc=5",
+   "source": "Amar Ujala",
+   "published": "2026-12-06T15:41:20.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-07T04:21:21.897Z"
+  },
+  {
    "id": "82c76153b085",
    "title": "पिथौरागढ़ के मुनस्यारी महोत्सव में शामिल हुए सीएम धामी, 25.74 करोड़ की विकास योजनाओं की दी सौगात- uttarakhand cm pushkar singh dhami attends munsiyari mahotsav pithoragarh inaugurates projects worth 25 crore",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNXJrT0NzVGVRQVp5endZVjREMGkxMXdZX2J1LWNVR08tQnllTjkzQkNDVUdtdTNic0FVb0pSUDU3TVVBdW4xUWhFblRpWVNkaDZpMHFFSUlVcmE4azBCQTNwc09RaEJjNzFDRkdWdUk1R0x6eE9zSTJaLXFiTU9JTVBLQkFWUUZNSGRBRlM5OFBZbXFiWFZ2Y05hcUxJS0YtdUFUTUNGTzYyUDRuYk1sN0xtbEtuYjYxcnVyMDdJTWlfUVpBLU9fNGN5eGdNcFQwZDZacVF1aFQxeUo3MjZ2SzBmVXNBZ295a1kxTHRZYi1lSlI0RGZ2SUx30gH6AUFVX3lxTFA1cmtPQ3NUZVFBWnl6d1lWNEQwaTExd1lfYnUtY1VHTy1CeWVOOTNCQ0NVR211M2JzQVVvSlJQNTdNVUF1bjFRaEVuVGlZU2RoNmkwcUVJSVVyYThrMEJBM3BzT1FoQmM3MUNGR1Z1STVHTHp4T3NJMlotcWJNT0lNUEtCQVZRRk1IZEFGUzk4UFltcWJYVnZjTmFxTElLRi11QVRNQ0ZPNjJQNG5iTWw3TG1sS25iNjFydXIwN0lNaV9RWkEtT180Y3l4Z01wVDBkNlpxUXVoVDF5SjcyNnZLMGZVc0Fnb3lrWTFMdFliLWVKUjREZnZJTHc?oc=5",
@@ -168,7 +184,10 @@
    "lang": "hi",
    "score": 5,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "ETV Bharat",
+    "Amar Ujala"
+   ],
    "firstSeen": "2026-12-06T15:57:15.699Z"
   },
   {
@@ -325,7 +344,8 @@
    "score": 2,
    "cat": "अर्थव्यवस्था",
    "sources": [
-    "Head Topics"
+    "Head Topics",
+    "Arth Parkash"
    ],
    "firstSeen": "2026-12-06T15:57:15.728Z"
   },
