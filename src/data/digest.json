@@ -1133,9 +1133,240 @@
   "e4e062662d4e",
   "b8b6e516f1b9",
   "5b399cdd5d2d",
-  "c877be4d52f6"
+  "c877be4d52f6",
+  "b5a5f2b1d0c5",
+  "f476afc84432",
+  "043ef9da6f58",
+  "3ff083f339a5",
+  "a1dfffb974d4",
+  "c1cb9d5310c2",
+  "13e4233b9584",
+  "c97ac66637c5",
+  "00507e728f4e",
+  "23bf1c682f50",
+  "dad0e9b314a6",
+  "9ef1b3741ae9",
+  "3fe3430fd7cf",
+  "9167df59f525",
+  "671d8cebc604",
+  "ee96580e8774",
+  "c55d84a07e4f",
+  "13f9328c98a6",
+  "4b3856f21326",
+  "78c9159d4776",
+  "876ad2633596",
+  "969c27f9654e",
+  "0a60680db11a",
+  "ee2c6c5f3a6a",
+  "c2d49f276208",
+  "be127c1ae970",
+  "046d80d9e99a",
+  "98759538646a",
+  "785c1368321e",
+  "c80b370a912f",
+  "52ad9b36c89d",
+  "bcac480dc059",
+  "058a1243ba11",
+  "37d9580afa3e",
+  "855f9e1952e4",
+  "5b812f4b8d8d",
+  "d17d4dadf6de",
+  "e26fcb52ebe2",
+  "2ad28cf88b7c",
+  "7856c04819d8"
  ],
  "points": [
+  {
+   "id": "0a3bbaa08c",
+   "date": "2026-12-07",
+   "fact": "केदारनाथ रोपवे का डिजाइन तैयार, 12.90 किमी मार्ग पर 15 टावर और 5 स्टेशन बनेंगे।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "केदारनाथ रोपवे",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Rudraprayag News: केदारनाथ रोपवे का डिजाइन तैयार, 12.90 किमी मार्ग पर बनेंगे 15 टावर व 5 स्टेशन",
+     "link": "https://www.amarujala.com/uttarakhand/rudraprayag/kedarnath-ropeway-design-ready-15-towers-and-5-stations-to-be-built-along-1290-km-route-rudraprayag-news-c-52-1-vkn1009-122565-2026-12-07",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-07T18:37:03.836Z",
+   "details": [
+    {
+     "k": "सेक्शन",
+     "v": "4 सेक्शन"
+    },
+    {
+     "k": "बैठक प्रमुख",
+     "v": "जिलाधिकारी विशाल मिश्रा ने निर्देश दिए"
+    },
+    {
+     "k": "बैठक स्थल",
+     "v": "जिला कार्यालय सभागार, रुद्रप्रयाग"
+    },
+    {
+     "k": "केदारनाथ स्थान",
+     "v": "केदारनाथ तीर्थस्थल रुद्रप्रयाग जिले में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "सोनप्रयाग से केदारनाथ तक केदारनाथ रोपवे का विस्तृत डिजाइन तैयार हो गया, जिसमें 12.90 किमी के मार्ग पर 15 टावर, 5 स्टेशन और 4 सेक्शन बनेंगे।",
+   "quiz": {
+    "q": "केदारनाथ रोपवे के डिजाइन में कुल कितने टावर प्रस्तावित हैं",
+    "a": "15 टावर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b87874bd06",
+   "date": "2026-12-07",
+   "fact": "केंद्रीय मंत्री शिवराज सिंह चौहान ने उत्तराखंड में 50,000 पीएमएवाई‑जी घर और ग्रामीण सड़क परियोजनाओं के लिए ₹4,135 करोड़ की स्वीकृति दी।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "PMAY‑G",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Union Minister Shri Shivraj Singh Chouhan sanctions 50,000 PMAY-G houses and rural road projects worth ₹4,135 crore for Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBreENoOVVIU21DR3BaMkRyM2tlQW9PRnpVU2pyQ1VhRTF6R3BFWWZLRW9GNlotQ3VQNURRV2RRalNQSm5BVTJ1Z2hINF9QVHZPM201UmlUelRlZldicnZJNk9IWFJmTl9s?oc=5",
+     "source": "www.pib.gov.in"
+    }
+   ],
+   "added": "2026-12-07T18:37:03.836Z",
+   "details": [
+    {
+     "k": "घर संख्या",
+     "v": "५०,००० पीएमएवाई‑जी‑ग्रामीन घरों के निर्माण हेतु स्वीकृति मिली"
+    },
+    {
+     "k": "अनुदान राशि",
+     "v": "कुल ₹४,१३५ करोड़ की वित्तीय सहायता मंजूर की गई"
+    },
+    {
+     "k": "स्वीकृति पत्र",
+     "v": "स्वीकृति पत्र उत्तराखंड के मुख्यमंत्री को सौंपा गया"
+    },
+    {
+     "k": "पीएमएवाई‑जी",
+     "v": "प्रधानमंत्री आवास योजना‑ग्रामीण २०१५ में शुरू हुई, जिसका उद्देश्य ग्रामीण गरीबों को पक्के घर प्रदान करना है",
+     "t": "g"
+    },
+    {
+     "k": "शिवराज सिंह चौहान",
+     "v": "वर्तमान में भारत के केंद्रीय मंत्री (कृषि एवं किसान कल्याण) हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "केंद्रीय मंत्री शिवराज सिंह चौहान ने उत्तराखंड में ग्रामीण घरों और सड़कों के विकास के लिये बड़ी राशि की स्वीकृति दी, जिससे ग्रामीण बुनियादी ढाँचा सुधरेगा।",
+   "quiz": {
+    "q": "केंद्रीय मंत्री शिवराज सिंह चौहान ने उत्तराखंड में कितने ग्रामीण घरों के लिए स्वीकृति दी?",
+    "a": "५०,०००"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "efa0011a44",
+   "date": "2026-12-07",
+   "fact": "सरिता राणा और अश्वनी शर्मा को राष्ट्रीय हस्तशिल्प पुरस्कार मिला, मूंज क्राफ्ट को राष्ट्रीय मान्यता मिली।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "राष्ट्रीय हस्तशिल्प पुरस्कार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड की सरिता राणा और अश्वनी शर्मा को मिलेगा राष्ट्रीय हस्तशिल्प पुरस्कार, मूंज ग्रास क्राफ्ट को दिलाई पहचान",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVWp0Qkx0c3pUVHk1d0JaaS10WXQxRWVMWmwzT3E3dloyc1JISXRNdEtRQU9jZmpjZk1qbTZCVWF4OW1ENzRyXzcwczd5NEw1VzRYVGhVbHd2Rnl2SXNwZUp1MjNtNW9hU0hSYXQ0SXUtNHloZHhVUVdnVTZKaVc3UEVWd0g3SjhVZ2hTYlhRcFpXSXBIY3lNb1RpMVhnNlNLQ0xxczVRbTRWaXV5Y3l4SkRCLUVuVThJMzF0eXNtTkRxeHFLYW9yOXQ4a2tUYm1PZmx2S1ZR0gHbAUFVX3lxTFBLVW1RVjgzRFdmV2s3VEtySWI4MHhWY3NvOXA2cENjLUZkeXByYzFLWUl4Z254ZVRMZmNfLVpScVBvTHhSejl5dzlwVXU2UlJ3Tl95RWhwZzZvVGhvZkp5UFRJNU1fY0lwTTV4MzBNaE5hYzhQX1JyZkJLdENSRnJtM3ByM2NnZTVLTVJ2YzJIdlhMa3JsT1MzMzlUa0NKVVlsZE1xbVFvNExEVE8xWWhkQTVIaU1jVVhhb1VRTlJCalZYaHowZ0VJSUlUcEtFUzNQUmdDYjdzT19jUQ?oc=5",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "उत्तराखंड की मूंज क्राफ्ट को राष्ट्रीय सम्मान: सरिता-अश्वनी ने डिजाइन से बदली पारंपरिक कला की तस्वीर; राष्ट...",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWtiWi1LZGcyZGtidHZJOW00R0V2aTl5RndUOFdPdHY2SFAzWjNjTkNqYm15OXd1WjBJYUFjX25oVG8wQWhzUlAxTU90RmJWeUF5dlBDanYzel9BQ3lpUkJBNWdHajFjMWNiYTdPSVdGbUxEWjBhQkVPRW02c2Z5T1lJZDlXZlNWMTgzcmNSOGkyMUJsZVFSUllGNjlVbzFDMWMzRzFxd1ZvVUg5ODFkRnRxYWZSWEQzckZSZDJBZ0VmczFfREY3YUVmSEvSAdIBQVVfeXFMT0tJWXhtM2s5RmtTdFhtWXJMWW41cTF0Rk1tYmJ4WUhGeTVicnB5REM3VFRkeVFjeXdPRDJGRlNNR3RHS1VEUlRVd1pnclNOYlFBZmZ0OXJfRXVtZGx4NHZBeDZCVWpaMF9mYmJQMUt3N3kzQTFXNlpmM21oSnVhNUlxZ29zU0ZGbXJZcVFRQk1wWjVGSGl5YmVaM3ByMXdDcjNwLTU5SW9pUmlIT3FYM2ptbkVTLUZnM3g0NS0tdTNjRWdOcFJjZFZUdy1jN2VxMEln?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-07T18:37:03.836Z",
+   "details": [
+    {
+     "k": "सम्मान देने वाला",
+     "v": "राष्ट्रपति"
+    },
+    {
+     "k": "मूंज क्राफ्ट स्थान",
+     "v": "मूंज ग्रास क्राफ्ट उत्तराखंड के रुद्रप्रयाग जिले की पारम्परिक कारीगरी है",
+     "t": "g"
+    }
+   ],
+   "sum": "सरिता राणा और अश्वनी शर्मा को राष्ट्रीय हस्तशिल्प पुरस्कार मिला, जिससे उत्तराखंड की मूंज ग्रास क्राफ्ट को राष्ट्रीय मान्यता प्राप्त हुई।",
+   "quiz": {
+    "q": "मूंज ग्रास क्राफ्ट को किस राष्ट्रीय पुरस्कार से सम्मानित किया गया",
+    "a": "राष्ट्रीय हस्तशिल्प पुरस्कार"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "c043c2a2dd",
+   "date": "2026-12-07",
+   "fact": "सागर सिंह अधिकारी ने एशियन वोविनाम चैंपियनशिप में कांस्य पदक जीता।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "वोविनाम कांस्य पदक",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand’s Sagar Singh Adhikari wins bronze at Asian Vovinam Championship",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2dDd1NfMEVPaFhPNmxSa1pPZW1CbXJ3MzZaWWtPYWFlSXNpRUNzMmxDaEVDQkwxYlIzSFNGS1czeVRTYmt5NkZiM191eV9IMEt4WnRFdzZMZzhIQTdOeXVQWWk2WTJjZUxNVWZRSEc4YWRDMmtGaDBHRkdmc0F6clFPMkpVRHVwanJ0NmVsYkV2T2l3bjl2R2JLUURsd0NN?oc=5",
+     "source": "GK Today"
+    }
+   ],
+   "added": "2026-12-07T18:37:03.836Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "कैंपियनशिप कंबोडिया में आयोजित हुई"
+    }
+   ],
+   "sum": "सागर सिंह अधिकारी ने एशियन वोविनाम चैंपियनशिप में कांस्य पदक जीतकर उत्तराखंड का गौरव बढ़ाया, यह प्रतियोगिता कंबोडिया में आयोजित हुई।",
+   "quiz": {
+    "q": "सागर सिंह अधिकारी ने एशियन वोविनाम चैंपियनशिप में कौन सा पदक जीता?",
+    "a": "कांस्य पदक"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "f279af4b43",
+   "date": "2026-12-07",
+   "fact": "UKSSSC ने सरकारी नौकरी के आवेदन में आरक्षण प्रमाणपत्र को प्रारम्भिक दस्तावेज़ के रूप में जमा करने का नियम बदल दिया।",
+   "cat": "परीक्षा/भर्ती",
+   "imp": 2,
+   "tag": "आरक्षण प्रमाणपत्र नियम",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Reservation Certificates Roule Change सरकारी नौकरी के आवेदन के साथ शुरू में ही देने होंगे आरक्षण के प्रमाणपत्र, फर्जी दस्तावेजों पर रोक लगाने के लिए UKSSSC ने बदली व्यवस्था",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzWm9vVTNmaGh1d3JWZGVTbUltTmVSS1B0U3YyRTV5WW9keWd4Si1wR3hEZzF0emptUlZKZWJ1VWVNSG1ELTV6Z0tqVHV6NzVIZXZOQWI1STRZa3NqbWxzd3QwTTFFZ3J0alNqYnJ1bENtTGFORHFuSg?oc=5",
+     "source": "Navin Samachar"
+    }
+   ],
+   "added": "2026-12-07T18:37:03.836Z",
+   "details": [
+    {
+     "k": "उद्देश्य",
+     "v": "फर्जी दस्तावेज़ों पर रोक लगाना"
+    },
+    {
+     "k": "संस्था का कार्य",
+     "v": "राज्य स्तर की सरकारी नौकरियों की भर्ती और चयन",
+     "t": "g"
+    }
+   ],
+   "sum": "UKSSSC ने सरकारी नौकरी के आवेदन में आरक्षण प्रमाणपत्र को प्रारम्भिक दस्तावेज़ के रूप में जमा करने का नया नियम लागू किया।",
+   "quiz": {
+    "q": "UKSSSC ने आरक्षण प्रमाणपत्र को आवेदन में किस रूप में जमा करने का नियम बदल दिया?",
+    "a": "प्रारम्भिक दस्तावेज़"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "0a453473e8",
    "date": "2026-12-06",
@@ -9717,5 +9948,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-07T04:21:27.357Z"
+ "updated": "2026-12-07T18:39:06.734Z"
 }
