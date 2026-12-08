@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-08T18:35:55.292Z",
+ "updated": "2026-12-08T19:02:03.454Z",
  "items": [
+  {
+   "id": "7febec544ee7",
+   "title": "Uttarakhand: Protests escalate at Lakhwar Dam site over pending resettlement, worker rights",
+   "link": "https://www.hindustantimes.com/cities/dehradun-news/uttarakhand-protests-escalate-at-lakhwar-dam-site-over-pending-resettlement-worker-rights-101796755043509.html",
+   "source": "Hindustan Times",
+   "published": "2026-12-08T18:37:23.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-08T19:01:58.607Z"
+  },
   {
    "id": "c5cde79a903e",
    "title": "Daily Uttarakhand Current Affairs for UKPSC Exam (09-12-2026)",
@@ -24,6 +36,18 @@
    "cat": "रिपोर्ट/रैंकिंग",
    "sources": [],
    "firstSeen": "2026-12-08T18:35:50.896Z"
+  },
+  {
+   "id": "4048afa3513e",
+   "title": "मिशन UP, उत्तराखंड, गोवा... तीनों राज्यों के CM के साथ दिन भर चली बैठक, PM मोदी-शाह ने दिए जीत के मंत्र",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU1TUlg3MnE0SzNwM3VNbGhtOURvcW1KTm9EaWlRZGEyRHZ3NHJxNTI2RkxDVVV5SGhGRUdPQ0dTRkc1LVV0N3BEVFpncUNIdzRzLW9kZk4wM05JUEFyN2FiS1dvTHJZal9id1ZQVXphMzNUZUt1VC1GNmVWbG9lQWdQWm55MHhfN0ZJVDFiSDBBdVNtRHJxNmsyMlZSVE5yd1hKcGJCYzB5Tkk2TkdrZXF0Y2gwcVR5?oc=5",
+   "source": "NDTV India",
+   "published": "2026-12-08T16:24:10.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-08T19:01:59.138Z"
   },
   {
    "id": "62b11b61bca4",
@@ -216,6 +240,18 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-08T18:35:51.787Z"
+  },
+  {
+   "id": "d233bfedbfc0",
+   "title": "उत्तराखंड के काला बलंद ग्लेशियर का अध्ययन करेगी DU की टीम, लगातार घटता क्षेत्रफल खतरे का संकेत",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaS1BWXdVbHY0aHltNV9HMFVUVFhGRm1yNlU0Qy1aQkNScWpibHJJczJMMWQ2UnlBaXRwcFBPR2tCUG9CVEVJdlM2SVBjV0tGczVBT25OLTA3Z0k2ZE5jTUdDVHZVUnRnckpyTFU1aEl2QVk4dDdCbTBqNzg2MjY5Vk0tblBtX2YzNERoc1NxZEdyclFaN1I5b3NiaGluVlJyLWllbDE3UGxjaTFnVXJjUHlKbkJxYXY4dE91TXNEaVh1TTZBTERON0x5SlJuQVR0eXh0bkp30gHbAUFVX3lxTE00Q2ZFUXI0YnpiNTRjTHBxSnd5N29QejBCV21vdUhsVmxHQkV3cXNJX3VXZGgzNTY1RzVKTVZBS3V5aGhVbllfdk9acFlKLUt0X3RQQjdxay0tdUxyQ2ZydmQzb1gtOHJfNXBTSFNOM1lwVlotdTFyRXgzOFBKNjQzNGZSdWVkZ2NJUGxVX3lLMjBmS2xKYnhGMThKR09talVKWWx6bl9DMF9UX2Q5dEFhUWhhMUtzTUpSMHNhNEw1NVcwUlVEcUdyU2xuZFc3QmNjTTlEemxwRE1Mbw?oc=5",
+   "source": "ETV Bharat",
+   "published": "2026-12-08T09:03:35.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2026-12-08T19:01:59.156Z"
   },
   {
    "id": "6ee4b558ff1a",
@@ -470,7 +506,8 @@
     "Navin Samachar",
     "ETV Bharat",
     "Navbharat Times",
-    "Breaking Tube"
+    "Breaking Tube",
+    "Ghamasan News"
    ],
    "firstSeen": "2026-12-08T06:42:02.407Z"
   },
@@ -1977,7 +2014,9 @@
    "lang": "en",
    "score": 5,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "दैनिक भास्कर हिन्दी"
+   ],
    "firstSeen": "2026-12-05T15:55:26.049Z"
   },
   {
