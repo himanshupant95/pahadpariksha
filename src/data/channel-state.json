@@ -21,7 +21,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 3,
+  "no": 4,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -52,8 +52,21 @@
    "upper-pcs-2025-pre#110",
    "upper-pcs-2025-pre#111",
    "upper-pcs-2025-pre#113",
-   "upper-pcs-2025-pre#114"
+   "upper-pcs-2025-pre#114",
+   "upper-pcs-2025-pre#115",
+   "upper-pcs-2025-pre#116",
+   "upper-pcs-2025-pre#117",
+   "upper-pcs-2025-pre#136",
+   "upper-pcs-2025-pre#138",
+   "upper-pcs-2025-pre#139",
+   "upper-pcs-2025-pre#140",
+   "upper-pcs-2025-pre#141",
+   "upper-pcs-2025-pre#142",
+   "upper-pcs-2025-pre#144",
+   "upper-pcs-2025-pre#145",
+   "upper-pcs-2025-pre#147",
+   "upper-pcs-2025-pre#150"
   ],
-  "done": "2026-12-07"
+  "done": "2026-12-08"
  }
 }
