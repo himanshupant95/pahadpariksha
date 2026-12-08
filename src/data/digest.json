@@ -1175,9 +1175,324 @@
   "2ad28cf88b7c",
   "7856c04819d8",
   "5d9b78cf310b",
-  "588af7da1a4b"
+  "588af7da1a4b",
+  "414314784721",
+  "c4bd0dfdc047",
+  "0be2163dfc77",
+  "dbd32021f3ca",
+  "6eec2cd4ea19",
+  "d68feb6e8813",
+  "188f826f1957",
+  "765220c4252d",
+  "af70356ee066",
+  "1f527e148089",
+  "e6a229024b56",
+  "69dc942f0ff6",
+  "452eb476615e",
+  "cb90bd9774e3",
+  "245d2462415a",
+  "1d5943a85598",
+  "a4a3062e7cfb",
+  "5ddff12d7999",
+  "d432eb170191",
+  "a0f68b3b384c",
+  "0c5b2ac7f243",
+  "36b0bd138d4f",
+  "1604db10dfc7",
+  "bc82fbf23043",
+  "dfb28c493071",
+  "808a39d3e5f1",
+  "ce0f5f221c32",
+  "a4d0fac93462",
+  "ce04ce694783",
+  "305ac47bed48",
+  "103b1860e433",
+  "afde6c4d6a5e",
+  "26cc04fbbbb9",
+  "7da6986aadee",
+  "06bf691a967e",
+  "e1faa38b7e38",
+  "e802adfe0da0",
+  "e0edb3bbef52",
+  "5b5c7412acc3",
+  "1d14b2922bf2",
+  "fc35def6650e",
+  "11db28eb0c85",
+  "548cce8a5b5d",
+  "1209a74fed72",
+  "80f19aa4faf9",
+  "6ee4b558ff1a",
+  "abdd9c9af6aa",
+  "ef36e432e3f1",
+  "ead49ed185d8",
+  "781534b460ee",
+  "95099bd5477a",
+  "28746d47d6ef",
+  "8128652d8989",
+  "c1ca57a1672a",
+  "f1c04094aa49",
+  "34fb60e2afd4",
+  "cf8c21ae2f20",
+  "4d42f691a9eb",
+  "4b10269ecf56",
+  "a71d4f2a2c27",
+  "4f5463a63084",
+  "62b11b61bca4",
+  "630f8f9b4d0b"
  ],
  "points": [
+  {
+   "id": "ef46e71f41",
+   "date": "2026-12-08",
+   "fact": "अस्थि रोग चिकित्सा में उत्तराखंड को राष्ट्रीय स्तर पर रजत पदक मिला",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "अस्थि रोग रजत पदक",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Dehradun News: अस्थि रोग चिकित्सा में उत्तराखंड को राष्ट्रीय स्तर पर मिला रजत पदक",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-receives-a-silver-medal-at-the-national-level-in-the-field-of-orthopedics-dehradun-news-c-5-1-drn1088-1128199-2026-12-08",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-08T18:39:25.220Z",
+   "details": [
+    {
+     "k": "सम्मेलन स्थान",
+     "v": "अहमदाबाद"
+    },
+    {
+     "k": "सम्मेलन तिथि",
+     "v": "4 से 6 दिसंबर 2026"
+    },
+    {
+     "k": "पुरस्कार वर्ग",
+     "v": "स्माल स्टेट श्रेणी"
+    },
+    {
+     "k": "प्रदान करने वाला",
+     "v": "इंडियन आर्थोपेडिक एसोसिएशन"
+    },
+    {
+     "k": "अध्यक्ष",
+     "v": "डॉ. एसएन सिंह"
+    },
+    {
+     "k": "सचिव",
+     "v": "डॉ. गौरव गुप्ता"
+    },
+    {
+     "k": "सम्मान का आधार",
+     "v": "संगठनात्मक सक्रियता, चिकित्सकीय योगदान, विभिन्न गतिविधियों में भागीदारी"
+    }
+   ],
+   "sum": "इंडियन आर्थोपेडिक एसोसिएशन के राष्ट्रीय सम्मेलन (IAOCO‑N) 2026 में उत्तराखंड को स्माल स्टेट श्रेणी में रजत पदक मिला, जिससे राज्य की अस्थि रोग चिकित्सा में पहचान बनी।",
+   "quiz": {
+    "q": "इंडियन आर्थोपेडिक एसोसिएशन के राष्ट्रीय सम्मेलन 2026 में उत्तराखंड को किस श्रेणी में कौन सा पदक मिला?",
+    "a": "स्माल स्टेट श्रेणी में रजत पदक"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7a66d23d50",
+   "date": "2026-12-08",
+   "fact": "ईसीएचएस कोटद्वार केंद्र को देश में प्रथम स्थान मिला",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 3,
+   "tag": "ईसीएचएस कोटद्वार प्रथम",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Chamoli News: ईसीएचएस कोटद्वार को देश में मिला पहला स्थान",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/echs-kotdwar-got-first-place-in-the-country-gopeshwar-news-c-49-1-sdrn1007-128634-2026-12-08",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-08T18:39:25.220Z",
+   "details": [
+    {
+     "k": "कुल पॉलीक्लिनिक",
+     "v": "448"
+    },
+    {
+     "k": "चयनित केंद्र",
+     "v": "13"
+    },
+    {
+     "k": "योजना नाम",
+     "v": "पूर्व सैनिक अंशदायी स्वास्थ्य योजना (ECHS)"
+    },
+    {
+     "k": "योजना की शुरुआत",
+     "v": "2003"
+    },
+    {
+     "k": "पुरस्कार देने वाला",
+     "v": "रक्षा मंत्रालय (भूतपूर्व सैनिक कल्याण विभाग)"
+    },
+    {
+     "k": "समारोह स्थल",
+     "v": "अंबेडकर भवन, 15 जनपथ, नई दिल्ली"
+    },
+    {
+     "k": "उपस्थित प्रमुख",
+     "v": "रक्षा मंत्री राजनाथ सिंह, सीडीएस जनरल राजा सुब्रमणि"
+    },
+    {
+     "k": "स्थान",
+     "v": "कोटद्वार, पौरि गरहवाल, उत्तराखंड में स्थित शहर",
+     "t": "g"
+    }
+   ],
+   "sum": "पूर्व सैनिक अंशदायी स्वास्थ्य योजना (ECHS) के कोटद्वार केंद्र को देश में प्रथम स्थान मिला, जिससे उत्तराखंड में पूर्व सैनिकों को बेहतर स्वास्थ्य सेवाएं मिलने की संभावना बढ़ी।",
+   "quiz": {
+    "q": "पूर्व सैनिक अंशदायी स्वास्थ्य योजना (ECHS) के कोटद्वार केंद्र को देश में कौन सा स्थान मिला?",
+    "a": "प्रथम स्थान"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f11fce2e01",
+   "date": "2026-12-08",
+   "fact": "पीएम‑सेतु योजना के तहत उत्तराखंड के आईटीआई संस्थानों को केंद्र से 240.10 करोड़ रुपये मिले",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "पीएम‑सेतु 240.10 करोड़",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पीएम-सेतु योजना से बदलेगी उत्तराखंड के आईटीआई संस्थानों की तस्वीर, केंद्र से मिले 240.10 करोड़",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGxjTFZSUE1LaEg0S1FWalUyWktaWHoyNG5pajZNR2tKV2JVbDVHbFdZUFRHYkl4Q3hOM0UxSEVLek9SWktXUGw4YV9qcEkta2pnRUhvVDcxaWdjajBXYmpxampvUzlWaXA3ZExvZV8xMnp3M0lOUV9wMGhfbHNmVEpicUsyMldkd1JPX2ltdDcxY3RyTXRhMGUzYk5wSF9GSWFXT3h1RGF1QWJCcHQycldOZE5Wbkp1LUkyNFljRW1yREdQWFhJ?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-08T18:39:25.220Z",
+   "details": [
+    {
+     "k": "लाभार्थी",
+     "v": "हरिद्वार क्लस्टर के 4 आईटीआई (देहरादून, ऊधमसिंह नगर, उत्तरकाशी)"
+    },
+    {
+     "k": "राष्ट्रीय स्वीकृति",
+     "v": "राष्ट्रीय संचालन समिति ने 1,769 करोड़ रुपये की 8 नई रणनीतिक निवेश योजनाएँ मंजूर कीं"
+    },
+    {
+     "k": "योजना का उद्देश्य",
+     "v": "आईटीआई को उद्योग‑उन्मुख कोर्स और आधुनिक सुविधाओं से सुसज्जित करना",
+     "t": "g"
+    },
+    {
+     "k": "क्लस्टर में जिले",
+     "v": "हरिद्वार क्लस्टर में देहरादून, ऊधमसिंह नगर और उत्तरकाशी शामिल हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "केंद्र ने उत्तराखंड के हरिद्वार क्लस्टर के चार आईटीआई को पीएम‑सेतु योजना के तहत 240.10 करोड़ रुपये का पैकेज दिया है।",
+   "depth": "headlines"
+  },
+  {
+   "id": "62ed890a15",
+   "date": "2026-12-08",
+   "fact": "हरिद्वार में कुंभ रगोत्सव 17 दिसंबर से शुरू होगा",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "कुंभ रगोत्सव 17 दिसंबर",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar News: मेला प्रशासन का कुंभ रगोत्सव 17 दिसंबर से",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/kumbh-rangotsav-organized-by-the-mela-administration-begins-on-december-17-haridwar-news-c-149-1-hrd1003-6470-2026-12-08",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-08T18:39:25.220Z",
+   "details": [
+    {
+     "k": "चित्रकारी समाप्ति",
+     "v": "5 जनवरी 2027"
+    },
+    {
+     "k": "प्रमुख अधिकारी",
+     "v": "मेलाधिकारी सोनिका"
+    },
+    {
+     "k": "कुंभ मेला आवधिकता",
+     "v": "हरिद्वार कुम्भ मेला हर 12 साल में आयोजित होता है",
+     "t": "g"
+    }
+   ],
+   "sum": "हरिद्वार में कुंभ रंगोत्सव 17 दिसंबर से शुरू होगा, पंजीकरण 15 दिसंबर तक और चित्रकारी 5 जनवरी 2027 तक पूरी करनी होगी।",
+   "depth": "article"
+  },
+  {
+   "id": "9d12660fbe",
+   "date": "2026-12-08",
+   "fact": "पौड़ी गढ़वाल में 2×3.15 MVA, 3311 kV सबस्टेशन की स्वीकृति मिली",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "पौड़ी गढ़वाल सबस्टेशन स्वीकृति",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "UERC Approves 2x3.15 MVA, 3311 kV Substation In Pauri Garhwal, Rejects Udham Singh Nagar Project In Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc0JraWxDSmZyR2g3REVZeGN3cFNIbTNLU0RVcE5aMC1JSGE4bEFVUGtPeG9McnNfRzczb01MQ1Bva3ItcVJNY3ZLTWpCcEhRM2ctT2ozTHBrVkZXc2xCX1g4RlMzREtPSFBySG13aXh5MlMwMlNETUVoSHZLbGlSZnIwMmRPY1pzSkJqaXlLakx2WUpIekk5cUR2TUNxdDNmNFlLaFYzZktLM0J0akQ3RDBLd3JuMmM5dDQwTjZiZnJCbkM4YUVRcldHNjQ0anpteEhvQUJEZjNyRG8yaklr?oc=5",
+     "source": "SolarQuarter"
+    }
+   ],
+   "added": "2026-12-08T18:39:25.220Z",
+   "details": [
+    {
+     "k": "स्वीकृति संस्था",
+     "v": "UERC (उत्तराखंड Electricity Regulatory Commission) ने मंजूरी दी"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "UERC की स्थापना 2005 में हुई",
+     "t": "g"
+    },
+    {
+     "k": "मुख्यालय",
+     "v": "UERC का मुख्यालय देहरादून में है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड Electricity Regulatory Commission ने पौड़ी गढ़वाल में 2×3.15 MVA, 3311 kV क्षमता वाला सबस्टेशन मंजूर किया, जबकि उदयमान सिंह नगर में प्रस्तावित परियोजना को अस्वीकृत किया गया।",
+   "quiz": {
+    "q": "पौड़ी गढ़वाल में स्वीकृत सबस्टेशन की क्षमता क्या है?",
+    "a": "2×3.15 MVA"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "2015b5bcf5",
+   "date": "2026-12-08",
+   "fact": "धामी ने बागेश्वर में 304.96 करोड़ रुपये के 67 परियोजनाओं का अनावरण किया",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "बागेश्वर 67 परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Dhami unveils 67 projects worth Rs 304.96 crores in Bageshwar",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOXZUemo3dzdvMVRuYzZvQ2pDd191YlJuRW40T3JUVFVhbWtoTXFySUczZFg1OUhXd0dIYzVjVThBaWZ0cTZXeWd6M0ZfTldmajZGYk9uQktVVXNGM3pMaE04TGVyQTNnQUV5Y3BGOVpwNWl0VzNXaG1jU0dDMGVwYVdwSVBQQUVieHUwRWdR?oc=5",
+     "source": "Garhwal Post"
+    }
+   ],
+   "added": "2026-12-08T18:39:25.220Z",
+   "details": [
+    {
+     "k": "मुख्य व्यक्ति",
+     "v": "मुख्यमंत्री त्रिविक्रम धामी ने घोषणा की"
+    },
+    {
+     "k": "जिला मुख्यालय",
+     "v": "बागेश्वर जिला का मुख्यालय बागेश्वर शहर में है",
+     "t": "g"
+    }
+   ],
+   "depth": "headlines"
+  },
   {
    "id": "0a3bbaa08c",
    "date": "2026-12-07",
@@ -9989,5 +10304,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-08T08:19:39.031Z"
+ "updated": "2026-12-08T18:42:22.871Z"
 }
