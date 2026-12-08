@@ -1173,7 +1173,9 @@
   "d17d4dadf6de",
   "e26fcb52ebe2",
   "2ad28cf88b7c",
-  "7856c04819d8"
+  "7856c04819d8",
+  "5d9b78cf310b",
+  "588af7da1a4b"
  ],
  "points": [
   {
@@ -1364,6 +1366,45 @@
    "quiz": {
     "q": "UKSSSC ने आरक्षण प्रमाणपत्र को आवेदन में किस रूप में जमा करने का नियम बदल दिया?",
     "a": "प्रारम्भिक दस्तावेज़"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "184e6156de",
+   "date": "2026-12-07",
+   "fact": "लोक समृद्धि पर्व, देहरादून में, केंद्रीय मंत्री किरण रिजिजू और मुख्यमंत्री धामी द्वारा उद्घाटित किया गया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "लोक समृद्धि पर्व",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Kiren Rijiju, Uttarakhand CM inaugurate 6th Lok Samvardhan Parv in Dehradun; 150 artisan stalls on display",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHVCb0cyQWo3bFYwMTBVcUtyNzcyV092YzF4SmVLSnY0dzd2MnNna2xQTkZBdDlRQU50cmx1X2h6QzVfZ21vUGhOTTJHSXhLWUtPd1l3cTEwbG9JNzNNdGUzOWpCSklxcG1OZ05DX3IzdFhSN0xfY2U2THlvM0JNMkswc3hXakZTNGVXdWlMX0RaY0dNb2VPQk5rWWlPdEp6OG1pT2ZWdzQwVWN5X2dqQVpyUDVMaWQ4SWlrNWdoRjB4YzhYSmZidlJR?oc=5",
+     "source": "DD News"
+    }
+   ],
+   "added": "2026-12-08T06:54:52.594Z",
+   "details": [
+    {
+     "k": "स्टॉल",
+     "v": "150 कारीगर स्टॉल प्रदर्शित किए गए"
+    },
+    {
+     "k": "किरण रिजिजू",
+     "v": "किरण रिजिजू 2023 से भारत के केंद्रीय श्रम एवं रोजगार मंत्री हैं",
+     "t": "g"
+    },
+    {
+     "k": "श्रम एवं रोजगार मंत्रालय",
+     "v": "श्रम एवं रोजगार मंत्रालय भारत सरकार का केंद्रीय मंत्रालय है, मुख्यालय नई दिल्ली में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "केन्द्रीय मंत्री किरण रिजिजू और मुख्यमंत्री धामी ने देहरादून में 6वें लोक समृद्धि पर्व का उद्घाटन किया, जहाँ 150 कारीगर स्टॉल लगे।",
+   "quiz": {
+    "q": "लोक समृद्धि पर्व के उद्घाटन में कौन-कौन उपस्थित थे?",
+    "a": "केंद्रीय मंत्री किरण रिजिजू और मुख्यमंत्री धामी"
    },
    "depth": "headlines"
   },
@@ -9948,5 +9989,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-08T06:14:28.090Z"
+ "updated": "2026-12-08T06:55:08.290Z"
 }
