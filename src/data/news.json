@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-08T06:54:43.224Z",
+ "updated": "2026-12-08T08:19:38.796Z",
  "items": [
+  {
+   "id": "80f19aa4faf9",
+   "title": "UERC Approves 2x3.15 MVA, 3311 kV Substation In Pauri Garhwal, Rejects Udham Singh Nagar Project In Uttarakhand",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc0JraWxDSmZyR2g3REVZeGN3cFNIbTNLU0RVcE5aMC1JSGE4bEFVUGtPeG9McnNfRzczb01MQ1Bva3ItcVJNY3ZLTWpCcEhRM2ctT2ozTHBrVkZXc2xCX1g4RlMzREtPSFBySG13aXh5MlMwMlNETUVoSHZLbGlSZnIwMmRPY1pzSkJqaXlLakx2WUpIekk5cUR2TUNxdDNmNFlLaFYzZktLM0J0akQ3RDBLd3JuMmM5dDQwTjZiZnJCbkM4YUVRcldHNjQ0anpteEhvQUJEZjNyRG8yaklr?oc=5",
+   "source": "SolarQuarter",
+   "published": "2026-12-08T07:43:23.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-08T08:19:37.719Z"
+  },
   {
    "id": "1209a74fed72",
    "title": "Nainital News: हल्द्वानी में रोजगार मेला 10 को",
@@ -126,7 +138,8 @@
    "sources": [
     "Jagran",
     "Navin Samachar",
-    "ETV Bharat"
+    "ETV Bharat",
+    "Navbharat Times"
    ],
    "firstSeen": "2026-12-08T06:42:02.407Z"
   },
@@ -1986,7 +1999,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Amrit Vichar"
+   ],
    "firstSeen": "2026-12-05T01:14:13.712Z"
   },
   {
