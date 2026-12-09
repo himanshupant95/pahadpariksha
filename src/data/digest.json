@@ -1240,9 +1240,263 @@
   "62b11b61bca4",
   "630f8f9b4d0b",
   "d233bfedbfc0",
-  "4048afa3513e"
+  "4048afa3513e",
+  "0c077f8582e1",
+  "c5cde79a903e",
+  "7febec544ee7",
+  "5a04e9f54142",
+  "c0730ab20f80",
+  "ed957aee70db",
+  "37206f403354",
+  "414cb45fbc94",
+  "cd55370a8040",
+  "37253438f99a",
+  "1e36cff35f18",
+  "1f9a62427da2",
+  "42123a2e5ff5",
+  "d967f38b54a9",
+  "6a93765b50c8",
+  "5158f00ec199",
+  "0e3bff0ae160",
+  "54e1d1203eec",
+  "9694e23d1c6e",
+  "5f68a65b7218",
+  "87b1ea7da058",
+  "4a493122c2a2",
+  "1701e0ba4c06",
+  "7ea48e0e02c7",
+  "4703114c85e7",
+  "d085bcd4d6a3",
+  "c06c0a9c9608",
+  "7ea67f00b17f",
+  "4d3f6db81f16",
+  "f5af890da28c",
+  "59e6a932c169",
+  "7c34103feec4",
+  "929b4d8d496d",
+  "24b984330e80",
+  "698f6a942ba3",
+  "32a7e892589e",
+  "702f57faa9ef",
+  "1f441aa733dc",
+  "f87b8abc6b9e",
+  "15a942626df0",
+  "d7e76b15512f",
+  "c4a5e55d078e",
+  "3d6e37a681b8",
+  "ba42fdd356dc",
+  "75cb6d582093",
+  "afcbb818e161",
+  "01f87c02add8"
  ],
  "points": [
+  {
+   "id": "2410e333f6",
+   "date": "2026-12-09",
+   "fact": "पौड़ी गढ़वाल के राजकीय मेडिकल कॉलेज में देश का पहला पब्लिक हेल्थ क्लब स्थापित किया गया।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 3,
+   "tag": "पहला पब्लिक हेल्थ क्लब",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pauri News: मेडिकल कॉलेज में देश का पहला पब्लिक हेल्थ क्लब हुआ स्थापित",
+     "link": "https://www.amarujala.com/uttarakhand/pauri/the-countrys-first-public-health-club-was-established-in-the-medical-college-shrinagar-news-c-53-1-sri1002-129417-2026-12-09",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-09T18:37:53.891Z",
+   "details": [
+    {
+     "k": "स्थापना एजेंसी",
+     "v": "बेस चिकित्सालय के क्लीनिकल एवं हेल्थकेयर रिसर्च सेंटर"
+    },
+    {
+     "k": "मुख्य प्रेरक",
+     "v": "डॉ. आशीष जोशी, डॉ. आशुतोष सयाना, डॉ. सीएमएस रावत"
+    },
+    {
+     "k": "छात्र स्कॉलरशिप",
+     "v": "दो MBBS छात्र व्योम अग्रवाल और अनन्या शर्मा चयनित"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "शोध, सामुदायिक स्वास्थ्य अध्ययन और नीति निर्माण को प्रोत्साहित करना"
+    },
+    {
+     "k": "कवरेज क्षेत्र",
+     "v": "गढ़वाल के चार जिलों और चारधाम यात्रा के यात्रियों"
+    },
+    {
+     "k": "सहयोगी संस्था",
+     "v": "फाउंडेशन ऑफ हेल्थकेयर टेक्नोलॉजीज सोसाइटी (एफएचटीएस)"
+    },
+    {
+     "k": "प्रमुख वैज्ञानिक",
+     "v": "डॉ. दीपक द्विवेदी और डॉ. प्रियंका अनुसंधान में मार्गदर्शन करेंगे"
+    }
+   ],
+   "sum": "राजकीय मेडिकल कॉलेज श्रीनगर में देश का पहला पब्लिक हेल्थ क्लब स्थापित हुआ, जिससे छात्रों को शोध और सामुदायिक स्वास्थ्य कार्यों में भाग लेने का अवसर मिलेगा।",
+   "depth": "article"
+  },
+  {
+   "id": "d2f93a603d",
+   "date": "2026-12-09",
+   "fact": "देहरादून के दून में महिला चालकों के लिए ई‑रिक्शा योजना के पहले चरण में चार क्षेत्रों में संचालन शुरू होगा।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "महिला ई-रिक्शा योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "देहरादून: दून में जल्द दौड़ेंगे महिला चालकों के ई-रिक्शा, चार क्षेत्रों में पहले चरण में शुरू होगी योजना",
+     "link": "https://www.amarujala.com/dehradun/dehradun-to-introduce-women-driven-e-rickshaws-in-four-areas-shg-members-to-get-priority-2026-12-09",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-09T18:37:53.891Z",
+   "details": [
+    {
+     "k": "लाभार्थी",
+     "v": "स्वयं सहायता समूहों (एसएचजी) से जुड़ी महिलाओं को प्राथमिकता दी जाएगी"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "महिलाओं को स्वरोजगार का अवसर और औद्योगिक क्षेत्रों में काम करने वाली महिलाओं को सुरक्षित परिवहन प्रदान करना"
+    },
+    {
+     "k": "मुख्य अधिकारी",
+     "v": "मुख्य विकास अधिकारी डॉ. दीपक सैनी ने योजना का विवरण दिया"
+    },
+    {
+     "k": "कार्यान्वयन एजेंसी",
+     "v": "ग्रामोत्थान एवं आजीविका मिशन के माध्यम से परियोजना लागू की जाएगी"
+    },
+    {
+     "k": "सहयोगी विभाग",
+     "v": "परिवहन विभाग की सहयोगी प्रक्रियाएँ पूरी की जा रही हैं"
+    },
+    {
+     "k": "विस्तार योजना",
+     "v": "पायलट के परिणामों के बाद अन्य क्षेत्रों में भी योजना का विस्तार किया जाएगा"
+    },
+    {
+     "k": "ग्रामोत्थान मिशन",
+     "v": "ग्रामोत्थान एवं आजीविका मिशन उत्तराखंड सरकार की ग्रामीण विकास एवं आजीविका सशक्तिकरण योजना है",
+     "t": "g"
+    }
+   ],
+   "sum": "देहरादून के दून में महिला चालकों के लिए ई‑रिक्शा पायलट योजना शुरू होगी, जिसमें चार क्षेत्रों में SHG‑संबंधित महिलाओं को रोजगार और सुरक्षित परिवहन मिलेगा।",
+   "depth": "article"
+  },
+  {
+   "id": "35fb13834d",
+   "date": "2026-12-09",
+   "fact": "उत्ताखंड फिल्म नीति के तहत क्षेत्रीय फिल्मों को 50 % सब्सिडी और अधिकतम 2 करोड़ रुपये की सहायता दी जाएगी।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "उत्ताखंड फिल्म नीति",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Film Policy: CM Dhami Announces 50% Subsidy For Regional Films, Up To Rs 2 Crore",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUFgzTVRYcXpnNS1pNV9fQVhBM1BybW1OdkJ4Znp6c1Z6dDNWdGpxaVlXanY2VkRiRXdzZUlGSHNuUXlIbmVNcXRIZVVWd1h6WEVWZnFyMUIzQ0ZTOTI1Nk13OGU0a3MyU2VnR3Awc3pJRktBcUV4RHFJQjExanA4WmtvTnNJeGR1Q0xxTXlVTkIyMVVGRGlFS014bGdBT0lram9CTFhGenZTc1hQNm1PYmdWNUhzcUNtMG0zNkU5bXpndzVjRkNnWk94ejFKZlI5ZVlyQlJrZWMxbl9lMnk2ekVxNWlmWXdjQnExaUxsRTZGUdIB8gFBVV95cUxPUFgzTVRYcXpnNS1pNV9fQVhBM1BybW1OdkJ4Znp6c1Z6dDNWdGpxaVlXanY2VkRiRXdzZUlGSHNuUXlIbmVNcXRIZVVWd1h6WEVWZnFyMUIzQ0ZTOTI1Nk13OGU0a3MyU2VnR3Awc3pJRktBcUV4RHFJQjExanA4WmtvTnNJeGR1Q0xxTXlVTkIyMVVGRGlFS014bGdBT0lram9CTFhGenZTc1hQNm1PYmdWNUhzcUNtMG0zNkU5bXpndzVjRkNnWk94ejFKZlI5ZVlyQlJrZWMxbl9lMnk2ekVxNWlmWXdjQnExaUxsRTZGUQ?oc=5",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-09T18:37:53.891Z",
+   "details": [
+    {
+     "k": "घोषणा करने वाला",
+     "v": "मुख्यमंत्री धामी"
+    },
+    {
+     "k": "मुख्यमंत्री धामी",
+     "v": "धामी उत्तराखंड के मुख्यमंत्री हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्ताखंड फिल्म नीति के तहत क्षेत्रीय फिल्मों को 50 % सब्सिडी और अधिकतम दो करोड़ रुपये की वित्तीय सहायता दी जाएगी।",
+   "quiz": {
+    "q": "उत्ताखंड फिल्म नीति के तहत क्षेत्रीय फिल्मों को अधिकतम कितनी राशि की सब्सिडी मिल सकती है?",
+    "a": "दो करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "c412c0431e",
+   "date": "2026-12-09",
+   "fact": "भिमताल सरोवर पुनरुद्धार और सॉन्ग नदी बेसिन एक्विफर रिचार्ज परियोजना को तेज़ी से कार्यान्वित किया जा रहा है।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "भिमताल सरोवर पुनरुद्धार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand fast-tracks Bhimtal lake rejuvenation, Song river basin aquifer recharge projects",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWtFZ0tlT2paek9yYVUtTmlmSXhlNG9Zb05mb2xBMkpDVDZJYXNWVGc0dzE4LTZBWXVEc0oxUERNRjF4aTdaRm5VX1BoWTRSbVNFZVA3cVI3SGJDeHZUV0xQRkdnWW5GcnRiSWJ4NktDejVPVzdpclBDVUQwZXNMTXlIVTA4X0w3U21RUTNMNmwzbWl6R1A3N2JNRk1DcFZRWEs3YlJpWHRYR09XVlZfak9xS09VajJFVW9pNExEYXdxaE9MSnfSAcsBQVVfeXFMT09VdF9URTIxWEVuWmI1WnI4bEdGUjJnVmFHa010elNRZzhyOUJ5Y200aEdvMkMxSjdTcWFwMVNnLV9Qdi1WdFRMRXBKYmRSUVlXTGtfR2wzR3R3dmt2elN1eU5wTEhEWWtWM2VUR0NkMjdZdnFxMTZEblI0S1ZHWGMtdFJqTUU2REZUb040VnZMeDFITTYyZ3RoV2lrYTZUb3VHZ0ZHcDJUSHpTdld5RC1yc3hORkNoQUdBSmVRRzlTVWlMNmVHTXFzTEU?oc=5",
+     "source": "ThePrint"
+    }
+   ],
+   "added": "2026-12-09T18:37:53.891Z",
+   "details": [
+    {
+     "k": "राज्य पहल",
+     "v": "परियोजनाएँ उत्तराखंड सरकार द्वारा तेज़ी से आगे बढ़ाई जा रही हैं"
+    },
+    {
+     "k": "भिमताल स्थान",
+     "v": "भिमताल उत्तराखंड के नैनीताल जिले में स्थित एक अल्पजलाशय है",
+     "t": "g"
+    },
+    {
+     "k": "सॉन्ग नदी",
+     "v": "सॉन्ग नदी उत्तराखंड के कुमाऊँ क्षेत्र में बहती है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड में भिमताल सरोवर का पुनरुद्धार और सॉन्ग नदी बेसिन एक्विफर रिचार्ज परियोजनाओं को तेज़ी से लागू किया जा रहा है।",
+   "depth": "headlines"
+  },
+  {
+   "id": "99b653b314",
+   "date": "2026-12-09",
+   "fact": "नाबार्ड ने नैनीताल में 15 परियोजनाओं के लिए कुल 42.58 करोड़ रुपये की मंजूरी दी।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "नाबार्ड 42.58 करोड़ परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "नाबार्ड की बड़ी सौगात: 15 परियोजनाओं के लिए 42.58 करोड़ मंजूर, नैनीताल के 12 हजार से ज्यादा लोगों को मिलेगी राहत",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTmkyMVBOMHk3V3FxSUtubEgwSFFpeDlHYXpKTTAyNUFTYzBYSWdKMUxwQ0V5NWlFSnZfN09jRXhGVmh5ZXRYRzdxXzR0Vk84TUVCeTItbTNGMEVTMlBhNEtYZDNaeTd4bWxmeUlQN3NRVU8yRDJJQkRXaV9yTTZuQ3JQeFFvRC1PRm9FMUZUSUF6Q0RDeDViSUdyeU9lQjlQMEJiaS1vMVQyeHI5VTVuNElScjdpdldNM3k0?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-09T18:37:53.891Z",
+   "details": [
+    {
+     "k": "लाभार्थी संख्या",
+     "v": "12 हजार से अधिक लोग"
+    },
+    {
+     "k": "नाबार्ड की स्थापना",
+     "v": "1982 में स्थापित राष्ट्रीय कृषि एवं ग्रामीण विकास बैंक",
+     "t": "g"
+    },
+    {
+     "k": "मुख्यालय",
+     "v": "मुंबई, महाराष्ट्र",
+     "t": "g"
+    }
+   ],
+   "sum": "नाबार्ड ने नैनीताल में 15 ग्रामीण विकास परियोजनाओं को लागू करने के लिये कुल 42.58 करोड़ रुपये की मंजूरी दी, जिससे 12 हजार से अधिक लोगों को राहत मिलेगी।",
+   "quiz": {
+    "q": "नाबार्ड ने नैनीताल में कितनी परियोजनाओं के लिए मंजूरी दी?",
+    "a": "15"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "ef46e71f41",
    "date": "2026-12-08",
@@ -10306,5 +10560,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-09T07:46:03.858Z"
+ "updated": "2026-12-09T18:39:43.808Z"
 }
