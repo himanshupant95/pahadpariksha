@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans Devanagari','Mukta','Hind',sans-serif">
+  <title>उत्तराखंड की भाषाएँ: भोट, पहाड़ और माल</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf5ff"/><stop offset="1" stop-color="#f3e8ff"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="96" fill="#581c87"/>
+  <text x="48" y="60" fill="#fff" font-size="38" font-weight="700">उत्तराखंड की 13 भाषाएँ</text>
+  <text x="1152" y="44" fill="#e9d5ff" font-size="20" text-anchor="end">भारतीय जन भाषा सर्वेक्षण (PLSI) के अनुसार</text>
+  <text x="1152" y="74" fill="#e9d5ff" font-size="20" text-anchor="end">8 जनजातीय · 5 गैर-अनुसूचित</text>
+  <path d="M0 250 L150 150 L260 210 L400 120 L520 200 L660 130 L800 210 L940 140 L1060 200 L1200 160 L1200 300 L0 300 Z" fill="#7c3aed" opacity=".12"/>
+  <g font-size="18">
+    <rect x="48" y="124" width="1104" height="150" rx="18" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="72" y="164" font-size="26" font-weight="800" fill="#7c3aed">भोट</text>
+    <text x="150" y="164" fill="#57534e">तिब्बत सीमा से लगा उत्तरी हिमालय · ज़्यादातर तिब्बती-बर्मी असर वाली भाषाएँ</text>
+    <text x="72" y="206" font-weight="700" fill="#1c1917">जाड (उत्तरकाशी) · मार्छा (चमोली) · जोहारी (मुनस्यारी) · रं ल्वू (धारचूला)</text>
+    <text x="72" y="244" font-weight="700" fill="#1c1917">राजी (अस्कोट-जौलजीबी, परिवार विवादित)</text>
+    <rect x="48" y="292" width="1104" height="170" rx="18" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+    <text x="72" y="332" font-size="26" font-weight="800" fill="#0f766e">पहाड़</text>
+    <text x="170" y="332" fill="#57534e">मुख्य पर्वतीय क्षेत्र · भारतीय-आर्य, पहाड़ी भाषाएँ</text>
+    <text x="72" y="374" font-weight="700" fill="#1c1917">मध्य पहाड़ी: गढ़वाली (लगभग 25 लाख) · कुमाऊँनी (20 लाख+)</text>
+    <text x="72" y="412" font-weight="700" fill="#1c1917">पश्चिमी पहाड़ी असर: जौनसारी (देहरादून) · जौनपुरी (टिहरी)</text>
+    <text x="72" y="448" font-weight="700" fill="#1c1917">रवाँल्टी (नौगाँव-पुरोला) · बंगाणी (मोरी)</text>
+    <rect x="48" y="480" width="1104" height="120" rx="18" fill="#fff" stroke="#b45309" stroke-width="2"/>
+    <text x="72" y="520" font-size="26" font-weight="800" fill="#b45309">माल</text>
+    <text x="150" y="520" fill="#57534e">तराई, भाबर और दून · मैदानी बोलियों के पास</text>
+    <text x="72" y="562" font-weight="700" fill="#1c1917">थारू (खटीमा-सितारगंज) · बुक्सा (बाजपुर-गदरपुर-काशीपुर)</text>
+    <text x="72" y="590" fill="#57534e">साथ में उर्दू, पंजाबी, नेपाली, बांग्ला, तिब्बती</text>
+  </g>
+  <text x="48" y="648" font-size="15" fill="#57534e">स्रोत: PLSI खंड 30 भाग 2, सं. उमा भट्ट और शेखर पाठक (2015)</text>
+  <text x="1152" y="648" font-size="17" font-weight="700" fill="#581c87" text-anchor="end">pahadpariksha.in/gk/uttarakhand-boliyan/</text>
+</svg>
