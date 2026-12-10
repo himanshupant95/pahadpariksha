@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-10T18:36:02.561Z",
+ "updated": "2026-12-10T23:31:19.234Z",
  "items": [
+  {
+   "id": "06ef80004a9e",
+   "title": "राजनीतिक दलों की जीत-हार का विषय नहीं महिला आरक्षणः धामी",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2luN1RXQU1SaEVJUEkzVVpKRHpRLUJSSnNEZmNLWXFPLVMzSzJLZk5sQW90REVqbXhubTFHQS1BSFUyamt6U2F1ZVd6SjNRTVZ2a2Y0OVRqT2tjNHhjeFZwUzJGUzRRZFRpMjItQ0dXUXVnYk1XOC0tb2ZmOU0yRDRrenBqWmdIUDRnNnZ0ZXlEMldJZVRSYU9PR1VCOUZiOXBnTEVnTlF2bGJpR3llYktR?oc=5",
+   "source": "Shikhar Himalaya",
+   "published": "2026-12-10T21:02:01.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-10T23:31:17.452Z"
+  },
+  {
+   "id": "25f75a5588bd",
+   "title": "Udham Singh Nagar News: अस्पताल पर देनदारी करीब डेढ़ करोड़ और बजट मिला मात्र 52.50 लाख रुपये",
+   "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/the-hospital-has-liabilities-of-approximately-15-crore-rupees-while-the-budget-received-is-only-5250-lakh-rupees-kashipur-news-c-235-1-ksp1004-152364-2026-12-11",
+   "source": "Amar Ujala",
+   "published": "2026-12-10T19:48:43.000Z",
+   "lang": "hi",
+   "summary": "अस्पताल पर देनदारी करीब डेढ़ करोड़ और बजट मिला मात्र 52.50 लाख रुपये",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-10T23:31:13.687Z"
+  },
   {
    "id": "4901aa487e0d",
    "title": "Odisha, West Bengal and Uttarakhand Assemblies ratify Bill linked to delimitation",
@@ -24,7 +49,10 @@
    "lang": "en",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Ommcom News",
+    "India TV News"
+   ],
    "firstSeen": "2026-12-10T18:36:01.150Z"
   },
   {
@@ -37,7 +65,8 @@
    "score": 3,
    "cat": "योजना/नीति",
    "sources": [
-    "MillenniumPost"
+    "MillenniumPost",
+    "The Hans India"
    ],
    "firstSeen": "2026-12-10T18:36:01.173Z"
   },
@@ -50,7 +79,13 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "ETV Bharat",
+    "Jagran",
+    "ThePrint Hindi",
+    "Khabar Fast",
+    "Lokmat News Hindi"
+   ],
    "firstSeen": "2026-12-10T18:35:59.052Z"
   },
   {
@@ -135,7 +170,9 @@
    "lang": "hi",
    "score": 6,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "The News Mill"
+   ],
    "firstSeen": "2026-12-10T18:35:59.866Z"
   },
   {
@@ -163,6 +200,18 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-10T18:36:01.167Z"
+  },
+  {
+   "id": "448573b7f33e",
+   "title": "उत्तराखंड में 31 मई तक अंडरग्राउंड होंगी बिजली लाइनें, मुख्य सचिव ने दिये निर्देश",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRllmWDRjZnNfYXBzWFFLUTB2aXBQSzNpT1psR3NOR3VJTWlLcnZRR3ltOFJwMXJtUExEdGxhYzg2N3VfNmtDT1duS2RDUWRGU1VSZmpnaG02bTV2QnNnYUxnb2ZkcW1IMVc3ZlhqeUE1THZzUjdpQlM1TzR1T1dHeGNILVhNc2xDdXdWUkt6T255b2JWM180VzNQdjNYSlE0NEpsbXlwaUJnd9IBrwFBVV95cUxPazExem1KSkk3c3BXdV9rVk8tdXUybFhQY1hqZDgyR1c2WjRJVHFRUzVwbnpLUkJwdGwtU0hIZWNIYUF2R3JORzlSN2V1RnRnb0FXTXFvRFpqRTFaNUpveTBQNDNnbnpHYWpoWDRFdGF5SVBwWDFwQzBrNmZUVHFKTEdUbUVIcXEtNjF3OFhVR2loMFFNcWtzMWVrM3hhaFdtaDFMWWJiMmYxMVVCRnVV?oc=5",
+   "source": "ETV Bharat",
+   "published": "2026-12-10T10:12:01.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-12-10T23:31:15.321Z"
   },
   {
    "id": "919405a35a81",
@@ -220,6 +269,18 @@
    "firstSeen": "2026-12-10T18:36:01.216Z"
   },
   {
+   "id": "86ba591f5c6c",
+   "title": "उत्तराखंड की राजनीति का असली गणित: जब भी सिमटे निर्दलीय और क्षेत्रीय दल, तब-तब खिला कमल; 2027 में क्या होगा?",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQak9HMF9MZnRZaloxT3Q2V0pvRExETXJvbFpqem1pYnRza1lsbHNxX3NIQWl6UGFqNDd3SVUwMXhid3BwbEFwZ2FGbHNZMVFDUDBDQVZCQjk0VFcwbHNQS1l1akpsaWMtRFUzOG0tQWl3blNWQ2R2cnN2WVdoMS11a3RETjBSTHFGVkxBVHU3YUlkaC10aGFSWF9xb21tb1dqamtuVHZiVmpMNlBQUmJLcXY5OV9EVlFpTDJ0aXNQLVJLeTRUaWlhMm1rdEU3bWRsd1J6cUxkRGdUVW1TMVRwUHByZnZlbjFNUHVGSTB2YkN3T1FCQmtOSnZIRlBtMF9t?oc=5",
+   "source": "NDTV India",
+   "published": "2026-12-10T09:27:16.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-10T23:31:15.333Z"
+  },
+  {
    "id": "8ed5d00460cd",
    "title": "'Not just household responsibilities': CM Dhami backs women's reservation in Uttarakhand Assembly",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUViXzNRSG95YXVtbjBJcVBPV1owd0hOSWh1LTZtQzk2OWZ3WHhvQkMwSF9US3dCMVlDT21naTdCdW5MWGk2ZGQ3RFZ0X3BDU29CMHU1anpwV2VhUjBHdkxiT2hORGQ5M2lSSk1VQlV5NHY5Yk96Q1JNUlQyUXdZV25udTNxZEhkaHVDeHluWFM2dENMRnJnVGI5WVRyTHRPZGFER05rdGZMR1pvVVM5MmI4S3R6bTZWX28xOEdnbU81UGVrbzB1UFNKS1VzNHh4Z3I3YUVkVm5ObmZsdnhqNzR2UGTSAeoBQVVfeXFMT0FhRjFJOXVrZUowWWJ5ZlRJVVJOUjRFaGxQOWxrbzJwX2ZMYXhRMm1Jc2NEYTZqREtkcW41XzUzUFlrZjlLem54ZndJOHNkLXJuQUU2S053WlY4QmVPaUdPZ0dGQUtiV3dqV1J4YVdhUzFQUmh6ZDV3MVRXTjliUFh1c0xfclVpMktYNnVBX2IwZmFiNXlPVzJ5aVdIdFh2ZzZYdFVfbmp0Q1N2eGFHdzNCZHJlcTByMXJfbFdyVjduNFplXzBPekE2YmRib2tzTm0waGNleHZYWmpySTJiVVFFeTJqQWNMczhR?oc=5",
@@ -253,7 +314,8 @@
    "score": 4,
    "cat": "योजना/नीति",
    "sources": [
-    "Oneindia Hindi"
+    "Oneindia Hindi",
+    "संवाद जान्हवी"
    ],
    "firstSeen": "2026-12-10T09:02:41.933Z"
   },
@@ -468,6 +530,18 @@
    "firstSeen": "2026-12-10T18:35:54.863Z"
   },
   {
+   "id": "a766a6605332",
+   "title": "उत्तराखंड में बनेगा दुनिया का दूसरा सबसे बड़ा बांध! महाकाली नदी पर भारत नेपाल की सयुंक्त परियोजना",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZTBKbERoZUgtOC1FNmE5RGdsLV9vc0JEU2dlaFl5bVlvejA3QlVnMm15M3A0MkR0NVZRMWE2dVI0SmVKN1JoSi0wdXJDblVBVldXbzVodEpKcDdaNTNfWDR5TUIwRG52QklneHVua2FVZmJYSFhMaU1VbzdKejJSTndDOE52R1pkbG9RYTlUYWI5eHNzLXJjeDFJbVNBZ1NvZWlBQjlDbW9HQS15Q2RCTjhaVENjLWpiU255UHgtQlFBb2J6T0RUblhuRFVxNzZBeFVsdVZQY1VFOHRfZ0VxSEN1SkI1V1lmOTZpMVdOOXRQaFdGZ1pYaVItONIBgAJBVV95cUxPZGhlbmdMVkhOM0FKMDA1QjBySjlERWs3V2ZFZU5FUmRtOG42OFRTYVpXbFNNdGdlamU4SU1MNDBMQTdYR25kdmUxR2VRVU9nZ0kxMVpJQ2RGM3JYaE5uMkxuUTdqQnNqSzlSRXR2OHdidDUtZXgzZjlfVXhEUlRyNExUaFVqQjlaSUFsRDFEY0tSQWxzYzZlN2tVMUxhMWMxVmJ3RUlDS0RDU3lraW5TdFhySml3dElwek9nSjYxN3VvU2VESnRYamFtNHRFNzFzSVRHMmxuSUY5cmVXLVN6S2ladE1DRGE3U0FqSnhRa3BpdGc1LVlKNTU0SU1BYzFX?oc=5",
+   "source": "Panchjanya",
+   "published": "2026-12-10T05:49:00.000Z",
+   "lang": "hi",
+   "score": 6,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-10T23:31:15.368Z"
+  },
+  {
    "id": "ba0c0d8010db",
    "title": "Governor Reviews Railway and Road Projects in Uttarakhand",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWFVBOXMycThRb1I1QU1XMDl0blJYbHRyakFkaW1rbGYzS2RzZGc1NVQ5SkVrR3lSTDV4dHlmbVV4QW95X3pRMkpnTGUwYmQ0WGs0T2cxaW10by1DTjB3UUVoTER4elcyU2VOMHZ2RkRQYlZodk04eDdnQ29mQUI5N0JWS1dIMDRZeHlOOTJyMWZ0a0NlM0w1cGxRRlBsRVBDNzJaZ1M3LThmOGVibkhjb3ROMUJlNm9PVnZ0YVFPRFc3VjlFa0Z5TkVUU1dJSHVvR29pby1yNlkza2twX3VLR0F3ZEpBSW1Qblk3eFJtc3NhNGc?oc=5",
@@ -513,7 +587,8 @@
     "Rozana Spokesman",
     "Navin Samachar",
     "News On AIR",
-    "India's News.Net"
+    "India's News.Net",
+    "ANI News"
    ],
    "firstSeen": "2026-12-10T06:41:56.663Z"
   },
@@ -631,7 +706,8 @@
    "score": 4,
    "cat": "योजना/नीति",
    "sources": [
-    "ThePrint Hindi"
+    "ThePrint Hindi",
+    "युगवार्ता"
    ],
    "firstSeen": "2026-12-10T18:35:48.894Z"
   },
@@ -2015,7 +2091,8 @@
     "Oneindia Hindi",
     "Lokmat News Hindi",
     "Devbhoomi Darshan",
-    "Asianet Newsable"
+    "Asianet Newsable",
+    "हिन्दुस्थान समाचार"
    ],
    "firstSeen": "2026-12-08T06:42:02.407Z",
    "summary": "महिला आरक्षण और परिसीमन से जुड़े 132 वें संविधान संशोधन विधेयक पर आज बृहस्पतिवार को उत्तराखंड की मुहर लगेगी।",
