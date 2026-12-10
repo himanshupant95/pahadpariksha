@@ -4,7 +4,7 @@
 // Language rule (owner, 20 Nov 2026): simple everyday Hindi in full sentences; keep a constitutional term only
 // where the exam uses it, and explain it in brackets. Avoid telegraphic notes, symbols (आगे ≠ ·) and stacked semicolons.
 
-export const VERIFIED_ON = '2026-12-03';
+export const VERIFIED_ON = '2026-12-10';
 
 export const PSERIES = {
   name: 'उत्तराखंड राजव्यवस्था',
@@ -137,6 +137,7 @@ export const TIMELINE: TL[] = [
   { d: 'मार्च 2026', e: 'छठा राज्य वित्त आयोग बना, जो 2026 से 2031 तक के लिए पंचायतों और नगर निकायों के पैसे पर सिफ़ारिश करेगा।', kind: 'संवैधानिक' },
   { d: '9 अक्टूबर 2026', e: 'मुख्य न्यायाधीश मनोज कुमार गुप्ता की सेवानिवृत्ति के बाद न्यायमूर्ति मनोज कुमार तिवारी कार्यवाहक मुख्य न्यायाधीश बने।', kind: 'समसामयिक' },
   { d: '19 अक्टूबर 2026', e: 'डॉ. ढाल सिंह बिसेन ने राज्यपाल पद की शपथ ली।', kind: 'समसामयिक' },
+  { d: '10 दिसंबर 2026', e: 'विधानसभा ने विशेष सत्र में संविधान (132वाँ संशोधन) विधेयक 2026 के अनुसमर्थन का संकल्प पारित किया। लागू होने और परिसीमन के बाद विधानसभा 70 से 105 सीटों की होगी, 33% महिला आरक्षण के साथ।', kind: 'समसामयिक' },
 ];
 
 // Places where sources disagree: shown, never silently resolved.
