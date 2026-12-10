@@ -1,7 +1,8 @@
 // PYQ Series: every Uttarakhand question from UKPSC papers in one subject-wise bank.
-// Sources: data/pyq/*.json (official answer keys) + data/upper-pcs-2026.ts (29 Nov 2026; key awaited, our researched answers).
+// Sources: data/pyq/*.json (official keys), data/pyq-archive.json (older UKPSC papers 2002–2025; answers verified by us, explanations our own), (official answer keys) + data/upper-pcs-2026.ts (29 Nov 2026; key awaited, our researched answers).
 import { PAPERS } from './pyq';
 import { QS } from './upper-pcs-2026';
+import ARCH from './pyq-archive.json';
 
 export type GroupId = 'itihas' | 'sanskriti' | 'bhugol' | 'rajvyavastha' | 'arth' | 'samsamayik';
 export interface Group { id: GroupId; t: string; short: string; icon: string; c: string; d: string; read: [string, string][] }
@@ -48,6 +49,9 @@ export const SOURCES: Src[] = [
   { slug: 'upper-pcs-2026', short: 'Upper PCS प्रारंभिक 2026', date: '29 नवंबर 2026', iso: ISO['upper-pcs-2026'],
     href: '/exams/upper-pcs-2026-prelims-analysis/', official: false, keyNote: 'आधिकारिक उत्तर कुंजी प्रतीक्षित; उत्तर हमारे शोध पर आधारित' },
   ...PAPERS.map((p) => ({ slug: p.slug, short: p.short, date: p.examDate, iso: ISO[p.slug] ?? '2025-01-01', href: `/pyq/${p.slug}/`, official: true, keyNote: p.keyType })),
+  ...Object.entries(ARCH.sources as Record<string, string>).map(([slug, short]) => ({ slug, short,
+    date: short.match(/\d{4}$/)![0], iso: `${short.match(/\d{4}$/)![0]}-01-01`, href: '/pyq/series/', official: false,
+    keyNote: 'पुराना प्रश्नपत्र; उत्तर हमारे शोध से सत्यापित, व्याख्या हमारी' })),
 ].sort((a, b) => b.iso.localeCompare(a.iso));
 const srcOf = (slug: string) => SOURCES.find((s) => s.slug === slug)!;
 
@@ -80,10 +84,17 @@ const OLD: SQ[] = PAPERS.flatMap((p) => p.questions.map((q) => ({
   st: q.st as [string, string][] | undefined, m: q.m, tail: q.tail, o: q.o, a: q.a, status: 'official' as const, e: q.e, link: q.link,
 })));
 
-export const ALL: SQ[] = [...NEW, ...OLD].sort((x, y) => y.src.iso.localeCompare(x.src.iso) || x.n - y.n);
+const cnt: Record<string, number> = {};
+const PAST: SQ[] = (ARCH.questions as any[]).map((q) => {
+  const n = (cnt[q.src] = (cnt[q.src] ?? 0) + 1) + (q.src === 'upper-pcs-2025-pre' ? 1000 : 0);
+  return { id: `${q.src}-x${n}`, src: srcOf(q.src), n, g: q.g as GroupId, t: q.t, q: q.q, st: q.st, o: q.o, a: q.a,
+    status: (q.s === 'c' ? 'confirmed' : 'probable') as SQ['status'], e: q.e, link: q.link };
+});
+
+export const ALL: SQ[] = [...NEW, ...OLD, ...PAST].sort((x, y) => y.src.iso.localeCompare(x.src.iso) || x.n - y.n);
 export const byGroup = (g: GroupId) => ALL.filter((q) => q.g === g);
 export const STATS = {
-  total: ALL.length, papers: SOURCES.length, official: OLD.length, fresh: NEW.length,
+  total: ALL.length, papers: SOURCES.length, official: OLD.length, fresh: NEW.length, past: PAST.length,
   perGroup: GROUPS.map((g) => ({ ...g, n: byGroup(g.id).length, n26: NEW.filter((q) => q.g === g.id).length })),
 };
 export const seriesHref = (g: GroupId) => `/pyq/series/${g}/`;

@@ -174,6 +174,32 @@ export const GROUPS: FactGroup[] = [
       },
     ],
   },
+  {
+    id: 'geo-lakes', page: '/geography/glaciers/', title: 'भूस्खलन से बनी झील',
+    facts: [
+      {
+        t: '<b>गोना (दुर्मी) ताल</b>: सितंबर 1893 में चमोली के दुर्मी गाँव के पास भूस्खलन से <b>बिरही गंगा</b> रुकी और झील बनी। अगस्त 1894 में बाँध आंशिक रूप से टूटा और श्रीनगर (गढ़वाल) बह गया, पर झील बची रही। <b>1970</b> की बाढ़ में यह पूरी तरह ख़त्म हो गई, यानी लगभग <b>77 वर्ष</b> रही।',
+        trap: 'गोना ताल, दुर्मी ताल और बिरही ताल एक ही झील के नाम हैं। ज़िला: चमोली।',
+        src: [
+          { t: 'Wikipedia: Gohna Lake dam-burst', u: 'https://en.wikipedia.org/wiki/Gohna_Lake_dam-burst' },
+          { t: 'The Statesman: Gohna lake', u: 'https://www.thestatesman.com/india/boat-recovery-injects-hope-extinct-lake-gohnas-revival-1502918659.html' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'gk-old-pyq', page: '/gk/uttarakhand-pariksha-tathya/', title: 'पुराने प्रश्नपत्रों (2002–2024) से निकले तथ्य',
+    facts: [
+      {
+        t: '<b>जग्वाल</b> (अर्थ: लंबा इंतज़ार) <b>पहली गढ़वाली फ़िल्म</b> है। निर्माता-निर्देशक <b>पाराशर गौड़</b>, रिलीज़ <b>4 मई 1983</b>, दिल्ली के मावलंकर हॉल में।',
+        src: [{ t: 'Wikipedia: Jagwal', u: 'https://en.wikipedia.org/wiki/Jagwal' }],
+      },
+      {
+        t: '<b>मानसखंड एक्सप्रेस</b> (भारत गौरव पर्यटक ट्रेन): उत्तराखंड पर्यटन विकास परिषद (UTDB) और IRCTC की पहल। पहली यात्रा <b>22 अप्रैल 2024</b> को <b>पुणे</b> से शुरू होकर टनकपुर पहुँची, कुमाऊँ के कम प्रसिद्ध स्थलों को बढ़ावा देने के लिए।',
+        src: [{ t: 'Drishti IAS: Manaskhand Express', u: 'https://www.drishtiias.com/state-pcs-current-affairs/indian-railway-uttarakhand-tourism-launches-manaskhand-express' }],
+      },
+    ],
+  },
 ];
 
 export const byId = (id: string) => GROUPS.find((g) => g.id === id);

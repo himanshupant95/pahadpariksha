@@ -6,12 +6,12 @@ const max = Math.max(...STATS.perGroup.map((g) => g.n));
 const byPaper = SOURCES.map((s) => ({ s, qs: ALL.filter((q) => q.src.slug === s.slug) }));
 const faq = [
   { q: 'PYQ सीरीज़ में कितने प्रश्न हैं?', a: `${STATS.total} प्रश्न, UKPSC की ${STATS.papers} परीक्षाओं से। सभी प्रश्न सीधे उत्तराखंड से जुड़े हैं और 6 विषयों में बँटे हैं।` },
-  { q: 'उत्तर कहाँ से लिए गए हैं?', a: `${STATS.official} प्रश्नों के उत्तर UKPSC की आधिकारिक (अधिकतर संशोधित) उत्तर कुंजी से हैं। Upper PCS 2026 के ${STATS.fresh} प्रश्नों की कुंजी अभी नहीं आई; उनके उत्तर सरकारी और प्राथमिक स्रोतों से जाँचे गए हैं और कुंजी आने पर मिलाए जाएँगे।` },
+  { q: 'उत्तर कहाँ से लिए गए हैं?', a: `${STATS.official} प्रश्नों के उत्तर UKPSC की आधिकारिक (अधिकतर संशोधित) उत्तर कुंजी से हैं। Upper PCS 2026 के ${STATS.fresh} प्रश्नों की कुंजी अभी नहीं आई; उनके उत्तर सरकारी और प्राथमिक स्रोतों से जाँचे गए हैं और कुंजी आने पर मिलाए जाएँगे। 2002–2024 के पुराने प्रश्नपत्रों के ${STATS.past} प्रश्नों के उत्तर हमने स्वयं सत्यापित किए हैं।` },
   { q: 'UKPSC उत्तराखंड से सबसे ज़्यादा किस विषय से पूछता है?', a: `इन प्रश्नपत्रों में सबसे ज़्यादा प्रश्न ${[...STATS.perGroup].sort((a, b) => b.n - a.n)[0].t} से आए हैं, फिर ${[...STATS.perGroup].sort((a, b) => b.n - a.n)[1].t} से।` },
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<Base title={`उत्तराखंड PYQ सीरीज़: UKPSC के ${STATS.total} प्रश्न विषयवार`} description={`UKPSC की ${STATS.papers} परीक्षाओं (Upper PCS 2025, 2026, RO/ARO, APS, DSO, ACF और अन्य) के ${STATS.total} उत्तराखंड प्रश्न विषयवार: इतिहास, संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था, करेंट अफेयर्स। अभ्यास मोड और उत्तर सहित।`} schema={schema}>
+<Base title={`उत्तराखंड PYQ सीरीज़: UKPSC के ${STATS.total} प्रश्न विषयवार`} description={`UKPSC की ${STATS.papers} परीक्षाओं (Upper PCS 2002–2026, लोअर PCS, UDA/LDA, RO/ARO, APS, DSO, ACF और अन्य) के ${STATS.total} उत्तराखंड प्रश्न विषयवार: इतिहास, संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था, करेंट अफेयर्स। अभ्यास मोड और उत्तर सहित।`} schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/pyq/">पिछले प्रश्नपत्र</a> › <span>PYQ सीरीज़</span></nav>
 
   <section class="hero">
@@ -20,9 +20,10 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     <p>UKPSC ने उत्तराखंड के बारे में जो-जो पूछा है, वह सब एक जगह, विषय के हिसाब से। हर प्रश्न पर टैप करके अभ्यास करें, तुरंत उत्तर और व्याख्या देखें, और उसी विषय का अध्याय पढ़ें।</p>
     <div class="stats">
       <div><b>{STATS.total}</b><span>प्रश्न</span></div>
-      <div><b>{STATS.papers}</b><span>परीक्षाएँ (2025–26)</span></div>
+      <div><b>{STATS.papers}</b><span>परीक्षाएँ (2002–2026)</span></div>
       <div><b>{STATS.official}</b><span>आधिकारिक कुंजी से</span></div>
       <div><b>{STATS.fresh}</b><span>नए: Upper PCS 2026</span></div>
+      <div><b>{STATS.past}</b><span>पुराने प्रश्नपत्र 2002–24</span></div>
     </div>
   </section>
 

@@ -6,6 +6,7 @@ import ChapterEnd from '../../components/geo/ChapterEnd.astro';
 import GlacierAnatomy from '../../components/geo/diagrams/GlacierAnatomy.astro';
 import Valleys from '../../components/geo/diagrams/Valleys.astro';
 import Quiz from '../../components/Quiz.astro';
+import ExamFacts from '../../components/ExamFacts.astro';
 import questions from '../../data/quizzes/geo-glaciers.json';
 
 const toc = [
@@ -245,6 +246,8 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   <p>"हिमनद" और "नदियाँ" परतें साथ देखिए: हर बड़ी नदी नीले हिमनद-धब्बे से शुरू होती दिखेगी। "प्रमुख चोटियाँ" चालू करके देखिए कि हिमनद किन चोटियों के नीचे हैं।</p>
   <Atlas id="atlas-glaciers" preset={['relief', 'glaciers', 'rivers', 'bounds', 'peaks']} />
 </section>
+
+<ExamFacts group="geo-lakes" />
 
 <ChapterEnd
   learned={[
