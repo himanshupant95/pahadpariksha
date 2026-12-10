@@ -4,6 +4,7 @@
 import Base from '../../layouts/Base.astro';
 import CaCards from '../../components/CaCards.astro';
 import { SITE } from '../../data/site';
+import { readdirSync } from 'node:fs';
 import { recentDays, weeks, months, weekLabel, monthLabel, fmtDay, fmtDayEn, weekdayHi, dayAnchor, digestUpdated, weekOf, CA_WINDOW_DAYS } from '../../lib/digest';
 
 const days = recentDays();
@@ -11,6 +12,8 @@ const [latest, latestItems = []] = days[0] ?? [];
 const FULL_DAYS = 7; // full cards for the last week; older days in the window as a headline list
 const ws = weeks().slice(0, 4);
 const ms = months().slice(0, 6);
+// Hand-made month-end PDFs present in public/pdf (newest first) for the strip under the hero.
+const monthPdfs = readdirSync('public/pdf').map((f) => /^uttarakhand-ca-(\d{4}-\d{2})\.pdf$/.exec(f)?.[1]).filter((k): k is string => !!k).sort().reverse();
 const cats = [...new Set(days.flatMap(([, l]) => l.map((p) => p.cat)))];
 const totalPoints = days.reduce((n, [, l]) => n + l.length, 0);
 const todayQuiz = latestItems.filter((p) => p.quiz);
@@ -111,6 +114,15 @@ const catCount = (c: string) => days.reduce((n, [, l]) => n + l.filter((p) => p.
       )}
     </div>
   </section>
+
+  {monthPdfs.length > 0 && (
+    <section class="cw mpdf" aria-labelledby="mpdf-h">
+      <h2 id="mpdf-h">मासिक संकलन PDF</h2>
+      <ul>{monthPdfs.map((k) => (
+        <li><a class="mp-m" href={`/current-affairs/month/${k}/`}>{monthLabel(k)}</a><a class="mp-p" href={`/pdf/uttarakhand-ca-${k}.pdf`} download>PDF</a></li>
+      ))}</ul>
+    </section>
+  )}
 
   {days.length === 0 ? <p class="cw muted">बिंदु जल्द यहाँ दिखेंगे।</p> : (<>
     <div class="tools">
@@ -337,6 +349,13 @@ const catCount = (c: string) => days.reduce((n, [, l]) => n + l.filter((p) => p.
   .arch { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
   .arch > div { background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 16px 18px; }
   .arch h3 { margin: 0 0 10px; font-size: 1.05rem; color: var(--ink2); }
+  .mpdf { margin-top: 18px; margin-bottom: 4px; }
+  .mpdf h2 { font-size: 1rem; margin: 0 0 8px; }
+  .mpdf ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+  .mpdf li { display: flex; flex: none; border: 1.5px solid var(--deo); border-radius: 999px; overflow: hidden; }
+  .mpdf a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; text-decoration: none; font-weight: 600; font-size: .9rem; }
+  .mpdf .mp-m { color: var(--deo); }
+  .mpdf .mp-p { background: var(--deo); color: #fff; }
   .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
   .chips a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--deo); color: var(--deo); text-decoration: none; font-weight: 600; font-size: .9rem; }
   .chips a small { color: var(--mut); font-weight: 400; }
