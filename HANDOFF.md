@@ -481,3 +481,6 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 ## Current-affairs AI provider (6 Dec 2026)
 - Gemini's free tier is refused for this account (403 "free tier is not available for this project", also for new projects). GitHub Models was retired on 30 Jul 2026 (answers "OK" with no content), so it is not used.
 - `scripts/digest-news.mjs` order: **Cloudflare Workers AI** via our Worker `POST /ai` (AI binding `AI`, key = sha256(TELEGRAM_BOT_TOKEN + ':ai') in header X-Key; models `@cf/openai/gpt-oss-120b`, `@cf/qwen/qwen3.8-27b`, `@cf/meta/llama-3.3-70b-instruct-fp8-fast`, override with repo variable `CF_AI_MODELS`) → Gemini (fails fast) → Groq. Free allocation 10,000 neurons/day; a night uses ~2–3k. Fact-checker: Groq, or another Workers AI model than the writer. Enrichment 2 points per call.
+
+## 2026-12-10: AI companies and founders
+- /hindi/jansanchar-computer/ section 10 now has "प्रमुख AI कंपनियाँ और उनके संस्थापक" (#ai-kampani): OpenAI, Google DeepMind, Anthropic, xAI (SpaceX since Feb 2026), Mistral, DeepSeek, Perplexity, NVIDIA, Sarvam AI, Krutrim; exam box (Google/Microsoft founders, Pichai and Nadella are CEOs not founders, Hassabis Nobel 2024), 5 MatchSeries cards, 1 FAQ, 10 sources. Founders are fixed facts; re-check the CEO and ownership notes (xAI, CEOs) when revising.
