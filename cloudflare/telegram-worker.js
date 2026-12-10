@@ -52,6 +52,7 @@ const SCHEDULE = [
   { at: (h, m) => h === 12 && m === 11, event: 'cron-news', payload: { mode: 'collect' } }, // headlines only
   { at: (h, m) => h === 0 && m === 5, event: 'cron-news', payload: { mode: 'edition' } },   // AI daily edition + deploy
   { at: (h, m) => (h === 8 && m === 7) || (h === 12 && m === 37) || (h === 18 && m === 13), event: 'cron-channel' }, // morning, PYQ, evening quiz
+  { at: (h, m) => h === 19 && m === 45, event: 'cron-live-quiz' }, // daily live quiz: job waits and starts exactly at 8 PM
   { at: (h, m, d) => d === 0 && ((h === 10 && m === 7) || (h === 21 && m === 7)), event: 'cron-contest' }, // Sunday start / results
 ];
 const istNow = (t = Date.now()) => { const d = new Date(t + 330 * 60e3); return { h: d.getUTCHours(), m: d.getUTCMinutes(), d: d.getUTCDay(), date: d.toISOString().slice(0, 10) }; };

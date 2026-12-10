@@ -1,0 +1,60 @@
+name: Daily live quiz (8 PM)
+
+# Every day 8:00 PM IST: 20 quiz polls in the discussion group, each open 10 s, then winners in group + channel.
+# Questions: the site's own practice quizzes (src/data/quizzes), no AI. Answers: Cloudflare Worker KV (same as contest.yml).
+# Triggers: Worker cron 7:45 PM (cron-live-quiz, once the Worker is updated) and the existing 6:13 PM cron-channel dispatch;
+# GitHub schedules are safety nets. The script waits until 8 PM, posts a 5-minute reminder, and is a no-op after it has run.
+on:
+  repository_dispatch:
+    types: [cron-live-quiz, cron-channel]
+  schedule:
+    - cron: '7 13 * * *'   # 6:37 PM IST (safety net; job waits until 8 PM)
+    - cron: '41 13 * * *'  # 7:11 PM IST (safety net)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'live | announce | selftest'
+        default: live
+      now:
+        description: 'Start immediately (skip the 8 PM wait)'
+        type: boolean
+        default: false
+      test:
+        description: 'Send to the owner chat only (no state saved)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-quiz
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Quiz
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test && '1' || '' }}
+          NOW: ${{ github.event_name == 'workflow_dispatch' && inputs.now && '1' || '' }}
+        run: |
+          git pull -q origin main || true
+          node scripts/live-quiz.mjs "${{ inputs.mode || 'live' }}"
+      - name: Save state
+        run: |
+          [ "$(cat live-quiz-changed 2>/dev/null)" = "1" ] || { echo "Nothing to save."; exit 0; }
+          git config user.name "contest-bot"
+          git config user.email "contest-bot@users.noreply.github.com"
+          for f in src/data/live-quiz-state.json src/data/live-quiz-results.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && { echo "Nothing staged."; exit 0; }
+          git commit -m "Live quiz state [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

@@ -4,5 +4,11 @@
  "groupLink": "https://t.me/+wpFMMCbCqsswYmRl",
  "worker": "https://pahad-telegram.himanshu-pant-professional.workers.dev",
  "closeText": "रात 9 बजे",
- "resultText": "रात 9 बजे के बाद"
+ "resultText": "रात 9 बजे के बाद",
+ "live": {
+  "time": "20:00",
+  "count": 20,
+  "open": 10,
+  "gap": 2
+ }
 }
