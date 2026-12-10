@@ -23,7 +23,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 5,
+  "no": 6,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -77,8 +77,18 @@
    "ag-ro-aro-2024#86",
    "ag-ro-aro-2024#87",
    "ag-ro-aro-2024#88",
-   "ag-ro-aro-2024#89"
+   "ag-ro-aro-2024#89",
+   "ag-ro-aro-2024#91",
+   "ag-ro-aro-2024#92",
+   "ag-ro-aro-2024#93",
+   "ag-ro-aro-2024#97",
+   "ag-ro-aro-2024#98",
+   "ag-ro-aro-2024#99",
+   "ag-ro-aro-2024#100",
+   "ag-ro-aro-2024#101",
+   "ag-ro-aro-2024#102",
+   "ag-ro-aro-2024#103"
   ],
-  "done": "2026-12-09"
+  "done": "2026-12-10"
  }
 }
