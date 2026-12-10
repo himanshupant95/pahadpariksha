@@ -1,0 +1,186 @@
+---
+// Uttarakhand forests as per the latest India State of Forest Report (ISFR 2023, FSI, released 21 Dec 2024).
+// Update this page when ISFR 2025 comes: change REPORT, the numbers below and the quiz.
+import Article from '../../layouts/Article.astro';
+import '../../styles/boxes.css';
+import '../../styles/report.css';
+import Quiz from '../../components/Quiz.astro';
+import questions from '../../data/quizzes/van-report-2023.json';
+
+const CHECKED = '10 दिसंबर 2026';
+const SVG_ASSET = '/images/van/uttarakhand-van-report-isfr-2023.svg';
+const GEO = 53483;
+const FC = 24303.83, TREE = 1231;
+const classes = [
+  { k: 'अति सघन वन', d: 'छत्र घनत्व 70% या अधिक', v: 5266, ch: 225.4, c: '#14532d' },
+  { k: 'मध्यम सघन वन', d: 'छत्र घनत्व 40 से 70%', v: 12517, ch: -229.15, c: '#16a34a' },
+  { k: 'खुला वन', d: 'छत्र घनत्व 10 से 40%', v: 6519, ch: -19.23, c: '#86efac' },
+];
+const pct = (a: number, b: number) => ((a / b) * 100).toFixed(2);
+const sign = (n: number) => (n > 0 ? '+' : '−') + Math.abs(n).toLocaleString('en-IN');
+
+// RBI Handbook Table 99 (from ISFR): Uttarakhand forest cover, km². 2013, 2021, 2023 are without normalisation factor.
+const trend: [string, number][] = [['2011', 24496], ['2013', 24508], ['2015', 24272], ['2017', 24295], ['2019', 24303], ['2021', 24327], ['2023', 24304]];
+const tMin = 24200, tMax = 24550, W = 560, H = 200, P = 36;
+const tx = (i: number) => P + (i * (W - P * 2)) / (trend.length - 1);
+const ty = (v: number) => H - P - ((v - tMin) / (tMax - tMin)) * (H - P * 2);
+
+// ISFR 2023 Vol II, Table 10.28.3 (same data as the comparative tables page)
+const districts = [
+  ['चंपावत', 1219.39, 69.06], ['नैनीताल', 2866.55, 67.43], ['पौड़ी गढ़वाल', 3360.55, 63.07], ['टिहरी गढ़वाल', 2222.68, 61.03],
+  ['रुद्रप्रयाग', 1146.61, 57.79], ['बागेश्वर', 1263.37, 56.38], ['अल्मोड़ा', 1722.96, 54.80], ['देहरादून', 1640.30, 53.12],
+  ['उत्तरकाशी', 3023.86, 37.72], ['चमोली', 2641.30, 32.89], ['पिथौरागढ़', 2137.33, 30.15], ['हरिद्वार', 564.76, 23.93], ['ऊधम सिंह नगर', 494.17, 19.44],
+] as const;
+
+const toc: [string, string][] = [
+  ['ek-nazar', 'एक नज़र में'], ['report', 'रिपोर्ट क्या है'], ['shreni', 'घनत्व के हिसाब से वन'], ['rujhan', 'वर्षों का रुझान'],
+  ['zile', 'ज़िलेवार वन आवरण'], ['abhilikhit', 'दर्ज वन बनाम वन आवरण'], ['vanagni', 'वनाग्नि और काष्ठ भंडार'], ['bharat', 'भारत के आँकड़े'],
+  ['jaal', 'परीक्षा के जाल'], ['quiz', 'क्विज़'], ['srot', 'स्रोत'],
+];
+
+const faq = [
+  { q: 'उत्तराखंड में कितना वन आवरण है?', a: 'भारत वन स्थिति रिपोर्ट 2023 के अनुसार 24,303.83 वर्ग किमी, यानी राज्य के क्षेत्रफल का 45.44%। इसमें अति सघन वन 5,266, मध्यम सघन 12,517 और खुला वन 6,519 वर्ग किमी है। वृक्ष आवरण 1,231 वर्ग किमी अलग से है।' },
+  { q: 'ISFR 2021 से उत्तराखंड का वन आवरण बढ़ा या घटा?', a: 'कुल 22.98 वर्ग किमी घटा। अति सघन वन 225.4 वर्ग किमी बढ़ा, जबकि मध्यम सघन वन 229.15 और खुला वन 19.23 वर्ग किमी घटा।' },
+  { q: 'उत्तराखंड का सबसे अधिक वन आवरण वाला ज़िला कौन-सा है?', a: 'प्रतिशत में चंपावत (69.06%), क्षेत्रफल में पौड़ी गढ़वाल (3,360.55 वर्ग किमी)। सबसे कम ऊधम सिंह नगर (19.44%, 494.17 वर्ग किमी)।' },
+  { q: 'नवीनतम वन रिपोर्ट कौन-सी है?', a: 'ISFR 2023, जो 21 दिसंबर 2024 को जारी हुई। यह भारतीय वन सर्वेक्षण (देहरादून) की 18वीं द्विवार्षिक रिपोर्ट है। अगली रिपोर्ट (ISFR 2025) आने पर यह पेज अपडेट होगा।' },
+];
+---
+<Article
+  title="उत्तराखंड वन रिपोर्ट: ISFR 2023 के सभी आँकड़े"
+  description="भारत वन स्थिति रिपोर्ट 2023 में उत्तराखंड: 45.44% वन आवरण, घनत्व-वार वन, 2021 से बदलाव, ज़िलेवार आँकड़े, वनाग्नि, काष्ठ भंडार और क्विज़।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }]}
+  published="2026-12-10"
+  hideHero={true}
+  faq={faq}
+>
+  <div class="keypoints">
+    <h2>यह पेज क्यों</h2>
+    <ul>
+      <li>वन आवरण, सबसे अधिक वन वाला ज़िला और वनाग्नि लगभग हर UKSSSC और UKPSC परीक्षा में पूछे जाते हैं।</li>
+      <li>आँकड़े भारतीय वन सर्वेक्षण (FSI) की <b>भारत वन स्थिति रिपोर्ट (ISFR) 2023</b> और उस पर आधारित सरकारी तालिकाओं से हैं। यही नवीनतम रिपोर्ट है।</li>
+      <li>जाँच: {CHECKED}। ISFR 2025 आने पर यह पेज नए आँकड़ों से अपडेट होगा।</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
+
+  <h2 id="ek-nazar">1. एक नज़र में</h2>
+  <div class="stat-grid">
+    <div><b>24,303.83 वर्ग किमी</b><span>वन आवरण, राज्य का {pct(FC, GEO)}%</span></div>
+    <div><b>−22.98 वर्ग किमी</b><span>ISFR 2021 से बदलाव</span></div>
+    <div><b>+225.4 वर्ग किमी</b><span>अति सघन वन में वृद्धि</span></div>
+    <div><b>1,231 वर्ग किमी</b><span>वृक्ष आवरण (वन के बाहर)</span></div>
+    <div><b>चंपावत 69.06%</b><span>प्रतिशत में सबसे अधिक वन वाला ज़िला</span></div>
+    <div><b>पहला स्थान</b><span>2023-24 में देश में सर्वाधिक वनाग्नि</span></div>
+  </div>
+  <figure class="asset" id="infographic">
+    <img src={SVG_ASSET} width="1200" height="675" loading="lazy" alt="उत्तराखंड वन रिपोर्ट ISFR 2023 इन्फ़ोग्राफ़िक: वन आवरण, घनत्व-वार वन, बदलाव और ज़िले" />
+    <figcaption>इन्फ़ोग्राफ़िक: उत्तराखंड के वन, ISFR 2023। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। स्रोत pahadpariksha.in लिखकर कहीं भी इस्तेमाल करें।</figcaption>
+  </figure>
+
+  <h2 id="report">2. रिपोर्ट क्या है</h2>
+  <ul>
+    <li><b>नाम:</b> भारत वन स्थिति रिपोर्ट, अंग्रेज़ी में इंडिया स्टेट ऑफ़ फ़ॉरेस्ट रिपोर्ट (ISFR)।</li>
+    <li><b>कौन निकालता है:</b> भारतीय वन सर्वेक्षण (FSI, फ़ॉरेस्ट सर्वे ऑफ़ इंडिया), कौलागढ़ रोड, <b>देहरादून</b>। यह केंद्रीय पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय के अधीन है।</li>
+    <li><b>कितने साल में:</b> हर दो साल में (द्विवार्षिक)। ISFR 2023 श्रृंखला की <b>18वीं</b> रिपोर्ट है।</li>
+    <li><b>कब जारी:</b> <b>21 दिसंबर 2024</b>, वन अनुसंधान संस्थान (FRI), देहरादून में, केंद्रीय मंत्री भूपेंद्र यादव ने।</li>
+    <li><b>कैसे मापते हैं:</b> ISRO के रिसोर्ससैट उपग्रह के LISS-III (लीनियर इमेजिंग सेल्फ़ स्कैनिंग) सेंसर से, 23.5 मीटर रिज़ॉल्यूशन और 1:50,000 पैमाने पर, फिर ज़मीनी जाँच।</li>
+    <li><b>वन आवरण की परिभाषा:</b> 1 हेक्टेयर या बड़ा कोई भी भूखंड जिस पर वृक्ष-छत्र घनत्व 10% या अधिक हो, चाहे स्वामित्व या कानूनी दर्जा कुछ भी हो। बाग़, बाँस और पौधारोपण भी इसमें आते हैं।</li>
+  </ul>
+
+  <h2 id="shreni">3. घनत्व के हिसाब से उत्तराखंड के वन</h2>
+  <div class="stack" role="img" aria-label={classes.map((c) => `${c.k} ${pct(c.v, FC)}%`).join(', ')}>
+    {classes.map((c) => <span style={`width:${pct(c.v, FC)}%;background:${c.c};${c.c === '#86efac' ? 'color:#14532d' : ''}`}>{pct(c.v, FC)}%</span>)}
+  </div>
+  <div class="table-wrap"><table class="num">
+    <thead><tr><th>श्रेणी</th><th>घनत्व</th><th>क्षेत्र (वर्ग किमी)</th><th>वन आवरण में हिस्सा</th><th>2021 से बदलाव</th></tr></thead>
+    <tbody>
+      {classes.map((c) => <tr><td><i class="dot" style={`background:${c.c}`}></i>{c.k}</td><td class="t">{c.d}</td><td>{c.v.toLocaleString('en-IN')}</td><td>{pct(c.v, FC)}%</td><td>{sign(c.ch)}</td></tr>)}
+      <tr class="b"><td>कुल वन आवरण</td><td class="t">राज्य का {pct(FC, GEO)}%</td><td>24,303.83</td><td>100%</td><td>−22.98</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">श्रेणियों के पूर्णांक जोड़ (24,302) और कुल (24,303.83) में अंतर पूर्णांकन (राउंडिंग) के कारण है। वृक्ष आवरण 1,231 वर्ग किमी जोड़ने पर वन और वृक्ष आवरण लगभग <b>{(FC + TREE).toLocaleString('en-IN', { maximumFractionDigits: 2 })} वर्ग किमी</b> ({pct(FC + TREE, GEO)}%) बनता है।</p>
+  <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>कुल वन घटा, पर अति सघन वन बढ़ा। मतलब कुछ मध्यम सघन वन घना होकर अति सघन में गया, जबकि कुछ मध्यम सघन और खुला वन कमज़ोर हुआ या खत्म हुआ। प्रश्न में "किस श्रेणी में वृद्धि" पूछा जाए तो उत्तर है <b>अति सघन वन</b>।</div>
+
+  <h2 id="rujhan">4. वर्षों का रुझान</h2>
+  <figure class="chart" id="rujhan-chart">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="उत्तराखंड का वन आवरण 2011 से 2023">
+      {[24200, 24300, 24400, 24500].map((g) => <g><line x1={P} x2={W - P} y1={ty(g)} y2={ty(g)} class="grid" /><text x={P - 4} y={ty(g)} class="ax" text-anchor="end" dominant-baseline="middle">{g.toLocaleString('en-IN')}</text></g>)}
+      <polyline points={trend.map(([, v], i) => `${tx(i)},${ty(v)}`).join(' ')} fill="none" stroke="var(--a5)" stroke-width="3" />
+      {trend.map(([y, v], i) => <g><circle cx={tx(i)} cy={ty(v)} r="5" fill="var(--a5)"><title>ISFR {y}: {v.toLocaleString('en-IN')} वर्ग किमी</title></circle><text x={tx(i)} y={ty(v) - 10} class="vl" text-anchor="middle">{v.toLocaleString('en-IN')}</text><text x={tx(i)} y={H - P + 16} class="ax" text-anchor="middle">{y}</text></g>)}
+    </svg>
+    <figcaption>उत्तराखंड का वन आवरण (वर्ग किमी), ISFR 2011 से 2023। 2013, 2021 और 2023 के आँकड़े ISFR 2023 के अनुसार बिना सामान्यीकरण कारक के हैं, इसलिए वर्षों की तुलना सावधानी से करें। <a href="#rujhan-chart">इस चार्ट का लिंक</a></figcaption>
+  </figure>
+
+  <h2 id="zile">5. ज़िलेवार वन आवरण</h2>
+  <div class="hbars">
+    {districts.map(([d, v, p]) => <div class="hb"><span class="hk">{d}</span><span class="hv"><i style={`width:${p}%`}></i><b>{p.toFixed(2)}% · {v.toLocaleString('en-IN', { minimumFractionDigits: 2 })} वर्ग किमी</b></span></div>)}
+  </div>
+  <ul>
+    <li><b>प्रतिशत में सबसे अधिक:</b> चंपावत, नैनीताल, पौड़ी। <b>सबसे कम:</b> ऊधम सिंह नगर, हरिद्वार, पिथौरागढ़।</li>
+    <li><b>क्षेत्रफल में सबसे अधिक:</b> पौड़ी (3,360.55), उत्तरकाशी (3,023.86), नैनीताल (2,866.55)।</li>
+    <li><b>2021 से बदलाव:</b> सबसे अधिक कमी ऊधम सिंह नगर (−11.29) और उत्तरकाशी (−10.65), सबसे अधिक वृद्धि टिहरी गढ़वाल (+8.87) में।</li>
+  </ul>
+  <p class="small">ज़िलों का क्षेत्रफल, जनसंख्या और साक्षरता के साथ छाँटने लायक तालिका: <a href="/gk/uttarakhand-tulnatmak-talikayen/#van">तुलनात्मक तालिकाएँ</a>।</p>
+
+  <h2 id="abhilikhit">6. दर्ज वन बनाम वन आवरण</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>पैमाना</th><th>उत्तराखंड</th><th>क्या मापता है</th></tr></thead>
+    <tbody>
+      <tr><td><b>अभिलिखित वन क्षेत्र</b></td><td>38,000 वर्ग किमी (71.05%)</td><td>सरकारी अभिलेखों में "वन" दर्ज ज़मीन: आरक्षित 26,547 + संरक्षित 9,885 + अवर्गीकृत 1,568 (ISFR 2021)</td></tr>
+      <tr><td><b>वन आवरण</b></td><td>24,303.83 वर्ग किमी (45.44%)</td><td>उपग्रह से दिखने वाली 10% या अधिक घने छत्र वाली ज़मीन (ISFR 2023)</td></tr>
+      <tr><td><b>वृक्ष आवरण</b></td><td>1,231 वर्ग किमी</td><td>दर्ज वन के बाहर 1 हेक्टेयर से छोटे वृक्ष-समूह और अकेले पेड़</td></tr>
+    </tbody>
+  </table></div>
+  <p>दर्ज वन में बुग्याल, हिम, चट्टान और खाली ज़मीन भी आती है, इसलिए वह वन आवरण से बड़ा है। वन के प्रकार (चीड़, बाँज, साल, देवदार) और वन पंचायत: <a href="/geography/soils-vegetation/">मिट्टी और वनस्पति</a> अध्याय।</p>
+
+  <h2 id="vanagni">7. वनाग्नि और काष्ठ भंडार</h2>
+  <ul>
+    <li><b>वनाग्नि:</b> 2023-24 के वनाग्नि मौसम में देश में सबसे अधिक आग की घटनाएँ <b>उत्तराखंड</b> में दर्ज हुईं, उसके बाद ओडिशा और छत्तीसगढ़। देश में नवंबर 2023 से जून 2024 के बीच 2,03,544 फ़ायर हॉटस्पॉट पकड़े गए।</li>
+    <li><b>काष्ठ भंडार (ग्रोइंग स्टॉक):</b> उत्तराखंड <b>400.02 मिलियन घन मीटर</b> के साथ देश में <b>दूसरे</b> स्थान पर, अरुणाचल प्रदेश (457.83) के बाद।</li>
+    <li>चीड़ की सूखी पत्तियाँ (पिरूल) आग का बड़ा कारण हैं। वनाग्नि, भूस्खलन और आपदाएँ: <a href="/geography/disasters-environment/">आपदा और पर्यावरण</a> अध्याय। संरक्षित क्षेत्र: <a href="/geography/biodiversity-protected-areas/">जैव विविधता</a> अध्याय।</li>
+  </ul>
+
+  <h2 id="bharat">8. भारत के आँकड़े (ISFR 2023)</h2>
+  <div class="table-wrap"><table class="num">
+    <thead><tr><th>मद</th><th>आँकड़ा</th></tr></thead>
+    <tbody>
+      <tr><td>वन और वृक्ष आवरण</td><td>8,27,357 वर्ग किमी (25.17%)</td></tr>
+      <tr><td>वन आवरण</td><td>7,15,343 वर्ग किमी (21.76%)</td></tr>
+      <tr><td>वृक्ष आवरण</td><td>1,12,014 वर्ग किमी (3.41%)</td></tr>
+      <tr><td>2021 से वृद्धि</td><td>कुल 1,445 (वन 156, वृक्ष 1,289) वर्ग किमी</td></tr>
+      <tr><td>क्षेत्रफल में सबसे अधिक वन आवरण</td><td>मध्य प्रदेश, अरुणाचल प्रदेश, छत्तीसगढ़</td></tr>
+      <tr><td>प्रतिशत में सबसे अधिक</td><td>लक्षद्वीप 91.33%, मिज़ोरम 85.34%, अंडमान-निकोबार 81.62%</td></tr>
+      <tr><td>वन आवरण में सबसे अधिक वृद्धि</td><td>मिज़ोरम, गुजरात, ओडिशा</td></tr>
+      <tr><td>कार्बन स्टॉक</td><td>7,285.5 मिलियन टन (+81.5)</td></tr>
+      <tr><td>बाँस क्षेत्र</td><td>1,54,670 वर्ग किमी</td></tr>
+      <tr><td>मैंग्रोव</td><td>4,992 वर्ग किमी</td></tr>
+      <tr><td>33% से अधिक वन आवरण वाले राज्य और केंद्रशासित प्रदेश</td><td>19</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">राष्ट्रीय वन नीति 1988 का लक्ष्य देश के एक-तिहाई (33%) क्षेत्र पर वन या वृक्ष आवरण है। उत्तराखंड का वन और वृक्ष आवरण मिलाकर लगभग {pct(FC + TREE, GEO)}% है।</p>
+
+  <h2 id="jaal">9. परीक्षा के जाल</h2>
+  <div class="box-trap"><strong><span class="tag trap">जाल 1</span></strong>"उत्तराखंड का 71% भाग वन से ढका है" गलत है। 71% दर्ज वन है, वास्तविक वन आवरण 45.44% है।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 2</span></strong>ISFR 2021 में प्रतिशत में सबसे अधिक वन नैनीताल में था, ISFR 2023 में चंपावत में। प्रश्न में रिपोर्ट का वर्ष देखें।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 3</span></strong>"ISFR 2023" का मतलब 2023 में जारी नहीं। यह 21 दिसंबर 2024 को जारी हुई। ISFR 2021 जनवरी 2022 में आई थी।</div>
+
+  <h2 id="quiz">10. अभ्यास क्विज़ (8 प्रश्न)</h2>
+  <p>ये इस पेज से बने अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</p>
+  <Quiz id="van-report-2023" title="उत्तराखंड वन रिपोर्ट (ISFR 2023) क्विज़" questions={questions} />
+
+  <p class="muted">आगे पढ़ें: <a href="/geography/soils-vegetation/">मिट्टी और वनस्पति</a> · <a href="/geography/biodiversity-protected-areas/">जैव विविधता और संरक्षित क्षेत्र</a> · <a href="/gk/uttarakhand-arthik-sarvekshan-2025-26/">आर्थिक सर्वेक्षण 2025-26</a> · <a href="/gk/uttarakhand-budget-2026-27/">बजट 2026-27</a></p>
+
+  <h2 id="srot">स्रोत</h2>
+  <ol class="sources">
+    <li>भारतीय वन सर्वेक्षण: भारत वन स्थिति रिपोर्ट 2023, खंड II (उत्तराखंड, तालिका 10.28.3): <a href="https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf" rel="nofollow noopener" target="_blank">fsi.nic.in</a></li>
+    <li>PIB (21 दिसंबर 2024): ISFR 2023 जारी, राष्ट्रीय आँकड़े: <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2086742" rel="nofollow noopener" target="_blank">pib.gov.in</a></li>
+    <li>RBI: हैंडबुक ऑफ़ स्टैटिस्टिक्स ऑन इंडियन स्टेट्स 2024-25, तालिका 99 (राज्यवार वन आवरण, ISFR से): <a href="https://website.rbi.org.in/documents/d/rbi/HSIS202425_T99" rel="nofollow noopener" target="_blank">rbi.org.in</a></li>
+    <li>PIB (अगस्त 2024): राज्यवार अभिलिखित वन क्षेत्र, ISFR 2021: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202485364701.pdf" rel="nofollow noopener" target="_blank">pib.gov.in</a></li>
+    <li>Hindustan Times (22 दिसंबर 2024): उत्तराखंड की श्रेणियाँ और बदलाव: <a href="https://magzter.com/stories/newspaper/Hindustan-Times-Uttarakhand/STATES-FOREST-COVER-REDUCED-BY-2298-SQKM-SINCE-2021-REPORT" rel="nofollow noopener" target="_blank">HT</a></li>
+    <li>PARI लाइब्रेरी: ISFR 2023 सार (उपग्रह, परिभाषा, वनाग्नि): <a href="https://ruralindiaonline.org/kn/library/resource/india-state-of-forest-report-2023-volumes-iii/" rel="nofollow noopener" target="_blank">ruralindiaonline.org</a></li>
+  </ol>
+</Article>
+
+<style is:global>
+  :root { --a1: #f0fdf4; --a2: #dcfce7; --a3: #86efac; --a4: #22c55e; --a5: #15803d; --a6: #14532d; }
+</style>

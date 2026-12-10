@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans Devanagari','Mukta','Hind',sans-serif">
+  <title>उत्तराखंड वन रिपोर्ट: ISFR 2023</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0fdf4"/><stop offset="1" stop-color="#bbf7d0"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="96" fill="#14532d"/>
+  <text x="48" y="60" fill="#fff" font-size="38" font-weight="700">उत्तराखंड के वन: ISFR 2023</text>
+  <text x="1152" y="44" fill="#bbf7d0" font-size="20" text-anchor="end">भारत वन स्थिति रिपोर्ट · 21 दिसंबर 2024</text>
+  <text x="1152" y="74" fill="#bbf7d0" font-size="20" text-anchor="end">भारतीय वन सर्वेक्षण, देहरादून</text>
+  <g font-size="18" fill="#3f3f46">
+    <rect x="48" y="124" width="352" height="130" rx="18" fill="#fff" stroke="#22c55e"/>
+    <text x="72" y="162">वन आवरण</text>
+    <text x="72" y="210" font-size="40" font-weight="800" fill="#14532d">45.44%</text>
+    <text x="72" y="238">24,303.83 वर्ग किमी</text>
+    <rect x="424" y="124" width="352" height="130" rx="18" fill="#fff" stroke="#22c55e"/>
+    <text x="448" y="162">ISFR 2021 से बदलाव</text>
+    <text x="448" y="210" font-size="40" font-weight="800" fill="#b91c1c">−22.98</text>
+    <text x="448" y="238">वर्ग किमी</text>
+    <rect x="800" y="124" width="352" height="130" rx="18" fill="#fff" stroke="#22c55e"/>
+    <text x="824" y="162">दर्ज (अभिलिखित) वन क्षेत्र</text>
+    <text x="824" y="210" font-size="40" font-weight="800" fill="#14532d">71.05%</text>
+    <text x="824" y="238">38,000 वर्ग किमी · वन आवरण नहीं</text>
+  </g>
+  <text x="48" y="300" font-size="22" font-weight="700" fill="#14532d">घनत्व के हिसाब से वन (वर्ग किमी, 2021 से बदलाव)</text>
+  <g font-size="17" font-weight="700">
+    <rect x="48" y="316" width="239" height="54" fill="#14532d" rx="10"/><text x="167" y="350" fill="#fff" text-anchor="middle">अति सघन 5,266 (+225.4)</text>
+    <rect x="287" y="316" width="568" height="54" fill="#16a34a"/><text x="571" y="350" fill="#fff" text-anchor="middle">मध्यम सघन 12,517 (−229.15)</text>
+    <rect x="855" y="316" width="297" height="54" fill="#86efac" rx="10"/><text x="1003" y="350" fill="#14532d" text-anchor="middle">खुला 6,519 (−19.23)</text>
+  </g>
+  <g font-size="18" fill="#18181b">
+    <rect x="48" y="400" width="540" height="220" rx="18" fill="#fff" stroke="#22c55e"/>
+    <text x="72" y="436" font-size="22" font-weight="700" fill="#14532d">ज़िले (वन आवरण %)</text>
+    <text x="72" y="474">सबसे अधिक: चंपावत</text><text x="564" y="474" text-anchor="end" font-weight="700">69.06%</text>
+    <text x="72" y="508">फिर नैनीताल</text><text x="564" y="508" text-anchor="end" font-weight="700">67.43%</text>
+    <text x="72" y="542">क्षेत्रफल में सबसे अधिक: पौड़ी</text><text x="564" y="542" text-anchor="end" font-weight="700">3,360.55</text>
+    <text x="72" y="576">सबसे कम: ऊधम सिंह नगर</text><text x="564" y="576" text-anchor="end" font-weight="700">19.44%</text>
+    <text x="72" y="606" font-size="15" fill="#52525b">ISFR 2021 में पहले स्थान पर नैनीताल था</text>
+    <rect x="612" y="400" width="540" height="220" rx="18" fill="#fff" stroke="#22c55e"/>
+    <text x="636" y="436" font-size="22" font-weight="700" fill="#14532d">और बातें</text>
+    <text x="636" y="474">वृक्ष आवरण</text><text x="1128" y="474" text-anchor="end" font-weight="700">1,231 वर्ग किमी</text>
+    <text x="636" y="508">काष्ठ भंडार (देश में दूसरा)</text><text x="1128" y="508" text-anchor="end" font-weight="700">400.02 मि. घन मी</text>
+    <text x="636" y="542">वनाग्नि 2023-24</text><text x="1128" y="542" text-anchor="end" font-weight="700">देश में सबसे अधिक</text>
+    <text x="636" y="576">भारत का वन आवरण</text><text x="1128" y="576" text-anchor="end" font-weight="700">21.76%</text>
+    <text x="636" y="606" font-size="15" fill="#52525b">वन और वृक्ष आवरण मिलाकर भारत 25.17%</text>
+  </g>
+  <text x="48" y="656" font-size="15" fill="#52525b">स्रोत: भारत वन स्थिति रिपोर्ट 2023, भारतीय वन सर्वेक्षण</text>
+  <text x="1152" y="656" font-size="17" font-weight="700" fill="#14532d" text-anchor="end">pahadpariksha.in/gk/uttarakhand-van-report/</text>
+</svg>

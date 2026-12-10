@@ -1,0 +1,164 @@
+---
+// Uttarakhand Economic Survey 2025-26 (Directorate of Economics & Statistics with NCAER, briefed 5 Mar 2026).
+// Output figures follow the DES advance estimates 2025-26 (Table 19), the same set the economy chapter uses.
+// Update for Economic Survey 2026-27: change the rows below and the quiz.
+import Article from '../../layouts/Article.astro';
+import '../../styles/boxes.css';
+import '../../styles/report.css';
+import Quiz from '../../components/Quiz.astro';
+import questions from '../../data/quizzes/arthik-sarvekshan-2025-26.json';
+
+const CHECKED = '10 दिसंबर 2026';
+const SVG_ASSET = '/images/arthik/uttarakhand-arthik-sarvekshan-2025-26.svg';
+
+// [संकेतक, 2021-22, नवीनतम, बेहतर दिशा: 1 = बढ़ना अच्छा, -1 = घटना अच्छा]
+type Row = [string, string, string, 1 | -1];
+const groups: { id: string; t: string; rows: Row[] }[] = [
+  { id: 'aay', t: 'आय और गरीबी', rows: [
+    ['GSDP (वर्तमान मूल्य)', '₹2.54 लाख करोड़', '₹3,81,889 करोड़', 1],
+    ['प्रति व्यक्ति आय (प्रति व्यक्ति NSDP)', '₹1,94,670', '₹2,73,921', 1],
+    ['बहुआयामी गरीबी', '9.7%', '6.92% (2024-25)', -1],
+    ['मानव विकास सूचकांक (HDI)', '0.718', '0.722 (2024-25)', 1],
+    ['श्रम बल भागीदारी दर', '60.1%', '64.4%', 1],
+  ] },
+  { id: 'swasthya', t: 'स्वास्थ्य और शिक्षा', rows: [
+    ['शिशु मृत्यु दर (प्रति 1,000 जीवित जन्म)', '22', '20', -1],
+    ['मातृ मृत्यु दर (प्रति 1 लाख जीवित जन्म)', '103', '91', -1],
+    ['जन्म के समय जीवन प्रत्याशा', '71.7 वर्ष', '73 वर्ष', 1],
+    ['प्राथमिक स्तर ड्रॉपआउट दर', '1.64%', '1.41%', -1],
+    ['माध्यमिक स्तर ड्रॉपआउट दर', '7.65%', '4.59%', -1],
+    ['डिग्री कॉलेज (सरकारी और निजी)', '124', '139', 1],
+    ['इंजीनियरिंग कॉलेज', '20', '52', 1],
+  ] },
+  { id: 'udyog', t: 'उद्योग, ढाँचा और ऊर्जा', rows: [
+    ['MSME इकाइयाँ', '59,798', '79,394', 1],
+    ['MSME में रोज़गार', '3,43,922 (2022)', '4,56,605 (2025)', 1],
+    ['बड़े उद्योग', '107', '128', 1],
+    ['स्टार्टअप (2017 तक शून्य)', '702', '1,750', 1],
+    ['सड़कों की लंबाई', '50,393 किमी', '51,278 किमी', 1],
+    ['हेलीपोर्ट', '2 (2022)', '7 (2025)', 1],
+    ['हेलीपैड', '60', '118', 1],
+    ['सौर ऊर्जा क्षमता', '439 मेगावाट', '1,027 मेगावाट (2025)', 1],
+  ] },
+  { id: 'krishi', t: 'कृषि और पर्यटन', rows: [
+    ['धान और गेहूँ की उत्पादकता', '28.23 क्विंटल/हेक्टेयर', '32.47 क्विंटल/हेक्टेयर', 1],
+    ['औषधीय और सगंध पौधों का क्षेत्र', '900 हेक्टेयर', '10,000 हेक्टेयर', 1],
+    ['दूध उत्पादन', '50.92 लाख लीटर/दिन', '54.59 लाख लीटर/दिन', 1],
+    ['मछली उत्पादन', '7,325 टन/वर्ष', '10,487 टन/वर्ष', 1],
+    ['होटल और ठहरने की इकाइयाँ', '8,225', '10,509', 1],
+    ['होमस्टे', '3,935', '6,161', 1],
+  ] },
+];
+
+const share = [
+  { k: 'उद्योग', v: 42.98, c: '#2563eb', d: 'विनिर्माण 29.10, निर्माण 9.76, बिजली-गैस-जल 4.12' },
+  { k: 'सेवा', v: 41.95, c: '#7c3aed', d: 'व्यापार, होटल व रेस्तराँ 14.78, परिवहन व संचार 7.51, अन्य' },
+  { k: 'कृषि और खनन', v: 7.29, c: '#16a34a', d: 'खेती, पशुपालन, वन, मछली 6.46 + खनन 0.83' },
+  { k: 'शुद्ध उत्पाद कर', v: 7.78, c: '#94a3b8', d: 'उत्पाद कर 8.44 − सब्सिडी 0.65' },
+];
+
+const toc: [string, string][] = [
+  ['ek-nazar', 'एक नज़र में'], ['sarvekshan', 'सर्वेक्षण क्या है'], ['dhancha', 'GSDP का ढाँचा'],
+  ...groups.map((g, i) => [g.id, g.t] as [string, string]), ['jaal', 'परीक्षा के जाल'], ['quiz', 'क्विज़'], ['srot', 'स्रोत'],
+];
+
+const faq = [
+  { q: 'उत्तराखंड आर्थिक सर्वेक्षण 2025-26 के अनुसार GSDP कितना है?', a: '₹3,81,889 करोड़ (लगभग ₹3.82 लाख करोड़, वर्तमान मूल्य), जो 2021-22 में ₹2.54 लाख करोड़ था। स्थिर मूल्यों पर वृद्धि दर 7.23% और 2026-27 के लिए अनुमान 8.2% है।' },
+  { q: 'उत्तराखंड की प्रति व्यक्ति आय कितनी है?', a: 'आर्थिक सर्वेक्षण 2025-26 के अनुसार ₹2,73,921 (प्रति व्यक्ति NSDP), जो 2021-22 में ₹1,94,670 थी।' },
+  { q: 'उत्तराखंड आर्थिक सर्वेक्षण 2025-26 किसने तैयार किया?', a: 'नियोजन विभाग के अर्थ एवं संख्या निदेशालय ने नेशनल काउंसिल ऑफ़ एप्लाइड इकोनॉमिक रिसर्च (NCAER) के साथ मिलकर। इसकी मुख्य बातें 5 मार्च 2026 को देहरादून में प्रमुख सचिव आर. मीनाक्षी सुन्दरम ने बताईं, बजट से ठीक पहले।' },
+];
+---
+<Article
+  title="उत्तराखंड आर्थिक सर्वेक्षण 2025-26: सभी मुख्य आँकड़े"
+  description="उत्तराखंड आर्थिक सर्वेक्षण 2025-26 आसान हिंदी में: GSDP ₹3.82 लाख करोड़, प्रति व्यक्ति आय, गरीबी, HDI, स्वास्थ्य, उद्योग, कृषि, पर्यटन, तुलना और क्विज़।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }]}
+  published="2026-12-10"
+  hideHero={true}
+  faq={faq}
+>
+  <div class="keypoints">
+    <h2>यह पेज क्यों</h2>
+    <ul>
+      <li>GSDP, प्रति व्यक्ति आय, गरीबी और विकास के आँकड़े UKPSC, लोअर PCS और UKSSSC में सीधे पूछे जाते हैं।</li>
+      <li>आँकड़े <b>अर्थ एवं संख्या निदेशालय, उत्तराखंड</b> के आर्थिक सर्वेक्षण 2025-26 और राज्य घरेलू उत्पाद के अग्रिम अनुमान 2025-26 से हैं। हर पंक्ति में 2021-22 से तुलना है।</li>
+      <li>जाँच: {CHECKED}। आर्थिक सर्वेक्षण 2026-27 आने पर यह पेज अपडेट होगा।</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
+
+  <h2 id="ek-nazar">1. एक नज़र में</h2>
+  <div class="stat-grid">
+    <div><b>₹3.82 लाख करोड़</b><span>GSDP, 2021-22 से डेढ़ गुना</span></div>
+    <div><b>₹2,73,921</b><span>प्रति व्यक्ति आय</span></div>
+    <div><b>7.23% → 8.2%</b><span>वृद्धि दर 2025-26 और 2026-27 का अनुमान</span></div>
+    <div><b>6.92%</b><span>बहुआयामी गरीबी (9.7% से)</span></div>
+    <div><b>0.722</b><span>मानव विकास सूचकांक</span></div>
+    <div><b>1,750</b><span>स्टार्टअप (2017 तक शून्य)</span></div>
+  </div>
+  <figure class="asset" id="infographic">
+    <img src={SVG_ASSET} width="1200" height="675" loading="lazy" alt="उत्तराखंड आर्थिक सर्वेक्षण 2025-26 इन्फ़ोग्राफ़िक: GSDP, प्रति व्यक्ति आय, गरीबी, HDI और क्षेत्रवार हिस्सा" />
+    <figcaption>इन्फ़ोग्राफ़िक: आर्थिक सर्वेक्षण 2025-26 एक नज़र में। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। स्रोत pahadpariksha.in लिखकर कहीं भी इस्तेमाल करें।</figcaption>
+  </figure>
+
+  <h2 id="sarvekshan">2. सर्वेक्षण क्या है</h2>
+  <ul>
+    <li><b>कौन तैयार करता है:</b> नियोजन विभाग का <b>अर्थ एवं संख्या निदेशालय</b>। 2025-26 का सर्वेक्षण <b>NCAER</b> (नेशनल काउंसिल ऑफ़ एप्लाइड इकोनॉमिक रिसर्च) के साथ मिलकर बना।</li>
+    <li><b>कब:</b> हर साल बजट से पहले। 2025-26 की मुख्य बातें <b>5 मार्च 2026</b> को देहरादून में प्रमुख सचिव आर. मीनाक्षी सुन्दरम ने बताईं। बजट 9 मार्च को आया: <a href="/gk/uttarakhand-budget-2026-27/">बजट 2026-27</a>।</li>
+    <li><b>क्या बताता है:</b> पिछले साल की आर्थिक हालत, क्षेत्रवार प्रदर्शन और सामाजिक संकेतक। बजट आगे का अनुमान है, सर्वेक्षण पीछे का हिसाब।</li>
+  </ul>
+
+  <h2 id="dhancha">3. GSDP का ढाँचा (2025-26, वर्तमान मूल्य)</h2>
+  <div class="stack" role="img" aria-label={share.map((s) => `${s.k} ${s.v}%`).join(', ')}>
+    {share.map((s) => <span style={`width:${s.v}%;background:${s.c}`} title={`${s.k}: ${s.v}%`}>{s.v}</span>)}
+  </div>
+  <div class="table-wrap"><table class="num">
+    <thead><tr><th>क्षेत्र</th><th>GSDP में %</th><th>इसमें क्या</th></tr></thead>
+    <tbody>{share.map((s) => <tr><td><i class="dot" style={`background:${s.c}`}></i>{s.k}</td><td>{s.v}%</td><td class="t">{s.d}</td></tr>)}</tbody>
+  </table></div>
+  <ul>
+    <li><b>वृद्धि दर 2025-26:</b> स्थिर मूल्यों (आधार वर्ष 2011-12) पर <b>7.23%</b>, वर्तमान मूल्यों पर 9.74%।</li>
+    <li><b>2026-27 का अनुमान:</b> 8.2% वृद्धि।</li>
+    <li><b>प्रति व्यक्ति GSDP:</b> ₹3,19,760, जो प्रति व्यक्ति आय (₹2,73,921) से अलग पैमाना है।</li>
+  </ul>
+  <p class="small">GSDP की परिभाषा, उद्योग, जलविद्युत, पर्यटन और GI टैग विस्तार से: <a href="/gk/uttarakhand-arthvyavastha/">उत्तराखंड की अर्थव्यवस्था</a> अध्याय।</p>
+
+  {groups.map((g, gi) => (
+    <section>
+      <h2 id={g.id}>{gi + 4}. {g.t}</h2>
+      <div class="table-wrap"><table class="num cmp">
+        <thead><tr><th>संकेतक</th><th>2021-22</th><th>नवीनतम</th><th>रुख</th></tr></thead>
+        <tbody>{g.rows.map(([k, a, b, dir]) => <tr><td>{k}</td><td>{a}</td><td><b>{b}</b></td><td class={dir === 1 ? 'up' : 'down'}>{dir === 1 ? '▲ बढ़ा' : '▼ घटा (बेहतर)'}</td></tr>)}</tbody>
+      </table></div>
+    </section>
+  ))}
+  <ul>
+    <li>सर्वेक्षण में घरों में शौचालय सुविधा 97% (2021-22) से <b>100%</b> बताई गई।</li>
+    <li>नीति आयोग के SDG इंडिया इंडेक्स में राज्य चौथे स्थान से <b>2023-24 में पहले स्थान</b> पर पहुँचा (केरल के साथ संयुक्त रूप से)।</li>
+  </ul>
+  <p class="small">योजनाओं का विस्तार: <a href="/gk/uttarakhand-yojanayen/">उत्तराखंड की योजनाएँ</a>। स्कूल और उच्च शिक्षा: <a href="/gk/uttarakhand-shiksha/">शिक्षा</a> अध्याय। वन संपदा: <a href="/gk/uttarakhand-van-report/">उत्तराखंड वन रिपोर्ट</a>।</p>
+
+  <h2 id="jaal">8. परीक्षा के जाल</h2>
+  <div class="box-trap"><strong><span class="tag trap">जाल 1</span></strong>प्रति व्यक्ति आय ₹2,73,921 है, प्रति व्यक्ति GSDP ₹3,19,760। प्रश्न में "आय" लिखा हो तो पहला।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 2</span></strong>7.23% (स्थिर मूल्य), 9.74% (वर्तमान मूल्य) और 8.2% (2026-27 अनुमान) तीन अलग दरें हैं। कुछ समाचारों ने GSDP ₹3.82 लाख करोड़ को 2024-25 का बताया, जबकि निदेशालय के अग्रिम अनुमानों में यह 2025-26 का है।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 3</span></strong>GSDP में सबसे बड़ा हिस्सा उद्योग (42.98%) का है, सेवा (41.95%) बहुत पीछे नहीं। पुरानी किताबों में सेवा क्षेत्र सबसे बड़ा लिखा मिल सकता है।</div>
+
+  <h2 id="quiz">9. अभ्यास क्विज़ (8 प्रश्न)</h2>
+  <p>ये इस पेज से बने अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</p>
+  <Quiz id="arthik-sarvekshan-2025-26" title="उत्तराखंड आर्थिक सर्वेक्षण 2025-26 क्विज़" questions={questions} />
+
+  <p class="muted">आगे पढ़ें: <a href="/gk/uttarakhand-budget-2026-27/">बजट 2026-27</a> · <a href="/gk/uttarakhand-arthvyavastha/">उत्तराखंड की अर्थव्यवस्था</a> · <a href="/gk/uttarakhand-van-report/">वन रिपोर्ट</a> · <a href="/gk/uttarakhand-varsh-2025-26/">वर्ष 2025-26 की समीक्षा</a></p>
+
+  <h2 id="srot">स्रोत</h2>
+  <ol class="sources">
+    <li>अर्थ एवं संख्या निदेशालय, नियोजन विभाग, उत्तराखंड: आर्थिक सर्वेक्षण: <a href="https://des.uk.gov.in/economic-survey/" rel="nofollow noopener" target="_blank">des.uk.gov.in</a></li>
+    <li>अर्थ एवं संख्या निदेशालय: राज्य घरेलू उत्पाद, अग्रिम अनुमान 2025-26 (वृद्धि दर, क्षेत्रवार हिस्सा, प्रति व्यक्ति आय): <a href="https://cdnbbsr.s3waas.gov.in/s3a9365bd906e11324065c35be476beb0c/uploads/2026/04/202604221836084485.pdf" rel="nofollow noopener" target="_blank">PDF</a></li>
+    <li>उत्तराखंड मॉर्निंग पोस्ट (5 मार्च 2026): प्रमुख सचिव की ब्रीफ़िंग, सभी संकेतक: <a href="https://uttarakhandmorningpost.com/uttarakhands-gsdp-reaches-rs-381-lakh-crore-economic-survey-shows-many-signs-of-development" rel="nofollow noopener" target="_blank">uttarakhandmorningpost.com</a></li>
+    <li>Business Standard (6 मार्च 2026): सर्वेक्षण की मुख्य बातें, NCAER: <a href="https://www.business-standard.com/economy/news/uttarakhand-gsdp-rises-fy25-economic-survey-growth-fy27-126030600295_1.html" rel="nofollow noopener" target="_blank">business-standard.com</a></li>
+    <li>PRS Legislative Research: उत्तराखंड बजट विश्लेषण 2026-27 (GSDP 2026-27 अनुमान): <a href="https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27" rel="nofollow noopener" target="_blank">prsindia.org</a></li>
+  </ol>
+</Article>
+
+<style is:global>
+  :root { --a1: #eff6ff; --a2: #dbeafe; --a3: #93c5fd; --a4: #3b82f6; --a5: #1d4ed8; --a6: #1e3a8a; }
+  table.cmp td.up, table.cmp td.down { color: #15803d; font-weight: 700; }
+</style>

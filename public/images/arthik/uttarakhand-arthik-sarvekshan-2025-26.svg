@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans Devanagari','Mukta','Hind',sans-serif">
+  <title>उत्तराखंड आर्थिक सर्वेक्षण 2025-26</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#bfdbfe"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="96" fill="#1e3a8a"/>
+  <text x="48" y="60" fill="#fff" font-size="38" font-weight="700">उत्तराखंड आर्थिक सर्वेक्षण 2025-26</text>
+  <text x="1152" y="44" fill="#bfdbfe" font-size="20" text-anchor="end">अर्थ एवं संख्या निदेशालय, NCAER के साथ</text>
+  <text x="1152" y="74" fill="#bfdbfe" font-size="20" text-anchor="end">मुख्य बातें: 5 मार्च 2026</text>
+  <g font-size="18" fill="#3f3f46">
+    <rect x="48" y="124" width="352" height="130" rx="18" fill="#fff" stroke="#3b82f6"/>
+    <text x="72" y="162">GSDP (वर्तमान मूल्य)</text>
+    <text x="72" y="208" font-size="34" font-weight="800" fill="#1e3a8a">₹3.82 लाख करोड़</text>
+    <text x="72" y="238">2021-22 में ₹2.54 लाख करोड़</text>
+    <rect x="424" y="124" width="352" height="130" rx="18" fill="#fff" stroke="#3b82f6"/>
+    <text x="448" y="162">प्रति व्यक्ति आय</text>
+    <text x="448" y="210" font-size="40" font-weight="800" fill="#1e3a8a">₹2,73,921</text>
+    <text x="448" y="238">2021-22 में ₹1,94,670</text>
+    <rect x="800" y="124" width="352" height="130" rx="18" fill="#fff" stroke="#3b82f6"/>
+    <text x="824" y="162">वृद्धि दर (स्थिर मूल्य)</text>
+    <text x="824" y="210" font-size="40" font-weight="800" fill="#1e3a8a">7.23%</text>
+    <text x="824" y="238">2026-27 का अनुमान 8.2%</text>
+  </g>
+  <text x="48" y="300" font-size="22" font-weight="700" fill="#1e3a8a">GSDP में हिस्सा, 2025-26 (%)</text>
+  <g font-size="17" font-weight="700" fill="#fff">
+    <rect x="48" y="316" width="474" height="54" fill="#2563eb" rx="10"/><text x="285" y="350" text-anchor="middle">उद्योग 42.98</text>
+    <rect x="522" y="316" width="462" height="54" fill="#7c3aed"/><text x="753" y="350" text-anchor="middle">सेवा 41.95</text>
+    <rect x="984" y="316" width="82" height="54" fill="#16a34a"/><text x="1025" y="350" text-anchor="middle">7.29</text>
+    <rect x="1066" y="316" width="86" height="54" fill="#94a3b8" rx="10"/><text x="1109" y="350" text-anchor="middle">7.78</text>
+  </g>
+  <text x="1152" y="392" font-size="15" fill="#52525b" text-anchor="end">हरा = कृषि और खनन · धूसर = शुद्ध उत्पाद कर</text>
+  <g font-size="18" fill="#18181b">
+    <rect x="48" y="410" width="540" height="210" rx="18" fill="#fff" stroke="#3b82f6"/>
+    <text x="72" y="446" font-size="22" font-weight="700" fill="#1e3a8a">जीवन स्तर (2021-22 → नवीनतम)</text>
+    <text x="72" y="484">बहुआयामी गरीबी</text><text x="564" y="484" text-anchor="end" font-weight="700">9.7% → 6.92%</text>
+    <text x="72" y="518">मानव विकास सूचकांक</text><text x="564" y="518" text-anchor="end" font-weight="700">0.718 → 0.722</text>
+    <text x="72" y="552">शिशु / मातृ मृत्यु दर</text><text x="564" y="552" text-anchor="end" font-weight="700">22/103 → 20/91</text>
+    <text x="72" y="586">श्रम बल भागीदारी</text><text x="564" y="586" text-anchor="end" font-weight="700">60.1% → 64.4%</text>
+    <rect x="612" y="410" width="540" height="210" rx="18" fill="#fff" stroke="#3b82f6"/>
+    <text x="636" y="446" font-size="22" font-weight="700" fill="#1e3a8a">उद्यम और ढाँचा</text>
+    <text x="636" y="484">MSME इकाइयाँ</text><text x="1128" y="484" text-anchor="end" font-weight="700">59,798 → 79,394</text>
+    <text x="636" y="518">स्टार्टअप</text><text x="1128" y="518" text-anchor="end" font-weight="700">702 → 1,750</text>
+    <text x="636" y="552">सौर ऊर्जा क्षमता</text><text x="1128" y="552" text-anchor="end" font-weight="700">439 → 1,027 MW</text>
+    <text x="636" y="586">होमस्टे</text><text x="1128" y="586" text-anchor="end" font-weight="700">3,935 → 6,161</text>
+  </g>
+  <text x="48" y="656" font-size="15" fill="#52525b">स्रोत: आर्थिक सर्वेक्षण 2025-26 और राज्य घरेलू उत्पाद अग्रिम अनुमान, अर्थ एवं संख्या निदेशालय, उत्तराखंड</text>
+  <text x="1152" y="656" font-size="17" font-weight="700" fill="#1e3a8a" text-anchor="end">pahadpariksha.in/gk/uttarakhand-arthik-sarvekshan-2025-26/</text>
+</svg>

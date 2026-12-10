@@ -1,0 +1,51 @@
+/* Shared look for report pages (budget, survey, forest). Each page sets --a1..--a6 in :root. */
+  .keypoints { background: linear-gradient(135deg, var(--a1), var(--a2)); border: 1px solid var(--a3); border-radius: 16px; padding: 14px 20px; }
+  .keypoints h2 { margin-top: 0; color: var(--a6); font-size: 1.1rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 22px; counter-reset: j; }
+  .jump a { border: 1px solid var(--a3); border-radius: 999px; padding: 4px 12px 4px 6px; font-size: .85rem; text-decoration: none; background: #fff; color: var(--a6); }
+  .jump a::before { counter-increment: j; content: counter(j); display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 6px; border-radius: 50%; background: var(--a5); color: #fff; font-size: .72rem; }
+  h2[id] { scroll-margin-top: 130px; margin-top: 2.2em; padding: 8px 14px; border-radius: 10px; background: linear-gradient(90deg, var(--a2), transparent 85%); border-left: 5px solid var(--a5); color: var(--a6); }
+  h3[id], figure[id] { scroll-margin-top: 130px; }
+  h3[id] { color: var(--a6); }
+  .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0; }
+  .stat-grid div { background: #fff; border: 1px solid var(--line, #e5e7eb); border-top: 4px solid var(--a5); border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, .06); }
+  .stat-grid b { display: block; font-size: 1.15rem; color: var(--a6); }
+  .stat-grid span { font-size: .85rem; color: #57534e; }
+  .asset { margin: 18px 0; }
+  .asset img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--a3); }
+  .asset figcaption, .chart figcaption { font-size: .85rem; color: #57534e; margin-top: 6px; }
+  table.num td:not(:first-child), table.num th:not(:first-child) { text-align: right; white-space: nowrap; }
+  table.num td.t { text-align: left; white-space: normal; font-size: .88rem; }
+  table.num tr.b td { font-weight: 700; background: var(--a1); }
+  .chart svg { width: 100%; height: auto; max-width: 640px; display: block; }
+  .chart .grid { stroke: #e7e5e4; }
+  .chart .ax { font-size: 11px; fill: #57534e; }
+  .chart .ax.s { font-size: 9.5px; }
+  .chart .vl { font-size: 11px; font-weight: 700; fill: var(--a6); }
+  .chart .b1, .k1 { fill: var(--a2); background: var(--a2); }
+  .chart .b2, .k2 { fill: var(--a5); background: var(--a5); }
+  .chart figcaption i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin: 0 4px 0 8px; vertical-align: -1px; }
+  .stack { display: flex; height: 38px; border-radius: 10px; overflow: hidden; margin: 12px 0; }
+  .stack span { display: grid; place-items: center; color: #fff; font-size: .8rem; font-weight: 700; min-width: 0; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+  .legend { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px 16px; }
+  .santulan { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 14px 0; }
+  .sl { border: 1px solid var(--a3); border-radius: 14px; background: #fff; overflow: hidden; }
+  .sl header { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--a1); }
+  .sl .lt { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--a5); color: #fff; font-weight: 800; font-size: 1.2rem; }
+  .sl ul { list-style: none; margin: 0; padding: 6px 12px 10px; font-size: .9rem; }
+  .sl li { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; border-bottom: 1px dashed #f5f5f4; }
+  .sl li span { font-weight: 700; color: var(--a6); white-space: nowrap; }
+  .hbars { display: grid; gap: 8px; margin: 14px 0; }
+  .hb { display: grid; grid-template-columns: 190px 1fr; gap: 10px; align-items: center; font-size: .9rem; }
+  .hv { position: relative; background: #f5f5f4; border-radius: 8px; height: 26px; }
+  .hv i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, var(--a4), var(--a5)); border-radius: 8px; }
+  .hv b { position: relative; padding-left: 8px; line-height: 26px; font-size: .82rem; color: #1c1917; text-shadow: 0 0 3px #fff; }
+  .terms dt { font-weight: 700; color: var(--a6); margin-top: 10px; }
+  .terms dd { margin: 2px 0 0 0; }
+  .sources { font-size: .85rem; line-height: 1.6; }
+  @media (max-width: 640px) {
+    .stat-grid, .santulan, .legend { grid-template-columns: 1fr; }
+    .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    .hb { grid-template-columns: 1fr; gap: 2px; }
+  }
