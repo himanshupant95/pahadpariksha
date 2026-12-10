@@ -2,7 +2,7 @@
  "daily": "2026-12-09",
  "weekly": "2026-w49",
  "monthly": "2026-11",
- "quiz": "2026-12-09",
+ "quiz": "2026-12-10",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -19,7 +19,8 @@
   "hindi-sandhi#3",
   "hindi-shabd-bhandar#1",
   "chamoli#14",
-  "polity-centre-state-relations#5"
+  "polity-centre-state-relations#5",
+  "pratham-sansthan-niti#3"
  ],
  "pyq": {
   "start": "2026-12-06",
