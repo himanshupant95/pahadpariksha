@@ -45,6 +45,7 @@ export const LSS_UNITS: LssUnit[] = [
     { t: 'मासिक टेस्ट और PDF: नवंबर 2026', d: '90 प्रश्न UKPSC स्तर के, कथन-आधारित और सुमेलन, साथ में 35 पेज की PDF', href: '/current-affairs/abhyas/2026-11/', tag: 'करेंट' },
     { t: 'UKPSC प्रश्नपत्रों से निकले तथ्य', d: 'हाल के पेपरों में आए उत्तराखंड के ख़ास तथ्य, स्रोत सहित', href: '/gk/uttarakhand-pariksha-tathya/', tag: 'परीक्षा-तथ्य' },
     { t: 'उत्तराखंड वर्ष 2025-26', d: 'बजट, सूचकांक, कानून, नियुक्तियाँ और प्रमुख घटनाएँ', href: '/gk/uttarakhand-varsh-2025-26/', tag: 'वर्ष की समीक्षा' },
+    { t: 'बजट 2026-27', d: '₹1,11,703.21 करोड़, आय-व्यय, घाटा, SANTULAN, अनुपूरक बजट, क्विज़', href: '/gk/uttarakhand-budget-2026-27/', tag: 'रिपोर्ट' },
     { t: 'पहली बार, दिवस और संस्थान', d: 'राज्य के पहले व्यक्ति, विशेष दिवस, संस्थान, अभियान और जनगणना 2011 के अनंतिम बनाम अंतिम आँकड़े', href: '/gk/uttarakhand-pratham-sansthan-niti/', tag: 'तथ्य' },
   ] },
   { id: 'ikai-6', n: '6', name: 'उत्तराखंड का इतिहास', syl: 'प्रागैतिहासिक काल से राज्य निर्माण तक, समाज सुधार आंदोलन', cards:
@@ -55,6 +56,7 @@ export const LSS_UNITS: LssUnit[] = [
     { t: 'संस्कृति भाग 2', d: 'वेशभूषा, आभूषण, वाद्य यंत्र, ढोल सागर, लोकगीत, खान-पान, साहित्यकार, खेल और पुरस्कार', href: '/gk/uttarakhand-veshbhusha-vadya-sahitya/', tag: 'संस्कृति' },
   ] },
   { id: 'ikai-8', n: '8', name: 'उत्तराखंड का भूगोल एवं जनांकिकी', syl: 'स्थिति, हिमालय, नदियाँ, पर्वत, जलवायु, वन, बागवानी, फ़सलें, सिंचाई, जोतें, आपदाएँ, जल संकट, पर्यावरण आंदोलन, जैव विविधता, जनसंख्या व पलायन', cards: [
+    { t: 'उत्तराखंड वन रिपोर्ट (ISFR 2023)', d: '45.44% वन आवरण, घनत्व-वार वन, ज़िले, वनाग्नि, काष्ठ भंडार', href: '/gk/uttarakhand-van-report/', tag: 'रिपोर्ट' },
     ...geo(['location-extent-boundaries', 'himalaya-formation-geology', 'physiographic-divisions', 'rivers-drainage', 'glaciers', 'climate', 'soils-vegetation', 'biodiversity-protected-areas', 'agriculture-land-use', 'population-settlement', 'disasters-environment']),
     { t: 'पर्यावरण आंदोलन', d: 'चिपको, मैती, बीज बचाओ, रक्षासूत्र, पानी राखो', href: '/geography/disasters-environment/#andolan', tag: 'भूगोल, अध्याय 12' },
     { t: 'पलायन और घोस्ट विलेज', d: 'पलायन आयोग, 1,792 गैर-आबाद गाँव, कारण और असर', href: '/geography/population-settlement/#palayan', tag: 'जनांकिकी' },
@@ -65,6 +67,9 @@ export const LSS_UNITS: LssUnit[] = [
   { id: 'ikai-10', n: '10', name: 'आर्थिक व प्राकृतिक संसाधन', syl: 'मानव संसाधन, शिक्षा संस्थान, वन, जल, जड़ी-बूटी, कृषि, पशुधन, जलविद्युत, खनिज, पर्यटन, उद्योग, योजनाएँ, GSDP, बजट, कृषि मंडियाँ', cards: [
     { t: 'उत्तराखंड की अर्थव्यवस्था', d: 'GSDP, बजट, उद्योग, ऊर्जा, पर्यटन, खनिज, शिक्षा संस्थान, तिब्बत व्यापार', href: '/gk/uttarakhand-arthvyavastha/', tag: 'अर्थव्यवस्था' },
     { t: 'सभी 29 GI टैग', d: 'उत्पाद, ज़िले और वर्ष', href: '/gk/uttarakhand-arthvyavastha/#gi', tag: 'अर्थव्यवस्था' },
+    { t: 'आर्थिक सर्वेक्षण 2025-26', d: 'GSDP, प्रति व्यक्ति आय, गरीबी, HDI, 2021-22 से तुलना, कठिन शब्द आसान भाषा में', href: '/gk/uttarakhand-arthik-sarvekshan-2025-26/', tag: 'रिपोर्ट' },
+    { t: 'बजट 2026-27: पूरा विश्लेषण', d: 'पैसा कहाँ से आता है, कहाँ जाता है, घाटा और SANTULAN', href: '/gk/uttarakhand-budget-2026-27/', tag: 'रिपोर्ट' },
+    { t: 'वन रिपोर्ट (ISFR 2023)', d: 'वन संसाधन: आवरण, दर्ज वन, काष्ठ भंडार, वनाग्नि', href: '/gk/uttarakhand-van-report/', tag: 'रिपोर्ट' },
     { t: 'उत्तराखंड में शिक्षा', d: 'बोर्ड, 11 राज्य विश्वविद्यालय, IIT, NIT, IIM, AIIMS, शोध संस्थान, NEP और नई पहलें', href: '/gk/uttarakhand-shiksha/', tag: 'शिक्षा' },
     { t: 'प्रमुख योजनाएँ 2000-2026', d: 'राज्य सरकार की योजनाएँ: लाभ और पात्रता', href: '/gk/uttarakhand-yojanayen/', tag: 'योजनाएँ' },
     { t: 'परियोजनाएँ: जलविद्युत, बाँध, परिवहन', d: '19 चालू जलविद्युत केंद्र नदी, ज़िला और संस्था सहित, निर्माणाधीन परियोजनाएँ, बाँध-बैराज', href: '/gk/uttarakhand-pariyojanayen/', tag: 'संसाधन' },

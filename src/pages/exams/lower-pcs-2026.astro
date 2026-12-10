@@ -13,7 +13,7 @@ const schema = [
     { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
     { '@type': 'ListItem', position: 3, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' } ] },
   { '@context': 'https://schema.org', '@type': 'ItemList', name: 'लोअर PCS 2026: उत्तराखंड खंड के अध्याय',
-    itemListElement: LSS_UNITS.flatMap((u) => u.cards).filter((c) => c.href && !c.href.includes('#')).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.t, url: `https://pahadpariksha.in${c.href}` })) },
+    itemListElement: LSS_UNITS.flatMap((u) => u.cards).filter((c, i, all) => c.href && !c.href.includes('#') && all.findIndex((x) => x.href === c.href) === i).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.t, url: `https://pahadpariksha.in${c.href}` })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
     { '@type': 'Question', name: 'लोअर PCS 2026 प्रारंभिक परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'एक प्रश्नपत्र: 150 प्रश्न, 150 अंक, 2 घंटे। भाग 1 सामान्य अध्ययन (100 प्रश्न), भाग 2 सामान्य बुद्धि परीक्षण (50 प्रश्न)। हर गलत उत्तर पर एक-चौथाई अंक कटता है।' } },
     { '@type': 'Question', name: 'लोअर PCS प्रारंभिक में उत्तराखंड से कौन-सी इकाइयाँ हैं?', acceptedAnswer: { '@type': 'Answer', text: 'सामान्य अध्ययन की इकाई 5 से 10: सामयिक घटनाएँ, उत्तराखंड का इतिहास, संस्कृति, भूगोल व जनांकिकी, आर्थिक-राजनीतिक-प्रशासनिक परिवेश, और आर्थिक व प्राकृतिक संसाधन।' } },
