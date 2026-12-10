@@ -1292,9 +1292,268 @@
   "8a449866709c",
   "5d55f91ec176",
   "3dd5f85a5b45",
-  "dae3991a70ef"
+  "dae3991a70ef",
+  "ca415e4f9af9",
+  "749f6b642257",
+  "4dfecabe686e",
+  "0d4b1bcdabee",
+  "d9c40cb7c226",
+  "8f93ba520c3c",
+  "442b744d7d18",
+  "930d8f6577ea",
+  "d34c657d5157",
+  "8b518ab7c850",
+  "5703ae2a2540",
+  "e7975f98bc7f",
+  "18c714303629",
+  "411c44511e34",
+  "b35ac54b2b35",
+  "d0886910d48e",
+  "f30651df378f",
+  "57075ef709c7",
+  "0a844f80b28e",
+  "954232d3f135",
+  "d9c507c6c5aa",
+  "b99a2fc3f016",
+  "ada8d4126627",
+  "069922be85c9",
+  "14841ad5bfe5",
+  "8cbb6ea85bb2",
+  "3bb6eabd8967",
+  "90c1e59637dc",
+  "ba0c0d8010db",
+  "47bb0b4b4326",
+  "20662defc6c1",
+  "753f26300571",
+  "ac5f4e17bed5",
+  "73ef93706509",
+  "12a182cb1f27",
+  "89932ff1af15",
+  "1565999c4e11",
+  "463c1819591d",
+  "78b3971010be",
+  "b9fcf17de848",
+  "b3f9e646ebfa",
+  "5c223436f0a6",
+  "cd65e3498821",
+  "d950c437cd92",
+  "3c453c6f3365",
+  "00105ffc097d",
+  "7d20948337e3",
+  "8ed5d00460cd",
+  "8caf135b4bd5",
+  "1d359d1713f2",
+  "0404f7c885d4",
+  "919405a35a81",
+  "44e63b6db1d7",
+  "816fab9b2bb5",
+  "f00179408520",
+  "281287ba3095",
+  "5f4c30634e45",
+  "bb96bb52fa8a",
+  "b87bddcb592c",
+  "cc1b26a1bd4c",
+  "9872b7c1e588",
+  "71082cca0380",
+  "b16e3ded05dc",
+  "9ae92cfc8066",
+  "4901aa487e0d"
  ],
  "points": [
+  {
+   "id": "335d4dfeb5",
+   "date": "2026-12-10",
+   "fact": "मेजर जनरल ओसिरिस दास को उत्तराखंड सब एरिया के नए जीओसी के रूप में नियुक्त किया गया",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "ओसिरिस दास जीओसी",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "कीर्ति चक्र से सम्मानित... 13 राष्ट्रीय राइफल्स से नाता, अब मेजर जनरल ओसिरिस दास बने उत्तराखंड सब एरिया के नए जीओसी - major general osiris das takes command as uttarakhand sub area goc",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaG1Ya1E5UXVxZXJCcmZFSEljN2JJM3NGV1JIUVVBOTBSdUszXzFwVl9mU1VsS1YtbFVibWM3emNrS2VjcFFtQ3BvVThTblAzYy1NMDBwUk1Tdy1RQ1hPOHBmeGZseVp4MklYOXliM2ktNGpQZnlhNXVraHZ1WXdpSVFGRm8zNFJyYnpPakR6M0czX1phYnpIX2hCdkNua2VmTTR5RG96MnpsZUhleWV5ZzRaZERCYWJ3dEx0VzgtUlowa3JwZmFfNQ?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-10T18:36:35.077Z",
+   "details": [
+    {
+     "k": "पद",
+     "v": "उत्ताखंड सब एरिया के जनरल ऑफिसर कमांडिंग"
+    },
+    {
+     "k": "पुरस्कार",
+     "v": "कीर्ति चक्र से सम्मानित"
+    }
+   ],
+   "sum": "मेजर जनरल ओसिरिस दास को उत्तराखंड सब एरिया के नए जनरल ऑफिसर कमांडिंग (जीओसी) के रूप में नियुक्त किया गया।",
+   "quiz": {
+    "q": "मेजर जनरल ओसिरिस दास को किस पद पर नियुक्त किया गया?",
+    "a": "उत्ताखंड सब एरिया के जनरल ऑफिसर कमांडिंग"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "a848be3db8",
+   "date": "2026-12-10",
+   "fact": "उत्तराखंड में 7 संवेदनशील बांधों पर अर्ली वार्निंग सिस्टम स्थापित किया जाएगा",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "अर्ली वार्निंग सिस्टम",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में बांधों की सुरक्षा होगी और भी मजबूत, 7 संवेदनशील जगहों पर लगेंगे अर्ली वार्निंग सिस्टम",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMW00eU43enRpZG5zSU00OUc2dnV1Yk5rWkJBRzNHdHlOWDd5NnVKRi1RZ1NiZVFqb01oVVJZR1plY3F6NHVhUXlrSHRuZUMwNEs0S19qWHRBclRnaUhsM3lKRXFPU3F3YlVlZmpMVmJKU2FNODEwS0N4YjNlTU1EOGsyb0k0N2dSLWhfMDlTQXpYLWVyYkF4eVM1eFVfdm9EZm1NeGtxeUtucHpISHI4UUJ2MWZCWS13alhEV2pHbTctR0NJMS1UTmlYakZNZw?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-10T18:36:35.077Z",
+   "details": [
+    {
+     "k": "उद्देश्य",
+     "v": "बांध सुरक्षा को सुदृढ़ करना"
+    },
+    {
+     "k": "जलविद्युत क्षमता",
+     "v": "उत्ताखंड में कई बड़े जलविद्युत बांध स्थित हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्ताखंड के सात संवेदनशील बांधों पर अर्ली वार्निंग सिस्टम स्थापित किया जाएगा ताकि सुरक्षा को मजबूत किया जा सके।",
+   "quiz": {
+    "q": "उत्ताखंड में अर्ली वार्निंग सिस्टम कितने बांधों पर स्थापित किया जाएगा?",
+    "a": "7"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "c22c9a8fb0",
+   "date": "2026-12-10",
+   "fact": "उत्तराखंड सरकार ने 13 जिलों में मोबाइल थिएटर वैन चलाने की योजना शुरू की",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "मोबाइल थिएटर वैन",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "अब गांव-गांव पहुंचेगी उत्तराखंड सरकार की योजनाएं, 13 जिलों में दौड़ेंगी मोबाइल थिएटर वैन; सीएम धामी ने दिखाई हरी झंडी | Uttarakhand CM Pushkar SIngh Dhami flags off five mobile theatre vans as part of first phase",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWld6OVRVbXkwLS1KWTVmczI0MW5hUFBNTmdBUF9zQThkZE9IVDVUMGpHWmpSemtvZmpiampQWjkwVzJFLW42REtQcHJLemlHcWR6VGRTbmZKSEsyS2RsZWlLRnVNd2Q5X0NrQ3JpN0tvdDAyODlET3VISU1XT0RXUHBGbzcxSFAxZEJLUmpONVlVMy12cTJWSTlCMnVSRTE1VFpQczVSWGhmUk16MllYb2RmWXBvOXJEQ052STJfX0twQmI0ZHI1X2UzRXlMcVlTNkZtSTFzTWtlbENxZFQ3WWVwQdIB4wFBVV95cUxPWld6OVRVbXkwLS1KWTVmczI0MW5hUFBNTmdBUF9zQThkZE9IVDVUMGpHWmpSemtvZmpiampQWjkwVzJFLW42REtQcHJLemlHcWR6VGRTbmZKSEsyS2RsZWlLRnVNd2Q5X0NrQ3JpN0tvdDAyODlET3VISU1XT0RXUHBGbzcxSFAxZEJLUmpONVlVMy12cTJWSTlCMnVSRTE1VFpQczVSWGhmUk16MllYb2RmWXBvOXJEQ052STJfX0twQmI0ZHI1X2UzRXlMcVlTNkZtSTFzTWtlbENxZFQ3WWVwQQ?oc=5",
+     "source": "Newsnation"
+    }
+   ],
+   "added": "2026-12-10T18:36:35.077Z",
+   "details": [
+    {
+     "k": "वैनों की संख्या",
+     "v": "पहले चरण में पाँच मोबाइल थिएटर वैनें ध्वज उठाई गईं"
+    },
+    {
+     "k": "मुख्य उद्देश्य",
+     "v": "कल्याण योजनाओं के बारे में जागरूकता फैलाना"
+    },
+    {
+     "k": "मुख्य अधिकारी",
+     "v": "उत्तराखंड के मुख्यमंत्री पुश्कर सिंह धामी ने कार्यक्रम को ध्वज उठाया"
+    }
+   ],
+   "sum": "उत्तराखंड सरकार ने 13 जिलों में मोबाइल थिएटर वैन चलाने की योजना शुरू की, जिसमें सीएम पुश्कर सिंह धामी ने पहले चरण में पाँच वैनें ध्वज उठाई।",
+   "quiz": {
+    "q": "उत्तराखंड सरकार ने मोबाइल थिएटर वैन योजना के पहले चरण में कितनी वैनें ध्वज उठाई?",
+    "a": "पाँच"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "b1a0b66899",
+   "date": "2026-12-10",
+   "fact": "130 साल पुराने जिम कॉर्बेट के प्रसिद्ध लेपर्ड शिकार से जुड़े मैंगो ट्री को संरक्षण योजना मिलेगी",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "जिम कॉर्बेट मैंगो ट्री संरक्षण",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "130-Year-Old Mango Tree Linked to Jim Corbett’s Famous Leopard Hunt to Get Conservation Plan in Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0dRNktNUHpLQWJPYXpEdDBvWGdiTkozNElCUnZMRzk1cUN6bHBYOXktY2g4d1AyT01FMTdzQ09kRWkxOUx1V2ROdUp6dklUZlMta0IwLW45RUpRS1ZlYy1Pb21WOHZ6WVJBdGJSZ2YwNW9sVGdOOTRtRGwyMk1vbzloeVhBUFgtbzJuMllIWGNUbXhFRDNsUXdMcGQ1VHJ6cTVqS2xWQ1F6cHlZb0hoaWxCLWRlMTQ?oc=5",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-10T18:36:35.077Z",
+   "details": [
+    {
+     "k": "राज्य",
+     "v": "उत्तराखंड में स्थित है"
+    },
+    {
+     "k": "राष्ट्रीय उद्यान की स्थापना",
+     "v": "जिम कॉर्बेट राष्ट्रीय उद्यान 1936 में स्थापित हुआ",
+     "t": "g"
+    },
+    {
+     "k": "पहला राष्ट्रीय उद्यान",
+     "v": "भारत का पहला राष्ट्रीय उद्यान माना जाता है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड में 130 साल पुराने जिम कॉर्बेट के प्रसिद्ध लेपर्ड शिकार से जुड़े आम के पेड़ को संरक्षण योजना मिलने वाली है।",
+   "quiz": {
+    "q": "जिम कॉर्बेट में किस वृक्ष को संरक्षण योजना मिलने वाली है?",
+    "a": "130 साल पुराना आम का पेड़"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "797039d824",
+   "date": "2026-12-10",
+   "fact": "उड़हम सिंह नगर के मुक्केबाजों ने रोहतक में आयोजित राष्ट्रीय प्रतियोगिता में पाँच पदक जीते",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "उड़हम सिंह नगर बॉक्सिंग पदक",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Udham Singh Nagar News: काशीपुर के मुक्केबाजों का रोहतक में झटके पांच पदक",
+     "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/boxers-from-kashipur-bag-five-medals-in-rohtak-kashipur-news-c-235-1-ksp1004-152298-2026-12-10",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-10T18:36:35.077Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "रोहतक राष्ट्रीय खेल केंद्र (एनसीओई)"
+    },
+    {
+     "k": "समय-सीमा",
+     "v": "2-7 दिसंबर 2026"
+    },
+    {
+     "k": "स्वर्ण विजेता",
+     "v": "विवेक केसरवानी (50 किग्रा) और कृष कुमार (70 किग्रा)"
+    },
+    {
+     "k": "बेस्ट बॉक्सर",
+     "v": "कृष कुमार को बेस्ट बॉक्सर टूर्नामेंट का खिताब मिला"
+    },
+    {
+     "k": "भारतीय खेल प्राधिकरण",
+     "v": "साई भारत में खेल विकास एवं अंतरराष्ट्रीय प्रतियोगिताओं की देखरेख करने वाला सरकारी निकाय है",
+     "t": "g"
+    },
+    {
+     "k": "रोहतक एनसीओई",
+     "v": "रोहतक राष्ट्रीय खेल केंद्र उत्तर प्रदेश में स्थित प्रमुख खेल प्रशिक्षण एवं प्रतियोगिता स्थल है",
+     "t": "g"
+    }
+   ],
+   "sum": "2-7 दिसंबर 2026 को रोहतक में यूथ मेन्स ऑल इंडिया इंटर साई बॉक्सिंग चैंपियनशिप-2026 में काशीपुर (उड़हम सिंह नगर) के मुक्केबाजों ने दो स्वर्ण, दो रजत और एक कांस्य सहित कुल पाँच पदक जीते।",
+   "quiz": {
+    "q": "कौन सा मुक्केबाज बेस्ट बॉक्सर का खिताब जीता?",
+    "a": "कृष कुमार"
+   },
+   "depth": "article"
+  },
   {
    "id": "2410e333f6",
    "date": "2026-12-09",
@@ -10135,5 +10394,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-10T11:21:21.835Z"
+ "updated": "2026-12-10T18:38:40.218Z"
 }
