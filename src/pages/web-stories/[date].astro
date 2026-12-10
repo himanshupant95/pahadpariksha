@@ -2,7 +2,7 @@
 // Google Web Story (AMP) for one day of Uttarakhand current affairs. Fully static: built from digest.json at deploy time,
 // the AMP runtime loads from Google's CDN, so it adds no load on our side. Poster: public/stories/<date>.jpg (scripts/web-stories.mjs).
 import { storyDays } from '../../lib/stories';
-import { fmtDay, dayAnchor, type Point } from '../../lib/digest';
+import { fmtDay, type Point } from '../../lib/digest';
 import { SITE } from '../../data/site';
 
 export function getStaticPaths() {
@@ -107,7 +107,7 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
         <div class="cta"><b>pahadpariksha.in</b><span>हर दिन के उत्तराखंड करेंट अफेयर्स, रोज़ 10 असली PYQ और मुफ़्त मॉक टेस्ट, हिंदी में। Telegram: t.me/pahadpariksha</span></div>
       </amp-story-grid-layer>
       <amp-story-page-outlink layout="nodisplay">
-        <a href={`${SITE.url}/current-affairs/#${dayAnchor(date)}`}>पूरा पढ़ें</a>
+        <a href={`${SITE.url}/current-affairs/month/${date.slice(0, 7)}/#p-${pts[0].id}`}>पूरा पढ़ें</a>
       </amp-story-page-outlink>
     </amp-story-page>
   </amp-story>

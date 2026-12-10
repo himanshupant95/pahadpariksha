@@ -171,7 +171,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
 
   <h2 id="aay">3. पैसा कहाँ से आता है</h2>
   <p>कुल प्राप्तियाँ <b>₹1,10,143.12 करोड़</b>। इनमें राजस्व प्राप्तियाँ ₹67,525.77 करोड़ और पूँजीगत प्राप्तियाँ ₹42,617.35 करोड़ हैं। हर ₹100 की प्राप्ति का बँटवारा:</p>
-  <div class="stack" role="img" aria-label={receipts.map((r) => `${r.k} ${pct(r.v, TOTAL_R)}%`).join(', ')}>
+  <div class="sharebar" role="img" aria-label={receipts.map((r) => `${r.k} ${pct(r.v, TOTAL_R)}%`).join(', ')}>
     {receipts.filter((r) => r.v / TOTAL_R > 0.01).map((r) => <span style={`width:${pct(r.v, TOTAL_R)}%;background:${r.c}`} title={`${r.k}: ${pct(r.v, TOTAL_R)}%`}>{pct(r.v, TOTAL_R)}</span>)}
   </div>
   <div class="table-wrap"><table class="num">
@@ -182,7 +182,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
 
   <h2 id="vyay">4. पैसा कहाँ जाता है</h2>
   <p>कुल व्यय <b>₹1,11,703.21 करोड़</b> चार हिस्सों में:</p>
-  <div class="stack" role="img" aria-label={spend.map((r) => `${r.k} ${pct(r.v, TOTAL_E)}%`).join(', ')}>
+  <div class="sharebar" role="img" aria-label={spend.map((r) => `${r.k} ${pct(r.v, TOTAL_E)}%`).join(', ')}>
     {spend.filter((r) => r.v / TOTAL_E > 0.01).map((r) => <span style={`width:${pct(r.v, TOTAL_E)}%;background:${r.c}`} title={`${r.k}: ${pct(r.v, TOTAL_E)}%`}>{pct(r.v, TOTAL_E)}</span>)}
   </div>
   <ul class="legend">{spend.map((r) => <li><i class="dot" style={`background:${r.c}`}></i>{r.k}: <b>₹{inr(r.v)} करोड़</b> ({pct(r.v, TOTAL_E)}%)</li>)}</ul>

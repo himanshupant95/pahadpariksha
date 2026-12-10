@@ -88,7 +88,7 @@ const faq = [
   </ul>
 
   <h2 id="shreni">3. घनत्व के हिसाब से उत्तराखंड के वन</h2>
-  <div class="stack" role="img" aria-label={classes.map((c) => `${c.k} ${pct(c.v, FC)}%`).join(', ')}>
+  <div class="sharebar" role="img" aria-label={classes.map((c) => `${c.k} ${pct(c.v, FC)}%`).join(', ')}>
     {classes.map((c) => <span style={`width:${pct(c.v, FC)}%;background:${c.c};${c.c === '#86efac' ? 'color:#14532d' : ''}`}>{pct(c.v, FC)}%</span>)}
   </div>
   <div class="table-wrap"><table class="num">
