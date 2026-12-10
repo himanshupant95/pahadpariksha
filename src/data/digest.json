@@ -1287,7 +1287,12 @@
   "ba42fdd356dc",
   "75cb6d582093",
   "afcbb818e161",
-  "01f87c02add8"
+  "01f87c02add8",
+  "91b48120a804",
+  "8a449866709c",
+  "5d55f91ec176",
+  "3dd5f85a5b45",
+  "dae3991a70ef"
  ],
  "points": [
   {
@@ -1385,6 +1390,39 @@
     }
    ],
    "sum": "भीमताल झील पुनरुद्धार और देहरादून की सौंग नदी बेसिन में एक्विफर रिचार्ज परियोजनाएँ तेज़ की जा रही हैं।",
+   "depth": "headlines"
+  },
+  {
+   "id": "124d6c4496",
+   "date": "2026-12-09",
+   "fact": "हरिद्वार में सीवर से प्रतिदिन 1 टन बायो‑CNG बनाकर उत्तराखंड का पहला 'वेस्ट‑टू‑एनर्जी' मॉडल चालू किया गया।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "बायो‑CNG मॉडल",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "सीवर से रोज बन रही 1 टन बायो-CNG, हरिद्वार में दौड़ रही गाड़ियां, उत्तराखंड में 'वेस्ट टू एनर्जी' का पहला मॉडल",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajZjZVNaUFhfNGczNmQ5ZGpRazl3Z3phTU9FSndhZnRKZGFiTGJKYmpQVVpKYnZIcWZkNE1GWjJFZkptOHBNOFk1VXlLOUxmX3JweEpMVDFGLUtzbnFWbTRfTjZRbTRubFFmNkdtdko3aS04M1l5S0NIbXp0UTYyOTVWODVKcnVfQUhsMFctMTRxZ3J4ZzNVUURoeU9Gd1o3MmpNRk9XSVdnNFBpQXFUdnFnZUZoa2labGU0VEZCbHJXQdIBxwFBVV95cUxPYUFkR3JGRWlFS015dDhMNjJJTHZ3RTBuSDZoR2lTSzhWTVFaenZfUzZUUlBzOXdSWnNaekNuYmRXRlJ0d0lTZUZIUXFkZzRnZXlNMjRRMHB1c3gyU3dCVWpjU25HeXJ5eXJmRG5sdmd4RlFoMFhLakRnekpKaXZyd0g1akQ1YWRWa2l4YUhHelRUT0wwWWE4SjNuNENWaHZ2UFZyR3BaTjEyUW5xS0d4MVRia3NmcVJJVy1CZUpRUmNpQWdXdHc4?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-10T07:50:55.185Z",
+   "details": [
+    {
+     "k": "वार्षिक राजस्व",
+     "v": "सालाना ढाई से तीन करोड़ रुपये का राजस्व उत्पन्न होता है"
+    },
+    {
+     "k": "बायो‑सीएनजी",
+     "v": "बायो‑सीएनजी बायोगैस को संपीड़ित करके प्राप्त किया गया गैस है",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "हरिद्वार में वेस्ट‑टू‑एनर्जी मॉडल से प्रतिदिन कितनी बायो‑सीएनजी बनती है",
+    "a": "1 टन बायो‑सीएनजी प्रतिदिन बनती है"
+   },
    "depth": "headlines"
   },
   {
@@ -1567,6 +1605,87 @@
     "q": "7 दिसंबर 2026 को PMAY-G के तहत उत्तराखंड को कितने ग्रामीण आवासों की स्वीकृति मिली?",
     "a": "50,000"
    },
+   "depth": "article"
+  },
+  {
+   "id": "vnsh07dec26",
+   "date": "2026-12-07",
+   "cat": "पर्यावरण",
+   "imp": 3,
+   "tag": "वन शहीद स्मृति कक्ष",
+   "fact": "उत्तराखंड वानिकी प्रशिक्षण अकादमी (UFTA), हल्द्वानी में \"वन शहीद स्मृति कक्ष\" खोला गया, जिसमें 1981 से 2026 तक ड्यूटी पर जान गंवाने वाले 59 वनकर्मियों को सम्मान दिया गया।",
+   "details": [
+    {
+     "k": "कौन शामिल",
+     "v": "स्थायी कर्मचारी, दैनिक वेतनभोगी और फायर वॉचर, जो तस्करों, वनाग्नि और वन्यजीव हमलों में शहीद हुए"
+    },
+    {
+     "k": "निदेशक",
+     "v": "UFTA निदेशक संजीव चतुर्वेदी"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "राष्ट्रीय वन शहीद दिवस हर वर्ष 11 सितंबर को (1730 के खेजड़ली बलिदान की याद में)",
+     "t": "g"
+    }
+   ],
+   "sum": "हल्द्वानी की वानिकी प्रशिक्षण अकादमी में 59 शहीद वनकर्मियों की स्मृति में वन शहीद स्मृति कक्ष बना।",
+   "quiz": {
+    "q": "उत्तराखंड का वन शहीद स्मृति कक्ष (दिसंबर 2026) कहाँ बनाया गया?",
+    "a": "उत्तराखंड वानिकी प्रशिक्षण अकादमी, हल्द्वानी"
+   },
+   "refs": [
+    {
+     "title": "Uttarakhand Academy Honours Forest Martyrs With New Memorial Hall",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-academy-honours-forest-martyrs-with-new-memorial-hall-articleshow-ppk5b6g",
+     "source": "Asianet Newsable (ANI)"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-10T03:30:00.000Z",
+   "depth": "article"
+  },
+  {
+   "id": "vsss07dec26",
+   "date": "2026-12-07",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "विधानसभा विशेष सत्र",
+   "fact": "राज्यपाल के आदेश से 10 दिसंबर 2026 को उत्तराखंड विधानसभा का विशेष सत्र बुलाया गया, जिसमें संविधान (132वाँ संशोधन) विधेयक 2026 के अनुसमर्थन का प्रस्ताव आएगा।",
+   "details": [
+    {
+     "k": "विधेयक",
+     "v": "परिसीमन से लोकसभा और विधानसभाओं की सीटें 50% बढ़ाने और महिलाओं को 33% आरक्षण से जुड़ा, संसद ने 1 और 3 दिसंबर को पारित किया"
+    },
+    {
+     "k": "अनुसमर्थन",
+     "v": "अनुच्छेद 368(2) के तहत कम से कम आधे (28 में से 14) राज्यों का अनुसमर्थन ज़रूरी, 7 दिसंबर को बिहार पहला राज्य बना"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "राज्यपाल अनुच्छेद 174 के तहत विधानसभा का सत्र आहूत करते हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "संविधान (132वाँ संशोधन) विधेयक के अनुसमर्थन के लिए 10 दिसंबर को विधानसभा का एक दिन का विशेष सत्र बुलाया गया।",
+   "quiz": {
+    "q": "संविधान (132वाँ संशोधन) विधेयक 2026 के अनुसमर्थन के लिए उत्तराखंड विधानसभा का विशेष सत्र किस तारीख को बुलाया गया?",
+    "a": "10 दिसंबर 2026"
+   },
+   "refs": [
+    {
+     "title": "Bihar Assembly To Ratify 132nd Constitutional Amendment On Dec 7",
+     "link": "https://www.outlookindia.com/national/bihar-assembly-to-ratify-132nd-constitutional-amendment-on-dec-7",
+     "source": "Outlook"
+    },
+    {
+     "title": "Constitutional amendment enabling delimitation, women's quota moves to next stage as states fast-track assembly sessions",
+     "link": "https://swarajyamag.com/politics/constitutional-amendment-enabling-delimitation-womens-quota-moves-to-next-stage-as-states-fast-track-assembly-sessions-for-ratification",
+     "source": "Swarajya"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-10T03:30:00.000Z",
    "depth": "article"
   },
   {
@@ -2007,6 +2126,39 @@
     "q": "4 दिसंबर 2026 को बागेश्वर में मुख्यमंत्री ने लखपति दीदी योजना से उत्तराखंड की कितनी महिलाओं के लखपति बनने की जानकारी दी?",
     "a": "लगभग 3.5 लाख"
    },
+   "depth": "article"
+  },
+  {
+   "id": "angw04dec26",
+   "date": "2026-12-04",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "आंगनबाड़ी मानदेय",
+   "fact": "राज्य सरकार ने आंगनबाड़ी कार्यकर्ताओं का मासिक मानदेय ₹2,200 और सहायिकाओं का ₹1,100 बढ़ाने की घोषणा की।",
+   "details": [
+    {
+     "k": "पृष्ठभूमि",
+     "v": "9 नवंबर 2026 (राज्य स्थापना दिवस) को मुख्यमंत्री ने 1 दिसंबर से मानदेय बढ़ाने की घोषणा की थी"
+    },
+    {
+     "k": "पिछली बढ़ोतरी",
+     "v": "2021 में कार्यकर्ताओं का ₹1,800 और सहायिकाओं का ₹1,500 बढ़ा था"
+    }
+   ],
+   "sum": "आंगनबाड़ी कार्यकर्ताओं को ₹2,200 और सहायिकाओं को ₹1,100 प्रति माह अधिक मानदेय मिलेगा।",
+   "quiz": {
+    "q": "दिसंबर 2026 में उत्तराखंड में आंगनबाड़ी कार्यकर्ताओं का मासिक मानदेय कितना बढ़ाया गया?",
+    "a": "₹2,200"
+   },
+   "refs": [
+    {
+     "title": "After cash transfer, Dhami govt offers honorarium sop for women voters in poll year",
+     "link": "https://www.uniindia.com/north-india/politics-utk-dhami-sop-women/267064",
+     "source": "UNI"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-10T03:30:00.000Z",
    "depth": "article"
   },
   {
@@ -9981,121 +10133,7 @@
     "a": "1 जुलाई 2026"
    },
    "depth": "article"
-  },
-  {
-   "id": "angw04dec26",
-   "date": "2026-12-04",
-   "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "आंगनबाड़ी मानदेय",
-   "fact": "राज्य सरकार ने आंगनबाड़ी कार्यकर्ताओं का मासिक मानदेय ₹2,200 और सहायिकाओं का ₹1,100 बढ़ाने की घोषणा की।",
-   "details": [
-    {
-     "k": "पृष्ठभूमि",
-     "v": "9 नवंबर 2026 (राज्य स्थापना दिवस) को मुख्यमंत्री ने 1 दिसंबर से मानदेय बढ़ाने की घोषणा की थी"
-    },
-    {
-     "k": "पिछली बढ़ोतरी",
-     "v": "2021 में कार्यकर्ताओं का ₹1,800 और सहायिकाओं का ₹1,500 बढ़ा था"
-    }
-   ],
-   "sum": "आंगनबाड़ी कार्यकर्ताओं को ₹2,200 और सहायिकाओं को ₹1,100 प्रति माह अधिक मानदेय मिलेगा।",
-   "quiz": {
-    "q": "दिसंबर 2026 में उत्तराखंड में आंगनबाड़ी कार्यकर्ताओं का मासिक मानदेय कितना बढ़ाया गया?",
-    "a": "₹2,200"
-   },
-   "refs": [
-    {
-     "title": "After cash transfer, Dhami govt offers honorarium sop for women voters in poll year",
-     "link": "https://www.uniindia.com/north-india/politics-utk-dhami-sop-women/267064",
-     "source": "UNI"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-10T03:30:00.000Z",
-   "depth": "article"
-  },
-  {
-   "id": "vnsh07dec26",
-   "date": "2026-12-07",
-   "cat": "पर्यावरण",
-   "imp": 3,
-   "tag": "वन शहीद स्मृति कक्ष",
-   "fact": "उत्तराखंड वानिकी प्रशिक्षण अकादमी (UFTA), हल्द्वानी में \"वन शहीद स्मृति कक्ष\" खोला गया, जिसमें 1981 से 2026 तक ड्यूटी पर जान गंवाने वाले 59 वनकर्मियों को सम्मान दिया गया।",
-   "details": [
-    {
-     "k": "कौन शामिल",
-     "v": "स्थायी कर्मचारी, दैनिक वेतनभोगी और फायर वॉचर, जो तस्करों, वनाग्नि और वन्यजीव हमलों में शहीद हुए"
-    },
-    {
-     "k": "निदेशक",
-     "v": "UFTA निदेशक संजीव चतुर्वेदी"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "राष्ट्रीय वन शहीद दिवस हर वर्ष 11 सितंबर को (1730 के खेजड़ली बलिदान की याद में)",
-     "t": "g"
-    }
-   ],
-   "sum": "हल्द्वानी की वानिकी प्रशिक्षण अकादमी में 59 शहीद वनकर्मियों की स्मृति में वन शहीद स्मृति कक्ष बना।",
-   "quiz": {
-    "q": "उत्तराखंड का वन शहीद स्मृति कक्ष (दिसंबर 2026) कहाँ बनाया गया?",
-    "a": "उत्तराखंड वानिकी प्रशिक्षण अकादमी, हल्द्वानी"
-   },
-   "refs": [
-    {
-     "title": "Uttarakhand Academy Honours Forest Martyrs With New Memorial Hall",
-     "link": "https://newsable.asianetnews.com/india/uttarakhand-academy-honours-forest-martyrs-with-new-memorial-hall-articleshow-ppk5b6g",
-     "source": "Asianet Newsable (ANI)"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-10T03:30:00.000Z",
-   "depth": "article"
-  },
-  {
-   "id": "vsss07dec26",
-   "date": "2026-12-07",
-   "cat": "प्रशासन",
-   "imp": 3,
-   "tag": "विधानसभा विशेष सत्र",
-   "fact": "राज्यपाल के आदेश से 10 दिसंबर 2026 को उत्तराखंड विधानसभा का विशेष सत्र बुलाया गया, जिसमें संविधान (132वाँ संशोधन) विधेयक 2026 के अनुसमर्थन का प्रस्ताव आएगा।",
-   "details": [
-    {
-     "k": "विधेयक",
-     "v": "परिसीमन से लोकसभा और विधानसभाओं की सीटें 50% बढ़ाने और महिलाओं को 33% आरक्षण से जुड़ा, संसद ने 1 और 3 दिसंबर को पारित किया"
-    },
-    {
-     "k": "अनुसमर्थन",
-     "v": "अनुच्छेद 368(2) के तहत कम से कम आधे (28 में से 14) राज्यों का अनुसमर्थन ज़रूरी, 7 दिसंबर को बिहार पहला राज्य बना"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "राज्यपाल अनुच्छेद 174 के तहत विधानसभा का सत्र आहूत करते हैं",
-     "t": "g"
-    }
-   ],
-   "sum": "संविधान (132वाँ संशोधन) विधेयक के अनुसमर्थन के लिए 10 दिसंबर को विधानसभा का एक दिन का विशेष सत्र बुलाया गया।",
-   "quiz": {
-    "q": "संविधान (132वाँ संशोधन) विधेयक 2026 के अनुसमर्थन के लिए उत्तराखंड विधानसभा का विशेष सत्र किस तारीख को बुलाया गया?",
-    "a": "10 दिसंबर 2026"
-   },
-   "refs": [
-    {
-     "title": "Bihar Assembly To Ratify 132nd Constitutional Amendment On Dec 7",
-     "link": "https://www.outlookindia.com/national/bihar-assembly-to-ratify-132nd-constitutional-amendment-on-dec-7",
-     "source": "Outlook"
-    },
-    {
-     "title": "Constitutional amendment enabling delimitation, women's quota moves to next stage as states fast-track assembly sessions",
-     "link": "https://swarajyamag.com/politics/constitutional-amendment-enabling-delimitation-womens-quota-moves-to-next-stage-as-states-fast-track-assembly-sessions-for-ratification",
-     "source": "Swarajya"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-10T03:30:00.000Z",
-   "depth": "article"
   }
  ],
- "updated": "2026-12-10T03:30:00.000Z"
+ "updated": "2026-12-10T07:51:15.598Z"
 }
