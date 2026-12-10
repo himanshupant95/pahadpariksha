@@ -6,6 +6,7 @@ import Article from '../../layouts/Article.astro';
 import '../../styles/boxes.css';
 import '../../styles/report.css';
 import Quiz from '../../components/Quiz.astro';
+import Figure from '../../components/Figure.astro';
 import questions from '../../data/quizzes/budget-2026-27.json';
 
 const CHECKED = '10 दिसंबर 2026';
@@ -124,6 +125,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
   </div>
   <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
 
+  <Figure file="e/e1/Bhararisain-Vidhan-sabha-Uttarakhand.jpg" alt="भराड़ीसैंण (गैरसैंण) में उत्तराखंड विधानसभा भवन" caption="भराड़ीसैंण (गैरसैंण) का विधानसभा भवन, जहाँ 9 मार्च 2026 को बजट 2026-27 पेश हुआ।" author="NatashaRostova14" license="CC0" w={960} />
   <h2 id="ek-nazar">1. एक नज़र में</h2>
   <div class="stat-grid">
     <div><b>₹1,11,703.21 करोड़</b><span>कुल बजट (मूल), {growth}% की वृद्धि</span></div>
@@ -209,6 +211,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
   </div>
   <p class="small">कुछ प्रावधान (जैसे MSME, स्टार्टअप वेंचर फ़ंड) सरकारी सूची में दो सिद्धांतों में दोहराए गए हैं, इसलिए इन्हें जोड़कर कुल न निकालें। योजनाओं का विस्तार: <a href="/gk/uttarakhand-yojanayen/">उत्तराखंड की योजनाएँ</a>। बड़ी परियोजनाएँ: <a href="/gk/uttarakhand-pariyojanayen/">परियोजनाएँ</a> पेज।</p>
 
+  <Figure file="2/2e/Terrace_farming_and_irrigation_in_Himalayan_state_of_Uttarakhand_India.jpg" alt="पहाड़ी ढाल पर सीढ़ीदार खेत और सिंचाई की नाली" caption="सीढ़ीदार खेत और सिंचाई की गूल: कृषि और सिंचाई के प्रावधान इन्हीं पहाड़ी खेतों तक पहुँचने हैं।" author="Sharada Prasad CS" license="CC BY 2.0" w={500} narrow />
   <h2 id="kshetra">6. क्षेत्रवार बड़े प्रावधान</h2>
   <div class="hbars">
     {sectors.map(([k, v]) => <div class="hb"><span class="hk">{k}</span><span class="hv"><i style={`width:${((v / secMax) * 100).toFixed(1)}%`}></i><b>₹{v.toLocaleString('en-IN')} करोड़</b></span></div>)}

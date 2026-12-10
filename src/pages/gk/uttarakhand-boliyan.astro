@@ -6,6 +6,7 @@ import Article from '../../layouts/Article.astro';
 import '../../styles/boxes.css';
 import '../../styles/report.css';
 import Quiz from '../../components/Quiz.astro';
+import Figure from '../../components/Figure.astro';
 import questions from '../../data/quizzes/uttarakhand-boliyan.json';
 
 const CHECKED = '10 दिसंबर 2026';
@@ -188,6 +189,7 @@ const faq = [
   </div>
   <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
 
+  <Figure file="f/fa/Garhwali_Women_in_traditional_dress_on_theire_way_to_tungnath.jpg" alt="पारंपरिक वेशभूषा में तुंगनाथ जाती गढ़वाली महिलाएँ" caption="पारंपरिक वेशभूषा में तुंगनाथ की राह पर गढ़वाली महिलाएँ। गढ़वाली राज्य की सबसे अधिक बोली जाने वाली मातृभाषाओं में है।" author="Bhatair" license="CC0" w={960} />
   <h2 id="ek-nazar">1. एक नज़र में</h2>
   <div class="stat-grid">
     <div><b>13 भाषाएँ</b><span>8 जनजातीय, 5 गैर-अनुसूचित (PLSI)</span></div>
@@ -271,6 +273,7 @@ const faq = [
     <li><b>मार्छा:</b> नीति-माणा के लोग "सौस्या", गमशाली के "स्यास्प्या", बम्पा के "ग्वान्फा" और माणा के "मम्चरचोन" कहलाते हैं।</li>
   </ul>
 
+  <Figure file="3/3f/Uttarakhand_Musical_Instruments_%28Dhol%2C_Damau%2C_and_Muskbaaj%29.jpg" alt="ढोल, दमाऊ और मशकबीन" caption="ढोल, दमाऊ और मशकबीन: जागर, पांडव गीत और मांगल जैसी विधाएँ इन्हीं वाद्यों के साथ गाई जाती हैं।" author="Yogeshsinghbisht21" license="CC BY-SA 4.0" w={500} narrow />
   <h2 id="vidha">8. लोक-साहित्य की विधाओं के स्थानीय नाम</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>नाम</th><th>भाषा</th><th>क्या है</th></tr></thead>

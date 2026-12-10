@@ -5,6 +5,7 @@ import Article from '../../layouts/Article.astro';
 import '../../styles/boxes.css';
 import '../../styles/report.css';
 import Quiz from '../../components/Quiz.astro';
+import Figure from '../../components/Figure.astro';
 import questions from '../../data/quizzes/van-report-2023.json';
 
 const CHECKED = '10 दिसंबर 2026';
@@ -63,6 +64,7 @@ const faq = [
   </div>
   <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
 
+  <Figure file="5/53/An_old_growth_forest_of_oak%2C_maple_and_rhododendrons_near_Peethsain_in_Dudhatoli_mountains.jpg" alt="दूधातोली में बाँज, मेपल और बुरांश का पुराना घना वन" caption="दूधातोली (पीठसैंण के पास) का पुराना बाँज-बुरांश वन: ऐसे वन "अत्यधिक" या "मध्यम सघन" श्रेणी में आते हैं।" author="Rohit Gosain" license="CC BY-SA 4.0" w={960} />
   <h2 id="ek-nazar">1. एक नज़र में</h2>
   <div class="stat-grid">
     <div><b>24,303.83 वर्ग किमी</b><span>वन आवरण, राज्य का {pct(FC, GEO)}%</span></div>
@@ -77,6 +79,7 @@ const faq = [
     <figcaption>इन्फ़ोग्राफ़िक: उत्तराखंड के वन, ISFR 2023। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। स्रोत pahadpariksha.in लिखकर कहीं भी इस्तेमाल करें।</figcaption>
   </figure>
 
+  <Figure file="4/4e/Forest_Research_Institute_campus%2C_Dehradun%2C_India.jpg" alt="देहरादून में वन अनुसंधान संस्थान का परिसर" caption="देहरादून का वन अनुसंधान संस्थान (FRI) परिसर। रिपोर्ट जारी करने वाले भारतीय वन सर्वेक्षण (FSI) का मुख्यालय भी देहरादून में है।" author="Torarne" license="CC BY-SA 4.0" w={500} narrow />
   <h2 id="report">2. रिपोर्ट क्या है</h2>
   <ul>
     <li><b>नाम:</b> भारत वन स्थिति रिपोर्ट, अंग्रेज़ी में इंडिया स्टेट ऑफ़ फ़ॉरेस्ट रिपोर्ट (ISFR)।</li>
@@ -133,6 +136,7 @@ const faq = [
   </table></div>
   <p>दर्ज वन में बुग्याल, हिम, चट्टान और खाली ज़मीन भी आती है, इसलिए वह वन आवरण से बड़ा है। वन के प्रकार (चीड़, बाँज, साल, देवदार) और वन पंचायत: <a href="/geography/soils-vegetation/">मिट्टी और वनस्पति</a> अध्याय।</p>
 
+  <Figure file="b/bd/Misty_Chir_Pine_woods_in_Ranikhet.jpg" alt="रानीखेत में धुंध से घिरा चीड़ का जंगल" caption="रानीखेत का चीड़ वन। चीड़ की सूखी पत्तियाँ (पिरूल) गर्मियों में वनाग्नि का बड़ा कारण बनती हैं।" author="Harshit SR" license="CC BY-SA 4.0" w={500} narrow />
   <h2 id="vanagni">7. वनाग्नि और काष्ठ भंडार</h2>
   <ul>
     <li><b>वनाग्नि:</b> 2023-24 के वनाग्नि मौसम में देश में सबसे अधिक आग की घटनाएँ <b>उत्तराखंड</b> में दर्ज हुईं, उसके बाद ओडिशा और छत्तीसगढ़। देश में नवंबर 2023 से जून 2024 के बीच 2,03,544 फ़ायर हॉटस्पॉट पकड़े गए।</li>
