@@ -1,0 +1,309 @@
+---
+// Uttarakhand Budget 2026-27. Every fiscal number comes from the official "Budget at a Glance" (बजट एक नजर में),
+// Budget Directorate, Govt of Uttarakhand (₹ crore; receipt details in ₹ thousand, converted here).
+// Scheme allocations come from the government's budget-day statement (9 Mar 2026). Shares are computed below, never typed.
+import Article from '../../layouts/Article.astro';
+import '../../styles/boxes.css';
+import Quiz from '../../components/Quiz.astro';
+import questions from '../../data/quizzes/budget-2026-27.json';
+
+const CHECKED = '10 दिसंबर 2026';
+const BAG_PAGE = 'https://budget.uk.gov.in/budget-2026-27/';
+const BAG_PDF = 'https://cdnbbsr.s3waas.gov.in/s3c65d7bd70fe3e5e3a2f3de681edc193d/uploads/2026/03/202603091170424764.pdf';
+const SVG_ASSET = '/images/budget/uttarakhand-budget-2026-27.svg';
+
+const inr = (n: number, d = 2) => n.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct = (a: number, b: number) => ((a / b) * 100).toFixed(1);
+
+// बजट एक नजर में (₹ करोड़): [वास्तविक 2024-25, बजट अनुमान 2025-26, संशोधित अनुमान 2025-26, बजट अनुमान 2026-27]
+const glance: [string, number[], boolean?][] = [
+  ['राजस्व प्राप्तियाँ', [51473.34, 62540.54, 62639.45, 67525.77], true],
+  ['पूँजीगत प्राप्तियाँ', [39745.20, 38494.21, 39576.36, 42617.35]],
+  ['कुल प्राप्तियाँ', [91218.54, 101034.75, 102215.81, 110143.12], true],
+  ['राजस्व व्यय', [50015.58, 59954.65, 60178.38, 64989.44]],
+  ['ब्याज भुगतान', [5575.00, 6990.14, 6625.50, 7929.40]],
+  ['पूँजीगत व्यय (कुल)', [40790.64, 41220.68, 41432.66, 46713.77]],
+  ['पूँजीगत परिव्यय', [11105.50, 14763.13, 14883.35, 18152.73], true],
+  ['ऋण वापसी', [28994.14, 26005.66, 26005.62, 28160.63]],
+  ['कुल व्यय (बजट का आकार)', [90806.22, 101175.33, 101611.04, 111703.21], true],
+  ['राजस्व अधिशेष', [1457.76, 2585.89, 2461.07, 2536.33], true],
+  ['राजकोषीय घाटा (SASCI ऋण छोड़कर)', [10302.06, 12604.92, 10639.62, 12579.70], true],
+  ['प्राथमिक घाटा', [4727.06, 5614.78, 4014.12, 4650.30]],
+];
+
+// प्राप्तियों का ब्योरा, बजट अनुमान 2026-27 (₹ हज़ार से ₹ करोड़)
+const TOTAL_R = 110143.12;
+const receipts = [
+  { k: 'उधार (लोक ऋण)', v: 42590.00, c: '#94a3b8', note: 'बाज़ार ऋण आदि ₹40,250 करोड़ और केंद्र से ऋण ₹2,340 करोड़। इसमें RBI का अल्पकालिक अग्रिम (WMA) ₹21,000 करोड़ भी है, जो उसी साल लौटता है।' },
+  { k: 'राज्य के अपने कर', v: 25912.86, c: '#0f766e', note: 'SGST, आबकारी, स्टांप एवं पंजीकरण, वाहन कर आदि।' },
+  { k: 'केंद्र से अनुदान', v: 18491.17, c: '#7c3aed', note: 'केंद्र प्रायोजित योजनाओं और वित्त आयोग के अनुदान।' },
+  { k: 'केंद्रीय करों में हिस्सा', v: 17414.57, c: '#2563eb', note: 'वित्त आयोग के फ़ॉर्मूले से मिलने वाला हिस्सा।' },
+  { k: 'राज्य का अपना करेतर राजस्व', v: 5707.18, c: '#d97706', note: 'खनन रॉयल्टी, वन, जल-विद्युत से आय, शुल्क आदि।' },
+  { k: 'ऋणों की वसूली', v: 27.35, c: '#e11d48', note: 'सरकार के दिए ऋणों की वापसी।' },
+];
+
+// कुल व्यय ₹1,11,703.21 करोड़ का ढाँचा (बजट एक नजर में की पंक्तियाँ 9, 12, 13, 15)
+const TOTAL_E = 111703.21;
+const spend = [
+  { k: 'राजस्व व्यय', v: 64989.44, c: '#0f766e' },
+  { k: 'ऋण वापसी', v: 28160.63, c: '#94a3b8' },
+  { k: 'पूँजीगत परिव्यय', v: 18152.73, c: '#d97706' },
+  { k: 'ऋण और अग्रिम', v: 400.41, c: '#7c3aed' },
+];
+// प्रतिबद्ध व्यय: मानक मद-वार विवरण, बजट अनुमान 2026-27
+const committed = [
+  { k: 'वेतन', v: 10786.98 },
+  { k: 'पेंशन और सेवानिवृत्ति लाभ', v: 10631.50 },
+  { k: 'ब्याज', v: 7929.40 },
+];
+const committedTotal = committed.reduce((s, x) => s + x.v, 0);
+
+// चार साल का रुझान (बजट का आकार और पूँजीगत परिव्यय)
+const trend = [
+  { y: '2024-25', t: 'वास्तविक', size: 90806.22, cap: 11105.50 },
+  { y: '2025-26', t: 'बजट अनुमान', size: 101175.33, cap: 14763.13 },
+  { y: '2025-26', t: 'संशोधित', size: 101611.04, cap: 14883.35 },
+  { y: '2026-27', t: 'बजट अनुमान', size: 111703.21, cap: 18152.73 },
+];
+const growth = ((111703.21 / 101175.33 - 1) * 100).toFixed(2);
+const capGrowth = ((18152.73 / 14763.13 - 1) * 100).toFixed(1);
+
+// SANTULAN: आठ अक्षर, आठ सिद्धांत, हर एक के चुने हुए प्रावधान (₹ करोड़)
+const santulan: { l: string; t: string; items: [string, string][] }[] = [
+  { l: 'S', t: 'समावेशी विकास', items: [['सामाजिक सुरक्षा पेंशन योजनाएँ (कुल)', '1,327.73'], ['अटल आयुष्मान उत्तराखंड योजना', '600.00'], ['सक्षम आंगनबाड़ी और पोषण 2.0 (कुल)', '598.33'], ['प्रधानमंत्री पोषण (कुल)', '149.45'], ['मुख्यमंत्री महालक्ष्मी किट', '30.00']] },
+  { l: 'A', t: 'आत्मनिर्भर उत्तराखंड', items: [['MSME सहायता योजना', '75.00'], ['मुख्यमंत्री स्वरोज़गार योजना', '60.00'], ['मिशन एप्पल', '42.00'], ['ट्राउट प्रोत्साहन योजना', '39.90'], ['स्टार्टअप वेंचर फ़ंड', '25.00'], ['हरिद्वार और ऋषिकेश गंगा कॉरिडोर (प्रत्येक)', '10.00']] },
+  { l: 'N', t: 'नई सोच', items: [['राज्य डेटा सेंटर सुदृढ़ीकरण (कुल)', '65.00'], ['पर्वतीय नगरों में स्मार्ट सिटी विकास', '30.00'], ['संस्कृत पाठशालाओं को अनुदान', '28.00'], ['खनन सर्विलांस', '24.50'], ['समान नागरिक संहिता', '5.00']] },
+  { l: 'T', t: 'तीव्र विकास', items: [['प्रधानमंत्री ग्राम सड़क योजना (पूँजीगत)', '1,050.00'], ['गड्ढा मुक्त सड़क अभियान', '400.00'], ['नागरिक उड्डयन पूँजीगत व्यय (कुल)', '52.50'], ['नंदा देवी राजजात यात्रा', '25.00']] },
+  { l: 'U', t: 'उन्नत शहर एवं गाँव', items: [['नगरीय निकाय (कुल)', '1,814.00'], ['ग्राम्य विकास विभाग पूँजीगत व्यय (कुल)', '1,642.20'], ['पंचायती राज संस्थाएँ', '1,491.00'], ['विकसित भारत-जी राम जी (कुल)', '705.25'], ['वाइब्रेंट विलेज कार्यक्रम', '40.00']] },
+  { l: 'L', t: 'लोक सहभागिता', items: [['राज्य डेटा सेंटर सुदृढ़ीकरण', '40.00'], ['AI मिशन SPV का गठन', '25.00'], ['IT सुदृढ़ीकरण (ITDA अनुदान)', '25.00'], ['साइंस सेंटर, चंपावत', '10.00']] },
+  { l: 'A', t: 'आर्थिक शक्ति', items: [['रिस्पना-बिंदाल एलिवेटेड रोड: यूटिलिटी शिफ़्टिंग', '350.00'], ['निवेश प्रोत्साहन, स्टार्टअप और उद्यमिता', '30.00'], ['मेगा इंडस्ट्रियल और मेगा टेक्सटाइल नीति अनुदान', '25.00'], ['टिहरी रिंग रोड', '10.00']] },
+  { l: 'N', t: 'न्यायपूर्ण व्यवस्था', items: [['पुलिस आवास', '100.00'], ['जेल निर्माण और भूमि क्रय', '25.00'], ['इंडिया रिज़र्व बटालियन', '10.00'], ['SDRF', '10.00'], ['उत्तराखंड न्यायिक एवं विधिक अकादमी', '6.96']] },
+];
+
+// क्षेत्रवार बड़े प्रावधान (सरकार का बजट-दिवस वक्तव्य, ₹ करोड़)
+const sectors: [string, number][] = [
+  ['युवा, शिक्षा और खेल', 11871], ['लोक निर्माण विभाग', 2501], ['ऊर्जा', 1609], ['अन्नपूर्ति योजना', 1300],
+  ['कृषि और उद्यान', 1113], ['कुंभ मेला तैयारी (लगभग)', 1027], ['पशुपालन, डेयरी और मत्स्य', 815], ['कौशल विकास', 586],
+];
+const secMax = Math.max(...sectors.map((s) => s[1]));
+
+const toc: [string, string][] = [
+  ['ek-nazar', 'एक नज़र में'], ['aankde', 'बजट एक नजर में (4 साल)'], ['aay', 'पैसा कहाँ से आता है'], ['vyay', 'पैसा कहाँ जाता है'],
+  ['santulan', 'SANTULAN के 8 सिद्धांत'], ['kshetra', 'क्षेत्रवार प्रावधान'], ['anupurak', 'अनुपूरक बजट'], ['shabd', 'ज़रूरी शब्द'],
+  ['jaal', 'परीक्षा के जाल'], ['quiz', 'क्विज़'], ['srot', 'स्रोत'],
+];
+
+const faq = [
+  { q: 'उत्तराखंड का बजट 2026-27 कितने का है?', a: 'मूल बजट ₹1,11,703.21 करोड़ का है, जो 9 मार्च 2026 को भराड़ीसैंण (गैरसैंण) में मुख्यमंत्री पुष्कर सिंह धामी ने पेश किया। यह 2025-26 के ₹1,01,175.33 करोड़ से 10.41% अधिक है। 27 अक्टूबर 2026 के ₹7,844.18 करोड़ के अनुपूरक बजट के बाद कुल ₹1,19,547.39 करोड़।' },
+  { q: 'बजट 2026-27 में राजस्व अधिशेष और राजकोषीय घाटा कितना है?', a: 'बजट एक नजर में के अनुसार राजस्व अधिशेष ₹2,536.33 करोड़, राजकोषीय घाटा (SASCI ऋण छोड़कर) ₹12,579.70 करोड़ और प्राथमिक घाटा ₹4,650.30 करोड़ है।' },
+  { q: 'बजट 2026-27 का SANTULAN ढाँचा क्या है?', a: 'आठ अक्षरों से आठ सिद्धांत: समावेशी विकास, आत्मनिर्भर उत्तराखंड, नई सोच, तीव्र विकास, उन्नत शहर एवं गाँव, लोक सहभागिता, आर्थिक शक्ति और न्यायपूर्ण व्यवस्था।' },
+  { q: 'बजट 2026-27 में पूँजीगत परिव्यय कितना है?', a: `₹18,152.73 करोड़, जो 2025-26 के बजट अनुमान ₹14,763.13 करोड़ से ${capGrowth}% अधिक है। कुल पूँजीगत व्यय ₹46,713.77 करोड़ में ₹28,160.63 करोड़ की ऋण वापसी भी शामिल है।` },
+];
+
+const W = 560, H = 230, PAD = 34;
+const bw = 86, gap = (W - PAD * 2 - bw * trend.length) / (trend.length - 1);
+const yMax = 120000;
+const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
+---
+<Article
+  title="उत्तराखंड बजट 2026-27: पूरा विश्लेषण, आँकड़े और SANTULAN"
+  description="उत्तराखंड बजट 2026-27 सरकारी बजट दस्तावेज़ों से: ₹1,11,703.21 करोड़ का आकार, आय-व्यय, घाटा, SANTULAN के 8 सिद्धांत, बड़े प्रावधान, अनुपूरक बजट और क्विज़।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }]}
+  published="2026-12-10"
+  hideHero={true}
+  faq={faq}
+>
+  <div class="keypoints">
+    <h2>यह पेज क्यों</h2>
+    <ul>
+      <li>UKPSC, UKSSSC और लोअर PCS में राज्य का बजट लगभग हर साल पूछा जाता है: आकार, घाटा, थीम और बड़ी योजनाएँ।</li>
+      <li>सारे वित्तीय आँकड़े बजट निदेशालय, उत्तराखंड सरकार के आधिकारिक दस्तावेज़ <b>"बजट एक नजर में" (बजट ऐट अ ग्लांस) 2026-27</b> से हैं। योजनाओं के प्रावधान सरकार के बजट-दिवस वक्तव्य (9 मार्च 2026) से हैं। प्रतिशत इन्हीं आँकड़ों से गणना करके दिए गए हैं।</li>
+      <li>जाँच: {CHECKED}। बजट 2027-28 आने पर यह पेज अपडेट होगा।</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
+
+  <h2 id="ek-nazar">1. एक नज़र में</h2>
+  <div class="stat-grid">
+    <div><b>₹1,11,703.21 करोड़</b><span>कुल बजट (मूल), {growth}% की वृद्धि</span></div>
+    <div><b>₹67,525.77 करोड़</b><span>राजस्व प्राप्तियाँ</span></div>
+    <div><b>₹18,152.73 करोड़</b><span>पूँजीगत परिव्यय, {capGrowth}% की वृद्धि</span></div>
+    <div><b>₹2,536.33 करोड़</b><span>राजस्व अधिशेष</span></div>
+    <div><b>₹12,579.70 करोड़</b><span>राजकोषीय घाटा (SASCI ऋण छोड़कर)</span></div>
+    <div><b>₹19,692.02 करोड़</b><span>जेंडर बजट (पिछले वर्ष ₹16,961.32 करोड़)</span></div>
+  </div>
+  <ul>
+    <li><b>कब और कहाँ:</b> 9 मार्च 2026, विधानसभा भवन भराड़ीसैंण (गैरसैंण), बजट सत्र के पहले ही दिन।</li>
+    <li><b>किसने:</b> मुख्यमंत्री <b>पुष्कर सिंह धामी</b>, जिनके पास वित्त विभाग भी है। राज्य के इतिहास में पहली बार बजट सत्र के पहले दिन, राज्यपाल के अभिभाषण के बाद ही बजट पेश हुआ।</li>
+    <li><b>ढाँचा:</b> <b>SANTULAN</b> (संतुलन) के आठ सिद्धांत। 2025-26 का <b>GYAN</b> (गरीब, युवा, अन्नदाता, नारी) मॉडल भी केंद्र में रहा।</li>
+    <li><b>बाद में:</b> 27 अक्टूबर 2026 को ₹7,844.18 करोड़ का अनुपूरक बजट, कुल बढ़कर <b>₹1,19,547.39 करोड़</b>।</li>
+  </ul>
+  <figure class="asset" id="infographic">
+    <img src={SVG_ASSET} width="1200" height="675" loading="lazy" alt="उत्तराखंड बजट 2026-27 इन्फ़ोग्राफ़िक: कुल बजट, प्राप्तियाँ, व्यय, घाटा और SANTULAN" />
+    <figcaption>इन्फ़ोग्राफ़िक: बजट 2026-27 एक नज़र में। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। अपने नोट्स, ब्लॉग या चैनल पर स्रोत pahadpariksha.in लिखकर इस्तेमाल करें।</figcaption>
+  </figure>
+
+  <h2 id="aankde">2. बजट एक नजर में: चार साल की तुलना</h2>
+  <p>आँकड़े ₹ करोड़ में। "वास्तविक" यानी साल ख़त्म होने के बाद का असली हिसाब, "बजट अनुमान" यानी साल शुरू होने से पहले का अनुमान, "संशोधित" यानी साल के बीच सुधारा गया अनुमान।</p>
+  <div class="table-wrap"><table class="num">
+    <thead><tr><th>मद</th><th>2024-25<br /><small>वास्तविक</small></th><th>2025-26<br /><small>बजट अनुमान</small></th><th>2025-26<br /><small>संशोधित</small></th><th>2026-27<br /><small>बजट अनुमान</small></th></tr></thead>
+    <tbody>{glance.map(([k, v, b]) => <tr class={b ? 'b' : undefined}><td>{k}</td>{v.map((x) => <td>{inr(x)}</td>)}</tr>)}</tbody>
+  </table></div>
+  <figure class="chart" id="rujhan">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="बजट का आकार और पूँजीगत परिव्यय, 2024-25 से 2026-27">
+      {[0, 40000, 80000, 120000].map((g) => <g><line x1={PAD} x2={W - PAD} y1={yOf(g)} y2={yOf(g)} class="grid" /><text x={PAD - 4} y={yOf(g)} class="ax" text-anchor="end" dominant-baseline="middle">{g / 1000}k</text></g>)}
+      {trend.map((t, i) => {
+        const x = PAD + i * (bw + gap);
+        return (
+          <g>
+            <rect x={x} y={yOf(t.size)} width={bw} height={yOf(0) - yOf(t.size)} rx="6" class="b1"><title>{t.y} {t.t}: कुल ₹{inr(t.size)} करोड़</title></rect>
+            <rect x={x + 18} y={yOf(t.cap)} width={bw - 36} height={yOf(0) - yOf(t.cap)} rx="4" class="b2"><title>पूँजीगत परिव्यय ₹{inr(t.cap)} करोड़</title></rect>
+            <text x={x + bw / 2} y={yOf(t.size) - 6} class="vl" text-anchor="middle">{(t.size / 100000).toFixed(2)} लाख करोड़</text>
+            <text x={x + bw / 2} y={H - PAD + 14} class="ax" text-anchor="middle">{t.y}</text>
+            <text x={x + bw / 2} y={H - PAD + 27} class="ax s" text-anchor="middle">{t.t}</text>
+          </g>
+        );
+      })}
+    </svg>
+    <figcaption><i class="k1"></i>कुल बजट <i class="k2"></i>पूँजीगत परिव्यय (₹ करोड़)। <a href="#rujhan">इस चार्ट का लिंक</a></figcaption>
+  </figure>
+
+  <h2 id="aay">3. पैसा कहाँ से आता है</h2>
+  <p>कुल प्राप्तियाँ <b>₹1,10,143.12 करोड़</b>। इनमें राजस्व प्राप्तियाँ ₹67,525.77 करोड़ और पूँजीगत प्राप्तियाँ ₹42,617.35 करोड़ हैं। हर ₹100 की प्राप्ति का बँटवारा:</p>
+  <div class="stack" role="img" aria-label={receipts.map((r) => `${r.k} ${pct(r.v, TOTAL_R)}%`).join(', ')}>
+    {receipts.filter((r) => r.v / TOTAL_R > 0.01).map((r) => <span style={`width:${pct(r.v, TOTAL_R)}%;background:${r.c}`} title={`${r.k}: ${pct(r.v, TOTAL_R)}%`}>{pct(r.v, TOTAL_R)}</span>)}
+  </div>
+  <div class="table-wrap"><table class="num">
+    <thead><tr><th>स्रोत</th><th>₹ करोड़</th><th>हिस्सा</th><th>क्या है</th></tr></thead>
+    <tbody>{receipts.map((r) => <tr><td><i class="dot" style={`background:${r.c}`}></i>{r.k}</td><td>{inr(r.v)}</td><td>{pct(r.v, TOTAL_R)}%</td><td class="t">{r.note}</td></tr>)}</tbody>
+  </table></div>
+  <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>राजस्व प्राप्तियों (₹67,525.77 करोड़) में राज्य के अपने कर सबसे बड़ा हिस्सा हैं: {pct(25912.86, 67525.77)}%। केंद्र से आने वाला पैसा (करों में हिस्सा + अनुदान) ₹35,905.74 करोड़, यानी राजस्व प्राप्तियों का {pct(35905.74, 67525.77)}%। विशेष श्रेणी वाला पहाड़ी राज्य होने से केंद्र पर निर्भरता ज़्यादा है।</div>
+
+  <h2 id="vyay">4. पैसा कहाँ जाता है</h2>
+  <p>कुल व्यय <b>₹1,11,703.21 करोड़</b> चार हिस्सों में:</p>
+  <div class="stack" role="img" aria-label={spend.map((r) => `${r.k} ${pct(r.v, TOTAL_E)}%`).join(', ')}>
+    {spend.filter((r) => r.v / TOTAL_E > 0.01).map((r) => <span style={`width:${pct(r.v, TOTAL_E)}%;background:${r.c}`} title={`${r.k}: ${pct(r.v, TOTAL_E)}%`}>{pct(r.v, TOTAL_E)}</span>)}
+  </div>
+  <ul class="legend">{spend.map((r) => <li><i class="dot" style={`background:${r.c}`}></i>{r.k}: <b>₹{inr(r.v)} करोड़</b> ({pct(r.v, TOTAL_E)}%)</li>)}</ul>
+  <h3 id="pratibaddh">प्रतिबद्ध व्यय: वेतन, पेंशन और ब्याज</h3>
+  <p>ये ख़र्च हर हाल में करने पड़ते हैं। बजट के मानक मद-वार विवरण के अनुसार:</p>
+  <div class="table-wrap"><table class="num">
+    <thead><tr><th>मद</th><th>₹ करोड़</th><th>कुल बजट में हिस्सा</th></tr></thead>
+    <tbody>
+      {committed.map((c) => <tr><td>{c.k}</td><td>{inr(c.v)}</td><td>{pct(c.v, TOTAL_E)}%</td></tr>)}
+      <tr class="b"><td>कुल प्रतिबद्ध व्यय</td><td>{inr(committedTotal)}</td><td>{pct(committedTotal, TOTAL_E)}%</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>"कुल पूँजीगत व्यय" ₹46,713.77 करोड़ और "पूँजीगत परिव्यय" ₹18,152.73 करोड़ अलग हैं। पूँजीगत व्यय में ₹28,160.63 करोड़ ऋण वापसी (जिसमें RBI के अल्पकालिक अग्रिम WMA के ₹21,000 करोड़ भी हैं) शामिल है। सड़क, पुल, भवन जैसी नई संपत्ति पर ख़र्च पूँजीगत परिव्यय है। हर ₹100 में कितने पैसे किस काम पर जाते हैं, इसका सिक्का-चार्ट <a href="/gk/uttarakhand-arthvyavastha/#bajat">अर्थव्यवस्था</a> पेज पर है।</div>
+
+  <h2 id="santulan">5. SANTULAN: आठ अक्षर, आठ सिद्धांत</h2>
+  <p>हर अक्षर एक सिद्धांत है। नीचे हर सिद्धांत के कुछ बड़े या परीक्षा-उपयोगी प्रावधान हैं (₹ करोड़)।</p>
+  <div class="santulan">
+    {santulan.map((s) => (
+      <section class="sl">
+        <header><span class="lt">{s.l}</span><b>{s.t}</b></header>
+        <ul>{s.items.map(([n, v]) => <li>{n}<span>₹{v}</span></li>)}</ul>
+      </section>
+    ))}
+  </div>
+  <p class="small">कुछ प्रावधान (जैसे MSME, स्टार्टअप वेंचर फ़ंड) सरकारी सूची में दो सिद्धांतों में दोहराए गए हैं, इसलिए इन्हें जोड़कर कुल न निकालें। योजनाओं का विस्तार: <a href="/gk/uttarakhand-yojanayen/">उत्तराखंड की योजनाएँ</a>। बड़ी परियोजनाएँ: <a href="/gk/uttarakhand-pariyojanayen/">परियोजनाएँ</a> पेज।</p>
+
+  <h2 id="kshetra">6. क्षेत्रवार बड़े प्रावधान</h2>
+  <div class="hbars">
+    {sectors.map(([k, v]) => <div class="hb"><span class="hk">{k}</span><span class="hv"><i style={`width:${((v / secMax) * 100).toFixed(1)}%`}></i><b>₹{v.toLocaleString('en-IN')} करोड़</b></span></div>)}
+  </div>
+  <p>इनके अलावा: सामाजिक सुरक्षा पेंशन लगभग ₹1,327 करोड़, प्रधानमंत्री आवास योजना ग्रामीण ₹298.35 करोड़ और शहरी ₹56.12 करोड़, रोडवेज़ बसों में निःशुल्क यात्रा ₹42 करोड़, LPG सब्सिडी ₹43.03 करोड़, दिव्यांग, तीलू रौतेली आदि पेंशन ₹167.05 करोड़।</p>
+  <p class="small">कुंभ 2027 की तैयारी: <a href="/gk/districts/haridwar/">हरिद्वार ज़िला</a> और <a href="/gk/uttarakhand-varsh-2025-26/">वर्ष 2025-26</a> पेज।</p>
+
+  <h2 id="anupurak">7. अनुपूरक बजट (अक्टूबर 2026)</h2>
+  <ul>
+    <li><b>27 अक्टूबर 2026</b>, गैरसैंण सत्र: ₹7,844.18 करोड़ का अनुपूरक बजट पारित।</li>
+    <li>2026-27 का कुल बजट बढ़कर <b>₹1,19,547.39 करोड़</b>।</li>
+    <li>संविधान का <b>अनुच्छेद 205</b> अनुपूरक अनुदान की व्यवस्था करता है। बजट की पूरी विधायी प्रक्रिया (अनुच्छेद 202 से 207, कटौती प्रस्ताव, गिलोटिन): <a href="/polity/legislative-process-budget/">विधायी प्रक्रिया और बजट</a> अध्याय।</li>
+  </ul>
+
+  <h2 id="shabd">8. ज़रूरी शब्द, आसान भाषा में</h2>
+  <dl class="terms">
+    <dt>राजस्व अधिशेष (रेवेन्यू सरप्लस)</dt><dd>राजस्व प्राप्ति राजस्व व्यय से ज़्यादा। 2026-27: ₹67,525.77 − ₹64,989.44 = ₹2,536.33 करोड़।</dd>
+    <dt>राजकोषीय घाटा (फ़िस्कल डेफ़िसिट)</dt><dd>कुल ख़र्च (ऋण वापसी छोड़कर) और कुल आय (उधार छोड़कर) का अंतर, जिसे नए उधार से भरा जाता है। 2026-27: ₹12,579.70 करोड़, SASCI ऋण छोड़कर।</dd>
+    <dt>प्राथमिक घाटा (प्राइमरी डेफ़िसिट)</dt><dd>राजकोषीय घाटे में से ब्याज भुगतान घटाकर: ₹12,579.70 − ₹7,929.40 = ₹4,650.30 करोड़।</dd>
+    <dt>SASCI (स्पेशल असिस्टेंस टू स्टेट्स फ़ॉर कैपिटल इन्वेस्टमेंट)</dt><dd>केंद्र की योजना, जिसमें राज्यों को पूँजीगत काम के लिए 50 साल का ब्याज-मुक्त ऋण मिलता है।</dd>
+    <dt>WMA (वेज़ एंड मीन्स एडवांस)</dt><dd>RBI से कुछ दिनों के लिए लिया गया अग्रिम, जब ख़ज़ाने में अस्थायी कमी हो। उसी साल लौटाया जाता है, इसलिए प्राप्ति और ऋण वापसी दोनों में ₹21,000 करोड़ दिखता है।</dd>
+    <dt>जेंडर बजट</dt><dd>बजट का वह हिस्सा जो पूरी तरह या आंशिक रूप से महिलाओं के लिए है। 2026-27: ₹19,692.02 करोड़।</dd>
+    <dt>FRBM (फ़िस्कल रिस्पॉन्सिबिलिटी एंड बजट मैनेजमेंट)</dt><dd>राजकोषीय उत्तरदायित्व कानून, जो घाटे और कर्ज़ की सीमा तय करता है। उत्तराखंड का कानून 2005 का है।</dd>
+  </dl>
+
+  <h2 id="jaal">9. परीक्षा के जाल</h2>
+  <div class="box-trap"><strong><span class="tag trap">जाल 1</span></strong>₹1,11,703.21 करोड़ बजट का आकार (कुल व्यय) है, ₹1,10,143.12 करोड़ कुल प्राप्तियाँ हैं और ₹1,19,547.39 करोड़ अनुपूरक के बाद का आकार। प्रश्न में "मूल बजट" लिखा हो तो ₹1,11,703.21 करोड़।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 2</span></strong>वृद्धि <b>{growth}%</b> है, 2025-26 के मूल बजट ₹1,01,175.33 करोड़ से तुलना में। संशोधित अनुमान ₹1,01,611.04 करोड़ से तुलना करें तो वृद्धि {((111703.21 / 101611.04 - 1) * 100).toFixed(2)}% बनती है, इसलिए प्रश्न में आधार वर्ष ध्यान से देखें।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 3</span></strong>SANTULAN बजट 2026-27 का ढाँचा है, GYAN 2025-26 का। दोनों विकल्प में हों तो वर्ष देखें।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 4</span></strong>राजकोषीय घाटा ₹12,579.70 करोड़ <b>SASCI ऋण छोड़कर</b> है। SASCI ऋण जोड़ने पर यह आँकड़ा बड़ा हो जाता है, इसलिए विश्लेषक संस्थाएँ अलग संख्या दिखाती हैं।</div>
+
+  <h2 id="quiz">10. अभ्यास क्विज़ (10 प्रश्न)</h2>
+  <p>ये इस पेज से बने अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</p>
+  <Quiz id="budget-2026-27" title="उत्तराखंड बजट 2026-27 क्विज़" questions={questions} />
+
+  <p class="muted">आगे पढ़ें: <a href="/gk/uttarakhand-arthvyavastha/">उत्तराखंड की अर्थव्यवस्था (GSDP, प्रति व्यक्ति आय)</a> · <a href="/gk/uttarakhand-varsh-2025-26/">वर्ष 2025-26 की समीक्षा</a> · <a href="/polity/legislative-process-budget/">बजट की विधायी प्रक्रिया</a> · <a href="/current-affairs/">रोज़ के करेंट अफेयर्स</a></p>
+
+  <h2 id="srot">स्रोत</h2>
+  <ol class="sources">
+    <li>बजट निदेशालय, उत्तराखंड सरकार: बजट 2026-27 के सभी दस्तावेज़: <a href={BAG_PAGE} rel="nofollow noopener" target="_blank">budget.uk.gov.in</a></li>
+    <li>बजट निदेशालय: "बजट एक नजर में" (Budget at a Glance) 2026-27, विधानसभा में रखा गया रूप: <a href={BAG_PDF} rel="nofollow noopener" target="_blank">PDF</a>। सभी आय-व्यय, घाटा, प्राप्तियों का ब्योरा और मानक मद-वार व्यय।</li>
+    <li>सरकार का बजट-दिवस वक्तव्य (9 मार्च 2026), SANTULAN के प्रावधान और क्षेत्रवार आँकड़े, जैसा प्रकाशित: <a href="https://www.satyawani.com/2026/03/Bharadisen-Budget-2026-presented-by-CM-Dhami.html" rel="nofollow noopener" target="_blank">सत्यवाणी</a></li>
+    <li>Garhwal Post (9 मार्च 2026): बजट ₹1,11,703.21 करोड़, भराड़ीसैंण: <a href="https://garhwalpost.in/?p=101507" rel="nofollow noopener" target="_blank">garhwalpost.in</a>। Asianet/ANI: पहली बार सत्र के पहले दिन बजट: <a href="https://newsable.asianetnews.com/india/uttarakhand-budget-202627-cm-dhami-unveils-rs-111-lakh-crore-plan-articleshow-x23dfzo" rel="nofollow noopener" target="_blank">asianetnews.com</a>। SANTULAN ढाँचा: <a href="https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles" rel="nofollow noopener" target="_blank">ANI</a></li>
+    <li>Devdiscourse/ANI (27 अक्टूबर 2026): अनुपूरक बजट ₹7,844.18 करोड़, कुल ₹1,19,547.39 करोड़: <a href="https://www.devdiscourse.com/article/headlines/3998049-uttarakhand-state-budget-expands-to-rs-119-lakh-crore-major-boost-for-farmers-infrastructurelocal-bodies" rel="nofollow noopener" target="_blank">devdiscourse.com</a></li>
+  </ol>
+</Article>
+
+<style>
+  .keypoints { background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 1px solid #fcd34d; border-radius: 16px; padding: 14px 20px; }
+  .keypoints h2 { margin-top: 0; color: #92400e; font-size: 1.1rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 22px; counter-reset: j; }
+  .jump a { border: 1px solid #fcd34d; border-radius: 999px; padding: 4px 12px 4px 6px; font-size: .85rem; text-decoration: none; background: #fff; color: #78350f; }
+  .jump a::before { counter-increment: j; content: counter(j); display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 6px; border-radius: 50%; background: #b45309; color: #fff; font-size: .72rem; }
+  h2[id] { scroll-margin-top: 130px; margin-top: 2.2em; padding: 8px 14px; border-radius: 10px; background: linear-gradient(90deg, #fef3c7, transparent 85%); border-left: 5px solid #b45309; color: #78350f; }
+  h3[id], figure[id] { scroll-margin-top: 130px; }
+  h3[id] { color: #92400e; }
+  .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0; }
+  .stat-grid div { background: #fff; border: 1px solid var(--line, #e5e7eb); border-top: 4px solid #b45309; border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, .06); }
+  .stat-grid b { display: block; font-size: 1.15rem; color: #78350f; }
+  .stat-grid span { font-size: .85rem; color: #57534e; }
+  .asset { margin: 18px 0; }
+  .asset img { width: 100%; height: auto; border-radius: 14px; border: 1px solid #fcd34d; }
+  .asset figcaption, .chart figcaption { font-size: .85rem; color: #57534e; margin-top: 6px; }
+  table.num td:not(:first-child), table.num th:not(:first-child) { text-align: right; white-space: nowrap; }
+  table.num td.t { text-align: left; white-space: normal; font-size: .88rem; }
+  table.num tr.b td { font-weight: 700; background: #fffbeb; }
+  .chart svg { width: 100%; height: auto; max-width: 640px; display: block; }
+  .chart .grid { stroke: #e7e5e4; }
+  .chart .ax { font-size: 11px; fill: #57534e; }
+  .chart .ax.s { font-size: 9.5px; }
+  .chart .vl { font-size: 11px; font-weight: 700; fill: #78350f; }
+  .chart .b1, .k1 { fill: #fde68a; background: #fde68a; }
+  .chart .b2, .k2 { fill: #b45309; background: #b45309; }
+  .chart figcaption i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin: 0 4px 0 8px; vertical-align: -1px; }
+  .stack { display: flex; height: 38px; border-radius: 10px; overflow: hidden; margin: 12px 0; }
+  .stack span { display: grid; place-items: center; color: #fff; font-size: .8rem; font-weight: 700; min-width: 0; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+  .legend { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px 16px; }
+  .santulan { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 14px 0; }
+  .sl { border: 1px solid #fcd34d; border-radius: 14px; background: #fff; overflow: hidden; }
+  .sl header { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: #fffbeb; }
+  .sl .lt { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #b45309; color: #fff; font-weight: 800; font-size: 1.2rem; }
+  .sl ul { list-style: none; margin: 0; padding: 6px 12px 10px; font-size: .9rem; }
+  .sl li { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; border-bottom: 1px dashed #f5f5f4; }
+  .sl li span { font-weight: 700; color: #78350f; white-space: nowrap; }
+  .hbars { display: grid; gap: 8px; margin: 14px 0; }
+  .hb { display: grid; grid-template-columns: 190px 1fr; gap: 10px; align-items: center; font-size: .9rem; }
+  .hv { position: relative; background: #f5f5f4; border-radius: 8px; height: 26px; }
+  .hv i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, #f59e0b, #b45309); border-radius: 8px; }
+  .hv b { position: relative; padding-left: 8px; line-height: 26px; font-size: .82rem; color: #1c1917; text-shadow: 0 0 3px #fff; }
+  .terms dt { font-weight: 700; color: #78350f; margin-top: 10px; }
+  .terms dd { margin: 2px 0 0 0; }
+  .sources { font-size: .85rem; line-height: 1.6; }
+  @media (max-width: 640px) {
+    .stat-grid, .santulan, .legend { grid-template-columns: 1fr; }
+    .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    .hb { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
