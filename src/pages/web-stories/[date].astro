@@ -12,6 +12,7 @@ const { date, items } = Astro.props as { date: string; items: Point[] };
 const pts = items.slice().sort((a, b) => b.imp - a.imp).slice(0, 8);
 const quiz = items.filter((p) => p.quiz).slice(0, 3);
 const day = fmtDay(date);
+const weekday = ['रविवार', 'सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार'][new Date(date + 'T00:00:00Z').getUTCDay()];
 const url = `${SITE.url}/web-stories/${date}/`;
 const poster = `${SITE.url}/stories/${date}.jpg`;
 const title = `उत्तराखंड करेंट अफेयर्स ${day}: ${pts.slice(0, 2).map((p) => p.tag).join(', ')}`;
@@ -27,10 +28,13 @@ const schema = {
 const css = `
 amp-story { font-family: 'Noto Sans Devanagari', sans-serif; color: #fff; }
 amp-story-page { background: linear-gradient(170deg, #0b3a20 0%, #14532d 55%, #052e16 100%); }
-.pad { padding: 64px 26px 40px; display: flex; flex-direction: column; justify-content: flex-end; }
-.top { justify-content: flex-start; }
+.pad { padding: 56px 24px 32px; align-content: center; }
+.top { align-content: start; }
+.end { align-content: end; }
+.mt { margin-top: 14px; }
+.chip, .logo-row { justify-self: start; max-width: 100%; }
 .brand { font-size: 15px; color: #bbf7d0; font-weight: 600; letter-spacing: .2px; }
-.chip { display: inline-block; align-self: flex-start; background: #c2410c; color: #fff; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; }
+.chip { display: inline-block; background: #c2410c; color: #fff; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; }
 h1 { font-size: 36px; line-height: 1.25; margin: 0 0 8px; }
 h2 { font-size: 27px; line-height: 1.3; margin: 0 0 12px; color: #fde68a; }
 p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
@@ -41,6 +45,13 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
 .src { font-size: 13px; color: #a7f3d0; margin-top: 6px; }
 .q { background: #fff; color: #14532d; border-radius: 16px; padding: 16px; font-size: 20px; line-height: 1.5; font-weight: 600; }
 .a { background: #fde68a; color: #422006; border-radius: 14px; padding: 12px 16px; margin-top: 14px; font-size: 19px; font-weight: 700; }
+.cover-art svg { width: 100%; height: 100%; display: block; }
+.logo-row { display: flex; align-items: center; gap: 10px; }
+.logo-row b { display: block; font-size: 20px; }
+.logo-row small { display: block; font-size: 13px; color: #bbf7d0; }
+.big { font-size: 40px; line-height: 1.2; margin: 0 0 6px; }
+.meta { font-size: 15px; color: #d1fae5; margin: 0 0 14px; }
+.topics { list-style: none; padding: 0; margin: 0; font-size: 16px; line-height: 1.7; color: #e7e5e4; }
 .shade { background: linear-gradient(to bottom, rgba(5,46,22,0) 35%, rgba(5,46,22,.85) 100%); }
 .cta { background: #fff; color: #14532d; border-radius: 16px; padding: 18px; }
 .cta b { display: block; font-size: 22px; margin-bottom: 6px; }
@@ -66,8 +77,26 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
 <body>
   <amp-story standalone="" title={title} publisher={SITE.name} publisher-logo-src={`${SITE.url}/icon-192.png`} poster-portrait-src={poster}>
     <amp-story-page id="cover">
-      <amp-story-grid-layer template="fill">
-        <amp-img src={poster} width="720" height="960" layout="fill" alt={`उत्तराखंड करेंट अफेयर्स ${day}`}></amp-img>
+      <amp-story-grid-layer template="fill" class="cover-art">
+        <svg viewBox="0 0 720 960" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3a20" /><stop offset=".6" stop-color="#14532d" /><stop offset="1" stop-color="#052e16" /></linearGradient>
+          <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbbf24" /><stop offset="1" stop-color="#f97316" /></linearGradient></defs>
+          <rect width="720" height="960" fill="url(#bg)" />
+          <circle cx="520" cy="300" r="90" fill="url(#sun)" opacity=".45" />
+          <path d="M0 420 L120 300 L200 360 L330 230 L440 330 L560 260 L720 380 L720 520 L0 520 Z" fill="#1f7a45" opacity=".55" />
+          <path d="M330 230 L356 256 L344 254 L330 270 L318 254 L304 256 Z" fill="#ecfdf3" opacity=".85" />
+          <path d="M0 500 L150 400 L280 470 L420 390 L560 460 L720 410 L720 960 L0 960 Z" fill="#0b3a20" opacity=".55" />
+        </svg>
+      </amp-story-grid-layer>
+      <amp-story-grid-layer template="vertical" class="pad top">
+        <div class="logo-row"><amp-img src={`${SITE.url}/icon-192.png`} width="44" height="44" alt=""></amp-img><div><b>पहाड़ परीक्षा</b><small>pahadpariksha.in</small></div></div>
+        <span class="chip mt">दैनिक करेंट अफेयर्स</span>
+      </amp-story-grid-layer>
+      <amp-story-grid-layer template="vertical" class="pad end">
+        <h1 class="big" animate-in="fly-in-bottom">उत्तराखंड करेंट अफेयर्स</h1>
+        <div class="date">{day}</div>
+        <p class="meta">{weekday} · {items.length} परीक्षा बिंदु · UKSSSC · UKPSC</p>
+        <ul class="topics">{pts.slice(0, 4).map((p) => <li>• {clip(p.tag || p.fact, 30)}</li>)}</ul>
       </amp-story-grid-layer>
     </amp-story-page>
 
