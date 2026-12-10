@@ -30,7 +30,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
     <div class="ex-meta">
       <span aria-live="polite"><b id="ex-count">{ARTICLES.length}</b> / {ARTICLES.length} अनुच्छेद, पढ़े: <b id="ex-done">0</b></span>
       <span class="ex-opts">
-        <label><input type="checkbox" id="ex-beg" /> सिर्फ़ आसान बातें दिखाएँ</label>
+        <label><input type="checkbox" id="ex-beg" /> सिर्फ़ बुनियादी बातें दिखाएँ</label>
         <label><input type="checkbox" id="ex-unread" /> केवल अपठित</label>
         <button type="button" class="chip" id="ex-open">सब खोलें</button>
       </span>
@@ -46,7 +46,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
           <span class={`lv ${a.lvl}`}>{LEVELS[a.lvl]}</span>{isMains(a) && a.lvl !== 'mains' && <span class="lv mains">मुख्य</span>}
         </summary>
         <div class="ex-body">
-          <h3 class="exh">आसान भाषा में</h3>
+          <h3 class="exh">मतलब</h3>
           <p set:html={a.s} />
           {a.cl && (<div class="adv-only"><h3 class="exh">खंड-दर-खंड</h3><ul>{a.cl.map((c) => <li set:html={c} />)}</ul></div>)}
           {a.uk && (<><h3 class="exh">उत्तराखंड में उदाहरण</h3><p class="ukb" set:html={a.uk} /></>)}
