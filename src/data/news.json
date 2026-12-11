@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-11T06:42:02.176Z",
+ "updated": "2026-12-11T09:22:00.719Z",
  "items": [
+  {
+   "id": "023a15b86e0b",
+   "title": "UKPSC Hindi Lecturer DV List 2026: उत्तराखंड हिंदी लेक्चरर डॉक्यूमेंट वेरिफिकेशन लिस्ट Pdf जारी",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMG51R1drTDdqZGtfLUF5VEUxdzVKQlVuYzYxc0VLaVRuNTBGcExBXy1ITUV5V0V3M0pDNS1oYlVLdUh0aDNhdXdSQlZqYVMyVFg0VTBDODdNZGxPeVZfbjZnSzRTbkJSQXUwTFpKUElkMHFJU1B0dnZpS2d0TzlHUFdSWXhTUUJadko0NDFmQmYzblNrMFVlb0RnRlhlQTA1QW9SQ21HMEtlaHM4aFVHb2UtZDBGMEdoOFU2ZnRfeFpCU09HTUp4ZnItZ9IB0gFBVV95cUxQODJydWpPY3FwV3pyNFBVU2JmUEo2UzluTGFpbmI2bnVWWGlmZFpUNDg2LUtjUXVPQjAzNmlCLVluWGZMTWxuaUZIcS0taVVzN2UzVWxDemduNEMzTFgwVXF6TWVDM2RRcDRrSVRWcHFGRjJqc2VxVHFuRUdsTXN4RXZ1aEo1UU5BMWRuQ1VyNzZFUE1VNEZVejBvNjQwYkdkNjN4b1VnNVc4d1RVY3psWkVmX1JrYVpxTjRNMXdVLVRNQXlTR0JtWVNLWUlvWWk0bkE?oc=5",
+   "source": "Jagran Josh",
+   "published": "2026-12-11T08:43:40.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-11T09:21:57.301Z"
+  },
+  {
+   "id": "2f1544ba0cfe",
+   "title": "Haridwar Set For 21-Km Pod Taxi Network As Uttarakhand Invites Global Bids For Rs 2,304 Crore Project",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVA0X0hFTjNtTkdydmNSWWNERUhqWDdYeUxVdDdhTkd6dmhIdERZWm50SHVWazlQUlVoU2VYWVJoSHVtdHdyMy1GMHZMb0pVa1lab0dvUFRoaFR3aDF3LS14VVhVUDVrWUJtTUJwb0lOT1RNMU9iMTYtMjlEa241ZzJoSU15dWRNcHN0bHBWMnM1STJxejNnY1BlRzRxRE9kUzJOOHByYnlTYU5aNFg3S2Z2SWxHWkZBS3lzb0JnTlRBZHBtS1B2ZmsyZFMxeTVsbTN0TWFn0gHmAUFVX3lxTE8zRWhJUlF5RlctYUY4d2RHNWw3V1hMLVZJM0dRcjdJVVlvNWRKcF8zY2hjNUl3NXZ5REowX1MxMEZaQ05xQTV0QlB5dE91d0N5aWJqODRnbXo2a1hQNWJHeVdMZ1gxUnpJcVAwNlltUFpkSTRtbkFqek9sNDF0WmlmQlRCZXJMSHJkTWlhVnRDVmRYY05PTF91MF9VbnRndjB5cDlrT3J1SEVRQ281LVo5ajZBc0VTM05wTF9IMGNTM1dadmtPNnJVM2R4RGc5VUpSZTFGQ3lGUGxRTXpDc0xRLTJ6UmZn?oc=5",
+   "source": "Swarajya",
+   "published": "2026-12-11T08:20:31.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-11T09:21:59.565Z"
+  },
   {
    "id": "f3d3d45c00a0",
    "title": "Bageshwar News: विधेयक महिला सशक्तीकरण की दिशा में अहम कदम",
@@ -85,7 +109,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Panchjanya"
+   ],
    "firstSeen": "2026-12-10T23:31:17.452Z"
   },
   {
@@ -161,7 +187,8 @@
     "ThePrint Hindi",
     "Khabar Fast",
     "Lokmat News Hindi",
-    "News On AIR"
+    "News On AIR",
+    "AajTak"
    ],
    "firstSeen": "2026-12-10T18:35:59.052Z"
   },

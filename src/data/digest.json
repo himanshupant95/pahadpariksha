@@ -1357,7 +1357,10 @@
   "71082cca0380",
   "b16e3ded05dc",
   "9ae92cfc8066",
-  "4901aa487e0d"
+  "4901aa487e0d",
+  "a766a6605332",
+  "86ba591f5c6c",
+  "448573b7f33e"
  ],
  "points": [
   {
@@ -1622,6 +1625,40 @@
     "a": "कृष कुमार (काशीपुर)"
    },
    "depth": "article"
+  },
+  {
+   "id": "6bd7c11a2c",
+   "date": "2026-12-10",
+   "fact": "मुख्य सचिव के निर्देशानुसार उत्तराखंड में 31 मई तक सभी नई बिजली लाइनों को अंडरग्राउंड किया जाएगा।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "अंडरग्राउंड बिजली",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में 31 मई तक अंडरग्राउंड होंगी बिजली लाइनें, मुख्य सचिव ने दिये निर्देश",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRllmWDRjZnNfYXBzWFFLUTB2aXBQSzNpT1psR3NOR3VJTWlLcnZRR3ltOFJwMXJtUExEdGxhYzg2N3VfNmtDT1duS2RDUWRGU1VSZmpnaG02bTV2QnNnYUxnb2ZkcW1IMVc3ZlhqeUE1THZzUjdpQlM1TzR1T1dHeGNILVhNc2xDdXdWUkt6T255b2JWM180VzNQdjNYSlE0NEpsbXlwaUJnd9IBrwFBVV95cUxPazExem1KSkk3c3BXdV9rVk8tdXUybFhQY1hqZDgyR1c2WjRJVHFRUzVwbnpLUkJwdGwtU0hIZWNIYUF2R3JORzlSN2V1RnRnb0FXTXFvRFpqRTFaNUpveTBQNDNnbnpHYWpoWDRFdGF5SVBwWDFwQzBrNmZUVHFKTEdUbUVIcXEtNjF3OFhVR2loMFFNcWtzMWVrM3hhaFdtaDFMWWJiMmYxMVVCRnVV?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-11T09:22:22.040Z",
+   "details": [
+    {
+     "k": "समय सीमा",
+     "v": "31 मई तक पूरा करना है"
+    },
+    {
+     "k": "परिभाषा",
+     "v": "भूमिगत विद्युत लाइनों में केबल को जमीन के नीचे स्थापित किया जाता है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्य सचिव के निर्देशानुसार उत्तराखंड में सभी नई बिजली लाइनों को 31 मई तक भूमिगत किया जाएगा।",
+   "quiz": {
+    "q": "नई बिजली लाइनों के अंडरग्राउंडिंग का अंतिम दिन कौन सा है?",
+    "a": "31 मई"
+   },
+   "depth": "headlines"
   },
   {
    "id": "2410e333f6",
@@ -10476,5 +10513,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-10T18:38:40.218Z"
+ "updated": "2026-12-11T09:22:52.144Z"
 }
