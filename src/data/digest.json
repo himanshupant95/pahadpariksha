@@ -1408,12 +1408,27 @@
   {
    "id": "8a7965eb0a",
    "date": "2026-12-11",
-   "fact": "उत्तराखंड ने 21 किमी का पोड टैक्सी नेटवर्क परियोजना के लिए वैश्विक बोली आमंत्रित की, कुल लागत ₹2,304 करोड़ निर्धारित की गई।",
+   "fact": "हरिद्वार में 'हरिद्वार दर्शन' पॉड टैक्सी (पर्सनल रैपिड ट्रांज़िट) परियोजना के लिए उत्तराखंड मेट्रो रेल कॉर्पोरेशन (UKMRC) ने ₹2,303.64 करोड़ की अंतरराष्ट्रीय निविदा जारी की।",
    "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "पॉड टैक्सी परियोजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "imp": 3,
+   "tag": "हरिद्वार पॉड टैक्सी",
+   "model": "manual-review",
    "refs": [
+    {
+     "title": "Haridwar Pod Taxi: हरिद्वार में चलेगी पॉड टैक्सी, 2304 करोड़ रुपये का टेंडर जारी",
+     "link": "https://www.timesnowhindi.com/cities/haridwar-pod-taxi-project-2304-crore-tender-issued-check-routes-stations-and-latest-updates-article-156654276",
+     "source": "Times Now Hindi"
+    },
+    {
+     "title": "UKMRC Floats ₹2,303 Cr Tender for Haridwar Pod Taxi Project Under PPP Model",
+     "link": "https://metrorailnews.in/haridwar-pod-taxi-tender-ukmrc-ppp-model/",
+     "source": "Metro Rail News"
+    },
+    {
+     "title": "Haridwar’s PRT System Receives No Bids for PPP Contract",
+     "link": "https://themetrorailguy.com/2023/09/01/haridwars-prt-system-receives-no-bids-for-ppp-contract/",
+     "source": "The Metro Rail Guy"
+    },
     {
      "title": "Haridwar Set For 21-Km Pod Taxi Network As Uttarakhand Invites Global Bids For Rs 2,304 Crore Project",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVA0X0hFTjNtTkdydmNSWWNERUhqWDdYeUxVdDdhTkd6dmhIdERZWm50SHVWazlQUlVoU2VYWVJoSHVtdHdyMy1GMHZMb0pVa1lab0dvUFRoaFR3aDF3LS14VVhVUDVrWUJtTUJwb0lOT1RNMU9iMTYtMjlEa241ZzJoSU15dWRNcHN0bHBWMnM1STJxejNnY1BlRzRxRE9kUzJOOHByYnlTYU5aNFg3S2Z2SWxHWkZBS3lzb0JnTlRBZHBtS1B2ZmsyZFMxeTVsbTN0TWFn0gHmAUFVX3lxTE8zRWhJUlF5RlctYUY4d2RHNWw3V1hMLVZJM0dRcjdJVVlvNWRKcF8zY2hjNUl3NXZ5REowX1MxMEZaQ05xQTV0QlB5dE91d0N5aWJqODRnbXo2a1hQNWJHeVdMZ1gxUnpJcVAwNlltUFpkSTRtbkFqek9sNDF0WmlmQlRCZXJMSHJkTWlhVnRDVmRYY05PTF91MF9VbnRndjB5cDlrT3J1SEVRQ281LVo5ajZBc0VTM05wTF9IMGNTM1dadmtPNnJVM2R4RGc5VUpSZTFGQ3lGUGxRTXpDc0xRLTJ6UmZn?oc=5",
@@ -1423,128 +1438,122 @@
    "added": "2026-12-11T18:37:10.888Z",
    "details": [
     {
-     "k": "स्थान",
-     "v": "परियोजना हरिद्वार शहर में लागू होगी"
+     "k": "नेटवर्क",
+     "v": "21.08 किमी लंबा चालक-रहित नेटवर्क, 3 कॉरिडोर और 21 स्टेशन"
     },
     {
-     "k": "हरिद्वार का महत्व",
-     "v": "हरिद्वार गंगा किनारे स्थित प्रमुख हिन्दू तीर्थस्थल है",
+     "k": "मॉडल",
+     "v": "सार्वजनिक-निजी भागीदारी (PPP), डिज़ाइन-बिल्ड-फ़ाइनेंस-ऑपरेट-ट्रांसफ़र (DBFOT)"
+    },
+    {
+     "k": "निविदा",
+     "v": "UKMRC की वेबसाइट पर 8 दिसंबर 2026 को सूचना जारी, प्री-बिड बैठक 16 दिसंबर, बोली की अंतिम तिथि 4 जनवरी 2027"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "इस परियोजना के लिए 2023 में ₹1,328.59 करोड़ की निविदा पर कोई बोली नहीं आई थी",
      "t": "g"
     }
    ],
-   "sum": "उत्तराखंड ने हरिद्वार में 21 किमी लंबा पॉड टैक्सी नेटवर्क बनाने के लिए वैश्विक बोली आमंत्रित की, परियोजना की लागत 2,304 करोड़ रुपये निर्धारित की गई।",
+   "sum": "UKMRC ने हरिद्वार की 21.08 किमी, 21 स्टेशनों वाली 'हरिद्वार दर्शन' पॉड टैक्सी परियोजना (₹2,303.64 करोड़, PPP) के लिए अंतरराष्ट्रीय बोलियाँ माँगीं।",
    "quiz": {
-    "q": "हरिद्वार में प्रस्तावित पॉड टैक्सी नेटवर्क की लंबाई कितनी है?",
-    "a": "21 किमी"
+    "q": "'हरिद्वार दर्शन' पॉड टैक्सी परियोजना किस संस्था द्वारा विकसित की जा रही है?",
+    "a": "उत्तराखंड मेट्रो रेल कॉर्पोरेशन (UKMRC)"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
-   "id": "94dda9307c",
+   "id": "hsta11dec26",
    "date": "2026-12-11",
-   "fact": "उत्तराखंड विधानसभा ने परिसीमन बिल पारित किया और महिलाओं के लिए 33 % आरक्षण का प्रस्ताव मंजूर किया।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "परिसीमन बिल",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand Assembly: उत्तराखंड विधानसभा में परिसीमन और महिलाओं को 33 फीसदी आरक्षण का प्रस्ताव पास",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjY0SVBVVnlpVDJGa2VWUWRBdk8zdzZDajhtZlFtS1hSbHZjdUV3N25oekhYVzYtNmk0THRkZW1sazV0c1VrSzR6c1laZ1BSdWF2SlRTblNYNWlxdFRiWnlCMHgxa04wYlNvVXZEMm9IcDZneXlIb0VjbGpZM0ZYdTVraEFIY1ozMVgydktZeGxXOG9yV3ZTclk0UnJNTjZCM1gyT2QzOWNsMVJkbVFUYkt1SFZRQ3VjV3doU2VBeHZEM1YxQVZuWlR0WktWRkV5Yjd3emxDc1BINGpkNjFUUDVlbDcxRFlOcy1LZDQzSmxnX1lpbDJwN3NLUlFlTlXSAf8BQVVfeXFMTnI2NElQVVZ5aVQyRmtlVlFkQXZPM3c2Q2o4bWZRbUtYUmx2Y3VFdzduaHpIWFc2LTZpNEx0ZGVtbGs1dHNVa0s0enNZWmdQUnVhdkpUU25TWDVpcXRUYlp5QjB4MWtOMGJTb1V2RDJvSHA2Z3l5SG9FY2xqWTNGWHU1a2hBSGNaMzFYMnZLWXhsVzhvcld2U3JZNFJyTU42QjNYMk9kMzljbDFSZG1RVGJLdUhWUUN1Y1d3aFNlQXh2RDNWMUFWblpUdFpLVkZFeWI3d3psQ3NQSDRqZDYxVFA1ZWw3MURZTnMtS2Q0M0psZ19ZaWwycDdzS1JRZU5V?oc=5",
-     "source": "Asianet News Hindi"
-    },
-    {
-     "title": "Uttarakhand ratifies delimitation Bill, but Assembly debate exposes hills vs plains fault lines",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbWFRZTRTSkNpWWVRaXo4aHU0OWY4c0hzYkdkdGt6dWU5eDZvVFR0V2wwMF9YbnhnRHV2eU02WG9qNGxjQVBSekxXTmJEUmtIVDdpYTBHbmE5WUlwbk5LaWZJNGx6bTRjZjFRRFJnUFdlalk3Z2htd1NrWGVWSHBuZnBqSXlzcjUwTkVaNEtRZW5MYkJxa25zNjZBbTdiZGNGNU5BcFd1UUJiV0RGLV9IczllYVJ3ZS16NkpkTGcxbnh5bGhiRmkxWmxxa01iTXk2NlUw0gHaAUFVX3lxTE43TTJJbDN0dXJfR191TEwza0ZDNUNxNkdIckxZTFZRUFlpMUNEWjRuMFAyN2ttM0ZfTTkxQW5Mcy1TOUhIMXBJeEZtZFMwenJIY1A3RmszRVJtYk9wSW8wd05UcFhvMUVmb2JzSVVYTks3UzJ2WVZVcmFxOEdwSFVjS3FzYnJyNzVSRHB1UWVjQUY4eXpzdTluUUJFNlNHdGdVTUswMmMtUGpubndtamNrU05EMlc1SWZtamlkTnJ2aVlCeFhqVzdTYXZGX2xJbXZDMjlDd3hsTVR3?oc=5",
-     "source": "The Indian Express"
-    }
-   ],
-   "added": "2026-12-11T18:37:10.888Z",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "राष्ट्रीय हस्तशिल्प पुरस्कार 2025",
+   "fact": "राष्ट्रपति द्रौपदी मुर्मु ने खटीमा की थारू शिल्पकार सरिता राणा और देहरादून के डिज़ाइनर अश्वनी शर्मा को मूंज घास शिल्प के लिए राष्ट्रीय हस्तशिल्प पुरस्कार 2025 (डिज़ाइन नवाचार) प्रदान किया।",
    "details": [
     {
-     "k": "सत्र",
-     "v": "विशेष सत्र में मंजूर"
+     "k": "समारोह",
+     "v": "11 दिसंबर 2026, डॉ. आंबेडकर अंतरराष्ट्रीय केंद्र, नई दिल्ली; आयोजक वस्त्र मंत्रालय (राष्ट्रीय हस्तशिल्प सप्ताह 8-14 दिसंबर)"
     },
     {
-     "k": "संविधान संशोधन",
-     "v": "132वें संविधान संशोधन बिल का हिस्सा",
-     "t": "g"
+     "k": "शिल्पकार",
+     "v": "सरिता राणा, गाँव ऊँची महुवट, खटीमा (ऊधम सिंह नगर); शिल्प दादी और माँ से सीखा, 2015 से मूंज उत्पाद बना रही हैं"
+    },
+    {
+     "k": "मूंज",
+     "v": "सरकंडा (वैज्ञानिक नाम सैकरम मुंजा), नदी किनारे उगने वाली घास; इसकी बुनाई थारू समुदाय का पारंपरिक काम है"
     }
    ],
-   "sum": "उत्तराखंड विधानसभा ने परिसीमन बिल पारित किया और महिलाओं के लिए 33 % आरक्षण का प्रस्ताव विशेष सत्र में मंजूर किया।",
+   "sum": "मूंज घास शिल्प में डिज़ाइन नवाचार के लिए खटीमा की सरिता राणा और अश्वनी शर्मा को राष्ट्रपति ने 11 दिसंबर को राष्ट्रीय हस्तशिल्प पुरस्कार 2025 दिया।",
    "quiz": {
-    "q": "उत्तराखंड विधानसभा ने महिलाओं के लिए कितने प्रतिशत आरक्षण का प्रस्ताव मंजूर किया",
-    "a": "33 %"
+    "q": "राष्ट्रीय हस्तशिल्प पुरस्कार 2025 पाने वाली सरिता राणा किस शिल्प से जुड़ी हैं?",
+    "a": "मूंज घास शिल्प"
    },
-   "depth": "headlines"
+   "refs": [
+    {
+     "title": "National Handicrafts Awards 2025: final list of awardees (Office of DC Handicrafts, Ministry of Textiles)",
+     "link": "https://indian.handicrafts.gov.in/users/filedownload/Q2lyY3VsYXJzLzIwMjYtMTAtMTQtMjEwODU1LTY0dWhtLUZJTkFMLUxJU1QtT0YtQVdBUkRFRVMtRk9SLVRIRS1ZRUFSLTIwMjUucGRm",
+     "source": "वस्त्र मंत्रालय"
+    },
+    {
+     "title": "Uttarakhand's Sarita Rana Wins National Award For Tharu Moonj Grass Craft",
+     "link": "https://www.etvbharat.com/en/bharat/sarita-rana-khatima-uttarakhand-artisan-national-handicrafts-award-2025-for-tharu-moonj-baskets-enn26120902961",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "उत्तराखंड की सरिता राणा और अश्विनी को राष्ट्रपति ने किया सम्मानित, मिला राष्ट्रीय हस्तशिल्प पुरस्कार",
+     "link": "https://frontnewsnetwork.com/uttarakhand-sarita-rana-ashwini-national-handicrafts-award-2025/",
+     "source": "FNN"
+    }
+   ],
+   "depth": "article",
+   "model": "manual-review",
+   "added": "2026-12-12T04:00:00.000Z"
   },
   {
    "id": "1405eb4f42",
    "date": "2026-12-11",
-   "fact": "पदक विजेता 132 उत्तराखंड के खिलाड़ियों को सरकारी नौकरी की सुविधा के लिए आउट‑ऑफ़‑टर्न नियुक्ति का मार्ग खुला।",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 2,
-   "tag": "खेलियों को सरकारी नौकरी",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "fact": "उत्तराखंड शासन ने खेल नीति के तहत राष्ट्रीय और अंतरराष्ट्रीय प्रतियोगिताओं के 132 पदक विजेता खिलाड़ियों को सरकारी विभागों में आउट ऑफ टर्न नियुक्ति देने को मंज़ूरी दी।",
+   "cat": "खेल",
+   "imp": 3,
+   "tag": "खिलाड़ियों को आउट ऑफ टर्न नौकरी",
+   "model": "manual-review",
    "refs": [
     {
      "title": "उत्तराखंड: पदक विजेता 132 खिलाड़ियों के लिए सरकारी नौकरी का रास्ता साफ, आउट ऑफ टर्न मिलेगी नियुक्ति",
      "link": "https://www.amarujala.com/dehradun/uttarakhand-approves-government-jobs-for-132-medal-winning-athletes-under-state-sports-policy-2026-12-11",
      "source": "Amar Ujala"
+    },
+    {
+     "title": "राष्ट्रीय-अंतरराष्ट्रीय पदक विजेता खिलाड़ियों को आउट ऑफ टर्न सरकारी नौकरी का अवसर, विज्ञप्ति जारी",
+     "link": "https://devbhumiemedia.com/opportunity-of-out-of-turn-government-job-to-national-and-international-medal-winning-players-notification-issued/",
+     "source": "Dev Bhumi E-Media"
     }
    ],
    "added": "2026-12-11T18:37:10.888Z",
    "details": [
     {
-     "k": "निर्देशकर्ता",
+     "k": "आदेश",
      "v": "मुख्य सचिव आनंद बर्द्धन ने आदेश जारी किए"
     },
     {
      "k": "विभाग",
-     "v": "खेल, युवा कल्याण, वन, गृह, परिवहन व माध्यमिक शिक्षा विभागों में"
+     "v": "खेल, युवा कल्याण, वन, गृह, परिवहन और माध्यमिक शिक्षा सहित विभिन्न विभाग"
     },
     {
-     "k": "पिछला प्रदर्शन",
-     "v": "38वें राष्ट्रीय खेलों में उत्तराखंड ने 103 पदक जीते"
+     "k": "पात्रता",
+     "v": "उत्तराखंड का स्थायी निवासी और 25 सितंबर 2021 से 25 सितंबर 2026 के बीच राष्ट्रीय या अंतरराष्ट्रीय पदक; आवेदन 9 अक्टूबर 2026 तक लिए गए थे"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "आउट ऑफ टर्न सेवायोजन का शासनादेश संख्या 728, दिनांक 14 सितंबर 2023; उत्तराखंड ने 38वें राष्ट्रीय खेल (2025) की मेज़बानी कर 103 पदक जीते थे",
+     "t": "g"
     }
    ],
-   "sum": "उत्तराखंड के 132 पदक विजेता खिलाड़ियों को खेल‑सेवा नीति के तहत विभिन्न विभागों में आउट‑ऑफ़‑टर्न सरकारी नौकरी मिल रही है।",
+   "sum": "खेल नीति के तहत उत्तराखंड के 132 पदक विजेता खिलाड़ियों को सरकारी विभागों में आउट ऑफ टर्न नियुक्ति मिलेगी; मुख्य सचिव ने आदेश जारी किए।",
    "quiz": {
-    "q": "कौन से विभागों में पदक विजेता खिलाड़ियों को आउट‑ऑफ़‑टर्न नौकरी दी जाएगी?",
-    "a": "खेल, युवा कल्याण, वन, गृह, परिवहन व माध्यमिक शिक्षा विभागों में"
+    "q": "दिसंबर 2026 में उत्तराखंड शासन ने कितने पदक विजेता खिलाड़ियों को आउट ऑफ टर्न सरकारी नियुक्ति की मंज़ूरी दी?",
+    "a": "132"
    },
-   "depth": "article"
-  },
-  {
-   "id": "fd6829540a",
-   "date": "2026-12-11",
-   "fact": "जनगणना का प्रथम चरण 28 तक पूरा करने का निर्देश उत्तराखंड के जिलों को दिया गया।",
-   "cat": "रिपोर्ट/रैंकिंग",
-   "imp": 2,
-   "tag": "जनगणना प्रथम चरण",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Pauri News: जनगणना का प्रथम चरण 28 तक पूरा करने के निर्देश",
-     "link": "https://www.amarujala.com/uttarakhand/pauri/instructions-to-complete-the-first-phase-of-census-by-28-pauri-news-c-51-1-pri1002-116519-2026-12-11",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-11T18:37:10.888Z",
-   "details": [
-    {
-     "k": "निर्देशकर्ता",
-     "v": "डीएम स्वाति एस भदौरिया ने निर्देश दिए"
-    },
-    {
-     "k": "समीक्षा स्थल",
-     "v": "कलेक्ट्रेट में आयोजित बैठक"
-    },
-    {
-     "k": "उपस्थिति",
-     "v": "एडीएम पीआर चौहान आदि मौजूद रहे"
-    }
-   ],
    "depth": "article"
   },
   {
