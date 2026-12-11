@@ -1360,9 +1360,193 @@
   "4901aa487e0d",
   "a766a6605332",
   "86ba591f5c6c",
-  "448573b7f33e"
+  "448573b7f33e",
+  "002b54435d1c",
+  "1a1021491700",
+  "25f75a5588bd",
+  "06ef80004a9e",
+  "2d106d1d3587",
+  "863dae5d3a2c",
+  "5669d9991744",
+  "fadff65d1c6b",
+  "e99146d3e56e",
+  "222a0cc47a68",
+  "f97b9c8225e9",
+  "e9762c8fac42",
+  "464d0b27dc11",
+  "9c1bc93556d4",
+  "6858ec2057a7",
+  "0f4f8c35b2ee",
+  "61e99e5c9dde",
+  "68cf808ff2df",
+  "6e1809a2596d",
+  "d6389c393fe5",
+  "b4dd5f3a6a15",
+  "c351d25ce6f7",
+  "582a4d5842af",
+  "b791fa59ff74",
+  "8d09a17d08cd",
+  "4adfeef30ede",
+  "f3d3d45c00a0",
+  "e3ec56a4c7ab",
+  "2f1544ba0cfe",
+  "023a15b86e0b",
+  "2b07de7901bc",
+  "32675729f38c",
+  "35b24b4a1397",
+  "4f73b96ba74a",
+  "3f4accc49ea5",
+  "f80c35376f3e",
+  "686c04275d58",
+  "1370735dd5ca",
+  "a6bd3a17ec36",
+  "e3865119441c",
+  "39ff2c02add2",
+  "47bb2bd12f02"
  ],
  "points": [
+  {
+   "id": "8a7965eb0a",
+   "date": "2026-12-11",
+   "fact": "उत्तराखंड ने 21 किमी का पोड टैक्सी नेटवर्क परियोजना के लिए वैश्विक बोली आमंत्रित की, कुल लागत ₹2,304 करोड़ निर्धारित की गई।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "पॉड टैक्सी परियोजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar Set For 21-Km Pod Taxi Network As Uttarakhand Invites Global Bids For Rs 2,304 Crore Project",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVA0X0hFTjNtTkdydmNSWWNERUhqWDdYeUxVdDdhTkd6dmhIdERZWm50SHVWazlQUlVoU2VYWVJoSHVtdHdyMy1GMHZMb0pVa1lab0dvUFRoaFR3aDF3LS14VVhVUDVrWUJtTUJwb0lOT1RNMU9iMTYtMjlEa241ZzJoSU15dWRNcHN0bHBWMnM1STJxejNnY1BlRzRxRE9kUzJOOHByYnlTYU5aNFg3S2Z2SWxHWkZBS3lzb0JnTlRBZHBtS1B2ZmsyZFMxeTVsbTN0TWFn0gHmAUFVX3lxTE8zRWhJUlF5RlctYUY4d2RHNWw3V1hMLVZJM0dRcjdJVVlvNWRKcF8zY2hjNUl3NXZ5REowX1MxMEZaQ05xQTV0QlB5dE91d0N5aWJqODRnbXo2a1hQNWJHeVdMZ1gxUnpJcVAwNlltUFpkSTRtbkFqek9sNDF0WmlmQlRCZXJMSHJkTWlhVnRDVmRYY05PTF91MF9VbnRndjB5cDlrT3J1SEVRQ281LVo5ajZBc0VTM05wTF9IMGNTM1dadmtPNnJVM2R4RGc5VUpSZTFGQ3lGUGxRTXpDc0xRLTJ6UmZn?oc=5",
+     "source": "Swarajya"
+    }
+   ],
+   "added": "2026-12-11T18:37:10.888Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "परियोजना हरिद्वार शहर में लागू होगी"
+    },
+    {
+     "k": "हरिद्वार का महत्व",
+     "v": "हरिद्वार गंगा किनारे स्थित प्रमुख हिन्दू तीर्थस्थल है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड ने हरिद्वार में 21 किमी लंबा पॉड टैक्सी नेटवर्क बनाने के लिए वैश्विक बोली आमंत्रित की, परियोजना की लागत 2,304 करोड़ रुपये निर्धारित की गई।",
+   "quiz": {
+    "q": "हरिद्वार में प्रस्तावित पॉड टैक्सी नेटवर्क की लंबाई कितनी है?",
+    "a": "21 किमी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "94dda9307c",
+   "date": "2026-12-11",
+   "fact": "उत्तराखंड विधानसभा ने परिसीमन बिल पारित किया और महिलाओं के लिए 33 % आरक्षण का प्रस्ताव मंजूर किया।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "परिसीमन बिल",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Assembly: उत्तराखंड विधानसभा में परिसीमन और महिलाओं को 33 फीसदी आरक्षण का प्रस्ताव पास",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjY0SVBVVnlpVDJGa2VWUWRBdk8zdzZDajhtZlFtS1hSbHZjdUV3N25oekhYVzYtNmk0THRkZW1sazV0c1VrSzR6c1laZ1BSdWF2SlRTblNYNWlxdFRiWnlCMHgxa04wYlNvVXZEMm9IcDZneXlIb0VjbGpZM0ZYdTVraEFIY1ozMVgydktZeGxXOG9yV3ZTclk0UnJNTjZCM1gyT2QzOWNsMVJkbVFUYkt1SFZRQ3VjV3doU2VBeHZEM1YxQVZuWlR0WktWRkV5Yjd3emxDc1BINGpkNjFUUDVlbDcxRFlOcy1LZDQzSmxnX1lpbDJwN3NLUlFlTlXSAf8BQVVfeXFMTnI2NElQVVZ5aVQyRmtlVlFkQXZPM3c2Q2o4bWZRbUtYUmx2Y3VFdzduaHpIWFc2LTZpNEx0ZGVtbGs1dHNVa0s0enNZWmdQUnVhdkpUU25TWDVpcXRUYlp5QjB4MWtOMGJTb1V2RDJvSHA2Z3l5SG9FY2xqWTNGWHU1a2hBSGNaMzFYMnZLWXhsVzhvcld2U3JZNFJyTU42QjNYMk9kMzljbDFSZG1RVGJLdUhWUUN1Y1d3aFNlQXh2RDNWMUFWblpUdFpLVkZFeWI3d3psQ3NQSDRqZDYxVFA1ZWw3MURZTnMtS2Q0M0psZ19ZaWwycDdzS1JRZU5V?oc=5",
+     "source": "Asianet News Hindi"
+    },
+    {
+     "title": "Uttarakhand ratifies delimitation Bill, but Assembly debate exposes hills vs plains fault lines",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbWFRZTRTSkNpWWVRaXo4aHU0OWY4c0hzYkdkdGt6dWU5eDZvVFR0V2wwMF9YbnhnRHV2eU02WG9qNGxjQVBSekxXTmJEUmtIVDdpYTBHbmE5WUlwbk5LaWZJNGx6bTRjZjFRRFJnUFdlalk3Z2htd1NrWGVWSHBuZnBqSXlzcjUwTkVaNEtRZW5MYkJxa25zNjZBbTdiZGNGNU5BcFd1UUJiV0RGLV9IczllYVJ3ZS16NkpkTGcxbnh5bGhiRmkxWmxxa01iTXk2NlUw0gHaAUFVX3lxTE43TTJJbDN0dXJfR191TEwza0ZDNUNxNkdIckxZTFZRUFlpMUNEWjRuMFAyN2ttM0ZfTTkxQW5Mcy1TOUhIMXBJeEZtZFMwenJIY1A3RmszRVJtYk9wSW8wd05UcFhvMUVmb2JzSVVYTks3UzJ2WVZVcmFxOEdwSFVjS3FzYnJyNzVSRHB1UWVjQUY4eXpzdTluUUJFNlNHdGdVTUswMmMtUGpubndtamNrU05EMlc1SWZtamlkTnJ2aVlCeFhqVzdTYXZGX2xJbXZDMjlDd3hsTVR3?oc=5",
+     "source": "The Indian Express"
+    }
+   ],
+   "added": "2026-12-11T18:37:10.888Z",
+   "details": [
+    {
+     "k": "सत्र",
+     "v": "विशेष सत्र में मंजूर"
+    },
+    {
+     "k": "संविधान संशोधन",
+     "v": "132वें संविधान संशोधन बिल का हिस्सा",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड विधानसभा ने परिसीमन बिल पारित किया और महिलाओं के लिए 33 % आरक्षण का प्रस्ताव विशेष सत्र में मंजूर किया।",
+   "quiz": {
+    "q": "उत्तराखंड विधानसभा ने महिलाओं के लिए कितने प्रतिशत आरक्षण का प्रस्ताव मंजूर किया",
+    "a": "33 %"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "1405eb4f42",
+   "date": "2026-12-11",
+   "fact": "पदक विजेता 132 उत्तराखंड के खिलाड़ियों को सरकारी नौकरी की सुविधा के लिए आउट‑ऑफ़‑टर्न नियुक्ति का मार्ग खुला।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "खेलियों को सरकारी नौकरी",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: पदक विजेता 132 खिलाड़ियों के लिए सरकारी नौकरी का रास्ता साफ, आउट ऑफ टर्न मिलेगी नियुक्ति",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-approves-government-jobs-for-132-medal-winning-athletes-under-state-sports-policy-2026-12-11",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-11T18:37:10.888Z",
+   "details": [
+    {
+     "k": "निर्देशकर्ता",
+     "v": "मुख्य सचिव आनंद बर्द्धन ने आदेश जारी किए"
+    },
+    {
+     "k": "विभाग",
+     "v": "खेल, युवा कल्याण, वन, गृह, परिवहन व माध्यमिक शिक्षा विभागों में"
+    },
+    {
+     "k": "पिछला प्रदर्शन",
+     "v": "38वें राष्ट्रीय खेलों में उत्तराखंड ने 103 पदक जीते"
+    }
+   ],
+   "sum": "उत्तराखंड के 132 पदक विजेता खिलाड़ियों को खेल‑सेवा नीति के तहत विभिन्न विभागों में आउट‑ऑफ़‑टर्न सरकारी नौकरी मिल रही है।",
+   "quiz": {
+    "q": "कौन से विभागों में पदक विजेता खिलाड़ियों को आउट‑ऑफ़‑टर्न नौकरी दी जाएगी?",
+    "a": "खेल, युवा कल्याण, वन, गृह, परिवहन व माध्यमिक शिक्षा विभागों में"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "fd6829540a",
+   "date": "2026-12-11",
+   "fact": "जनगणना का प्रथम चरण 28 तक पूरा करने का निर्देश उत्तराखंड के जिलों को दिया गया।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 2,
+   "tag": "जनगणना प्रथम चरण",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pauri News: जनगणना का प्रथम चरण 28 तक पूरा करने के निर्देश",
+     "link": "https://www.amarujala.com/uttarakhand/pauri/instructions-to-complete-the-first-phase-of-census-by-28-pauri-news-c-51-1-pri1002-116519-2026-12-11",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-11T18:37:10.888Z",
+   "details": [
+    {
+     "k": "निर्देशकर्ता",
+     "v": "डीएम स्वाति एस भदौरिया ने निर्देश दिए"
+    },
+    {
+     "k": "समीक्षा स्थल",
+     "v": "कलेक्ट्रेट में आयोजित बैठक"
+    },
+    {
+     "k": "उपस्थिति",
+     "v": "एडीएम पीआर चौहान आदि मौजूद रहे"
+    }
+   ],
+   "depth": "article"
+  },
   {
    "id": "vsrt10dec26",
    "date": "2026-12-10",
@@ -10513,5 +10697,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-11T12:09:11.023Z"
+ "updated": "2026-12-11T18:39:31.619Z"
 }
