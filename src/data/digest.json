@@ -1406,9 +1406,337 @@
   "643608743f01",
   "a3f48b2d5490",
   "6edb3a36894b",
-  "b89e3d84eaef"
+  "b89e3d84eaef",
+  "600cad042a29",
+  "7488867d85f8",
+  "1a4962ca99ba",
+  "cb268d2382b2",
+  "894699ade76f",
+  "c7361e41cc37",
+  "63dab1dde4d9",
+  "e04b5a9b8579",
+  "d37f4bee86a6",
+  "b93bad9e3130",
+  "9e8fadd27b46",
+  "0f20e469a356",
+  "b2402073f710",
+  "79b814b42e5a",
+  "11bb9eaff668",
+  "3a3062e0d710",
+  "1d7c8f0cc819",
+  "23d6ad277cab",
+  "25fd92229980",
+  "4b3b7a013746",
+  "2ecfac657b92",
+  "96845a3a2470",
+  "1a179780317e",
+  "b4c20ca67eec",
+  "316759d089a4",
+  "9c6b5ceb6295",
+  "45d5272826b4",
+  "9d75405b831d",
+  "8c08c5952339",
+  "46a053ea41f9",
+  "7ca402fbb7ee",
+  "1791f1651469"
  ],
  "points": [
+  {
+   "id": "910e281285",
+   "date": "2026-12-12",
+   "fact": "कुंभ मेला में 9.67 करोड़ रुपये की लागत से बन रहा नया मार्ग खुला।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "कुंभ मार्ग",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar News: कुंभ मेला में 9.67 करोड़ से बन रहे मार्ग की पोल खुली",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/the-road-being-built-at-a-cost-of-rs-967-crore-was-exposed-in-the-kumbh-mela-haridwar-news-c-35-1-hrd1018-157751-2026-12-12",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.710Z",
+   "details": [
+    {
+     "k": "काम की प्रगति",
+     "v": "मार्ग का लगभग अस्सी प्रतिशत निर्माण पूरा हो चुका है"
+    },
+    {
+     "k": "मार्ग की शुरुआत",
+     "v": "निर्माण पतंजलि योगपीठ के चरण‑एक से शुरू हुआ"
+    },
+    {
+     "k": "जुड़े गाँव",
+     "v": "अहमदपुर ग्रांट, सहदेवपुर, कासमपुर बूढ़ाहेड़ी आदि गाँवों को जोड़ता है"
+    }
+   ],
+   "sum": "कुंभ मेला‑2027 के लिये पतंजलि योगपीठ से सहदेवपुर‑दिनारपुर‑सुभाषगढ़ तक बन रहा 9.67 करोड़ रुपये का नया मार्ग ग्रामीणों ने घटिया सामग्री के आरोप से विरोध किया।",
+   "depth": "article"
+  },
+  {
+   "id": "dcddc4d52f",
+   "date": "2026-12-12",
+   "fact": "जमरानी बांध में 26 लाख घनमीटर कंक्रीट डालने की योजना स्वीकृत हुई।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "जमरानी बांध",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Nainital News: जमरानी बांध में डाला जाएगा 26 लाख घनमीटर कंक्रीट",
+     "link": "https://www.amarujala.com/uttarakhand/nainital/26-lakh-cubic-meters-of-concrete-will-be-poured-into-the-jamrani-dam-haldwani-news-c-337-1-ha11020-139587-2026-12-12",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "निर्माण अवधि",
+     "v": "32 महीने"
+    },
+    {
+     "k": "ऊँचाई",
+     "v": "150.6 मीटर"
+    },
+    {
+     "k": "लंबाई",
+     "v": "405 मीटर"
+    }
+   ],
+   "sum": "जमरानी बांध परियोजना के लिये 26 लाख घनमीटर कंक्रीट डालने की योजना स्वीकृत हुई, जिससे 32 महीने में 150.6 मीटर ऊँचा, 405 मीटर लंबा बांध बनेगा।",
+   "quiz": {
+    "q": "जमरानी बांध में कुल कितनी मात्रा में कंक्रीट डालने की योजना है",
+    "a": "26 लाख घनमीटर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "4bc54ba381",
+   "date": "2026-12-12",
+   "fact": "उत्तराखंड उच्च न्यायालय ने MBL इन्फ्रास्ट्रक्चर के लिए 84.11 करोड़ रुपये की मध्यस्थता पुरस्कार की पुष्टि की।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "MBL मध्यस्थता",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand High Court Confirms Rs 84.11 Crore Arbitration Award for MBL Infrastructure (NSE:MBLINFRA)",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0F6TDYyV2RyS05FZ3kzcFVmcmJscVY3OHdlcENtSnVVU2hJNUkwN0drYjBURUJxRjA5VHBWcnY4d2EzeEtsTnBZVjBjOXVXd3JSSWpxblNDVU83MHItR29kQ00yOUI3bTRFMGxkZ3FnZE1GaTlxN1RaQW15NUtPWGJ5N1pqbGwzMWtBbXdmaHVwQmdtMnZacFk1M3BJQm43am43TlRzLXNuQXR0YWpJQUxORkUzTGppWUNBTjBXM1h5QlhYOUFhdEhVMm1FTnJhakJZRVlfVHVQRGdwZkE?oc=5",
+     "source": "Kalkine Media"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "भुगतान दायित्व",
+     "v": "सार्वजनिक कार्य विभाग को राशि जमा करनी होगी"
+    },
+    {
+     "k": "कंपनी क्षेत्र",
+     "v": "MBL इन्फ्रास्ट्रक्चर लिमिटेड भारत की बुनियादी ढांचा निर्माण कंपनी है",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "उच्च न्यायालय ने MBL इन्फ्रास्ट्रक्चर के लिये कितनी राशि का मध्यस्थता पुरस्कार पुष्टि किया",
+    "a": "84.11 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "c1bde74ba7",
+   "date": "2026-12-12",
+   "fact": "उत्तराखंड में 'अटल आयुष्मान योजना' के तहत 17 लाख से अधिक रोगियों को मुफ्त इलाज मिला।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "अटल आयुष्मान",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के नागरिकों के लिए संजीवनी बनी 'अटल आयुष्मान योजना', 17 लाख से अधिक मरीजों का हुआ मुफ्त इलाज",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVpTQnZ3TTE0bzBDZWxpQWdHMjZZbmpvLV9oNzNRV2FPVUlObG9NZkZlNlM3S2ZpTVFXelpMY1Zldzd2eUJqcXY1NzBQSndmOEozSlRxLXQxd3RCUzBJVlJkWjhubWNhaEkxcThVVi1GV1NpTnRuQklzZ2UxWVo4Z3RyQ0FvWG0tSkVnVnJsSlJPYlFxQUpJNU8tRFZiSmtNakREbnhKY0tFUDFZcDl6MVRMMm9ORWVXWXE1dlF4LWZ3TDFsemc?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "कुल खर्च",
+     "v": "3400 करोड़ रुपये का खर्च हुआ"
+    },
+    {
+     "k": "गोल्डन कार्ड",
+     "v": "63 लाख गोल्डन कार्ड जारी किए गए"
+    },
+    {
+     "k": "उपचार प्रकार",
+     "v": "कैशलेस इलाज प्रदान किया गया"
+    }
+   ],
+   "sum": "अटल आयुष्मान योजना के तहत उत्तराखंड में 17.36 लाख रोगियों को कैशलेस मुफ्त इलाज मिला, कुल खर्च लगभग 3400 करोड़ रुपये और 63 लाख गोल्डन कार्ड जारी किए गए।",
+   "quiz": {
+    "q": "अटल आयुष्मान योजना के तहत उत्तराखंड में कितने रोगियों को मुफ्त इलाज मिला?",
+    "a": "17.36 लाख"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "0dc2290e17",
+   "date": "2026-12-12",
+   "fact": "उत्तराखंड उच्च न्यायालय ने अंक टाई पर वरिष्ठ उम्मीदवारों को प्राथमिकता देने का आदेश दिया।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "वरिष्ठ प्राथमिकता",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand High Court Upholds Preference To Older Candidates In Appointment After Tie In Marks For Govt...",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZURNNWhDd2JhTEpkeGNtTHBpZGdRTVF1YVBucGt5QWhteHVzV1dXdlB5QzNLd1luWUlZZkltNDVXZ3YtQzFzZ1NZU3JQZWVaV21CQjAzQUFwUVgxdDhVcWs3UVRrNkhGTFgwdzVqYkp1MG1iSHJLSldNTUE1RU92Sk90V1RYZ1p6ejdBQzY0SVJ3b2RwUW1YZ3RPdUV3YXZtV0VvSXVHcUUwSkFYcEVPb1dBLVhCTXFreGxzaUV2eHNwUzRvVDlLR3gtbDhaLW84eG9jVEwzVTJ0Rkhkc1MwN0xiSlBLMHBQT0o5Zk5sdGdrQdIB9wFBVV95cUxNRXhuYnhuenRhekdqZUVObG5obGhGT2d6NDByNkJQYmVSV3gyaTQycWRMMlk1VWwydDhmUVRCQTRyN1Z3ME1oRjI4YlRMdXpiR3BUU2U2S3ZnMUpwZ0FsQy1fcENsYWdYWTMwZ19yejV3R3JhVWEtcDQ0YkVEVnNnZ3AxMjBSRGZzbi12S1BHYkY5VUdnTjRFU0lNY1pFUTBkQk9HRHU1cnNVSkQxNWs2QVFXV1NLOWJ5YzJ3YVBJSHJudm9sN0xFQWpBRTR0SnpYaG9Rd0ZjMHJVc1lYZEJhaUQ1LUU0Ql9vLWF4dGFhVVFMLThUV2JV?oc=5",
+     "source": "Live Law"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "लागू क्षेत्र",
+     "v": "सरकारी नियुक्तियों में"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "2000 में स्थापित",
+     "t": "g"
+    },
+    {
+     "k": "मुख्यालय",
+     "v": "नैनीताल में स्थित",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड उच्च न्यायालय ने अंक टाई होने पर वरिष्ठ उम्मीदवारों को प्राथमिकता देने का आदेश दिया, जिससे सरकारी नियुक्तियों में उम्र के आधार पर चयन होगा।",
+   "quiz": {
+    "q": "अंक टाई होने पर उत्तराखंड उच्च न्यायालय ने किसे प्राथमिकता देने का आदेश दिया?",
+    "a": "वरिष्ठ उम्मीदवारों को"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "b7b5b929f9",
+   "date": "2026-12-12",
+   "fact": "ललित मोहन कुंवर को उत्तराखंड बॉक्सिंग टीम के कोच के रूप में नियुक्त किया गया।",
+   "cat": "नियुक्ति",
+   "imp": 2,
+   "tag": "बॉक्सिंग कोच",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "ललित कुंवर उत्तराखंड बॉक्सिंग टीम के कोच नियुक्त: खेलो इंडिया प्रतियोगिता 12 से 16 दिसंबर तक हैदराबाद में ह...",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZTNKWmtqc0tVUlM0N2tNQVpGaVRKa2FFcm8xQ0U0TVpYaUlrd2l3TEo5VUdTOHBCZXdfUGFwTDhnWUVFSUpOOTVvYy1keE1nLVVEcE9EUHEwbnAzMFRFcmJmWjA2YmxSNnp1bzJ5M2hBUTdUSGEwZTQtajBnY2U0bEpybURjdXFhdlhjQzkyRkFpU3Zia1NnYm1XMF9oVDhxaE1LZW5XZjJROVU4VHdKOUVfUm8tTkZ4UnBieTR2SkxGOEdSdWNGNlkzSmtHYVhvY2fSAdcBQVVfeXFMTU9rQ0ZIdFFhSlc3d291X0hRc2hWamNTUDlqUGFNTzVncFlKc2xqVGRzX21WN3oydFhkOE43ajNkendHRS03ZUxDaVIxZkNrdTYwbml5YjNyOEJzTmQ0cGU2V2FXMlNpajBwXy0tbVh1VmRQalg3WUh5VUF1ajlNMGoxYUltMFVoZUN6SVQ5cHlwMjgzWDhJQWRmcXRQYkI2SDlwakRnTjZwSjloZ2xKS1lJMnFJZlVUeVY2ci10Y0lwRVdnTEViMWFGWm4tUXp5VHg5QmFGdlE?oc=5",
+     "source": "Dainik Bhaskar",
+     "read": "https://www.amarujala.com/uttarakhand/pithoragarh/lalit-mohan-appointed-as-coach-of-the-uttarakhand-boxing-team-pithoragarh-news-c-229-1-shld1007-147848-2026-12-12"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "प्रतिभागी",
+     "v": "राज्य के चार बालक व बालिका बॉक्सर"
+    },
+    {
+     "k": "स्थान",
+     "v": "टनकपुर, चंपावत जिला, उत्तराखंड",
+     "t": "g"
+    }
+   ],
+   "sum": "ललित मोहन कुंवर को खेलो इंडिया प्रतियोगिता के लिए उत्तराखंड बॉक्सिंग टीम के कोच के रूप में नियुक्त किया गया है।",
+   "quiz": {
+    "q": "खेलो इंडिया प्रतियोगिता में उत्तराखंड बॉक्सिंग टीम के कोच के रूप में नियुक्त व्यक्ति कौन हैं?",
+    "a": "ललित मोहन कुंवर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "0b74d1d10d",
+   "date": "2026-12-12",
+   "fact": "14 दिसंबर 2026 को उत्तराखंड में गुरु तेग बहादुर शहीद दिवस के उपलक्ष्य में सार्वजनिक अवकाश घोषित।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "गुरु तेग शहीद दिवस",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में सोमवार को दफ्तर रहेंगे बंद: गुरु तेग बहादुर शहीद दिवस पर 14 दिसंबर को अवकाश, सचिवालय-विधानसभा...",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFNMZENFU1hWOGMzblg0aTdURmh1VTlMSjJKRXBHd1JVQUVpek5BOHUxc0NESmVWU1VqMDh5V25lcHhEVVNRRVhYRExYTDFLUDFLUEVIdTM0cDlXNlJYbXIwNVhUbW1HUnNWWFNHNFJjd3ZWc2VpOXFDS05xY2h0b05HWXZhZmdNcWV4ZVVKMExXMUtsNWZZczFLTDc0c2xZZ1JoNEhHdllnN1h4NGJ0bVFvZlFsRlQ1MGFTR0dVanNZU3ZfZE1VTdIBzgFBVV95cUxNMGxsakJYdGdFYkI5SVAxWnpnWFVtdmkyeF9Hd2ZRSE9Jc0h6dkpDeHdrcWV4dGlyVDFXdTZxX01qNnBhWVJYZFJqbHFsczg1WW9fWlR2M1RNU3FNZldwNmNuc213TzhsbExsVFdXa3h5UndVeHg1aU5hZmxOWUV1M1BqNFQ4RldSWWlNWWtYaVY3YnlFcW8wMU8wbVN0X3lpcURPLXRLaGNadkJJMnl2eFBlZkJoUkxqYm40SjJvTVJRdWZHUkpPbkcxb0Z4Zw?oc=5",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "Uttarakhand Declares Public Holiday on December 14, 2026: Check Office and School Closure Rules",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUmh6R3RFQzNkNml5NV9Yck1vVHZPOF9ISG83Sm5Bb2JNOWI3M05fWVpOZHlhaWczUHBteWpUNmhjX095UkZHd3ZKS0VrTmh5UnQzbmdfS2tjZnIzc3AwalBFaUV3YmxZMHVsX1RXVzE4azZpdzJ0a2JQZnQwdnUyRHY4bE9TQ2duNGtzOEQ4N1VTNGxSMFFjQURZUjNVckdDTnEtMTdWUUJZU2pSQWlZX2JiT3kyTmh6UkJJTTB6ZE5PdEdlZUxfNXpJVnM?oc=5",
+     "source": "Jagran Josh"
+    },
+    {
+     "title": "School holiday on December 14: UP, Uttarakhand schools to remain closed, exams postponed",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTXZfejliRnJjeVB3TVhVREptcjB5RmhmSTJSb1RiM0s3YkNCSnAzeEdjd1FfYkRYTUNHcy1kczlheW5KY0FreVVmMnV2NHlHTkI3RTJkZjBIcVljZW8xN0ZPdHlaRmpael9UX0NCWElHX1dpcXVDaFdVMTFDQ1NXanRmdlk1cFZucE1RM25ZUTM2U2NrTWhnaGFyQWpTb0tnWHUyVEkzbHRiZGpFakxIelc1ZkIyT3ZWTG5rLUxJdVJvRWtmLWJwOTY5VdIB0AFBVV95cUxNQkRwLVlJOS1sWVc1aEROejFNTGRWdVRMTVB5WEpBUUVYYWpXX0ZPTUFGRE9NVU16bjFnNGRid19JNmE5MWxrN1dNSHJGRVdrZWZKSXk2NldtVUxRSjJmM1VudTB4enBtQThEZFFDZm9SZWZtb25mempveTdBMVFhdzU1TkdrUXR3eldhVWo1RHQwRWJLWEdPSkFTRkhMWEVGcDlnOE16QkJOckZOaWNDMEdVM3Y0N3FJcXdKQ2M4Mm1UTmU0a0hDUmVTaVV4bm5n?oc=5",
+     "source": "DNA India"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "प्रभावित संस्थाएँ",
+     "v": "सभी सरकारी कार्यालय, स्कूल, सचिवालय व विधानसभा"
+    },
+    {
+     "k": "इतिहास",
+     "v": "गुरु तेग बहादुर सिख धर्म के दसवें गुरु थे",
+     "t": "g"
+    }
+   ],
+   "depth": "headlines"
+  },
+  {
+   "id": "21113d3d7c",
+   "date": "2026-12-12",
+   "fact": "सीएम धामी ने उत्तराखंड के विकास कार्यों के लिए 19 करोड़ रुपये की मंजूरी दी।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "19 करोड़ विकास",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में विकास कार्यों को रफ्तार: सीएम धामी ने सड़क, पुलिस ढांचे और मंदिरों के सौंदर्यीकरण के लिए दी ₹19 करोड़ की मंजूरी - cm dhami approves 19 cr for uttarakhand development projects",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGpSLVR6VUtmS3ZzU2hmU1E2VFNmbkhzb3d6bmMtRmhaM0d1bTQ0MTJxSzNFblpHRXpkXzIwVGpFVjZMQ0I2UTlkdXF1TVFqVGJCeXFaOURqamRTdS1xcTlLaUh5RWRwdXFiTGRkb3Q0c2pzOExYMkEwN0NTVGNhQjhfeVZuekIzVnNQZzdyRlRqRGppS2xwYk1oLWtRTFVlTXhLa0s4a0JoTE5jSjVsUzZ0ZnY5X2h5LVphVXVtYUc?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-12T18:36:42.711Z",
+   "details": [
+    {
+     "k": "मुख्य क्षेत्र",
+     "v": "सड़क, पुलिस ढांचा, मंदिर सौंदर्यीकरण"
+    },
+    {
+     "k": "अनुमोदक",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "पदभार",
+     "v": "पुष्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री",
+     "t": "g"
+    },
+    {
+     "k": "राजनीतिक दल",
+     "v": "भारतीय जनता पार्टी",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने उत्तराखंड में सड़क, पुलिस ढांचा और मंदिरों के सौंदर्यीकरण जैसे विकास कार्यों के लिये 19 करोड़ रुपये की मंजूरी दी, जिससे बुनियादी ढाँचा सुधरेगा।",
+   "quiz": {
+    "q": "उत्तराखंड में विकास कार्यों के लिए सीएम धामी ने कितनी राशि मंजूर की",
+    "a": "19 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "8a7965eb0a",
    "date": "2026-12-11",
@@ -12326,5 +12654,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-12T12:22:23.398Z"
+ "updated": "2026-12-12T18:39:50.730Z"
 }
