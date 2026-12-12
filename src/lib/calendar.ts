@@ -31,6 +31,8 @@ const MANUAL: (CalEvent & { advt?: string })[] = [
   { id: 'uksssc-87-exam', advt: '87', date: '2027-05-23', title: 'UKSSSC स्नातक स्तरीय 2026: लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/', tentative: true },
   { id: 'uksssc-85-corr', advt: '85', date: '2027-01-04', end: '2027-01-06', title: 'उत्तराखंड पुलिस SI 2026: आवेदन में सुधार', kind: 'correction', source: 'UKSSSC', href: '/exams/uttarakhand-police-si/' },
   { id: 'uksssc-85-exam', advt: '85', date: '2027-04-18', title: 'उत्तराखंड पुलिस SI 2026: लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/uttarakhand-police-si/', tentative: true },
+  { id: 'ukpsc-lpcs-scribe', date: '2026-12-18', title: 'लोअर PCS 2026: श्रुतलेखक संबंधी विवरण भेजने की अंतिम तिथि', kind: 'other', source: 'UKPSC', href: '/exams/lower-pcs-2026/', official: 'https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf' },
+  { id: 'ukpsc-lpcs-admit', date: '2026-12-19', title: 'लोअर PCS 2026: प्रवेश पत्र डाउनलोड शुरू', kind: 'other', source: 'UKPSC', href: '/exams/lower-pcs-2026/', official: 'https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf' },
   { id: 'ukpsc-lpcs-corr', date: '2026-12-03', end: '2026-12-12', title: 'लोअर PCS 2026: आवेदन में सुधार (एक बार)', kind: 'correction', source: 'UKPSC', href: '/exams/lower-pcs-2026/' },
 ];
 
@@ -69,7 +71,7 @@ export function calendarEvents(): CalEvent[] {
     if (range) { const [y, m] = iso.split('-'); end = `${y}-${m}-${String(Number(range[2])).padStart(2, '0')}`; }
     const span = disp.match(/^\d+\s+\S+\s*[:–-]\s*(\d+)\s+(\S+)\s+(\d{4})/); // "26 जून: 1 जुलाई 2027"
     if (!range && span) { const mi = HI_MONTHS.indexOf(span[2]); if (mi >= 0) end = `${span[3]}-${String(mi + 1).padStart(2, '0')}-${span[1].padStart(2, '0')}`; }
-    add({ id: `ukpsc-${iso}-${t.slice(0, 12)}`, date: iso, end, title: `UKPSC: ${t}`, kind: 'exam', source: 'UKPSC', href: t.startsWith('लोअर PCS') ? '/exams/lower-pcs-2026/' : '/exams/#ukpsc-calendar', tentative: true });
+    add({ id: `ukpsc-${iso}-${t.slice(0, 12)}`, date: iso, end, title: `UKPSC: ${t}`, kind: 'exam', source: 'UKPSC', href: t.startsWith('लोअर PCS') ? '/exams/lower-pcs-2026/' : '/exams/#ukpsc-calendar', tentative: !(iso === '2026-12-27' && t.startsWith('लोअर PCS')) });
   }
   return out.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
 }

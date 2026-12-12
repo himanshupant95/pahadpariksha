@@ -35,6 +35,7 @@ const dShort = (iso: string) => { const [, m, d] = iso.split('-').map(Number); r
 
 // "आगे क्या है": dated milestones, soonest first. Days-left is recomputed in the browser; past rows drop out.
 const MILESTONES: [string, string, string?][] = [
+  ['2026-12-19', 'लोअर PCS 2026: प्रवेश पत्र जारी (psc.uk.gov.in)', '/exams/lower-pcs-2026/'],
   ['2026-12-11', 'UKSSSC स्नातक स्तर 2026: ऑनलाइन आवेदन शुरू', '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/'],
   ['2027-01-10', 'UKSSSC स्नातक स्तर 2026: आवेदन की अंतिम तिथि', '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/'],
   ...UKPSC_CAL.map(([iso, , e]): [string, string, string?] => [iso, e.replace(/^सम्मिलित राज्य सिविल या अवर अधीनस्थ सेवा \(लोअर PCS\)/, 'लोअर PCS').replace(/^सम्मिलित राज्य सिविल या प्रवर अधीनस्थ सेवा \(अपर PCS\)/, 'अपर PCS'), e.includes('लोअर PCS') ? '/exams/lower-pcs-2026/' : undefined]),

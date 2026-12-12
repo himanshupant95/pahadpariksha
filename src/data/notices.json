@@ -16,6 +16,14 @@
     "firstSeen": "2026-12-11T16:30:45.057Z"
   },
   {
+    "id": "6a1898db1298",
+    "source": "UKPSC",
+    "title": "Uttarakhand Combined State (Civil) Lower Subordinate Service Examination-2026 — प्रवेश पत्र संबंधी विज्ञप्ति: प्रारंभिक परीक्षा 27/12/2026 को; प्रवेश पत्र 19/12/2026 से psc.uk.gov.in / ukpsc.net.in पर; श्रुतलेखक का दावा करने वाले अभ्यर्थी विवरण 18/12/2026 तक भेजें (पत्रांक 264/03/E-2/DR/LSS/2026-27, 11/12/2026)",
+    "url": "https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf",
+    "category": "प्रवेश पत्र",
+    "firstSeen": "2026-12-11T06:00:00.000Z"
+  },
+  {
     "id": "82624b7d5bdc",
     "source": "UKPSC",
     "title": "Review Officer/Assistant Review Officer in Advocate General’s Office, Nainital Examination 2024 — Notification",
@@ -112,6 +120,14 @@
     "firstSeen": "2026-12-07T06:00:00.000Z"
   },
   {
+    "id": "acf25int0712",
+    "source": "UKPSC",
+    "title": "Assistant Conservator of Forest, Logging Officer and Forest Range Officer Combined Examination-2025 — साक्षात्कार: Notification, Interview Memo, Interview Programme और Disposal Order (07/12/2026)",
+    "url": "https://psc.uk.gov.in/public/uploads/interview/765219939.pdf",
+    "category": "साक्षात्कार",
+    "firstSeen": "2026-12-07T06:00:00.000Z"
+  },
+  {
     "id": "8cbdec65f93f",
     "source": "UKSSSC",
     "title": "उत्तराखण्ड के विभिन्न विभागों के पदनाम-वैयत्तिक सहायक(Advt-81)से सम्बंधित संशोधन",
@@ -163,25 +179,9 @@
     "id": "lss26corr312",
     "source": "UKPSC",
     "title": "Uttarakhand Combined State (Civil) Lower Subordinate Service Examination-2026 (Advt. A-1/E-2/DR/LSS/2026-27) — आवेदन-पत्र में सुधार (करेक्शन) की सुविधा 03/12/2026 से 12/12/2026 रात 11:59 तक",
-    "url": "https://psc.uk.gov.in/",
+    "url": "https://pscuk.net.in/",
     "category": "सूचना",
     "firstSeen": "2026-12-03T02:30:00.000Z"
-  },
-  {
-    "id": "818a0630d095",
-    "source": "UKPSC",
-    "title": "Assistant Conservator of Forest, Logging Officer and Forest Range Officer Combined Examination-2025 — Office Memo ( Representation Disposal) (अंतिम तिथि 30/12/2026)",
-    "url": "https://psc.uk.gov.in/public/uploads/recruitment/782030874.pdf",
-    "category": "भर्ती/विज्ञापन",
-    "firstSeen": "2026-11-30T06:00:00.000Z"
-  },
-  {
-    "id": "dc377034d4d8",
-    "source": "UKPSC",
-    "title": "Combined State Civil/Upper Subordinate Services (Preliminary) Exam-2026 (विज्ञापन A-1/E-1/2026-27) — प्रश्नपत्र (सीरीज़ A) 02/12/2026 को अपलोड हो गया, प्रश्न/विकल्पों पर बिना शुल्क ऑनलाइन आपत्ति की अवधि 08/12/2026 को समाप्त (पत्रांक 77/गोप.-03/2026-27, 30/11/2026)",
-    "url": "https://psc.uk.gov.in/",
-    "category": "उत्तर कुंजी",
-    "firstSeen": "2026-11-30T06:00:00.000Z"
   },
   {
     "id": "a881433a7728",
@@ -214,6 +214,22 @@
     "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
     "category": "भर्ती/विज्ञापन",
     "firstSeen": "2026-11-30T12:17:19.134Z"
+  },
+  {
+    "id": "818a0630d095",
+    "source": "UKPSC",
+    "title": "Assistant Conservator of Forest, Logging Officer and Forest Range Officer Combined Examination-2025 — Office Memo ( Representation Disposal) (अंतिम तिथि 30/12/2026)",
+    "url": "https://psc.uk.gov.in/public/uploads/recruitment/782030874.pdf",
+    "category": "भर्ती/विज्ञापन",
+    "firstSeen": "2026-11-30T06:00:00.000Z"
+  },
+  {
+    "id": "dc377034d4d8",
+    "source": "UKPSC",
+    "title": "Combined State Civil/Upper Subordinate Services (Preliminary) Exam-2026 (विज्ञापन A-1/E-1/2026-27) — प्रश्नपत्र (सीरीज़ A) 02/12/2026 को अपलोड हो गया, प्रश्न/विकल्पों पर बिना शुल्क ऑनलाइन आपत्ति की अवधि 08/12/2026 को समाप्त (पत्रांक 77/गोप.-03/2026-27, 30/11/2026)",
+    "url": "https://psc.uk.gov.in/",
+    "category": "उत्तर कुंजी",
+    "firstSeen": "2026-11-30T06:00:00.000Z"
   },
   {
     "id": "ae381a334691",

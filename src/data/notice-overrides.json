@@ -1,7 +1,16 @@
 {
-  "_help": "Per-notice manual dates. Key = notice id from notices.json. examDate (YYYY-MM-DD) keeps an admit card visible until that day; expired:true hides a notice. Admit cards without an entry show for 10 days after first seen.",
+  "_help": "Per-notice manual fixes. Key = notice id from notices.json. examDate (YYYY-MM-DD) keeps an admit card visible until that day; until (YYYY-MM-DD) hides a notice after that day; expired:true hides it now; category/title replace the scraped ones (e.g. UKPSC 'recruitment' rows that are really results or memos, whose scraped 'अंतिम तिथि' is only the listing end date). Any title with '(अंतिम तिथि DD/MM/YYYY)' or 'अंतिम तिथि DD/MM/YYYY' is hidden after that date automatically.",
   "f9bcd3e362d4": { "expired": true, "reason": "पर्यटक अधिकारी — उत्तरकुंजी 05/11/2026 को जारी, परीक्षा सम्पन्न" },
   "208d115c8b28": { "expired": true, "reason": "पर्यटक अधिकारी — उत्तरकुंजी 05/11/2026 को जारी, परीक्षा सम्पन्न" },
   "3811445b2691": { "expired": true, "reason": "लाइनमैन/मनोवैज्ञानिक/अनुदेशक — उत्तरकुंजी 05/11/2026 को जारी" },
-  "5f831e4c367b": { "expired": true, "reason": "पशुधन प्रसार अधिकारी/सर्वेक्षक — उत्तरकुंजी 05/11/2026 को जारी" }
+  "5f831e4c367b": { "expired": true, "reason": "पशुधन प्रसार अधिकारी/सर्वेक्षक — उत्तरकुंजी 05/11/2026 को जारी" },
+
+  "6a1898db1298": { "examDate": "2026-12-27", "reason": "लोअर PCS 2026 प्रारंभिक, 27/12/2026 (पत्रांक 264, 11/12/2026)" },
+  "lss26corr312": { "until": "2026-12-12", "reason": "लोअर PCS सुधार विंडो 12/12/2026 को बंद" },
+  "dc377034d4d8": { "expired": true, "reason": "अपर PCS 2026 प्रश्नपत्र आपत्ति अवधि 08/12/2026 को समाप्त" },
+  "d651e1a85090": { "expired": true, "reason": "ACF/FRO साक्षात्कार: 07/12/2026 की नई सूचना/कार्यक्रम (acf25int0712) ने जगह ली" },
+  "214710cd47eb": { "category": "सूचना", "title": "Personal Assistant (Establishment, Hon. High Court) Exam-2025 — Detailed Notification (07/12/2026)", "until": "2027-01-06", "reason": "UKPSC कैलेंडर: PA 2025 परीक्षा 06/01/2027" },
+  "c5c9096d1be9": { "category": "सूचना", "title": "Scientific Officer (Forensic Science Laboratory) Exam-2025 — Disposal Order (10/12/2026)" },
+  "9ef78aa8c1ba": { "category": "परिणाम", "title": "Review Officer/Assistant Review Officer in Advocate General’s Office, Nainital Examination 2024 — Candidature Cancelled List (09/12/2026)" },
+  "818a0630d095": { "category": "सूचना", "title": "Assistant Conservator of Forest, Logging Officer and Forest Range Officer Combined Examination-2025 — Office Memo (Representation Disposal) (30/11/2026)" }
 }

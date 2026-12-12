@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { LSS_UNITS, lssCounts, UKPSC_CAL_URL } from '../../data/exams';
+import { LSS_UNITS, lssCounts } from '../../data/exams';
 const EXAM = Date.parse('2026-12-27T10:00:00+05:30');
 const daysLeft = Math.ceil((EXAM - Date.now()) / 86400e3);
 import { PAPERS } from '../../data/pyq';
@@ -74,7 +74,9 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
         <tr><th>ऑनलाइन आवेदन</th><td>6 नवंबर से <b>26 नवंबर 2026</b> (बंद)</td></tr>
         <tr><th>आवेदन में सुधार</th><td><b>3 से 12 दिसंबर 2026</b> (सिर्फ़ एक बार)</td></tr>
         <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
-        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (संभावित): UKPSC का अद्यतन <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">परीक्षा कैलेंडर</a>, पत्रांक 128/2026-27, 23 नवंबर 2026, पूरा कैलेंडर: <a href="/exams/#ukpsc-calendar">यहाँ</a></td></tr>
+        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (वस्तुनिष्ठ): आयोग की <a href="https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 264/03/E-2/DR/LSS/2026-27, 11 दिसंबर 2026। पूरा UKPSC कैलेंडर: <a href="/exams/#ukpsc-calendar">यहाँ</a></td></tr>
+        <tr><th>प्रवेश पत्र</th><td><b>19 दिसंबर 2026</b> से psc.uk.gov.in और ukpsc.net.in पर डाउनलोड करें</td></tr>
+        <tr><th>श्रुतलेखक (स्क्राइब)</th><td>जिन अभ्यर्थियों ने ऑनलाइन आवेदन में श्रुतलेखक माँगा है, वे विस्तृत विज्ञप्ति देखकर वांछित विवरण <b>18 दिसंबर 2026</b> तक डाक या ई-मेल (soexamtwo2@gmail.com) से आयोग को भेजें</td></tr>
       </tbody>
     </table></div>
     <div class="st3">
