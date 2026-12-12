@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T10:45:29.970Z",
+ "updated": "2026-12-12T12:22:23.200Z",
  "items": [
+  {
+   "id": "9c6b5ceb6295",
+   "title": "ललित कुंवर उत्तराखंड बॉक्सिंग टीम के कोच नियुक्त: खेलो इंडिया प्रतियोगिता 12 से 16 दिसंबर तक हैदराबाद में ह...",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZTNKWmtqc0tVUlM0N2tNQVpGaVRKa2FFcm8xQ0U0TVpYaUlrd2l3TEo5VUdTOHBCZXdfUGFwTDhnWUVFSUpOOTVvYy1keE1nLVVEcE9EUHEwbnAzMFRFcmJmWjA2YmxSNnp1bzJ5M2hBUTdUSGEwZTQtajBnY2U0bEpybURjdXFhdlhjQzkyRkFpU3Zia1NnYm1XMF9oVDhxaE1LZW5XZjJROVU4VHdKOUVfUm8tTkZ4UnBieTR2SkxGOEdSdWNGNlkzSmtHYVhvY2fSAdcBQVVfeXFMTU9rQ0ZIdFFhSlc3d291X0hRc2hWamNTUDlqUGFNTzVncFlKc2xqVGRzX21WN3oydFhkOE43ajNkendHRS03ZUxDaVIxZkNrdTYwbml5YjNyOEJzTmQ0cGU2V2FXMlNpajBwXy0tbVh1VmRQalg3WUh5VUF1ajlNMGoxYUltMFVoZUN6SVQ5cHlwMjgzWDhJQWRmcXRQYkI2SDlwakRnTjZwSjloZ2xKS1lJMnFJZlVUeVY2ci10Y0lwRVdnTEViMWFGWm4tUXp5VHg5QmFGdlE?oc=5",
+   "source": "Dainik Bhaskar",
+   "published": "2026-12-12T12:00:53.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-12-12T12:22:19.731Z"
+  },
   {
    "id": "316759d089a4",
    "title": "Uttarakhand High Court Upholds Preference To Older Candidates In Appointment After Tie In Marks For Govt...",
@@ -140,6 +152,45 @@
    "cat": "संस्कृति",
    "sources": [],
    "firstSeen": "2026-12-12T06:41:55.387Z"
+  },
+  {
+   "id": "cb268d2382b2",
+   "title": "Chamoli News: परीक्षा फॉर्म भरने में आ रही तकनीकी दिक्कत",
+   "link": "https://www.amarujala.com/uttarakhand/chamoli/technical-problem-in-filling-the-exam-form-karnpryag-news-c-48-1-kpg1011-128424-2026-12-12",
+   "source": "Amar Ujala",
+   "published": "2026-12-12T00:08:19.000Z",
+   "lang": "hi",
+   "summary": "राजकीय महाविद्यालय नंदासैंण में परीक्षा आवेदन फॉर्म भरने में आ रही तकनीकी दिक्कतों के कारण छात्र-छात्राओं में नाराजगी है।",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-12T12:22:17.459Z"
+  },
+  {
+   "id": "1a4962ca99ba",
+   "title": "Haridwar News: मेला क्षेत्रों में विद्युत उपकरणों की व्यवस्था पर जोर",
+   "link": "https://www.amarujala.com/uttarakhand/haridwar/emphasis-on-the-provision-of-electrical-equipment-in-fair-areas-haridwar-news-c-149-1-hrd1003-6565-2026-12-12",
+   "source": "Amar Ujala",
+   "published": "2026-12-11T23:40:56.000Z",
+   "lang": "hi",
+   "summary": "मेला क्षेत्रों में विद्युत उपकरणों की व्यवस्था पर जोर",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-12T12:22:16.955Z"
+  },
+  {
+   "id": "7488867d85f8",
+   "title": "Rudraprayag News: चार करोड़ की त्यूडी-गुप्तकाशी पेयजल योजना अधर में",
+   "link": "https://www.amarujala.com/uttarakhand/rudraprayag/the-four-crore-rupee-tyudi-guptkashi-drinking-water-scheme-is-in-limbo-rudraprayag-news-c-52-1-vkn1009-122652-2026-12-12",
+   "source": "Amar Ujala",
+   "published": "2026-12-11T23:01:01.000Z",
+   "lang": "hi",
+   "summary": "जल जीवन मिशन के तहत वर्ष 2019 में स्वीकृत त्यूडी-गुप्तकाशी पेयजल योजना निर्धारित समय सीमा बीतने के बाद अब भी पूरी नहीं हुई है।",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-12T12:22:18.210Z"
   },
   {
    "id": "600cad042a29",
@@ -384,7 +435,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Amrit Vichar"
+   ],
    "firstSeen": "2026-12-11T10:38:34.288Z"
   },
   {
@@ -804,7 +857,9 @@
    "summary": "उत्तराखंड विधानसभा में भी 132वें संंविधान संशोधन बिल को हरी झंडी मिल गई है। इससे महिलाओं को लोकसभा और विधानसभा में 33 प्रतिशत आरक्षण का रास्ता साफ हो गया है।",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Khabar Pahad"
+   ],
    "firstSeen": "2026-12-10T18:35:50.389Z"
   },
   {
