@@ -213,8 +213,18 @@ async function monthly(state) {
   state.monthly = m; await saveState(state); console.log('monthly: posted', m);
 }
 
-async function notices() {
-  const run = JSON.parse(await readFile('new-notices.json', 'utf8').catch(() => '{}'));
+// `manual`: notices added by hand (e.g. UKPSC, whose site GitHub can't reach) from src/data/manual-notices.json
+// {key, items:[{source,category,title,url}]}; each key is posted once (channel-state.json → manualNotices).
+async function manualNotices(state) {
+  const run = JSON.parse(await readFile('src/data/manual-notices.json', 'utf8').catch(() => '{}'));
+  if (!run.key || !run.items?.length) return console.log('manual: nothing to post');
+  if (state.manualNotices === run.key) return console.log('manual: already posted', run.key);
+  await notices(run);
+  state.manualNotices = run.key; await saveState(state);
+}
+
+async function notices(given) {
+  const run = given || JSON.parse(await readFile('new-notices.json', 'utf8').catch(() => '{}'));
   if (run.firstRun || !run.items?.length) return console.log('notices: nothing to post');
   const items = run.items.slice(0, 12);
   let t = `🔔 <b>${items.length === 1 ? 'नई आधिकारिक सूचना' : `${items.length} नई आधिकारिक सूचनाएँ`}</b>\n\n`;
@@ -228,6 +238,7 @@ async function notices() {
 const mode = process.argv[2];
 const state = await loadState();
 if (mode === 'notices') await notices();
+else if (mode === 'manual') await manualNotices(state);
 else if (mode === 'daily') await daily(state);
 else if (mode === 'quiz') await quiz(state);
 else if (mode === 'pyq') await pyq(state);
@@ -244,5 +255,5 @@ else if (mode === 'auto') {
     if (h >= 12 && today >= (state.pyq?.start || '')) await pyq(state); // explicit `pyq` mode ignores start
     if (h >= 17) await quiz(state);
   } else console.log('auto: outside posting hours', h);
-} else { console.log('usage: channel.mjs daily|pyq|quiz|weekly|monthly|notices|auto'); process.exit(1); }
+} else { console.log('usage: channel.mjs daily|pyq|quiz|weekly|monthly|notices|manual|auto'); process.exit(1); }
 await writeFile('channel-changed', changed ? '1' : '0');

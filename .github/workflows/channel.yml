@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'daily | pyq | quiz | weekly | monthly | auto'
+        description: 'daily | pyq | quiz | weekly | monthly | manual | auto'
         default: auto
 
 permissions:
