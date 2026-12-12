@@ -184,7 +184,7 @@ const catCount = (c: string) => days.reduce((n, [, l]) => n + l.filter((p) => p.
       <div><h3>साप्ताहिक संकलन</h3><ul class="chips">{ws.map((w) => <li><a href={`/current-affairs/week/${w.key}/`}>{wl(w.start, w.end)} <small>{w.items.length}</small></a></li>)}</ul></div>
       <div><h3>मासिक संकलन</h3><ul class="chips">{ms.map((m) => <li><a href={`/current-affairs/month/${m.key}/`}>{monthLabel(m.key)} <small>{m.items.length}</small></a></li>)}</ul></div>
     </div>
-    <p class="all-arch"><a href="/current-affairs/archive/">सभी सप्ताह और महीने, साल के हिसाब से</a></p>
+    <p class="all-arch"><a href="/current-affairs/archive/">सभी सप्ताह और महीने, साल के हिसाब से</a> · <a href="/web-stories/">रोज़ की वेब स्टोरीज़</a> · <a href="/gk/uttarakhand-yojanayen/">उत्तराखंड की सभी योजनाएँ</a></p>
   </section>
 
   <section class="cw more" aria-labelledby="more-h">
