@@ -5,7 +5,9 @@
 //   node scripts/live-quiz.mjs announce  — one-time post in the channel explaining the daily quiz (pinned)
 //   node scripts/live-quiz.mjs selftest  — TEST=1: 3 questions to the owner chat, then the result there
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (test only). DRY=1 prints instead of sending. NOW=1 skips the 8 PM wait.
-// Settings: src/data/contests/config.json → "live": { "time": "20:00", "count": 20, "open": 10, "gap": 2 }
+// Settings: src/data/contests/config.json → "live": { "time": "20:00", "count": 20, "open": 10, "gap": 2, "paused": true }
+// PAUSED 12 Dec 2026 (owner): restart when the channel has a few hundred members — set paused false, restore the triggers in
+// live-quiz.yml, run mode=announce once.
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
@@ -97,7 +99,19 @@ async function announce() {
   console.log('live-quiz: announced');
 }
 
+// `unannounce`: removes the pinned "रोज़ रात 8 बजे" channel post (used when the quiz is paused)
+async function unannounce() {
+  const chat = await tg('getChat', { chat_id: CHANNEL });
+  const pin = chat.pinned_message;
+  if (!pin || !/लाइव क्विज़/.test(pin.text || '')) return console.log('unannounce: pinned post is not the quiz announcement, nothing removed');
+  await tg('unpinChatMessage', { chat_id: CHANNEL, message_id: pin.message_id }).catch((e) => console.log('unpin failed:', e.message));
+  await tg('deleteMessage', { chat_id: CHANNEL, message_id: pin.message_id })
+    .then(() => console.log('unannounce: deleted message', pin.message_id))
+    .catch((e) => console.log('delete failed (unpinned only):', e.message));
+}
+
 async function live() {
+  if (L.paused && !TEST) return console.log('live-quiz: paused (config.json live.paused)');
   const st = await load(STATE, { used: [] });
   const [hh, mm] = L.time.split(':').map(Number); const at = hh * 60 + mm;
   const now = ist();
@@ -167,7 +181,8 @@ const mode = process.argv[2];
 try {
   if (mode === 'live') await live();
   else if (mode === 'announce') await announce();
+  else if (mode === 'unannounce') await unannounce();
   else if (mode === 'selftest') { if (!TEST) throw new Error('selftest needs TEST=1'); await live(); }
   else if (mode === 'pool') { const p = await pool(); console.log(p.length, 'eligible questions'); }
-  else { console.log('usage: live-quiz.mjs live|announce|selftest|pool'); process.exit(1); }
+  else { console.log('usage: live-quiz.mjs live|announce|unannounce|selftest|pool'); process.exit(1); }
 } finally { await writeFile('live-quiz-changed', changed ? '1' : '0'); }

@@ -9,6 +9,7 @@
   "time": "20:00",
   "count": 20,
   "open": 10,
-  "gap": 2
+  "gap": 2,
+  "paused": true
  }
 }
