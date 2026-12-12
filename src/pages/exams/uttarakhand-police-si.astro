@@ -3,6 +3,18 @@ import Base from '../../layouts/Base.astro';
 import { SI_POSTS } from '../../data/exams';
 
 const total = SI_POSTS.reduce((s, p) => s + p[2], 0);
+const ADV_PDF = 'https://ukssscrecruitment.in/PDF_Documents/Adv_85.pdf';           // official advertisement (UKSSSC recruitment portal)
+const APPLY = 'https://ukssscrecruitment.in/'; // online application portal
+const DATES = 'https://ukssscrecruitment.in/UKSSSC_PAGES/Navbars/Important_Dates.aspx?id=85';
+const faq = [
+  { q: 'उत्तराखंड पुलिस SI 2026 में कितने पद हैं?', a: 'विज्ञापन 85/उ0अ0से0च0आ0/2026 में कुल 200 पद: उप निरीक्षक नागरिक पुलिस 93, उप निरीक्षक अभिसूचना 19, प्लाटून कमांडर PAC/IRB 81, अग्निशमन द्वितीय अधिकारी 5 और उप आबकारी निरीक्षक 2।' },
+  { q: 'उत्तराखंड SI 2026 के लिए ऑनलाइन आवेदन कहाँ और कब तक करें?', a: 'आवेदन केवल आयोग के पोर्टल ukssscrecruitment.in पर, 1 दिसंबर से 31 दिसंबर 2026 तक। आवेदन में सुधार 4 से 6 जनवरी 2027 तक होगा।' },
+  { q: 'उत्तराखंड SI नोटिफिकेशन PDF कहाँ मिलेगा?', a: 'आयोग के भर्ती पोर्टल पर विज्ञापन संख्या 85 के सामने। सीधा लिंक इस पेज पर सबसे ऊपर दिया गया है।' },
+  { q: 'उत्तराखंड SI का सिलेबस क्या है?', a: 'विज्ञापन के अनुसार पाठ्यक्रम की सूचना आयोग अलग से देगा। 12 दिसंबर 2026 तक पाठ्यक्रम जारी नहीं हुआ है। लिखित परीक्षा 200 अंकों की वस्तुनिष्ठ होगी और उत्तराखंड GK लगभग हर UKSSSC परीक्षा का हिस्सा होता है, इसलिए उसकी तैयारी अभी से शुरू करें।' },
+  { q: 'उत्तराखंड SI का फिजिकल कब होगा?', a: 'शारीरिक मानक और दक्षता परीक्षा पहला चरण है, जो लिखित परीक्षा से पहले होगा। 12 दिसंबर 2026 तक आयोग ने इसकी तिथि घोषित नहीं की है। लिखित परीक्षा की संभावित तिथि 18 अप्रैल 2027 है।' },
+  { q: 'उत्तराखंड SI के लिए योग्यता और आयु सीमा क्या है?', a: 'किसी भी विषय में स्नातक; अग्निशमन द्वितीय अधिकारी के लिए विज्ञान में स्नातक। आयु 1 जुलाई 2026 को 21 से 35 वर्ष (उप आबकारी निरीक्षक के लिए 21 से 42 वर्ष), आरक्षित वर्गों को नियमानुसार छूट।' },
+  { q: 'उत्तराखंड SI लिखित परीक्षा का पैटर्न क्या है?', a: 'शारीरिक मानक और शारीरिक दक्षता परीक्षा के बाद 200 अंकों की वस्तुनिष्ठ बहुविकल्पीय ऑफ़लाइन परीक्षा; हर गलत उत्तर पर ¼ अंक कटेगा। न्यूनतम अर्हक अंक अनारक्षित, EWS, OBC के लिए 45% और SC, ST के लिए 35%।' },
+];
 const gk = [
   { t: 'उत्तराखंड का इतिहास', d: 'प्रागैतिहासिक काल से राज्य आंदोलन तक, 9 अध्याय', href: '/history/' },
   { t: 'उत्तराखंड का भूगोल', d: 'स्थिति, नदियाँ, हिमनद, जलवायु, वन, कृषि', href: '/geography/' },
@@ -21,14 +33,10 @@ const schema = [
     { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
     { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
     { '@type': 'ListItem', position: 3, name: 'उत्तराखंड पुलिस SI 2026', item: 'https://pahadpariksha.in/exams/uttarakhand-police-si/' } ] },
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'उत्तराखंड पुलिस SI 2026 में कितने पद हैं?', acceptedAnswer: { '@type': 'Answer', text: 'विज्ञापन 85/उ0अ0से0च0आ0/2026 में कुल 200 पद: उप निरीक्षक नागरिक पुलिस 93, उप निरीक्षक अभिसूचना 19, प्लाटून कमांडर PAC/IRB 81, अग्निशमन द्वितीय अधिकारी 5 और उप आबकारी निरीक्षक 2।' } },
-    { '@type': 'Question', name: 'उत्तराखंड SI 2026 का आवेदन कब तक है?', acceptedAnswer: { '@type': 'Answer', text: 'ऑनलाइन आवेदन 1 दिसंबर से 31 दिसंबर 2026 तक; आवेदन में सुधार 4 से 6 जनवरी 2027; लिखित परीक्षा की संभावित तिथि 18 अप्रैल 2027।' } },
-    { '@type': 'Question', name: 'उत्तराखंड SI लिखित परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'शारीरिक मानक और शारीरिक दक्षता परीक्षा के बाद 200 अंकों की वस्तुनिष्ठ बहुविकल्पीय ऑफ़लाइन परीक्षा; हर गलत उत्तर पर ¼ अंक कटेगा। पाठ्यक्रम आयोग अलग से जारी करेगा।' } },
-  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title="उत्तराखंड पुलिस SI भर्ती 2026: 200 पद, तिथि, पैटर्न और तैयारी" description="UKSSSC विज्ञापन 85/2026: उत्तराखंड पुलिस उप निरीक्षक, प्लाटून कमांडर, अग्निशमन अधिकारी और उप आबकारी निरीक्षक के 200 पद। आवेदन 1–31 दिसंबर 2026, वेतन, आयु, परीक्षा पैटर्न और उत्तराखंड GK की तैयारी।" schema={schema}>
+<Base title="उत्तराखंड पुलिस SI भर्ती 2026 नोटिफिकेशन: 200 पद, आवेदन 31 दिसंबर तक, सिलेबस, फिजिकल" description="Uttarakhand Police SI Notification 2026 (UKSSSC विज्ञापन 85): 200 पद, ऑनलाइन आवेदन 1–31 दिसंबर 2026, नोटिफिकेशन PDF और आवेदन का सीधा लिंक, योग्यता, आयु, वेतन, सिलेबस और फिजिकल की ताज़ा स्थिति, परीक्षा पैटर्न।" schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › उत्तराखंड पुलिस SI 2026</nav>
 
   <header class="ph">
@@ -41,6 +49,20 @@ const schema = [
       <div><b>200</b><small>अंक · ¼ ऋणात्मक</small></div>
     </div>
   </header>
+
+  <section class="apply" id="aavedan" aria-label="आवेदन और नोटिफिकेशन">
+    <p class="ah">नोटिफिकेशन PDF और ऑनलाइन आवेदन (Apply Online)</p>
+    <div class="ab">
+      <a class="btn pri" href={APPLY} rel="noopener" target="_blank">ऑनलाइन आवेदन करें<small>ukssscrecruitment.in · 31 दिसंबर 2026 तक</small></a>
+      <a class="btn" href={ADV_PDF} rel="noopener" target="_blank">नोटिफिकेशन PDF<small>विज्ञापन 85/2026, आधिकारिक</small></a>
+      <a class="btn" href={DATES} rel="noopener" target="_blank">महत्वपूर्ण तिथियाँ<small>आयोग का पेज</small></a>
+    </div>
+    <ul class="as">
+      <li><b>सिलेबस:</b> आयोग अलग से जारी करेगा, 12 दिसंबर 2026 तक जारी नहीं। <a href="#chayan">स्थिति देखें</a></li>
+      <li><b>फिजिकल:</b> लिखित परीक्षा से पहले, तिथि अभी घोषित नहीं। <a href="#chayan">चयन प्रक्रिया</a></li>
+      <li><b>एडमिट कार्ड, रिज़ल्ट:</b> जारी होते ही <a href="/notices/">सूचनाएँ</a> पेज और <a href="https://t.me/pahadpariksha" rel="noopener" target="_blank">टेलीग्राम चैनल</a> पर।</li>
+    </ul>
+  </section>
 
   <h2 id="pad">पद और वेतन</h2>
   <div class="table-wrap"><table>
@@ -80,6 +102,9 @@ const schema = [
     {gk.map((g) => <a href={g.href}><strong>{g.t}</strong><small>{g.d}</small><span>पढ़ें →</span></a>)}
   </div>
 
+  <h2 id="faq">सवाल-जवाब</h2>
+  {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
   <div class="note">सभी तथ्य उत्तराखंड अधीनस्थ सेवा चयन आयोग के आधिकारिक विज्ञापन (25 नवंबर 2026) से। आवेदन और अंतिम जानकारी के लिए <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a> देखें। नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a> · दूसरी परीक्षा: <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>।</div>
 </Base>
 
@@ -109,4 +134,15 @@ const schema = [
   .gk small { color: var(--muted); font-size: .86rem; }
   .gk span { margin-top: auto; font-size: .84rem; font-weight: 700; color: #1d4ed8; }
   h2[id] { scroll-margin-top: 130px; }
+  .apply { margin: 16px 0 6px; padding: 14px 16px; border-radius: 16px; background: #eff6ff; border: 1px solid #bfdbfe; }
+  .apply .ah { margin: 0 0 10px; font-weight: 700; color: #1e3a8a; }
+  .ab { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+  .btn { display: flex; flex-direction: column; padding: 10px 14px; border-radius: 12px; background: #fff; border: 1px solid #93c5fd; color: #1e3a8a; font-weight: 700; text-decoration: none; }
+  .btn small { font-weight: 400; font-size: .8rem; color: var(--muted); }
+  .btn.pri { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+  .btn.pri small { color: #dbeafe; }
+  .apply .as { margin: 10px 0 0; padding-left: 18px; font-size: .9rem; }
+  .fq { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 6px; background: var(--card); }
+  .fq summary { cursor: pointer; font-weight: 600; }
+  .fq p { margin: 6px 0 0; }
 </style>

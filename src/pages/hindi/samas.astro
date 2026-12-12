@@ -3,13 +3,15 @@ import HindiChapter from '../../layouts/HindiChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
 import questions from '../../data/quizzes/hindi-samas.json';
+import { SAMAS_SUCHI } from '../../data/samas-suchi';
+const N = SAMAS_SUCHI.length;
 
 const toc = [
   { id: 'kya-hai', label: 'समास क्या है' }, { id: 'kunji', label: 'पहचान की कुंजी' },
   { id: 'avyayibhav', label: 'अव्ययीभाव' }, { id: 'tatpurush', label: 'तत्पुरुष' },
   { id: 'karmdharay', label: 'कर्मधारय' }, { id: 'dvigu', label: 'द्विगु' },
   { id: 'dvandv', label: 'द्वंद्व' }, { id: 'bahuvrihi', label: 'बहुव्रीहि' },
-  { id: 'do-samas', label: 'एक शब्द, दो समास' }, { id: 'sandhi-samas', label: 'संधि और समास में अंतर' },
+  { id: 'do-samas', label: 'एक शब्द, दो समास' }, { id: 'suchi', label: `${N} शब्दों की सूची` }, { id: 'sandhi-samas', label: 'संधि और समास में अंतर' },
   { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
@@ -68,6 +70,7 @@ const milan = [
 ];
 
 const faq = [
+  { q: 'किसी शब्द में कौन सा समास है, कैसे पहचानें?', a: 'पहले शब्द का विग्रह करें, फिर देखें कि अर्थ में कौन-सा पद प्रधान है। पहला पद अव्यय हो तो अव्ययीभाव, बीच का कारक-चिह्न (को, से, के लिए, का, में) हटा हो तो तत्पुरुष, विशेषण या उपमा का संबंध हो तो कर्मधारय, पहला पद संख्या और अर्थ समूह का हो तो द्विगु, बीच में और या अथवा छिपा हो तो द्वंद्व, और विग्रह किसी तीसरे की ओर इशारा करे तो बहुव्रीहि।' },
   { q: 'समास के कितने भेद हैं?', a: 'अधिकतर पुस्तकें छह भेद मानती हैं: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व और बहुव्रीहि। कुछ पुस्तकें कर्मधारय और द्विगु को तत्पुरुष के ही उपभेद मानकर चार मुख्य भेद बताती हैं। परीक्षा में प्रायः छह ही चलते हैं।' },
   { q: 'कर्मधारय और बहुव्रीहि में अंतर कैसे करें?', a: 'विग्रह देखें। अगर विग्रह शब्द के ही अर्थ में रुक जाए (नीला है जो कंठ) तो कर्मधारय। अगर विग्रह किसी तीसरे व्यक्ति या वस्तु की ओर इशारा करे (नीला है कंठ जिसका, यानी शिव) तो बहुव्रीहि।' },
   { q: 'द्विगु और बहुव्रीहि में अंतर क्या है?', a: 'दोनों में पहला पद संख्या हो सकता है। अगर अर्थ समूह का है (तीन लोकों का समूह, त्रिलोक) तो द्विगु। अगर कोई तीसरा व्यक्ति बनता है (चार हैं मुख जिसके, यानी ब्रह्मा) तो बहुव्रीहि।' },
@@ -81,8 +84,8 @@ const sources = [
 ];
 ---
 <HindiChapter slug="samas" glyph="नील+कंठ"
-  title="समास: छह भेद, विग्रह, पहचान और उदाहरण | सामान्य हिंदी"
-  description="समास: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, पहचान की कुंजी, एक शब्द के दो समास और 15 प्रश्नों का क्विज़।"
+  title={`कौन सा समास है? ${N} शब्दों की सूची विग्रह सहित, समास के 6 भेद | सामान्य हिंदी`}
+  description={`किस शब्द में कौन सा समास है: ${N} प्रचलित शब्दों की खोजने योग्य सूची, समास-विग्रह के साथ। अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि की पहचान, एक शब्द के दो समास और 15 प्रश्नों का क्विज़।`}
   sub="छोटे शब्द में बड़ा अर्थ: छह समास, पहचान की एक तालिका और परीक्षा का सबसे बड़ा जाल"
   published="2026-12-05" minutes={16} toc={toc} facts={facts} faq={faq} sources={sources}>
 
@@ -168,7 +171,16 @@ const sources = [
   </table>
   <div class="key"><span class="ic">🔑</span><p><strong>एक नियम</strong>विग्रह में कोई तीसरा (शिव, विष्णु, गणेश, रावण) आ जाए तो बहुव्रीहि, नहीं तो कर्मधारय या द्विगु।</p></div>
 
-  <h2 id="sandhi-samas"><span class="n">10</span>संधि और समास में अंतर</h2>
+  <h2 id="suchi"><span class="n">10</span>कौन सा समास है: {N} शब्दों की सूची</h2>
+  <p>परीक्षा में सबसे ज़्यादा पूछे जाने वाले समस्त पद, उनका विग्रह और समास। शब्द या समास का नाम लिखकर खोजें। जिन शब्दों के दो समास हो सकते हैं, उनमें दोनों विग्रह दिए हैं; प्रश्न में दिया गया विग्रह ही उत्तर तय करता है।</p>
+  <input class="sq" type="search" placeholder="शब्द खोजें, जैसे नीलकंठ या द्विगु" aria-label="समास सूची में खोजें" data-filter="samas-suchi" />
+  <div class="table-wrap"><table id="samas-suchi" class="suchi">
+    <thead><tr><th>समस्त पद</th><th>विग्रह</th><th>समास</th></tr></thead>
+    <tbody>{SAMAS_SUCHI.map(([w, v, t]) => <tr><td><b>{w}</b></td><td>{v}</td><td>{t}</td></tr>)}</tbody>
+  </table></div>
+  <p class="small sq-none" hidden>यह शब्द सूची में नहीं है। ऊपर की पहचान की कुंजी से विग्रह करके जाँचें।</p>
+
+  <h2 id="sandhi-samas"><span class="n">11</span>संधि और समास में अंतर</h2>
   <table>
     <thead><tr><th>आधार</th><th>संधि</th><th>समास</th></tr></thead>
     <tbody>
@@ -180,13 +192,13 @@ const sources = [
   </table>
   <p>पिछला अध्याय: <a href="/hindi/sandhi/">संधि और संधि-विच्छेद</a>।</p>
 
-  <h2 id="abhyas"><span class="n">11</span>खुद जाँचें: शब्द पर टैप करें</h2>
+  <h2 id="abhyas"><span class="n">12</span>खुद जाँचें: शब्द पर टैप करें</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">12</span>दोहराव शृंखला</h2>
+  <h2 id="milan"><span class="n">13</span>दोहराव शृंखला</h2>
   <MatchSeries id="milan-series" title="समास: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">13</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">14</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</p>
   <Quiz id="hindi-samas" title="समास क्विज़" questions={questions} />
 </HindiChapter>

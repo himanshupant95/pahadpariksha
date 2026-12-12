@@ -4,6 +4,9 @@ import SeriesGrid from '../../../components/SeriesGrid.astro';
 import { SERIES, DISTRICTS, liveCount, districtHref } from '../../../data/districts';
 import Quiz from '../../../components/Quiz.astro';
 import questions from '../../../data/quizzes/districts-rivers.json';
+import { CENSUS, STATE_2011 } from '../../../data/census';
+const POP = Object.fromEntries(CENSUS.map((c) => [c.s, c.pop]));
+const byPop = [...CENSUS].sort((a, b) => b.pop - a.pop);
 // one-line exam notes per district (merged from the old /gk/districts/ table, now redirected here)
 const NOTE: Record<string, string> = {
   dehradun: 'अस्थायी राजधानी, FRI, IMA, LBSNAA (मसूरी)', haridwar: '1988 में सहारनपुर से अलग। जनसंख्या और जनघनत्व में पहला',
@@ -28,13 +31,15 @@ const names = (dv: string) => DISTRICTS.filter((x) => x.division === dv).map((x)
 const div = (d: string) => DISTRICTS.filter((x) => x.division === d);
 const byDivision = [...div('गढ़वाल'), ...div('कुमाऊँ')];
 const faq = [
-  { q: 'उत्तराखंड में कितने जिले हैं?', a: 'उत्तराखंड में कुल 13 जिले हैं: गढ़वाल मंडल में 7 और कुमाऊँ मंडल में 6। नवंबर 2026 तक यही संख्या है।' },
+  { q: 'उत्तराखंड में कितने जिले हैं?', a: 'उत्तराखंड में कुल 13 जिले हैं: गढ़वाल मंडल में 7 और कुमाऊँ मंडल में 6। दिसंबर 2026 तक यही संख्या है।' },
   { q: 'उत्तराखंड में कितने मंडल हैं?', a: '2 मंडल: गढ़वाल (मुख्यालय पौड़ी) और कुमाऊँ (मुख्यालय नैनीताल)।' },
   { q: 'गढ़वाल मंडल में कितने जिले हैं?', a: `7 जिले: ${names('गढ़वाल')}।` },
   { q: 'कुमाऊँ मंडल में कितने जिले हैं?', a: `6 जिले: ${names('कुमाऊँ')}।` },
   { q: 'गढ़वाल मंडल का मुख्यालय कहाँ है?', a: 'पौड़ी। 1969 में गढ़वाल मंडल बना और मुख्यालय पौड़ी रखा गया। कुमाऊँ मंडल का मुख्यालय नैनीताल है।' },
   { q: 'क्षेत्रफल में उत्तराखंड का सबसे बड़ा और सबसे छोटा जिला कौन सा है?', a: 'सबसे बड़ा चमोली (8,030 वर्ग किमी), फिर उत्तरकाशी (8,016)। सबसे छोटा चंपावत (1,766 वर्ग किमी)।' },
   { q: 'उत्तराखंड के सबसे नए जिले कौन से हैं?', a: 'रुद्रप्रयाग (16 सितंबर 1997), बागेश्वर और चंपावत (15 सितंबर 1997)। ये तीनों राज्य बनने से पहले, उत्तर प्रदेश के समय बने थे। 2011 में डीडीहाट, रानीखेत, कोटद्वार और यमुनोत्री को नए जिले बनाने की घोषणा हुई थी, पर ये अब तक अधिसूचित नहीं हुए।' },
+  { q: 'जनसंख्या में उत्तराखंड का सबसे बड़ा और सबसे छोटा जिला कौन सा है?', a: `जनगणना 2011 के अनुसार सबसे अधिक जनसंख्या ${byPop[0].d} (${byPop[0].pop.toLocaleString('en-IN')}) की और सबसे कम ${byPop[12].d} (${byPop[12].pop.toLocaleString('en-IN')}) की है। पूरे राज्य की जनसंख्या ${STATE_2011.pop.toLocaleString('en-IN')} है।` },
+  { q: 'देहरादून, हरिद्वार और रुद्रप्रयाग जिले कब बने?', a: 'देहरादून 1871 में पृथक जिला बना। हरिद्वार 28 दिसंबर 1988 को सहारनपुर से अलग होकर बना। रुद्रप्रयाग 16 सितंबर 1997 को बना।' },
   { q: 'किस जिले की सीमा चीन और नेपाल दोनों से लगती है?', a: 'केवल पिथौरागढ़।' },
   { q: 'किन जिलों का मुख्यालय जिले के नाम से अलग है?', a: 'टिहरी गढ़वाल (नई टिहरी), चमोली (गोपेश्वर), पौड़ी गढ़वाल (पौड़ी) और ऊधम सिंह नगर (रुद्रपुर)।' },
 ];
@@ -45,7 +50,7 @@ const schema = {
   itemListElement: DISTRICTS.filter((d) => d.live).map((d) => ({ '@type': 'ListItem', position: d.part, url: `https://pahadpariksha.in${districtHref(d)}`, name: `${d.name} ज़िला` })),
 };
 ---
-<Base title="उत्तराखंड में कितने जिले हैं? 13 जिले और 2 मंडल (2026)" description="उत्तराखंड में 13 जिले और 2 मंडल हैं: गढ़वाल (7) और कुमाऊँ (6)। सभी जिलों के नाम, मुख्यालय, गठन वर्ष और क्षेत्रफल की तालिका, UKSSSC और UKPSC के लिए।">
+<Base title="उत्तराखंड के 13 जिले: नाम, मंडल, मुख्यालय, क्षेत्रफल और जनसंख्या रैंकिंग (2026)" description="उत्तराखंड में 13 जिले और 2 मंडल हैं: गढ़वाल (7) और कुमाऊँ (6)। हर जिले का मुख्यालय, गठन तिथि, क्षेत्रफल और जनसंख्या, सबसे बड़ा-छोटा जिला, सीमावर्ती जिले, याद रखने की ट्रिक और क्विज़।">
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} slot="head" />
   <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › {SERIES.name}</nav>
@@ -65,14 +70,15 @@ const schema = {
       <li><b>कुमाऊँ (6):</b> {names('कुमाऊँ')}</li>
     </ul>
     <p class="as">सबसे बड़ा जिला चमोली, सबसे छोटा चंपावत। सबसे नए जिले (1997): रुद्रप्रयाग, बागेश्वर, चंपावत।</p>
+    <nav class="jump" aria-label="इस पेज पर">इस पेज पर: <a href="#suchi">मुख्यालय, गठन, क्षेत्रफल, जनसंख्या</a> · <a href="#mandal">मंडल के अनुसार</a> · <a href="#seema">सीमावर्ती जिले</a> · <a href="#kshetrafal">क्षेत्रफल रैंकिंग</a> · <a href="#jansankhya">जनसंख्या रैंकिंग</a> · <a href="#gathan">कब बने</a> · <a href="#quiz">क्विज़</a></nav>
   </div>
 
   <h2 id="suchi">उत्तराखंड के 13 जिलों की सूची</h2>
   <div class="table-wrap"><table class="dt">
-    <thead><tr><th data-num>क्र.</th><th>जिला</th><th>मंडल</th><th>मुख्यालय</th><th>गठन</th><th data-num>क्षेत्रफल (वर्ग किमी)</th></tr></thead>
-    <tbody>{byDivision.map((d, i) => <tr><td>{i + 1}</td><td><a href={districtHref(d)}><b>{d.name}</b></a></td><td>{d.division}</td><td>{d.hq}</td><td>{INFO[d.slug].formed}</td><td>{n(INFO[d.slug].area)}</td></tr>)}</tbody>
+    <thead><tr><th data-num>क्र.</th><th>जिला</th><th>मंडल</th><th>मुख्यालय</th><th>गठन</th><th data-num>क्षेत्रफल (वर्ग किमी)</th><th data-num>जनसंख्या (2011)</th></tr></thead>
+    <tbody>{byDivision.map((d, i) => <tr><td>{i + 1}</td><td><a href={districtHref(d)}><b>{d.name}</b></a></td><td>{d.division}</td><td>{d.hq}</td><td>{INFO[d.slug].formed}</td><td>{n(INFO[d.slug].area)}</td><td>{n(POP[d.slug])}</td></tr>)}</tbody>
   </table></div>
-  <p class="muted">कुल क्षेत्रफल 53,483 वर्ग किमी (जनगणना 2011)। पहले गढ़वाल मंडल के 7, फिर कुमाऊँ मंडल के 6 जिले। गठन की तिथियाँ हर जिले के पेज पर स्रोत सहित दी गई हैं।</p>
+  <p class="muted">कुल क्षेत्रफल 53,483 वर्ग किमी और जनसंख्या {n(STATE_2011.pop)} (जनगणना 2011)। पहले गढ़वाल मंडल के 7, फिर कुमाऊँ मंडल के 6 जिले। गठन की तिथियाँ हर जिले के पेज पर स्रोत सहित दी गई हैं।</p>
 
   <h2>गढ़वाल और कुमाऊँ: सभी 13 भाग</h2>
   <SeriesGrid />
@@ -113,6 +119,10 @@ const schema = {
   <h2 id="kshetrafal">क्षेत्रफल की दृष्टि से उत्तराखंड के जिले</h2>
   <ol class="ar">{byArea.map((d) => <li><a href={districtHref(d)}>{d.name}</a> <span>{n(INFO[d.slug].area)}</span></li>)}</ol>
   <p class="muted">बड़े से छोटे क्रम में (वर्ग किमी, जनगणना 2011)। याद रखें: चमोली और उत्तरकाशी में केवल 14 वर्ग किमी का अंतर है, इसलिए विकल्पों में दोनों से सावधान रहें।</p>
+
+  <h2 id="jansankhya">जनसंख्या की दृष्टि से उत्तराखंड के जिले</h2>
+  <ol class="ar">{byPop.map((c) => <li><a href={`/gk/districts/${c.s}/`}>{c.d}</a> <span>{n(c.pop)}</span></li>)}</ol>
+  <p class="muted">अधिक से कम क्रम में (जनगणना 2011, अंतिम आँकड़े)। सबसे ज़्यादा जनसंख्या वाले तीनों जिले (हरिद्वार, देहरादून, ऊधम सिंह नगर) मैदानी हैं; पर्वतीय रुद्रप्रयाग सबसे कम।</p>
 
   <h2 id="gathan">जिले कब बने</h2>
   <ul class="what">
@@ -163,6 +173,7 @@ const schema = {
   .ans .aq { font-weight: 700; color: var(--green); font-size: 1.05rem; }
   .ans ul { margin: 4px 0 8px; padding-left: 18px; }
   .ans .as { font-size: .92rem; color: var(--muted); margin: 0; }
+  .ans .jump { margin: 10px 0 0; padding-top: 8px; border-top: 1px dashed #86efac; font-size: .88rem; line-height: 1.8; }
   h3[id] { scroll-margin-top: 130px; }
   .ar { columns: 2 240px; padding-left: 22px; }
   .ar li { margin: 3px 0; }

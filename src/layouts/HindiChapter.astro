@@ -101,3 +101,19 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
     </article>
   </div>
 </Base>
+
+<script>
+  // search box above a lookup table: <input data-filter="TABLE_ID">, optional following .sq-none message
+  document.querySelectorAll<HTMLInputElement>('input[data-filter]').forEach((inp) => {
+    const table = document.getElementById(inp.dataset.filter!);
+    if (!table) return;
+    const rows = [...table.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    const none = table.closest('.table-wrap')?.nextElementSibling as HTMLElement | null;
+    const norm = (t: string) => t.replace(/[\s\-+]/g, '').toLowerCase();
+    inp.addEventListener('input', () => {
+      const q = norm(inp.value); let shown = 0;
+      rows.forEach((r) => { const ok = !q || norm(r.textContent || '').includes(q); r.hidden = !ok; if (ok) shown++; });
+      if (none?.classList.contains('sq-none')) none.hidden = shown > 0;
+    });
+  });
+</script>
