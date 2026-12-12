@@ -11,3 +11,7 @@ scripts/maps/out/
 scripts/maps/__pycache__/
 .cache/
 public/stories/
+
+# per-run flags written by the Telegram scripts (never commit: they block the bots from saving state)
+*-changed
+new-notices.json
