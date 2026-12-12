@@ -223,6 +223,30 @@ async function manualNotices(state) {
   state.manualNotices = run.key; await saveState(state);
 }
 
+// `monthpdf`: the hand-made monthly magazine (public/pdf/uttarakhand-ca-YYYY-MM.pdf) as a document post, once per month.
+// Month = env MONTH or the previous month. Also runs from `auto`, so a PDF dropped into public/pdf is posted the next day.
+async function monthPdf(state) {
+  const n = istNow(); const prev = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth() - 1, 15));
+  const m = process.env.MONTH || prev.toISOString().slice(0, 7);
+  state.monthlyPdf ||= [];
+  if (state.monthlyPdf.includes(m)) return console.log('monthpdf: already posted', m);
+  const file = `public/pdf/uttarakhand-ca-${m}.pdf`;
+  if (!(await readFile(file).then(() => true).catch(() => false))) return console.log('monthpdf: no PDF yet', file);
+  const url = `${SITE}/pdf/uttarakhand-ca-${m}.pdf`;
+  if (!(await pageLive(url))) return console.log('monthpdf: PDF not live yet', url);
+  const [y, mo] = m.split('-').map(Number);
+  const name = new Date(Date.UTC(y, mo - 1, 15)).toLocaleDateString('hi-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const qs = JSON.parse(await readFile(`src/data/ca-practice/${m}.json`, 'utf8').catch(() => '[]'));
+  const nq = Array.isArray(qs) ? qs.length : (qs.questions || []).length;
+  const caption = `📘 <b>उत्तराखंड करेंट अफेयर्स: ${esc(name)}</b>\nमासिक संकलन PDF, बिल्कुल मुफ़्त\n\n` +
+    `• महीने की हर परीक्षा-उपयोगी घटना, विषयवार, स्थैतिक तथ्यों के साथ\n• बड़ी ख़बरें, तालिकाएँ और योजनाएँ एक जगह\n` +
+    `• अंत में अभ्यास प्रश्न, उत्तर कुंजी सहित\n` +
+    `\nऑनलाइन पढ़ें: ${SITE}/current-affairs/month/${m}/\n` + (nq ? `ऑनलाइन टेस्ट (${nq} प्रश्न): ${SITE}/current-affairs/abhyas/${m}/\n` : '') +
+    `\nUKPSC, UKSSSC, लोअर PCS और पुलिस भर्ती के लिए। दोस्तों से साझा करें 🙏\n${TAGS}`;
+  await tg('sendDocument', { document: url, caption, parse_mode: 'HTML' });
+  state.monthlyPdf.push(m); await saveState(state); console.log('monthpdf: posted', m);
+}
+
 async function notices(given) {
   const run = given || JSON.parse(await readFile('new-notices.json', 'utf8').catch(() => '{}'));
   if (run.firstRun || !run.items?.length) return console.log('notices: nothing to post');
@@ -244,6 +268,7 @@ else if (mode === 'quiz') await quiz(state);
 else if (mode === 'pyq') await pyq(state);
 else if (mode === 'weekly') await weekly(state);
 else if (mode === 'monthly') await monthly(state);
+else if (mode === 'monthpdf') await monthPdf(state);
 else if (mode === 'auto') {
   const n = istNow(); const h = n.getUTCHours(); const today = isoDay(n);
   // GitHub delays scheduled runs by hours at busy times (4-5 Dec: evening runs fired at 2:41 AM, morning run at 4:38 PM),
@@ -252,8 +277,9 @@ else if (mode === 'auto') {
     await daily(state);
     if (n.getUTCDay() === 0) await weekly(state);
     if (n.getUTCDate() <= 2) await monthly(state);
+    if (n.getUTCDate() <= 20) await monthPdf(state);
     if (h >= 12 && today >= (state.pyq?.start || '')) await pyq(state); // explicit `pyq` mode ignores start
     if (h >= 17) await quiz(state);
   } else console.log('auto: outside posting hours', h);
-} else { console.log('usage: channel.mjs daily|pyq|quiz|weekly|monthly|notices|manual|auto'); process.exit(1); }
+} else { console.log('usage: channel.mjs daily|pyq|quiz|weekly|monthly|monthpdf|notices|manual|auto'); process.exit(1); }
 await writeFile('channel-changed', changed ? '1' : '0');
