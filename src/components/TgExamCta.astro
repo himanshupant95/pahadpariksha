@@ -1,0 +1,30 @@
+---
+// "Join Telegram for the Lower PCS answer key" call-to-action for exam pages. Rebuilt daily, so the wording follows the date:
+// before 27 Dec 2026 → join now; 27 Dec to 10 Jan → answer key / analysis out; after that → generic exam updates.
+// `extra` adds one page-specific line (e.g. Police SI syllabus alerts).
+interface Props { extra?: string }
+const { extra } = Astro.props;
+const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+const phase = today < '2026-12-27' ? 'before' : today <= '2027-01-10' ? 'after' : 'later';
+const head = phase === 'before' ? 'लोअर PCS 27 दिसंबर: उत्तर कुंजी सबसे पहले Telegram पर'
+  : phase === 'after' ? 'लोअर PCS 2026: उत्तर कुंजी और विश्लेषण Telegram पर'
+  : 'UKPSC और UKSSSC की हर ज़रूरी सूचना सबसे पहले Telegram पर';
+const body = phase === 'before' ? 'परीक्षा वाली शाम हमारे संभावित उत्तर, स्कोर कैलकुलेटर और उत्तराखंड खंड का विश्लेषण, साथ ही 19 दिसंबर से प्रवेश पत्र का लिंक। अभी जुड़ें, ताकि परीक्षा के दिन कुछ छूटे नहीं।'
+  : phase === 'after' ? 'संभावित उत्तर, आयोग की उत्तर कुंजी जारी होते ही उसकी सूचना, आपत्ति की तिथि और कटऑफ का अनुमान।'
+  : 'प्रवेश पत्र, उत्तर कुंजी, परिणाम और नई भर्तियाँ, साथ में रोज़ का करेंट अफेयर्स और 10 असली PYQ का टेस्ट।';
+---
+<a class="tgx" href="https://t.me/pahadpariksha" rel="noopener" target="_blank">
+  <span class="tgx-ic" aria-hidden="true">✈</span>
+  <span class="tgx-t"><b>{head}</b>{body}{extra && <em>{extra}</em>}</span>
+  <span class="tgx-btn">जॉइन करें</span>
+</a>
+<style>
+  .tgx { display: flex; align-items: center; gap: 14px; margin: 16px 0; padding: 14px 16px; border-radius: 16px; background: linear-gradient(135deg, #0369a1, #0c4a6e); color: #e0f2fe; text-decoration: none; box-shadow: 0 6px 18px rgba(3, 105, 161, .25); }
+  .tgx:hover { filter: brightness(1.08); }
+  .tgx-ic { flex: none; width: 42px; height: 42px; border-radius: 50%; background: #fff; color: #0369a1; display: grid; place-items: center; font-size: 1.25rem; }
+  .tgx-t { font-size: .9rem; line-height: 1.5; }
+  .tgx-t b { display: block; color: #fff; font-size: 1.05rem; margin-bottom: 2px; }
+  .tgx-t em { display: block; font-style: normal; color: #fde68a; margin-top: 4px; }
+  .tgx-btn { margin-left: auto; flex: none; background: #facc15; color: #422006; font-weight: 800; padding: 8px 16px; border-radius: 99px; }
+  @media (max-width: 560px) { .tgx { flex-wrap: wrap; } .tgx-btn { margin-left: 56px; } }
+</style>

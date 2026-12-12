@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
 import { LSS_UNITS, lssCounts } from '../../data/exams';
 const EXAM = Date.parse('2026-12-27T10:00:00+05:30');
 const daysLeft = Math.ceil((EXAM - Date.now()) / 86400e3);
@@ -38,6 +39,8 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
       <div><b>{live}/{total}</b><small>टॉपिक तैयार</small></div>
     </div>
   </header>
+
+  <TgExamCta />
 
   <section class="mock-cta" aria-labelledby="mock-h">
     <span class="mc-tag">मुफ़्त मॉक टेस्ट शृंखला</span>

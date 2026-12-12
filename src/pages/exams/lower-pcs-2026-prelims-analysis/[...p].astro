@@ -1,0 +1,165 @@
+---
+// Exam-day page for Lower PCS 2026 prelims. Built ONLY when src/data/lower-pcs-2026.ts has questions (getStaticPaths
+// returns nothing while QS is empty), so no thin page goes live before the paper is in hand. Layout = upper-pcs analysis page.
+import Base from '../../../layouts/Base.astro';
+import TgExamCta from '../../../components/TgExamCta.astro';
+import '../../../styles/boxes.css';
+import { QS, AREAS, SERIES, PUBLISHED, PATTERNS } from '../../../data/lower-pcs-2026';
+
+export function getStaticPaths() { return QS.length ? [{ params: { p: undefined } }] : []; }
+
+const ORDER = AREAS.map((a) => a.id);
+const list = [...QS].sort((x, y) => ORDER.indexOf(x.area) - ORDER.indexOf(y.area) || x.p - y.p).map((q, i) => ({ ...q, n: i + 1 }));
+const TOTAL = list.length;
+const high = list.filter((q) => q.c === 'h').length, mid = list.filter((q) => q.c === 'm').length;
+const linked = list.filter((q) => q.href).length;
+const groups = AREAS.map((a) => ({ ...a, qs: list.filter((q) => q.area === a.id) })).filter((g) => g.qs.length);
+const maxN = Math.max(1, ...groups.map((g) => g.qs.length));
+const L = ['a', 'b', 'c', 'd'] as const;
+const URL = 'https://pahadpariksha.in/exams/lower-pcs-2026-prelims-analysis/';
+
+const faq = [
+  { q: 'UKPSC लोअर PCS प्रारंभिक 2026 में उत्तराखंड से कितने प्रश्न आए?', a: `150 प्रश्नों में से ${TOTAL} प्रश्न सीधे उत्तराखंड पर थे। विषयवार गिनती इस पेज के वितरण चार्ट में है।` },
+  { q: 'क्या यहाँ दिए उत्तर आधिकारिक हैं?', a: 'नहीं। ये हमारे शोध पर आधारित उत्तर हैं; हर उत्तर के साथ लिखा है कि वह सरकारी या प्राथमिक स्रोत से पुष्ट है या संभावित। अंतिम उत्तर आयोग की उत्तर कुंजी से ही तय होगा।' },
+  { q: 'लोअर PCS 2026 की उत्तर कुंजी कब आएगी?', a: 'आयोग आमतौर पर परीक्षा के कुछ दिन बाद अनंतिम उत्तर कुंजी और आपत्ति की सूचना जारी करता है। जारी होते ही हमारे सूचनाएँ पेज, स्कोर कैलकुलेटर और Telegram चैनल पर अपडेट होगा।' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' },
+    { '@type': 'ListItem', position: 4, name: 'प्रारंभिक विश्लेषण', item: URL } ] },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'UKPSC लोअर PCS प्रारंभिक 2026: उत्तराखंड खंड के प्रश्न, उत्तर और विश्लेषण', datePublished: PUBLISHED || '2026-12-27', inLanguage: 'hi-IN', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' }, mainEntityOfPage: URL },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="UKPSC लोअर PCS 2026 प्रारंभिक: उत्तराखंड के सभी प्रश्न, उत्तर और विश्लेषण" description={`UKPSC लोअर PCS प्रारंभिक परीक्षा (27 दिसंबर 2026) के उत्तराखंड खंड के ${TOTAL} प्रश्न पूरे पाठ के साथ, हमारे शोध-आधारित उत्तर, व्याख्या और विषयवार विश्लेषण।`} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a> › प्रारंभिक विश्लेषण</nav>
+
+  <header class="ah">
+    <p class="ak">UKPSC · सम्मिलित राज्य सिविल/अवर अधीनस्थ सेवा · प्रारंभिक परीक्षा · 27 दिसंबर 2026</p>
+    <h1>लोअर PCS 2026 प्रारंभिक: <span>उत्तराखंड के सभी प्रश्न और उत्तर</span></h1>
+    <p>150 प्रश्नों के प्रश्नपत्र में से <b>{TOTAL} प्रश्न</b> सीधे उत्तराखंड पर थे। नीचे हर प्रश्न पूरे पाठ के साथ है, हमारे शोध पर आधारित उत्तर और व्याख्या के साथ। आयोग की आधिकारिक उत्तर कुंजी आने पर उत्तर उससे मिलाए जाएँगे।</p>
+    <div class="ast">
+      <div><b>{TOTAL}/150</b><span>उत्तराखंड के प्रश्न (~{Math.round((TOTAL / 150) * 100)}%)</span></div>
+      <div><b>{high}</b><span>उत्तर आधिकारिक स्रोत से पुष्ट</span></div>
+      <div><b>{mid}</b><span>संभावित उत्तर (स्रोतों में मतभेद संभव)</span></div>
+      <div><b>{linked}</b><span>प्रश्नों का विषय इस साइट पर</span></div>
+    </div>
+  </header>
+
+  <a class="cta" href="/answer-key/lower-pcs-2026/">📊 अपना स्कोर निकालें और दूसरों से तुलना करें →</a>
+  <TgExamCta />
+
+  <div class="box-trap"><strong><span class="tag trap">उत्तरों के बारे में</span></strong>प्रश्न हमने विषयवार क्रम से 1 से {TOTAL} तक गिने हैं; हर प्रश्न के साथ प्रश्नपत्र (सीरीज़ {SERIES}) की प्रश्न संख्या दी है। "स्रोत से पुष्ट" उत्तर सरकारी या प्राथमिक स्रोत से मिलाए गए हैं, "संभावित" में स्रोत अलग हो सकते हैं। अंतिम उत्तर आयोग की कुंजी से ही तय होगा।</div>
+
+<h2 id="vitaran">विषयवार वितरण</h2>
+  <figure class="diagram">
+    <svg viewBox={`0 0 900 ${groups.length * 46 + 20}`} role="img" aria-labelledby="dist-t"><title id="dist-t">लोअर PCS 2026 में उत्तराखंड के प्रश्नों का विषयवार वितरण</title>
+      <rect width="900" height={groups.length * 46 + 20} fill="#f8fafc"/>
+      {groups.map((g, i) => (
+        <g>
+          <text x="292" y={38 + i * 46} font-size="15" text-anchor="end" fill="#1f2937">{g.name}</text>
+          <rect x="304" y={20 + i * 46} width={(500 * g.qs.length) / maxN} height="26" rx="4" fill={g.color}/>
+          <text x={312 + (500 * g.qs.length) / maxN} y={38 + i * 46} font-size="15" font-weight="800" fill="#1f2937">{g.qs.length}</text>
+        </g>
+      ))}
+    </svg>
+    <figcaption>लोअर PCS 2026 प्रारंभिक में उत्तराखंड के प्रश्न, विषयवार।</figcaption>
+  </figure>
+
+  {PATTERNS.length > 0 && <h2 id="pariksha-drishti">परीक्षक क्या परख रहा है</h2>}
+  {PATTERNS.length > 0 && <div class="pat">{PATTERNS.map(([h, p], i) => <div><b><span>{i + 1}</span>{h}</b><p>{p}</p></div>)}</div>}
+
+  <h2 id="prashn">सभी प्रश्न, उत्तर सहित</h2>
+  <nav class="jmp">{groups.map((g) => <a href={`#${g.id}`} style={`--c:${g.color}`}>{g.name} ({g.qs[0].n}–{g.qs[g.qs.length - 1].n})</a>)}</nav>
+  {groups.map((g) => (
+    <section id={g.id} class="area" style={`--c:${g.color}`}>
+      <h3>{g.name} <small>प्रश्न {g.qs[0].n}–{g.qs[g.qs.length - 1].n}</small></h3>
+      {g.qs.map((q) => (
+        <article class="qc" id={`q${q.n}`}>
+          <p class="qh"><span class="qn">{q.n}</span><span class="qt">{q.q}</span><span class="pp">प्रश्नपत्र प्र. {q.p}</span></p>
+          {q.st && <ol class="st">{q.st.map((s) => <li>{s}</li>)}</ol>}
+          {q.ar && <dl class="ar"><dt>अभिकथन (A) :</dt><dd>{q.ar[0]}</dd><dt>कारण (R) :</dt><dd>{q.ar[1]}</dd></dl>}
+          {q.m && (
+            <div class="table-wrap"><table class="mt">
+              <thead><tr><th>सूची-I ({q.m.h[0]})</th><th>सूची-II ({q.m.h[1]})</th></tr></thead>
+              <tbody>{q.m.a.map((x, i) => <tr><td><b>{'ABCD'[i]}.</b> {x}</td><td><b>{i + 1}.</b> {q.m!.b[i]}</td></tr>)}</tbody>
+            </table></div>
+          )}
+          {q.tail && <p class="tl">{q.tail}</p>}
+          <ol class="op">{q.o.map((o, i) => <li><b>({L[i]})</b> {o}</li>)}</ol>
+          <details class="ans">
+            <summary>उत्तर देखें</summary>
+            <p><b class="ab">उत्तर: ({q.ans}) {q.o[L.indexOf(q.ans!)]}</b> <span class={q.c === 'm' ? 'cf m' : 'cf'}>{q.c === 'm' ? 'संभावित' : 'स्रोत से पुष्ट'}</span></p>
+            <p>{q.why}</p>
+            {q.href && <p class="rd">पढ़ें: <a href={q.href}>{q.lbl}</a></p>}
+          </details>
+        </article>
+      ))}
+    </section>
+  ))}
+
+  <h2 id="aage">आगे क्या</h2>
+  <ol class="steps">
+    <li><b>स्कोर जोड़ें</b>गुमनाम रूप से अपना स्कोर जोड़ें, ताकि श्रेणीवार संभावित कटऑफ का अनुमान बन सके: <a href="/answer-key/lower-pcs-2026/">स्कोर कैलकुलेटर</a></li>
+    <li><b>आयोग की उत्तर कुंजी</b>अनंतिम कुंजी और आपत्ति की तिथि जारी होते ही <a href="/notices/">सूचनाएँ</a> पेज और Telegram चैनल पर।</li>
+    <li><b>पिछले प्रश्नपत्र</b>इसी आयोग के दूसरे प्रश्नपत्र विषयवार: <a href="/pyq/series/">PYQ शृंखला</a> और <a href="/exams/upper-pcs-2026-prelims-analysis/">अपर PCS 2026 विश्लेषण</a></li>
+  </ol>
+
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+</Base>
+
+<style>
+  .ah { background: linear-gradient(135deg, #1e1b4b, #3730a3 60%, #0f766e); color: #e0e7ff; border-radius: 18px; padding: 24px; margin: 8px 0 14px; }
+  .ak { margin: 0 0 6px; font-size: .82rem; font-weight: 700; color: #c7d2fe; }
+  .ah h1 { color: #fff; margin: 0 0 8px; }
+  .ah h1 span { color: #fdba74; }
+  .ah > p { margin: 0 0 14px; max-width: 780px; }
+  .ast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .ast div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 12px; padding: 10px 12px; }
+  .ast b { display: block; font-size: 1.45rem; color: #fff; }
+  .ast span { font-size: .8rem; }
+  .pat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .pat div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .pat b { display: flex; gap: 8px; align-items: center; color: #312e81; }
+  .pat b span { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #4338ca; color: #fff; font-size: .8rem; display: grid; place-items: center; }
+  .pat p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; }
+  .jmp { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .jmp a { border: 1px solid var(--c); color: var(--c); border-radius: 999px; padding: 4px 12px; text-decoration: none; font-size: .9rem; background: #fff; }
+  .area h3 { border-left: 5px solid var(--c); padding-left: 10px; margin: 26px 0 10px; scroll-margin-top: 130px; }
+  .area h3 small { color: var(--muted); font-weight: 400; font-size: .85rem; }
+  .qc { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 12px 14px; margin: 0 0 12px; scroll-margin-top: 130px; }
+  .qh { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 6px; }
+  .qh .qn { flex: none; min-width: 30px; height: 30px; border-radius: 8px; background: var(--c); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  .qh .qt { flex: 1; font-weight: 600; line-height: 1.55; }
+  .qh .pp { flex: none; font-size: .74rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .st { margin: 4px 0 6px; padding-left: 2.4em; }
+  .st li { margin: 3px 0; line-height: 1.55; }
+  .ar { margin: 4px 0 6px 40px; display: grid; grid-template-columns: auto 1fr; gap: 4px 8px; }
+  .ar dt { font-weight: 700; white-space: nowrap; }
+  .ar dd { margin: 0; line-height: 1.55; }
+  .mt { margin: 4px 0 6px; font-size: .95rem; }
+  .tl { margin: 4px 0 4px 40px; color: var(--muted); font-size: .92rem; }
+  .op { list-style: none; margin: 4px 0 6px 40px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+  .op li { line-height: 1.5; }
+  .ans { margin: 6px 0 0 40px; }
+  .ans summary { cursor: pointer; color: var(--green); font-weight: 700; font-size: .92rem; }
+  .ans p { margin: 6px 0 0; line-height: 1.55; }
+  .ab { color: #15803d; }
+  .cf { font-size: .74rem; color: #15803d; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .cf.m { color: #b45309; border-color: #fde68a; background: #fffbeb; }
+  .rd { font-size: .9rem; }
+  .cta { display: inline-block; background: var(--green); color: #fff; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--green); }
+  .faq p { margin: 8px 0 0; }
+  @media (max-width: 760px) {
+    .ast { grid-template-columns: repeat(2, 1fr); }
+    .op { grid-template-columns: 1fr; }
+    .st, .op, .ans, .tl { margin-left: 8px; }
+    .ar { margin-left: 8px; grid-template-columns: 1fr; }
+    .qh { flex-wrap: wrap; }
+  }
+</style>

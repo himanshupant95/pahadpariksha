@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
 import { SI_POSTS } from '../../data/exams';
 
 const total = SI_POSTS.reduce((s, p) => s + p[2], 0);
@@ -63,6 +64,8 @@ const schema = [
       <li><b>एडमिट कार्ड, रिज़ल्ट:</b> जारी होते ही <a href="/notices/">सूचनाएँ</a> पेज और <a href="https://t.me/pahadpariksha" rel="noopener" target="_blank">टेलीग्राम चैनल</a> पर।</li>
     </ul>
   </section>
+
+  <TgExamCta extra="पुलिस SI: सिलेबस, फिजिकल की तिथि और प्रवेश पत्र जारी होते ही चैनल पर सूचना।" />
 
   <h2 id="pad">पद और वेतन</h2>
   <div class="table-wrap"><table>

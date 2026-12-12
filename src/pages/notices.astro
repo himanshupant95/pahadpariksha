@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import TgExamCta from '../components/TgExamCta.astro';
 import NoticeList from '../components/NoticeList.astro';
 import RecruitmentList from '../components/RecruitmentList.astro';
 import { openRecruitments, admitCards, otherNotices } from '../lib/notices';
@@ -16,6 +17,8 @@ const others = otherNotices();
   <p>केवल <strong>काम की</strong> सूचनाएँ: जिन भर्तियों में अभी आवेदन चालू है और जिन परीक्षाओं की तिथि अभी आनी है। अंतिम तिथि बीतते ही सूचना यहाँ से अपने-आप हट जाती है। हर लिंक सीधे आधिकारिक वेबसाइट/PDF पर जाता है।</p>
 
   <p class="muted">सभी आवेदन, सुधार और परीक्षा तिथियाँ एक जगह, फ़ोन कैलेंडर में जोड़ने के विकल्प के साथ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · तैयारी पेज: <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>, <a href="/exams/uttarakhand-police-si/">पुलिस SI 2026</a>, <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर</a></p>
+
+  <TgExamCta extra="UKSSSC और UKPSC की नई सूचनाएँ चैनल पर भी आती हैं।" />
 
   <h2 id="open">आवेदन चालू है</h2>
   <RecruitmentList items={open} />

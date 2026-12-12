@@ -2,6 +2,8 @@
 // Add an exam here as soon as its date is known (the page ranks early and opens score entry from examDate).
 // When the commission publishes the answer key, paste it into `key` (one string per booklet series, one letter per question,
 // '-' for a deleted question) and set keyUrl/keyStatus: the page then lets students tap their answers and get exact marks.
+// Exam evening: paste our own researched answers as `key` with keyStatus 'expected' (clearly labelled as unofficial), and set
+// `analysis` when /exams/<slug>-prelims-analysis/ goes live. Replace with the commission's key when it is published.
 // `cutoff` is filled by hand once enough scores (a few hundred) are in, or from the official result; leave it out until then.
 export interface AnswerKeyExam {
   slug: string;
@@ -16,7 +18,8 @@ export interface AnswerKeyExam {
   examPage: string;        // our prep page for this exam
   pattern: string;         // one line, from the official advertisement
   key?: Record<string, string>; // booklet series → answers, e.g. { A: 'BCAD…' }
-  keyStatus?: 'provisional' | 'final';
+  keyStatus?: 'expected' | 'provisional' | 'final'; // expected = our own researched answers (exam evening), until the commission's key
+  analysis?: string;       // our paper-analysis page, shown once it exists
   keyUrl?: string;
   cutoff?: { note: string; rows: [string, string][] }; // [category, marks]
 }

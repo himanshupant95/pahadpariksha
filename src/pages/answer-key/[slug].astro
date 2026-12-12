@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { ANSWER_KEYS, CAT_HI, type AnswerKeyExam } from '../../data/answer-keys';
 import contestCfg from '../../data/contests/config.json';
 import { SITE } from '../../data/site';
+import TgExamCta from '../../components/TgExamCta.astro';
 
 export function getStaticPaths() { return ANSWER_KEYS.map((e) => ({ params: { slug: e.slug }, props: { e } })); }
 const { e } = Astro.props as { e: AnswerKeyExam };
@@ -12,7 +13,7 @@ const short = e.exam.replace(/^UKPSC |^UKSSSC /, '');
 const title = `${short}: उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ`;
 const description = `${e.exam} (${hiDate(e.examDate)}) के बाद अपना स्कोर तुरंत निकालें (${e.right > 0 ? '+' + e.right : e.right}, ${e.wrong}), दूसरे अभ्यर्थियों के स्कोर से अपनी स्थिति देखें और श्रेणीवार संभावित कटऑफ जानें। उत्तर कुंजी आते ही यहाँ।`;
 const series = e.key ? Object.keys(e.key) : [];
-const payload = JSON.stringify({ slug: e.slug, q: e.questions, r: e.right, w: e.wrong, max: e.maxMarks, open: e.examDate, key: e.key || null, worker: (contestCfg as any).worker || '', label: short });
+const payload = JSON.stringify({ slug: e.slug, q: e.questions, r: e.right, w: e.wrong, max: e.maxMarks, open: e.examDate, key: e.key || null, ks: e.keyStatus || '', worker: (contestCfg as any).worker || '', label: short });
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
@@ -33,6 +34,11 @@ const schema = [
   <p class="lead">परीक्षा: <b>{hiDate(e.examDate)}</b> · {e.pattern}{e.posts ? ` · ${e.posts} पद` : ''}</p>
 
   <div class="ak-status" id="ak-status"></div>
+  {e.analysis && <a class="ak-an" href={e.analysis}><b>📝 प्रश्नपत्र का विश्लेषण:</b> उत्तराखंड खंड के सभी प्रश्न, हमारे उत्तर और व्याख्या →</a>}
+  {e.key && e.keyStatus === 'expected' && <p class="ak-warn"><b>ध्यान दें:</b> यह आयोग की नहीं, हमारी शोध-आधारित संभावित उत्तर कुंजी है। आयोग की अनंतिम कुंजी आते ही यहाँ वही लगेगी, तब अंक बदल सकते हैं।</p>}
+  {e.keyUrl && e.keyStatus !== 'expected' && <p class="muted">आयोग की {e.keyStatus === 'final' ? 'अंतिम' : 'अनंतिम'} उत्तर कुंजी: <a href={e.keyUrl} rel="noopener" target="_blank">आधिकारिक PDF</a></p>}
+
+  {e.slug === 'lower-pcs-2026' && <TgExamCta />}
 
   <section class="ak-box" id="ak-calc">
     <h2>1. अपना स्कोर निकालें</h2>
@@ -116,7 +122,7 @@ const schema = [
   if (!open) {
     const days = Math.round((Date.parse(D.open) - Date.parse(todayIST)) / 864e5);
     status.innerHTML = `⏳ परीक्षा में <b>${days} दिन</b> बाक़ी। स्कोर जोड़ना परीक्षा के दिन से खुलेगा; तब तक ऊपर का कैलकुलेटर अभ्यास के लिए आज़मा सकते हैं।`;
-  } else status.innerHTML = D.key ? '✅ उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखें।' : '📝 परीक्षा हो चुकी है। अपने सही-ग़लत गिनकर स्कोर निकालें और नीचे जोड़ें।';
+  } else status.innerHTML = D.key ? (D.ks === 'expected' ? '🟡 हमारी संभावित उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर अनुमानित अंक देखें।' : '✅ आयोग की उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखें।') : '📝 परीक्षा हो चुकी है। अपने सही-ग़लत गिनकर स्कोर निकालें और नीचे जोड़ें।';
 
   const show = (r: number, w: number, extra = '') => {
     if (r + w > D.q) { $('ak-break').textContent = `सही + ग़लत मिलाकर ${D.q} से ज़्यादा नहीं हो सकते।`; $('ak-result').hidden = false; score = null; ($('ak-submit') as HTMLButtonElement).disabled = true; return; }
@@ -205,6 +211,8 @@ const schema = [
 
 <style>
   .lead { color: #3f3f46; }
+  .ak-an { display: block; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 12px; padding: 12px 14px; margin: 0 0 12px; color: #312e81; text-decoration: none; }
+  .ak-warn { background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 10px 14px; margin: 0 0 12px; font-size: .92rem; }
   .ak-status { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 10px 14px; margin: 10px 0 16px; }
   .ak-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin: 0 0 16px; }
   .ak-box h2 { margin-top: 0; font-size: 1.15rem; }
