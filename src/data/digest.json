@@ -1440,9 +1440,210 @@
   "7ca402fbb7ee",
   "1791f1651469",
   "a4a56be51e65",
-  "09fbb41e020a"
+  "09fbb41e020a",
+  "6bdcff927352",
+  "4d7b734b3cea",
+  "681accd94324",
+  "7d45823b72e2",
+  "5127cab7f99c",
+  "7162ecfbd408",
+  "1abe52c36ccc",
+  "d958d2dc8edf",
+  "86114bffb658",
+  "a78a6bd1366c",
+  "988aa62240ee",
+  "736002c26f80",
+  "db8a41496d24",
+  "e83e7628c0e2",
+  "9c42bb6c6d5b",
+  "629579756e51",
+  "6a92bb5e8d8e",
+  "cd72e32e45b6",
+  "305ece8f39de",
+  "3141b315b73f",
+  "2a107f791ab8",
+  "e44805d1a385",
+  "7b6fa084295b",
+  "549e79e49c79",
+  "d12f61cff9cd",
+  "7f2f4853d418",
+  "2d9930ab4b82",
+  "3fbb0993a058",
+  "4cd6858b4924",
+  "a72b5b95521c",
+  "e579aad4e78b",
+  "faa86b8901ee",
+  "3ee343127a14",
+  "63c6850ddca6",
+  "69029136b4e4",
+  "996512fc9b6c",
+  "6dfd6d8ac4ab",
+  "d2f1404952b4",
+  "1f706c2c0933",
+  "c96e59378e03",
+  "fce77e28efc5",
+  "9e79df54eee8",
+  "25989d3a4786",
+  "4da0d6dd794d",
+  "87fc98f3bf42",
+  "57560efd4d8f",
+  "109813158f63"
  ],
  "points": [
+  {
+   "id": "24cc64430f",
+   "date": "2026-12-13",
+   "fact": "उत्तराखंड ने बचाए गए घोड़े‑खच्चरों के लिए पहली अश्ववंशीय क्रिटिकल केयर यूनिट का उद्घाटन किया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "अश्व पशु क्रिटिकल",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand inaugurates first critical care unit for rescued horses, mules",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMUUtMk04NmhxRW54MVZwY2ZfbUxZREc5MHFSOWI0Z0ZSNS05MUVQUEYtMHJNdjJUajNtZnMwT21uNjZsMnJrTXdsemN5WjMxNEdFVkRIemlUR2RQU3l5ajMyREI4MWRLc29Da25IdEFhc2pkdzRIQktsM2RsVEV5STFuSzJLbkxVM3VkNWYtV3JoWE85aU5lT2kyX2xvNjFGY1AwNl9iWG9JOTNreEtSOW9OUFRsbFZPVEdnM3h0UVI2OG9hM2tEMDVYa1h0NFFQekFiR3FYMFk2SGFlRFV4alJhWdIB4wFBVV95cUxPMUUtMk04NmhxRW54MVZwY2ZfbUxZREc5MHFSOWI0Z0ZSNS05MUVQUEYtMHJNdjJUajNtZnMwT21uNjZsMnJrTXdsemN5WjMxNEdFVkRIemlUR2RQU3l5ajMyREI4MWRLc29Da25IdEFhc2pkdzRIQktsM2RsVEV5STFuSzJLbkxVM3VkNWYtV3JoWE85aU5lT2kyX2xvNjFGY1AwNl9iWG9JOTNreEtSOW9OUFRsbFZPVEdnM3h0UVI2OG9hM2tEMDVYa1h0NFFQekFiR3FYMFk2SGFlRFV4alJhWQ?oc=5",
+     "source": "The Hindu"
+    },
+    {
+     "title": "उत्तराखंड की पहली अश्ववंशीय पशु क्रिटिकल केयर यूनिट का उ‌द्घाटन",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVZtbEwta1lXckZnVTlLbGxOcnk2NW9BLTEydUk4RHNtX2sxT3k3S19qdnRKZDY2UlJTMHBQTDB2U29TUDRJdTBXUjU2SUZQMTh4REV1Q0JKNUMwYW8tU2UtZ2FoU2N6d05tRGt5QnpHb2k1N2NIdUp1QUZoelM2UnlzalJTREViYW4zX0ttMGJnLWhhMGp1RmFEQzVTMFRQbFBmNG5QUmJWbUc3UzNDWnZnbTdydjFjR1Rn?oc=5",
+     "source": "Avikal Uttarakhand"
+    }
+   ],
+   "added": "2026-12-13T18:36:49.063Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "दोन"
+    }
+   ],
+   "sum": "उत्तराखंड ने दोन में बचाए गए घोड़े‑खच्चरों की देखभाल के लिए पहली अश्ववंशीय क्रिटिकल केयर यूनिट का उद्घाटन किया।",
+   "quiz": {
+    "q": "उत्तराखंड में बचाए गए घोड़े‑खच्चरों के लिए कौन सी नई सुविधा का उद्घाटन किया गया?",
+    "a": "अश्ववंशीय क्रिटिकल केयर यूनिट"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "971723113e",
+   "date": "2026-12-13",
+   "fact": "उत्तराखंड प्रेस क्लब के 13.8 करोड़ के बहु‑उद्देश्य भवन का शिलान्यास हुआ, साथ ही पत्रकारों के लिए पेंशन योजना घोषित की गई।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "प्रेस क्लब भवन",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "देहरादून: उत्तरांचल प्रेस क्लब पहुंचे सीएम धामी, पूजा अर्चना कर किया बहुद्देशीय भवन का शिलान्यास",
+     "link": "https://www.amarujala.com/dehradun/cm-dhami-laid-the-foundation-stone-of-uttaranchal-press-club-multi-purpose-building-in-dehradun-2026-12-13",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड में प्रेस क्लब शिलान्यास पर सीएम धामी बोले- पत्रकारों के सम्मान और सुरक्षा की जिम्मेदारी हमारी | ????????? ??? ????? ???? ????????? ?? ???? ???? ????- ????????? ?? ?????? ?? ??????? ?? ?????",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOUpsMXFNY3hZeTd2MFlnUjN6V3FHS25udTJ0S28tX3VlVUx2Q1R6RnhCNHgtanB3bFBBbnBYX0I1TDh0SkU1amlQU1lCaFBxRmU3eE1hTTk2enJNTllRaHFybU1IbnlicElCWFJrV1o4cEdhQ0lzMHRONVhpdm5PUmU2UnlNbWF0T256RU80LWJUNl9idWhJZmVkSXdIVWNMREFCQm1TZkdmSllqYzdaZ0JvZkFOWE5KMUhyTmNBbUpQYTljcjB2QU9nX2praUF1YVlIMEVlNXVIb1NsclNqWmdlMA?oc=5",
+     "source": "bhaskarhindi.com",
+     "read": "https://www.amarujala.com/dehradun/the-cm-laid-the-foundation-stone-for-the-press-clubs-multipurpose-building-dehradun-news-c-5-drn1037-1131718-2026-12-13"
+    }
+   ],
+   "added": "2026-12-13T18:36:49.063Z",
+   "details": [
+    {
+     "k": "निर्माण लागत",
+     "v": "13 करोड़ 80 लाख रुपये"
+    },
+    {
+     "k": "निर्माण समय‑सीमा",
+     "v": "12 माह"
+    },
+    {
+     "k": "पेंशन राशि वृद्धि",
+     "v": "8,000 से 10,000 रुपये प्रतिमाह"
+    },
+    {
+     "k": "भवन में प्रमुख सुविधाएँ",
+     "v": "कॉन्फ्रेंस हॉल, मीटिंग हॉल, ऑडिटोरियम, अतिथि गृह"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने देहरादून में 13.8 करोड़ रुपये लागत वाले प्रेस क्लब के बहु‑उद्देश्य भवन का शिलान्यास किया और वृद्ध पत्रकार पेंशन को 10,000 रुपये बढ़ाया।",
+   "quiz": {
+    "q": "उत्तराखंड प्रेस क्लब के बहु‑उद्देश्य भवन की निर्माण लागत कितनी है?",
+    "a": "13 करोड़ 80 लाख रुपये"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "8da6422d88",
+   "date": "2026-12-13",
+   "fact": "उत्तराखंड ने ग्रामीण क्षेत्रों में सौर स्ट्रीट लाइट परियोजना शुरू की, अल्मोड़ा‑चंपावत गांवों में 450 लाइट स्थापित की गईं।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "सौर स्ट्रीट लाइट",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "UK-Journalists Pension Increased पत्रकारों पर मेहरबान हुए धामी, पेंशन बधाई, 13.80 करोड़ के बहुउद्देशीय भवन का शिलान्यास भी किया, अल्मोड़ा-चंपावत के गांवों के लिए 450 सोलर स्ट्रीट लाइट भेजे | Navin Sam",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mSTE5aGtEVDc3ZGxiQmxubjB2UkdsdFhjbktweUt5QkVxbGtNbkdRZnBMaTBoVDdhbng4dkJmVjVKZ2xYdlZNc0w0RlNCaTNRUmNQbzNnM0RmMDk4alVkdEczVThleXVZdG9CVGNRcGpkeVVkNkRpRUZn?oc=5",
+     "source": "Navin Samachar"
+    },
+    {
+     "title": "CM Dhami Launches Solar Street Light Project for Rural Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmlOUXRhYXRhQjdQbnhIeGlPM1hWSEJqZml4V1lERHYwR1hMMVgzY0JwZ2NaX0xGMHhhQ0F1TDJuc2dueFF2MjJ6S1BLZHJWWW5kWGlzUHpMVXB0M1QxcmF2a2NicWl3RXFMQVZpSzJrWGM1M25ocGRjS2Y2bHFOdk1KcjhsanN6eVRWOTBOZHNLRHNBWTdPcW84dkRzVU1YVk5KTmtIRGJTTi1XQm5GMm1hM0RGcV92dnJmWUxuOElCbEnSAcgBQVVfeXFMTlJOemVfb3plU0FsZTI2cHZCb1ZQNzQxSTBQUl81ZVJ2WVhnY3ZRaXlmNkVrZGlpeHZRQjl2VzZWNk96REJOVUc4R0JCeldiTHlBRXRSc3U4Ylo2YUE3eldDU3BWalh0ZDZheE5XQ2xrZTRINUs0Z1FVR0dsTm1wd0VZUW5McEVlRktWS3JRWmppeDZWN1ZZYmd3elJDV3lZM1ByWUlxMmdqeG1uVE5PYXVfWUlwaExnZ3h0TjVWdE1SNUgzMU4yZ3E?oc=5",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-13T18:36:49.063Z",
+   "details": [
+    {
+     "k": "घोषणाकर्ता",
+     "v": "मुख्यमंत्री पुश्कर सिंह धामी"
+    },
+    {
+     "k": "मुख्य मंत्री",
+     "v": "पुश्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने अल्मोड़ा‑चंपावत गांवों में 450 सौर स्ट्रीट लाइट स्थापित कर ग्रामीण क्षेत्रों में प्रकाश व्यवस्था को सुदृढ़ किया।",
+   "quiz": {
+    "q": "अल्मोड़ा‑चंपावत गांवों में सौर स्ट्रीट लाइट परियोजना के तहत कितनी लाइटें स्थापित की गईं?",
+    "a": "450 लाइटें स्थापित"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "616bdb3093",
+   "date": "2026-12-13",
+   "fact": "उत्तराखंड सरकार ने तहसील स्तर पर पत्रकार मान्यता और वेब मीडिया नीति लागू की, प्रेस क्लब की नींव रखी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "प्रेस मान्यता",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड सरकार का पत्रकारों के लिए बड़ा ऐलान, अब तहसील स्तर पर भी मिलेगी मान्यता- cm pushkar singh dhami announces tehsil level press accreditation and web media policy lays foundation of uttaranchal press club",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZ3ZUdTZNOUxCdVhBaUZ5cGNlcWhWeE5obDRCZm5sN2RYUGZtRjNMOW9wMldNZGVybmZWNVowQW9mMExvMllkbnR6d2pzRkVSb08wNUt3TVVOdzFhNHhOSlBEQTRQd0lWYnRyd2x4VlRGbmxGNUlXUnRGRnRYUUZhQUY2WFctNERGODBHaVZXTzJ3NzNsVmZwRHh0TlpQSFFJOG92VV8zRFBRZTJtZXliNnVqQzU4amlIcV83S1E5dldaM05aNk5aRWY0X1VKTkt3Y1QzTjRqd3B2Rzh2SXotY0JPa2pKTkRQUFdoV1FMc2MzRWtuV3hKNVNqTGNuZ1UxR04zZ3VRa3BxRE9oUThIZW9Ed9IBkwJBVV95cUxPZ3ZUdTZNOUxCdVhBaUZ5cGNlcWhWeE5obDRCZm5sN2RYUGZtRjNMOW9wMldNZGVybmZWNVowQW9mMExvMllkbnR6d2pzRkVSb08wNUt3TVVOdzFhNHhOSlBEQTRQd0lWYnRyd2x4VlRGbmxGNUlXUnRGRnRYUUZhQUY2WFctNERGODBHaVZXTzJ3NzNsVmZwRHh0TlpQSFFJOG92VV8zRFBRZTJtZXliNnVqQzU4amlIcV83S1E5dldaM05aNk5aRWY0X1VKTkt3Y1QzTjRqd3B2Rzh2SXotY0JPa2pKTkRQUFdoV1FMc2MzRWtuV3hKNVNqTGNuZ1UxR04zZ3VRa3BxRE9oUThIZW9Edw?oc=5",
+     "source": "Newsnation"
+    }
+   ],
+   "added": "2026-12-13T18:36:49.063Z",
+   "details": [
+    {
+     "k": "घोषणाकर्ता",
+     "v": "मुख्यमंत्री पुश्कर सिंह धामी"
+    },
+    {
+     "k": "तहसील",
+     "v": "तहसील उत्तराखंड की स्थानीय प्रशासनिक इकाई है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड सरकार ने तहसील स्तर पर पत्रकार मान्यता और वेब मीडिया नीति लागू की तथा उत्तराखंड प्रेस क्लब की नींव रखी।",
+   "quiz": {
+    "q": "उत्तराखंड सरकार ने पत्रकार मान्यता किस स्तर तक विस्तारित की?",
+    "a": "तहसील स्तर"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "910e281285",
    "date": "2026-12-12",
@@ -12656,5 +12857,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-13T10:04:31.406Z"
+ "updated": "2026-12-13T18:38:05.516Z"
 }
