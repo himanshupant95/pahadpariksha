@@ -26,7 +26,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 8,
+  "no": 9,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -110,9 +110,13 @@
    "ag-ro-aro-2024#122",
    "ag-ro-aro-2024#123",
    "ag-ro-aro-2024#124",
-   "ag-ro-aro-2024#125"
+   "ag-ro-aro-2024#125",
+   "ag-ro-aro-2024#132",
+   "ag-ro-aro-2024#196",
+   "ag-ro-aro-2024#197",
+   "ag-ro-aro-2024#198"
   ],
-  "done": "2026-12-12"
+  "done": "2026-12-13"
  },
  "monthlyPdf": [
   "2026-11"
