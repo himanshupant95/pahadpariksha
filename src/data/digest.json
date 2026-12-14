@@ -1492,17 +1492,22 @@
  "points": [
   {
    "id": "24cc64430f",
-   "date": "2026-12-13",
-   "fact": "उत्तराखंड ने बचाए गए घोड़े‑खच्चरों के लिए पहली अश्ववंशीय क्रिटिकल केयर यूनिट का उद्घाटन किया।",
-   "cat": "परियोजना/अवसंरचना",
+   "date": "2026-12-12",
+   "fact": "पशुपालन मंत्री सौरभ बहुगुणा ने देहरादून ज़िले के सहसपुर (छरबा) स्थित हैप्पी होम सैंक्चुअरी में बचाए गए घोड़े-खच्चरों के लिए उत्तराखंड की पहली क्रिटिकल केयर यूनिट का उद्घाटन किया।",
+   "cat": "पर्यावरण",
    "imp": 2,
-   "tag": "अश्व पशु क्रिटिकल",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "अश्व क्रिटिकल केयर यूनिट",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "Uttarakhand inaugurates first critical care unit for rescued horses, mules",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMUUtMk04NmhxRW54MVZwY2ZfbUxZREc5MHFSOWI0Z0ZSNS05MUVQUEYtMHJNdjJUajNtZnMwT21uNjZsMnJrTXdsemN5WjMxNEdFVkRIemlUR2RQU3l5ajMyREI4MWRLc29Da25IdEFhc2pkdzRIQktsM2RsVEV5STFuSzJLbkxVM3VkNWYtV3JoWE85aU5lT2kyX2xvNjFGY1AwNl9iWG9JOTNreEtSOW9OUFRsbFZPVEdnM3h0UVI2OG9hM2tEMDVYa1h0NFFQekFiR3FYMFk2SGFlRFV4alJhWdIB4wFBVV95cUxPMUUtMk04NmhxRW54MVZwY2ZfbUxZREc5MHFSOWI0Z0ZSNS05MUVQUEYtMHJNdjJUajNtZnMwT21uNjZsMnJrTXdsemN5WjMxNEdFVkRIemlUR2RQU3l5ajMyREI4MWRLc29Da25IdEFhc2pkdzRIQktsM2RsVEV5STFuSzJLbkxVM3VkNWYtV3JoWE85aU5lT2kyX2xvNjFGY1AwNl9iWG9JOTNreEtSOW9OUFRsbFZPVEdnM3h0UVI2OG9hM2tEMDVYa1h0NFFQekFiR3FYMFk2SGFlRFV4alJhWQ?oc=5",
-     "source": "The Hindu"
+     "title": "U'khand's first critical care unit for rescued horses, mules inaugurated",
+     "link": "https://pioneeredge.in/ukhands-first-critical-care-unit-for-rescued-horses-mules-inaugurated/",
+     "source": "Pioneer Edge"
+    },
+    {
+     "title": "Uttarakhand opens first critical care unit for rescued horses and mules",
+     "link": "https://web.matrixnews.in/news/jk7oilhck7gyg/uttarakhand-opens-first-critical-care-unit-for-rescued-horses-and-mules",
+     "source": "Matrix News"
     },
     {
      "title": "उत्तराखंड की पहली अश्ववंशीय पशु क्रिटिकल केयर यूनिट का उ‌द्घाटन",
@@ -1510,435 +1515,122 @@
      "source": "Avikal Uttarakhand"
     }
    ],
-   "added": "2026-12-13T18:36:49.063Z",
+   "added": "2026-12-14T06:30:00.000Z",
    "details": [
     {
-     "k": "स्थान",
-     "v": "दोन"
+     "k": "उद्देश्य",
+     "v": "चारधाम यात्रा मार्गों पर घायल या छोड़े गए अश्ववंशी पशुओं (घोड़े, खच्चर, टट्टू) का आपातकालीन इलाज"
+    },
+    {
+     "k": "संस्था",
+     "v": "पीपल फ़ॉर एनिमल्स-पब्लिक पॉलिसी फ़ाउंडेशन (PFA-PPF) और पीपल फ़ॉर एनिमल्स-उत्तराखंड की सैंक्चुअरी; यहाँ 100 से अधिक घोड़े-खच्चर रहते हैं"
+    },
+    {
+     "k": "हैंडबुक",
+     "v": "\"फ़्रॉम रेस्क्यू टू रिकवरी\" पुस्तिका जारी, जिसे PFA-PPF, पशुपालन विभाग और ICAR-राष्ट्रीय अश्व अनुसंधान केंद्र (NRCE) ने मिलकर बनाया"
     }
    ],
-   "sum": "उत्तराखंड ने दोन में बचाए गए घोड़े‑खच्चरों की देखभाल के लिए पहली अश्ववंशीय क्रिटिकल केयर यूनिट का उद्घाटन किया।",
+   "sum": "उत्तराखंड की पहली अश्ववंशी क्रिटिकल केयर यूनिट 12 दिसंबर को सहसपुर (देहरादून) की हैप्पी होम सैंक्चुअरी में खुली।",
    "quiz": {
-    "q": "उत्तराखंड में बचाए गए घोड़े‑खच्चरों के लिए कौन सी नई सुविधा का उद्घाटन किया गया?",
-    "a": "अश्ववंशीय क्रिटिकल केयर यूनिट"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "971723113e",
-   "date": "2026-12-13",
-   "fact": "उत्तराखंड प्रेस क्लब के 13.8 करोड़ के बहु‑उद्देश्य भवन का शिलान्यास हुआ, साथ ही पत्रकारों के लिए पेंशन योजना घोषित की गई।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "प्रेस क्लब भवन",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "देहरादून: उत्तरांचल प्रेस क्लब पहुंचे सीएम धामी, पूजा अर्चना कर किया बहुद्देशीय भवन का शिलान्यास",
-     "link": "https://www.amarujala.com/dehradun/cm-dhami-laid-the-foundation-stone-of-uttaranchal-press-club-multi-purpose-building-in-dehradun-2026-12-13",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "उत्तराखंड में प्रेस क्लब शिलान्यास पर सीएम धामी बोले- पत्रकारों के सम्मान और सुरक्षा की जिम्मेदारी हमारी | ????????? ??? ????? ???? ????????? ?? ???? ???? ????- ????????? ?? ?????? ?? ??????? ?? ?????",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOUpsMXFNY3hZeTd2MFlnUjN6V3FHS25udTJ0S28tX3VlVUx2Q1R6RnhCNHgtanB3bFBBbnBYX0I1TDh0SkU1amlQU1lCaFBxRmU3eE1hTTk2enJNTllRaHFybU1IbnlicElCWFJrV1o4cEdhQ0lzMHRONVhpdm5PUmU2UnlNbWF0T256RU80LWJUNl9idWhJZmVkSXdIVWNMREFCQm1TZkdmSllqYzdaZ0JvZkFOWE5KMUhyTmNBbUpQYTljcjB2QU9nX2praUF1YVlIMEVlNXVIb1NsclNqWmdlMA?oc=5",
-     "source": "bhaskarhindi.com",
-     "read": "https://www.amarujala.com/dehradun/the-cm-laid-the-foundation-stone-for-the-press-clubs-multipurpose-building-dehradun-news-c-5-drn1037-1131718-2026-12-13"
-    }
-   ],
-   "added": "2026-12-13T18:36:49.063Z",
-   "details": [
-    {
-     "k": "निर्माण लागत",
-     "v": "13 करोड़ 80 लाख रुपये"
-    },
-    {
-     "k": "निर्माण समय‑सीमा",
-     "v": "12 माह"
-    },
-    {
-     "k": "पेंशन राशि वृद्धि",
-     "v": "8,000 से 10,000 रुपये प्रतिमाह"
-    },
-    {
-     "k": "भवन में प्रमुख सुविधाएँ",
-     "v": "कॉन्फ्रेंस हॉल, मीटिंग हॉल, ऑडिटोरियम, अतिथि गृह"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने देहरादून में 13.8 करोड़ रुपये लागत वाले प्रेस क्लब के बहु‑उद्देश्य भवन का शिलान्यास किया और वृद्ध पत्रकार पेंशन को 10,000 रुपये बढ़ाया।",
-   "quiz": {
-    "q": "उत्तराखंड प्रेस क्लब के बहु‑उद्देश्य भवन की निर्माण लागत कितनी है?",
-    "a": "13 करोड़ 80 लाख रुपये"
+    "q": "बचाए गए घोड़े-खच्चरों के लिए उत्तराखंड की पहली क्रिटिकल केयर यूनिट कहाँ खुली?",
+    "a": "हैप्पी होम सैंक्चुअरी, छरबा (सहसपुर), देहरादून"
    },
    "depth": "article"
   },
   {
-   "id": "8da6422d88",
+   "id": "971723113e",
    "date": "2026-12-13",
-   "fact": "उत्तराखंड ने ग्रामीण क्षेत्रों में सौर स्ट्रीट लाइट परियोजना शुरू की, अल्मोड़ा‑चंपावत गांवों में 450 लाइट स्थापित की गईं।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "सौर स्ट्रीट लाइट",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "fact": "मुख्यमंत्री वृद्ध पत्रकार सम्मान पेंशन योजना की राशि ₹8,000 से बढ़ाकर ₹10,000 प्रतिमाह करने की घोषणा; मुख्यमंत्री धामी ने देहरादून में उत्तरांचल प्रेस क्लब के ₹13.80 करोड़ के बहुउद्देशीय भवन का शिलान्यास किया।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "वृद्ध पत्रकार पेंशन",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "UK-Journalists Pension Increased पत्रकारों पर मेहरबान हुए धामी, पेंशन बधाई, 13.80 करोड़ के बहुउद्देशीय भवन का शिलान्यास भी किया, अल्मोड़ा-चंपावत के गांवों के लिए 450 सोलर स्ट्रीट लाइट भेजे | Navin Sam",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mSTE5aGtEVDc3ZGxiQmxubjB2UkdsdFhjbktweUt5QkVxbGtNbkdRZnBMaTBoVDdhbng4dkJmVjVKZ2xYdlZNc0w0RlNCaTNRUmNQbzNnM0RmMDk4alVkdEczVThleXVZdG9CVGNRcGpkeVVkNkRpRUZn?oc=5",
-     "source": "Navin Samachar"
+     "title": "Dhami lays foundation for Rs 13.8-cr Press Club building, hikes journalists' pension",
+     "link": "https://pioneeredge.in/dhami-lays-foundation-for-rs-13-8-cr-press-club-building-hikes-journalists-pension/",
+     "source": "Pioneer Edge"
     },
     {
-     "title": "CM Dhami Launches Solar Street Light Project for Rural Uttarakhand",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmlOUXRhYXRhQjdQbnhIeGlPM1hWSEJqZml4V1lERHYwR1hMMVgzY0JwZ2NaX0xGMHhhQ0F1TDJuc2dueFF2MjJ6S1BLZHJWWW5kWGlzUHpMVXB0M1QxcmF2a2NicWl3RXFMQVZpSzJrWGM1M25ocGRjS2Y2bHFOdk1KcjhsanN6eVRWOTBOZHNLRHNBWTdPcW84dkRzVU1YVk5KTmtIRGJTTi1XQm5GMm1hM0RGcV92dnJmWUxuOElCbEnSAcgBQVVfeXFMTlJOemVfb3plU0FsZTI2cHZCb1ZQNzQxSTBQUl81ZVJ2WVhnY3ZRaXlmNkVrZGlpeHZRQjl2VzZWNk96REJOVUc4R0JCeldiTHlBRXRSc3U4Ylo2YUE3eldDU3BWalh0ZDZheE5XQ2xrZTRINUs0Z1FVR0dsTm1wd0VZUW5McEVlRktWS3JRWmppeDZWN1ZZYmd3elJDV3lZM1ByWUlxMmdqeG1uVE5PYXVfWUlwaExnZ3h0TjVWdE1SNUgzMU4yZ3E?oc=5",
-     "source": "Asianet Newsable"
+     "title": "Uttarakhand to extend Press Accreditation to Tehsil level, says CM Dhami",
+     "link": "http://www.indiasnews.net/news/279500921/uttarakhand-to-extend-press-accreditation-to-tehsil-level-says-cm-dhami",
+     "source": "ANI"
+    },
+    {
+     "title": "Dhami announces hike in monthly pension for elderly journalists to Rs 10,000",
+     "link": "https://www.prashantnews.com/dhami-announces-hike-in-monthly-pension-for-elderly-journalists-to-rs-10000/",
+     "source": "Prashant News"
     }
    ],
-   "added": "2026-12-13T18:36:49.063Z",
+   "added": "2026-12-14T06:30:00.000Z",
    "details": [
     {
-     "k": "घोषणाकर्ता",
-     "v": "मुख्यमंत्री पुश्कर सिंह धामी"
+     "k": "प्रेस मान्यता",
+     "v": "प्रेस मान्यता नियमावली में संशोधन कर तहसील स्तर पर भी पत्रकारों को मान्यता; अभी लगभग 174 राज्य स्तरीय और 920 ज़िला स्तरीय मान्यता प्राप्त पत्रकार"
     },
     {
-     "k": "मुख्य मंत्री",
-     "v": "पुश्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री",
+     "k": "भवन",
+     "v": "मसूरी-देहरादून विकास प्राधिकरण (MDDA) बनाएगा, 12 महीने का लक्ष्य"
+    },
+    {
+     "k": "नीति",
+     "v": "सोशल मीडिया और वेब मीडिया के लिए अलग नीति तैयार की जा रही है"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "पत्रकार पेंशन जून 2022 में ₹5,000 से ₹8,000 की गई थी; पत्रकार कल्याण कोष ₹5 करोड़ से बढ़ाकर ₹10 करोड़ किया जा चुका है",
      "t": "g"
     }
    ],
-   "sum": "मुख्यमंत्री धामी ने अल्मोड़ा‑चंपावत गांवों में 450 सौर स्ट्रीट लाइट स्थापित कर ग्रामीण क्षेत्रों में प्रकाश व्यवस्था को सुदृढ़ किया।",
+   "sum": "13 दिसंबर को वृद्ध पत्रकार पेंशन ₹10,000 प्रतिमाह करने, तहसील स्तर पर प्रेस मान्यता और ₹13.80 करोड़ के प्रेस क्लब भवन की घोषणा हुई।",
    "quiz": {
-    "q": "अल्मोड़ा‑चंपावत गांवों में सौर स्ट्रीट लाइट परियोजना के तहत कितनी लाइटें स्थापित की गईं?",
-    "a": "450 लाइटें स्थापित"
+    "q": "मुख्यमंत्री वृद्ध पत्रकार सम्मान पेंशन दिसंबर 2026 में कितनी की गई?",
+    "a": "₹10,000 प्रतिमाह"
    },
-   "depth": "headlines"
-  },
-  {
-   "id": "616bdb3093",
-   "date": "2026-12-13",
-   "fact": "उत्तराखंड सरकार ने तहसील स्तर पर पत्रकार मान्यता और वेब मीडिया नीति लागू की, प्रेस क्लब की नींव रखी।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "प्रेस मान्यता",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड सरकार का पत्रकारों के लिए बड़ा ऐलान, अब तहसील स्तर पर भी मिलेगी मान्यता- cm pushkar singh dhami announces tehsil level press accreditation and web media policy lays foundation of uttaranchal press club",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZ3ZUdTZNOUxCdVhBaUZ5cGNlcWhWeE5obDRCZm5sN2RYUGZtRjNMOW9wMldNZGVybmZWNVowQW9mMExvMllkbnR6d2pzRkVSb08wNUt3TVVOdzFhNHhOSlBEQTRQd0lWYnRyd2x4VlRGbmxGNUlXUnRGRnRYUUZhQUY2WFctNERGODBHaVZXTzJ3NzNsVmZwRHh0TlpQSFFJOG92VV8zRFBRZTJtZXliNnVqQzU4amlIcV83S1E5dldaM05aNk5aRWY0X1VKTkt3Y1QzTjRqd3B2Rzh2SXotY0JPa2pKTkRQUFdoV1FMc2MzRWtuV3hKNVNqTGNuZ1UxR04zZ3VRa3BxRE9oUThIZW9Ed9IBkwJBVV95cUxPZ3ZUdTZNOUxCdVhBaUZ5cGNlcWhWeE5obDRCZm5sN2RYUGZtRjNMOW9wMldNZGVybmZWNVowQW9mMExvMllkbnR6d2pzRkVSb08wNUt3TVVOdzFhNHhOSlBEQTRQd0lWYnRyd2x4VlRGbmxGNUlXUnRGRnRYUUZhQUY2WFctNERGODBHaVZXTzJ3NzNsVmZwRHh0TlpQSFFJOG92VV8zRFBRZTJtZXliNnVqQzU4amlIcV83S1E5dldaM05aNk5aRWY0X1VKTkt3Y1QzTjRqd3B2Rzh2SXotY0JPa2pKTkRQUFdoV1FMc2MzRWtuV3hKNVNqTGNuZ1UxR04zZ3VRa3BxRE9oUThIZW9Edw?oc=5",
-     "source": "Newsnation"
-    }
-   ],
-   "added": "2026-12-13T18:36:49.063Z",
-   "details": [
-    {
-     "k": "घोषणाकर्ता",
-     "v": "मुख्यमंत्री पुश्कर सिंह धामी"
-    },
-    {
-     "k": "तहसील",
-     "v": "तहसील उत्तराखंड की स्थानीय प्रशासनिक इकाई है",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड सरकार ने तहसील स्तर पर पत्रकार मान्यता और वेब मीडिया नीति लागू की तथा उत्तराखंड प्रेस क्लब की नींव रखी।",
-   "quiz": {
-    "q": "उत्तराखंड सरकार ने पत्रकार मान्यता किस स्तर तक विस्तारित की?",
-    "a": "तहसील स्तर"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "910e281285",
-   "date": "2026-12-12",
-   "fact": "कुंभ मेला में 9.67 करोड़ रुपये की लागत से बन रहा नया मार्ग खुला।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "कुंभ मार्ग",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Haridwar News: कुंभ मेला में 9.67 करोड़ से बन रहे मार्ग की पोल खुली",
-     "link": "https://www.amarujala.com/uttarakhand/haridwar/the-road-being-built-at-a-cost-of-rs-967-crore-was-exposed-in-the-kumbh-mela-haridwar-news-c-35-1-hrd1018-157751-2026-12-12",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.710Z",
-   "details": [
-    {
-     "k": "काम की प्रगति",
-     "v": "मार्ग का लगभग अस्सी प्रतिशत निर्माण पूरा हो चुका है"
-    },
-    {
-     "k": "मार्ग की शुरुआत",
-     "v": "निर्माण पतंजलि योगपीठ के चरण‑एक से शुरू हुआ"
-    },
-    {
-     "k": "जुड़े गाँव",
-     "v": "अहमदपुर ग्रांट, सहदेवपुर, कासमपुर बूढ़ाहेड़ी आदि गाँवों को जोड़ता है"
-    }
-   ],
-   "sum": "कुंभ मेला‑2027 के लिये पतंजलि योगपीठ से सहदेवपुर‑दिनारपुर‑सुभाषगढ़ तक बन रहा 9.67 करोड़ रुपये का नया मार्ग ग्रामीणों ने घटिया सामग्री के आरोप से विरोध किया।",
    "depth": "article"
   },
   {
    "id": "dcddc4d52f",
    "date": "2026-12-12",
-   "fact": "जमरानी बांध में 26 लाख घनमीटर कंक्रीट डालने की योजना स्वीकृत हुई।",
+   "fact": "नैनीताल ज़िले में गौला नदी पर बन रहे जमरानी बांध के निर्माण में 26 लाख घनमीटर कंक्रीट डाली जाएगी; बांध 150.6 मीटर ऊँचा और 405 मीटर लंबा होगा।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
    "tag": "जमरानी बांध",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
      "title": "Nainital News: जमरानी बांध में डाला जाएगा 26 लाख घनमीटर कंक्रीट",
      "link": "https://www.amarujala.com/uttarakhand/nainital/26-lakh-cubic-meters-of-concrete-will-be-poured-into-the-jamrani-dam-haldwani-news-c-337-1-ha11020-139587-2026-12-12",
      "source": "Amar Ujala"
+    },
+    {
+     "title": "Executive Summary, Jamrani Dam Multipurpose Project (PIU Jamrani, UPDCC)",
+     "link": "https://www.jamranidam.com/executive-summary/",
+     "source": "PIU जमरानी"
     }
    ],
-   "added": "2026-12-12T18:36:42.711Z",
+   "added": "2026-12-14T06:30:00.000Z",
    "details": [
     {
-     "k": "निर्माण अवधि",
-     "v": "32 महीने"
-    },
-    {
-     "k": "ऊँचाई",
-     "v": "150.6 मीटर"
-    },
-    {
-     "k": "लंबाई",
-     "v": "405 मीटर"
-    }
-   ],
-   "sum": "जमरानी बांध परियोजना के लिये 26 लाख घनमीटर कंक्रीट डालने की योजना स्वीकृत हुई, जिससे 32 महीने में 150.6 मीटर ऊँचा, 405 मीटर लंबा बांध बनेगा।",
-   "quiz": {
-    "q": "जमरानी बांध में कुल कितनी मात्रा में कंक्रीट डालने की योजना है",
-    "a": "26 लाख घनमीटर"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "4bc54ba381",
-   "date": "2026-12-12",
-   "fact": "उत्तराखंड उच्च न्यायालय ने MBL इन्फ्रास्ट्रक्चर के लिए 84.11 करोड़ रुपये की मध्यस्थता पुरस्कार की पुष्टि की।",
-   "cat": "अर्थव्यवस्था",
-   "imp": 2,
-   "tag": "MBL मध्यस्थता",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand High Court Confirms Rs 84.11 Crore Arbitration Award for MBL Infrastructure (NSE:MBLINFRA)",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0F6TDYyV2RyS05FZ3kzcFVmcmJscVY3OHdlcENtSnVVU2hJNUkwN0drYjBURUJxRjA5VHBWcnY4d2EzeEtsTnBZVjBjOXVXd3JSSWpxblNDVU83MHItR29kQ00yOUI3bTRFMGxkZ3FnZE1GaTlxN1RaQW15NUtPWGJ5N1pqbGwzMWtBbXdmaHVwQmdtMnZacFk1M3BJQm43am43TlRzLXNuQXR0YWpJQUxORkUzTGppWUNBTjBXM1h5QlhYOUFhdEhVMm1FTnJhakJZRVlfVHVQRGdwZkE?oc=5",
-     "source": "Kalkine Media"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.711Z",
-   "details": [
-    {
-     "k": "भुगतान दायित्व",
-     "v": "सार्वजनिक कार्य विभाग को राशि जमा करनी होगी"
-    },
-    {
-     "k": "कंपनी क्षेत्र",
-     "v": "MBL इन्फ्रास्ट्रक्चर लिमिटेड भारत की बुनियादी ढांचा निर्माण कंपनी है",
-     "t": "g"
-    }
-   ],
-   "quiz": {
-    "q": "उच्च न्यायालय ने MBL इन्फ्रास्ट्रक्चर के लिये कितनी राशि का मध्यस्थता पुरस्कार पुष्टि किया",
-    "a": "84.11 करोड़ रुपये"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "c1bde74ba7",
-   "date": "2026-12-12",
-   "fact": "उत्तराखंड में 'अटल आयुष्मान योजना' के तहत 17 लाख से अधिक रोगियों को मुफ्त इलाज मिला।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "अटल आयुष्मान",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड के नागरिकों के लिए संजीवनी बनी 'अटल आयुष्मान योजना', 17 लाख से अधिक मरीजों का हुआ मुफ्त इलाज",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVpTQnZ3TTE0bzBDZWxpQWdHMjZZbmpvLV9oNzNRV2FPVUlObG9NZkZlNlM3S2ZpTVFXelpMY1Zldzd2eUJqcXY1NzBQSndmOEozSlRxLXQxd3RCUzBJVlJkWjhubWNhaEkxcThVVi1GV1NpTnRuQklzZ2UxWVo4Z3RyQ0FvWG0tSkVnVnJsSlJPYlFxQUpJNU8tRFZiSmtNakREbnhKY0tFUDFZcDl6MVRMMm9ORWVXWXE1dlF4LWZ3TDFsemc?oc=5",
-     "source": "Jagran"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.711Z",
-   "details": [
-    {
-     "k": "कुल खर्च",
-     "v": "3400 करोड़ रुपये का खर्च हुआ"
-    },
-    {
-     "k": "गोल्डन कार्ड",
-     "v": "63 लाख गोल्डन कार्ड जारी किए गए"
-    },
-    {
-     "k": "उपचार प्रकार",
-     "v": "कैशलेस इलाज प्रदान किया गया"
-    }
-   ],
-   "sum": "अटल आयुष्मान योजना के तहत उत्तराखंड में 17.36 लाख रोगियों को कैशलेस मुफ्त इलाज मिला, कुल खर्च लगभग 3400 करोड़ रुपये और 63 लाख गोल्डन कार्ड जारी किए गए।",
-   "quiz": {
-    "q": "अटल आयुष्मान योजना के तहत उत्तराखंड में कितने रोगियों को मुफ्त इलाज मिला?",
-    "a": "17.36 लाख"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "0dc2290e17",
-   "date": "2026-12-12",
-   "fact": "उत्तराखंड उच्च न्यायालय ने अंक टाई पर वरिष्ठ उम्मीदवारों को प्राथमिकता देने का आदेश दिया।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "वरिष्ठ प्राथमिकता",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand High Court Upholds Preference To Older Candidates In Appointment After Tie In Marks For Govt...",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZURNNWhDd2JhTEpkeGNtTHBpZGdRTVF1YVBucGt5QWhteHVzV1dXdlB5QzNLd1luWUlZZkltNDVXZ3YtQzFzZ1NZU3JQZWVaV21CQjAzQUFwUVgxdDhVcWs3UVRrNkhGTFgwdzVqYkp1MG1iSHJLSldNTUE1RU92Sk90V1RYZ1p6ejdBQzY0SVJ3b2RwUW1YZ3RPdUV3YXZtV0VvSXVHcUUwSkFYcEVPb1dBLVhCTXFreGxzaUV2eHNwUzRvVDlLR3gtbDhaLW84eG9jVEwzVTJ0Rkhkc1MwN0xiSlBLMHBQT0o5Zk5sdGdrQdIB9wFBVV95cUxNRXhuYnhuenRhekdqZUVObG5obGhGT2d6NDByNkJQYmVSV3gyaTQycWRMMlk1VWwydDhmUVRCQTRyN1Z3ME1oRjI4YlRMdXpiR3BUU2U2S3ZnMUpwZ0FsQy1fcENsYWdYWTMwZ19yejV3R3JhVWEtcDQ0YkVEVnNnZ3AxMjBSRGZzbi12S1BHYkY5VUdnTjRFU0lNY1pFUTBkQk9HRHU1cnNVSkQxNWs2QVFXV1NLOWJ5YzJ3YVBJSHJudm9sN0xFQWpBRTR0SnpYaG9Rd0ZjMHJVc1lYZEJhaUQ1LUU0Ql9vLWF4dGFhVVFMLThUV2JV?oc=5",
-     "source": "Live Law"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.711Z",
-   "details": [
-    {
-     "k": "लागू क्षेत्र",
-     "v": "सरकारी नियुक्तियों में"
-    },
-    {
-     "k": "स्थापना वर्ष",
-     "v": "2000 में स्थापित",
-     "t": "g"
-    },
-    {
-     "k": "मुख्यालय",
-     "v": "नैनीताल में स्थित",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड उच्च न्यायालय ने अंक टाई होने पर वरिष्ठ उम्मीदवारों को प्राथमिकता देने का आदेश दिया, जिससे सरकारी नियुक्तियों में उम्र के आधार पर चयन होगा।",
-   "quiz": {
-    "q": "अंक टाई होने पर उत्तराखंड उच्च न्यायालय ने किसे प्राथमिकता देने का आदेश दिया?",
-    "a": "वरिष्ठ उम्मीदवारों को"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "b7b5b929f9",
-   "date": "2026-12-12",
-   "fact": "ललित मोहन कुंवर को उत्तराखंड बॉक्सिंग टीम के कोच के रूप में नियुक्त किया गया।",
-   "cat": "नियुक्ति",
-   "imp": 2,
-   "tag": "बॉक्सिंग कोच",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "ललित कुंवर उत्तराखंड बॉक्सिंग टीम के कोच नियुक्त: खेलो इंडिया प्रतियोगिता 12 से 16 दिसंबर तक हैदराबाद में ह...",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZTNKWmtqc0tVUlM0N2tNQVpGaVRKa2FFcm8xQ0U0TVpYaUlrd2l3TEo5VUdTOHBCZXdfUGFwTDhnWUVFSUpOOTVvYy1keE1nLVVEcE9EUHEwbnAzMFRFcmJmWjA2YmxSNnp1bzJ5M2hBUTdUSGEwZTQtajBnY2U0bEpybURjdXFhdlhjQzkyRkFpU3Zia1NnYm1XMF9oVDhxaE1LZW5XZjJROVU4VHdKOUVfUm8tTkZ4UnBieTR2SkxGOEdSdWNGNlkzSmtHYVhvY2fSAdcBQVVfeXFMTU9rQ0ZIdFFhSlc3d291X0hRc2hWamNTUDlqUGFNTzVncFlKc2xqVGRzX21WN3oydFhkOE43ajNkendHRS03ZUxDaVIxZkNrdTYwbml5YjNyOEJzTmQ0cGU2V2FXMlNpajBwXy0tbVh1VmRQalg3WUh5VUF1ajlNMGoxYUltMFVoZUN6SVQ5cHlwMjgzWDhJQWRmcXRQYkI2SDlwakRnTjZwSjloZ2xKS1lJMnFJZlVUeVY2ci10Y0lwRVdnTEViMWFGWm4tUXp5VHg5QmFGdlE?oc=5",
-     "source": "Dainik Bhaskar",
-     "read": "https://www.amarujala.com/uttarakhand/pithoragarh/lalit-mohan-appointed-as-coach-of-the-uttarakhand-boxing-team-pithoragarh-news-c-229-1-shld1007-147848-2026-12-12"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.711Z",
-   "details": [
-    {
-     "k": "प्रतिभागी",
-     "v": "राज्य के चार बालक व बालिका बॉक्सर"
+     "k": "विवरण",
+     "v": "कंक्रीट का काम लगभग 32 महीने में पूरा करने का लक्ष्य"
     },
     {
      "k": "स्थान",
-     "v": "टनकपुर, चंपावत जिला, उत्तराखंड",
+     "v": "काठगोदाम से लगभग 10 किमी ऊपर, गौला नदी पर; रोलर कॉम्पैक्टेड कंक्रीट (RCC) गुरुत्व बांध"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "जमरानी बहुउद्देशीय परियोजना प्रधानमंत्री कृषि सिंचाई योजना में शामिल है; उत्तर प्रदेश और उत्तराखंड के बीच समझौता मई 2018 में हुआ था",
      "t": "g"
     }
    ],
-   "sum": "ललित मोहन कुंवर को खेलो इंडिया प्रतियोगिता के लिए उत्तराखंड बॉक्सिंग टीम के कोच के रूप में नियुक्त किया गया है।",
+   "sum": "जमरानी बांध (गौला नदी, नैनीताल) 150.6 मीटर ऊँचा और 405 मीटर लंबा RCC बांध होगा, जिसमें 26 लाख घनमीटर कंक्रीट डाली जाएगी।",
    "quiz": {
-    "q": "खेलो इंडिया प्रतियोगिता में उत्तराखंड बॉक्सिंग टीम के कोच के रूप में नियुक्त व्यक्ति कौन हैं?",
-    "a": "ललित मोहन कुंवर"
+    "q": "जमरानी बांध किस नदी पर बन रहा है?",
+    "a": "गौला नदी"
    },
    "depth": "article"
-  },
-  {
-   "id": "0b74d1d10d",
-   "date": "2026-12-12",
-   "fact": "14 दिसंबर 2026 को उत्तराखंड में गुरु तेग बहादुर शहीद दिवस के उपलक्ष्य में सार्वजनिक अवकाश घोषित।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "गुरु तेग शहीद दिवस",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड में सोमवार को दफ्तर रहेंगे बंद: गुरु तेग बहादुर शहीद दिवस पर 14 दिसंबर को अवकाश, सचिवालय-विधानसभा...",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFNMZENFU1hWOGMzblg0aTdURmh1VTlMSjJKRXBHd1JVQUVpek5BOHUxc0NESmVWU1VqMDh5V25lcHhEVVNRRVhYRExYTDFLUDFLUEVIdTM0cDlXNlJYbXIwNVhUbW1HUnNWWFNHNFJjd3ZWc2VpOXFDS05xY2h0b05HWXZhZmdNcWV4ZVVKMExXMUtsNWZZczFLTDc0c2xZZ1JoNEhHdllnN1h4NGJ0bVFvZlFsRlQ1MGFTR0dVanNZU3ZfZE1VTdIBzgFBVV95cUxNMGxsakJYdGdFYkI5SVAxWnpnWFVtdmkyeF9Hd2ZRSE9Jc0h6dkpDeHdrcWV4dGlyVDFXdTZxX01qNnBhWVJYZFJqbHFsczg1WW9fWlR2M1RNU3FNZldwNmNuc213TzhsbExsVFdXa3h5UndVeHg1aU5hZmxOWUV1M1BqNFQ4RldSWWlNWWtYaVY3YnlFcW8wMU8wbVN0X3lpcURPLXRLaGNadkJJMnl2eFBlZkJoUkxqYm40SjJvTVJRdWZHUkpPbkcxb0Z4Zw?oc=5",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "Uttarakhand Declares Public Holiday on December 14, 2026: Check Office and School Closure Rules",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUmh6R3RFQzNkNml5NV9Yck1vVHZPOF9ISG83Sm5Bb2JNOWI3M05fWVpOZHlhaWczUHBteWpUNmhjX095UkZHd3ZKS0VrTmh5UnQzbmdfS2tjZnIzc3AwalBFaUV3YmxZMHVsX1RXVzE4azZpdzJ0a2JQZnQwdnUyRHY4bE9TQ2duNGtzOEQ4N1VTNGxSMFFjQURZUjNVckdDTnEtMTdWUUJZU2pSQWlZX2JiT3kyTmh6UkJJTTB6ZE5PdEdlZUxfNXpJVnM?oc=5",
-     "source": "Jagran Josh"
-    },
-    {
-     "title": "School holiday on December 14: UP, Uttarakhand schools to remain closed, exams postponed",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTXZfejliRnJjeVB3TVhVREptcjB5RmhmSTJSb1RiM0s3YkNCSnAzeEdjd1FfYkRYTUNHcy1kczlheW5KY0FreVVmMnV2NHlHTkI3RTJkZjBIcVljZW8xN0ZPdHlaRmpael9UX0NCWElHX1dpcXVDaFdVMTFDQ1NXanRmdlk1cFZucE1RM25ZUTM2U2NrTWhnaGFyQWpTb0tnWHUyVEkzbHRiZGpFakxIelc1ZkIyT3ZWTG5rLUxJdVJvRWtmLWJwOTY5VdIB0AFBVV95cUxNQkRwLVlJOS1sWVc1aEROejFNTGRWdVRMTVB5WEpBUUVYYWpXX0ZPTUFGRE9NVU16bjFnNGRid19JNmE5MWxrN1dNSHJGRVdrZWZKSXk2NldtVUxRSjJmM1VudTB4enBtQThEZFFDZm9SZWZtb25mempveTdBMVFhdzU1TkdrUXR3eldhVWo1RHQwRWJLWEdPSkFTRkhMWEVGcDlnOE16QkJOckZOaWNDMEdVM3Y0N3FJcXdKQ2M4Mm1UTmU0a0hDUmVTaVV4bm5n?oc=5",
-     "source": "DNA India"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.711Z",
-   "details": [
-    {
-     "k": "प्रभावित संस्थाएँ",
-     "v": "सभी सरकारी कार्यालय, स्कूल, सचिवालय व विधानसभा"
-    },
-    {
-     "k": "इतिहास",
-     "v": "गुरु तेग बहादुर सिख धर्म के दसवें गुरु थे",
-     "t": "g"
-    }
-   ],
-   "depth": "headlines"
-  },
-  {
-   "id": "21113d3d7c",
-   "date": "2026-12-12",
-   "fact": "सीएम धामी ने उत्तराखंड के विकास कार्यों के लिए 19 करोड़ रुपये की मंजूरी दी।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "19 करोड़ विकास",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड में विकास कार्यों को रफ्तार: सीएम धामी ने सड़क, पुलिस ढांचे और मंदिरों के सौंदर्यीकरण के लिए दी ₹19 करोड़ की मंजूरी - cm dhami approves 19 cr for uttarakhand development projects",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGpSLVR6VUtmS3ZzU2hmU1E2VFNmbkhzb3d6bmMtRmhaM0d1bTQ0MTJxSzNFblpHRXpkXzIwVGpFVjZMQ0I2UTlkdXF1TVFqVGJCeXFaOURqamRTdS1xcTlLaUh5RWRwdXFiTGRkb3Q0c2pzOExYMkEwN0NTVGNhQjhfeVZuekIzVnNQZzdyRlRqRGppS2xwYk1oLWtRTFVlTXhLa0s4a0JoTE5jSjVsUzZ0ZnY5X2h5LVphVXVtYUc?oc=5",
-     "source": "Jagran"
-    }
-   ],
-   "added": "2026-12-12T18:36:42.711Z",
-   "details": [
-    {
-     "k": "मुख्य क्षेत्र",
-     "v": "सड़क, पुलिस ढांचा, मंदिर सौंदर्यीकरण"
-    },
-    {
-     "k": "अनुमोदक",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
-    },
-    {
-     "k": "पदभार",
-     "v": "पुष्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री",
-     "t": "g"
-    },
-    {
-     "k": "राजनीतिक दल",
-     "v": "भारतीय जनता पार्टी",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने उत्तराखंड में सड़क, पुलिस ढांचा और मंदिरों के सौंदर्यीकरण जैसे विकास कार्यों के लिये 19 करोड़ रुपये की मंजूरी दी, जिससे बुनियादी ढाँचा सुधरेगा।",
-   "quiz": {
-    "q": "उत्तराखंड में विकास कार्यों के लिए सीएम धामी ने कितनी राशि मंजूर की",
-    "a": "19 करोड़ रुपये"
-   },
-   "depth": "headlines"
   },
   {
    "id": "8a7965eb0a",
@@ -12855,6 +12547,101 @@
     "a": "NH-134 (उत्तरकाशी, ₹233 करोड़)"
    },
    "depth": "article"
+  },
+  {
+   "id": "ima12dec26",
+   "date": "2026-12-12",
+   "cat": "अन्य",
+   "imp": 3,
+   "tag": "IMA पासिंग आउट परेड",
+   "fact": "भारतीय सैन्य अकादमी (IMA) देहरादून की ऑटम टर्म 2026 पासिंग आउट परेड में 612 कैडेट पास आउट हुए, जिनमें 576 भारतीय सेना में अधिकारी बने; परेड की समीक्षा CDS जनरल एन.एस. राजा सुब्रमणि ने की।",
+   "details": [
+    {
+     "k": "विदेशी कैडेट",
+     "v": "14 मित्र देशों के 36 कैडेट; भूटान के जिग्मे त्शेवांग को सर्वश्रेष्ठ विदेशी कैडेट पदक"
+    },
+    {
+     "k": "स्वॉर्ड ऑफ़ ऑनर",
+     "v": "सिद्धार्थ सिंह को स्वॉर्ड ऑफ़ ऑनर और स्वर्ण पदक"
+    },
+    {
+     "k": "समीक्षा अधिकारी",
+     "v": "जनरल एन.एस. राजा सुब्रमणि, देश के तीसरे चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ (CDS)"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "IMA की स्थापना 1 अक्टूबर 1932 को देहरादून में हुई; परेड चेटवुड भवन के सामने ड्रिल स्क्वायर पर होती है",
+     "t": "g"
+    }
+   ],
+   "sum": "12 दिसंबर को IMA देहरादून से 576 भारतीय अधिकारी सेना में शामिल हुए; CDS जनरल एन.एस. राजा सुब्रमणि ने परेड की समीक्षा की, स्वॉर्ड ऑफ़ ऑनर सिद्धार्थ सिंह को मिला।",
+   "quiz": {
+    "q": "दिसंबर 2026 की IMA पासिंग आउट परेड में स्वॉर्ड ऑफ़ ऑनर किसे मिला?",
+    "a": "सिद्धार्थ सिंह"
+   },
+   "refs": [
+    {
+     "title": "576 Young Officers Join Indian Army After IMA Dehradun Passing Out Parade",
+     "link": "https://defence.newsd.in/military/army/576-young-officers-join-indian-army-after-ima-dehradun-passing-out-parade",
+     "source": "Newsd"
+    },
+    {
+     "title": "Indian Army welcomes 576 new officers after passing out parade at IMA Dehradun",
+     "link": "https://theindianawaaz.com/indian-army-welcomes-576-new-officers-after-passing-out-parade-at-ima-dehradun/",
+     "source": "Indian Awaaz"
+    },
+    {
+     "title": "IMA Passing Out Parade: 576 Young Officers Join Indian Army, 36 Foreign Cadets Complete Training",
+     "link": "https://indianmasterminds.com/news/ima-passing-out-parade-576-young-officers-join-indian-army-257791/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "depth": "article",
+   "model": "manual-review",
+   "added": "2026-12-14T06:30:00.000Z"
+  },
+  {
+   "id": "rasu13dec26",
+   "date": "2026-12-13",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "राज्य आंदोलनकारी उपसमिति",
+   "fact": "राज्य आंदोलनकारियों की पेंशन और चिह्नीकरण से जुड़े मामलों पर संस्तुति के लिए वन मंत्री सुबोध उनियाल की अध्यक्षता में तीन सदस्यीय मंत्रिमंडलीय उपसमिति गठित।",
+   "details": [
+    {
+     "k": "सदस्य",
+     "v": "पशुपालन मंत्री सौरभ बहुगुणा और परिवहन मंत्री प्रदीप बत्रा"
+    },
+    {
+     "k": "विषय",
+     "v": "पेंशन, वंचित आंदोलनकारियों के चिह्नीकरण की समयसीमा और मानक"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "मुख्यमंत्री ने 9 नवंबर 2026 को भराड़ीसैंण में राज्य स्थापना दिवस पर यह समिति बनाने की घोषणा की थी",
+     "t": "g"
+    }
+   ],
+   "sum": "13 दिसंबर को शासन ने राज्य आंदोलनकारियों के चिह्नीकरण और पेंशन पर सुबोध उनियाल की अध्यक्षता में मंत्रिमंडलीय उपसमिति का आदेश जारी किया।",
+   "quiz": {
+    "q": "राज्य आंदोलनकारियों के मामलों पर दिसंबर 2026 में बनी मंत्रिमंडलीय उपसमिति के अध्यक्ष कौन हैं?",
+    "a": "सुबोध उनियाल"
+   },
+   "refs": [
+    {
+     "title": "राज्य आंदोलनकारियों के मुद्दों पर सरकार गंभीर, उनियाल की अध्यक्षता में मंत्रिमंडलीय उपसमिति बनी",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-government-cabinet-sub-committee-formed-under-uniyal-s-chairmanship-for-statehood-agitators-2026-12-13",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड राज्य आंदोलनकारियों के चिह्नीकरण और पेंशन पर कैबिनेट उपसमिति करेगी मंथन",
+     "link": "https://www.beloud.com/news/152260321",
+     "source": "Jagran"
+    }
+   ],
+   "depth": "article",
+   "model": "manual-review",
+   "added": "2026-12-14T06:30:00.000Z"
   }
  ],
  "updated": "2026-12-13T18:38:05.516Z"
