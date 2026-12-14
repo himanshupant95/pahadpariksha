@@ -27,13 +27,13 @@ const schema = [
     { '@type': 'ListItem', position: 3, name: 'UKSSSC स्नातक स्तरीय भर्ती 2026', item: 'https://pahadpariksha.in/exams/uksssc-snatak-star-2026/' } ] },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
     { '@type': 'Question', name: 'UKSSSC स्नातक स्तरीय भर्ती 2026 में कितने पद हैं?', acceptedAnswer: { '@type': 'Answer', text: `विज्ञापन 87/उ0अ0से0च0आ0/2026 में कुल ${total} पद हैं। सबसे ज़्यादा ग्राम पंचायत विकास अधिकारी 91, सुपरवाइज़र (महिला) 76 और पटवारी 60।` } },
-    { '@type': 'Question', name: 'आवेदन कब से कब तक है?', acceptedAnswer: { '@type': 'Answer', text: 'ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक। आवेदन में सुधार 13 से 15 जनवरी 2027। लिखित परीक्षा की संभावित तिथि 23 मई 2027।' } },
+    { '@type': 'Question', name: 'आवेदन कब से कब तक है?', acceptedAnswer: { '@type': 'Answer', text: 'विज्ञापन के अनुसार ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक होने थे, लेकिन 14 दिसंबर 2026 तक आवेदन पोर्टल पर फ़ॉर्म सक्रिय नहीं हुआ है और आयोग ने संशोधित तिथि घोषित नहीं की है। लिखित परीक्षा की संभावित तिथि 23 मई 2027।' } },
     { '@type': 'Question', name: 'परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: '100 अंकों की वस्तुनिष्ठ बहुविकल्पीय ऑफ़लाइन (OMR) परीक्षा, 2 घंटे। हर गलत उत्तर पर ¼ अंक कटेगा। न्यूनतम अर्हक अंक अनारक्षित, EWS और OBC के लिए 45%, SC और ST के लिए 35%।' } },
     { '@type': 'Question', name: 'पटवारी के लिए आयु सीमा क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'पटवारी 21 से 28 वर्ष, लेखपाल 21 से 35 वर्ष और बाकी सभी पद 21 से 42 वर्ष, आयु की गणना 1 जुलाई 2026 को। उत्तराखंड के आरक्षित वर्गों को नियमानुसार छूट।' } },
   ] },
 ];
 ---
-<Base title={title} description={`UKSSSC विज्ञापन 87/2026: ${total} स्नातक स्तरीय पद, आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027, परीक्षा 23 मई 2027 (संभावित)। पद, वेतन, आयु, योग्यता, पैटर्न और उत्तराखंड GK के सभी अध्याय।`} schema={schema}>
+<Base title={title} description={`UKSSSC विज्ञापन 87/2026: ${total} स्नातक स्तरीय पद, आवेदन लिंक अभी सक्रिय नहीं (विज्ञापन में 11 दिसंबर), परीक्षा 23 मई 2027 (संभावित)। पद, वेतन, आयु, योग्यता, पैटर्न और उत्तराखंड GK के सभी अध्याय।`} schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKSSSC स्नातक स्तरीय 2026</nav>
 
   <header class="ph">
@@ -42,7 +42,7 @@ const schema = [
       <h1>UKSSSC स्नातक स्तरीय भर्ती 2026 <span>पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र, सहायक समीक्षा अधिकारी और अन्य समूह "ग" पद</span></h1>
       <div class="pstat">
         <div><b>{total}</b><small>कुल पद, 13 पदनाम</small></div>
-        <div><b>11 दिसं – 10 जन</b><small>ऑनलाइन आवेदन</small></div>
+        <div><b>लिंक अभी बंद</b><small>आवेदन (विज्ञापन में 11 दिसं से)</small></div>
         <div><b>23 मई 2027</b><small>लिखित परीक्षा (संभावित)</small></div>
         <div><b>100</b><small>अंक · 2 घंटे · ¼ ऋणात्मक</small></div>
       </div>
@@ -51,6 +51,8 @@ const schema = [
       <div><b>{live}/{cards.length}</b><small>उत्तराखंड टॉपिक तैयार</small></div>
     </div>
   </header>
+
+  <div class="pp-alert" role="status"><b>आवेदन लिंक अभी सक्रिय नहीं:</b> विज्ञापन के अनुसार ऑनलाइन आवेदन 11 दिसंबर 2026 से शुरू होने थे, लेकिन 14 दिसंबर 2026 तक आयोग के आवेदन पोर्टल ukssscrecruitment.in पर विज्ञापन 87 का फ़ॉर्म नहीं खुला है। आयोग ने अभी तक न कोई कारण बताया है, न संशोधित तिथि। इसलिए 10 जनवरी 2027 की अंतिम तिथि भी बदल सकती है। नई तिथि आते ही यह पेज अपडेट होगा। कई वेबसाइटें लिख रही हैं कि आवेदन शुरू हो गए हैं, यह सही नहीं है। फ़ॉर्म केवल आयोग की वेबसाइट से ही भरें। <a href="/notices/">ताज़ा सूचनाएँ</a></div>
 
   <p class="apply-cta"><a href="/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/">आवेदन कैसे करें: पात्रता, आयु कैलकुलेटर, शुल्क, दस्तावेज़ और फ़ॉर्म के 5 चरण</a></p>
 
@@ -71,8 +73,8 @@ const schema = [
   <h2 id="tithi">महत्वपूर्ण तिथियाँ</h2>
   <ol class="tl">
     <li><b>1 दिसंबर 2026</b>विज्ञापन प्रकाशित</li>
-    <li><b>11 दिसंबर 2026</b>ऑनलाइन आवेदन शुरू (<a href="/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/">फ़ॉर्म भरने का तरीका</a>)</li>
-    <li><b>10 जनवरी 2027</b>आवेदन और शुल्क की अंतिम तिथि</li>
+    <li><b>11 दिसंबर 2026</b>ऑनलाइन आवेदन शुरू होने थे, पर 14 दिसंबर तक लिंक सक्रिय नहीं (<a href="/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/">फ़ॉर्म भरने का तरीका</a>)</li>
+    <li><b>10 जनवरी 2027</b>आवेदन और शुल्क की अंतिम तिथि (विज्ञापन के अनुसार, बदल सकती है)</li>
     <li><b>13–15 जनवरी 2027</b>आवेदन में सुधार</li>
     <li><b>23 मई 2027</b>लिखित परीक्षा (संभावित)</li>
   </ol>
@@ -197,4 +199,7 @@ const schema = [
   .more b { color: #0f766e; } .more small { color: var(--muted); }
   h2[id] { scroll-margin-top: 130px; }
   @media (max-width: 640px) { .ph { flex-direction: column; align-items: flex-start; } }
+
+  .pp-alert { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: #fef2f2; border: 1px solid #fecaca; border-left: 5px solid #dc2626; line-height: 1.6; }
+  .pp-alert b { color: #b91c1c; }
 </style>
