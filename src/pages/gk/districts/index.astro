@@ -50,16 +50,13 @@ const schema = {
   itemListElement: DISTRICTS.filter((d) => d.live).map((d) => ({ '@type': 'ListItem', position: d.part, url: `https://pahadpariksha.in${districtHref(d)}`, name: `${d.name} ज़िला` })),
 };
 ---
-<Base title="उत्तराखंड के 13 जिले: नाम, मंडल, मुख्यालय, क्षेत्रफल और जनसंख्या रैंकिंग (2026)" description="उत्तराखंड में 13 जिले और 2 मंडल हैं: गढ़वाल (7) और कुमाऊँ (6)। हर जिले का मुख्यालय, गठन तिथि, क्षेत्रफल और जनसंख्या, सबसे बड़ा-छोटा जिला, सीमावर्ती जिले, याद रखने की ट्रिक और क्विज़।">
+<Base title="उत्तराखंड के 13 जिले: पूरी लिस्ट, मंडल और मुख्यालय (2026)" description="उत्तराखंड में 13 जिले हैं: गढ़वाल मंडल में 7, कुमाऊँ में 6। हर जिले का मुख्यालय, गठन वर्ष, क्षेत्रफल, जनसंख्या, सबसे बड़ा-छोटा जिला और क्विज़।">
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} slot="head" />
   <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › {SERIES.name}</nav>
   <header class="sh">
     <p class="kick">{SERIES.name} शृंखला: {SERIES.tagline}</p>
     <h1>उत्तराखंड के 13 जिले और 2 मंडल <span>नाम, मुख्यालय, गठन वर्ष और हर जिले का पूरा पेज</span></h1>
-    <p>{SERIES.blurb}</p>
-    <div class="prog" aria-label={`${done} of 13 published`}><div style={`width:${(done / 13) * 100}%`}></div></div>
-    <p class="pl">{done === 13 ? 'सभी 13 भाग प्रकाशित: शृंखला पूर्ण' : `${done} / 13 भाग प्रकाशित, हर नए भाग की सूचना होमपेज पर`}</p>
   </header>
 
   <div class="ans" id="uttar">
@@ -70,7 +67,15 @@ const schema = {
       <li><b>कुमाऊँ (6):</b> {names('कुमाऊँ')}</li>
     </ul>
     <p class="as">सबसे बड़ा जिला चमोली, सबसे छोटा चंपावत। सबसे नए जिले (1997): रुद्रप्रयाग, बागेश्वर, चंपावत।</p>
+    <p class="aq">गढ़वाल मंडल में कितने जिले हैं?</p>
+    <p>गढ़वाल मंडल में <b>7 जिले</b> हैं और कुमाऊँ मंडल में <b>6 जिले</b>।</p>
     <nav class="jump" aria-label="इस पेज पर">इस पेज पर: <a href="#suchi">मुख्यालय, गठन, क्षेत्रफल, जनसंख्या</a> · <a href="#mandal">मंडल के अनुसार</a> · <a href="#seema">सीमावर्ती जिले</a> · <a href="#kshetrafal">क्षेत्रफल रैंकिंग</a> · <a href="#jansankhya">जनसंख्या रैंकिंग</a> · <a href="#gathan">कब बने</a> · <a href="#quiz">क्विज़</a></nav>
+  </div>
+
+  <div class="sh">
+    <p>{SERIES.blurb}</p>
+    <div class="prog" aria-label={`${done} of 13 published`}><div style={`width:${(done / 13) * 100}%`}></div></div>
+    <p class="pl">{done === 13 ? 'सभी 13 भाग प्रकाशित: शृंखला पूर्ण' : `${done} / 13 भाग प्रकाशित, हर नए भाग की सूचना होमपेज पर`}</p>
   </div>
 
   <h2 id="suchi">उत्तराखंड के 13 जिलों की सूची</h2>

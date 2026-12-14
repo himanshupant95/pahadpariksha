@@ -18,7 +18,9 @@ interface Props {
 
 const { title, description = SITE.description, ogType = 'website', noindex = false, schema = [], image, bleed = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const fullTitle = Astro.url.pathname === '/' ? `${SITE.name}: ${SITE.tagline}` : `${title} | ${SITE.name}`;
+// Brand suffix only when the whole title still fits Google's ~60-char display; long titles keep their keywords visible instead.
+const withBrand = `${title} | ${SITE.name}`;
+const fullTitle = Astro.url.pathname === '/' ? `${SITE.name}: ${SITE.tagline}` : ([...withBrand].length <= 62 ? withBrand : title);
 const ogImage = new URL(image ?? '/og-default.jpg', SITE.url).href;
 
 const siteSchema = {

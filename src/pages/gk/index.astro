@@ -8,6 +8,7 @@ import { PCHAPTERS, pHref } from '../../data/polity';
 import { STATS as PS, ALL as PQALL, seriesHref } from '../../data/pyq-series';
 import { LSS_UNITS } from '../../data/exams';
 import { points, fmtShort } from '../../lib/digest';
+import { CENSUS, STATE_2011 } from '../../data/census';
 
 const quizCount = Object.keys(import.meta.glob('../../data/quizzes/*.json')).length;
 
@@ -52,7 +53,75 @@ const oneLiners = [
   'गंगोत्री हिमनद भागीरथी का स्रोत है; उद्गम स्थल गोमुख।',
 ];
 
+// "एक दृष्टि में" fact sheet. District extremes are computed from Census 2011 (final) in data/census.ts,
+// so they always match /gk/uttarakhand-tulnatmak-talikayen/.
+const by = (k: 'area' | 'pop' | 'sr' | 'lit') => [...CENSUS].sort((a, b) => b[k] - a[k]);
+const nf = (n: number) => n.toLocaleString('en-IN');
+const den = (r: { pop: number; area: number }) => Math.round(r.pop / r.area);
+const byDen = [...CENSUS].sort((a, b) => den(b) - den(a));
+const top = (a: typeof CENSUS) => a[0], low = (a: typeof CENSUS) => a[a.length - 1];
+const factSheet: { h: string, id: string, rows: [string, string][] }[] = [
+  { h: 'गठन और प्रशासन', id: 'gathan', rows: [
+    ['राज्य गठन', '9 नवंबर 2000, भारत का 27वाँ राज्य'],
+    ['पुराना नाम', 'उत्तरांचल, 1 जनवरी 2007 से उत्तराखंड'],
+    ['राजधानी', 'देहरादून, ग्रीष्मकालीन राजधानी गैरसैंण (भराड़ीसैंण), 2020 से'],
+    ['ज़िले और मंडल', '13 ज़िले, 2 मंडल: गढ़वाल (7, मुख्यालय पौड़ी) और कुमाऊँ (6, मुख्यालय नैनीताल)'],
+    ['उच्च न्यायालय', 'नैनीताल'],
+    ['विधानमंडल', 'एक सदन (विधानसभा), 70 सीटें: 13 अनुसूचित जाति, 2 अनुसूचित जनजाति (चकराता, नानकमत्ता)'],
+    ['संसद में सीटें', 'लोकसभा 5, राज्यसभा 3'],
+    ['राजभाषा', 'हिंदी, द्वितीय राजभाषा संस्कृत (2010)'],
+  ] },
+  { h: 'पहले पदाधिकारी', id: 'pehle', rows: [
+    ['पहले राज्यपाल', 'सुरजीत सिंह बरनाला'],
+    ['पहले मुख्यमंत्री', 'नित्यानंद स्वामी (अंतरिम सरकार)'],
+    ['पहले निर्वाचित मुख्यमंत्री', 'नारायण दत्त तिवारी (2002)'],
+    ['उच्च न्यायालय के पहले मुख्य न्यायाधीश', 'ए.ए. देसाई'],
+    ['पहली महिला मुख्य सचिव', 'राधा रतूड़ी (2024)'],
+    ['पहली महिला पुलिस महानिदेशक', 'कंचन चौधरी भट्टाचार्य'],
+  ] },
+  { h: 'भूगोल', id: 'bhugol', rows: [
+    ['क्षेत्रफल', `${nf(STATE_2011.area)} वर्ग किमी, लगभग 86% पर्वतीय`],
+    ['अंतरराष्ट्रीय सीमा', 'उत्तर में चीन (तिब्बत), पूर्व में नेपाल'],
+    ['सबसे ऊँची चोटी', 'नंदा देवी (7,816 मी), दूसरी कामेट (7,756 मी), दोनों चमोली में'],
+    ['गंगा का नामकरण', 'देवप्रयाग में भागीरथी और अलकनंदा के संगम से'],
+    ['सबसे बड़ा हिमनद', 'गंगोत्री (भागीरथी का स्रोत, उद्गम गोमुख)'],
+    ['सबसे ऊँचा बाँध', 'टिहरी बाँध, भागीरथी नदी पर'],
+    ['वन आवरण', '45.44% (ISFR 2023)'],
+    ['पहला राष्ट्रीय उद्यान', 'कॉर्बेट (1936, तब हेली नेशनल पार्क), भारत का भी पहला'],
+    ['यूनेस्को विश्व धरोहर', 'नंदा देवी और फूलों की घाटी राष्ट्रीय उद्यान'],
+  ] },
+  { h: 'जनसंख्या (जनगणना 2011)', id: 'jansankhya', rows: [
+    ['कुल जनसंख्या', nf(STATE_2011.pop)],
+    ['लिंगानुपात', `${STATE_2011.sr} महिलाएँ प्रति 1,000 पुरुष`],
+    ['साक्षरता', `${STATE_2011.lit}%`],
+    ['दशकीय वृद्धि (2001–11)', `${STATE_2011.gr}%`],
+    ['क्षेत्रफल में सबसे बड़ा ज़िला', top(by('area')).d],
+    ['क्षेत्रफल में सबसे छोटा ज़िला', low(by('area')).d],
+    ['सबसे अधिक जनसंख्या', top(by('pop')).d],
+    ['सबसे कम जनसंख्या', low(by('pop')).d],
+    ['सबसे अधिक जनघनत्व', `${top(byDen).d} (${den(top(byDen))} प्रति वर्ग किमी)`],
+    ['सबसे कम जनघनत्व', `${low(byDen).d} (${den(low(byDen))} प्रति वर्ग किमी)`],
+    ['सबसे अधिक लिंगानुपात', `${top(by('sr')).d} (${top(by('sr')).sr})`],
+    ['सबसे कम लिंगानुपात', `${low(by('sr')).d} (${low(by('sr')).sr})`],
+    ['सबसे अधिक साक्षरता', `${top(by('lit')).d} (${top(by('lit')).lit}%)`],
+    ['सबसे कम साक्षरता', `${low(by('lit')).d} (${low(by('lit')).lit}%)`],
+    ['जनसंख्या घटने वाले ज़िले', CENSUS.filter((r) => r.gr < 0).map((r) => r.d).join(' और ')],
+  ] },
+  { h: 'राज्य प्रतीक', id: 'pratik', rows: [
+    ['राज्य पशु', 'कस्तूरी मृग'],
+    ['राज्य पक्षी', 'मोनाल'],
+    ['राज्य वृक्ष', 'बुराँस'],
+    ['राज्य पुष्प', 'ब्रह्मकमल'],
+    ['राज्य तितली', 'कॉमन पीकॉक (2016)'],
+    ['राज्य मछली', 'गोल्डन महसीर'],
+    ['राज्य खेल', 'फुटबॉल (2011)'],
+  ] },
+];
+const factCount = factSheet.reduce((n, g) => n + g.rows.length, 0);
+
 const hubFaq = [
+  { q: 'उत्तराखंड की राजधानी क्या है?', a: 'देहरादून राजधानी है और गैरसैंण (भराड़ीसैंण) 2020 से ग्रीष्मकालीन राजधानी है।' },
+  { q: 'उत्तराखंड का राज्य पशु, पक्षी, वृक्ष और पुष्प क्या है?', a: 'राज्य पशु कस्तूरी मृग, राज्य पक्षी मोनाल, राज्य वृक्ष बुराँस और राज्य पुष्प ब्रह्मकमल है। राज्य तितली कॉमन पीकॉक और राज्य खेल फुटबॉल है।' },
   { q: 'उत्तराखंड GK की तैयारी कहाँ से शुरू करें?', a: 'पहले इतिहास और भूगोल के अध्याय क्रम से पढ़ें, फिर 13 ज़िलों के पेज, फिर योजनाएँ और करेंट अफेयर्स, और अंत में पिछले वर्षों के प्रश्नों से अभ्यास करें।' },
   { q: 'UKSSSC और UKPSC में उत्तराखंड से कितने प्रश्न आते हैं?', a: 'परीक्षा के अनुसार बदलता है; लोअर PCS के पाठ्यक्रम में उत्तराखंड पर अलग इकाइयाँ (इतिहास, संस्कृति, भूगोल, अर्थव्यवस्था, प्रशासन) हैं, इसलिए यह खंड निर्णायक होता है।' },
   { q: 'उत्तराखंड में कितने ज़िले और मंडल हैं?', a: '13 ज़िले और 2 मंडल: गढ़वाल (7 ज़िले) और कुमाऊँ (6 ज़िले)।' },
@@ -129,7 +198,7 @@ const TONE: Record<string, string> = {
   '/gk/uttarakhand-yojanayen/': 'teal', '/gk/uttarakhand-pariyojanayen/': 'blue', '/gk/uttarakhand-pratham-sansthan-niti/': 'pink', '/gk/districts/#suchi': 'green', '/gk/uttarakhand-maps/': 'green', '/gk/uttarakhand-rivers/': 'blue', '/gk/uttarakhand-districts/': 'green',
 };
 const SUBJ_TONE: Record<string, string> = { amber: 'amber', teal: 'teal', indigo: 'blue' };
-const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का रास्ता'], ['#mukhya', 'मुख्य विषय'], ['#pathyakram', 'पाठ्यक्रम'], ['#pyq', 'PYQ'], ['#zile', '13 ज़िले'], ['#vishesh', 'विशेष विषय'], ['#update', 'ताज़ा'], ['#abhyas', 'अभ्यास'], ['#oneliner', 'वन-लाइनर'], ['#faq', 'FAQ']];
+const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि में'], ['#raasta', 'परीक्षा का रास्ता'], ['#mukhya', 'मुख्य विषय'], ['#pathyakram', 'पाठ्यक्रम'], ['#pyq', 'PYQ'], ['#zile', '13 ज़िले'], ['#vishesh', 'विशेष विषय'], ['#update', 'ताज़ा'], ['#abhyas', 'अभ्यास'], ['#oneliner', 'वन-लाइनर'], ['#faq', 'FAQ']];
 ---
 <Base title="Uttarakhand GK in Hindi: उत्तराखंड सामान्य ज्ञान 2026" description="Uttarakhand GK in Hindi: इतिहास, भूगोल, जनसंख्या-पलायन, आपदाएँ, राजव्यवस्था, 13 ज़िले, योजनाएँ, वन-लाइनर, क्विज़ और पिछले प्रश्नपत्र। UKSSSC, UKPSC लोअर PCS के लिए।" schema={faqSchema} bleed>
   <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
@@ -138,7 +207,7 @@ const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का
     <div class="gw gh-grid">
       <div class="gh-main">
         <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <span aria-current="page">उत्तराखंड GK</span></nav>
-        <h1 id="gh-h" class="dsp">उत्तराखंड सामान्य ज्ञान</h1>
+        <h1 id="gh-h" class="dsp">उत्तराखंड सामान्य ज्ञान <span class="h1en" lang="en">Uttarakhand GK</span></h1>
         <p class="gh-sub">UKSSSC और UKPSC के उत्तराखंड खंड की पूरी तैयारी एक जगह: {chapterN} अध्याय, 13 ज़िलों के पेज, योजनाएँ, करेंट अफेयर्स और UKPSC के {PS.total} असली प्रश्न।</p>
         <form class="find" action="/search/" method="get" role="search">
           <label for="gq" class="sr">उत्तराखंड GK में खोजें</label>
@@ -159,6 +228,20 @@ const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का
   <nav class="jump" aria-label="इस पेज पर"><div class="gw"><div class="jump-in">{jumpPlain.map(([h, l]) => <a href={h}>{l}</a>)}</div></div></nav>
 
   <div class="gw">
+    <section aria-labelledby="tathya">
+      <h2 id="tathya" class="dsp sec">उत्तराखंड एक दृष्टि में: {factCount} मुख्य तथ्य</h2>
+      <p class="lead">राज्य का पूरा परिचय एक जगह, परीक्षा से पहले दोहराने के लिए। हर विषय का विस्तार नीचे के अध्यायों में है।</p>
+      <div class="fs">
+        {factSheet.map((g) => (
+          <table class="fst" id={`tathya-${g.id}`}>
+            <caption>{g.h}</caption>
+            <tbody>{g.rows.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+          </table>
+        ))}
+      </div>
+      <p class="fs-src">स्रोत: जनगणना 2011 (अंतिम), भारतीय वन सर्वेक्षण ISFR 2023, उत्तराखंड सरकार के शासनादेश। ज़िलों की पूरी तुलना: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>, पहले पदाधिकारी: <a href="/gk/uttarakhand-pratham-sansthan-niti/">पहली बार, दिवस और संस्थान</a>।</p>
+    </section>
+
     <section aria-labelledby="raasta">
       <h2 id="raasta" class="dsp sec">आपकी परीक्षा, आपका रास्ता</h2>
       <p class="lead">अपनी परीक्षा चुनें और इसी क्रम में पढ़ें।</p>
@@ -348,6 +431,14 @@ const jumpPlain: [string, string][] = [['#raasta', 'परीक्षा का
   section { scroll-margin-top: calc(var(--hdr, 0px) + 70px); }
   .sec { font-size: clamp(1.8rem, 4.2vw, 2.5rem); line-height: 1.3; color: var(--deo); margin: 48px 0 6px; border: 0; padding: 0; }
   .lead { margin: 0 0 16px; color: var(--mut); }
+  .h1en { display: block; font-size: .45em; letter-spacing: .02em; color: var(--geru); margin-top: 4px; }
+  .fs { columns: 2 380px; column-gap: 20px; }
+  .fst { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--glacier); border-radius: 12px; overflow: hidden; margin: 0 0 20px; break-inside: avoid; }
+  .fst caption { text-align: left; font-weight: 700; color: var(--deo); padding: 0 0 6px; }
+  .fst th, .fst td { text-align: left; vertical-align: top; padding: 8px 12px; border-top: 1px solid var(--glacier); font-size: .95rem; line-height: 1.5; }
+  .fst tr:first-child th, .fst tr:first-child td { border-top: 0; }
+  .fst th { width: 38%; font-weight: 600; color: var(--ink2); background: var(--snow); }
+  .fs-src { font-size: .85rem; color: var(--mut); margin: 0; }
 
   /* exam paths */
   .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
