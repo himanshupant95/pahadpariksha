@@ -16,6 +16,13 @@ export const SITE = {
   // Contact is via the form on /contact/ (Google Forms backend). Set contactEmail once mail forwarding works.
   contactEmail: '',
   telegram: 'https://t.me/pahadpariksha',
+  // Official social profiles (also used as schema.org sameAs). Quora is the founder's own profile, so it goes on the Person, not the Organization.
+  social: [
+    { key: 'telegram', label: 'Telegram', href: 'https://t.me/pahadpariksha' },
+    { key: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/pahadpariksha' },
+    { key: 'pinterest', label: 'Pinterest', href: 'https://www.pinterest.com/pahadpariksha/' },
+  ],
+  founderSameAs: ['https://www.quora.com/profile/Himanshu-Pant-249'],
   gaId: 'G-ENLSJ7JMPL',
 };
 
