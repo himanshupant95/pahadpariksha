@@ -1487,56 +1487,10 @@
   "4da0d6dd794d",
   "87fc98f3bf42",
   "57560efd4d8f",
-  "109813158f63"
+  "109813158f63",
+  "ad4794b886d9"
  ],
  "points": [
-  {
-   "id": "24cc64430f",
-   "date": "2026-12-12",
-   "fact": "पशुपालन मंत्री सौरभ बहुगुणा ने देहरादून ज़िले के सहसपुर (छरबा) स्थित हैप्पी होम सैंक्चुअरी में बचाए गए घोड़े-खच्चरों के लिए उत्तराखंड की पहली क्रिटिकल केयर यूनिट का उद्घाटन किया।",
-   "cat": "पर्यावरण",
-   "imp": 2,
-   "tag": "अश्व क्रिटिकल केयर यूनिट",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "U'khand's first critical care unit for rescued horses, mules inaugurated",
-     "link": "https://pioneeredge.in/ukhands-first-critical-care-unit-for-rescued-horses-mules-inaugurated/",
-     "source": "Pioneer Edge"
-    },
-    {
-     "title": "Uttarakhand opens first critical care unit for rescued horses and mules",
-     "link": "https://web.matrixnews.in/news/jk7oilhck7gyg/uttarakhand-opens-first-critical-care-unit-for-rescued-horses-and-mules",
-     "source": "Matrix News"
-    },
-    {
-     "title": "उत्तराखंड की पहली अश्ववंशीय पशु क्रिटिकल केयर यूनिट का उ‌द्घाटन",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVZtbEwta1lXckZnVTlLbGxOcnk2NW9BLTEydUk4RHNtX2sxT3k3S19qdnRKZDY2UlJTMHBQTDB2U29TUDRJdTBXUjU2SUZQMTh4REV1Q0JKNUMwYW8tU2UtZ2FoU2N6d05tRGt5QnpHb2k1N2NIdUp1QUZoelM2UnlzalJTREViYW4zX0ttMGJnLWhhMGp1RmFEQzVTMFRQbFBmNG5QUmJWbUc3UzNDWnZnbTdydjFjR1Rn?oc=5",
-     "source": "Avikal Uttarakhand"
-    }
-   ],
-   "added": "2026-12-14T06:30:00.000Z",
-   "details": [
-    {
-     "k": "उद्देश्य",
-     "v": "चारधाम यात्रा मार्गों पर घायल या छोड़े गए अश्ववंशी पशुओं (घोड़े, खच्चर, टट्टू) का आपातकालीन इलाज"
-    },
-    {
-     "k": "संस्था",
-     "v": "पीपल फ़ॉर एनिमल्स-पब्लिक पॉलिसी फ़ाउंडेशन (PFA-PPF) और पीपल फ़ॉर एनिमल्स-उत्तराखंड की सैंक्चुअरी; यहाँ 100 से अधिक घोड़े-खच्चर रहते हैं"
-    },
-    {
-     "k": "हैंडबुक",
-     "v": "\"फ़्रॉम रेस्क्यू टू रिकवरी\" पुस्तिका जारी, जिसे PFA-PPF, पशुपालन विभाग और ICAR-राष्ट्रीय अश्व अनुसंधान केंद्र (NRCE) ने मिलकर बनाया"
-    }
-   ],
-   "sum": "उत्तराखंड की पहली अश्ववंशी क्रिटिकल केयर यूनिट 12 दिसंबर को सहसपुर (देहरादून) की हैप्पी होम सैंक्चुअरी में खुली।",
-   "quiz": {
-    "q": "बचाए गए घोड़े-खच्चरों के लिए उत्तराखंड की पहली क्रिटिकल केयर यूनिट कहाँ खुली?",
-    "a": "हैप्पी होम सैंक्चुअरी, छरबा (सहसपुर), देहरादून"
-   },
-   "depth": "article"
-  },
   {
    "id": "971723113e",
    "date": "2026-12-13",
@@ -1586,6 +1540,148 @@
    "quiz": {
     "q": "मुख्यमंत्री वृद्ध पत्रकार सम्मान पेंशन दिसंबर 2026 में कितनी की गई?",
     "a": "₹10,000 प्रतिमाह"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "rasu13dec26",
+   "date": "2026-12-13",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "राज्य आंदोलनकारी उपसमिति",
+   "fact": "राज्य आंदोलनकारियों की पेंशन और चिह्नीकरण से जुड़े मामलों पर संस्तुति के लिए वन मंत्री सुबोध उनियाल की अध्यक्षता में तीन सदस्यीय मंत्रिमंडलीय उपसमिति गठित।",
+   "details": [
+    {
+     "k": "सदस्य",
+     "v": "पशुपालन मंत्री सौरभ बहुगुणा और परिवहन मंत्री प्रदीप बत्रा"
+    },
+    {
+     "k": "विषय",
+     "v": "पेंशन, वंचित आंदोलनकारियों के चिह्नीकरण की समयसीमा और मानक"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "मुख्यमंत्री ने 9 नवंबर 2026 को भराड़ीसैंण में राज्य स्थापना दिवस पर यह समिति बनाने की घोषणा की थी",
+     "t": "g"
+    }
+   ],
+   "sum": "13 दिसंबर को शासन ने राज्य आंदोलनकारियों के चिह्नीकरण और पेंशन पर सुबोध उनियाल की अध्यक्षता में मंत्रिमंडलीय उपसमिति का आदेश जारी किया।",
+   "quiz": {
+    "q": "राज्य आंदोलनकारियों के मामलों पर दिसंबर 2026 में बनी मंत्रिमंडलीय उपसमिति के अध्यक्ष कौन हैं?",
+    "a": "सुबोध उनियाल"
+   },
+   "refs": [
+    {
+     "title": "राज्य आंदोलनकारियों के मुद्दों पर सरकार गंभीर, उनियाल की अध्यक्षता में मंत्रिमंडलीय उपसमिति बनी",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-government-cabinet-sub-committee-formed-under-uniyal-s-chairmanship-for-statehood-agitators-2026-12-13",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड राज्य आंदोलनकारियों के चिह्नीकरण और पेंशन पर कैबिनेट उपसमिति करेगी मंथन",
+     "link": "https://www.beloud.com/news/152260321",
+     "source": "Jagran"
+    }
+   ],
+   "depth": "article",
+   "model": "manual-review",
+   "added": "2026-12-14T06:30:00.000Z"
+  },
+  {
+   "id": "ima12dec26",
+   "date": "2026-12-12",
+   "cat": "अन्य",
+   "imp": 3,
+   "tag": "IMA पासिंग आउट परेड",
+   "fact": "भारतीय सैन्य अकादमी (IMA) देहरादून की ऑटम टर्म 2026 पासिंग आउट परेड में 612 कैडेट पास आउट हुए, जिनमें 576 भारतीय सेना में अधिकारी बने; परेड की समीक्षा CDS जनरल एन.एस. राजा सुब्रमणि ने की।",
+   "details": [
+    {
+     "k": "विदेशी कैडेट",
+     "v": "14 मित्र देशों के 36 कैडेट; भूटान के जिग्मे त्शेवांग को सर्वश्रेष्ठ विदेशी कैडेट पदक"
+    },
+    {
+     "k": "स्वॉर्ड ऑफ़ ऑनर",
+     "v": "सिद्धार्थ सिंह को स्वॉर्ड ऑफ़ ऑनर और स्वर्ण पदक"
+    },
+    {
+     "k": "समीक्षा अधिकारी",
+     "v": "जनरल एन.एस. राजा सुब्रमणि, देश के तीसरे चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ (CDS)"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "IMA की स्थापना 1 अक्टूबर 1932 को देहरादून में हुई; परेड चेटवुड भवन के सामने ड्रिल स्क्वायर पर होती है",
+     "t": "g"
+    }
+   ],
+   "sum": "12 दिसंबर को IMA देहरादून से 576 भारतीय अधिकारी सेना में शामिल हुए; CDS जनरल एन.एस. राजा सुब्रमणि ने परेड की समीक्षा की, स्वॉर्ड ऑफ़ ऑनर सिद्धार्थ सिंह को मिला।",
+   "quiz": {
+    "q": "दिसंबर 2026 की IMA पासिंग आउट परेड में स्वॉर्ड ऑफ़ ऑनर किसे मिला?",
+    "a": "सिद्धार्थ सिंह"
+   },
+   "refs": [
+    {
+     "title": "576 Young Officers Join Indian Army After IMA Dehradun Passing Out Parade",
+     "link": "https://defence.newsd.in/military/army/576-young-officers-join-indian-army-after-ima-dehradun-passing-out-parade",
+     "source": "Newsd"
+    },
+    {
+     "title": "Indian Army welcomes 576 new officers after passing out parade at IMA Dehradun",
+     "link": "https://theindianawaaz.com/indian-army-welcomes-576-new-officers-after-passing-out-parade-at-ima-dehradun/",
+     "source": "Indian Awaaz"
+    },
+    {
+     "title": "IMA Passing Out Parade: 576 Young Officers Join Indian Army, 36 Foreign Cadets Complete Training",
+     "link": "https://indianmasterminds.com/news/ima-passing-out-parade-576-young-officers-join-indian-army-257791/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "depth": "article",
+   "model": "manual-review",
+   "added": "2026-12-14T06:30:00.000Z"
+  },
+  {
+   "id": "24cc64430f",
+   "date": "2026-12-12",
+   "fact": "पशुपालन मंत्री सौरभ बहुगुणा ने देहरादून ज़िले के सहसपुर (छरबा) स्थित हैप्पी होम सैंक्चुअरी में बचाए गए घोड़े-खच्चरों के लिए उत्तराखंड की पहली क्रिटिकल केयर यूनिट का उद्घाटन किया।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "अश्व क्रिटिकल केयर यूनिट",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "U'khand's first critical care unit for rescued horses, mules inaugurated",
+     "link": "https://pioneeredge.in/ukhands-first-critical-care-unit-for-rescued-horses-mules-inaugurated/",
+     "source": "Pioneer Edge"
+    },
+    {
+     "title": "Uttarakhand opens first critical care unit for rescued horses and mules",
+     "link": "https://web.matrixnews.in/news/jk7oilhck7gyg/uttarakhand-opens-first-critical-care-unit-for-rescued-horses-and-mules",
+     "source": "Matrix News"
+    },
+    {
+     "title": "उत्तराखंड की पहली अश्ववंशीय पशु क्रिटिकल केयर यूनिट का उ‌द्घाटन",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVZtbEwta1lXckZnVTlLbGxOcnk2NW9BLTEydUk4RHNtX2sxT3k3S19qdnRKZDY2UlJTMHBQTDB2U29TUDRJdTBXUjU2SUZQMTh4REV1Q0JKNUMwYW8tU2UtZ2FoU2N6d05tRGt5QnpHb2k1N2NIdUp1QUZoelM2UnlzalJTREViYW4zX0ttMGJnLWhhMGp1RmFEQzVTMFRQbFBmNG5QUmJWbUc3UzNDWnZnbTdydjFjR1Rn?oc=5",
+     "source": "Avikal Uttarakhand"
+    }
+   ],
+   "added": "2026-12-14T06:30:00.000Z",
+   "details": [
+    {
+     "k": "उद्देश्य",
+     "v": "चारधाम यात्रा मार्गों पर घायल या छोड़े गए अश्ववंशी पशुओं (घोड़े, खच्चर, टट्टू) का आपातकालीन इलाज"
+    },
+    {
+     "k": "संस्था",
+     "v": "पीपल फ़ॉर एनिमल्स-पब्लिक पॉलिसी फ़ाउंडेशन (PFA-PPF) और पीपल फ़ॉर एनिमल्स-उत्तराखंड की सैंक्चुअरी; यहाँ 100 से अधिक घोड़े-खच्चर रहते हैं"
+    },
+    {
+     "k": "हैंडबुक",
+     "v": "\"फ़्रॉम रेस्क्यू टू रिकवरी\" पुस्तिका जारी, जिसे PFA-PPF, पशुपालन विभाग और ICAR-राष्ट्रीय अश्व अनुसंधान केंद्र (NRCE) ने मिलकर बनाया"
+    }
+   ],
+   "sum": "उत्तराखंड की पहली अश्ववंशी क्रिटिकल केयर यूनिट 12 दिसंबर को सहसपुर (देहरादून) की हैप्पी होम सैंक्चुअरी में खुली।",
+   "quiz": {
+    "q": "बचाए गए घोड़े-खच्चरों के लिए उत्तराखंड की पहली क्रिटिकल केयर यूनिट कहाँ खुली?",
+    "a": "हैप्पी होम सैंक्चुअरी, छरबा (सहसपुर), देहरादून"
    },
    "depth": "article"
   },
@@ -12547,102 +12643,7 @@
     "a": "NH-134 (उत्तरकाशी, ₹233 करोड़)"
    },
    "depth": "article"
-  },
-  {
-   "id": "ima12dec26",
-   "date": "2026-12-12",
-   "cat": "अन्य",
-   "imp": 3,
-   "tag": "IMA पासिंग आउट परेड",
-   "fact": "भारतीय सैन्य अकादमी (IMA) देहरादून की ऑटम टर्म 2026 पासिंग आउट परेड में 612 कैडेट पास आउट हुए, जिनमें 576 भारतीय सेना में अधिकारी बने; परेड की समीक्षा CDS जनरल एन.एस. राजा सुब्रमणि ने की।",
-   "details": [
-    {
-     "k": "विदेशी कैडेट",
-     "v": "14 मित्र देशों के 36 कैडेट; भूटान के जिग्मे त्शेवांग को सर्वश्रेष्ठ विदेशी कैडेट पदक"
-    },
-    {
-     "k": "स्वॉर्ड ऑफ़ ऑनर",
-     "v": "सिद्धार्थ सिंह को स्वॉर्ड ऑफ़ ऑनर और स्वर्ण पदक"
-    },
-    {
-     "k": "समीक्षा अधिकारी",
-     "v": "जनरल एन.एस. राजा सुब्रमणि, देश के तीसरे चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ (CDS)"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "IMA की स्थापना 1 अक्टूबर 1932 को देहरादून में हुई; परेड चेटवुड भवन के सामने ड्रिल स्क्वायर पर होती है",
-     "t": "g"
-    }
-   ],
-   "sum": "12 दिसंबर को IMA देहरादून से 576 भारतीय अधिकारी सेना में शामिल हुए; CDS जनरल एन.एस. राजा सुब्रमणि ने परेड की समीक्षा की, स्वॉर्ड ऑफ़ ऑनर सिद्धार्थ सिंह को मिला।",
-   "quiz": {
-    "q": "दिसंबर 2026 की IMA पासिंग आउट परेड में स्वॉर्ड ऑफ़ ऑनर किसे मिला?",
-    "a": "सिद्धार्थ सिंह"
-   },
-   "refs": [
-    {
-     "title": "576 Young Officers Join Indian Army After IMA Dehradun Passing Out Parade",
-     "link": "https://defence.newsd.in/military/army/576-young-officers-join-indian-army-after-ima-dehradun-passing-out-parade",
-     "source": "Newsd"
-    },
-    {
-     "title": "Indian Army welcomes 576 new officers after passing out parade at IMA Dehradun",
-     "link": "https://theindianawaaz.com/indian-army-welcomes-576-new-officers-after-passing-out-parade-at-ima-dehradun/",
-     "source": "Indian Awaaz"
-    },
-    {
-     "title": "IMA Passing Out Parade: 576 Young Officers Join Indian Army, 36 Foreign Cadets Complete Training",
-     "link": "https://indianmasterminds.com/news/ima-passing-out-parade-576-young-officers-join-indian-army-257791/",
-     "source": "Indian Masterminds"
-    }
-   ],
-   "depth": "article",
-   "model": "manual-review",
-   "added": "2026-12-14T06:30:00.000Z"
-  },
-  {
-   "id": "rasu13dec26",
-   "date": "2026-12-13",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "राज्य आंदोलनकारी उपसमिति",
-   "fact": "राज्य आंदोलनकारियों की पेंशन और चिह्नीकरण से जुड़े मामलों पर संस्तुति के लिए वन मंत्री सुबोध उनियाल की अध्यक्षता में तीन सदस्यीय मंत्रिमंडलीय उपसमिति गठित।",
-   "details": [
-    {
-     "k": "सदस्य",
-     "v": "पशुपालन मंत्री सौरभ बहुगुणा और परिवहन मंत्री प्रदीप बत्रा"
-    },
-    {
-     "k": "विषय",
-     "v": "पेंशन, वंचित आंदोलनकारियों के चिह्नीकरण की समयसीमा और मानक"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "मुख्यमंत्री ने 9 नवंबर 2026 को भराड़ीसैंण में राज्य स्थापना दिवस पर यह समिति बनाने की घोषणा की थी",
-     "t": "g"
-    }
-   ],
-   "sum": "13 दिसंबर को शासन ने राज्य आंदोलनकारियों के चिह्नीकरण और पेंशन पर सुबोध उनियाल की अध्यक्षता में मंत्रिमंडलीय उपसमिति का आदेश जारी किया।",
-   "quiz": {
-    "q": "राज्य आंदोलनकारियों के मामलों पर दिसंबर 2026 में बनी मंत्रिमंडलीय उपसमिति के अध्यक्ष कौन हैं?",
-    "a": "सुबोध उनियाल"
-   },
-   "refs": [
-    {
-     "title": "राज्य आंदोलनकारियों के मुद्दों पर सरकार गंभीर, उनियाल की अध्यक्षता में मंत्रिमंडलीय उपसमिति बनी",
-     "link": "https://www.amarujala.com/dehradun/uttarakhand-government-cabinet-sub-committee-formed-under-uniyal-s-chairmanship-for-statehood-agitators-2026-12-13",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "उत्तराखंड राज्य आंदोलनकारियों के चिह्नीकरण और पेंशन पर कैबिनेट उपसमिति करेगी मंथन",
-     "link": "https://www.beloud.com/news/152260321",
-     "source": "Jagran"
-    }
-   ],
-   "depth": "article",
-   "model": "manual-review",
-   "added": "2026-12-14T06:30:00.000Z"
   }
  ],
- "updated": "2026-12-13T18:38:05.516Z"
+ "updated": "2026-12-14T08:09:03.652Z"
 }

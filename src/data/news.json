@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T06:41:55.187Z",
+ "updated": "2026-12-14T08:08:55.895Z",
  "items": [
+  {
+   "id": "a00b4007a1d4",
+   "title": "सैन्य धाम के उद्घाटन से पहले गरमाई उत्तराखंड की सियासत, करन माहरा ने सरकार पर लगाए भ्रष्टाचार के आरोप",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM3U3aU9FOHN1Q2FUUkpRZUV5WmV1MXA1dVphMWxocjRsQ3dKZGhXQWNIZ1M0NWotNnh0dF8tUFFZSkt3VmlfTy0wYld0UjlhZXVxb0F5c0E5QllQMEl1ZmFwelpObEJFUWlpM0hRTk1ua0JJa0Y4TWtDQW1LSzZHakFVbEF2SlNGRTg5X1BYU3JtNDZPak45QXB1YWlTRUl1ejlpdHV2TjVMS2xxNWw5aWVEYUw?oc=5",
+   "source": "IND24",
+   "published": "2026-12-14T07:31:54.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-14T08:08:53.256Z"
+  },
   {
    "id": "c775a7ae5b77",
    "title": "Udham Singh Nagar News: 220 करोड़ का ड्रेनेज प्रोजेक्ट होगा शुरूछह कार्यों का हुआ लोकार्पण-शिलान्यास",
@@ -13,6 +25,18 @@
    "cat": "परियोजना",
    "sources": [],
    "firstSeen": "2026-12-14T06:41:50.024Z"
+  },
+  {
+   "id": "86b494ffa6ed",
+   "title": "Uttarakhand’s Champawat Sees Major Development Push, From Sharda River Corridor to Women’s Sports College",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1h4dThfSlgyUV9QaEpUeENZZXBmY1ZCaW91aF9zN1l1UjlRWExoblJYMGVUQXM3Sk0tLXJsQWUwLWgyUk8tUzFlLWtqVHBkX21ZcFl2a0hyT3ZKVElUcEltTk51QWlfY1U5QVJCX0ttTTZPM1BCd3NRUUExNy05TkY3UkJUNWJkbHlpRHpMa2dXLWdmTk15eWNQSQ?oc=5",
+   "source": "Indian Masterminds",
+   "published": "2026-12-14T07:09:57.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-14T08:08:54.700Z"
   },
   {
    "id": "fc0aa76dc90c",
@@ -86,7 +110,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "samvadjanhvi.com"
+   ],
    "firstSeen": "2026-12-14T06:41:52.564Z"
   },
   {
