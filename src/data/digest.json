@@ -1488,9 +1488,331 @@
   "87fc98f3bf42",
   "57560efd4d8f",
   "109813158f63",
-  "ad4794b886d9"
+  "ad4794b886d9",
+  "a4c292c9b682",
+  "a44ed644865b",
+  "c15aff71b884",
+  "314b1c71d7dd",
+  "87634ff0bf03",
+  "06c53ed2896e",
+  "33f05020db95",
+  "8f05215c5429",
+  "bede64bb9ec3",
+  "53161106d15c",
+  "b0d53975095d",
+  "c3cb101cdad0",
+  "b9b8f47039dc",
+  "beb66693fca8",
+  "19cc20a989d7",
+  "86a0d6c36715",
+  "214ced6b4e7b",
+  "c571874f72f0",
+  "c83a957bdc5f",
+  "e6d55d9299cd",
+  "00cc9f922325",
+  "fc0aa76dc90c",
+  "86b494ffa6ed",
+  "c775a7ae5b77",
+  "a00b4007a1d4",
+  "51e6452a256e",
+  "cb5c854c3b80",
+  "67ce26f528a6",
+  "3b6bf84bcef0",
+  "0122a7b8c736",
+  "0530e5f63d1b",
+  "37c63143691b",
+  "a248e09b2134",
+  "c145e4fd45f5",
+  "3fbd3dd13cea",
+  "c336c6cf478e",
+  "19826513b6b3",
+  "1dc3c1965f10",
+  "947ca21fda03"
  ],
  "points": [
+  {
+   "id": "1cfdd04301",
+   "date": "2026-12-14",
+   "fact": "माँ चंडी देवी मंदिर में केबल कार (रोपवे) का उद्घाटन हुआ।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "चंडी देवी रोपवे",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar News: छह दिन बाद मां चंडी देवी मंदिर रोपवे शुरू",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/maa-chandi-devi-temple-ropeway-to-resume-after-six-days-haridwar-news-c-35-1-sdrn1003-157852-2026-12-14",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "संचालन कंपनी",
+     "v": "उषा ब्रेको लिमिटेड"
+    },
+    {
+     "k": "प्रमुख",
+     "v": "मनोज डोभाल"
+    },
+    {
+     "k": "बंद अवधि",
+     "v": "7 दिसंबर से 12 दिसंबर"
+    },
+    {
+     "k": "लाभार्थी समूह",
+     "v": "बुजुर्ग, दिव्यांग, महिलाएँ, बच्चे"
+    },
+    {
+     "k": "स्थान",
+     "v": "हरिद्वार, उत्तराखंड",
+     "t": "g"
+    }
+   ],
+   "sum": "हरिद्वार के माँ चंडी देवी मंदिर में रोपवे का उद्घाटन हुआ; वार्षिक रखरखाव के बाद 7‑12 दिसंबर को बंद कर पुनः चालू किया गया।",
+   "quiz": {
+    "q": "चंडी देवी मंदिर के रोपवे का संचालन किस कंपनी द्वारा किया जाता है?",
+    "a": "उषा ब्रेको लिमिटेड"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "024608034c",
+   "date": "2026-12-14",
+   "fact": "उत्तराखंड HC ने राष्ट्रीय स्वास्थ्य मिशन को आयुर्वेद, योग चिकित्सकों को सभीopathic डॉक्टरों के बराबर वेतन देने का आदेश दिया।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "AYUSH वेतन समानता",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "AYUSH practitioners' pay parity with allopathy doctors: Uttarakhand HC directs National Health Mission...",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNU0d5OEs4LVJaM1lvaDNDb0VRODhCeXU5Z1pJN2p2MXdRWUFEM0VTWWRJa2pfS2ViMXdpem1FUXNsY0l2QzJQd2hRUnRNOGZnTVpRNjFfc3VxaFRwN0NKZzgtNW5obkRKQWxFMVlvaHNXZWx2RkFBLURKYXB1RXNHUFBBX2MtX1RtbkhqTWEtUGlyUndVYjdQUTltdkx2U0NsMTZEb2c1UXJuOFM4MDN0MnFMZXJZMEdBdkxGQm9sOGNXcktkbVZYS0RPOFk0aExzaTJPcGJiWTV6cnN2ZEdCS3ZwUjVyNDBta0RNVHhROHd4aVRuamdPc1RwaFRGWHBMUklHRXZFRl80YmozYThz0gGUAkFVX3lxTE1JTmZWWUozQXduYzd4OWlrTlJGQ213OW1IYlZEcDJvMnZqRld6eDQxM0ZlV2F5eldFSjNJcXh5S1otb0FGQ0FiclZDVk91QmxLcnVZREc5bGc2anFBSG1rQmQxS0ViZDJLVXo3aWN4YTBldkhySjAwLUhFTXdWNFBVTFg1c0tXcFZnX05BT3BkbVBySlJJd0tNVGcxX3N6NTB0VHFLTldpMDVqY2tlYko1WVYzM1RVWUVZM09UWVRyZWlNbm9TZHZtQWdJSmtFRjFBS3ZFR09xNHBZb0UtcG5LcWNiNUY2bmItZnFZZURyd3RaRE5LWjJEQmVTMi0ycDBRcUtlVDJpMkJURlhvelpNak9CSQ?oc=5",
+     "source": "Medical Dialogues"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "आदेश देने वाला न्यायालय",
+     "v": "उच्च न्यायालय ने आदेश जारी किया"
+    },
+    {
+     "k": "राष्ट्रीय स्वास्थ्य मिशन स्थाप",
+     "v": "राष्ट्रीय स्वास्थ्य मिशन भारत सरकार द्वारा 2005 में शुरू किया गया",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड उच्च न्यायालय ने राष्ट्रीय स्वास्थ्य मिशन को आयुर्वेद‑योग चिकित्सकों को सभीopathic डॉक्टरों के बराबर वेतन देने का आदेश दिया, जिससे वे समान वेतन पा सकें।",
+   "quiz": {
+    "q": "किस निकाय को आयुर्वेद‑योग चिकित्सकों को सभीopathic डॉक्टरों के बराबर वेतन देने का आदेश दिया गया?",
+    "a": "राष्ट्रीय स्वास्थ्य मिशन"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "7e0ae64547",
+   "date": "2026-12-14",
+   "fact": "उत्तराखंड रोडवेज ने राज्य के पदक विजेता खिलाड़ियों को मुफ्त यात्रा सुविधा प्रदान की।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "पदक विजेता मुफ्त यात्रा",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: पदक विजेता खिलाड़ियों के लिए अच्छी खबर, उत्तराखंड रोडवेज की बसों में कर सकेंगे मुफ्त सफर",
+     "link": "https://www.amarujala.com/dehradun/medal-winning-athletes-will-be-able-to-travel-for-free-on-uttarakhand-roadways-buses-2026-12-14",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "राष्ट्रीय एवं राज्य स्तर के पदक विजेता खिलाड़ियों को उत्तराखंड परिवहन निगम की बसों में मिलेगी निःशुल्क यात्रा सुविधा",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbDNFTkd1WlNFdkVkTzYySTlzbFJYWFFLZElVWkQ1ck52dWFwQ1g5ZmV3VW1WNGJpNEFtaTBjWFpJQ2FDTnJIU3MzQXUzQWdnaVpLbzE0NkNIM3V6VWprY3JCMEFUSllKOWQ2SHdmM1U3Y1RXM0U3bE5hVnQ5WDN2cFJ0b3dTTUZUc2JSOERwNVQxbWRFSUMwVTFKZ2ZoOFpwTjAxa21RUGZhSG9oZGhqMUZJalZJVnQ2NklIUUk4aVp5ZWU4X0JmQURmUXh4RkNwbG5hN1VfSXY4eUVKbjIzR3Job1FjNnlUS1RfdktJNnhyLU0?oc=5",
+     "source": "Breaking Tube"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "लाभार्थी",
+     "v": "राष्ट्रीय एवं राज्य स्तर के पदक विजेता खिलाड़ी"
+    },
+    {
+     "k": "सुविधा",
+     "v": "उत्तराखंड परिवहन निगम की बसों में मुफ्त यात्रा"
+    },
+    {
+     "k": "आवेदन प्रक्रिया",
+     "v": "खेल निदेशालय के माध्यम से प्रमाणपत्र के साथ आवेदन करना होगा"
+    },
+    {
+     "k": "घोषणा",
+     "v": "मुख्यमंत्री धामी ने योजना की घोषणा की"
+    },
+    {
+     "k": "परिवहन निगम कार्यक्षेत्र",
+     "v": "उत्तराखंड परिवहन निगम राज्य में बस सेवाएँ संचालित करता है",
+     "t": "g"
+    },
+    {
+     "k": "खेल निदेशालय स्थान",
+     "v": "खेल निदेशालय देहरादून में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड सरकार ने राष्ट्रीय एवं राज्य स्तर के पदक विजेता खिलाड़ियों को उत्तराखंड परिवहन निगम की बसों में मुफ्त यात्रा सुविधा देने का आदेश दिया।",
+   "quiz": {
+    "q": "किस संस्था के बसों में पदक विजेता खिलाड़ियों को मुफ्त यात्रा सुविधा मिलेगी?",
+    "a": "उत्तराखंड परिवहन निगम"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7c28a3e631",
+   "date": "2026-12-14",
+   "fact": "हरिद्वार में 14 दिसंबर को टी20 लीग का उद्घाटन हुआ।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "हरिद्वार टी20 लीग",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haridwar T20 League kicks off on December 14 with live performance by global folk sensation Inder Arya and Jwala Kings vs Vedanta Royals Opener",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOQlVzeVlaaVhNNXRIWDh2Y0t5WUR3UXJrSUw3MDBCSUJ0bFRyR3o5OXl4YmlxMU5MdVhCQTNhZUhmQ3I3YldaeXJCQUg0RGZhcWllenlDdWN4UWs2NXI0a1d2Q1VZV0dROGFlODlfODhWcnRJYUpfTkticW9ScERCOGNFN0UxY05tZ2YxWE9EVjE5M0pic3gxWEFOZVdYazBKc3JlS09BWUhqZ2RyUnhlVkx6SnI5bmEyYnplMHhOdWVYcklyNXRGYUNfWmxydmxpS3lqZ3YwRUlUc3k2d3VxZWtwWmpQM3puV1BKcWFZTUN3aDY5dnI1MC1uV1lWX1NTejdZcVdqYVVXclNqMWdmNUE5aGtyekNWdjZvS0MyQThxbkZyNm1NbA?oc=5",
+     "source": "ANI News"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "प्रमुख कलाकार",
+     "v": "इंदर आर्या"
+    },
+    {
+     "k": "पहला मैच",
+     "v": "ज्वाला किंग्स बनाम वेदांता रॉयल्स"
+    },
+    {
+     "k": "धार्मिक महत्व",
+     "v": "हरिद्वार गंगा तीर्थस्थल है",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "हरिद्वार टी20 लीग के उद्घाटन में कौन सी सांस्कृतिक प्रस्तुति दी गई?",
+    "a": "इंदर आर्या"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "a6db2e80b3",
+   "date": "2026-12-14",
+   "fact": "उत्तराखंड हाई कोर्ट ने पीडब्ल्यूडी के 68.75 करोड़ के मध्यस्थता पुरस्कार के अपील को खारिज कर दिया।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "68.75 करोड़ मध्यस्थता",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand HC rejects PWD appeals against ₹68.75 crore arbitration award in favour of MBL Infrastructure",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcjFTaFJsYVRHRThGWXlia0FKVDdLazZOTHd0azZlak5ZeEozdDcwc0ZTRV9mTWE3bVlscWgxOTNQbTh3M0lUUTZIRVh0aUZCejNRSDc2Tkg0cExZam5FU1JEN19XLVUyYzZCVzVEX2xCMmNYdEF4OGtCVUxic3lmdk80eTJaWVR3c0FSdDlsVXBMMzJkZWZmOGdMTUxENVRDcWNpVU1aZmVlVWp5UGZYcnZtZ0U0WUJqb0tGNkk3c0pqS0NGckx3MVZKS3I5UTNuWWU2WF9qR2UyX1VFakV6anVfWWt1VzRqdWtjZXNIZTZubGM1TndqczZoSWw2TzNXc2xF0gGIAkFVX3lxTFBiWFdPMVZCbHpmTC11UjNlRDF4WmFJWDY2VEU0NllfRjRIV19mY2Q2YzRhMGhBRW5la3lOMHZRLUM4Y3NXOGJJa2FJQXh4amppcnFwd2d0TlJpY09ZLUlTRjlRZE5hZ1lEbDRXbTkzQnJjMnZCVXdLZm9WOE81NHQwR0VoMnVrUVB4dThMYk1zSFVqNE5yTVJBQm1UNll6eTJWcGtIa0dBalRkRm9VaDlMelEzZHpaNnJ4WFA0OHNodHl6bEdtZ25CWVZpUm01MGdSVmV2T3BWQ3JtWG93eDVQOFcyYmFOX2dzUkRvcVlOSXFUa3BhSWVIRTBhZ1YydGc1a2ZEYWxzbA?oc=5",
+     "source": "ETLegalWorld"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "आवेदनकर्ता",
+     "v": "सार्वजनिक कार्य विभाग (PWD)"
+    },
+    {
+     "k": "पुरस्कारकर्ता",
+     "v": "MBL इन्फ्रास्ट्रक्चर"
+    }
+   ],
+   "sum": "उत्तराखंड हाई कोर्ट ने सार्वजनिक कार्य विभाग (PWD) की 68.75 करोड़ रुपये के मध्यस्थता पुरस्कार के विरुद्ध अपील खारिज कर दी, जिससे MBL इन्फ्रास्ट्रक्चर को वह राशि मिलती रहेगी।",
+   "quiz": {
+    "q": "उत्तराखंड हाई कोर्ट ने PWD की किस राशि के मध्यस्थता पुरस्कार की अपील खारिज की?",
+    "a": "68.75 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "678e714697",
+   "date": "2026-12-14",
+   "fact": "खतिमा में 107 करोड़ रुपये के पावर प्रोजेक्ट का उद्घाटन किया गया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "खतिमा पावर प्रोजेक्ट",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "CM Dhami Inaugurates 107 Crore Power Project In Khatima Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVFpXVzRtcEtVWkZWYW9VVERWcVZsdWJrVkJHZk9UQW9Yd3FITTFLdnRnSHZqbTV1RUI1WkU4RHhCWXZHYXc5U1ZKRTV2d293NUhHV0F0QzdUWTBiRnAwX0FwVG9Zb294UW1NcWh1Vko3M0h2ZG0tQW1Ka2Jmdkd6MUhCRzVLRXE5cGRYcjJTbGdPdV9RR0VvWm5nSWx2TXRNRGRJZ29MOFJTNUZMa3d3VUs4VEdTOV9VTjhSTnRlU3lacE84Nm5PZHhn0gHKAUFVX3lxTE1UWldXNG1wS1VaRlZhb1VURFZxVmx1YmtWQkdmT1RBb1h3cUhNMUt2dGdIdmptNXVFQjVaRThEeEJZdkdhdzlTVkpFNXZ3b3c1SEdXQXRDN1RZMGJGcDBfQXBUb1lvb3hRbU1xaHVWSjczSHZkbS1BbUprYmZ2R3oxSEJHNUtFcTlwZFhyMlNsZ091X1FHRW9abmdJbHZNdE1EZElnb0w4UlM1Rkxrd3dVSzhUR1M5X1VOOFJOdGVTeVpwTzg2bk9keGc?oc=5",
+     "source": "Asianet Newsable"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "उद्घाटनकर्ता",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "परियोजना प्रकार",
+     "v": "विद्युत सबस्टेशन और ट्रांसमिशन लाइन"
+    },
+    {
+     "k": "जिला",
+     "v": "खतिमा उदयमान सिंह नगर जिले में स्थित है",
+     "t": "g"
+    },
+    {
+     "k": "राष्ट्रीय राजमार्ग",
+     "v": "खतिमा से गुजरता है राष्ट्रीय राजमार्ग 9",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने खतिमा में 107 करोड़ रुपये की विद्युत सबस्टेशन एवं ट्रांसमिशन लाइन का उद्घाटन किया, जिससे क्षेत्र की विद्युत आपूर्ति में सुधार होगा।",
+   "quiz": {
+    "q": "खतिमा में 107 करोड़ रुपये के पावर प्रोजेक्ट का उद्घाटन किसने किया?",
+    "a": "मुख्यमंत्री पुष्कर सिंह धामी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "432eebfb3b",
+   "date": "2026-12-14",
+   "fact": "चमोली की भागीरथी बिष्ट ने पुरी मैराथन में स्वर्ण पदक जीता।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "पुरी मैराथन स्वर्ण",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "चमोली की बेटी भागीरथी बिष्ट ने पुरी मैराथन में जीता गोल्ड मेडल, 42 किमी की दौड़ 2 घंटे 59 मिनट में की पूरी",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3dCUFlDODBLblUtZmV4V2VVLTdVVzlhZnBXRjFpZFRUYVZBb0Fuc3U2TzZYdXNxalU0anpxTWlFdjJ0SVcwMVFVRTFjZkwxYjU1dFlCNFZsMC1HWlp4MUpzbTlZSEM0T2F3Yi1hZVJoTHhOanl4eTdRZ01qaldkdUs4Wnp6eFJmNVZxTlduQWpMZElmUzg3SE9WVkVtZ3E2Z0NTZ2FUS0NaekVXNDhBYmUtTzdZRV95aDQybUdLZEpVUHB0RE1yUzlnUWTSAdIBQVVfeXFMTW0zWTlsc0Z1WnhoaGxmbGVkU1V6clliNG5PM09kSnVLcUtBOUJQaEtIY2gyRmFEZE5uYnVHS1Z5S0ZqWUotWFowRnZUY3dPMmdtNkZta202WEdrZzlFQ250b0oxSTFHek9QRUxaZkdpRC1TbXJxTEU1dHd4bHdlRGVsX0dwakhSMVdSOE9BQkdqSkJhbnRvbzZ1YWxDSElNSFVjWVpBWVJaVlhpTVlEZlByZlFTM3lQX0duOU9xSEdiUnU4X1ViODdxUG1KN0hhVUNB?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-14T18:37:32.656Z",
+   "details": [
+    {
+     "k": "समय",
+     "v": "2 घंटे 59 मिनट"
+    },
+    {
+     "k": "राज्य",
+     "v": "पुरी ओडिशा राज्य में स्थित एक तटीय शहर है",
+     "t": "g"
+    }
+   ],
+   "sum": "चमोली की भागीरथी बिष्ट ने पुरी कोस्टल मैराथन 2026 में 42 किमी की दौड़ 2 घंटे 59 मिनट में पूरी करके स्वर्ण पदक जीता।",
+   "quiz": {
+    "q": "पुरी मैराथन में स्वर्ण पदक जीतने वाली धाविका का नाम क्या है?",
+    "a": "भागीरथी बिष्ट"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "971723113e",
    "date": "2026-12-13",
@@ -12645,5 +12967,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-14T10:52:50.230Z"
+ "updated": "2026-12-14T18:40:31.521Z"
 }
