@@ -35,7 +35,7 @@ const dShort = (iso: string) => { const [, m, d] = iso.split('-').map(Number); r
 
 // "आगे क्या है": dated milestones, soonest first. Days-left is recomputed in the browser; past rows drop out.
 const MILESTONES: [string, string, string?][] = [
-  ['2026-12-19', 'लोअर PCS 2026: प्रवेश पत्र जारी (psc.uk.gov.in)', '/exams/lower-pcs-2026/'],
+  ['2026-12-19', 'लोअर PCS 2026: प्रवेश पत्र जारी (psc.uk.gov.in)', 'https://psc.uk.gov.in/candidate-corner/admitcards'],
   ['2027-01-10', 'UKSSSC स्नातक स्तर 2026: अंतिम तिथि (विज्ञापन के अनुसार; आवेदन लिंक अभी नहीं खुला)', '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/'],
   ...UKPSC_CAL.map(([iso, , e]): [string, string, string?] => [iso, e.replace(/^सम्मिलित राज्य सिविल या अवर अधीनस्थ सेवा \(लोअर PCS\)/, 'लोअर PCS').replace(/^सम्मिलित राज्य सिविल या प्रवर अधीनस्थ सेवा \(अपर PCS\)/, 'अपर PCS'), e.includes('लोअर PCS') ? '/exams/lower-pcs-2026/' : undefined]),
 ];
@@ -133,7 +133,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
             return (
               <li data-iso={iso}>
                 <span class="when"><b class="dleft">{n === 0 ? 'आज' : `${n} दिन`}</b><small>{dShort(iso)}</small></span>
-                {href ? <a href={href}>{e}</a> : <span>{e}</span>}
+                {href ? (/^https?:/.test(href) ? <a href={href} target="_blank" rel="noopener">{e}</a> : <a href={href}>{e}</a>) : <span>{e}</span>}
               </li>
             );
           })}
