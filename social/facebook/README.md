@@ -2,7 +2,7 @@
 
 ## PENDING TASK: set cover photo (added 14 Dec 2026)
 
-**Status:** NOT DONE — waiting for a desktop session (Claude desktop app + browser).
+**Status:** DONE (14 Dec 2026). Live cover = `cover-final-nainital-branded-1640x624.jpg`: the 1640×624 crop with a left green fade and Hindi brand text (पहाड़ परीक्षा, exams, chips, pahadpariksha.in, "नैनी झील, नैनीताल" label). Text kept inside x 300–1060 so the mobile side-crop does not cut it.
 
 When Himanshu opens Claude on desktop, set this as the cover photo of the
 **Pahad Pariksha** Facebook Page (not his personal profile):
