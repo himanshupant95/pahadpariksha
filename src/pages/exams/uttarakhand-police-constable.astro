@@ -1,0 +1,199 @@
+---
+import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
+import { CONSTABLE_POSTS } from '../../data/exams';
+
+// Source: UKSSSC Advt. 84/उ0अ0से0च0आ0/2026 (17 Nov 2026, 36 pages) + corrigendum 2903/अधियाचन/2026-27 (4 Dec 2026)
+// + the portal's important-dates page. Read on 14 Dec 2026.
+const total = CONSTABLE_POSTS.reduce((s, p) => s + p[2], 0);
+const ADV_PDF = 'https://ukssscrecruitment.in/PDF_Documents/Adv_84.pdf';
+const CORR_PDF = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf';
+const APPLY = 'https://ukssscrecruitment.in/';
+const DATES = 'https://ukssscrecruitment.in/UKSSSC_PAGES/Navbars/Important_Dates.aspx?id=84';
+const police = CONSTABLE_POSTS.slice(0, 3).reduce((s, p) => s + p[2], 0);
+
+const faq = [
+  { q: 'उत्तराखंड पुलिस कांस्टेबल भर्ती 2026 में कितने पद हैं?', a: `विज्ञापन 84/2026 में कुल ${total} पद हैं। इनमें नागरिक पुलिस और PAC/IRB आरक्षी ${police}, फायरमैन 201, वन आरक्षी 171, स्पेशल टाइगर गार्ड्स 75, बंदीरक्षक 117, महिला बंदीरक्षक 27, सचिवालय रक्षक 54, आबकारी सिपाही 45 और परिवहन आरक्षी 18 पद हैं।` },
+  { q: 'उत्तराखंड कांस्टेबल के लिए ऑनलाइन आवेदन कब तक कर सकते हैं?', a: 'आयोग के 4 दिसंबर 2026 के संशोधन के बाद ऑनलाइन आवेदन 8 दिसंबर से 30 दिसंबर 2026 तक ukssscrecruitment.in पर होंगे। आवेदन में सुधार 31 दिसंबर 2026 से 2 जनवरी 2027 तक होगा।' },
+  { q: 'उत्तराखंड पुलिस कांस्टेबल के लिए योग्यता क्या है?', a: 'सभी पदों के लिए इंटरमीडिएट (12वीं) या समकक्ष परीक्षा पास होना ज़रूरी है। साथ में उत्तराखंड का मूल या स्थायी निवास प्रमाणपत्र और उत्तराखंड के किसी सेवायोजन कार्यालय में पंजीकरण चाहिए। प्रादेशिक सेना में 2 वर्ष की सेवा या NCC का "बी" या "सी" प्रमाणपत्र होने पर अधिमान मिलता है।' },
+  { q: 'उत्तराखंड कांस्टेबल की आयु सीमा क्या है?', a: 'आयु 1 जुलाई 2026 को गिनी जाएगी। पुलिस आरक्षी, PAC/IRB और फायरमैन 18 से 25 वर्ष, वन आरक्षी और स्पेशल टाइगर गार्ड्स 18 से 28 वर्ष (4 दिसंबर का संशोधन), सचिवालय रक्षक और परिवहन आरक्षी 18 से 30 वर्ष, बंदीरक्षक 21 से 35 वर्ष और आबकारी सिपाही 18 से 35 वर्ष। उत्तराखंड के SC, ST, OBC को 5 वर्ष की छूट है।' },
+  { q: 'उत्तराखंड पुलिस कांस्टेबल की लंबाई कितनी होनी चाहिए?', a: 'पुलिस आरक्षी के लिए पुरुष: सामान्य, SC, OBC 165 सेमी, ST 157.5 सेमी, पर्वतीय क्षेत्र 160 सेमी। महिला: सामान्य, SC, OBC 152 सेमी, ST और पर्वतीय 147 सेमी। पुरुषों का सीना बिना फुलाए 78.8 सेमी और फुलाकर 83.8 सेमी (ST और पर्वतीय 76.5 और 81.5)। महिलाओं का न्यूनतम वज़न 45 किग्रा।' },
+  { q: 'उत्तराखंड कांस्टेबल की दौड़ कितनी है?', a: 'पुलिस आरक्षी और ज़्यादातर पदों में पुरुषों को 5 किमी अधिकतम 34 मिनट में और महिलाओं को 2 किमी अधिकतम 17 मिनट में पूरी करनी है। 23 मिनट 59 सेकंड से कम में 5 किमी पर पूरे 40 अंक मिलते हैं। वन आरक्षी में पुरुषों के लिए 4 घंटे में 25 किमी और महिलाओं के लिए 14 किमी की दौड़-चाल है। फायरमैन में 90 मीटर दौड़ वज़न उठाकर होती है।' },
+  { q: 'उत्तराखंड कांस्टेबल का सिलेबस क्या है?', a: 'विज्ञापन के अनुसार लिखित परीक्षा का पाठ्यक्रम आयोग अलग से जारी करेगा और प्रश्न इंटरमीडिएट स्तर के होंगे। 14 दिसंबर 2026 तक पाठ्यक्रम जारी नहीं हुआ है। UKSSSC की लगभग हर परीक्षा में उत्तराखंड GK, सामान्य हिंदी और सामान्य ज्ञान आते हैं, इसलिए तैयारी इन्हीं से शुरू करें।' },
+  { q: 'उत्तराखंड कांस्टेबल की लिखित परीक्षा कब होगी?', a: 'विज्ञापन में लिखित परीक्षा की अनंतिम तिथि 4 अप्रैल 2027 दी गई है। पहले शारीरिक मानक और शारीरिक दक्षता परीक्षा होगी, उसकी तिथि अभी घोषित नहीं हुई है।' },
+];
+
+const gk = [
+  { t: 'उत्तराखंड का इतिहास', d: 'कत्यूरी, चंद, गोरखा, ब्रिटिश काल और राज्य आंदोलन', href: '/history/' },
+  { t: 'उत्तराखंड का भूगोल', d: 'नदियाँ, हिमनद, जलवायु, वन, राष्ट्रीय उद्यान', href: '/geography/' },
+  { t: '13 ज़िले', d: 'हर ज़िले का पूरा पेज और क्विज़', href: '/gk/districts/' },
+  { t: 'संस्कृति और जनजातियाँ', d: 'पर्व, मेले, लोक नृत्य, जनजातियाँ', href: '/gk/uttarakhand-sanskriti-janjatiyan/' },
+  { t: 'राजव्यवस्था', d: 'विधानसभा, उच्च न्यायालय, ख़ास कानून', href: '/polity/' },
+  { t: 'योजनाएँ', d: 'राज्य सरकार की प्रमुख योजनाएँ', href: '/gk/uttarakhand-yojanayen/' },
+  { t: 'सामान्य हिंदी', d: 'संधि, समास, मुहावरे, वर्तनी', href: '/hindi/' },
+  { t: 'पिछले प्रश्न', d: 'उत्तराखंड के असली परीक्षा प्रश्न, आधिकारिक कुंजी सहित', href: '/pyq/series/' },
+  { t: 'करेंट अफेयर्स', d: 'रोज़ का उत्तराखंड करेंट, साप्ताहिक राष्ट्रीय', href: '/current-affairs/' },
+];
+
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'उत्तराखंड पुलिस कांस्टेबल 2026', item: 'https://pahadpariksha.in/exams/uttarakhand-police-constable/' } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={`उत्तराखंड पुलिस कांस्टेबल भर्ती 2026: ${total} पद, फिजिकल, आयु`} description={`Uttarakhand Police Constable 2026 (UKSSSC विज्ञापन 84): ${total} पद, आवेदन 8–30 दिसंबर 2026, नोटिफिकेशन PDF, लंबाई, दौड़ और फिजिकल के अंक, आयु, योग्यता, परीक्षा पैटर्न।`} schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › उत्तराखंड पुलिस कांस्टेबल 2026</nav>
+
+  <header class="ph">
+    <p class="pk">UKSSSC · विज्ञापन 84/उ0अ0से0च0आ0/2026 · 17 नवंबर 2026</p>
+    <h1>उत्तराखंड पुलिस कांस्टेबल भर्ती 2026 <span>वर्दीधारी सिपाही: पुलिस, PAC/IRB, फायरमैन, वन आरक्षी, बंदीरक्षक और अन्य</span></h1>
+    <div class="pstat">
+      <div><b>{total}</b><small>कुल पद, 11 पदनाम</small></div>
+      <div><b>8–30 दिसंबर</b><small>ऑनलाइन आवेदन (2026)</small></div>
+      <div><b>4 अप्रैल 2027</b><small>लिखित परीक्षा (अनंतिम)</small></div>
+      <div><b>12वीं पास</b><small>वेतन लेवल 3</small></div>
+    </div>
+  </header>
+
+  <section class="apply" id="aavedan" aria-label="आवेदन और नोटिफिकेशन">
+    <p class="ah">नोटिफिकेशन PDF और ऑनलाइन आवेदन (Apply Online)</p>
+    <div class="ab">
+      <a class="btn pri" href={APPLY} rel="noopener" target="_blank">ऑनलाइन आवेदन करें<small>ukssscrecruitment.in · 30 दिसंबर 2026 तक</small></a>
+      <a class="btn" href={ADV_PDF} rel="noopener" target="_blank">नोटिफिकेशन PDF<small>विज्ञापन 84/2026, 36 पेज</small></a>
+      <a class="btn" href={CORR_PDF} rel="noopener" target="_blank">संशोधन (4 दिसंबर)<small>नई तिथियाँ, वन आरक्षी की आयु</small></a>
+      <a class="btn" href={DATES} rel="noopener" target="_blank">महत्वपूर्ण तिथियाँ<small>आयोग का पेज</small></a>
+    </div>
+    <ul class="as">
+      <li><b>तिथियाँ बदली हैं:</b> विज्ञापन में आवेदन 25 नवंबर से 25 दिसंबर लिखा था। 4 दिसंबर के संशोधन के बाद अब आवेदन <b>8 से 30 दिसंबर 2026</b> तक और सुधार <b>31 दिसंबर से 2 जनवरी 2027</b> तक।</li>
+      <li><b>सिलेबस:</b> आयोग अलग से जारी करेगा, 14 दिसंबर 2026 तक जारी नहीं। <a href="#chayan">चयन प्रक्रिया देखें</a></li>
+      <li><b>फिजिकल, एडमिट कार्ड:</b> जारी होते ही <a href="/notices/">सूचनाएँ</a> पेज और <a href="https://t.me/pahadpariksha" rel="noopener" target="_blank">टेलीग्राम चैनल</a> पर।</li>
+    </ul>
+  </section>
+
+  <TgExamCta extra="कांस्टेबल: सिलेबस, फिजिकल की तिथि और प्रवेश पत्र जारी होते ही चैनल पर सूचना।" />
+
+  <h2 id="pad">पद, आयु और विभाग</h2>
+  <div class="table-wrap"><table class="posts">
+    <thead><tr><th>पद और विभाग</th><th data-num>रिक्तियाँ · आयु</th></tr></thead>
+    <tbody>
+      {CONSTABLE_POSTS.map(([p, d, n, a]) => <tr><td><b>{p}</b><small class="dep">{d}</small></td><td class="pn"><b>{n}</b><small>{a} वर्ष</small></td></tr>)}
+      <tr><td><b>कुल</b></td><td class="pn"><b>{total}</b></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>वेतन:</b> सभी पदों पर ₹21,700–69,100 (लेवल 3)।</li>
+    <li><b>आयु:</b> 1 जुलाई 2026 को गिनी जाएगी। उत्तराखंड के SC, ST, OBC को 5 वर्ष, उत्तराखंड के दिव्यांगों को 10 वर्ष और स्वतंत्रता संग्राम सेनानी के आश्रितों को 5 वर्ष की छूट। 1 जुलाई 2026 तक 3 वर्ष की नियमित सेवा वाले होमगार्ड को पुलिस और PAC/IRB आरक्षी पदों पर 5 वर्ष की छूट। वन आरक्षी और स्पेशल टाइगर गार्ड्स की आयु पहले 18 से 25 वर्ष थी, 4 दिसंबर के संशोधन से 18 से 28 वर्ष हुई।</li>
+    <li><b>योग्यता:</b> इंटरमीडिएट (12वीं) या समकक्ष। उत्तराखंड का मूल या स्थायी निवास प्रमाणपत्र और राज्य के किसी सेवायोजन कार्यालय में आवेदन की अंतिम तिथि तक पंजीकरण ज़रूरी। प्रादेशिक सेना में 2 वर्ष की सेवा या NCC "बी" या "सी" प्रमाणपत्र पर अधिमान।</li>
+    <li><b>शुल्क:</b> अनारक्षित और उत्तराखंड OBC ₹300; उत्तराखंड SC, ST, EWS और दिव्यांग ₹150; अनाथ ₹0।</li>
+    <li><b>क्षैतिज आरक्षण:</b> उत्तराखंड की महिला 30%, राज्य आंदोलनकारी या उनके आश्रित 10%, पूर्व सैनिक 5%, अनाथ 5%, कुशल खिलाड़ी 4% और स्वतंत्रता संग्राम सेनानी के आश्रित 2%। पुलिस और PAC/IRB आरक्षी में होमगार्ड के लिए भी पद आरक्षित हैं। पदवार संख्या विज्ञापन के पेज 2 से 15 में है।</li>
+    <li><b>बॉन्ड:</b> पुलिस, PAC/IRB और फायरमैन पदों पर चयनित अभ्यर्थी को प्रशिक्षण शुरू होने से 5 वर्ष तक सेवा करने का बंधपत्र देना होगा। पहले छोड़ने पर प्रशिक्षण का खर्च और स्टाइपेंड लौटाना होगा।</li>
+  </ul>
+
+  <h2 id="tithi">महत्वपूर्ण तिथियाँ</h2>
+  <ol class="tl">
+    <li><b>17 नवंबर 2026</b>विज्ञापन प्रकाशित</li>
+    <li><b>4 दिसंबर 2026</b>संशोधन: नई तिथियाँ, वन आरक्षी और टाइगर गार्ड्स की आयु 18–28 वर्ष</li>
+    <li><b>8 दिसंबर 2026</b>ऑनलाइन आवेदन शुरू</li>
+    <li><b>30 दिसंबर 2026</b>आवेदन की अंतिम तिथि</li>
+    <li><b>31 दिसंबर 2026 से 2 जनवरी 2027</b>आवेदन में सुधार</li>
+    <li><b>4 अप्रैल 2027</b>लिखित परीक्षा (अनंतिम), उससे पहले फिजिकल</li>
+  </ol>
+
+  <h2 id="chayan">चयन प्रक्रिया और परीक्षा पैटर्न</h2>
+  <div class="st2">
+    <div><span>1</span><b>शारीरिक मानक और दक्षता परीक्षा (100 अंक)</b><p>पहले लंबाई और सीने की नाप, फिर दक्षता परीक्षा। हर इवेंट में न्यूनतम अंक लाना ज़रूरी है, किसी एक में भी चूके तो बाहर। पर्वतीय क्षेत्र और ST के अभ्यर्थी छूट के लिए प्रमाणपत्र आवेदन में अपलोड करें और फिजिकल के समय साथ लाएँ।</p></div>
+    <div><span>2</span><b>लिखित परीक्षा (100 अंक, 2 घंटे)</b><p>ऑफ़लाइन OMR, वस्तुनिष्ठ बहुविकल्पीय, प्रश्न इंटरमीडिएट स्तर के। गलत उत्तर पर <b>¼ अंक</b> कटेगा, खाली छोड़ने पर नहीं। न्यूनतम अर्हक अंक: अनारक्षित, EWS, OBC <b>45%</b> और SC, ST <b>35%</b>।</p></div>
+    <div><span>3</span><b>अंतिम मेरिट</b><p>फिजिकल के अंकों का <b>25%</b> और लिखित परीक्षा का <b>75%</b> भारांश जोड़कर अंतिम सूची। बराबर अंक होने पर लिखित में ज़्यादा अंक वाला, फिर आयु में बड़ा ऊपर। इसके बाद मेडिकल: एक आँख 6/6 और दूसरी 6/9 से कम नहीं, रंग-अंधता, नॉक-नी, फ़्लैट फ़ुट, वेरिकोज़ वेन आदि नहीं होने चाहिए।</p></div>
+  </div>
+  <div class="box">
+    <b>पाठ्यक्रम:</b> विज्ञापन के अनुसार "परीक्षा के पाठ्यक्रम की सूचना पृथक से दी जाएगी"। आयोग जैसे ही पाठ्यक्रम जारी करेगा, यह पेज उसी के अनुसार अपडेट होगा। लिखित परीक्षा के 75% भारांश को देखते हुए फिजिकल के साथ उत्तराखंड GK और सामान्य हिंदी की तैयारी अभी से शुरू करें।
+  </div>
+
+  <h2 id="lambai">लंबाई और सीना (शारीरिक मानक)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>पद</th><th>पुरुष लंबाई (सेमी)</th><th>पुरुष सीना (सेमी)</th><th>महिला लंबाई (सेमी)</th></tr></thead>
+    <tbody>
+      <tr><td><b>पुलिस आरक्षी, PAC/IRB, बंदीरक्षक, सचिवालय रक्षक, आबकारी सिपाही, परिवहन आरक्षी</b></td><td>सामान्य, SC, OBC 165 · ST 157.5 · पर्वतीय 160</td><td>बिना फुलाए 78.8, फुलाकर 83.8 · ST, पर्वतीय 76.5 और 81.5</td><td>सामान्य, SC, OBC 152 · ST, पर्वतीय 147</td></tr>
+      <tr><td><b>फायरमैन</b></td><td>165 · ST 157.5 · पर्वतीय 160</td><td>बिना फुलाए 78.8, फुलाकर 84.3 · ST, पर्वतीय 76.5 और 82</td><td>152 · ST, पर्वतीय 147</td></tr>
+      <tr><td><b>वन आरक्षी, स्पेशल टाइगर गार्ड्स</b></td><td>सामान्य, SC, OBC 163 · ST, पर्वतीय 152</td><td>बिना फुलाए 78.8, फुलाकर 83.8 · ST, पर्वतीय 76.5 और 81.5</td><td>सामान्य, SC, OBC 150 · ST, पर्वतीय 145</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">महिला अभ्यर्थियों का न्यूनतम वज़न सभी पदों पर 45 किग्रा। महिलाओं के लिए सीने की नाप नहीं।</p>
+
+  <h2 id="daud">दौड़ और फिजिकल के अंक (पुलिस आरक्षी और समान पद)</h2>
+  <p>यह तालिका पुलिस आरक्षी, PAC/IRB, बंदीरक्षक, सचिवालय रक्षक, आबकारी सिपाही और परिवहन आरक्षी पर लागू है। पुरुषों के 4 इवेंट और महिलाओं के 4 इवेंट मिलाकर 100 अंक।</p>
+  <div class="table-wrap"><table class="pet">
+    <thead><tr><th>इवेंट</th><th>पुरुष (न्यूनतम से पूरे अंक तक)</th><th>महिला (न्यूनतम से पूरे अंक तक)</th></tr></thead>
+    <tbody>
+      <tr><td><b>क्रिकेट बॉल थ्रो</b> (20 अंक)</td><td>50 मीटर पर 10 अंक, 70 मीटर या अधिक पर 20</td><td>16 मीटर पर 10 अंक, 32 मीटर या अधिक पर 20</td></tr>
+      <tr><td><b>लंबी कूद</b> (20 अंक)</td><td>13 फ़ीट पर 10 अंक, 18 फ़ीट या अधिक पर 20</td><td>8 फ़ीट पर 10 अंक, 13 फ़ीट या अधिक पर 20</td></tr>
+      <tr><td><b>चिनिंग अप</b> (20 अंक)</td><td>5 बार पर 10 अंक, 10 बार पर 20</td><td>नहीं</td></tr>
+      <tr><td><b>दौड़ व चाल</b></td><td><b>5 किमी</b>, 40 अंक: 32 से 34 मिनट में 24 अंक, 21:00 से 23:59 में पूरे 40</td><td><b>2 किमी</b>, 30 अंक: 15 से 17 मिनट में 15 अंक, 10:00 से 10:59 में पूरे 30</td></tr>
+      <tr><td><b>शटल रेस 25×4 मीटर</b></td><td>नहीं</td><td>30 सेकंड पर 15 अंक, 26 सेकंड पर पूरे 30</td></tr>
+    </tbody>
+  </table></div>
+  <div class="two">
+    <div class="box2"><b>फायरमैन में अलग</b><p>5 किमी की जगह <b>90 मीटर दौड़ वज़न उठाकर</b> (पुरुष 65 किग्रा, महिला 45 किग्रा): 65 से 69 सेकंड पर 10 अंक, 40 से 44 सेकंड पर 20। साथ में <b>रस्सी चढ़ना</b> (120 सेकंड): पुरुष 10 फ़ीट पर 10 अंक, 20 फ़ीट पर 20; महिला 8 फ़ीट पर 5, 18 फ़ीट पर 10। बॉल थ्रो, लंबी कूद, चिनिंग अप और महिला शटल रेस पुलिस जैसे ही।</p></div>
+    <div class="box2"><b>वन आरक्षी, टाइगर गार्ड्स में अलग</b><p>दौड़ व चाल पुरुषों के लिए <b>25 किमी, 4 घंटे में</b> (40 पूर्णांक) और महिलाओं के लिए <b>14 किमी, अधिकतम 4 घंटे में</b> (30 पूर्णांक)। बाकी इवेंट पुलिस जैसे।</p></div>
+  </div>
+
+  <h2 id="taiyari">लिखित परीक्षा की तैयारी</h2>
+  <p>पाठ्यक्रम आने तक इन पेजों से शुरुआत करें। UKSSSC की परीक्षाओं में उत्तराखंड से जुड़े प्रश्न हर बार बड़ी संख्या में आते हैं।</p>
+  <div class="gk">
+    {gk.map((g) => <a href={g.href}><strong>{g.t}</strong><small>{g.d}</small><span>पढ़ें →</span></a>)}
+  </div>
+
+  <h2 id="faq">सवाल-जवाब</h2>
+  {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+  <div class="note">पद, आयु, योग्यता, शुल्क और शारीरिक मानक उत्तराखंड अधीनस्थ सेवा चयन आयोग के विज्ञापन 84/2026 (17 नवंबर 2026) और संशोधन पत्रांक 2903 (4 दिसंबर 2026) से। आवेदन से पहले मूल विज्ञापन ज़रूर पढ़ें: <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a>। दूसरी भर्तियाँ: <a href="/exams/uttarakhand-police-si/">पुलिस SI 2026</a> · <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a> · सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a></div>
+</Base>
+
+<style>
+  .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .ph { padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #b45309 0%, #7c2d12 45%, #1c0f08 100%); box-shadow: 0 10px 30px rgba(124, 45, 18, .3); }
+  .pk { margin: 0; font-size: .8rem; font-weight: 700; color: #fed7aa; }
+  .ph h1 { color: #fff; margin: 6px 0 14px; line-height: 1.25; }
+  .ph h1 span { display: block; font-size: 1.02rem; color: #fde68a; font-weight: 600; }
+  .pstat { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .pstat div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 14px; padding: 10px 12px; }
+  .pstat b { display: block; font-size: 1.25rem; color: #fde68a; }
+  .pstat small { color: #ffedd5; font-size: .8rem; }
+  .tl { list-style: none; padding: 0 0 0 18px; margin: 10px 0 20px; border-left: 3px solid #b45309; }
+  .tl li { position: relative; padding: 6px 0 10px 14px; }
+  .tl li::before { content: ''; position: absolute; left: -26px; top: 10px; width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid #b45309; }
+  .tl b { display: block; color: #7c2d12; }
+  .st2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+  .st2 div { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 12px 50px; }
+  .st2 span { position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: #b45309; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  .st2 p { margin: 4px 0 0; font-size: .9rem; line-height: 1.55; }
+  .box { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: #fffbeb; border-left: 5px solid #f59e0b; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 12px 0 20px; }
+  .box2 { padding: 12px 14px; border-radius: 12px; background: #fff7ed; border: 1px solid #fed7aa; }
+  .box2 p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; }
+  .pet td:first-child { white-space: nowrap; }
+  .posts { width: 100%; }
+  .dep { display: block; color: var(--muted); font-size: .82rem; }
+  .pn { text-align: right; white-space: nowrap; }
+  .pn small { display: block; color: var(--muted); font-size: .8rem; }
+  .gk { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 10px 0 22px; }
+  .gk a { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: inherit; transition: transform .15s, border-color .15s; }
+  .gk a:hover { transform: translateY(-2px); border-color: #b45309; }
+  .gk strong { color: #7c2d12; }
+  .gk small { color: var(--muted); font-size: .86rem; }
+  .gk span { margin-top: auto; font-size: .84rem; font-weight: 700; color: #b45309; }
+  h2[id] { scroll-margin-top: 130px; }
+  .apply { margin: 16px 0 6px; padding: 14px 16px; border-radius: 16px; background: #fff7ed; border: 1px solid #fed7aa; }
+  .apply .ah { margin: 0 0 10px; font-weight: 700; color: #7c2d12; }
+  .ab { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+  .btn { display: flex; flex-direction: column; padding: 10px 14px; border-radius: 12px; background: #fff; border: 1px solid #fdba74; color: #7c2d12; font-weight: 700; text-decoration: none; }
+  .btn small { font-weight: 400; font-size: .8rem; color: var(--muted); }
+  .btn.pri { background: #b45309; border-color: #b45309; color: #fff; }
+  .btn.pri small { color: #ffedd5; }
+  .apply .as { margin: 10px 0 0; padding-left: 18px; font-size: .9rem; }
+  .fq { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 6px; background: var(--card); }
+  .fq summary { cursor: pointer; font-weight: 600; }
+  .fq p { margin: 6px 0 0; }
+</style>

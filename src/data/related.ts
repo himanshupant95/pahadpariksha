@@ -26,10 +26,12 @@ const L: Record<string, string> = {
   '/exams/uksssc-snatak-star-2026/': 'UKSSSC स्नातक स्तरीय भर्ती 2026', '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/': 'UKSSSC स्नातक स्तर 2026: आवेदन कैसे करें', '/gk/uttarakhand-shiksha/': 'उत्तराखंड में शिक्षा: संस्थान और पहलें', '/gk/uttarakhand-vibhutiyan/': 'उत्तराखंड की प्रमुख विभूतियाँ', '/hindi/': 'सामान्य हिंदी: सभी अध्याय', '/hindi/sandhi/': 'संधि और संधि-विच्छेद', '/hindi/samas/': 'समास और समास-विग्रह', '/hindi/vartani-vakya-shuddhi/': 'वर्तनी और वाक्य-शुद्धि', '/hindi/muhavare-lokoktiyan/': 'मुहावरे और लोकोक्तियाँ', '/hindi/shabd-bhandar/': 'शब्द-भंडार: तत्सम, तद्भव, पर्याय, विलोम', '/hindi/shabd-sanrachna/': 'संज्ञा से क्रिया तक, उपसर्ग और प्रत्यय', '/hindi/varn-vichar/': 'हिंदी भाषा, देवनागरी और वर्ण-विचार', '/hindi/vakya-parichay/': 'वाक्य परिचय', '/hindi/patra-lekhan/': 'पत्र-लेखन और कार्यालयी हिंदी', '/hindi/jansanchar-computer/': 'जनसंचार और हिंदी में कंप्यूटर',
   '/gk/uttarakhand-yojanayen/': 'उत्तराखंड की योजनाएँ', '/gk/uttarakhand-arthvyavastha/': 'अर्थव्यवस्था और GI टैग', '/gk/uttarakhand-maps/': 'उत्तराखंड के नक्शे',
   '/pyq/': 'पिछले प्रश्नपत्र (आधिकारिक कुंजी)', '/quiz/': 'सभी क्विज़', '/current-affairs/': 'रोज़ का करेंट अफेयर्स', '/current-affairs/national/': 'साप्ताहिक राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स',
+  '/exams/uttarakhand-police-constable/': 'उत्तराखंड पुलिस कांस्टेबल भर्ती 2026', '/exams/uttarakhand-police-si/': 'उत्तराखंड पुलिस SI भर्ती 2026',
   '/exams/': 'UKSSSC / UKPSC परीक्षाएँ', '/notices/': 'ताज़ा सूचनाएँ और एडमिट कार्ड', '/methodology/': 'हम सामग्री कैसे जाँचते हैं',
   '/tools/nali-calculator/': 'नाली-बीघा भूमि कैलकुलेटर',
 };
 const M: Record<string, string[]> = {
+  '/exams/uttarakhand-police-constable/': ['/exams/uttarakhand-police-si/', '/gk/districts/', '/hindi/', '/current-affairs/', '/exams/calendar/'],
   '/geography/population-settlement/': ['/polity/contemporary-governance/', '/polity/urban-local-bodies/', '/gk/uttarakhand-tulnatmak-talikayen/', '/geography/agriculture-land-use/', '/gk/districts/'],
   '/geography/agriculture-land-use/': ['/geography/soils-vegetation/', '/geography/resources-industries/', '/gk/uttarakhand-arthvyavastha/', '/polity/land-revenue-system/', '/geography/population-settlement/'],
   '/geography/disasters-environment/': ['/polity/contemporary-governance/', '/polity/administrative-structure/', '/geography/climate/', '/geography/glaciers/', '/geography/himalaya-formation-geology/', '/gk/uttarakhand-vibhutiyan/'],

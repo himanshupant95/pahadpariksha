@@ -13,6 +13,23 @@ export const SI_POSTS: [string, string, number][] = [
   ['उप आबकारी निरीक्षक', 'आबकारी विभाग', 2],
 ];
 
+// UKSSSC Advt. 84/उ0अ0से0च0आ0/2026 (17 Nov 2026): uniformed sipahi (group "ग"). Read from the official PDF
+// (ukssscrecruitment.in/PDF_Documents/Adv_84.pdf, 36 scanned pages) and corrigendum 2903 (4 Dec 2026), on 14 Dec 2026.
+// [post, department, vacancies, age on 1 Jul 2026, physical group (see the page)]
+export const CONSTABLE_POSTS: [string, string, number, string, string][] = [
+  ['आरक्षी नागरिक पुलिस (पुरुष)', 'उत्तराखंड पुलिस', 464, '18–25', 'police'],
+  ['आरक्षी PAC/IRB (पुरुष)', 'उत्तराखंड पुलिस', 284, '18–25', 'police'],
+  ['आरक्षी नागरिक पुलिस (महिला)', 'उत्तराखंड पुलिस', 238, '18–25', 'police'],
+  ['फायरमैन (अग्निशामक) (पुरुष/महिला)', 'उत्तराखंड पुलिस', 201, '18–25', 'fire'],
+  ['वन आरक्षी', 'वन विभाग', 171, '18–28', 'forest'],
+  ['स्पेशल टाइगर गार्ड्स', 'वन विभाग', 75, '18–28', 'forest'],
+  ['बंदीरक्षक', 'कारागार प्रशासन एवं सुधार सेवा', 117, '21–35', 'police'],
+  ['महिला बंदीरक्षक', 'कारागार प्रशासन एवं सुधार सेवा', 27, '21–35', 'police'],
+  ['सचिवालय रक्षक', 'सचिवालय प्रशासन', 54, '18–30', 'police'],
+  ['आबकारी सिपाही', 'आबकारी विभाग', 45, '18–35', 'police'],
+  ['परिवहन आरक्षी', 'परिवहन विभाग', 18, '18–30', 'police'],
+];
+
 // UKSSSC Advt. 87/UKSSSC/2026 (1 Dec 2026): graduate-level group "ग" posts. Read from the official PDF, 1 Dec 2026.
 // [post, department, vacancies, pay, age]
 export const GRAD_POSTS: [string, string, number, string, string][] = [
