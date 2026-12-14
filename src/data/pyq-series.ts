@@ -35,7 +35,7 @@ const TAG2G: Record<string, GroupId> = {
 const ISO: Record<string, string> = {
   'upper-pcs-2026': '2026-11-29', 'hc-aro-2025': '2026-05-19', 'aps-2024-main': '2026-03-14', 'dso-2025': '2025-11-02',
   'sec-ro-2024-main': '2025-09-25', 'ag-ro-aro-2024': '2025-07-27', 'upper-pcs-2025-pre': '2025-06-29',
-  'acf-fro-2025': '2025-05-18', 'sec-ro-2024-pre': '2025-05-04',
+  'acf-fro-2025': '2025-05-18', 'sec-ro-2024-pre': '2025-05-04', 'patwari-lekhpal-2022': '2023-02-12',
 };
 
 export interface Src { slug: string; short: string; date: string; iso: string; href: string; official: boolean; keyNote: string }
