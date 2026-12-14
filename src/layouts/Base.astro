@@ -143,7 +143,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
           <strong class="f-brand notranslate" translate="no">{SITE.name} <span>· {SITE.nameEn}</span></strong>
           <p>Free Hindi-medium preparation for UKSSSC, UKPSC and other Uttarakhand government exams.</p>
           <p class="f-hi">UKSSSC, UKPSC और उत्तराखंड की अन्य भर्ती परीक्षाओं के लिए मुफ्त अध्ययन सामग्री।</p>
-          <p class="f-social" aria-label="Pahad Pariksha on social media">{SITE.social.map((s) => <a class={`fs-${s.key}`} href={s.href} rel="noopener me" target="_blank">{s.label}<span class="sr-h"> @pahadpariksha</span></a>)}</p>
+          <p class="f-social" aria-label="Pahad Pariksha on social media">{SITE.social.map((s) => <a href={s.href} rel="noopener me" target="_blank" title={`${s.label}: @pahadpariksha`} aria-label={`${s.label} पर पहाड़ परीक्षा`} style={`--b:${s.color}`}><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d={s.icon} /></svg></a>)}</p>
         </div>
         <div>
           <strong>Explore <span>· देखें</span></strong>
@@ -340,13 +340,9 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
   @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
   .site-footer strong { color: #fff; }
-  .f-social { display: flex; flex-wrap: wrap; gap: 8px; }
-  .f-social a { display: inline-flex; align-items: center; padding: 5px 14px; border-radius: 999px; border: 1px solid #44403c; color: #fff; font-weight: 600; font-size: .88rem; }
-  .f-social a:hover { border-color: #bbf7d0; }
-  .f-social .fs-telegram { background: #229ed9; border-color: #229ed9; }
-  .f-social .fs-facebook { background: #1877f2; border-color: #1877f2; }
-  .f-social .fs-pinterest { background: #e60023; border-color: #e60023; }
-  .f-social .sr-h { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .f-social { display: flex; gap: 16px; align-items: center; margin-top: 4px; }
+  .f-social a { display: inline-flex; color: var(--b); line-height: 0; border-radius: 50%; background: #fff; transition: transform .15s ease, box-shadow .15s ease; }
+  .f-social a:hover, .f-social a:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 3px rgb(255 255 255 / .18); }
   .site-footer strong span, .footer-grid li a span { color: #a8a29e; font-weight: 400; font-size: .85em; }
   .f-brand { font-size: 1.05rem; }
   .f-hi { color: #a8a29e; font-size: .88rem; }
