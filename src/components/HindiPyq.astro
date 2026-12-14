@@ -1,0 +1,34 @@
+---
+// PYQs from real UKPSC/UKSSSC papers for one General Hindi chapter. Data: src/data/pyq-hindi.json.
+import DATA from '../data/pyq-hindi.json';
+interface Props { ch: string }
+const { ch } = Astro.props;
+const S = DATA.sources as Record<string, { short: string; by: string; key: string; href: string }>;
+const qs = DATA.questions.filter((q) => q.ch === ch);
+const L = ['a', 'b', 'c', 'd'];
+---
+{qs.length > 0 && (
+  <section id="pyq" class="hpyq">
+    <h2>पिछली परीक्षाओं में पूछे गए प्रश्न ({qs.length})</h2>
+    <p class="hpyq-n">असली प्रश्नपत्रों से, आयोग की उत्तर कुंजी के अनुसार। पहले ख़ुद सोचें, फिर उत्तर खोलें। <a href="/pyq/hindi/">सामान्य हिंदी के सभी PYQ →</a></p>
+    <ol>
+      {qs.map((q) => (
+        <li>
+          <p class="hq">{q.q} <small>({S[q.src].by} {S[q.src].short}, प्र. {q.n})</small></p>
+          <ol class="ho" type="a">{q.o.map((o) => <li>{o}</li>)}</ol>
+          <details><summary>उत्तर देखें</summary><p><b>({L[q.a]}) {q.o[q.a]}</b>: {q.e}</p></details>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+<style>
+  .hpyq { margin: 28px 0; padding: 14px 18px; border: 1px solid #fde68a; background: #fffbeb; border-radius: 14px; }
+  .hpyq h2 { margin-top: 0; }
+  .hpyq-n { font-size: .92rem; color: #57534e; }
+  .hpyq > ol > li { margin: 12px 0; }
+  .hq { font-weight: 600; margin: 0 0 4px; }
+  .hq small { font-weight: 400; color: #78716c; }
+  .ho { margin: 2px 0 6px 1.2em; padding: 0; }
+  .hpyq details summary { cursor: pointer; color: #92400e; font-weight: 600; }
+</style>

@@ -38,6 +38,7 @@ const schema: Record<string, unknown>[] = [
     { '@type': 'ListItem', position: 3, name: me.title, item: url } ] },
 ];
 if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+import HindiPyq from '../components/HindiPyq.astro';
 ---
 <Base title={p.title} description={p.description} ogType="article" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>सामान्य हिंदी</a> › <span class="notranslate" translate="no">{me.title}</span></nav>
@@ -75,6 +76,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       </section>
 
       <slot />
+      <HindiPyq ch={p.slug} />
       </div>
 
       {p.faq && p.faq.length > 0 && (
