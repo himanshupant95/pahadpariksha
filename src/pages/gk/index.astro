@@ -60,41 +60,87 @@ const nf = (n: number) => n.toLocaleString('en-IN');
 const den = (r: { pop: number; area: number }) => Math.round(r.pop / r.area);
 const byDen = [...CENSUS].sort((a, b) => den(b) - den(a));
 const top = (a: typeof CENSUS) => a[0], low = (a: typeof CENSUS) => a[a.length - 1];
-const factSheet: { h: string, id: string, rows: [string, string][] }[] = [
-  { h: 'गठन और प्रशासन', id: 'gathan', rows: [
+const wm = (path: string) => `https://upload.wikimedia.org/wikipedia/commons/thumb/${path}/960px-${path.split('/').pop()}`;
+const cm = (file: string) => `https://commons.wikimedia.org/wiki/File:${file}`;
+type Pic = { src: string; alt: string; by: string; url: string };
+const factSheet: { h: string; id: string; icon: string; pic?: Pic; rows: [string, string][] }[] = [
+  { h: 'गठन और प्रशासन', id: 'gathan', icon: '🏛️',
+    pic: { src: wm('2/20/Panorama_of_Himalayas_from_Ranikhet.jpg'), alt: 'रानीखेत से दिखती हिमालय की बर्फ़ीली चोटियाँ', by: 'Harshit SR, CC BY-SA 4.0', url: cm('Panorama_of_Himalayas_from_Ranikhet.jpg') },
+    rows: [
     ['राज्य गठन', '9 नवंबर 2000, भारत का 27वाँ राज्य'],
+    ['गठन का क़ानून', 'उत्तर प्रदेश पुनर्गठन अधिनियम 2000'],
     ['पुराना नाम', 'उत्तरांचल, 1 जनवरी 2007 से उत्तराखंड'],
-    ['राजधानी', 'देहरादून, ग्रीष्मकालीन राजधानी गैरसैंण (भराड़ीसैंण), 2020 से'],
+    ['राजधानी', 'देहरादून, ग्रीष्मकालीन राजधानी गैरसैंण (भराड़ीसैंण) 2020 से'],
     ['ज़िले और मंडल', '13 ज़िले, 2 मंडल: गढ़वाल (7, मुख्यालय पौड़ी) और कुमाऊँ (6, मुख्यालय नैनीताल)'],
+    ['सबसे नए ज़िले (1997)', 'रुद्रप्रयाग, बागेश्वर और चंपावत'],
     ['उच्च न्यायालय', 'नैनीताल'],
     ['विधानमंडल', 'एक सदन (विधानसभा), 70 सीटें: 13 अनुसूचित जाति, 2 अनुसूचित जनजाति (चकराता, नानकमत्ता)'],
     ['संसद में सीटें', 'लोकसभा 5, राज्यसभा 3'],
     ['राजभाषा', 'हिंदी, द्वितीय राजभाषा संस्कृत (2010)'],
+    ['समान नागरिक संहिता (UCC)', 'लागू करने वाला देश का पहला राज्य, 27 जनवरी 2025 से'],
   ] },
-  { h: 'पहले पदाधिकारी', id: 'pehle', rows: [
+  { h: 'पहले पदाधिकारी', id: 'pehle', icon: '🥇', rows: [
     ['पहले राज्यपाल', 'सुरजीत सिंह बरनाला'],
     ['पहले मुख्यमंत्री', 'नित्यानंद स्वामी (अंतरिम सरकार)'],
     ['पहले निर्वाचित मुख्यमंत्री', 'नारायण दत्त तिवारी (2002)'],
     ['उच्च न्यायालय के पहले मुख्य न्यायाधीश', 'ए.ए. देसाई'],
     ['पहली महिला मुख्य सचिव', 'राधा रतूड़ी (2024)'],
     ['पहली महिला पुलिस महानिदेशक', 'कंचन चौधरी भट्टाचार्य'],
+    ['पहली महिला राज्यसभा सांसद', 'मनोरमा डोबरियाल शर्मा (2014)'],
+    ['राज्य से पहले थलसेना अध्यक्ष', 'जनरल बिपिन चंद्र जोशी (1993)'],
   ] },
-  { h: 'भूगोल', id: 'bhugol', rows: [
+  { h: 'भूगोल और पर्वत', id: 'bhugol', icon: '🏔️',
+    pic: { src: wm('c/c6/Kamet_Closeup.jpg'), alt: 'कामेट चोटी, उत्तराखंड की दूसरी सबसे ऊँची चोटी', by: 'Rohit Gosain, CC BY-SA 4.0', url: cm('Kamet_Closeup.jpg') },
+    rows: [
     ['क्षेत्रफल', `${nf(STATE_2011.area)} वर्ग किमी, लगभग 86% पर्वतीय`],
+    ['अक्षांश', '28°43′ से 31°27′ उत्तर'],
+    ['देशांतर', '77°34′ से 81°02′ पूर्व'],
+    ['पूर्व से पश्चिम लंबाई', 'लगभग 358 किमी'],
+    ['उत्तर से दक्षिण चौड़ाई', 'लगभग 320 किमी'],
     ['अंतरराष्ट्रीय सीमा', 'उत्तर में चीन (तिब्बत), पूर्व में नेपाल'],
-    ['सबसे ऊँची चोटी', 'नंदा देवी (7,816 मी), दूसरी कामेट (7,756 मी), दोनों चमोली में'],
-    ['गंगा का नामकरण', 'देवप्रयाग में भागीरथी और अलकनंदा के संगम से'],
-    ['सबसे बड़ा हिमनद', 'गंगोत्री (भागीरथी का स्रोत, उद्गम गोमुख)'],
-    ['सबसे ऊँचा बाँध', 'टिहरी बाँध, भागीरथी नदी पर'],
-    ['वन आवरण', '45.44% (ISFR 2023)'],
-    ['पहला राष्ट्रीय उद्यान', 'कॉर्बेट (1936, तब हेली नेशनल पार्क), भारत का भी पहला'],
-    ['यूनेस्को विश्व धरोहर', 'नंदा देवी और फूलों की घाटी राष्ट्रीय उद्यान'],
+    ['सबसे ऊँची चोटी', 'नंदा देवी (7,816 मी), चमोली'],
+    ['दूसरी सबसे ऊँची चोटी', 'कामेट (7,756 मी), चमोली'],
+    ['रहस्य झील', 'रूपकुंड (चमोली), यहाँ मानव कंकाल मिले'],
+    ['लिपुलेख दर्रा', 'पिथौरागढ़, भारत-चीन सीमा पर कैलाश मानसरोवर यात्रा का मार्ग'],
+    ['देश का पहला गाँव', 'माणा (चमोली), बदरीनाथ के पास'],
   ] },
-  { h: 'जनसंख्या (जनगणना 2011)', id: 'jansankhya', rows: [
+  { h: 'नदियाँ, हिमनद और बाँध', id: 'nadi', icon: '🌊',
+    pic: { src: wm('e/ee/Devprayag_Confluence_Oct_2019.jpg'), alt: 'देवप्रयाग में अलकनंदा और भागीरथी का संगम, जहाँ से गंगा बनती है', by: 'Ashishjalan8, CC BY-SA 4.0', url: cm('Devprayag_Confluence_Oct_2019.jpg') },
+    rows: [
+    ['गंगा का नामकरण', 'देवप्रयाग में भागीरथी और अलकनंदा के संगम से'],
+    ['पंच प्रयाग', 'विष्णुप्रयाग, नंदप्रयाग, कर्णप्रयाग, रुद्रप्रयाग, देवप्रयाग, सभी अलकनंदा पर'],
+    ['सबसे बड़ा हिमनद', 'गंगोत्री, लगभग 30 किमी लंबा'],
+    ['भागीरथी का उद्गम', 'गोमुख, गंगोत्री हिमनद का मुहाना'],
+    ['अलकनंदा का उद्गम', 'सतोपंथ और भागीरथ खरक हिमनद'],
+    ['मंदाकिनी का उद्गम', 'चोराबाड़ी हिमनद'],
+    ['पिंडर का उद्गम', 'पिंडारी हिमनद (बागेश्वर)'],
+    ['सबसे लंबी नदी', 'काली (शारदा), UKPSC की उत्तर कुंजी के अनुसार'],
+    ['भारत-नेपाल सीमा', 'काली (महाकाली) नदी बनाती है'],
+    ['सबसे ऊँचा बाँध', 'टिहरी बाँध, भागीरथी पर, 260.5 मी, देश का भी सबसे ऊँचा'],
+  ] },
+  { h: 'वन और वन्यजीव', id: 'van', icon: '🌲',
+    pic: { src: wm('9/95/Elephants%40JimCorbettNationalParkIndia.jpg'), alt: 'जिम कॉर्बेट राष्ट्रीय उद्यान में एशियाई हाथी', by: 'Samarchauhan01, CC BY-SA 4.0', url: cm('Elephants@JimCorbettNationalParkIndia.jpg') },
+    rows: [
+    ['वन आवरण', '45.44% (ISFR 2023)'],
+    ['राष्ट्रीय उद्यान', '6'],
+    ['वन्यजीव अभयारण्य', '7'],
+    ['पहला राष्ट्रीय उद्यान', 'कॉर्बेट (1936, तब हेली नेशनल पार्क), भारत का भी पहला'],
+    ['टाइगर रिज़र्व', 'कॉर्बेट (1973) और राजाजी (2015)'],
+    ['सबसे बड़ा राष्ट्रीय उद्यान', 'गंगोत्री'],
+    ['सबसे छोटा राष्ट्रीय उद्यान', 'फूलों की घाटी, फ्रैंक स्माइद ने 1931 में दुनिया को परिचित कराया'],
+    ['यूनेस्को विश्व धरोहर', 'नंदा देवी और फूलों की घाटी राष्ट्रीय उद्यान'],
+    ['पहला रामसर स्थल', 'आसन संरक्षण आरक्षित (देहरादून), 2020 में'],
+    ['चिपको आंदोलन', 'रैणी गाँव, 26 मार्च 1974, नेतृत्व गौरा देवी'],
+    ['मैती आंदोलन', '1995, ग्वालदम (चमोली), कल्याण सिंह रावत'],
+  ] },
+  { h: 'जनसंख्या (जनगणना 2011)', id: 'jansankhya', icon: '👥', rows: [
     ['कुल जनसंख्या', nf(STATE_2011.pop)],
     ['लिंगानुपात', `${STATE_2011.sr} महिलाएँ प्रति 1,000 पुरुष`],
     ['साक्षरता', `${STATE_2011.lit}%`],
     ['दशकीय वृद्धि (2001–11)', `${STATE_2011.gr}%`],
+    ['नगरीय जनसंख्या', '30.23%'],
+    ['अनुसूचित जाति', '18.76%'],
+    ['अनुसूचित जनजाति', '2.89%'],
     ['क्षेत्रफल में सबसे बड़ा ज़िला', top(by('area')).d],
     ['क्षेत्रफल में सबसे छोटा ज़िला', low(by('area')).d],
     ['सबसे अधिक जनसंख्या', top(by('pop')).d],
@@ -107,7 +153,39 @@ const factSheet: { h: string, id: string, rows: [string, string][] }[] = [
     ['सबसे कम साक्षरता', `${low(by('lit')).d} (${low(by('lit')).lit}%)`],
     ['जनसंख्या घटने वाले ज़िले', CENSUS.filter((r) => r.gr < 0).map((r) => r.d).join(' और ')],
   ] },
-  { h: 'राज्य प्रतीक', id: 'pratik', rows: [
+  { h: 'जनजाति, संस्कृति और तीर्थ', id: 'sanskriti', icon: '🪔',
+    pic: { src: wm('b/b3/Mana_Village%2C_Badrinath.jpg'), alt: 'बदरीनाथ के पास माणा गाँव', by: 'Yoginipatil, CC BY-SA 4.0', url: cm('Mana_Village,_Badrinath.jpg') },
+    rows: [
+    ['अनुसूचित जनजातियाँ', 'पाँच: थारू, जौनसारी, बुक्सा, भोटिया, राजी'],
+    ['सबसे बड़ी जनजाति', 'थारू'],
+    ['सबसे छोटी जनजाति', 'राजी'],
+    ['विशेष रूप से कमज़ोर जनजाति (PVTG)', 'राजी और बुक्सा'],
+    ['चार धाम', 'यमुनोत्री, गंगोत्री, केदारनाथ, बदरीनाथ'],
+    ['केदारनाथ', 'शिव के बारह ज्योतिर्लिंगों में से एक, पंच केदार में प्रथम'],
+    ['यूनेस्को अमूर्त धरोहर', 'रम्माण, सलूड़-डुंग्रा (चमोली), 2009'],
+    ['नंदा देवी राजजात', 'नौटी से होमकुंड तक लगभग 280 किमी की पैदल यात्रा'],
+    ['बग्वाल मेला', 'देवीधुरा (चंपावत)'],
+    ['उत्तरायणी मेला', 'बागेश्वर, सरयू और गोमती के संगम पर'],
+    ['हरेला', 'श्रावण का पर्व, राज्य का पर्यावरण पर्व'],
+    ['GI टैग', '29 उत्पाद'],
+  ] },
+  { h: 'इतिहास और राज्य आंदोलन', id: 'itihas', icon: '📜', rows: [
+    ['पौराणिक नाम', 'गढ़वाल केदारखंड, कुमाऊँ मानसखंड'],
+    ['अशोक का अभिलेख', 'कालसी (देहरादून)'],
+    ['कत्यूरी राजधानी', 'कार्तिकेयपुर'],
+    ['चंद वंश की राजधानी', 'चंपावत, फिर अल्मोड़ा (बालो कल्याण चंद, लगभग 1563)'],
+    ['परमार (पंवार) वंश', '52 गढ़ों को अजयपाल ने जोड़ा, राजधानी श्रीनगर'],
+    ['गोरखा शासन', 'कुमाऊँ पर 1790 से, गढ़वाल पर 1804 से, 1815 में अंत'],
+    ['कुली बेगार का अंत', '14 जनवरी 1921, बागेश्वर का उत्तरायणी मेला'],
+    ['पेशावर कांड', '23 अप्रैल 1930, नायक वीर चंद्र सिंह गढ़वाली'],
+    ['टिहरी रियासत का विलय', '1 अगस्त 1949'],
+    ['उत्तराखंड क्रांति दल', 'स्थापना जुलाई 1979'],
+    ['खटीमा और मसूरी गोलीकांड', '1 और 2 सितंबर 1994'],
+    ['रामपुर तिराहा कांड', '2 अक्टूबर 1994, मुज़फ़्फ़रनगर'],
+  ] },
+  { h: 'राज्य प्रतीक', id: 'pratik', icon: '🦚',
+    pic: { src: wm('4/43/Himalayan_Monal%2C_Chopta%2C_Uttarakhand.jpg'), alt: 'हिमालयी मोनाल, उत्तराखंड का राज्य पक्षी, चोपता', by: 'Anjan Kumar Kundu, CC BY 4.0', url: cm('Himalayan_Monal,_Chopta,_Uttarakhand.jpg') },
+    rows: [
     ['राज्य पशु', 'कस्तूरी मृग'],
     ['राज्य पक्षी', 'मोनाल'],
     ['राज्य वृक्ष', 'बुराँस'],
@@ -117,6 +195,8 @@ const factSheet: { h: string, id: string, rows: [string, string][] }[] = [
     ['राज्य खेल', 'फुटबॉल (2011)'],
   ] },
 ];
+// running fact number (1..100) across groups
+const factStart = factSheet.reduce<number[]>((acc, g, i) => (acc.push(i ? acc[i - 1] + factSheet[i - 1].rows.length : 1), acc), []);
 const factCount = factSheet.reduce((n, g) => n + g.rows.length, 0);
 
 const hubFaq = [
@@ -200,7 +280,7 @@ const TONE: Record<string, string> = {
 const SUBJ_TONE: Record<string, string> = { amber: 'amber', teal: 'teal', indigo: 'blue' };
 const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि में'], ['#raasta', 'परीक्षा का रास्ता'], ['#mukhya', 'मुख्य विषय'], ['#pathyakram', 'पाठ्यक्रम'], ['#pyq', 'PYQ'], ['#zile', '13 ज़िले'], ['#vishesh', 'विशेष विषय'], ['#update', 'ताज़ा'], ['#abhyas', 'अभ्यास'], ['#oneliner', 'वन-लाइनर'], ['#faq', 'FAQ']];
 ---
-<Base title="Uttarakhand GK in Hindi: उत्तराखंड सामान्य ज्ञान 2026" description="Uttarakhand GK in Hindi: इतिहास, भूगोल, जनसंख्या-पलायन, आपदाएँ, राजव्यवस्था, 13 ज़िले, योजनाएँ, वन-लाइनर, क्विज़ और पिछले प्रश्नपत्र। UKSSSC, UKPSC लोअर PCS के लिए।" schema={faqSchema} bleed>
+<Base title="Uttarakhand GK in Hindi: उत्तराखंड सामान्य ज्ञान 2026" description="Uttarakhand GK in Hindi: उत्तराखंड के 100 मुख्य तथ्य एक जगह, फिर इतिहास, भूगोल, राजव्यवस्था, 13 ज़िले, योजनाएँ, क्विज़ और UKPSC के असली प्रश्न।" schema={faqSchema} bleed>
   <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
 
   <section class="gh" aria-labelledby="gh-h">
@@ -228,18 +308,27 @@ const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि �
   <nav class="jump" aria-label="इस पेज पर"><div class="gw"><div class="jump-in">{jumpPlain.map(([h, l]) => <a href={h}>{l}</a>)}</div></div></nav>
 
   <div class="gw">
-    <section aria-labelledby="tathya">
+    <section aria-labelledby="tathya" class="tathya">
       <h2 id="tathya" class="dsp sec">उत्तराखंड एक दृष्टि में: {factCount} मुख्य तथ्य</h2>
       <p class="lead">राज्य का पूरा परिचय एक जगह, परीक्षा से पहले दोहराने के लिए। हर विषय का विस्तार नीचे के अध्यायों में है।</p>
+      <nav class="fs-jump" aria-label="तथ्यों के विषय">{factSheet.map((g) => <a href={`#tathya-${g.id}`}><span aria-hidden="true">{g.icon}</span> {g.h} <b>{g.rows.length}</b></a>)}</nav>
       <div class="fs">
-        {factSheet.map((g) => (
-          <table class="fst" id={`tathya-${g.id}`}>
-            <caption>{g.h}</caption>
-            <tbody>{g.rows.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
-          </table>
+        {factSheet.map((g, gi) => (
+          <article class="fsc" id={`tathya-${g.id}`} aria-labelledby={`fsh-${g.id}`}>
+            {g.pic && (
+              <figure class="fsp">
+                <img src={g.pic.src} alt={g.pic.alt} width="960" height="540" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                <figcaption><a href={g.pic.url} target="_blank" rel="noopener nofollow">चित्र: {g.pic.by}, विकिमीडिया कॉमन्स</a></figcaption>
+              </figure>
+            )}
+            <h3 id={`fsh-${g.id}`} class="fsh"><span aria-hidden="true">{g.icon}</span> {g.h}<small>तथ्य {factStart[gi]}–{factStart[gi] + g.rows.length - 1}</small></h3>
+            <table class="fst">
+              <tbody>{g.rows.map(([k, v], i) => <tr><td class="fn">{factStart[gi] + i}</td><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+            </table>
+          </article>
         ))}
       </div>
-      <p class="fs-src">स्रोत: जनगणना 2011 (अंतिम), भारतीय वन सर्वेक्षण ISFR 2023, उत्तराखंड सरकार के शासनादेश। ज़िलों की पूरी तुलना: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>, पहले पदाधिकारी: <a href="/gk/uttarakhand-pratham-sansthan-niti/">पहली बार, दिवस और संस्थान</a>।</p>
+      <p class="fs-src">स्रोत: जनगणना 2011 (अंतिम), भारतीय वन सर्वेक्षण ISFR 2023, UKPSC की आधिकारिक उत्तर कुंजियाँ और उत्तराखंड सरकार के शासनादेश। विस्तार: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>, <a href="/gk/uttarakhand-pratham-sansthan-niti/">पहली बार, दिवस और संस्थान</a>, <a href="/geography/">भूगोल</a>, <a href="/history/">इतिहास</a>।</p>
     </section>
 
     <section aria-labelledby="raasta">
@@ -432,13 +521,24 @@ const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि �
   .sec { font-size: clamp(1.8rem, 4.2vw, 2.5rem); line-height: 1.3; color: var(--deo); margin: 48px 0 6px; border: 0; padding: 0; }
   .lead { margin: 0 0 16px; color: var(--mut); }
   .h1en { display: block; font-size: .45em; letter-spacing: .02em; color: var(--geru); margin-top: 4px; }
-  .fs { columns: 2 380px; column-gap: 20px; }
-  .fst { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--glacier); border-radius: 12px; overflow: hidden; margin: 0 0 20px; break-inside: avoid; }
-  .fst caption { text-align: left; font-weight: 700; color: var(--deo); padding: 10px 12px 6px; }
-  .fst th, .fst td { text-align: left; vertical-align: top; padding: 8px 12px; border-top: 1px solid var(--glacier); font-size: .95rem; line-height: 1.5; }
-  .fst tr:first-child th, .fst tr:first-child td { border-top: 0; }
-  .fst th { width: 38%; font-weight: 600; color: var(--ink2); background: var(--snow); }
-  .fs-src { font-size: .85rem; color: var(--mut); margin: 0; }
+  .fs-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .fs-jump a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: #fff; border: 1px solid var(--glacier); color: var(--deo); text-decoration: none; font-size: .9rem; font-weight: 600; }
+  .fs-jump a b { font-size: .75rem; background: var(--glacier); border-radius: 999px; padding: 0 7px; }
+  .fs-jump a:hover { border-color: var(--deo); }
+  .fs { columns: 2 420px; column-gap: 20px; }
+  .fsc { break-inside: avoid; margin: 0 0 20px; display: block; background: #fff; border: 1px solid var(--glacier); border-radius: 16px; overflow: hidden; scroll-margin-top: 80px; box-shadow: 0 1px 3px rgb(15 59 44 / .06); }
+  .fsp { margin: 0; position: relative; aspect-ratio: 16 / 9; background: var(--glacier); }
+  .fsp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fsp figcaption { position: absolute; right: 0; bottom: 0; font-size: .68rem; line-height: 1.3; padding: 3px 8px; background: rgb(0 0 0 / .5); border-top-left-radius: 8px; }
+  .fsp figcaption a { color: #fff; text-decoration: none; }
+  .fsh { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0; padding: 14px 16px 8px; font-size: 1.15rem; color: var(--deo); }
+  .fsh small { margin-left: auto; font-size: .78rem; font-weight: 600; color: var(--mut); }
+  .fst { display: table; width: 100%; margin: 0; border-collapse: collapse; }
+  .fst th, .fst td { text-align: left; vertical-align: top; padding: 8px 12px; border: 0; border-top: 1px solid var(--glacier); font-size: .95rem; line-height: 1.5; }
+  .fst th { width: 40%; font-weight: 600; color: var(--ink2); }
+  .fst td.fn { width: 2.4em; padding-right: 0; color: var(--geru); font-weight: 700; font-variant-numeric: tabular-nums; font-size: .85rem; }
+  .fst tr:nth-child(even) { background: var(--snow); }
+  .fs-src { font-size: .85rem; color: var(--mut); margin: 14px 0 0; }
 
   /* exam paths */
   .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
