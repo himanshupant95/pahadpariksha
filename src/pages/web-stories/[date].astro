@@ -65,7 +65,7 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
   <title>{title}</title>
   <link rel="canonical" href={url} />
   <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1" />
-  <meta name="description" content={`${day} के उत्तराखंड करेंट अफेयर्स: ${pts.map((p) => p.tag).join(', ')}। UKSSSC और UKPSC परीक्षाओं के लिए तथ्य और अभ्यास प्रश्न, हिंदी में।`} />
+  <meta name="description" content={`${day} के उत्तराखंड करेंट अफेयर्स: ${pts.slice(0, 3).map((p) => p.tag).join(', ')}। UKSSSC, UKPSC के लिए तथ्य और अभ्यास प्रश्न।`} />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
   <script is:inline async src="https://cdn.ampproject.org/v0.js"></script>

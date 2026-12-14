@@ -16,7 +16,7 @@ const ics = `${SITE.url}/calendar.ics`;
 const webcal = ics.replace(/^https:/, 'webcal:');
 const gSub = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
 const title = 'UKSSSC और UKPSC परीक्षा कैलेंडर 2026-27: सभी तिथियाँ एक जगह';
-const description = 'उत्तराखंड की हर भर्ती की आवेदन शुरू, अंतिम तिथि, सुधार और परीक्षा तिथि एक कैलेंडर में। एक बार Google Calendar में जोड़ें, नई तिथियाँ अपने आप आती रहेंगी और एक दिन पहले फ़ोन पर रिमाइंडर मिलेगा।';
+const description = 'उत्तराखंड की हर भर्ती की आवेदन, अंतिम और परीक्षा तिथि एक कैलेंडर में। Google Calendar में जोड़ें, नई तिथियाँ और एक दिन पहले रिमाइंडर अपने आप मिलेंगे।';
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },

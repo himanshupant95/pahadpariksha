@@ -11,7 +11,7 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<Base title={`उत्तराखंड PYQ सीरीज़: UKPSC के ${STATS.total} प्रश्न विषयवार`} description={`UKPSC की ${STATS.papers} परीक्षाओं (Upper PCS 2002–2026, लोअर PCS, UDA/LDA, RO/ARO, APS, DSO, ACF और अन्य) के ${STATS.total} उत्तराखंड प्रश्न विषयवार: इतिहास, संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था, करेंट अफेयर्स। अभ्यास मोड और उत्तर सहित।`} schema={schema}>
+<Base title={`उत्तराखंड PYQ सीरीज़: UKPSC के ${STATS.total} प्रश्न विषयवार`} description={`UKPSC की ${STATS.papers} परीक्षाओं के ${STATS.total} उत्तराखंड प्रश्न विषयवार: इतिहास, संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था। Upper PCS, लोअर PCS, RO/ARO सहित, उत्तर के साथ।`} schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/pyq/">पिछले प्रश्नपत्र</a> › <span>PYQ सीरीज़</span></nav>
 
   <section class="hero">
