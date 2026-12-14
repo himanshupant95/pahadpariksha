@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:11:29.867Z",
+ "updated": "2026-12-14T10:52:49.974Z",
  "items": [
   {
    "id": "51e6452a256e",
@@ -124,7 +124,8 @@
    "cat": "पुरस्कार/खेल",
    "sources": [
     "samvadjanhvi.com",
-    "The Bharat Now"
+    "The Bharat Now",
+    "संवाद जान्हवी"
    ],
    "firstSeen": "2026-12-14T06:41:52.564Z"
   },
@@ -928,7 +929,9 @@
    "lang": "en",
    "score": 3,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "Howl.Link"
+   ],
    "firstSeen": "2026-12-12T09:51:53.274Z"
   },
   {
