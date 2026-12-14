@@ -72,7 +72,7 @@ const NEW: SQ[] = QS.map((q) => {
     ? [['अभिकथन (A) :', q.ar[0]], ['कारण (R) :', q.ar[1]]]
     : q.st?.map((s, i) => [`${i + 1}.`, s]);
   return {
-    id: `upcs26-${q.p}`, src: srcOf('upper-pcs-2026'), n: q.p, g, t, q: q.q, st,
+    id: `upcs26-${q.p}`, src: srcOf('upper-pcs-2026'), n: q.sb ?? q.p, g, t, q: q.q, st,
     m: q.m && { h: q.m.h, a: q.m.a.map((x, i) => `${'ABCD'[i]}. ${x}`), b: q.m.b.map((x, i) => `${i + 1}. ${x}`) },
     tail: q.tail, o: q.o, a: q.ans ? L.indexOf(q.ans) : null,
     status: q.c === 'h' ? 'confirmed' : 'probable', e: q.why ?? '', link: q.href, lbl: q.lbl,

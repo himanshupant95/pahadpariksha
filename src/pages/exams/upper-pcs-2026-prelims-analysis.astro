@@ -81,7 +81,7 @@ const patterns = [
       <h3>{g.name} <small>प्रश्न {g.qs[0].n}–{g.qs[g.qs.length - 1].n}</small></h3>
       {g.qs.map((q) => (
         <article class="qc" id={`q${q.n}`}>
-          <p class="qh"><span class="qn">{q.n}</span><span class="qt">{q.q}</span><span class="pp">प्रश्नपत्र प्र. {q.p}</span></p>
+          <p class="qh"><span class="qn">{q.n}</span><span class="qt">{q.q}</span><span class="pp">{q.sb ? `सीरीज़ B प्र. ${q.sb}` : `प्रश्नपत्र प्र. ${q.p}`}</span></p>
           {q.st && <ol class="st">{q.st.map((s) => <li>{s}</li>)}</ol>}
           {q.ar && <dl class="ar"><dt>अभिकथन (A) :</dt><dd>{q.ar[0]}</dd><dt>कारण (R) :</dt><dd>{q.ar[1]}</dd></dl>}
           {q.m && (
