@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T15:08:18.947Z",
+ "updated": "2026-12-15T16:53:01.602Z",
  "items": [
+  {
+   "id": "66d65b58062f",
+   "title": "उत्तराखंड कैबिनेट ने खोली 1500 करोड़ की पोटली, 26 बड़े फैसलों पर मुहर... 10 लाख लोगों को फायदा",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0FkV2g3Ny0tRlBxZ0RDM3M0ay1FcW5GaVlDLUsxeDY0cHAzVmYtTU5Ra3drUTIwdWwwckFNc0owOGFBRDM5LVBuUW1GODhWaEJ4WUtPemRKYjZpS05RZEVIWEhnRlBldV93THFLYzNrenowZVJ4eVBzSWl6TXRZM2dCT1p3dFJxU1JrNndmLWVqMVk3U1RhTzJscnBseUhJVU1OUlBPNTBMVzg4Z2xRX0RjZjVPa2RFaUZGcGxYSVM?oc=5",
+   "source": "Jagran",
+   "published": "2026-12-15T16:28:00.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-15T16:52:56.483Z"
+  },
+  {
+   "id": "5ff3752b3f9d",
+   "title": "Uttarakhand inaugurates 132/33 kV GIS substation in Khatima",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODZ5NTUzUUcyVnRPY0RDNVdhUWYzRkdLbmtDdjJ2QTlRSmFZM2JaWElmRXZTc2dGOVFnNHVtX0dJZW14MUwtQjEwN0I2MU5FdElaUFYyUi05U2NpXzJSWjJ4R0FmdzlldVlBM0hFTWRQOUw5MHlCWUdSbUdLbV8ycm9rUlliVF9lTFEw?oc=5",
+   "source": "GK Today",
+   "published": "2026-12-15T15:07:07.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-15T16:52:59.646Z"
+  },
   {
    "id": "00f434fdf9be",
    "title": "Uttarakhand tablet scheme : उत्तराखंड स्कूली विद्यार्थियों के लिए टेबलेट योजना को मिली मंजूरी",
@@ -22,7 +46,11 @@
    "lang": "hi",
    "score": 5,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "AajTak",
+    "Head Topics",
+    "Uttarakhand Morning Post"
+   ],
    "firstSeen": "2026-12-15T15:08:14.916Z"
   },
   {
@@ -126,6 +154,18 @@
    "firstSeen": "2026-12-15T14:19:04.449Z"
   },
   {
+   "id": "b75eeeac89af",
+   "title": "Uttrakhand News:उत्तराखंड के 16 गांवों में पहुंचेगी 4G मोबाइल सेवा, डिजिटल भारत निधि से परियोजना को मंजूरी",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa0p1TERjdVM2OEtGUldhYmVKUExBaGxGY3JVajVRbEllWVVmaXhTaFJicUMxcndnT0RVOWRPd2FINTNmU1dCQUtkeTNHMklySmdSTDNBQ3U0SmhVRHBmMEpsZ0dxSjd5VGRYSzNnRFZNRlBHQXl0SkY3Rk9nVV9FTVNrRnhUODBZYnZZd3ItTFFnSGdIU013SmJwQzQ4U2xkd1RLV2dyQTI0aTNjQ05TbVBxZEoyVmlndzFaWUFkVnlpbkFqdkJvakNwN1Z1SFZXcFd1TmJR?oc=5",
+   "source": "Khabar Fast",
+   "published": "2026-12-15T13:29:00.000Z",
+   "lang": "hi",
+   "score": 4,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-15T16:52:56.563Z"
+  },
+  {
    "id": "86ca0aea3576",
    "title": "उत्तराखंड कैबिनेट बैठक: 26 प्रस्तावों पर लगी मुहर, बैणी-भूली योजना सहित कई बड़े फैसले, जानें इनके बारे में",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMnlhdHRqWk1WQkF1UUcyb3NlbUhYT1hqOUVWdmpyRjc1S0UzZ0ZHMEc3VndQaWFNaE5CbzVZdnhZaHY5dkhfX0tMS2FBVWxmX0F2RGdNcWF4aDEyTlRXdmFjb2RybjFBNDB5eE9UWEp4WFE5VjZRbFptYkNlSUVnZVMyUFZySl9LWm1qblZmWFpJdk5Na2VtMHlpdjNjS1ZJYXlJRnc1WEFRcG15MzNMTXFuRTdMMUtwSDFabWt0QQ?oc=5",
@@ -138,7 +178,8 @@
     "Uttarakhand City News",
     "Amar Ujala",
     "Dainik Uttarakhand",
-    "Head Topics"
+    "Head Topics",
+    "Janta Se Rishta"
    ],
    "firstSeen": "2026-12-15T14:19:01.715Z",
    "read": "https://www.amarujala.com/video/dehradun/video-uttarakhand-cabinet-meeting-begins-several-proposals-set-to-be-approved-2026-12-15"
@@ -154,7 +195,9 @@
    "cat": "परीक्षा/भर्ती",
    "sources": [
     "Shiksha.com",
-    "Careers360"
+    "Careers360",
+    "Amar Ujala",
+    "Dainik Uttarakhand"
    ],
    "firstSeen": "2026-12-15T14:19:01.704Z"
   },
@@ -168,7 +211,8 @@
    "score": 4,
    "cat": "रिपोर्ट/रैंकिंग",
    "sources": [
-    "Pioneer Edge"
+    "Pioneer Edge",
+    "Free Press Journal"
    ],
    "firstSeen": "2026-12-15T14:19:04.459Z"
   },
@@ -201,7 +245,8 @@
     "ThePrint Hindi",
     "Uttarakhand Morning Post",
     "Asianet News Hindi",
-    "Khabar Pahad"
+    "Khabar Pahad",
+    "Bharat Samachar"
    ],
    "firstSeen": "2026-12-15T14:19:03.495Z"
   },
@@ -220,7 +265,8 @@
     "Uttarakhand Morning Post",
     "Khabar Pahad",
     "Amar Ujala",
-    "युगवार्ता"
+    "युगवार्ता",
+    "Khabar Fast"
    ],
    "firstSeen": "2026-12-15T14:19:01.735Z",
    "summary": "मुख्यमंत्री पुष्कर सिंह धामी आज क्रौंच पर्वत स्थित कार्तिक स्वामी मंदिर पहुंचे। यहां उन्होंने पहली बार श्री कार्तिकय दीपम ज्योति का शुभारंभ किया। मुख्यमंत्री धामी कार्तिक स्वामी पहुंचने वाले पहले मुख्यमंत्री हैं।",
@@ -252,6 +298,18 @@
     "Newsnation"
    ],
    "firstSeen": "2026-12-15T14:19:01.742Z"
+  },
+  {
+   "id": "aae737352b4b",
+   "title": "उत्तराखंड प्रदूषण नियंत्रण बोर्ड का दावा, मसूरी के सभी 282 होटल कर रहे पर्यावरण नियमों का पालन",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUktSDFlb3gzd3hrTVVvdmNDamlGalBFVnpNWlZCQnlXeWdEV0lhMXJZMmYzaTJhOWxKM3hsdjNhUzFUZGMxNjRnTW1yeXhhaFVYeEJLMk9Rb0RncnNBSG1ERVhLbDNwYkJZYXNFZEd1RGtkcFZMM0JVdkEwOFo5ZkJzdC1DSDFlenQyQVJQZXc1UTNaVWxjZNIBpgFBVV95cUxNbW1PekFxN2J5X3NfYTRRTUdPSElMeDgtR3BXMVRTRmd6bjRkN2JCaHdCVHF5aDQ3c2Y1UmJfSXBIeHZHZGEyQ3FVVnhCNGRhbEZid2dCVDZlbnVYOVExT21pOF94TFl3dVpVZFFtQ3VBdzFjS3liRTdMdUU5MElSbVVwdnlIVVp3UFU0S2E1cldoSnV6cTA3TlJZc2VaZGhyY2MyVDZ3?oc=5",
+   "source": "Down to Earth- Hindi",
+   "published": "2026-12-15T11:24:54.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2026-12-15T16:52:56.545Z"
   },
   {
    "id": "13415a105da2",
@@ -299,7 +357,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "परीक्षा/भर्ती",
-   "sources": [],
+   "sources": [
+    "ETV Bharat"
+   ],
    "firstSeen": "2026-12-15T14:19:01.727Z"
   },
   {
@@ -477,10 +537,23 @@
     "Khabar Pahad",
     "Front News Network",
     "ETV Bharat",
-    "Devbhoomisamvad.com"
+    "Devbhoomisamvad.com",
+    "Newstrack"
    ],
    "firstSeen": "2026-12-15T06:42:08.010Z",
    "read": "https://www.amarujala.com/video/dehradun/video-uttarakhand-cabinet-meeting-begins-several-proposals-set-to-be-approved-2026-12-15"
+  },
+  {
+   "id": "47e317f4d3b2",
+   "title": "उत्तराखंड बुलेटिन: देखिए उत्तराखंड की बड़ी खबरें | उत्तराखंड की राजनीति | अमर उजाला",
+   "link": "https://www.amarujala.com/video/uttarakhand/uttarakhand-bulletin-catch-the-top-stories-from-uttarakhand-uttarakhand-politics-amar-ujala-2026-12-15",
+   "source": "Amar Ujala",
+   "published": "2026-12-15T04:12:04.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-15T16:52:46.471Z"
   },
   {
    "id": "325ca6ecb9ae",
@@ -491,7 +564,9 @@
    "lang": "hi",
    "score": 5,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "ET Now Swadesh"
+   ],
    "firstSeen": "2026-12-15T14:19:01.787Z"
   },
   {
@@ -507,6 +582,19 @@
     "Newsdesk"
    ],
    "firstSeen": "2026-12-15T06:42:08.995Z"
+  },
+  {
+   "id": "11a1dc4fde6e",
+   "title": "Tehri News: परीक्षा फार्म और शुल्क की तिथि बढ़ाने के लिए प्रदर्शन",
+   "link": "https://www.amarujala.com/uttarakhand/tehri/protest-seeking-an-extension-of-the-deadline-for-examination-forms-and-fees-tehri-news-c-50-1-sdrn1016-122936-2026-12-15",
+   "source": "Amar Ujala",
+   "published": "2026-12-15T03:16:52.000Z",
+   "lang": "hi",
+   "summary": "श्रीदेव सुमन विश्वविद्यालय की लंबित समस्याओं के समाधान न होने पर मंगलवार को छात्र-छात्राओं का गुस्सा फूट पड़ा।",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-15T16:52:51.741Z"
   },
   {
    "id": "d903b51b8067",
@@ -525,7 +613,8 @@
     "Amrit Vichar",
     "ndtv.in",
     "Devbhoomi Darshan",
-    "Front News Network"
+    "Front News Network",
+    "Newsnation"
    ],
    "firstSeen": "2026-12-15T02:40:00.447Z"
   },
@@ -763,7 +852,8 @@
    "sources": [
     "ETV Bharat",
     "Dainik Bhaskar",
-    "Careers360"
+    "Careers360",
+    "NDTV India"
    ],
    "firstSeen": "2026-12-15T14:18:54.496Z"
   },
@@ -920,7 +1010,8 @@
     "Outlook Hindi",
     "The Bharat Now",
     "Champawat Khabar",
-    "Jagran"
+    "Jagran",
+    "Devbhoomi Media"
    ],
    "firstSeen": "2026-12-14T18:35:51.817Z"
   },
@@ -1180,7 +1271,8 @@
     "Jagran",
     "संवाद जान्हवी",
     "Khabar Pahad",
-    "Newsnation"
+    "Newsnation",
+    "Khabar Fast"
    ],
    "firstSeen": "2026-12-14T18:35:45.619Z"
   },
@@ -3438,7 +3530,8 @@
     "www.thesamaja.com",
     "Curly Tales",
     "Udayavani",
-    "NewsBytes"
+    "NewsBytes",
+    "DD India"
    ],
    "firstSeen": "2026-12-10T09:02:43.793Z"
   },
