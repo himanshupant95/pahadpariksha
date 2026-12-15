@@ -1529,9 +1529,428 @@
   "947ca21fda03",
   "b76229655ff8",
   "328a41d49dc7",
-  "18fe7f9cedc4"
+  "18fe7f9cedc4",
+  "847e0d0d4aa7",
+  "52d07b53be08",
+  "6a1ba456db60",
+  "dd64a5b995b4",
+  "33dae95153d2",
+  "b3f81eb1a36b",
+  "afd9f1d464c0",
+  "56bc89409fbd",
+  "763ec062ecdd",
+  "2d1213f9ee30",
+  "2db86e6e5499",
+  "5a6056714886",
+  "083f852df163",
+  "4adf37498246",
+  "a8ecd80f6dec",
+  "cef3e9fe086a",
+  "0d3ea31440e8",
+  "3a018bbba393",
+  "cfafd28237e4",
+  "3ccfba595a99",
+  "cfd708b3dcb9",
+  "7f8f40a46301",
+  "aae36eb0f760",
+  "d903b51b8067",
+  "11a1dc4fde6e",
+  "325ca6ecb9ae",
+  "e59aba6d2df7",
+  "47e317f4d3b2",
+  "f7fbfa6235d8",
+  "264741c78df5",
+  "e27513ef3a10",
+  "baf2ec626c37",
+  "6f4e78a165bd",
+  "2b0db81893a2",
+  "0391726852ab",
+  "1699b198908f",
+  "b32df1065b8a",
+  "3c0b8c0fb3eb",
+  "8695c69904ec",
+  "1f2369a935bd",
+  "4088d5a89de6",
+  "33cc9ad6d793",
+  "fef1c09f1d6b",
+  "4263fd4b115e",
+  "3bd566254958",
+  "5810c386d9df",
+  "babca7260ded",
+  "a4bb57bfa4f7",
+  "ded110979001",
+  "8ec8e0507203",
+  "13415a105da2",
+  "aae737352b4b",
+  "ae39e49d875d",
+  "6302c2527ed9",
+  "0c665815159f",
+  "4aa1326f62bb",
+  "cc881476edf7",
+  "741e46c4ea8d",
+  "e31809b4e61e",
+  "86ca0aea3576",
+  "b75eeeac89af",
+  "b9534125ff08",
+  "ecd8d13797c0",
+  "683a51a1e2ab",
+  "1e391438621f",
+  "5424234d583b",
+  "e81b5066a496",
+  "54b4c05ef245",
+  "d6d91e5ba8be",
+  "e4cc343a5dbb",
+  "00f434fdf9be",
+  "5ff3752b3f9d",
+  "81cc08ca32e1",
+  "66d65b58062f",
+  "52ee56997dfb",
+  "e1c1f2b2d3ff",
+  "059aeebf804b",
+  "3630667645bc",
+  "104d0ec11289",
+  "cc50c4313401"
  ],
  "points": [
+  {
+   "id": "a3fa32846a",
+   "date": "2026-12-15",
+   "fact": "चमोली के सहायक शिक्षक रोमेश शाह को डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार से सम्मानित किया गया।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "डॉ. आंबेडकर फेलोशिप",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Chamoli News: रोमेश शाह को मिला डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/romesh-shah-receives-dr-ambedkar-national-fellowship-award-gopeshwar-news-c-47-1-sdrn1002-122444-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "पद",
+     "v": "सहायक शिक्षक, राजकीय इंटर कॉलेज थिरपाक, चमोली"
+    },
+    {
+     "k": "कारण",
+     "v": "सामाजिक क्षेत्र में किए गए कार्यों के लिए"
+    },
+    {
+     "k": "संस्था",
+     "v": "भारतीय दलित साहित्य अकादमी, नई दिल्ली"
+    },
+    {
+     "k": "समारोह तिथि",
+     "v": "12 और 13 दिसंबर"
+    },
+    {
+     "k": "अध्यक्ष",
+     "v": "सत्यप्रकाश जटिया, पार्लियामेंट्री बोर्ड सदस्य एवं पूर्व सामाजिक न्याय एवं सहकारिता मंत्री"
+    },
+    {
+     "k": "संस्था स्थान",
+     "v": "भारतीय दलित साहित्य अकादमी नई दिल्ली में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "राजकीय इंटर कॉलेज थिरपाक के सहायक शिक्षक रोमेश शाह को सामाजिक कार्यों के लिए भारतीय दलित साहित्य अकादमी द्वारा डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार से सम्मानित किया गया।",
+   "quiz": {
+    "q": "डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार किसने प्राप्त किया?",
+    "a": "रोमेश शाह"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b8818fc492",
+   "date": "2026-12-15",
+   "fact": "रुद्रप्रयाग के कार्तिक स्वामी मंदिर में पहली बार कार्तिक महादीपम् प्रज्ज्वलित किया गया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 3,
+   "tag": "कार्तिक महादीपम्",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के कार्तिक स्वामी मंदिर में पहली बार 'कार्तिक महादीपम' प्रज्ज्वलित, देखिए तस्वीरें",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNDcxMmhxdVBmQTBVOGtrNFRTbnE3SlBrbTVrLUlJajZjSEZRbGRQRWpoT0haWnNaSjVxVHBWNWcyeDlfNmtWd0wyQlVyOWtuQ1pRSUFaUUpHTGhITnRXN1NiTVd3TVVLTktQOXJxbmNNYzlKMFY2SDZ0cGVEQ0VBTUl3b0VndVlUeVhpQmF2cHNncUZMbnpBdGtWMzJ3TGdjVzl4aEt4VFRlT0FoWlhsZnNkUTF2ZlBYaVJ2Z1d1SVRZTWo3VEd5UExnVVZUb0lycUdrTFpLWdIB3AFBVV95cUxNWWdLaVM1elZEdnZRWjZQcS1haWxLOEs3R0xUcGFIMnlFMjMtNEthdnBRYXAxdnRERFRDanZGQ2lEX2hwc1VCYUtRa3NpTVZCeGVrZlMtVjBCU3BURTQtcjVJV2llOWltRFlqS0hkc1NjWUl5b09CWWtRUU9LajJraE1nbkJxYk95NU9rTXl4YmNCdnhRa0JtYTRKcW5WcTZVYzV5MFBVZVRCUzhNYk94N2l6VEYtWnJJZmRxemx0Z0tVZEFZN1c1VWRxVEg4bmhaejcyUGRxQUdQQTlo?oc=5",
+     "source": "ETV Bharat",
+     "read": "https://www.amarujala.com/uttarakhand/rudraprayag/uttarakhand-cm-dhami-to-visit-kartik-swami-karthigai-deepam-festival-to-be-celebrated-for-the-first-time-2026-12-15"
+    },
+    {
+     "title": "सीएम पुष्कर सिंह धामी द्वारा प्रथम कार्तिक महादीपम् प्रज्ज्वलित, उत्तराखंड-तमिलनाडु के संबंधों को दी नई पहचान",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdUVQWV9MLTl3bzU0blFIOFRkY2VqTDZVRnVYbkRYV2xkem1WckNtRUJ5S2Z1YVlCVkUtNzdtWm5IenJUbHlUQXJyNHNGXy12NGQ1UHlzSU9ja3hxRm51c25qNGNKRWRyVnFKaDNQdkt3UHBxeGo2c2pKaUROcTFfWHVDYm91VnVzbThoQWdocUNlS2lYV0czOS03dndPLXpIYWxLdUNCVS1EWlUzMUF4cm1lRFBzWDVSM211ODZHMl9RZFA2cVIxc1NYODRCRndrMm0zdHFacG5KRXBBU1HSAesBQVVfeXFMUGZITVNQbDhnWEY2SFg3M0dDUjl5eHljcUs3MGt3M2wtSE1TdVAwcU5UZ0NLeGZldktIanR3aDVRZUJqQmpUQVpkbWt0b0VPTWh2b0R3ZUprazcxWENEZ3NpNW1CTWhuMzlYeHdHbjFsLTNPNFIxUVczQ3N0bjI4TnR3TmViWXJmcDNBenNsZUphLUI1c0V6NnRBakJCUEFQSDBRNzVmSFMyTG9ubF9GVmgxeEVmUHczVDdCajZzZWEtTUNVUTlEYVFLb2tmdUZKTldXRTVVU2dGbC1hMXdyMVkycEYtT0hoX1BKYw?oc=5",
+     "source": "Navbharat Live"
+    },
+    {
+     "title": "Karthik Mahadeepam lit for first time at Uttarakhand’s Karthik Swami Dham, marks a historic confluence of North- South spiritual traditions",
+     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUmwtNDN2OHhkeWgwaWgwV2Jqc3FTeXlfbXFfa0JPU2VVRzFuTXBXVU5rOVNnMi1rNWQ0NFFjX05XQms3dWpwN2k1djZHb0lxLVBJbU56ZW5NRTJhb1pvbHg3YllTS3hTc3g3YXhtMjk0MUFYMk81RFFKTkxSbmx2Z2dsYzRiRVVhZlhOUldtNGJVM1R2Mzh3RzFOUHM5anRFdGJVQXlLeGpGY2t3TWVXa1h2cWFsNW1xTVdfM1RmUmxuTTBWTndCVXpfWjR1d2JaTjE3TkdvYVkxTDktVXpZLTdFVW9xVjgzc3U0eXJZd3JUQlVwamozRFptSTdnUXhjZUg4NGlNRTl4Tk5VSktxUDdSZUZxYUtKZFAzWWFSY2pKZDJGb1EwaWtQcGpkZ9IBuwJBVV95cUxOSkw4aGViNnd4Q09VejBkZXhqTFZLVmgxM2Q2cURadkVHRkdlYWJBVV9XeXZLTzJBbEEwTnZfb1dXRlJfcTNZbE5QRnh5dXdHSGtSXzZ6MkJITnd3Z1VrUzdSZjNvSXFLVnM3Ym13TDRlckdVREtVRDBSa1hSVFEya0hEZ2w4WEpBaXhoWnEwSHVnNGpYbWtwTnpOejJwWDhGZ3lzdVFQSlNWd1pMdDFoZ0pzVVhOUkY4TDQxTV85Q011RnhPYXNzeXJCQTlYcDY0c3JYTHY5SkM3MmlfaHlTUjBKZENqc0VnazgyRXoxSlh0dkE1eU03ZFIwSTFEcWt4TE16dGRmMi1icTlMNU44emdBNnJhbkFQVFBBcVlXZzdaUExjOW10UTdvY0RXeUZ1RjAxdHEtcjBPSzQ?oc=5",
+     "source": "The New Indian Express"
+    },
+    {
+     "title": "कार्तिक स्वामी मंदिर में CM धामी ने प्रज्ज्वलित किया पहला महादीपम्, आध्यात्मिक पर्यटन के लिए 7 बड़ी घोषणाएं",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkJmSzZMVFF4eEFsaGR0eUJCNUhQNHZzRUdfSXlSUl9fam83di1RQlJBQzRFTWkySTl2OWVBUXN3Vy1wQzBRQ1ZYbWExYXoyNUI2azV3M0d4SmlMRk5KTUk3RDBYU0JCeE0tbHlMR1JTMlAwWWM1M3lPeFJiSUo0Y19ULWhXT2J4cllNS0JuNTZUUmFMSVFWNmtXOW9RZDlQMlEyXy12RQ?oc=5",
+     "source": "The Bharat Now"
+    },
+    {
+     "title": "Uttarakhand Inaugurates First-Ever Karthik Mahadeepam; CM Dhami Announces 7 Development Projects",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2RqbHM0QVJKTUJ6M3VEeW9saGpVT1FiSXhFSmdZUUpzVXA2WGNwNjQ2V0VjWmFSTEpyWjV2bHQ1eVhqTjVWMHFMQW1YTDlaS2ZWckxrMHlDMW04el9tV2wxVW1zMmFGcXJXMHlPMjhrVzhtZjBCME0xTkhaRl9lNFFxMC1rc1dsWEJqVVN4cGp2MVZRd0JTQUFJSzdwN3B4V0wtbzBYVGJ3ZWtpYXRLdS1CLWk4SUFnVDZF?oc=5",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "On lines of Tamil Nadu, Dhami lights first Kartik Mahadeepam at Rudraprayag’s Kartik Swami temple",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMjlsQU8ycEdFdTBhNlR2N3psa1JJM1FCeThhUzdWbmhZalpFWm9aQU5qWDFVUU1JYld3eERtOWZLQ1NBM2FTSDJQU01MbkdrSWstcjdOOFNONDlnajM3NUctVnBOOVZDaWRWcXJ4VTdYVWUwRDNOckdTcDQtZXhWMDdYQXVvUmtvRjFUdUxFYWdnYTl2V2xSemhBeWhUUDNuNnA1QUpKWmtxT0hEZUdiVG94UkJJY19VQzktLVdvQ0NVUmU2MVA3OUZBb2VYU1ZzRFVxTGNsXzFsU1BGcEdKYktMTXc0OThxMmlkeWcwQWRjVzlWa24zU0JqcFVFZjMt0gGGAkFVX3lxTFBiY1MzUXFreGFOdFlORHhLZFpVOWlsSThaREFpd3U1dXN0YU1sOWVsSmNDYzY2RDZ3MDhIbzNXZXFWMURsQnJjSnJud0x6blJ3am1BZU5iT1Fpcmg4R1piWmpmNjZtNE9jbDE2S01fMTh2V2NJOXB3cjl1S0t5TDNUZTNPMngwUWJubWNJNnhqeWY2Q0g4UUlwcDJtUlh6cWJSd0Z4dVkxRzhJb29WRWxRWTFLUUJkTVR2S05Ldm9fT3Z5WGl5TWdSZnlnTUFQUC1kRDl6ampRUFJweXNqd1l4OXNiUUFYeFItdHhaV1k5UnctbU9FZi1CVFF6MHJtR2pPT2E4TFE?oc=5",
+     "source": "The Times of India"
+    },
+    {
+     "title": "रुद्रप्रयाग में पहली बार प्रज्जवलित हुआ कार्तिगाई दीपम, क्या है 360 गांवों के आराध्य की कहानी?",
+     "link": "https://www.tv9hindi.com/state/uttarakhand/rudraprayag-kartigai-deepam-cm-dhami-kartik-swami-temple-north-south-traditions-3993498.html",
+     "source": "TV9 Bharatvarsh"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "प्रज्ज्वलनकर्ता",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "अवधि",
+     "v": "आगामी 12 महीनों तक विभिन्न धार्मिक एवं सांस्कृतिक गतिविधियों के साथ जारी रहेगा"
+    },
+    {
+     "k": "सुविधाएँ",
+     "v": "पार्किंग, ठहरने की व्यवस्था, भोजन‑पानी, शौचालय, रेलिंग, गेस्ट हाउस, हेलीपैड"
+    },
+    {
+     "k": "सजावट",
+     "v": "मंदिर को लगभग 17 कुंटल फूलों से सजाया गया"
+    },
+    {
+     "k": "स्थानीय मान्यता",
+     "v": "रुद्रप्रयाग और चमोली के 360 गांवों में कार्तिक स्वामी प्रमुख देवता माना जाता है"
+    },
+    {
+     "k": "उपस्थित",
+     "v": "देशभर के संत‑महात्मा और तमिलनाडु से आए श्रद्धालु"
+    },
+    {
+     "k": "मंदिर महत्व",
+     "v": "श्री कार्तिक स्वामी मंदिर रुद्रप्रयाग में प्रमुख हिन्दू तीर्थस्थल है",
+     "t": "g"
+    }
+   ],
+   "sum": "रुद्रप्रयाग के कार्तिक स्वामी मंदिर में मुख्यमंत्री पुष्कर सिंह धामी ने पहली बार कार्तिक महादीपम् प्रज्ज्वलित किया, जिससे उत्तराखंड‑दक्षिण भारत की आध्यात्मिक जुड़ाव को नया आयाम मिला।",
+   "quiz": {
+    "q": "रुद्रप्रयाग के कार्तिक स्वामी मंदिर में कार्तिक महादीपम् का प्रज्ज्वलन किसने किया?",
+    "a": "मुख्यमंत्री पुष्कर सिंह धामी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "cf3c95167c",
+   "date": "2026-12-15",
+   "fact": "हेमकुंड और केदारनाथ के लिए जल्द ही केबल‑रोपवे निर्माण की योजना घोषित की गई।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "हेमकुंड रोपवे",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "हेमकुंड और केदारनाथ के लिए जल्द बनेगा रोपवे : महेंद्र भट्ट",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/ropeways-for-hemkund-and-kedarnath-to-be-built-soon-mahendra-bhatt-gopeshwar-news-c-47-1-sdrn1001-122456-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "योजना का उद्देश्य",
+     "v": "हेमकुंड और केदारनाथ यात्रा को सुगम बनाना"
+    },
+    {
+     "k": "घोषणा करने वाला",
+     "v": "राज्यसभा सांसद महेंद्र भट्ट"
+    },
+    {
+     "k": "टेंडर स्थिति",
+     "v": "टेंडर प्रक्रिया पूरी, निर्माण जल्द शुरू होगा"
+    },
+    {
+     "k": "पद",
+     "v": "राज्यसभा सांसद, भाजपा उत्तराखंड प्रदेश अध्यक्ष महेंद्र भट्ट",
+     "t": "g"
+    }
+   ],
+   "sum": "हेमकुंड और केदारनाथ के लिए केबल‑रोपवे निर्माण की योजना राज्यसभा सांसद महेंद्र भट्ट ने घोषित की।",
+   "quiz": {
+    "q": "केबल‑रोपवे निर्माण की योजना किन दो पवित्र स्थलों के लिए घोषित की गई?",
+    "a": "हेमकुंड और केदारनाथ"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "5e97c525e4",
+   "date": "2026-12-15",
+   "fact": "रुद्रप्रयाग के दो शिक्षकों को राष्ट्रीय फेलोशिप अवार्ड‑2026 से सम्मानित किया गया।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "राष्ट्रीय फेलोशिप",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Rudraprayag News: नेशनल फेलोशिप अवार्ड से सम्मानित हुए रुद्रप्रयाग के दो शिक्षक",
+     "link": "https://www.amarujala.com/uttarakhand/rudraprayag/two-teachers-from-rudraprayag-honored-with-the-national-fellowship-award-rudraprayag-news-c-52-1-vkn1009-122707-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "प्राप्तकर्ता",
+     "v": "वीरपाल परसवाण (सहायक अध्यापक) और भुवनेश्वरी चंदानी (डीएटी प्रवक्ता)"
+    },
+    {
+     "k": "आयोजन स्थल",
+     "v": "पंचशील आश्रम, दिल्ली"
+    },
+    {
+     "k": "जिला गठन",
+     "v": "16 सितंबर 1997",
+     "t": "g"
+    },
+    {
+     "k": "राज्य",
+     "v": "उत्तराखंड",
+     "t": "g"
+    }
+   ],
+   "sum": "रुद्रप्रयाग के सहायक अध्यापक वीरपाल परसवाण और डीएटी प्रवक्ता भुवनेश्वरी चंदानी को भारतीय दलित साहित्य अकादमी के 42वें राष्ट्रीय अधिवेशन में राष्ट्रीय फेलोशिप अवार्ड‑2026 से सम्मानित किया गया।",
+   "quiz": {
+    "q": "रुद्रप्रयाग के किन दो शिक्षकों को राष्ट्रीय फेलोशिप अवार्ड‑2026 मिला?",
+    "a": "वीरपाल परसवाण और भुवनेश्वरी चंदानी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "987fc6721f",
+   "date": "2026-12-15",
+   "fact": "स्वामी राम हिमालयन विश्वविद्यालय (एसआरएचयू) को प्रतिष्ठित आईएफईआरडी पुरस्कार मिला।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "आईएफईआरडी पुरस्कार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Rishikesh News: एसआरएचयू को मिला आईएफईआरडी पुरस्कार",
+     "link": "https://www.amarujala.com/uttarakhand/rishikesh/srhu-receives-iferd-award-rishikesh-news-c-38-1-rks1002-150038-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "प्रस्तुति स्थल",
+     "v": "पीएचडी हाउस के एलपीएस ऑडिटोरियम, नई दिल्ली"
+    },
+    {
+     "k": "प्रस्तुति प्रतिनिधि",
+     "v": "डॉ. विजेंद्र चौहान (महानिदेशक शैक्षणिक विकास)"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "2012",
+     "t": "g"
+    },
+    {
+     "k": "मुख्यालय",
+     "v": "देहरादून, उत्तराखंड",
+     "t": "g"
+    }
+   ],
+   "sum": "स्वामी राम हिमालयन विश्वविद्यालय, जौलीग्रांट को अंतरराष्ट्रीय फेडरेशन फॉर एजुकेशन, रिसर्च एंड डेवलपमेंट के ग्लोबल समिट में उच्च शिक्षा के क्षेत्र में आईएफईआरडी अवॉर्ड से सम्मानित किया गया।",
+   "quiz": {
+    "q": "स्वामी राम हिमालयन विश्वविद्यालय को किस पुरस्कार से सम्मानित किया गया?",
+    "a": "आईएफईआरडी अवॉर्ड"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c7d1d1cf33",
+   "date": "2026-12-15",
+   "fact": "टनकपुर पावर स्टेशन को राजभाषा पुरस्कार प्रदान किया गया।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "राजभाषा पुरस्कार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Champawat News: टनकपुर पावर स्टेशन को मिला राजभाषा पुरस्कार",
+     "link": "https://www.amarujala.com/uttarakhand/champawat/tanakpur-power-station-receives-official-language-award-champawat-news-c-229-1-alm1003-147960-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "बनबसा, चम्पावत, उत्तराखंड"
+    },
+    {
+     "k": "प्रदानकर्ता",
+     "v": "एनएचपीसी के सीएमडी भूपेंद्र गुप्ता"
+    },
+    {
+     "k": "प्राप्तकर्ता",
+     "v": "टनकपुर पावर स्टेशन के महाप्रबंधक ऋषि रंजन आर्य"
+    },
+    {
+     "k": "प्रकार",
+     "v": "केंद्रीय सार्वजनिक क्षेत्र उद्यम",
+     "t": "g"
+    }
+   ],
+   "sum": "एनएचपीसी के बनबसा स्थित टनकपुर पावर स्टेशन को राजभाषा कार्यान्वयन के लिए प्रोत्साहन पुरस्कार मिला, जिसे फरीदाबाद में सीएमडी भूपेंद्र गुप्ता ने प्रस्तुत किया।",
+   "quiz": {
+    "q": "टनकपुर पावर स्टेशन को राजभाषा पुरस्कार किसने प्रदान किया?",
+    "a": "एनएचपीसी के सीएमडी भूपेंद्र गुप्ता"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "3ed7549842",
+   "date": "2026-12-15",
+   "fact": "धामी सरकार ने जल, पर्यटन और अवसंरचना परियोजनाओं के लिए कुल 438 करोड़ रुपये की मंजूरी दी।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "जल पर्यटन निवेश",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Pushkar Singh Dhami Approves Over ₹438 Crore for Water, Tourism and Infrastructure Projects",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHI4eTdtV1hpalpnRTBZcVNwX0hjOW1rekp1NDFsQ0J1cnBwQW14ZTAyQ1k1Sng0VjBkZ2NSMUdkV3M1dE9xRm1UMDNPdVVTd2hGcW1NdVU5Uk02WlhqZU5lZjhfenE1ZFN3WXhvNi14WXVhSm93dHRSTzVRZFdRMl9BdXpwY2ljZ1drYktZV1c3UGh4NlpuTWp3?oc=5",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-15T18:39:28.288Z",
+   "details": [
+    {
+     "k": "मुख्य मंत्री",
+     "v": "पुश्कर सिंह धामी"
+    },
+    {
+     "k": "मुख्य मंत्री पद ग्रहण",
+     "v": "जुलाई 2021",
+     "t": "g"
+    }
+   ],
+   "sum": "धामी सरकार ने जल, पर्यटन और अवसंरचना क्षेत्रों में विकास कार्यों के लिये कुल 438 करोड़ रुपये की वित्तीय मंजूरी दी।",
+   "quiz": {
+    "q": "धामी सरकार ने जल, पर्यटन और अवसंरचना परियोजनाओं के लिए कुल कितनी राशि मंजूर की?",
+    "a": "438 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "ramp14dec26",
    "date": "2026-12-14",
@@ -12910,5 +13329,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-15T16:53:01.932Z"
+ "updated": "2026-12-15T18:43:55.744Z"
 }
