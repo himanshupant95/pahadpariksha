@@ -25,8 +25,8 @@ const advtNo = (s: string) => (s.match(/(\d{2,3})\s*\//) || [])[1] || '';
 
 // Dates read from the official advertisements (see each exam page for the source note).
 const MANUAL: (CalEvent & { advt?: string })[] = [
-  { id: 'uksssc-87-start', advt: '87', date: '2026-12-11', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन शुरू होने थे, 14 दिसंबर तक लिंक सक्रिय नहीं', kind: 'other', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', official: 'https://sssc.uk.gov.in/' },
-  { id: 'uksssc-87-end', advt: '87', date: '2027-01-10', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन की अंतिम तिथि (विज्ञापन के अनुसार, बदल सकती है)', kind: 'apply-end', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', official: 'https://sssc.uk.gov.in/', tentative: true },
+  { id: 'uksssc-87-start', advt: '87', date: '2026-12-11', title: 'UKSSSC स्नातक स्तरीय 2026: ऑनलाइन आवेदन शुरू', kind: 'other', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', official: 'https://ukssscrecruitment.in/' },
+  { id: 'uksssc-87-end', advt: '87', date: '2027-01-10', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन की अंतिम तिथि', kind: 'apply-end', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', official: 'https://ukssscrecruitment.in/' },
   { id: 'uksssc-87-corr', advt: '87', date: '2027-01-13', end: '2027-01-15', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन में सुधार (विज्ञापन के अनुसार)', kind: 'correction', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/', tentative: true },
   { id: 'uksssc-87-exam', advt: '87', date: '2027-05-23', title: 'UKSSSC स्नातक स्तरीय 2026: लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/', tentative: true },
   { id: 'uksssc-84-corr', advt: '84', date: '2026-12-31', end: '2027-01-02', title: 'उत्तराखंड पुलिस कांस्टेबल 2026: आवेदन में सुधार', kind: 'correction', source: 'UKSSSC', href: '/exams/uttarakhand-police-constable/' },

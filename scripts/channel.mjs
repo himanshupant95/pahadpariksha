@@ -247,6 +247,17 @@ async function monthPdf(state) {
   state.monthlyPdf.push(m); await saveState(state); console.log('monthpdf: posted', m);
 }
 
+// `announce`: a one-off channel post from src/data/announcement.json {key, text (HTML), pin?}; each key is posted once.
+async function announce(state) {
+  const a = JSON.parse(await readFile('src/data/announcement.json', 'utf8').catch(() => '{}'));
+  if (!a.key || !a.text) return console.log('announce: nothing to post');
+  state.announced ||= [];
+  if (state.announced.includes(a.key)) return console.log('announce: already posted', a.key);
+  const r = await tg('sendMessage', { text: a.text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } });
+  if (a.pin && r?.message_id) await tg('pinChatMessage', { message_id: r.message_id, disable_notification: true }).catch((e) => console.log('pin failed', e.message));
+  state.announced.push(a.key); await saveState(state); console.log('announce: posted', a.key);
+}
+
 async function notices(given) {
   const run = given || JSON.parse(await readFile('new-notices.json', 'utf8').catch(() => '{}'));
   if (run.firstRun || !run.items?.length) return console.log('notices: nothing to post');
@@ -263,6 +274,7 @@ const mode = process.argv[2];
 const state = await loadState();
 if (mode === 'notices') await notices();
 else if (mode === 'manual') await manualNotices(state);
+else if (mode === 'announce') await announce(state);
 else if (mode === 'daily') await daily(state);
 else if (mode === 'quiz') await quiz(state);
 else if (mode === 'pyq') await pyq(state);
