@@ -219,7 +219,6 @@
   "d221d90485ab",
   "f66ff0710807",
   "6728c2d683c6",
-  "baf4db478f25",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -1527,9 +1526,64 @@
   "c336c6cf478e",
   "19826513b6b3",
   "1dc3c1965f10",
-  "947ca21fda03"
+  "947ca21fda03",
+  "b76229655ff8",
+  "328a41d49dc7",
+  "18fe7f9cedc4"
  ],
  "points": [
+  {
+   "id": "ramp14dec26",
+   "date": "2026-12-14",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "RAMP एक्सीलेंस अवॉर्ड",
+   "fact": "केंद्रीय MSME मंत्रालय ने राष्ट्रीय RAMP कॉन्क्लेव-2026 (नई दिल्ली, 14 दिसंबर) में उत्तराखंड को MSME इकोसिस्टम मजबूत करने के लिए RAMP एक्सीलेंस अवॉर्ड दिया।",
+   "details": [
+    {
+     "k": "संस्था",
+     "v": "RAMP यानी रेज़िंग एंड एक्सेलेरेटिंग MSME परफॉर्मेंस, विश्व बैंक समर्थित केंद्रीय योजना (2022-23 से 2026-27)"
+    },
+    {
+     "k": "विवरण",
+     "v": "इन्वेस्ट उत्तराखंड पोर्टल से तीन वर्ष में 6,932 परियोजनाओं को सैद्धांतिक स्वीकृति, प्रस्तावित निवेश लगभग ₹70,397 करोड़"
+    },
+    {
+     "k": "श्रेणी",
+     "v": "खुरपिया (किच्छा) में लगभग 1,002 एकड़ का एकीकृत विनिर्माण क्लस्टर, हरिद्वार में ₹194 करोड़ की फ्लैटेड फैक्ट्री"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "नीति आयोग के निर्यात तैयारी सूचकांक 2024 में उत्तराखंड हिमालयी और पहाड़ी राज्यों में प्रथम",
+     "t": "g"
+    }
+   ],
+   "sum": "14 दिसंबर को नई दिल्ली में हुए राष्ट्रीय RAMP कॉन्क्लेव में उत्तराखंड को MSME क्षेत्र में उत्कृष्ट योगदान के लिए राष्ट्रीय स्तर का RAMP एक्सीलेंस अवॉर्ड मिला।",
+   "quiz": {
+    "q": "दिसंबर 2026 में उत्तराखंड को MSME क्षेत्र के लिए कौन-सा राष्ट्रीय पुरस्कार मिला?",
+    "a": "RAMP एक्सीलेंस अवॉर्ड"
+   },
+   "refs": [
+    {
+     "title": "उत्तराखण्ड को MSME क्षेत्र में उत्कृष्ट योगदान के लिए राष्ट्रीय स्तर पर मिला RAMP Excellence Award",
+     "link": "https://www.deshhit.news/uttarakhand-has-received-the-national-level-ramp-excellence-award-for-its-outstanding-contribution-to-the-msme-sector-chief-minister-dhami-has-extended-his-congratulations/",
+     "source": "देशहित"
+    },
+    {
+     "title": "Uttarakhand CMO says state received RAMP Excellence Award",
+     "link": "https://www.nationpress.com/national/uttarakhand-cmo-reports-ramp-award",
+     "source": "NationPress"
+    },
+    {
+     "title": "National RAMP Conclave 2026: December 14 meeting",
+     "link": "https://smestreet.in/policies/msme-schemes/national-ramp-conclave-2026-msme-agenda-12905555",
+     "source": "SMEStreet"
+    }
+   ],
+   "depth": "article",
+   "model": "manual-review",
+   "added": "2026-12-14T21:00:00.000Z"
+  },
   {
    "id": "7e0ae64547",
    "date": "2026-12-14",
@@ -1626,47 +1680,38 @@
    "depth": "article"
   },
   {
-   "id": "432eebfb3b",
-   "date": "2026-12-13",
-   "fact": "चमोली की भागीरथी बिष्ट ने 13 दिसंबर को पहली OMC पुरी कोस्टल मैराथन में भारतीय एलीट महिला वर्ग का खिताब 2:59:48 में जीता।",
-   "cat": "खेल",
+   "id": "d58053d00c",
+   "date": "2026-12-14",
+   "fact": "ग्रुप‑सी के सभी परीक्षा केंद्रों में पहली बार वीडियो निगरानी लागू की गई।",
+   "cat": "परीक्षा/भर्ती",
    "imp": 2,
-   "tag": "पुरी कोस्टल मैराथन: भागीरथी बिष्ट",
-   "model": "manual-review",
+   "tag": "वीडियो निगरानी",
+   "model": "cf/@cf/openai/gpt-oss-120b",
    "refs": [
     {
-     "title": "ओएमसी पुरी कोस्टल मैराथन-2026: भागीरथी बिष्ट ने जीता स्वर्ण पदक",
-     "link": "https://www.amarujala.com/uttarakhand/chamoli/omc-puri-coastal-marathon-2026-bhagirathi-bisht-wins-gold-medal-completes-42-km-run-in-2-hours-59-minutes-2026-12-14",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "India's first road-plus-sand marathon draws nearly 16,000 runners as the OMC Puri Coastal Marathon 2026 concludes",
-     "link": "https://www.tribuneindia.com/news/odisha/indias-first-road-plus-sand-marathon-draws-nearly-16000-runners-as-the-historic-omc-puri-coastal-marathon-2026-concludes-in-puri",
-     "source": "ANI / Tribune"
+     "title": "Dehradun News: ग्रुप-सी के सभी एग्जाम सेंटरों में पहली बार वीडियो से निगरानी",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObDlDZmFGdWtRUUlvOGQycEhwSGtoTGc2S293X3o3MWdvS3RnSnJhQ3dmaVR5MnVTSjBtLTVlNGJBNV9qZnpLV29nZ3pNc2FDQ3pMUUY4TDMyOHEtV3FYdGxZSFRRSlpuRDNBbldnOEZOZEpQOERaQUtJZXV3dVB4Rk5CV2NvMkdpTHczZDI4aGtLRFhTblBEZkVLSHp2dWdJSWZPTjJYUFJ6MERWNGMzYTZ6N013dzZxc2U0WWVZNG1PNlBzSFhJemtfZWlOWUlROUVJNmNXOExjUlRJZ19J?oc=5",
+     "source": "inextlive"
     }
    ],
-   "added": "2026-12-14T21:00:00.000Z",
+   "added": "2026-12-15T14:19:19.341Z",
    "details": [
     {
-     "k": "विवरण",
-     "v": "वर्ग में तीन घंटे से कम समय में दौड़ पूरी करने वाली अकेली महिला धाविका"
+     "k": "निगरानी का तरीका",
+     "v": "वीडियो कैमरा प्रणाली"
     },
     {
-     "k": "संस्था",
-     "v": "ओडिशा पर्यटन विभाग का आयोजन, देश की पहली रोड-प्लस-सैंड (सड़क और रेत) मैराथन"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "चमोली के देवाल क्षेत्र की धाविका, कोच सुनील शर्मा। फरवरी 2025 में नई दिल्ली मैराथन का महिला खिताब भी जीता था",
+     "k": "ग्रुप‑सी परीक्षा",
+     "v": "राज्य सरकार के विभिन्न विभागों में सहायक स्तर के पदों के लिए आयोजित की जाती है",
      "t": "g"
     }
    ],
-   "sum": "लगभग 16,000 धावकों वाली पहली पुरी कोस्टल मैराथन में भागीरथी बिष्ट भारतीय एलीट महिला वर्ग में प्रथम रहीं।",
+   "sum": "उत्तराखंड में आयोजित ग्रुप‑सी परीक्षाओं के सभी केंद्रों पर पहली बार वीडियो कैमरों से निगरानी शुरू की गई, जिससे परीक्षा की सुरक्षा बढ़ेगी।",
    "quiz": {
-    "q": "देश की पहली रोड-प्लस-सैंड मैराथन (पुरी, दिसंबर 2026) में भारतीय एलीट महिला वर्ग किसने जीता?",
-    "a": "भागीरथी बिष्ट"
+    "q": "ग्रुप‑सी के सभी परीक्षा केंद्रों में पहली बार क्या लागू किया गया",
+    "a": "वीडियो निगरानी"
    },
-   "depth": "article"
+   "depth": "headlines"
   },
   {
    "id": "971723113e",
@@ -1717,6 +1762,49 @@
    "quiz": {
     "q": "मुख्यमंत्री वृद्ध पत्रकार सम्मान पेंशन दिसंबर 2026 में कितनी की गई?",
     "a": "₹10,000 प्रतिमाह"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "432eebfb3b",
+   "date": "2026-12-13",
+   "fact": "चमोली की भागीरथी बिष्ट ने 13 दिसंबर को पहली OMC पुरी कोस्टल मैराथन में भारतीय एलीट महिला वर्ग का खिताब 2:59:48 में जीता।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "पुरी कोस्टल मैराथन: भागीरथी बिष्ट",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "ओएमसी पुरी कोस्टल मैराथन-2026: भागीरथी बिष्ट ने जीता स्वर्ण पदक",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/omc-puri-coastal-marathon-2026-bhagirathi-bisht-wins-gold-medal-completes-42-km-run-in-2-hours-59-minutes-2026-12-14",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "India's first road-plus-sand marathon draws nearly 16,000 runners as the OMC Puri Coastal Marathon 2026 concludes",
+     "link": "https://www.tribuneindia.com/news/odisha/indias-first-road-plus-sand-marathon-draws-nearly-16000-runners-as-the-historic-omc-puri-coastal-marathon-2026-concludes-in-puri",
+     "source": "ANI / Tribune"
+    }
+   ],
+   "added": "2026-12-14T21:00:00.000Z",
+   "details": [
+    {
+     "k": "विवरण",
+     "v": "वर्ग में तीन घंटे से कम समय में दौड़ पूरी करने वाली अकेली महिला धाविका"
+    },
+    {
+     "k": "संस्था",
+     "v": "ओडिशा पर्यटन विभाग का आयोजन, देश की पहली रोड-प्लस-सैंड (सड़क और रेत) मैराथन"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "चमोली के देवाल क्षेत्र की धाविका, कोच सुनील शर्मा। फरवरी 2025 में नई दिल्ली मैराथन का महिला खिताब भी जीता था",
+     "t": "g"
+    }
+   ],
+   "sum": "लगभग 16,000 धावकों वाली पहली पुरी कोस्टल मैराथन में भागीरथी बिष्ट भारतीय एलीट महिला वर्ग में प्रथम रहीं।",
+   "quiz": {
+    "q": "देश की पहली रोड-प्लस-सैंड मैराथन (पुरी, दिसंबर 2026) में भारतीय एलीट महिला वर्ग किसने जीता?",
+    "a": "भागीरथी बिष्ट"
    },
    "depth": "article"
   },
@@ -12820,59 +12908,7 @@
     "a": "NH-134 (उत्तरकाशी, ₹233 करोड़)"
    },
    "depth": "article"
-  },
-  {
-   "id": "ramp14dec26",
-   "date": "2026-12-14",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 3,
-   "tag": "RAMP एक्सीलेंस अवॉर्ड",
-   "fact": "केंद्रीय MSME मंत्रालय ने राष्ट्रीय RAMP कॉन्क्लेव-2026 (नई दिल्ली, 14 दिसंबर) में उत्तराखंड को MSME इकोसिस्टम मजबूत करने के लिए RAMP एक्सीलेंस अवॉर्ड दिया।",
-   "details": [
-    {
-     "k": "संस्था",
-     "v": "RAMP यानी रेज़िंग एंड एक्सेलेरेटिंग MSME परफॉर्मेंस, विश्व बैंक समर्थित केंद्रीय योजना (2022-23 से 2026-27)"
-    },
-    {
-     "k": "विवरण",
-     "v": "इन्वेस्ट उत्तराखंड पोर्टल से तीन वर्ष में 6,932 परियोजनाओं को सैद्धांतिक स्वीकृति, प्रस्तावित निवेश लगभग ₹70,397 करोड़"
-    },
-    {
-     "k": "श्रेणी",
-     "v": "खुरपिया (किच्छा) में लगभग 1,002 एकड़ का एकीकृत विनिर्माण क्लस्टर, हरिद्वार में ₹194 करोड़ की फ्लैटेड फैक्ट्री"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "नीति आयोग के निर्यात तैयारी सूचकांक 2024 में उत्तराखंड हिमालयी और पहाड़ी राज्यों में प्रथम",
-     "t": "g"
-    }
-   ],
-   "sum": "14 दिसंबर को नई दिल्ली में हुए राष्ट्रीय RAMP कॉन्क्लेव में उत्तराखंड को MSME क्षेत्र में उत्कृष्ट योगदान के लिए राष्ट्रीय स्तर का RAMP एक्सीलेंस अवॉर्ड मिला।",
-   "quiz": {
-    "q": "दिसंबर 2026 में उत्तराखंड को MSME क्षेत्र के लिए कौन-सा राष्ट्रीय पुरस्कार मिला?",
-    "a": "RAMP एक्सीलेंस अवॉर्ड"
-   },
-   "refs": [
-    {
-     "title": "उत्तराखण्ड को MSME क्षेत्र में उत्कृष्ट योगदान के लिए राष्ट्रीय स्तर पर मिला RAMP Excellence Award",
-     "link": "https://www.deshhit.news/uttarakhand-has-received-the-national-level-ramp-excellence-award-for-its-outstanding-contribution-to-the-msme-sector-chief-minister-dhami-has-extended-his-congratulations/",
-     "source": "देशहित"
-    },
-    {
-     "title": "Uttarakhand CMO says state received RAMP Excellence Award",
-     "link": "https://www.nationpress.com/national/uttarakhand-cmo-reports-ramp-award",
-     "source": "NationPress"
-    },
-    {
-     "title": "National RAMP Conclave 2026: December 14 meeting",
-     "link": "https://smestreet.in/policies/msme-schemes/national-ramp-conclave-2026-msme-agenda-12905555",
-     "source": "SMEStreet"
-    }
-   ],
-   "depth": "article",
-   "model": "manual-review",
-   "added": "2026-12-14T21:00:00.000Z"
   }
  ],
- "updated": "2026-12-14T20:36:45.268Z"
+ "updated": "2026-12-15T14:19:33.206Z"
 }
