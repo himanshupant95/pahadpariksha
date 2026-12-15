@@ -1,0 +1,13 @@
+name: IndexNow (submit whole site)
+on:
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs all
+      - run: node scripts/indexnow.mjs submit

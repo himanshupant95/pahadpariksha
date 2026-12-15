@@ -41,6 +41,13 @@ if (mode === 'prepare') {
   await writeFile(LIST, changed.join('\n'));
   console.log(`indexnow: ${Object.keys(manifest).length} pages, ${changed.length} new/changed${live ? '' : ' (no live manifest — first submission)'}`);
   changed.slice(0, 30).forEach((u) => console.log('  ' + u));
+} else if (mode === 'all') {
+  // one-off: list every page in the live sitemap so `submit` sends the whole site
+  const idx = await (await fetch(`${SITE}/sitemap-index.xml`)).text();
+  const urls = [];
+  for (const m of idx.matchAll(/<loc>([^<]+)<\/loc>/g)) urls.push(...[...(await (await fetch(m[1])).text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => x[1]));
+  await writeFile(LIST, urls.join('\n'));
+  console.log(`indexnow: ${urls.length} pages from the live sitemap`);
 } else if (mode === 'submit') {
   let urls = [];
   try { urls = (await readFile(LIST, 'utf8')).split('\n').filter(Boolean); } catch {}
@@ -53,6 +60,6 @@ if (mode === 'prepare') {
   console.log(`indexnow: submitted ${urls.length} URL(s) → HTTP ${r.status} ${r.status === 200 || r.status === 202 ? '(accepted)' : await r.text()}`);
   if (r.status >= 400 && r.status !== 429) process.exitCode = 1;
 } else {
-  console.error('usage: node scripts/indexnow.mjs prepare|submit');
+  console.error('usage: node scripts/indexnow.mjs prepare|all|submit');
   process.exit(2);
 }
