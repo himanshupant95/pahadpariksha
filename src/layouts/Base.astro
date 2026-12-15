@@ -94,7 +94,7 @@ const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_
           document.addEventListener('click', (e) => {
             const a = e.target instanceof Element ? e.target.closest('a[href*="t.me/"]') : null;
             if (a) gtag('event', 'join_telegram', { link_url: a.href, page: location.pathname });
-            const sa = e.target instanceof Element ? e.target.closest('a[href*="facebook.com/pahadpariksha"],a[href*="pinterest.com/pahadpariksha"]') : null;
+            const sa = e.target instanceof Element ? e.target.closest('a[href*="facebook.com/pahadpariksha"],a[href*="pinterest.com/pahadpariksha"],a[href*="youtube.com/@pahad_pariksha"]') : null;
             if (sa) gtag('event', 'social_click', { link_url: sa.href, page: location.pathname });
           }, { capture: true });
           // Load the analytics library after the page is ready (or on first interaction) so it doesn't
