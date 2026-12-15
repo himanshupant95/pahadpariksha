@@ -2,9 +2,9 @@
 
 | Channel | Account | Status (14 Dec 2026) |
 |---|---|---|
-| Quora | quora.com/profile/Himanshu-Pant-249 (credential: Founder, Pahad Pariksha) | 2 answers live, linking /gk/ and /pyq/series/. Max 2–3 answers a day. Next: "most asked questions in UKSSSC/UKPCS/Group C", "GK book for Uttarakhand state exams" |
-| Pinterest | pinterest.com/pahadpariksha (business, site claimed via p:domain_verify in Base.astro) | 4 pins on "Uttarakhand GK in Hindi" board. Maps, Current Affairs, PYQ boards empty. 3–4 pins a day |
-| Facebook | facebook.com/pahadpariksha (Creator page, run from Himanshu's new personal profile) | Welcome post (pinned) + 13 districts post. Queue: राज्य प्रतीक, पंच प्रयाग, एक नज़र में (images in social/pins/) |
+| Quora | quora.com/profile/Himanshu-Pant-249 (credential: Founder, Pahad Pariksha) | 4 answers live (15 Dec: most-asked UKSSSC/UKPCS/Group C topics → /pyq/series/, GK book for state exams → /gk/). Max 2–3 answers a day |
+| Pinterest | pinterest.com/pahadpariksha (business, site claimed via p:domain_verify in Base.astro) | 8 pins (15 Dec: गोरखा शासन, जनजातियाँ, पर्यावरण आंदोलन on GK board, 647 PYQ on PYQ board). Maps, Current Affairs boards empty. 3–4 pins a day |
+| Facebook | facebook.com/pahadpariksha (Creator page, run from Himanshu's new personal profile) | Welcome (pinned), 13 districts, राज्य प्रतीक (15 Dec). Scheduled: पंच प्रयाग 15 Dec 7pm, एक नज़र में 16 Dec 8am. Next: pins 05–08 as posts |
 
 ## Rules agreed
 - Post as Himanshu / Pahad Pariksha openly; disclose the site is ours; no fake accounts.
@@ -13,4 +13,5 @@
 
 ## Tools
 - `tools/make_pins.py`: 1000×1500 Hindi pin images (Noto Sans Devanagari from npm `@fontsource/noto-sans-devanagari` + public/fonts/anek-display.woff2, rendered with Playwright).
+- `tools/make_pins_batch2.py`: pins 05–08 (needs make.py helpers alongside, see file).
 - `tools/make_fb_cover.py`: branded Facebook cover from facebook/cover-nainital-night-1640x624.jpg.
