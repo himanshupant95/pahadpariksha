@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:K;src:url(Khand-Bold.ttf)}
+@font-face{font-family:M;font-weight:400;src:url(Mukta-Regular.ttf)}
+@font-face{font-family:M;font-weight:600;src:url(Mukta-SemiBold.ttf)}
+@font-face{font-family:M;font-weight:700;src:url(Mukta-Bold.ttf)}
+*{box-sizing:border-box;margin:0}body{background:#0d382b;font-family:M;color:#fff;overflow:hidden;position:relative}
+.reel{width:1080px;height:1920px}.pin{width:1000px;height:1500px;background:#f1ebdf}
+#bar{position:absolute;left:0;top:0;height:9px;background:#f2b01e;width:0}
+.brand{display:flex;gap:18px;align-items:center}.brand img{width:84px;height:84px;border-radius:18px}
+.brand b{font-size:38px;line-height:1.15;display:block}.brand span{font-size:27px;opacity:.85}
+.kick{color:#f2b01e;font-weight:600}h1{font-family:K;line-height:1.1}
+.stripe{height:12px;background:repeating-linear-gradient(90deg,#f2b01e 0 45px,#8f3a24 45px 90px)}
+.card{background:#faf4ea;color:#1c2b25}
+.row{display:flex;align-items:center;border-bottom:2px solid #e8dfcf}.row:last-child{border:0}
+.n{border-radius:50%;background:#0d382b;color:#f2b01e;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.l{font-weight:600;color:#3b4a43;flex:none}.a{font-weight:700;color:#0d382b;position:relative;flex:1}
+.q{position:absolute;left:0;top:50%;transform:translateY(-50%);background:repeating-linear-gradient(45deg,#f6e7c8 0 10px,#f9eed8 10px 20px);border-radius:12px;width:200px;text-align:center;color:#9a8a68}
+.note{background:#fdf0cd;border-left:8px solid #f2b01e;color:#3b3420;border-radius:8px}
+.note b{color:#8f3a24}
+</style><body><script>
+const C=/*DATA*/,R=C.rows,note=C.note;
+const pin=location.hash=='#pin';document.body.className=pin?'pin':'reel';
+const logo=s=>`<img src=logo-238.png style="${s||''}">`;
+if(!pin){document.body.innerHTML=`<div id=bar></div><div style="padding:62px 60px 0"><div class=brand>${logo()}<div><b>पहाड़ परीक्षा</b><span>पूरा अध्याय: pahadpariksha.in/gk</span></div></div>
+<div class=kick style="font-size:33px;margin-top:40px">उत्तराखंड GK · UKSSSC / UKPSC</div><h1 style="font-size:92px">${C.title}</h1><div style="font-size:37px;margin-top:8px">${C.reel_sub}</div></div>
+<div style="margin:44px 40px 0"><div class=stripe></div><div class=card style="border-radius:0 0 30px 30px;padding:14px 34px 34px">${R.map((r,i)=>`<div class=row style="height:116px"><div class=n style="width:62px;height:62px;font-size:32px;margin-right:24px">${i+1}</div><div class=l style="font-size:39px;width:365px">${r[0]}</div><div class=a style="font-size:43px;white-space:nowrap"><span class=t>${r[1]}</span><span class=q>?</span></div></div>`).join('')}
+<div class=note id=nt style="font-size:33px;padding:16px 24px;margin-top:20px;line-height:1.45">${note}</div></div></div>
+<div id=cta style="text-align:center;font-size:42px;font-weight:700;color:#f2b01e;margin-top:38px">7 में से कितने? कमेंट में स्कोर लिखो</div>`}
+else document.body.innerHTML=`<div style="background:#0d382b;padding:44px 56px 34px"><div class=kick style="font-size:29px">${C.pin_kicker}</div><h1 style="font-size:92px">${C.title}</h1><div style="font-size:33px;margin-top:4px">${C.pin_sub}</div></div><div class=stripe></div>
+<div style="padding:30px 44px"><div class=card style="border-radius:24px;padding:8px 30px;box-shadow:0 3px 12px #0002">${R.map((r,i)=>`<div class=row style="height:116px"><div class=n style="width:56px;height:56px;font-size:29px;margin-right:22px">${i+1}</div><div class=l style="font-size:36px;width:335px">${r[0]}</div><div class=a style="font-size:39px;line-height:1.2">${r[1]}<div style="font-size:25px;font-weight:400;color:#5d6a63">${r[2]}</div></div></div>`).join('')}</div>
+<div class=note style="font-size:30px;padding:14px 24px;margin-top:24px">${note}</div></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:124px;background:#0d382b;display:flex;align-items:center;justify-content:space-between;padding:0 44px"><div class=brand>${logo('width:72px;height:72px')}<div><b style="font-size:34px">पहाड़ परीक्षा</b><span style="font-size:23px">UKSSSC · UKPSC की मुफ़्त तैयारी</span></div></div><div style="background:#f2b01e;color:#0d382b;font-weight:700;font-size:31px;padding:8px 28px;border-radius:40px">pahadpariksha.in</div></div>`;
+const c=(x)=>Math.max(0,Math.min(1,x)),e=x=>1-(1-c(x))**3;
+window.D=23;window.draw=t=>{bar.style.width=t/D*100+'%';document.querySelectorAll('.row').forEach((r,i)=>{const s=1.2+i*2.5,on=e((t-s)/.35),an=e((t-s-1.8)/.35);r.style.opacity=.28+.72*on;r.querySelector('.q').style.opacity=1-an;const x=r.querySelector('.t');x.style.display='inline-block';x.style.opacity=an;x.style.transform=`translateX(${(1-an)*24}px)`});nt.style.opacity=e((t-19)/.4);cta.style.opacity=e((t-19.8)/.4)};if(!pin)draw(0);
+</script>
