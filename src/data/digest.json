@@ -218,7 +218,6 @@
   "103e30f40051",
   "d221d90485ab",
   "f66ff0710807",
-  "6728c2d683c6",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -1609,7 +1608,15 @@
   "059aeebf804b",
   "3630667645bc",
   "104d0ec11289",
-  "cc50c4313401"
+  "cc50c4313401",
+  "f26678ed4995",
+  "7220730c66f8",
+  "5af5bda5699b",
+  "e338884378af",
+  "73e2b5fbf24c",
+  "c6396fffd242",
+  "34c6bd1898ae",
+  "6f5559f81c11"
  ],
  "points": [
   {
@@ -2236,6 +2243,39 @@
    "quiz": {
     "q": "ग्रुप‑सी के सभी परीक्षा केंद्रों में पहली बार क्या लागू किया गया",
     "a": "वीडियो निगरानी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "371312a1bd",
+   "date": "2026-12-14",
+   "fact": "वृद्ध पत्रकार सम्मान पेंशन की राशि 8,000 रुपये से बढ़ाकर 10,000 रुपये की कर दी गई।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "वृद्ध पत्रकार पेंशन",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "CM धामी की सौगात, वृद्ध पत्रकार सम्मान पेंशन 8 से बढ़ाकर 10 हजार रुपये की",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMnNjUGdWSjVFejRicHVsNm40dW91QkZ1aHh1T1dBME5iMWVxeHVBRFpQWE9wQ2dQUmwxYUxJVDI5aC1wMXAwd3R3ZVJuNGNyVWtVZDZwbW5tMmU5LWE4Z2VBMF9uaWFVMXEtYnMzeGk1V0JhV2wzeWp1cUZxWXpyZUNpUlBxcFV1bUo5cmFpRUZFVUY5a25TNjJDbEZFX2stMk1hVWo3aTlpT29lLXp1Z25OVzRVZHJldUlJR3FFLU1OWFpxcklZa2ljNEZuRDNMUjZsYtIB2gFBVV95cUxQLU81aTF0c0F6cGs2Rk40S2JPVGJuUW02TnVDOFBYb19TcDUtbVdPaDlxLUZYRmRSUnFHQXRyWTJVNEM5YWJlNFY1TlNHTVViYklBZVcyX2k1MEZxR0JEZEgydU83UHJOM1A1aThmcTNNTkVrQzJiWG4tZ0ktUS1pbDd1MnJDVFUxVVZEUGRGSGdqQnZDVTNfZnc4S3ZmT0Z5OVJhd2RBWGR5X05BY0dlVUw0OURsNHpUOElLRUFNTFY5RUxNbHJOMzBCdjBVXzdSSzlxNW81SXZsUQ?oc=5",
+     "source": "ABP News"
+    }
+   ],
+   "added": "2026-12-16T08:46:20.276Z",
+   "details": [
+    {
+     "k": "घोषणाकर्ता",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "योजना का प्रावधान",
+     "v": "वृद्ध पत्रकार सम्मान पेंशन उत्तराखंड सरकार द्वारा वरिष्ठ पत्रकारों को दी जाती है",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "वृद्ध पत्रकारों की मानधन राशि नई कितनी की गई?",
+    "a": "10,000 रुपये"
    },
    "depth": "headlines"
   },
@@ -13436,5 +13476,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-16T01:05:00.000Z"
+ "updated": "2026-12-16T08:46:47.898Z"
 }
