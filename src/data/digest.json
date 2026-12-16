@@ -1616,9 +1616,156 @@
   "73e2b5fbf24c",
   "c6396fffd242",
   "34c6bd1898ae",
-  "6f5559f81c11"
+  "6f5559f81c11",
+  "8191e8e920f5",
+  "ab61b828267a",
+  "b70454c04ee8",
+  "f1cb538dd0ae",
+  "06446d629fb0",
+  "f9c8731a0238",
+  "b974a90b4e47",
+  "af0b1d1309f2",
+  "903843573146",
+  "fde5526bfedd",
+  "4a30079be12a",
+  "87869a2842ed",
+  "0f67102de508",
+  "fe0006b87136",
+  "d0496ddcf191",
+  "bd7d398ccca1",
+  "43c312ed75b1",
+  "93830ad07697",
+  "0f8a61a2ac4f",
+  "07f6669dba2b",
+  "20386b21d9b8",
+  "620c44638a67",
+  "7ec7ce4d6d74",
+  "2c5ba5fe1784",
+  "470fb5464b11",
+  "cebe7ee00d9f",
+  "476f43d3c1aa",
+  "7db8f899475f",
+  "158d986d7039",
+  "fb6c09a0af1f",
+  "80b596bff063",
+  "df69ff798ca2",
+  "3a5abb2de41f",
+  "c053c5d5eb55",
+  "b430b977b681",
+  "22692f1be0d2",
+  "4720a0a4f819",
+  "a3ae71c8c4e8",
+  "7cf48e15bbdd",
+  "686f1eab3d2a",
+  "3be330d597ad",
+  "8c53ea931c98",
+  "e1150680075f",
+  "56b60cb804e5",
+  "a61ce39be0a0",
+  "73a035fdfbb1",
+  "295e5203ee99",
+  "377a02c555ba",
+  "ab0c456453b1",
+  "6a5fa2896f7f",
+  "95b2db641886",
+  "57b07d36a156",
+  "e78334e06079",
+  "156e6807e1a6",
+  "75759c89ec12",
+  "b2fbfc2a2fbb",
+  "1ed6cb5a5b74",
+  "35726add7f47",
+  "8e9ccb451b2d",
+  "29f33fa6bd84",
+  "611834ea1947",
+  "cf9d4b61f1d6",
+  "5a64e273d028",
+  "c190fb6b03cd",
+  "a4bf661a9a2a",
+  "7601af4165cc",
+  "77e889ddccf2",
+  "73d6b10d90a2",
+  "a667c8280a32",
+  "95a3fd08025d",
+  "c10f66e02945",
+  "23d017173c16",
+  "9b174eb9d1c7",
+  "eb78c13c0338"
  ],
  "points": [
+  {
+   "id": "099fcff155",
+   "date": "2026-12-16",
+   "fact": "बैणी-भुली योजना की पहली किस्त 10,000 रुपये के रूप में 2026‑12‑16 को खातों में जमा की गई।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "बैणी-भुली योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "CM Baini Bhuli Yojana: उत्तराखंड सरकार का बड़ा तोहफा, इस महीने खाते में आएगी 10,000 रुपये की पहली किस्त",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHgtMXk2VUQ5a1JJcFVMRllvQjdqT3ZNVHhlTW1aZFFDSzVheWFCcEN3ajhDS0hrUE9EQzhOYWRMX01Vd3g5NXR4UFJHT3h6MnlVMVdRYVV0Vy1xWHA1YV9JeU9oR25lN3VkMWxMbExCUURhRUY1N21BUVJQajVLRDVpWXdjQzJ1eWdfQzRITnFvUHJUazI4OThPYVBQeXNIeHBHR3VsMmczQTVqQ3BEWngyYVNPZ1JhQjMtMnNkNGdCN05laUxv0gHMAUFVX3lxTE1PZFpyVHltaFJkeEM1MmFHd3NQRmZkSC1SSVlDR05kS1lfWm5ZYXNUMklTMG9mdTBOWDNKUGZ4QWpPUTF2QVJobTBVZ2dwV0ZTbkw0ak1CNVhvNXlsMXpuQkFpTjFPRUFHUUY4cGxoalNub2ZwaEF1eVNyN0d1ODlDNnlmb0J4bjJ3ZDhRZ0lxY0JzdVpYTjlVVjBqVkZiNGVBbjd4QVE5Ry1qUXRTb1pHZW9fdFRIcGRUWFJrUHV2M29kU0RjTktUVk16Qw?oc=5",
+     "source": "Livemint"
+    }
+   ],
+   "added": "2026-12-16T18:37:11.680Z",
+   "details": [
+    {
+     "k": "लक्षित लाभार्थी",
+     "v": "5.23 लाख महिलाएं"
+    },
+    {
+     "k": "योजना का उद्देश्य",
+     "v": "महिलाओं को आर्थिक सहायता प्रदान करना",
+     "t": "g"
+    }
+   ],
+   "sum": "बैणी-भुली योजना की पहली किस्त 10,000 रुपये की 16 दिसंबर 2026 को महिलाओं के खातों में जमा की गई, जिससे आर्थिक सहायता शुरू हुई।",
+   "quiz": {
+    "q": "बैणी-भुली योजना की पहली किस्त कितनी राशि में जमा की गई?",
+    "a": "10,000 रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "6cae539d15",
+   "date": "2026-12-16",
+   "fact": "मुख्यमंत्री ने 2,333 करोड़ रुपये से अधिक मूल्य के 30 विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया, जिससे राज्य पावर सरप्लस बनने की दिशा में बड़ा कदम।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "विद्युत परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के ऊर्जा क्षेत्र में ऐतिहासिक पहल, CM Dhami ने किया ₹2,333 करोड़ से अधिक की 30 परियोजनाओं का लोकार्पण एवं शिलान्यास",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQTFUxMDdkbkZ1UU9CTnA4VkhIYWVWS3hmWW5pRGZoRmlfN04wY1BpNjdob1ZuUElNTW03YW1IU2tRYzh4aUZ4M0ZKTkJTRDhhVlBNMFhfc2I1S0ljSFRrREJEai1VOENXQjZNSzVOZkl4SFlteVBLZVpVN0Uyb3RFTVZtSFVyRVlCNng3V2xydTNBWkVEOUthYzRFUTE0ZmEtaHZaRWxobWczS2FoemROUW8wV3pGaVJySWJjZTVyUjBzSXMyOUxhTzZ0TldEZkNNb0NUazdfS2tqN1E5YVAwN1BCaTJTOElFYlJmczU3NmJQWXlCVDFyZXFVXzRINFhYc3h5Nzhn?oc=5",
+     "source": "Khabar Fast"
+    },
+    {
+     "title": "उत्तराखंड को पावर सरप्लस बनाने की बड़ी छलांग, 30 परियोजनाएं समर्पित",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVFrTWhhUUkwQjRYNVdMZ2lLdjdlV3JuSnFnM01YTlBhcDJKQzBBQmZON3dLOHVHVlJqVnV6YVB3SU1aSTRmU190UVkzLXI5NlJpXzZvNEVEX21NbXhqbzI3V1NfYjBLZXRqYXp3N2w2RE5Sd2RGVkdfV29vU2I1b280MFdWZFZYeG82d0hpMGpGdWhDRE5JSjR3?oc=5",
+     "source": "uktez.com"
+    },
+    {
+     "title": "Uttarakhand power projects target a stronger state grid",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhd3BDUTR5OUdmOTBUa0RZcGZNSEgtcnUxam5jTi0zR0lCdGJzMm1HTE01amJwQ05HMkR6MUc5U2VTMElPWl85YmZ6ODBVVER3bzVJUFhxYmtWYkdIbjhXMXlXTUREVWo3ZEVBUm5renVIM3pEaXI2Znln?oc=5",
+     "source": "Urban Acres"
+    }
+   ],
+   "added": "2026-12-16T18:37:11.680Z",
+   "details": [
+    {
+     "k": "मुख्यमंत्री",
+     "v": "धामी"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने 2,333 करोड़ रुपये से अधिक मूल्य की 30 विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया, जिससे उत्तराखंड पावर सरप्लस की दिशा में आगे बढ़ेगा।",
+   "quiz": {
+    "q": "मुख्यमंत्री ने कितनी विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया?",
+    "a": "30"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "bbhu15dec26",
    "date": "2026-12-15",
@@ -13476,5 +13623,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-16T10:14:12.044Z"
+ "updated": "2026-12-16T18:39:15.583Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:34:14.299Z",
+ "updated": "2026-12-16T18:36:10.846Z",
  "items": [
   {
    "id": "eb78c13c0338",
@@ -10,7 +10,9 @@
    "lang": "en",
    "score": 6,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Lokmat Times"
+   ],
    "firstSeen": "2026-12-16T17:34:13.619Z"
   },
   {
@@ -22,7 +24,9 @@
    "lang": "en",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "PSU Watch"
+   ],
    "firstSeen": "2026-12-16T17:34:13.356Z"
   },
   {
@@ -83,7 +87,8 @@
    "score": 3,
    "cat": "पुरस्कार/खेल",
    "sources": [
-    "News 127"
+    "News 127",
+    "liveskgnews"
    ],
    "firstSeen": "2026-12-16T17:34:10.579Z"
   },
@@ -111,7 +116,8 @@
    "sources": [
     "Navbharat Times",
     "Youth India Newspaper",
-    "UPUKLive"
+    "UPUKLive",
+    "News 127"
    ],
    "firstSeen": "2026-12-16T17:34:10.590Z"
   },
@@ -163,7 +169,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "Press Trust of India"
+   ],
    "firstSeen": "2026-12-16T17:34:10.114Z"
   },
   {
@@ -187,7 +195,9 @@
    "lang": "en",
    "score": 3,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "ET Government"
+   ],
    "firstSeen": "2026-12-16T17:34:12.953Z"
   },
   {
@@ -199,7 +209,13 @@
    "lang": "en",
    "score": 2,
    "cat": "परीक्षा/भर्ती",
-   "sources": [],
+   "sources": [
+    "FlipItMoney",
+    "News18",
+    "Education Times",
+    "NDTV",
+    "PW"
+   ],
    "firstSeen": "2026-12-16T17:34:12.959Z"
   },
   {
@@ -580,6 +596,18 @@
     "tele.net"
    ],
    "firstSeen": "2026-12-16T06:42:03.380Z"
+  },
+  {
+   "id": "7db8f899475f",
+   "title": "उत्तराखंड: मेडिकल कॉलेजों में फैकल्टी भर्ती प्रक्रिया में होगा बदलाव, खत्म होगी पुरानी व्यवस्था - newsdesk",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMW9QeXE3MDhBVnpBWFpucng0Vk84SGtDeTdlY2l5Y3Zya1NtSkh2YVdTamhnVFBCX0Z4RVdKN2QxdFZhOXlkSENpeUwxUTE3dzlHSTV6WHUycXRhWGV3T1Q1M1FxS2xWdlJ5RjlCbEtETWRZRktzX09URmlPQWF1NVIwa1BnRTVSX1NKOGR0b3g2TGhLcVhHeXRxUjJXcDI5VG5Gd2hQakVPOHYwNmtFV3BUb094bUkwVjdPQ1QyUVRhNS1lbVRCb2ROaXFHaU5pWC15QWtkQ1ZVaDRhYWE0MGgyRWhsRUxLVTkxS1pkRmxxNHVVRlJLRGdXMVBIV0EtUFNjOXpFV2VPUHJ1MmtXdm90Rk5yZEtBaXB0bzQ4Y29odmpyVS0zNy0xRHdId1VaeTNXVVk3bi1sMi1ObzZFY3FFOExEQdIBywJBVV95cUxNWmZZenNqRmFVbWxucGswbmNLZjhIZFhDMmdRZnBiN1E5UnNPSUNxLWpuTVhqNEhEZ1p5cXlDeXVzU1I0WkZnRnFfY1ZIM2VjOUtxRzV4TjIxeEpvSXBDS0xUMkZISWY0Z05qNDRBMnRZaEF6NTM5dXZLLVRZaGVlQU4xZG14RmNzenk3R3FjVUN0YUtGcXdHOGFsZzgwX1c5YUJWZ2s2ano0a01Fa0NwNDJkNERHNUJzTVJvSGdBc3lUN1d3WUdIV0gyS3hBRVZmV0YxNkZIUzIyWXVyTTlteXZfclhFUjFWd0hyZnVtNTU0Vk53RHY0ZExrYjg2Q3lCRGx4X1dPQ3hBeW9CS3Ywdk1acXBXNWJRUWE0ajI1NDU2MUpVSFI1QW5UMm5pRk9SdVgxOEtENlk4Z1VqYW1peEVSQS1ZMWhqbmVF?oc=5",
+   "source": "Newsdesk",
+   "published": "2026-12-16T05:27:34.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-16T18:36:06.422Z"
   },
   {
    "id": "476f43d3c1aa",
@@ -1376,7 +1404,8 @@
     "News18",
     "PW",
     "ABP Live English",
-    "FlipItMoney"
+    "FlipItMoney",
+    "AglaSem News"
    ],
    "firstSeen": "2026-12-15T14:19:04.442Z"
   },
