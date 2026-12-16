@@ -1613,343 +1613,450 @@
  ],
  "points": [
   {
-   "id": "a3fa32846a",
+   "id": "bbhu15dec26",
    "date": "2026-12-15",
-   "fact": "चमोली के सहायक शिक्षक रोमेश शाह को डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार से सम्मानित किया गया।",
-   "cat": "पुरस्कार/सम्मान",
+   "fact": "उत्तराखंड मंत्रिमंडल ने 15 दिसंबर को मुख्यमंत्री बैणी-भुली आर्थिक स्वावलंबन योजना को मंज़ूरी दी, जिसमें स्वयं सहायता समूह की पात्र महिला को दो किस्तों में ₹20,000 मिलेंगे।",
+   "cat": "योजना/नीति",
    "imp": 3,
-   "tag": "डॉ. आंबेडकर फेलोशिप",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "मुख्यमंत्री बैणी-भुली आर्थिक स्वावलंबन योजना",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "Chamoli News: रोमेश शाह को मिला डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार",
-     "link": "https://www.amarujala.com/uttarakhand/chamoli/romesh-shah-receives-dr-ambedkar-national-fellowship-award-gopeshwar-news-c-47-1-sdrn1002-122444-2026-12-15",
-     "source": "Amar Ujala"
+     "title": "चुनाव से पहले महिलाओं को साधने की बड़ी पहल, बैंणी-भुली योजना से हर लाभार्थी को मिलेंगे 20 हजार रुपए",
+     "link": "https://etvbharat.com/hi/state/uttarakhand-cabinet-approves-mukhyamantri-baini-bhuli-yojana-before-assembly-election-2027-uts26121508219",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "'Baini-Bhuli' scheme, financial assistance to youth and women groups: U'khand Cabinet approves 26 proposals",
+     "link": "https://ianslive.in/baini-bhuli-scheme-financial-assistance-to-youth-and-women-groups-dhami-cabinet-approves-26-proposals--20261215211252",
+     "source": "IANS"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट के बड़े फैसले: मानदेय वृद्धि, टैबलेट और श्रम सुधार",
+     "link": "https://uktez.com/major-decisions-by-the-uttarakhand-cabinet-honorarium-hike-tablets-and-labor-reforms/",
+     "source": "uktez"
     }
    ],
-   "added": "2026-12-15T18:39:28.288Z",
+   "added": "2026-12-15T21:00:00.000Z",
    "details": [
     {
-     "k": "पद",
-     "v": "सहायक शिक्षक, राजकीय इंटर कॉलेज थिरपाक, चमोली"
+     "k": "पात्रता",
+     "v": "आयु 18 से 70 वर्ष, ग्रामीण क्षेत्र की निवासी और राज्य ग्रामीण आजीविका मिशन से जुड़े स्वयं सहायता समूह की सदस्य"
     },
     {
-     "k": "कारण",
-     "v": "सामाजिक क्षेत्र में किए गए कार्यों के लिए"
+     "k": "कौन पात्र नहीं",
+     "v": "जिस परिवार में महिला या उसका पति आयकर देता हो या सरकारी नौकरी में हो"
     },
     {
-     "k": "संस्था",
-     "v": "भारतीय दलित साहित्य अकादमी, नई दिल्ली"
+     "k": "राशि",
+     "v": "₹10,000 की दो किस्तें DBT से, पहली किस्त दिसंबर 2026 में, दूसरी किस्त आजीविका कार्य की प्रगति देखकर"
     },
     {
-     "k": "समारोह तिथि",
-     "v": "12 और 13 दिसंबर"
+     "k": "बजट",
+     "v": "दो वर्ष में ₹1,041.98 करोड़"
     },
     {
-     "k": "अध्यक्ष",
-     "v": "सत्यप्रकाश जटिया, पार्लियामेंट्री बोर्ड सदस्य एवं पूर्व सामाजिक न्याय एवं सहकारिता मंत्री"
+     "k": "शहरी महिलाएं",
+     "v": "4,506 शहरी स्वयं सहायता समूहों की 33 हज़ार से अधिक महिलाओं को भी ₹20,000 मिलेंगे"
     },
     {
-     "k": "संस्था स्थान",
-     "v": "भारतीय दलित साहित्य अकादमी नई दिल्ली में स्थित है",
+     "k": "पृष्ठभूमि",
+     "v": "योजना की घोषणा नवंबर 2026 में पीपलकोटी (चमोली) में हुई थी",
      "t": "g"
     }
    ],
-   "sum": "राजकीय इंटर कॉलेज थिरपाक के सहायक शिक्षक रोमेश शाह को सामाजिक कार्यों के लिए भारतीय दलित साहित्य अकादमी द्वारा डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार से सम्मानित किया गया।",
+   "sum": "मंत्रिमंडल ने बैणी-भुली योजना के नियम मंज़ूर किए। राज्य में 70,876 स्वयं सहायता समूह हैं, जिनसे पाँच लाख से अधिक महिलाएं जुड़ी हैं।",
    "quiz": {
-    "q": "डॉ. आंबेडकर राष्ट्रीय फेलोशिप पुरस्कार किसने प्राप्त किया?",
-    "a": "रोमेश शाह"
+    "q": "बैणी-भुली योजना में पात्र महिला को कुल कितनी राशि मिलेगी?",
+    "a": "₹20,000 (₹10,000 की दो किस्तें)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "cabn15dec26",
+   "date": "2026-12-15",
+   "fact": "उत्तराखंड मंत्रिमंडल ने 15 दिसंबर को राजस्व न्यायालय (ई-कोर्ट के विविध आयाम) नियमावली 2026 और उपजीविकाजन्य सुरक्षा, स्वास्थ्य एवं कार्यदशाएं नियमावली 2026 को मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "ई-कोर्ट और श्रम नियमावली 2026",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "उत्तराखंड कैबिनेट बैठक: बैंणी-भुली योजना को मंजूरी, पीआरडी जवानों को साल भर रोजगार, पढ़ें सभी 26 प्रस्ताव",
+     "link": "https://www.etvbharat.com/hi/state/more-than-25-proposals-approved-in-uttarakhand-cabinet-meeting-on-december-15-uts26121506488",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "धामी कैबिनेट बैठक में लिए गए कई अहम फैसले, पढें एक नजर में",
+     "link": "https://mukhyadhara.in/many-important-decisions-taken-in-dhami-cabinet-meeting/",
+     "source": "Mukhyadhara"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट के बड़े फैसले: मानदेय वृद्धि, टैबलेट और श्रम सुधार",
+     "link": "https://uktez.com/major-decisions-by-the-uttarakhand-cabinet-honorarium-hike-tablets-and-labor-reforms/",
+     "source": "uktez"
+    }
+   ],
+   "added": "2026-12-15T21:00:00.000Z",
+   "details": [
+    {
+     "k": "ई-कोर्ट नियमावली",
+     "v": "राजस्व न्यायालयों में ई-फाइलिंग और ऑडियो-वीडियो माध्यम से सुनवाई की व्यवस्था"
+    },
+    {
+     "k": "श्रम नियमावली",
+     "v": "दिन में 8 घंटे का कार्य समय, ओवरटाइम पर दोगुनी मज़दूरी और हर कर्मचारी को लिखित नियुक्ति पत्र"
+    },
+    {
+     "k": "प्रवासी श्रमिक",
+     "v": "साल में एक बार गृह राज्य जाने के लिए यात्रा भत्ता"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "यह नियमावली केंद्र की उपजीविकाजन्य सुरक्षा, स्वास्थ्य और कार्यदशा संहिता 2020 से जुड़ी है, जो चार श्रम संहिताओं में से एक है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी की अध्यक्षता में हुई बैठक में कुल 26 प्रस्ताव मंज़ूर हुए, जिनमें ये दो नई नियमावलियाँ शामिल हैं।",
+   "quiz": {
+    "q": "उत्तराखंड की नई श्रम नियमावली 2026 में एक दिन का सामान्य कार्य समय कितना है?",
+    "a": "8 घंटे"
    },
    "depth": "article"
   },
   {
    "id": "b8818fc492",
    "date": "2026-12-15",
-   "fact": "रुद्रप्रयाग के कार्तिक स्वामी मंदिर में पहली बार कार्तिक महादीपम् प्रज्ज्वलित किया गया।",
+   "fact": "रुद्रप्रयाग के क्रौंच पर्वत पर स्थित कार्तिक स्वामी मंदिर में 15 दिसंबर को पहली बार कार्तिक महादीपम् जलाया गया, जो तमिलनाडु की कार्तिगई दीपम परंपरा पर आधारित है।",
    "cat": "संस्कृति/धर्म",
    "imp": 3,
    "tag": "कार्तिक महादीपम्",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड के कार्तिक स्वामी मंदिर में पहली बार 'कार्तिक महादीपम' प्रज्ज्वलित, देखिए तस्वीरें",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNDcxMmhxdVBmQTBVOGtrNFRTbnE3SlBrbTVrLUlJajZjSEZRbGRQRWpoT0haWnNaSjVxVHBWNWcyeDlfNmtWd0wyQlVyOWtuQ1pRSUFaUUpHTGhITnRXN1NiTVd3TVVLTktQOXJxbmNNYzlKMFY2SDZ0cGVEQ0VBTUl3b0VndVlUeVhpQmF2cHNncUZMbnpBdGtWMzJ3TGdjVzl4aEt4VFRlT0FoWlhsZnNkUTF2ZlBYaVJ2Z1d1SVRZTWo3VEd5UExnVVZUb0lycUdrTFpLWdIB3AFBVV95cUxNWWdLaVM1elZEdnZRWjZQcS1haWxLOEs3R0xUcGFIMnlFMjMtNEthdnBRYXAxdnRERFRDanZGQ2lEX2hwc1VCYUtRa3NpTVZCeGVrZlMtVjBCU3BURTQtcjVJV2llOWltRFlqS0hkc1NjWUl5b09CWWtRUU9LajJraE1nbkJxYk95NU9rTXl4YmNCdnhRa0JtYTRKcW5WcTZVYzV5MFBVZVRCUzhNYk94N2l6VEYtWnJJZmRxemx0Z0tVZEFZN1c1VWRxVEg4bmhaejcyUGRxQUdQQTlo?oc=5",
-     "source": "ETV Bharat",
-     "read": "https://www.amarujala.com/uttarakhand/rudraprayag/uttarakhand-cm-dhami-to-visit-kartik-swami-karthigai-deepam-festival-to-be-celebrated-for-the-first-time-2026-12-15"
-    },
-    {
-     "title": "सीएम पुष्कर सिंह धामी द्वारा प्रथम कार्तिक महादीपम् प्रज्ज्वलित, उत्तराखंड-तमिलनाडु के संबंधों को दी नई पहचान",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdUVQWV9MLTl3bzU0blFIOFRkY2VqTDZVRnVYbkRYV2xkem1WckNtRUJ5S2Z1YVlCVkUtNzdtWm5IenJUbHlUQXJyNHNGXy12NGQ1UHlzSU9ja3hxRm51c25qNGNKRWRyVnFKaDNQdkt3UHBxeGo2c2pKaUROcTFfWHVDYm91VnVzbThoQWdocUNlS2lYV0czOS03dndPLXpIYWxLdUNCVS1EWlUzMUF4cm1lRFBzWDVSM211ODZHMl9RZFA2cVIxc1NYODRCRndrMm0zdHFacG5KRXBBU1HSAesBQVVfeXFMUGZITVNQbDhnWEY2SFg3M0dDUjl5eHljcUs3MGt3M2wtSE1TdVAwcU5UZ0NLeGZldktIanR3aDVRZUJqQmpUQVpkbWt0b0VPTWh2b0R3ZUprazcxWENEZ3NpNW1CTWhuMzlYeHdHbjFsLTNPNFIxUVczQ3N0bjI4TnR3TmViWXJmcDNBenNsZUphLUI1c0V6NnRBakJCUEFQSDBRNzVmSFMyTG9ubF9GVmgxeEVmUHczVDdCajZzZWEtTUNVUTlEYVFLb2tmdUZKTldXRTVVU2dGbC1hMXdyMVkycEYtT0hoX1BKYw?oc=5",
-     "source": "Navbharat Live"
-    },
-    {
-     "title": "Karthik Mahadeepam lit for first time at Uttarakhand’s Karthik Swami Dham, marks a historic confluence of North- South spiritual traditions",
-     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUmwtNDN2OHhkeWgwaWgwV2Jqc3FTeXlfbXFfa0JPU2VVRzFuTXBXVU5rOVNnMi1rNWQ0NFFjX05XQms3dWpwN2k1djZHb0lxLVBJbU56ZW5NRTJhb1pvbHg3YllTS3hTc3g3YXhtMjk0MUFYMk81RFFKTkxSbmx2Z2dsYzRiRVVhZlhOUldtNGJVM1R2Mzh3RzFOUHM5anRFdGJVQXlLeGpGY2t3TWVXa1h2cWFsNW1xTVdfM1RmUmxuTTBWTndCVXpfWjR1d2JaTjE3TkdvYVkxTDktVXpZLTdFVW9xVjgzc3U0eXJZd3JUQlVwamozRFptSTdnUXhjZUg4NGlNRTl4Tk5VSktxUDdSZUZxYUtKZFAzWWFSY2pKZDJGb1EwaWtQcGpkZ9IBuwJBVV95cUxOSkw4aGViNnd4Q09VejBkZXhqTFZLVmgxM2Q2cURadkVHRkdlYWJBVV9XeXZLTzJBbEEwTnZfb1dXRlJfcTNZbE5QRnh5dXdHSGtSXzZ6MkJITnd3Z1VrUzdSZjNvSXFLVnM3Ym13TDRlckdVREtVRDBSa1hSVFEya0hEZ2w4WEpBaXhoWnEwSHVnNGpYbWtwTnpOejJwWDhGZ3lzdVFQSlNWd1pMdDFoZ0pzVVhOUkY4TDQxTV85Q011RnhPYXNzeXJCQTlYcDY0c3JYTHY5SkM3MmlfaHlTUjBKZENqc0VnazgyRXoxSlh0dkE1eU03ZFIwSTFEcWt4TE16dGRmMi1icTlMNU44emdBNnJhbkFQVFBBcVlXZzdaUExjOW10UTdvY0RXeUZ1RjAxdHEtcjBPSzQ?oc=5",
-     "source": "The New Indian Express"
-    },
-    {
-     "title": "कार्तिक स्वामी मंदिर में CM धामी ने प्रज्ज्वलित किया पहला महादीपम्, आध्यात्मिक पर्यटन के लिए 7 बड़ी घोषणाएं",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkJmSzZMVFF4eEFsaGR0eUJCNUhQNHZzRUdfSXlSUl9fam83di1RQlJBQzRFTWkySTl2OWVBUXN3Vy1wQzBRQ1ZYbWExYXoyNUI2azV3M0d4SmlMRk5KTUk3RDBYU0JCeE0tbHlMR1JTMlAwWWM1M3lPeFJiSUo0Y19ULWhXT2J4cllNS0JuNTZUUmFMSVFWNmtXOW9RZDlQMlEyXy12RQ?oc=5",
-     "source": "The Bharat Now"
+     "title": "CM Dhami lights first Kartik Mahadeepam, announces seven projects for shrine",
+     "link": "https://pioneeredge.in/cm-dhami-lights-first-kartik-mahadeepam-announces-seven-projects-for-shrine/",
+     "source": "Pioneer Edge"
     },
     {
      "title": "Uttarakhand Inaugurates First-Ever Karthik Mahadeepam; CM Dhami Announces 7 Development Projects",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2RqbHM0QVJKTUJ6M3VEeW9saGpVT1FiSXhFSmdZUUpzVXA2WGNwNjQ2V0VjWmFSTEpyWjV2bHQ1eVhqTjVWMHFMQW1YTDlaS2ZWckxrMHlDMW04el9tV2wxVW1zMmFGcXJXMHlPMjhrVzhtZjBCME0xTkhaRl9lNFFxMC1rc1dsWEJqVVN4cGp2MVZRd0JTQUFJSzdwN3B4V0wtbzBYVGJ3ZWtpYXRLdS1CLWk4SUFnVDZF?oc=5",
+     "link": "https://indianmasterminds.com/news/uttarakhand-karthik-mahadeepam-inauguration-dhami-seven-development-projects-258661/",
      "source": "Indian Masterminds"
-    },
-    {
-     "title": "On lines of Tamil Nadu, Dhami lights first Kartik Mahadeepam at Rudraprayag’s Kartik Swami temple",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMjlsQU8ycEdFdTBhNlR2N3psa1JJM1FCeThhUzdWbmhZalpFWm9aQU5qWDFVUU1JYld3eERtOWZLQ1NBM2FTSDJQU01MbkdrSWstcjdOOFNONDlnajM3NUctVnBOOVZDaWRWcXJ4VTdYVWUwRDNOckdTcDQtZXhWMDdYQXVvUmtvRjFUdUxFYWdnYTl2V2xSemhBeWhUUDNuNnA1QUpKWmtxT0hEZUdiVG94UkJJY19VQzktLVdvQ0NVUmU2MVA3OUZBb2VYU1ZzRFVxTGNsXzFsU1BGcEdKYktMTXc0OThxMmlkeWcwQWRjVzlWa24zU0JqcFVFZjMt0gGGAkFVX3lxTFBiY1MzUXFreGFOdFlORHhLZFpVOWlsSThaREFpd3U1dXN0YU1sOWVsSmNDYzY2RDZ3MDhIbzNXZXFWMURsQnJjSnJud0x6blJ3am1BZU5iT1Fpcmg4R1piWmpmNjZtNE9jbDE2S01fMTh2V2NJOXB3cjl1S0t5TDNUZTNPMngwUWJubWNJNnhqeWY2Q0g4UUlwcDJtUlh6cWJSd0Z4dVkxRzhJb29WRWxRWTFLUUJkTVR2S05Ldm9fT3Z5WGl5TWdSZnlnTUFQUC1kRDl6ampRUFJweXNqd1l4OXNiUUFYeFItdHhaV1k5UnctbU9FZi1CVFF6MHJtR2pPT2E4TFE?oc=5",
-     "source": "The Times of India"
-    },
-    {
-     "title": "रुद्रप्रयाग में पहली बार प्रज्जवलित हुआ कार्तिगाई दीपम, क्या है 360 गांवों के आराध्य की कहानी?",
-     "link": "https://www.tv9hindi.com/state/uttarakhand/rudraprayag-kartigai-deepam-cm-dhami-kartik-swami-temple-north-south-traditions-3993498.html",
-     "source": "TV9 Bharatvarsh"
     }
    ],
-   "added": "2026-12-15T18:39:28.288Z",
+   "added": "2026-12-15T21:00:00.000Z",
    "details": [
     {
-     "k": "प्रज्ज्वलनकर्ता",
+     "k": "दीप प्रज्ज्वलन",
      "v": "मुख्यमंत्री पुष्कर सिंह धामी"
     },
     {
-     "k": "अवधि",
-     "v": "आगामी 12 महीनों तक विभिन्न धार्मिक एवं सांस्कृतिक गतिविधियों के साथ जारी रहेगा"
+     "k": "उद्देश्य",
+     "v": "उत्तराखंड और तमिलनाडु की आध्यात्मिक और सांस्कृतिक परंपराओं को जोड़ना, अगले 12 महीने तक धार्मिक और सांस्कृतिक कार्यक्रम"
     },
     {
-     "k": "सुविधाएँ",
-     "v": "पार्किंग, ठहरने की व्यवस्था, भोजन‑पानी, शौचालय, रेलिंग, गेस्ट हाउस, हेलीपैड"
+     "k": "7 घोषणाएं",
+     "v": "कनकचौरी में पार्किंग, गेस्ट हाउस, पैदल मार्ग सुधार, हेलीपैड, पेयजल, मास्टर प्लान और स्वारी से मंदिर तक मार्ग"
     },
     {
-     "k": "सजावट",
-     "v": "मंदिर को लगभग 17 कुंटल फूलों से सजाया गया"
-    },
-    {
-     "k": "स्थानीय मान्यता",
-     "v": "रुद्रप्रयाग और चमोली के 360 गांवों में कार्तिक स्वामी प्रमुख देवता माना जाता है"
-    },
-    {
-     "k": "उपस्थित",
-     "v": "देशभर के संत‑महात्मा और तमिलनाडु से आए श्रद्धालु"
-    },
-    {
-     "k": "मंदिर महत्व",
-     "v": "श्री कार्तिक स्वामी मंदिर रुद्रप्रयाग में प्रमुख हिन्दू तीर्थस्थल है",
+     "k": "पृष्ठभूमि",
+     "v": "मंदिर भगवान कार्तिकेय को समर्पित है, जिन्हें दक्षिण भारत में मुरुगन कहा जाता है",
      "t": "g"
     }
    ],
-   "sum": "रुद्रप्रयाग के कार्तिक स्वामी मंदिर में मुख्यमंत्री पुष्कर सिंह धामी ने पहली बार कार्तिक महादीपम् प्रज्ज्वलित किया, जिससे उत्तराखंड‑दक्षिण भारत की आध्यात्मिक जुड़ाव को नया आयाम मिला।",
+   "sum": "मुख्यमंत्री ने मंदिर में पहला कार्तिक महादीपम् जलाया और क्षेत्र के विकास के लिए सात घोषणाएं कीं।",
    "quiz": {
-    "q": "रुद्रप्रयाग के कार्तिक स्वामी मंदिर में कार्तिक महादीपम् का प्रज्ज्वलन किसने किया?",
-    "a": "मुख्यमंत्री पुष्कर सिंह धामी"
+    "q": "दिसंबर 2026 में पहला कार्तिक महादीपम् उत्तराखंड के किस मंदिर में जलाया गया?",
+    "a": "कार्तिक स्वामी मंदिर, रुद्रप्रयाग"
    },
    "depth": "article"
   },
   {
-   "id": "cf3c95167c",
+   "id": "mand15dec26",
    "date": "2026-12-15",
-   "fact": "हेमकुंड और केदारनाथ के लिए जल्द ही केबल‑रोपवे निर्माण की योजना घोषित की गई।",
+   "fact": "उत्तराखंड मंत्रिमंडल ने भोजनमाताओं का मानदेय ₹3,000 से ₹4,000, ग्राम प्रहरियों का ₹2,000 से ₹3,000 और अतिथि शिक्षकों का ₹25,000 से ₹35,000 प्रतिमाह किया।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "मानदेय वृद्धि",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "'Baini-Bhuli' scheme, financial assistance to youth and women groups: U'khand Cabinet approves 26 proposals",
+     "link": "https://ianslive.in/baini-bhuli-scheme-financial-assistance-to-youth-and-women-groups-dhami-cabinet-approves-26-proposals--20261215211252",
+     "source": "IANS"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट बैठक: बैंणी-भुली योजना को मंजूरी, पीआरडी जवानों को साल भर रोजगार, पढ़ें सभी 26 प्रस्ताव",
+     "link": "https://www.etvbharat.com/hi/state/more-than-25-proposals-approved-in-uttarakhand-cabinet-meeting-on-december-15-uts26121506488",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "धामी कैबिनेट बैठक में लिए गए कई अहम फैसले, पढें एक नजर में",
+     "link": "https://mukhyadhara.in/many-important-decisions-taken-in-dhami-cabinet-meeting/",
+     "source": "Mukhyadhara"
+    }
+   ],
+   "added": "2026-12-15T21:00:00.000Z",
+   "details": [
+    {
+     "k": "ग्राम प्रहरी",
+     "v": "5,765 ग्राम प्रहरियों को लाभ"
+    },
+    {
+     "k": "उच्च शिक्षा",
+     "v": "406 संविदा शिक्षकों का मानदेय ₹35,000 से ₹45,000 प्रतिमाह"
+    },
+    {
+     "k": "सफाई कर्मचारी",
+     "v": "शहरी निकायों में मानदेय ₹500 से ₹600 प्रतिदिन"
+    },
+    {
+     "k": "सैनिक कल्याण",
+     "v": "ब्लॉक प्रतिनिधियों का मानदेय ₹8,000 से ₹10,000"
+    },
+    {
+     "k": "PRD",
+     "v": "प्रांतीय रक्षक दल के जवानों को सालभर रोज़गार"
+    },
+    {
+     "k": "मंगल दल",
+     "v": "हर युवक मंगल दल और महिला मंगल दल को एकमुश्त ₹10,000"
+    }
+   ],
+   "sum": "15 दिसंबर की कैबिनेट बैठक में शिक्षा, पुलिस, शहरी निकाय और सैनिक कल्याण से जुड़े कर्मियों का मानदेय बढ़ाया गया।",
+   "quiz": {
+    "q": "दिसंबर 2026 की कैबिनेट के बाद उत्तराखंड में भोजनमाताओं का मासिक मानदेय कितना हुआ?",
+    "a": "₹4,000"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "shik15dec26",
+   "date": "2026-12-15",
+   "fact": "उत्तराखंड मंत्रिमंडल ने मुख्यमंत्री उच्च शिक्षा शेवेनिंग छात्रवृत्ति योजना में संशोधन और राजकीय महाविद्यालयों व राज्य विश्वविद्यालयों के छात्रों को टैबलेट के लिए ₹12,000 देने को मंज़ूरी दी।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 2,
+   "tag": "शेवेनिंग छात्रवृत्ति और टैबलेट सहायता",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "धामी कैबिनेट बैठक में लिए गए कई अहम फैसले, पढें एक नजर में",
+     "link": "https://mukhyadhara.in/many-important-decisions-taken-in-dhami-cabinet-meeting/",
+     "source": "Mukhyadhara"
+    },
+    {
+     "title": "'Baini-Bhuli' scheme, financial assistance to youth and women groups: U'khand Cabinet approves 26 proposals",
+     "link": "https://ianslive.in/baini-bhuli-scheme-financial-assistance-to-youth-and-women-groups-dhami-cabinet-approves-26-proposals--20261215211252",
+     "source": "IANS"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट के बड़े फैसले: मानदेय वृद्धि, टैबलेट और श्रम सुधार",
+     "link": "https://uktez.com/major-decisions-by-the-uttarakhand-cabinet-honorarium-hike-tablets-and-labor-reforms/",
+     "source": "uktez"
+    }
+   ],
+   "added": "2026-12-15T21:00:00.000Z",
+   "details": [
+    {
+     "k": "छात्रवृत्ति",
+     "v": "हर वर्ष अधिकतम 5 छात्रों को ब्रिटेन के विश्वविद्यालयों में एक वर्षीय स्नातकोत्तर पढ़ाई के लिए"
+    },
+    {
+     "k": "प्राथमिकता",
+     "v": "राज्य के सरकारी संस्थानों के छात्रों को"
+    },
+    {
+     "k": "टैबलेट",
+     "v": "राशि DBT से सीधे छात्र के बैंक खाते में"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "शेवेनिंग ब्रिटेन सरकार की अंतरराष्ट्रीय छात्रवृत्ति है, जो 1983 में शुरू हुई",
+     "t": "g"
+    }
+   ],
+   "sum": "कैबिनेट ने विदेश में पढ़ाई की छात्रवृत्ति के नियम बदले, टैबलेट सहायता मंज़ूर की और कई सरकारी विद्यालयों के उच्चीकरण पर भी सहमति दी।",
+   "quiz": {
+    "q": "मुख्यमंत्री उच्च शिक्षा शेवेनिंग छात्रवृत्ति से छात्र किस देश में पढ़ाई कर सकेंगे?",
+    "a": "ब्रिटेन (यूनाइटेड किंगडम)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "tehr15dec26",
+   "date": "2026-12-15",
+   "fact": "टिहरी को वैश्विक पर्यटन गंतव्य बनाने के लिए कोटी कॉलोनी में THDC की 27.48 हेक्टेयर भूमि पर्यटन विभाग को देने का प्रस्ताव उत्तराखंड मंत्रिमंडल ने केंद्र को भेजने पर सहमति दी।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
-   "tag": "हेमकुंड रोपवे",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "टिहरी वैश्विक पर्यटन गंतव्य",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "हेमकुंड और केदारनाथ के लिए जल्द बनेगा रोपवे : महेंद्र भट्ट",
-     "link": "https://www.amarujala.com/uttarakhand/chamoli/ropeways-for-hemkund-and-kedarnath-to-be-built-soon-mahendra-bhatt-gopeshwar-news-c-47-1-sdrn1001-122456-2026-12-15",
-     "source": "Amar Ujala"
+     "title": "धामी कैबिनेट बैठक में लिए गए कई अहम फैसले, पढें एक नजर में",
+     "link": "https://mukhyadhara.in/many-important-decisions-taken-in-dhami-cabinet-meeting/",
+     "source": "Mukhyadhara"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट बैठक: बैंणी-भुली योजना को मंजूरी, पीआरडी जवानों को साल भर रोजगार, पढ़ें सभी 26 प्रस्ताव",
+     "link": "https://www.etvbharat.com/hi/state/more-than-25-proposals-approved-in-uttarakhand-cabinet-meeting-on-december-15-uts26121506488",
+     "source": "ETV Bharat"
     }
    ],
-   "added": "2026-12-15T18:39:28.288Z",
-   "details": [
-    {
-     "k": "योजना का उद्देश्य",
-     "v": "हेमकुंड और केदारनाथ यात्रा को सुगम बनाना"
-    },
-    {
-     "k": "घोषणा करने वाला",
-     "v": "राज्यसभा सांसद महेंद्र भट्ट"
-    },
-    {
-     "k": "टेंडर स्थिति",
-     "v": "टेंडर प्रक्रिया पूरी, निर्माण जल्द शुरू होगा"
-    },
-    {
-     "k": "पद",
-     "v": "राज्यसभा सांसद, भाजपा उत्तराखंड प्रदेश अध्यक्ष महेंद्र भट्ट",
-     "t": "g"
-    }
-   ],
-   "sum": "हेमकुंड और केदारनाथ के लिए केबल‑रोपवे निर्माण की योजना राज्यसभा सांसद महेंद्र भट्ट ने घोषित की।",
-   "quiz": {
-    "q": "केबल‑रोपवे निर्माण की योजना किन दो पवित्र स्थलों के लिए घोषित की गई?",
-    "a": "हेमकुंड और केदारनाथ"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "5e97c525e4",
-   "date": "2026-12-15",
-   "fact": "रुद्रप्रयाग के दो शिक्षकों को राष्ट्रीय फेलोशिप अवार्ड‑2026 से सम्मानित किया गया।",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 2,
-   "tag": "राष्ट्रीय फेलोशिप",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Rudraprayag News: नेशनल फेलोशिप अवार्ड से सम्मानित हुए रुद्रप्रयाग के दो शिक्षक",
-     "link": "https://www.amarujala.com/uttarakhand/rudraprayag/two-teachers-from-rudraprayag-honored-with-the-national-fellowship-award-rudraprayag-news-c-52-1-vkn1009-122707-2026-12-15",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-15T18:39:28.288Z",
-   "details": [
-    {
-     "k": "प्राप्तकर्ता",
-     "v": "वीरपाल परसवाण (सहायक अध्यापक) और भुवनेश्वरी चंदानी (डीएटी प्रवक्ता)"
-    },
-    {
-     "k": "आयोजन स्थल",
-     "v": "पंचशील आश्रम, दिल्ली"
-    },
-    {
-     "k": "जिला गठन",
-     "v": "16 सितंबर 1997",
-     "t": "g"
-    },
-    {
-     "k": "राज्य",
-     "v": "उत्तराखंड",
-     "t": "g"
-    }
-   ],
-   "sum": "रुद्रप्रयाग के सहायक अध्यापक वीरपाल परसवाण और डीएटी प्रवक्ता भुवनेश्वरी चंदानी को भारतीय दलित साहित्य अकादमी के 42वें राष्ट्रीय अधिवेशन में राष्ट्रीय फेलोशिप अवार्ड‑2026 से सम्मानित किया गया।",
-   "quiz": {
-    "q": "रुद्रप्रयाग के किन दो शिक्षकों को राष्ट्रीय फेलोशिप अवार्ड‑2026 मिला?",
-    "a": "वीरपाल परसवाण और भुवनेश्वरी चंदानी"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "987fc6721f",
-   "date": "2026-12-15",
-   "fact": "स्वामी राम हिमालयन विश्वविद्यालय (एसआरएचयू) को प्रतिष्ठित आईएफईआरडी पुरस्कार मिला।",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 2,
-   "tag": "आईएफईआरडी पुरस्कार",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Rishikesh News: एसआरएचयू को मिला आईएफईआरडी पुरस्कार",
-     "link": "https://www.amarujala.com/uttarakhand/rishikesh/srhu-receives-iferd-award-rishikesh-news-c-38-1-rks1002-150038-2026-12-15",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-15T18:39:28.288Z",
-   "details": [
-    {
-     "k": "प्रस्तुति स्थल",
-     "v": "पीएचडी हाउस के एलपीएस ऑडिटोरियम, नई दिल्ली"
-    },
-    {
-     "k": "प्रस्तुति प्रतिनिधि",
-     "v": "डॉ. विजेंद्र चौहान (महानिदेशक शैक्षणिक विकास)"
-    },
-    {
-     "k": "स्थापना वर्ष",
-     "v": "2012",
-     "t": "g"
-    },
-    {
-     "k": "मुख्यालय",
-     "v": "देहरादून, उत्तराखंड",
-     "t": "g"
-    }
-   ],
-   "sum": "स्वामी राम हिमालयन विश्वविद्यालय, जौलीग्रांट को अंतरराष्ट्रीय फेडरेशन फॉर एजुकेशन, रिसर्च एंड डेवलपमेंट के ग्लोबल समिट में उच्च शिक्षा के क्षेत्र में आईएफईआरडी अवॉर्ड से सम्मानित किया गया।",
-   "quiz": {
-    "q": "स्वामी राम हिमालयन विश्वविद्यालय को किस पुरस्कार से सम्मानित किया गया?",
-    "a": "आईएफईआरडी अवॉर्ड"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "c7d1d1cf33",
-   "date": "2026-12-15",
-   "fact": "टनकपुर पावर स्टेशन को राजभाषा पुरस्कार प्रदान किया गया।",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 2,
-   "tag": "राजभाषा पुरस्कार",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Champawat News: टनकपुर पावर स्टेशन को मिला राजभाषा पुरस्कार",
-     "link": "https://www.amarujala.com/uttarakhand/champawat/tanakpur-power-station-receives-official-language-award-champawat-news-c-229-1-alm1003-147960-2026-12-15",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-15T18:39:28.288Z",
+   "added": "2026-12-15T21:00:00.000Z",
    "details": [
     {
      "k": "स्थान",
-     "v": "बनबसा, चम्पावत, उत्तराखंड"
+     "v": "कोटी कॉलोनी, टिहरी झील के किनारे, टिहरी गढ़वाल"
     },
     {
-     "k": "प्रदानकर्ता",
-     "v": "एनएचपीसी के सीएमडी भूपेंद्र गुप्ता"
+     "k": "जल जीवन मिशन",
+     "v": "इसी बैठक में रेट्रोफिटिंग कार्यों के लगभग ₹633 करोड़ राज्य सरकार द्वारा वहन करने को मंज़ूरी, पहले चरण में ₹233 करोड़"
     },
     {
-     "k": "प्राप्तकर्ता",
-     "v": "टनकपुर पावर स्टेशन के महाप्रबंधक ऋषि रंजन आर्य"
-    },
-    {
-     "k": "प्रकार",
-     "v": "केंद्रीय सार्वजनिक क्षेत्र उद्यम",
+     "k": "पृष्ठभूमि",
+     "v": "टिहरी बांध भागीरथी नदी पर बना है और 260.5 मीटर ऊँचा भारत का सबसे ऊँचा बांध है",
      "t": "g"
     }
    ],
-   "sum": "एनएचपीसी के बनबसा स्थित टनकपुर पावर स्टेशन को राजभाषा कार्यान्वयन के लिए प्रोत्साहन पुरस्कार मिला, जिसे फरीदाबाद में सीएमडी भूपेंद्र गुप्ता ने प्रस्तुत किया।",
+   "sum": "भूमि हस्तांतरण पर अंतिम स्वीकृति केंद्र सरकार से ली जाएगी।",
    "quiz": {
-    "q": "टनकपुर पावर स्टेशन को राजभाषा पुरस्कार किसने प्रदान किया?",
-    "a": "एनएचपीसी के सीएमडी भूपेंद्र गुप्ता"
+    "q": "टिहरी वैश्विक पर्यटन गंतव्य के लिए किस संस्था की भूमि पर्यटन विभाग को देने का प्रस्ताव है?",
+    "a": "THDC"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
-   "id": "3ed7549842",
+   "id": "nipr15dec26",
    "date": "2026-12-15",
-   "fact": "धामी सरकार ने जल, पर्यटन और अवसंरचना परियोजनाओं के लिए कुल 438 करोड़ रुपये की मंजूरी दी।",
-   "cat": "अर्थव्यवस्था",
+   "fact": "कुमाऊं विश्वविद्यालय के पूर्व कुलपति प्रो. दीवान सिंह रावत को राष्ट्रीय औषधीय शिक्षा एवं अनुसंधान संस्थान (NIPER) कोलकाता का निदेशक नियुक्त किया गया।",
+   "cat": "नियुक्ति",
    "imp": 2,
-   "tag": "जल पर्यटन निवेश",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "NIPER कोलकाता निदेशक",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "Uttarakhand CM Pushkar Singh Dhami Approves Over ₹438 Crore for Water, Tourism and Infrastructure Projects",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHI4eTdtV1hpalpnRTBZcVNwX0hjOW1rekp1NDFsQ0J1cnBwQW14ZTAyQ1k1Sng0VjBkZ2NSMUdkV3M1dE9xRm1UMDNPdVVTd2hGcW1NdVU5Uk02WlhqZU5lZjhfenE1ZFN3WXhvNi14WXVhSm93dHRSTzVRZFdRMl9BdXpwY2ljZ1drYktZV1c3UGh4NlpuTWp3?oc=5",
-     "source": "Indian Masterminds"
-    }
-   ],
-   "added": "2026-12-15T18:39:28.288Z",
-   "details": [
-    {
-     "k": "मुख्य मंत्री",
-     "v": "पुश्कर सिंह धामी"
+     "title": "दिल्ली विश्वविद्यालय के प्रोफेसर डॉ. दीवान सिंह रावत बने एनआईपीईआर कोलकाता के निदेशक",
+     "link": "https://hindi.ianslive.in/delhi-vishwavidyalaya-ke-professor-dr-diwan-singh-rawat-bane-niper-kolkata-ke-nideshak--20261215160815",
+     "source": "IANS"
     },
     {
-     "k": "मुख्य मंत्री पद ग्रहण",
-     "v": "जुलाई 2021",
+     "title": "Nainital News: पूर्व कुलपति निपेर कोलकाता के निदेशक नियुक्त",
+     "link": "https://www.amarujala.com/uttarakhand/nainital/former-vice-chancellor-appointed-as-director-of-niper-kolkata-nainital-news-c-238-1-ntl1003-133225-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T21:00:00.000Z",
+   "details": [
+    {
+     "k": "कार्यकाल",
+     "v": "कार्यभार संभालने से 5 वर्ष"
+    },
+    {
+     "k": "परिचय",
+     "v": "दिल्ली विश्वविद्यालय में रसायन विज्ञान के प्रोफेसर, पार्किंसन रोग की दवा पर शोध के लिए प्रसिद्ध"
+    },
+    {
+     "k": "सम्मान",
+     "v": "भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) के फेलो"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "NIPER संस्थान केंद्रीय रसायन और उर्वरक मंत्रालय के औषध विभाग के अधीन हैं",
      "t": "g"
     }
    ],
-   "sum": "धामी सरकार ने जल, पर्यटन और अवसंरचना क्षेत्रों में विकास कार्यों के लिये कुल 438 करोड़ रुपये की वित्तीय मंजूरी दी।",
+   "sum": "प्रो. रावत 31 अगस्त 2026 को कुमाऊं विश्वविद्यालय के कुलपति पद से कार्यमुक्त हुए थे। अब वे NIPER कोलकाता का नेतृत्व करेंगे।",
    "quiz": {
-    "q": "धामी सरकार ने जल, पर्यटन और अवसंरचना परियोजनाओं के लिए कुल कितनी राशि मंजूर की?",
-    "a": "438 करोड़ रुपये"
+    "q": "दिसंबर 2026 में NIPER कोलकाता के निदेशक कौन नियुक्त हुए?",
+    "a": "प्रो. दीवान सिंह रावत"
    },
-   "depth": "headlines"
+   "depth": "article"
+  },
+  {
+   "id": "dbn15dec26",
+   "date": "2026-12-15",
+   "fact": "केंद्र सरकार ने डिजिटल भारत निधि के तहत उत्तराखंड के 16 गाँवों में 4G मोबाइल सेवा की परियोजना को मंज़ूरी दी।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "डिजिटल भारत निधि",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "उत्तराखंड: प्रदेश के 16 गांवों को मिलेगी 4 जी मोबाइल कनेक्टिविटी, केंद्र सरकार ने दी स्वीकृति",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-news-16-villages-in-the-state-to-get-4g-mobile-connectivity-central-government-grants-approval-2026-12-15",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "मुख्यमंत्री धामी के प्रयासों को मिली सफलता, चम्पावत और अल्मोड़ा के ग्रामीण क्षेत्रों में बेहतर होगी संचार सुविधा",
+     "link": "https://janswar.com/the-success-of-the-efforts-of-chief-minister-dhami-communication-facility-will-be-better-in-the-rural-areas-of-champawat-and-almora/",
+     "source": "Janswar"
+    }
+   ],
+   "added": "2026-12-15T21:00:00.000Z",
+   "details": [
+    {
+     "k": "जानकारी",
+     "v": "केंद्रीय संचार मंत्री ज्योतिरादित्य सिंधिया ने मुख्यमंत्री धामी को पत्र भेजकर बताया"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "डिजिटल भारत निधि दूरसंचार अधिनियम 2023 के तहत बनी और इसने यूनिवर्सल सर्विस ऑब्लिगेशन फंड की जगह ली",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री ने चम्पावत और अल्मोड़ा के दूरस्थ क्षेत्रों में मोबाइल टावर का अनुरोध किया था, जिसके बाद यह मंज़ूरी मिली।",
+   "quiz": {
+    "q": "उत्तराखंड के 16 गाँवों में 4G सेवा किस निधि से पहुँचेगी?",
+    "a": "डिजिटल भारत निधि"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "ubse15dec26",
+   "date": "2026-12-15",
+   "fact": "उत्तराखंड बोर्ड की हाईस्कूल और इंटरमीडिएट लिखित परीक्षाएं 22 फरवरी से 18 मार्च 2027 तक होंगी।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 2,
+   "tag": "उत्तराखंड बोर्ड परीक्षा 2027",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "22 फरवरी से शुरू होंगी उत्तराखंड बोर्ड परीक्षा, 2 लाख से ज्यादा परीक्षार्थी होंगे शामिल, 16 जनवरी से प्रैक्टिकल",
+     "link": "https://www.etvbharat.com/hi/state/uttarakhand-board-of-school-education-2027-high-school-and-intermediate-board-exams-from-february-22-uts26121504117",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "उत्तराखंड बोर्ड परीक्षा 2027: 22 फरवरी से शुरू होंगी बोर्ड परीक्षाएं, प्रयोगात्मक परीक्षा 16 जनवरी से",
+     "link": "https://www.amarujala.com/uttarakhand/nainital/uttarakhand-board-high-school-and-intermediate-examinations-to-begin-on-february-22-2026-12-15",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-15T21:00:00.000Z",
+   "details": [
+    {
+     "k": "प्रयोगात्मक परीक्षा",
+     "v": "16 जनवरी से 10 फरवरी 2027"
+    },
+    {
+     "k": "परीक्षार्थी",
+     "v": "2 लाख से अधिक"
+    },
+    {
+     "k": "निर्णय",
+     "v": "परिषद के अध्यक्ष विनोद प्रसाद सिमल्टी की अध्यक्षता में परीक्षा समिति की बैठक"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "उत्तराखंड विद्यालयी शिक्षा परिषद का मुख्यालय रामनगर (नैनीताल) में है",
+     "t": "g"
+    }
+   ],
+   "sum": "परीक्षा समिति ने 15 दिसंबर को 2027 की बोर्ड परीक्षाओं का कार्यक्रम तय किया।",
+   "quiz": {
+    "q": "उत्तराखंड विद्यालयी शिक्षा परिषद का मुख्यालय कहाँ है?",
+    "a": "रामनगर (नैनीताल)"
+   },
+   "depth": "article"
   },
   {
    "id": "ramp14dec26",
@@ -13329,5 +13436,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-15T18:43:55.744Z"
+ "updated": "2026-12-16T01:05:00.000Z"
 }
