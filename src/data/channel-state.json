@@ -2,7 +2,7 @@
  "daily": "2026-12-16",
  "weekly": "2026-w50",
  "monthly": "2026-11",
- "quiz": "2026-12-16",
+ "quiz": "2026-12-17",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -26,7 +26,8 @@
   "history-freedom#11",
   "hindi-jansanchar-computer#16",
   "polity-land-revenue#10",
-  "uttarakhand-vibhutiyan#13"
+  "uttarakhand-vibhutiyan#13",
+  "polity-urban-local-bodies#8"
  ],
  "pyq": {
   "start": "2026-12-06",
