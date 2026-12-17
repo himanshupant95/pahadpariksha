@@ -9,7 +9,7 @@ import { phase, examDates, hiDate, today } from '../lib/phase';
 import Base from '../layouts/Base.astro';
 import DailyQuestion from '../components/DailyQuestion.astro';
 import NoticeList from '../components/NoticeList.astro';
-import { UKPSC_CAL } from '../data/exams';
+import { UKPSC_CAL, CONSTABLE_POSTS } from '../data/exams';
 import { points, dayAnchor, fmtDay } from '../lib/digest';
 import { openRecruitments, admitCards, otherNotices } from '../lib/notices';
 import { DISTRICTS, liveCount, districtHref } from '../data/districts';
@@ -50,10 +50,11 @@ const caDay = news[0]?.date;
 
 const until = (a: string) => (phase(a) === 'open' ? { s: `आवेदन ${hiDate(examDates(a).apply_end!, false)} तक`, e: `apply by ${new Date(examDates(a).apply_end!).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })}` } : { s: `परीक्षा ${hiDate(examDates(a).exam!)}${examDates(a).tentative ? ' (संभावित)' : ''}`, e: `exam ${new Date(examDates(a).exam!).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}` });
 const lpcsOver = phase('LPCS') === 'over';
+const conTotal = CONSTABLE_POSTS.reduce((a, p) => a + p[2], 0);
 const paths = [
   { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: `293 पद, ${until('87').s}`, te: 'UKSSSC Graduate Level', se: `293 posts, ${until('87').e}` },
   { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: lpcsOver ? 'उत्तर कुंजी, मुख्य परीक्षा' : 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: lpcsOver ? 'Answer key, mains' : 'Prelims on 27 Dec' },
-  { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: `1694 पद, ${until('84').s}`, te: 'Police Constable', se: `1694 posts, ${until('84').e}` },
+  { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: `${conTotal} पद, ${until('84').s}`, te: 'Police Constable', se: `${conTotal} posts, ${until('84').e}` },
   { href: '/exams/uttarakhand-police-si/', t: 'पुलिस SI', s: 'उत्तराखंड खंड की तैयारी', te: 'Police SI', se: 'Uttarakhand GK section' },
   { href: '/hindi/', t: 'सामान्य हिंदी', s: `${hindiLive.length} अध्याय, नया`, te: 'General Hindi', se: `${hindiLive.length} chapters, new` },
 ];

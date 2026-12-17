@@ -4,6 +4,8 @@ import TgExamCta from '../../components/TgExamCta.astro';
 import { LSS_UNITS, lssCounts } from '../../data/exams';
 const EXAM = Date.parse('2026-12-27T10:00:00+05:30');
 const daysLeft = Math.ceil((EXAM - Date.now()) / 86400e3);
+import { phase } from '../../lib/phase';
+const over = phase('LPCS') === 'over';
 import { PAPERS } from '../../data/pyq';
 
 const { live, total } = lssCounts();
@@ -39,6 +41,13 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
       <div><b>{live}/{total}</b><small>टॉपिक तैयार</small></div>
     </div>
   </header>
+
+  {over && <section class="mock-cta" aria-labelledby="after-h">
+    <span class="mc-tag">परीक्षा के बाद</span>
+    <b id="after-h">उत्तर कुंजी और स्कोर कैलकुलेटर</b>
+    <span>अपने उत्तर मिलाइए, अंक निकालिए और आयोग की उत्तर कुंजी की स्थिति देखिए।</span>
+    <div class="mc-list"><a href="/answer-key/lower-pcs-2026/">उत्तर कुंजी पेज खोलें</a></div>
+  </section>}
 
   <TgExamCta />
 

@@ -15,6 +15,7 @@ export const SI_POSTS: [string, string, number][] = [
 
 // UKSSSC Advt. 84/उ0अ0से0च0आ0/2026 (17 Nov 2026): uniformed sipahi (group "ग"). Read from the official PDF
 // (ukssscrecruitment.in/PDF_Documents/Adv_84.pdf, 36 scanned pages) and corrigendum 2903 (4 Dec 2026), on 14 Dec 2026.
+// Amendment 3011 (16 Dec 2026): सचिवालय रक्षक 54 → 44, total 1694 → 1684.
 // [post, department, vacancies, age on 1 Jul 2026, physical group (see the page)]
 export const CONSTABLE_POSTS: [string, string, number, string, string][] = [
   ['आरक्षी नागरिक पुलिस (पुरुष)', 'उत्तराखंड पुलिस', 464, '18–25', 'police'],
@@ -25,7 +26,7 @@ export const CONSTABLE_POSTS: [string, string, number, string, string][] = [
   ['स्पेशल टाइगर गार्ड्स', 'वन विभाग', 75, '18–28', 'forest'],
   ['बंदीरक्षक', 'कारागार प्रशासन एवं सुधार सेवा', 117, '21–35', 'police'],
   ['महिला बंदीरक्षक', 'कारागार प्रशासन एवं सुधार सेवा', 27, '21–35', 'police'],
-  ['सचिवालय रक्षक', 'सचिवालय प्रशासन', 54, '18–30', 'police'],
+  ['सचिवालय रक्षक', 'सचिवालय प्रशासन', 44, '18–30', 'police'],
   ['आबकारी सिपाही', 'आबकारी विभाग', 45, '18–35', 'police'],
   ['परिवहन आरक्षी', 'परिवहन विभाग', 18, '18–30', 'police'],
 ];
