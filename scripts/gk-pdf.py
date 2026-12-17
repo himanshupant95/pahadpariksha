@@ -8,7 +8,7 @@ src = (ROOT / 'scripts/exam-mocks-build.py').read_text()
 SEC = eval(src[src.index('SEC = {') + 6: src.index('\nDROP')])
 NAMES = dict(itihas='इतिहास', bhugol='भूगोल', jile='13 ज़िले', sanskriti='संस्कृति, जनजातियाँ और व्यक्तित्व', rajvyavastha='राजव्यवस्था और प्रशासन', arth='अर्थव्यवस्था, योजनाएँ और वर्ष 2025-26')
 # questions that only make sense with their options are left out
-SKIP = re.compile(r'कथन|युग्म|सुमेलित|विचार कीजिए|निम्न|इनमें|नहीं है|नहीं था|शामिल नहीं|में से कौन|क्रम|2024-25 में उत्तराखंड का GSDP|^(?:रिपोर्ट|बजट) में|सही है|सही हैं|ग़लत|गलत|इस पेज|इस अध्याय')
+SKIP = re.compile(r'कथन|युग्म|सुमेलित|विचार कीजिए|निम्न|इनमें|नहीं है|नहीं था|शामिल नहीं|में से कौन|क्रम|GSDP \(अग्रिम अनुमान\) लगभग|^(?:रिपोर्ट|बजट) में|सही है|सही हैं|ग़लत|गलत|इस पेज|इस अध्याय')
 ASKIP = re.compile(r'केवल|दोनों|सभी|उपर्युक्त|उपरोक्त')
 e = lambda s: html.escape(re.sub(r"[‘’“”\"']", '', s).replace('; ', ', '))
 seen, body, counts, n = set(), [], {}, 0
