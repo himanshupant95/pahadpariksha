@@ -1695,110 +1695,376 @@
  ],
  "points": [
   {
-   "id": "099fcff155",
+   "id": "ptcl16dec26",
    "date": "2026-12-16",
-   "fact": "बैणी-भुली योजना की पहली किस्त 10,000 रुपये के रूप में 2026‑12‑16 को खातों में जमा की गई।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "बैणी-भुली योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 16 दिसंबर को देहरादून में पिटकुल (PTCUL) की ₹2,333 करोड़ से अधिक की 30 बिजली पारेषण परियोजनाओं का लोकार्पण और शिलान्यास किया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "पिटकुल की 30 परियोजनाएं",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "CM Baini Bhuli Yojana: उत्तराखंड सरकार का बड़ा तोहफा, इस महीने खाते में आएगी 10,000 रुपये की पहली किस्त",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHgtMXk2VUQ5a1JJcFVMRllvQjdqT3ZNVHhlTW1aZFFDSzVheWFCcEN3ajhDS0hrUE9EQzhOYWRMX01Vd3g5NXR4UFJHT3h6MnlVMVdRYVV0Vy1xWHA1YV9JeU9oR25lN3VkMWxMbExCUURhRUY1N21BUVJQajVLRDVpWXdjQzJ1eWdfQzRITnFvUHJUazI4OThPYVBQeXNIeHBHR3VsMmczQTVqQ3BEWngyYVNPZ1JhQjMtMnNkNGdCN05laUxv0gHMAUFVX3lxTE1PZFpyVHltaFJkeEM1MmFHd3NQRmZkSC1SSVlDR05kS1lfWm5ZYXNUMklTMG9mdTBOWDNKUGZ4QWpPUTF2QVJobTBVZ2dwV0ZTbkw0ak1CNVhvNXlsMXpuQkFpTjFPRUFHUUY4cGxoalNub2ZwaEF1eVNyN0d1ODlDNnlmb0J4bjJ3ZDhRZ0lxY0JzdVpYTjlVVjBqVkZiNGVBbjd4QVE5Ry1qUXRTb1pHZW9fdFRIcGRUWFJrUHV2M29kU0RjTktUVk16Qw?oc=5",
-     "source": "Livemint"
-    }
-   ],
-   "added": "2026-12-16T18:37:11.680Z",
-   "details": [
-    {
-     "k": "लक्षित लाभार्थी",
-     "v": "5.23 लाख महिलाएं"
+     "title": "उत्तराखंड को CM धामी की ऊर्जा सौगात, 2,333 करोड़ की 30 पिटकुल परियोजनाओं का किया लोकार्पण-शिलान्यास",
+     "link": "https://www.newsnationtv.com/states/uttarakhand/cm-dhami-inaugurates-and-lays-foundation-for-30-ptcul-power-projects-12915951",
+     "source": "News Nation"
     },
     {
-     "k": "योजना का उद्देश्य",
-     "v": "महिलाओं को आर्थिक सहायता प्रदान करना",
+     "title": "CM Dhami unveils 30 power projects worth over Rs 2,333 crore to modernise Uttarakhand's grid",
+     "link": "https://www.dailyexcelsior.com/cm-dhami-unveils-30-power-projects-worth-over-rs-2333-crore-to-modernise-uttarakhands-grid",
+     "source": "Daily Excelsior"
+    },
+    {
+     "title": "हल्द्वानी समेत उत्तराखंड के कई शहरों को मिलेगी बड़ी सौगात, धामी ने 2333 करोड़ के प्रोजेक्ट्स को दी हरी झंडी",
+     "link": "https://haldwanilive.com/haldwani-uttarakhand-dhami-2333-crore-energy-projects/",
+     "source": "Haldwani Live"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "संख्या",
+     "v": "11 परियोजनाओं का लोकार्पण और 19 का शिलान्यास"
+    },
+    {
+     "k": "प्रमुख लोकार्पण",
+     "v": "सेलाकुई का 220 केवी GIS उपकेंद्र, लोहाघाट और धौलाखेड़ा के 132 केवी GIS उपकेंद्र"
+    },
+    {
+     "k": "प्रमुख शिलान्यास",
+     "v": "रुड़की का 400 केवी GIS उपकेंद्र और जोशीमठ का 66 केवी GIS उपकेंद्र"
+    },
+    {
+     "k": "वित्त",
+     "v": "कुछ परियोजनाएं एशियाई विकास बैंक (ADB) से वित्तपोषित"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "पिटकुल राज्य की बिजली पारेषण कंपनी है, जबकि वितरण UPCL और जलविद्युत उत्पादन UJVNL करता है",
      "t": "g"
     }
    ],
-   "sum": "बैणी-भुली योजना की पहली किस्त 10,000 रुपये की 16 दिसंबर 2026 को महिलाओं के खातों में जमा की गई, जिससे आर्थिक सहायता शुरू हुई।",
+   "sum": "इन परियोजनाओं से औद्योगिक क्षेत्रों, चारधाम मार्ग, रेलवे और सीमांत गाँवों की बिजली आपूर्ति मज़बूत होगी।",
    "quiz": {
-    "q": "बैणी-भुली योजना की पहली किस्त कितनी राशि में जमा की गई?",
-    "a": "10,000 रुपये"
+    "q": "दिसंबर 2026 में ₹2,333 करोड़ की 30 परियोजनाएं उत्तराखंड की किस कंपनी की हैं?",
+    "a": "पिटकुल (पावर ट्रांसमिशन कॉरपोरेशन ऑफ उत्तराखंड लिमिटेड)"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
-   "id": "6cae539d15",
+   "id": "ignt16dec26",
    "date": "2026-12-16",
-   "fact": "मुख्यमंत्री ने 2,333 करोड़ रुपये से अधिक मूल्य के 30 विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया, जिससे राज्य पावर सरप्लस बनने की दिशा में बड़ा कदम।",
+   "fact": "केंद्रीय इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY), STPI और उत्तराखंड सरकार ने उद्योग 4.0 के स्टार्टअप के लिए देहरादून के आईटी पार्क में IGNITE केंद्र स्थापित किया।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 3,
+   "tag": "IGNITE केंद्र, देहरादून",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "MeitY, STPI Set Up IGNITE Centre For Industry 4.0 Startups",
+     "link": "https://www.businessworld.in/article/meity-stpi-set-up-ignite-centre-for-industry-4-0-startups-638595",
+     "source": "BW Businessworld"
+    },
+    {
+     "title": "MeitY-backed centre in Dehradun to help startups build indigenous Industry 4.0 technologies",
+     "link": "http://www.indiasnews.net/news/279506940/meity-backed-centre-in-dehradun-to-help-startups-build-indigenous-industry-40-technologies",
+     "source": "ANI"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "प्रकार",
+     "v": "सेंटर ऑफ एंटरप्रेन्योरशिप (CoE), 5,000 वर्ग फुट का परिसर"
+    },
+    {
+     "k": "कार्यक्षेत्र",
+     "v": "स्मार्ट मैन्युफैक्चरिंग, ऑटोमेशन, इंटरनेट ऑफ थिंग्स, आर्टिफिशियल इंटेलिजेंस और डेटा एनालिटिक्स"
+    },
+    {
+     "k": "शैक्षणिक भागीदार",
+     "v": "IIT रुड़की"
+    },
+    {
+     "k": "सहायता",
+     "v": "इनक्यूबेशन, प्रयोगशाला, पेटेंट और निवेशकों से संपर्क"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "STPI यानी सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया, MeitY के अधीन संस्था है",
+     "t": "g"
+    }
+   ],
+   "sum": "केंद्र सरकार ने 16 दिसंबर को इस केंद्र की जानकारी जारी की। यहाँ स्वदेशी औद्योगिक तकनीक बनाने वाले स्टार्टअप को जगह और तकनीकी मदद मिलेगी।",
+   "quiz": {
+    "q": "देहरादून के IGNITE केंद्र का शैक्षणिक भागीदार कौन है?",
+    "a": "IIT रुड़की"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "vjdv16dec26",
+   "date": "2026-12-16",
+   "fact": "विजय दिवस (16 दिसंबर) पर बताए गए आँकड़ों के अनुसार 1971 के भारत-पाक युद्ध में उत्तराखंड के 248 सैनिक शहीद हुए और राज्य के 74 सैनिकों को वीरता पदक मिले।",
+   "cat": "अन्य",
+   "imp": 3,
+   "tag": "विजय दिवस और उत्तराखंड",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "विजय दिवस पर CM धामी ने शहीदों को दी श्रद्धांजलि",
+     "link": "https://devbhoomidialogue.co.in/cm-dhami-pays-tribute-to-the-martyres-on-vijay-diwas-of-1971-india-pakistan-war-says-uttarakhand-is-first-to-set-up-agniveer-employmenmt-cell/",
+     "source": "Devbhoomi Dialogue"
+    },
+    {
+     "title": "विजय दिवस: उत्तराखंड के 248 वीरों ने दिया सर्वोच्च बलिदान, 74 को मिला वीरता पदक; पिथौरागढ़ से सबसे ज्यादा जवान शहीद",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeExtV3ZiWTI0SmppVXFtLTgtMHZHMmtzSGc2QkFYV3lBRlI4akZha3FIWUR6OHIxNHBDek80SFJ6dFVrUlpKbEEyXzE3Qmw0NGlBaUlxM0JOZmQ2VGhzT0VKdkxCc29vZWNsZkE3V3k5a296MktPWjJHb3gyeS1tbHhlejlfLVF2QmJycUNNTW9oSlBKMThfcWIzWkVsUlBwcngyYUlPdU9FU3dYaDhuQXphd0dkSzl1T2p5bC14eW1nZw?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "राज्य स्तरीय कार्यक्रम",
+     "v": "शहीद स्मारक, गांधी पार्क, देहरादून"
+    },
+    {
+     "k": "सर्वाधिक शहीद",
+     "v": "पिथौरागढ़ ज़िले से"
+    },
+    {
+     "k": "सैन्य धाम",
+     "v": "देहरादून के गुनियाल गाँव में, लोकार्पण जल्द होना है"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "16 दिसंबर 1971 को ढाका में पाकिस्तानी सेना ने आत्मसमर्पण किया और बांग्लादेश स्वतंत्र हुआ",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री ने देहरादून में शहीदों को श्रद्धांजलि दी और 1971 के युद्ध के पूर्व सैनिकों और शहीदों के परिजनों को सम्मानित किया।",
+   "quiz": {
+    "q": "1971 के भारत-पाक युद्ध में उत्तराखंड के कितने सैनिक शहीद हुए?",
+    "a": "248"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "bpnr16dec26",
+   "date": "2026-12-16",
+   "fact": "राज्यपाल डॉ. ढाल सिंह बिसेन ने विजय दिवस पर रुड़की (हरिद्वार) में देश के पहले चीफ ऑफ डिफेंस स्टाफ जनरल बिपिन रावत की प्रतिमा का अनावरण किया।",
+   "cat": "अन्य",
+   "imp": 2,
+   "tag": "जनरल बिपिन रावत प्रतिमा",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "रुड़की: देश के पहले सीडीएस जनरल बिपिन रावत की प्रतिमा का राज्यपाल ने किया अनावरण",
+     "link": "https://www.amarujala.com/uttarakhand/roorkee/governor-unveils-statue-of-india-first-cds-late-general-bipin-rawat-describes-his-service-to-nation-2026-12-16",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "रुड़की में देश के पहले सीडीएस बिपिन रावत की प्रतिमा का अनावरण, बेटी तारिणी रही मौजूद",
+     "link": "https://www.etvbharat.com/hi/state/india-first-cds-general-bipin-rawat-statue-unveiled-in-roorkee-uts26121606863",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "Uttarakhand Governor unveils statue of Gen Bipin Rawat on Vijay Diwas",
+     "link": "https://www.dailyexcelsior.com/uttarakhand-governor-unveils-statue-of-gen-bipin-rawat-on-vijay-diwas",
+     "source": "Daily Excelsior"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "प्रतिमा",
+     "v": "गनमेटल से बनी, आकार वास्तविक कद के बराबर"
+    },
+    {
+     "k": "जन्म",
+     "v": "16 मार्च 1958, सैंणा गाँव, पौड़ी गढ़वाल"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "जनरल रावत 1 जनवरी 2020 को पहले CDS बने और 8 दिसंबर 2021 को हेलीकॉप्टर दुर्घटना में उनका निधन हुआ",
+     "t": "g"
+    }
+   ],
+   "sum": "राज्यपाल ने जनरल रावत को उत्तराखंड का गौरव बताया। कार्यक्रम की अध्यक्षता हरिद्वार के सांसद त्रिवेंद्र सिंह रावत ने की।",
+   "quiz": {
+    "q": "देश के पहले चीफ ऑफ डिफेंस स्टाफ जनरल बिपिन रावत उत्तराखंड के किस ज़िले के थे?",
+    "a": "पौड़ी गढ़वाल"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "adib16dec26",
+   "date": "2026-12-16",
+   "fact": "पंच बदरी में शामिल आदिबदरी मंदिर (चमोली) के कपाट पौष माह के लिए बंद करने का समय 16 दिसंबर 2026 की रात 7:30 बजे तय किया गया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "आदिबदरी मंदिर",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "चमोली: कल विधि-विधान के साथ शीतकाल के लिए बंद होंगे आदिबदरीनाथ मंदिर के कपाट, तैयारियां पूरी",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/chamoli-news-doors-of-adi-badrinath-temple-will-be-closed-for-the-winter-season-2026-12-15",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "16 को पौष माह के लिए बंद होंगे आदिबदरी मंदिर के कपाट",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/the-doors-of-the-adi-badri-temple-will-be-closed-on-the-16th-for-the-month-of-posha-karnpryag-news-c-48-1-kpg1001-128392-2026-12-10",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "अवधि",
+     "v": "साल में केवल एक माह, पौष में बंद"
+    },
+    {
+     "k": "कपाट खुलना",
+     "v": "परंपरा के अनुसार मकर संक्रांति पर"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "आदिबदरी मूल रूप से 16 मंदिरों का समूह था, जिनमें से अब 14 बचे हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "बदरीनाथ धाम के कपाट छह महीने बंद रहते हैं, जबकि आदिबदरी के कपाट केवल पौष माह में बंद होते हैं।",
+   "quiz": {
+    "q": "आदिबदरी मंदिर के कपाट किस हिंदू माह में बंद रहते हैं?",
+    "a": "पौष"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "akhd16dec26",
+   "date": "2026-12-16",
+   "fact": "हरिद्वार कुंभ 2027 से पहले अखाड़ा परिषद के दोनों गुटों ने पहली बार अलग-अलग नामों से अपना पंजीकरण कराया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "अखाड़ा परिषद पंजीकरण",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "1954 में हुआ था अखाड़ा परिषद का गठन, 72 साल बाद हरिद्वार कुंभ में पहली बार हुआ रजिस्ट्रेशन, बनी सहमति",
+     "link": "https://www.etvbharat.com/hi/state/first-time-akhara-parishad-have-registered-for-haridwar-kumbh-mela-2027-uts26121602755",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "Kumbh 2027 से पहले अखाड़ा परिषदों में बड़ा घटनाक्रम, पहली बार दोनों गुटों ने कराया अलग-अलग रजिस्ट्रेशन",
+     "link": "https://frontnewsnetwork.com/haridwar-kumbh-2027-akhara-parishad-two-groups-separate-registration/",
+     "source": "Front News Network"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "निरंजनी गुट",
+     "v": "अखिल भारतीय अखाड़ा परिषद"
+    },
+    {
+     "k": "महानिर्वाणी गुट",
+     "v": "श्री अखिल भारतीय अखाड़ा परिषद"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "अखाड़ा परिषद 1954 के प्रयागराज कुंभ की भगदड़ के बाद बनी थी और इसमें 13 अखाड़े शामिल हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "परिषद का काम कुंभ में अखाड़ों के बीच समन्वय रखना है। पंजीकरण की खबर 16 दिसंबर को आई।",
+   "quiz": {
+    "q": "अखिल भारतीय अखाड़ा परिषद का गठन किस वर्ष हुआ था?",
+    "a": "1954"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "lkhw16dec26",
+   "date": "2026-12-16",
+   "fact": "केंद्रीय गृह मंत्रालय ने यमुना नदी पर बन रही लखवाड़ बहुउद्देशीय बांध परियोजना की सुरक्षा के लिए CISF की तैनाती को मंज़ूरी दी।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
-   "tag": "विद्युत परियोजनाएँ",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "लखवाड़ परियोजना",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड के ऊर्जा क्षेत्र में ऐतिहासिक पहल, CM Dhami ने किया ₹2,333 करोड़ से अधिक की 30 परियोजनाओं का लोकार्पण एवं शिलान्यास",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQTFUxMDdkbkZ1UU9CTnA4VkhIYWVWS3hmWW5pRGZoRmlfN04wY1BpNjdob1ZuUElNTW03YW1IU2tRYzh4aUZ4M0ZKTkJTRDhhVlBNMFhfc2I1S0ljSFRrREJEai1VOENXQjZNSzVOZkl4SFlteVBLZVpVN0Uyb3RFTVZtSFVyRVlCNng3V2xydTNBWkVEOUthYzRFUTE0ZmEtaHZaRWxobWczS2FoemROUW8wV3pGaVJySWJjZTVyUjBzSXMyOUxhTzZ0TldEZkNNb0NUazdfS2tqN1E5YVAwN1BCaTJTOElFYlJmczU3NmJQWXlCVDFyZXFVXzRINFhYc3h5Nzhn?oc=5",
-     "source": "Khabar Fast"
-    },
-    {
-     "title": "उत्तराखंड को पावर सरप्लस बनाने की बड़ी छलांग, 30 परियोजनाएं समर्पित",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVFrTWhhUUkwQjRYNVdMZ2lLdjdlV3JuSnFnM01YTlBhcDJKQzBBQmZON3dLOHVHVlJqVnV6YVB3SU1aSTRmU190UVkzLXI5NlJpXzZvNEVEX21NbXhqbzI3V1NfYjBLZXRqYXp3N2w2RE5Sd2RGVkdfV29vU2I1b280MFdWZFZYeG82d0hpMGpGdWhDRE5JSjR3?oc=5",
-     "source": "uktez.com"
-    },
-    {
-     "title": "Uttarakhand power projects target a stronger state grid",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhd3BDUTR5OUdmOTBUa0RZcGZNSEgtcnUxam5jTi0zR0lCdGJzMm1HTE01amJwQ05HMkR6MUc5U2VTMElPWl85YmZ6ODBVVER3bzVJUFhxYmtWYkdIbjhXMXlXTUREVWo3ZEVBUm5renVIM3pEaXI2Znln?oc=5",
-     "source": "Urban Acres"
+     "title": "उत्तराखंड: लखवाड़ परियोजना में सुरक्षा के लिए सीआईएसएफ की होगी तैनाती, गृह मंत्रालय ने दी मंजूरी",
+     "link": "https://www.amarujala.com/dehradun/cisf-to-be-deployed-for-security-at-lakhwar-project-ministry-of-home-affairs-grants-approval-2026-12-16",
+     "source": "Amar Ujala"
     }
    ],
-   "added": "2026-12-16T18:37:11.680Z",
+   "added": "2026-12-17T04:17:59.000Z",
    "details": [
     {
-     "k": "मुख्यमंत्री",
-     "v": "धामी"
-    }
-   ],
-   "sum": "मुख्यमंत्री धामी ने 2,333 करोड़ रुपये से अधिक मूल्य की 30 विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया, जिससे उत्तराखंड पावर सरप्लस की दिशा में आगे बढ़ेगा।",
-   "quiz": {
-    "q": "मुख्यमंत्री ने कितनी विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया?",
-    "a": "30"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "d0d538b779",
-   "date": "2026-12-16",
-   "fact": "बैणी-भुली आर्थिक स्वावलंबन योजना के तहत 5,20,989 महिलाओं को दो किस्तों में प्रत्येक ₹20,000, कुल ₹1,041.98 करोड़ दो साल में वितरित किए जाएंगे।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "बैणी-भुली योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड मंत्रिमंडलः 5,20,989 महिलाओं को दो किस्तों में मिलेंगे 20000-20000 रुपये, 2 साल में 1,041.98 करो...",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTFE4aElTVF94dDJsTVRfSURwbER4MHUwcTExLThsQ21xcGY0RTJjWWNITUR5eWpwcHVsd3VDcklPRkhNeDdOVldTREtaRUlhZDZ0aXo0Q1UwRlFzRHRURFdteVFfeEJEcWJHOVBxV1QyeFdjaFRSSVdKcWhLcGNtY19IRTV6NTczeHpoYnF0SHBZNmNTSG0zZmtoNG5kVmpVZk1QUzl0VG9mVUZ6RTR1SGhxcXBIRDZIM0QtelV2LV8yVWZlSjJ4Yi10OURTNHRMR3JndmJhcy0wZGhvdllKN1J4RFEyZzQ1R0dFTEJ0UjNKNmRQLVZCVDFIOURQRTloUXRZSzJCZ9IBjAJBVV95cUxORlRnRnNTOHVwRl90aGppYUg4ZnlRRmtaeWNiTnR6ZzdJdEVURnFxWXRlQXdVVk1DSUFIS1NNdHJ6eGdoMm0tY3BBUG1QTzZweGpHcWJpNFFjeUtBX19ieC1sSjV1bGlaZlNsV3FVdk5mVW9Wa0V0LWU3WXFzSjJBNk9oX0RBNHlkMmx0TS1la3ptX2tqS2pHZGV4dVRreWxIaWdBRzBReE1Wam5jdWc4Y0VyVlhkc2tGeUV2LXViUVppc3hmelh3aURSbE1ZejkxSThPTUpMRzNNcGlzRVM0YVkyWlhmX18zYUcybFpBTkp5YmUwejEyZENqWWJZdk9BQTlNNFZRN2pkdkZW?oc=5",
-     "source": "Lokmat News Hindi"
-    }
-   ],
-   "added": "2026-12-17T01:38:08.464Z",
-   "details": [
-    {
-     "k": "वितरण अवधि",
-     "v": "भुगतान दो साल में किया जाएगा"
+     "k": "बल",
+     "v": "केंद्रीय औद्योगिक सुरक्षा बल (CISF), गृह मंत्रालय के अधीन"
     },
     {
-     "k": "मुख्यमंत्री",
-     "v": "पुष्कर सिंह धामी (2021‑से)",
+     "k": "क्षमता",
+     "v": "300 मेगावाट"
+    },
+    {
+     "k": "लाभान्वित क्षेत्र",
+     "v": "उत्तराखंड, हिमाचल प्रदेश, उत्तर प्रदेश, हरियाणा, राजस्थान और दिल्ली"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "परियोजना को 1976 में मंज़ूरी मिली थी और 1992 में काम रुक गया था",
      "t": "g"
     }
    ],
+   "sum": "लखवाड़ परियोजना से पाँच राज्यों और दिल्ली को बिजली और पानी का लाभ मिलेगा।",
    "quiz": {
-    "q": "बैणी-भुली योजना के तहत प्रत्येक महिला को दो किस्तों में कितनी राशि दी जाएगी?",
-    "a": "रुपये 20,000"
+    "q": "लखवाड़ बहुउद्देशीय परियोजना किस नदी पर है?",
+    "a": "यमुना"
    },
-   "depth": "headlines"
+   "depth": "article"
+  },
+  {
+   "id": "gold15dec26",
+   "date": "2026-12-15",
+   "fact": "उत्तराखंड मंत्रिमंडल ने राज्य कर्मचारियों और पेंशनरों की गोल्डन कार्ड योजना में ओपीडी और जाँच को कैशलेस करने और मासिक अंशदान 30 प्रतिशत बढ़ाने को मंज़ूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "गोल्डन कार्ड योजना",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "गोल्डन कार्ड पर बदले नियम: अब OPD और जांच के लिए नहीं देने होंगे पैसे, प्रीमियम में होगी बढ़ोतरी",
+     "link": "https://haldwanilive.com/dhami-cabinet-4-big-decisions-golden-card-premium-opd-cashless-treatment/",
+     "source": "Haldwani Live"
+    },
+    {
+     "title": "गोल्डन कार्ड के मासिक अंशदान में 30% की बढ़ोतरी, 25 साल से अधिक उम्र के बच्चों को भी मिलेगा आयुष्मान कार्ड का लाभ",
+     "link": "https://www.ind24.tv/uttarakhand/uttarakhand-golden-card-contribution-increase-30-percent-ayushman-card-benefits-children-above-25-years",
+     "source": "IND24"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "आश्रित",
+     "v": "25 वर्ष तक गोल्डन कार्ड में, उससे अधिक आयु पर आयुष्मान कार्ड से ₹5 लाख तक का मुफ्त इलाज"
+    },
+    {
+     "k": "बजट",
+     "v": "योजना के लिए हर साल अलग बजट, ताकि अस्पतालों का भुगतान न रुके"
+    },
+    {
+     "k": "पेंशनर",
+     "v": "योजना से बाहर हुए लगभग 35,000 पेंशनर फिर जुड़ सकेंगे"
+    }
+   ],
+   "sum": "15 दिसंबर की कैबिनेट बैठक में कर्मचारियों और पेंशनरों की स्वास्थ्य योजना में ये बदलाव मंज़ूर हुए।",
+   "quiz": {
+    "q": "दिसंबर 2026 में गोल्डन कार्ड योजना का मासिक अंशदान कितने प्रतिशत बढ़ाया गया?",
+    "a": "30 प्रतिशत"
+   },
+   "depth": "article"
   },
   {
    "id": "bbhu15dec26",
@@ -2392,73 +2658,6 @@
     "a": "₹107.37 करोड़"
    },
    "depth": "article"
-  },
-  {
-   "id": "d58053d00c",
-   "date": "2026-12-14",
-   "fact": "ग्रुप‑सी के सभी परीक्षा केंद्रों में पहली बार वीडियो निगरानी लागू की गई।",
-   "cat": "परीक्षा/भर्ती",
-   "imp": 2,
-   "tag": "वीडियो निगरानी",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Dehradun News: ग्रुप-सी के सभी एग्जाम सेंटरों में पहली बार वीडियो से निगरानी",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObDlDZmFGdWtRUUlvOGQycEhwSGtoTGc2S293X3o3MWdvS3RnSnJhQ3dmaVR5MnVTSjBtLTVlNGJBNV9qZnpLV29nZ3pNc2FDQ3pMUUY4TDMyOHEtV3FYdGxZSFRRSlpuRDNBbldnOEZOZEpQOERaQUtJZXV3dVB4Rk5CV2NvMkdpTHczZDI4aGtLRFhTblBEZkVLSHp2dWdJSWZPTjJYUFJ6MERWNGMzYTZ6N013dzZxc2U0WWVZNG1PNlBzSFhJemtfZWlOWUlROUVJNmNXOExjUlRJZ19J?oc=5",
-     "source": "inextlive"
-    }
-   ],
-   "added": "2026-12-15T14:19:19.341Z",
-   "details": [
-    {
-     "k": "निगरानी का तरीका",
-     "v": "वीडियो कैमरा प्रणाली"
-    },
-    {
-     "k": "ग्रुप‑सी परीक्षा",
-     "v": "राज्य सरकार के विभिन्न विभागों में सहायक स्तर के पदों के लिए आयोजित की जाती है",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड में आयोजित ग्रुप‑सी परीक्षाओं के सभी केंद्रों पर पहली बार वीडियो कैमरों से निगरानी शुरू की गई, जिससे परीक्षा की सुरक्षा बढ़ेगी।",
-   "quiz": {
-    "q": "ग्रुप‑सी के सभी परीक्षा केंद्रों में पहली बार क्या लागू किया गया",
-    "a": "वीडियो निगरानी"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "371312a1bd",
-   "date": "2026-12-14",
-   "fact": "वृद्ध पत्रकार सम्मान पेंशन की राशि 8,000 रुपये से बढ़ाकर 10,000 रुपये की कर दी गई।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "वृद्ध पत्रकार पेंशन",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "CM धामी की सौगात, वृद्ध पत्रकार सम्मान पेंशन 8 से बढ़ाकर 10 हजार रुपये की",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMnNjUGdWSjVFejRicHVsNm40dW91QkZ1aHh1T1dBME5iMWVxeHVBRFpQWE9wQ2dQUmwxYUxJVDI5aC1wMXAwd3R3ZVJuNGNyVWtVZDZwbW5tMmU5LWE4Z2VBMF9uaWFVMXEtYnMzeGk1V0JhV2wzeWp1cUZxWXpyZUNpUlBxcFV1bUo5cmFpRUZFVUY5a25TNjJDbEZFX2stMk1hVWo3aTlpT29lLXp1Z25OVzRVZHJldUlJR3FFLU1OWFpxcklZa2ljNEZuRDNMUjZsYtIB2gFBVV95cUxQLU81aTF0c0F6cGs2Rk40S2JPVGJuUW02TnVDOFBYb19TcDUtbVdPaDlxLUZYRmRSUnFHQXRyWTJVNEM5YWJlNFY1TlNHTVViYklBZVcyX2k1MEZxR0JEZEgydU83UHJOM1A1aThmcTNNTkVrQzJiWG4tZ0ktUS1pbDd1MnJDVFUxVVZEUGRGSGdqQnZDVTNfZnc4S3ZmT0Z5OVJhd2RBWGR5X05BY0dlVUw0OURsNHpUOElLRUFNTFY5RUxNbHJOMzBCdjBVXzdSSzlxNW81SXZsUQ?oc=5",
-     "source": "ABP News"
-    }
-   ],
-   "added": "2026-12-16T08:46:20.276Z",
-   "details": [
-    {
-     "k": "घोषणाकर्ता",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
-    },
-    {
-     "k": "योजना का प्रावधान",
-     "v": "वृद्ध पत्रकार सम्मान पेंशन उत्तराखंड सरकार द्वारा वरिष्ठ पत्रकारों को दी जाती है",
-     "t": "g"
-    }
-   ],
-   "quiz": {
-    "q": "वृद्ध पत्रकारों की मानधन राशि नई कितनी की गई?",
-    "a": "10,000 रुपये"
-   },
-   "depth": "headlines"
   },
   {
    "id": "971723113e",
@@ -3118,7 +3317,7 @@
    "fact": "काशीपुर (ऊधम सिंह नगर) के मुक्केबाज़ों ने रोहतक में हुई यूथ मेन्स ऑल इंडिया इंटर SAI बॉक्सिंग चैंपियनशिप 2026 में 2 स्वर्ण, 2 रजत और 1 कांस्य सहित 5 पदक जीते।",
    "cat": "खेल",
    "imp": 2,
-   "tag": "उड़हम सिंह नगर बॉक्सिंग पदक",
+   "tag": "ऊधम सिंह नगर बॉक्सिंग पदक",
    "model": "cf/@cf/openai/gpt-oss-120b",
    "refs": [
     {
@@ -13657,5 +13856,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-17T03:21:17.444Z"
+ "updated": "2026-12-17T04:17:59.000Z"
 }
