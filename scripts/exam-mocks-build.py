@@ -14,7 +14,7 @@ SEC = {
  'arth': ['arthvyavastha', 'uttarakhand-yojanayen', 'budget-2026-27', 'arthik-sarvekshan-2025-26', 'pariyojanayen', 'uttarakhand-shiksha', 'varsh-2025-26', 'pratham-sansthan-niti', 'van-report-2023'],
  'hindi': ['hindi-sandhi', 'hindi-samas', 'hindi-vartani', 'hindi-muhavare', 'hindi-shabd-bhandar', 'hindi-shabd-sanrachna', 'hindi-varn-vichar', 'hindi-vakya-parichay', 'hindi-patra-lekhan'],
 }
-DROP = ['GSDP (अग्रिम अनुमान) लगभग लगभग']   # year label differs from the survey chapter
+DROP = ['GSDP (अग्रिम अनुमान) लगभग']   # same fact as the survey chapter question
 ORDERED = re.compile(r'केवल|दोनों|उपर्युक्त|उपरोक्त|इनमें से|सभी|न 1')
 LETTER = re.compile(r'विकल्प\s*[A-Dकखगघ1-4]\b')
 CONTEXT = re.compile(r'^(?:सर्वेक्षण|रिपोर्ट|बजट) में|इस पेज|इस अध्याय|ऊपर दिए|इस क्विज़')   # needs its chapter for context
