@@ -1690,7 +1690,8 @@
   "23d017173c16",
   "9b174eb9d1c7",
   "eb78c13c0338",
-  "714ba1c32b8c"
+  "714ba1c32b8c",
+  "3a7e98ad74fa"
  ],
  "points": [
   {
@@ -1763,6 +1764,39 @@
    "quiz": {
     "q": "मुख्यमंत्री ने कितनी विद्युत परियोजनाओं का लोकार्पण एवं शिलान्यास किया?",
     "a": "30"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "d0d538b779",
+   "date": "2026-12-16",
+   "fact": "बैणी-भुली आर्थिक स्वावलंबन योजना के तहत 5,20,989 महिलाओं को दो किस्तों में प्रत्येक ₹20,000, कुल ₹1,041.98 करोड़ दो साल में वितरित किए जाएंगे।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "बैणी-भुली योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड मंत्रिमंडलः 5,20,989 महिलाओं को दो किस्तों में मिलेंगे 20000-20000 रुपये, 2 साल में 1,041.98 करो...",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTFE4aElTVF94dDJsTVRfSURwbER4MHUwcTExLThsQ21xcGY0RTJjWWNITUR5eWpwcHVsd3VDcklPRkhNeDdOVldTREtaRUlhZDZ0aXo0Q1UwRlFzRHRURFdteVFfeEJEcWJHOVBxV1QyeFdjaFRSSVdKcWhLcGNtY19IRTV6NTczeHpoYnF0SHBZNmNTSG0zZmtoNG5kVmpVZk1QUzl0VG9mVUZ6RTR1SGhxcXBIRDZIM0QtelV2LV8yVWZlSjJ4Yi10OURTNHRMR3JndmJhcy0wZGhvdllKN1J4RFEyZzQ1R0dFTEJ0UjNKNmRQLVZCVDFIOURQRTloUXRZSzJCZ9IBjAJBVV95cUxORlRnRnNTOHVwRl90aGppYUg4ZnlRRmtaeWNiTnR6ZzdJdEVURnFxWXRlQXdVVk1DSUFIS1NNdHJ6eGdoMm0tY3BBUG1QTzZweGpHcWJpNFFjeUtBX19ieC1sSjV1bGlaZlNsV3FVdk5mVW9Wa0V0LWU3WXFzSjJBNk9oX0RBNHlkMmx0TS1la3ptX2tqS2pHZGV4dVRreWxIaWdBRzBReE1Wam5jdWc4Y0VyVlhkc2tGeUV2LXViUVppc3hmelh3aURSbE1ZejkxSThPTUpMRzNNcGlzRVM0YVkyWlhmX18zYUcybFpBTkp5YmUwejEyZENqWWJZdk9BQTlNNFZRN2pkdkZW?oc=5",
+     "source": "Lokmat News Hindi"
+    }
+   ],
+   "added": "2026-12-17T01:38:08.464Z",
+   "details": [
+    {
+     "k": "वितरण अवधि",
+     "v": "भुगतान दो साल में किया जाएगा"
+    },
+    {
+     "k": "मुख्यमंत्री",
+     "v": "पुष्कर सिंह धामी (2021‑से)",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "बैणी-भुली योजना के तहत प्रत्येक महिला को दो किस्तों में कितनी राशि दी जाएगी?",
+    "a": "रुपये 20,000"
    },
    "depth": "headlines"
   },
@@ -13623,5 +13657,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-17T00:30:51.345Z"
+ "updated": "2026-12-17T01:38:30.524Z"
 }
