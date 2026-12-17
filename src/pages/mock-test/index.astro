@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import { MOCK_SETS } from '../../data/mock-sets';
+const exam = MOCK_SETS.filter((m) => m.group === 'exam');
+const gk = MOCK_SETS.filter((m) => m.group === 'gk');
+const faq = [
+  { q: 'उत्तराखंड GK का फ़्री मॉक टेस्ट कहाँ दें?', a: 'इसी पेज पर। उत्तराखंड GK के 3 टेस्ट, UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के एक-एक टेस्ट और लोअर PCS 2026 के 6 टेस्ट उपलब्ध हैं। किसी में लॉगिन नहीं चाहिए।' },
+  { q: 'क्या टेस्ट में ऋणात्मक अंकन है?', a: 'हाँ। हर सही उत्तर पर 1 अंक और हर ग़लत उत्तर पर ¼ अंक की कटौती, जैसा UKSSSC और UKPSC की परीक्षाओं में होता है।' },
+  { q: 'क्या उत्तर की व्याख्या मिलती है?', a: 'हाँ। टेस्ट जमा करते ही कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या अध्याय के लिंक के साथ मिलती है।' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'मॉक टेस्ट', item: 'https://pahadpariksha.in/mock-test/' } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="उत्तराखंड GK मॉक टेस्ट फ़्री (हिंदी): UKSSSC, UKPSC, पुलिस" description="Uttarakhand GK Mock Test Free in Hindi: UKSSSC स्नातक स्तर, पुलिस कांस्टेबल, SI और लोअर PCS के मॉक टेस्ट, टाइमर, ¼ ऋणात्मक अंक और पूरी व्याख्या के साथ।" schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › मॉक टेस्ट</nav>
+  <header class="mh">
+    <h1>उत्तराखंड GK मॉक टेस्ट</h1>
+    <p>{MOCK_SETS.length + 6} फ़्री टेस्ट, हिंदी में। घड़ी चलती है, ग़लत उत्तर पर ¼ अंक कटता है और अंत में हर प्रश्न की व्याख्या मिलती है।</p>
+    <a class="mb" href="/mock-test/uttarakhand-gk-1/">GK टेस्ट 1 शुरू करें</a>
+  </header>
+  <h2 id="gk">उत्तराखंड सामान्य ज्ञान</h2>
+  <div class="mg">{gk.map((m) => <a class="mc" href={`/mock-test/${m.slug}/`}><strong>{m.name}</strong><span>{m.n} प्रश्न · {m.minutes} मिनट</span><small>{m.line}</small></a>)}</div>
+  <h2 id="pariksha">परीक्षा के अनुसार</h2>
+  <div class="mg">
+    {exam.map((m) => <a class="mc ex" href={`/mock-test/${m.slug}/`}><strong>{m.name}</strong><span>{m.n} प्रश्न · {m.minutes} मिनट</span><small>{m.line}</small></a>)}
+    <a class="mc ex" href="/exams/lower-pcs-2026/mock-test-1/"><strong>लोअर PCS 2026: मॉक टेस्ट 1 से 6</strong><span>हर टेस्ट 60 प्रश्न · 48 मिनट</span><small>उत्तराखंड खंड की इकाई 5 से 10। परीक्षा 27 दिसंबर 2026</small></a>
+  </div>
+  <h2 id="aur">और अभ्यास</h2>
+  <ul>
+    <li><a href="/current-affairs/abhyas/">मासिक करेंट अफेयर्स टेस्ट</a>: हर महीने की घटनाओं पर प्रश्न और PDF।</li>
+    <li><a href="/pyq/series/">विषयवार पिछले प्रश्न</a>: UKPSC के असली प्रश्न, आधिकारिक कुंजी के साथ।</li>
+    <li><a href="/quiz/">अध्याय के क्विज़</a>: एक अध्याय पढ़कर तुरंत जाँचने के लिए।</li>
+    <li><a href="/gk/uttarakhand-gk-pdf/">उत्तराखंड GK PDF</a>: छपवाकर दोहराने के लिए प्रश्न और उत्तर।</li>
+  </ul>
+  <h2 id="faq">सवाल-जवाब</h2>
+  {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</Base>
+<style>
+  .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .mh { padding: 24px; border-radius: 18px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #15803d 0%, #14532d 55%, #0b1f14 100%); }
+  .mh h1 { color: #fff; margin: 0 0 8px; } .mh p { margin: 0 0 16px; color: #dcfce7; }
+  .mb { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border-radius: 10px; background: #fde68a; color: #713f12; font-weight: 700; text-decoration: none; }
+  .mg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 8px; }
+  .mc { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; }
+  .mc:hover { border-color: var(--green-2); } .mc strong { color: var(--green); font-size: 1.08rem; line-height: 1.4; }
+  .mc.ex strong { color: #1e3a8a; } .mc span { font-weight: 700; font-size: .92rem; } .mc small { color: var(--muted); line-height: 1.5; }
+  .fq { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; background: var(--card); } .fq summary { font-weight: 700; cursor: pointer; } .fq p { margin: 8px 0 0; }
+</style>

@@ -13854,6 +13854,1770 @@
     "a": "NH-134 (उत्तरकाशी, ₹233 करोड़)"
    },
    "depth": "article"
+  },
+  {
+   "id": "b8b880b047",
+   "date": "2026-03-31",
+   "fact": "छठे राज्य वित्त आयोग ने 31 मार्च 2026 को वर्ष 2026 से 2031 की अवधि के लिए अपनी रिपोर्ट राज्यपाल को सौंपी। आयोग के अध्यक्ष पूर्व मुख्य सचिव एन. रविशंकर हैं।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "छठे राज्य वित्त आयोग की रिपोर्ट",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "छठे राज्य वित्त आयोग ने राज्यपाल को रिपोर्ट सौंपी, 31 मार्च 2026",
+     "link": "https://governoruk.gov.in/?p=58515",
+     "source": "लोक भवन उत्तराखंड"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "सदस्य",
+     "v": "पी. एस. जंगपांगी और डॉ. एम. सी. जोशी"
+    },
+    {
+     "k": "काम",
+     "v": "राज्य के करों में पंचायतों और नगर निकायों के हिस्से की सिफ़ारिश"
+    },
+    {
+     "k": "सिफ़ारिशें लागू",
+     "v": "1 अप्रैल 2026 से पाँच वर्ष"
+    },
+    {
+     "k": "तथ्य",
+     "v": "राज्य वित्त आयोग राज्यपाल हर पाँच वर्ष में बनाते हैं। पंचायतों के लिए अनुच्छेद 243झ और नगर निकायों के लिए 243म",
+     "t": "g"
+    }
+   ],
+   "sum": "अगले पाँच साल के लिए गाँव और शहर की स्थानीय सरकारों को मिलने वाले धन की सिफ़ारिश आई।",
+   "quiz": {
+    "q": "उत्तराखंड के छठे राज्य वित्त आयोग के अध्यक्ष कौन हैं?",
+    "a": "एन. रविशंकर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "ebb5cc4a22",
+   "date": "2026-03-20",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 20 मार्च 2026 को मंत्रिमंडल का विस्तार किया। राज्यपाल लेफ़्टिनेंट जनरल गुरमीत सिंह (से.नि.) ने लोक भवन में पाँच विधायकों को मंत्री पद की शपथ दिलाई, जिससे मंत्रिपरिषद 12 की अधिकतम संख्या तक पहुँच गई।",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "मंत्रिमंडल विस्तार: पाँच नए मंत्री",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami expands cabinet, inducts five MLAs",
+     "link": "https://theprint.in/india/uttarakhand-cm-dhami-expands-cabinet-inducts-five-mlas/2885062",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "Uttarakhand Cabinet Expansion: Five New Ministers Take Oath, Strength Rises To 12",
+     "link": "https://www.etvbharat.com/en/state/uttarakhand-cabinet-expansion-five-new-ministers-take-oath-strength-rises-to-12-enn26032005445",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "CM Pushkar Singh Dhami expands Cabinet",
+     "link": "https://www.indiatvnews.com/news/india/cm-dhami-expands-uttarakhand-cabinet-khajan-das-bharat-chaudhary-among-5-ministers-take-oath-2026-03-20-1034443",
+     "source": "India TV"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "गढ़वाल क्षेत्र से",
+     "v": "मदन कौशिक (हरिद्वार), प्रदीप बत्रा (रुड़की), खजान दास (राजपुर रोड), भरत सिंह चौधरी (रुद्रप्रयाग)"
+    },
+    {
+     "k": "कुमाऊँ क्षेत्र से",
+     "v": "राम सिंह कैड़ा (भीमताल)"
+    },
+    {
+     "k": "पहले की संख्या",
+     "v": "मुख्यमंत्री समेत 7"
+    },
+    {
+     "k": "तथ्य",
+     "v": "91वें संविधान संशोधन 2003 के अनुसार मंत्रिपरिषद सदन की संख्या के 15% से अधिक नहीं हो सकती, पर छोटे राज्यों में न्यूनतम सीमा 12 है (अनुच्छेद 164(1क))",
+     "t": "g"
+    }
+   ],
+   "sum": "लंबे समय से ख़ाली मंत्री पद भरे गए और सरकार में मंत्रियों की संख्या पूरी हुई।",
+   "quiz": {
+    "q": "20 मार्च 2026 के विस्तार के बाद उत्तराखंड मंत्रिपरिषद की संख्या मुख्यमंत्री समेत कितनी हुई?",
+    "a": "12"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "47c124781a",
+   "date": "2026-03-13",
+   "fact": "भराड़ीसैंण में 9 से 13 मार्च 2026 तक चले बजट सत्र में 2026-27 का बजट और विनियोग विधेयक समेत 12 विधेयक पारित हुए। चार अध्यादेशों को भी मंज़ूरी मिली।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "गैरसैंण बजट सत्र में 12 विधेयक पारित",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Assembly Passes 2026-27 Budget, 12 Bills in Five-Day Session",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-assembly-passes-2026-27-budget-12-bills-in-five-day-session-40624/",
+     "source": "Uttarakhand News Network"
+    },
+    {
+     "title": "Uttarakhand Assembly Passes 2026-27 Budget",
+     "link": "https://www.gktoday.in/uttarakhand-assembly-passes-2026-27-budget/",
+     "source": "GKToday"
+    },
+    {
+     "title": "उत्तराखंड बजट सत्र का तीसरा दिन: विधेयक होंगे पास",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-budget-session-2026-in-gairsain-third-day-bills-will-be-passed-budget-will-be-discussed-2026-03-11",
+     "source": "अमर उजाला"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "अवधि",
+     "v": "पाँच दिन में 41 घंटे 10 मिनट कार्यवाही"
+    },
+    {
+     "k": "प्रश्न",
+     "v": "291 प्रश्नों के उत्तर दिए गए"
+    },
+    {
+     "k": "प्रमुख विधेयक",
+     "v": "समान नागरिक संहिता (संशोधन), अल्पसंख्यक आयोग (संशोधन), निजी विश्वविद्यालय (संशोधन) और जन विश्वास विधेयक सदन में लाए गए"
+    },
+    {
+     "k": "प्रावधान",
+     "v": "शिक्षा, खेल, युवा कल्याण और संस्कृति के लिए ₹13,552 करोड़ से अधिक"
+    },
+    {
+     "k": "तथ्य",
+     "v": "संचित निधि से धन निकालने के लिए विनियोग विधेयक ज़रूरी है (अनुच्छेद 204)",
+     "t": "g"
+    }
+   ],
+   "sum": "पाँच दिन के सत्र में बजट के साथ कई अहम क़ानून पास हुए।",
+   "quiz": {
+    "q": "मार्च 2026 का उत्तराखंड विधानसभा का बजट सत्र कहाँ हुआ?",
+    "a": "भराड़ीसैंण (गैरसैंण)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "1c9626305f",
+   "date": "2026-03-11",
+   "fact": "नीति आयोग के 11 मार्च 2026 को जारी राजकोषीय स्वास्थ्य सूचकांक (फ़िस्कल हेल्थ इंडेक्स) 2026 में उत्तराखंड 10 पूर्वोत्तर और हिमालयी राज्यों में 52.5 अंकों के साथ दूसरे स्थान पर रहा।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 3,
+   "tag": "राजकोषीय स्वास्थ्य सूचकांक में दूसरा स्थान",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Fiscal Health Index 2026",
+     "link": "https://niti.gov.in/sites/default/files/2026-03/Fiscal-Health-Index-2026.pdf",
+     "source": "नीति आयोग"
+    },
+    {
+     "title": "Arunachal tops fiscal health index among NE-Himalayan states",
+     "link": "https://arunachaltimes.in/index.php/2026/03/13/arunachal-tops-fiscal-health-index-among-ne-himalayan-states/",
+     "source": "The Arunachal Times"
+    },
+    {
+     "title": "Arunachal tops Fiscal Health Index 2026; Assam slips to fifth among NE states",
+     "link": "https://nenow.in/north-east-news/arunachal-tops-fiscal-health-index-2026-assam-slips-to-fifth-among-ne-states.html",
+     "source": "Northeast Now"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "पहला और तीसरा",
+     "v": "अरुणाचल प्रदेश पहले (59.5), त्रिपुरा तीसरे"
+    },
+    {
+     "k": "आधार वर्ष",
+     "v": "वित्त वर्ष 2023-24 के आँकड़े"
+    },
+    {
+     "k": "संस्करण",
+     "v": "दूसरा। पहली बार पूर्वोत्तर और हिमालयी राज्यों को अलग श्रेणी में शामिल किया गया"
+    },
+    {
+     "k": "बड़े राज्य",
+     "v": "18 बड़े राज्यों में ओडिशा पहले"
+    },
+    {
+     "k": "पाँच स्तंभ",
+     "v": "व्यय की गुणवत्ता, राजस्व जुटाना, राजकोषीय विवेक, ऋण सूचकांक और ऋण स्थिरता",
+     "t": "g"
+    }
+   ],
+   "sum": "राजस्व जुटाने में मज़बूत प्रदर्शन से राज्य पहाड़ी राज्यों में दूसरे स्थान पर रहा।",
+   "quiz": {
+    "q": "राजकोषीय स्वास्थ्य सूचकांक 2026 में पूर्वोत्तर और हिमालयी राज्यों में पहला स्थान किसका रहा?",
+    "a": "अरुणाचल प्रदेश"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "22b83576dc",
+   "date": "2026-03-09",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 9 मार्च 2026 को भराड़ीसैंण (गैरसैंण) में वर्ष 2026-27 का ₹1,11,703.21 करोड़ का बजट पेश किया। राज्य में पहली बार बजट सत्र के पहले ही दिन, राज्यपाल के अभिभाषण के बाद बजट आया।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "बजट 2026-27: ₹1,11,703.21 करोड़",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "बजट 2026-27: बजट एक नजर में",
+     "link": "https://budget.uk.gov.in/budget-2026-27/",
+     "source": "बजट निदेशालय, उत्तराखंड"
+    },
+    {
+     "title": "Garhwal Post, 9 March 2026: बजट 2026-27",
+     "link": "https://garhwalpost.in/?p=101507",
+     "source": "Garhwal Post"
+    },
+    {
+     "title": "Uttarakhand Budget 2026-27: CM Dhami unveils Rs 1.11 lakh crore plan",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-budget-202627-cm-dhami-unveils-rs-111-lakh-crore-plan-articleshow-x23dfzo",
+     "source": "Asianet Newsable / ANI"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "पिछला बजट",
+     "v": "2025-26 में ₹1,01,175.33 करोड़"
+    },
+    {
+     "k": "राजस्व अधिशेष",
+     "v": "₹2,536.33 करोड़"
+    },
+    {
+     "k": "राजकोषीय घाटा",
+     "v": "₹12,579.70 करोड़, केंद्र की पूँजीगत निवेश सहायता वाला ऋण छोड़कर"
+    },
+    {
+     "k": "पूँजीगत परिव्यय",
+     "v": "₹18,152.73 करोड़"
+    },
+    {
+     "k": "तथ्य",
+     "v": "संविधान में राज्य के बजट को वार्षिक वित्तीय विवरण कहा गया है (अनुच्छेद 202)",
+     "t": "g"
+    }
+   ],
+   "sum": "ग्रीष्मकालीन राजधानी से राज्य का तब तक का सबसे बड़ा बजट पेश हुआ।",
+   "quiz": {
+    "q": "उत्तराखंड का 2026-27 का मूल बजट कितने का है?",
+    "a": "₹1,11,703.21 करोड़"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "5640519957",
+   "date": "2026-03-09",
+   "fact": "बजट 2026-27 को SANTULAN नाम के आठ सिद्धांतों वाले ढाँचे पर तैयार किया गया। इसके साथ पिछले बजट की GYAN थीम, यानी गरीब, युवा, अन्नदाता और नारी पर ज़ोर भी जारी रहा।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "बजट का SANTULAN ढाँचा",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami presents SANTULAN state budget based on 8 core principles (ANI)",
+     "link": "https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles",
+     "source": "Lokmat Times / ANI"
+    },
+    {
+     "title": "Uttarakhand Budget 2026-27 analysis",
+     "link": "https://www.impriindia.com/?p=75156",
+     "source": "IMPRI"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "S, A, N",
+     "v": "समावेशी विकास, आत्मनिर्भर उत्तराखंड, नई सोच"
+    },
+    {
+     "k": "T, U, L",
+     "v": "तीव्र विकास, उन्नत शहर एवं गाँव, लोक सहभागिता"
+    },
+    {
+     "k": "A, N",
+     "v": "आर्थिक शक्ति, न्यायपूर्ण व्यवस्था"
+    },
+    {
+     "k": "GYAN",
+     "v": "गरीब, युवा, अन्नदाता, नारी। यह 2025-26 के बजट की थीम थी",
+     "t": "g"
+    }
+   ],
+   "sum": "आठ अक्षरों में बजट की आठ प्राथमिकताएँ समेटी गईं।",
+   "quiz": {
+    "q": "बजट 2026-27 के SANTULAN ढाँचे में कितने सिद्धांत हैं?",
+    "a": "आठ"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "8c1cf1fceb",
+   "date": "2026-03-08",
+   "fact": "चौबटिया में 24 फ़रवरी से चल रहा भारत-जापान सैन्य अभ्यास धर्म गार्जियन 2026, 8 मार्च को पूरा हुआ। इसके अंत में असाही शक्ति नाम का सत्यापन अभ्यास हुआ।",
+   "cat": "अन्य",
+   "imp": 2,
+   "tag": "धर्म गार्जियन का समापन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "India-Japan joint exercise Dharma Guardian 2026 concluded",
+     "link": "https://ddnews.gov.in/en/india-japan-joint-exercise-dharma-guardian-2026-culminates/",
+     "source": "DD News"
+    },
+    {
+     "title": "India-Japan joint exercise Dharma Guardian 2026 concludes",
+     "link": "https://www.gstimes.in/india-japan-joint-exercise-dharma-guardian-2026-concludes/",
+     "source": "GS Times"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "असाही शक्ति",
+     "v": "दोनों सेनाओं की तैयारी परखने वाला अंतिम संयुक्त अभ्यास"
+    },
+    {
+     "k": "संस्करण",
+     "v": "7वाँ"
+    },
+    {
+     "k": "स्थान",
+     "v": "फ़ॉरेन ट्रेनिंग नोड, चौबटिया"
+    },
+    {
+     "k": "लाभ",
+     "v": "साझा कार्यप्रणाली, फ़ायरिंग और मैदानी कौशल का अनुभव"
+    }
+   ],
+   "sum": "दोनों देशों की सेनाओं ने अंतिम संयुक्त अभ्यास से अपनी तैयारी परखी।",
+   "quiz": {
+    "q": "धर्म गार्जियन 2026 के अंतिम सत्यापन अभ्यास का नाम क्या था?",
+    "a": "असाही शक्ति"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "5e88f8a7ab",
+   "date": "2026-03-07",
+   "fact": "केंद्रीय गृह एवं सहकारिता मंत्री अमित शाह ने 7 मार्च 2026 को राज्य सरकार के चार वर्ष पूरे होने पर हरिद्वार में ₹1,132 करोड़ से अधिक की परियोजनाओं का लोकार्पण और शिलान्यास किया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "हरिद्वार में ₹1,132 करोड़ की परियोजनाएँ",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Union Home Minister inaugurates and lays the foundation stones of projects worth more than ₹1,132 crore in Haridwar",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236408&reg=48&lang=2",
+     "source": "PIB"
+    },
+    {
+     "title": "Amit Shah Rolls Out Rs 1,132 Crore Projects In Uttarakhand",
+     "link": "https://www.businessworld.in/article/amit-shah-rolls-out-rs-1-132-crore-projects-in-uttarakhand-596578",
+     "source": "BW Businessworld"
+    },
+    {
+     "title": "Amit Shah Launches Rs 1,129 Cr Projects in Uttarakhand (ANI)",
+     "link": "https://www.newkerala.com/news/a/amit-shah-lays-foundation-stone-development-projects-worth-253.htm",
+     "source": "New Kerala / ANI"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कार्यक्रम",
+     "v": "जन-जन की सरकार, चार साल बेमिसाल"
+    },
+    {
+     "k": "नियुक्ति पत्र",
+     "v": "लगभग 1,900 पुलिस आरक्षियों की भर्ती का उल्लेख और नियुक्ति पत्र वितरण"
+    },
+    {
+     "k": "प्रदर्शनी",
+     "v": "नई न्याय संहिताओं पर प्रदर्शनी"
+    },
+    {
+     "k": "तथ्य",
+     "v": "धामी सरकार का दूसरा कार्यकाल 23 मार्च 2022 को शुरू हुआ था",
+     "t": "g"
+    }
+   ],
+   "sum": "सरकार के चार वर्ष पूरे होने पर हरिद्वार से बड़ी परियोजनाओं की शुरुआत हुई।",
+   "quiz": {
+    "q": "7 मार्च 2026 को हरिद्वार में ₹1,132 करोड़ से अधिक की परियोजनाओं का लोकार्पण और शिलान्यास किसने किया?",
+    "a": "केंद्रीय गृह मंत्री अमित शाह"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "b7a28c85bf",
+   "date": "2026-03-07",
+   "fact": "केंद्रीय गृह मंत्री अमित शाह ने 7 मार्च 2026 को हरिद्वार से उत्तराखंड में साइबर ठगी के मामलों के लिए ई-ज़ीरो FIR प्रणाली शुरू की।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "साइबर ठगी पर ई-ज़ीरो FIR प्रणाली",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Amit Shah kicks off Rs 1,129 Cr projects in Dhami's Uttarakhand (ANI)",
+     "link": "https://newsable.asianetnews.com/india/amit-shah-kicks-off-rs-1129-cr-projects-in-dhamis-uttarakhand-articleshow-2iaryu9",
+     "source": "Asianet Newsable / ANI"
+    },
+    {
+     "title": "Amit Shah Launches Rs 1,129 Cr Projects in Uttarakhand",
+     "link": "https://www.newkerala.com/news/a/amit-shah-lays-foundation-stone-development-projects-worth-253.htm",
+     "source": "New Kerala"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "उद्देश्य",
+     "v": "बड़ी साइबर वित्तीय ठगी पर तेज़ी से कार्रवाई"
+    },
+    {
+     "k": "FIR",
+     "v": "फ़र्स्ट इन्फ़ॉर्मेशन रिपोर्ट, यानी प्रथम सूचना रिपोर्ट",
+     "t": "g"
+    },
+    {
+     "k": "ज़ीरो FIR",
+     "v": "घटना किसी भी थाना क्षेत्र की हो, किसी भी थाने में दर्ज हो सकती है। बाद में संबंधित थाने को भेजी जाती है",
+     "t": "g"
+    },
+    {
+     "k": "क़ानून",
+     "v": "भारतीय नागरिक सुरक्षा संहिता 2023 की धारा 173 में इसका आधार है",
+     "t": "g"
+    },
+    {
+     "k": "हेल्पलाइन",
+     "v": "साइबर वित्तीय ठगी की शिकायत का राष्ट्रीय नंबर 1930 है",
+     "t": "g"
+    }
+   ],
+   "sum": "साइबर ठगी की शिकायत पर प्राथमिकी की प्रक्रिया तेज़ करने की व्यवस्था शुरू हुई।",
+   "quiz": {
+    "q": "ज़ीरो FIR की मुख्य विशेषता क्या है?",
+    "a": "यह किसी भी थाने में दर्ज कराई जा सकती है, घटना का क्षेत्र चाहे जो हो"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "66380ca6fb",
+   "date": "2026-03-05",
+   "fact": "उत्तराखंड के आर्थिक सर्वेक्षण 2025-26 की मुख्य बातें 5 मार्च 2026 को देहरादून में बताई गईं। राज्य का सकल राज्य घरेलू उत्पाद (GSDP) ₹3,81,889 करोड़ और प्रति व्यक्ति आय ₹2,73,921 आँकी गई।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "आर्थिक सर्वेक्षण 2025-26",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "आर्थिक सर्वेक्षण",
+     "link": "https://des.uk.gov.in/economic-survey/",
+     "source": "अर्थ एवं संख्या निदेशालय, उत्तराखंड"
+    },
+    {
+     "title": "Uttarakhand GSDP rises: Economic Survey",
+     "link": "https://www.business-standard.com/economy/news/uttarakhand-gsdp-rises-fy25-economic-survey-growth-fy27-126030600295_1.html",
+     "source": "Business Standard"
+    },
+    {
+     "title": "Uttarakhand's GSDP reaches Rs 3.81 lakh crore, Economic Survey shows many signs of development",
+     "link": "https://uttarakhandmorningpost.com/uttarakhands-gsdp-reaches-rs-381-lakh-crore-economic-survey-shows-many-signs-of-development",
+     "source": "उत्तराखंड मॉर्निंग पोस्ट"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "वृद्धि दर",
+     "v": "स्थिर मूल्यों पर 7.23%। 2026-27 के लिए अनुमान 8.2%"
+    },
+    {
+     "k": "क्षेत्रवार हिस्सा",
+     "v": "उद्योग 42.98%, सेवा 41.95%, कृषि और खनन 7.29%"
+    },
+    {
+     "k": "बहुआयामी गरीबी",
+     "v": "6.92%, जो 2021-22 में 9.7% थी"
+    },
+    {
+     "k": "मानव विकास सूचकांक",
+     "v": "0.722, जो 2021-22 में 0.718 था"
+    },
+    {
+     "k": "सहयोगी संस्था",
+     "v": "नेशनल काउंसिल ऑफ़ एप्लाइड इकोनॉमिक रिसर्च (NCAER)",
+     "t": "g"
+    }
+   ],
+   "sum": "चार साल में राज्य की अर्थव्यवस्था लगभग डेढ़ गुनी हुई और गरीबी घटी।",
+   "quiz": {
+    "q": "आर्थिक सर्वेक्षण 2025-26 के अनुसार उत्तराखंड की प्रति व्यक्ति आय कितनी है?",
+    "a": "₹2,73,921"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c6b02be2ec",
+   "date": "2026-03-03",
+   "fact": "भारतीय मानक ब्यूरो (BIS) ने 3 मार्च 2026 की गज़ट अधिसूचना से वह नया भूकंप मानक वापस ले लिया, जिसमें पूरे हिमालय को ज़ोन VI में रखा गया था। उत्तराखंड फिर से ज़ोन IV और V में माना जाता है।",
+   "cat": "विज्ञान/शिक्षा",
+   "imp": 3,
+   "tag": "ज़ोन VI वाला भूकंप मानक वापस",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Rollback of Seismic Code of 2025",
+     "link": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025",
+     "source": "Drishti IAS"
+    },
+    {
+     "title": "BIS revokes new seismic map with high risk zone VI (The Economic Times)",
+     "link": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-03-07/the-economic-times/environment/bis-revokes-new-seismic-map-with-high-risk-zone-vi",
+     "source": "Vision IAS / The Economic Times"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "वापस लिया गया मानक",
+     "v": "IS 1893:2025, जो नवंबर 2025 में आया था"
+    },
+    {
+     "k": "लागू मानक",
+     "v": "IS 1893 (भाग 1):2016, जिसमें देश के चार भूकंपीय ज़ोन हैं: II, III, IV और V"
+    },
+    {
+     "k": "उत्तराखंड",
+     "v": "ज़ोन IV और V। ज़ोन V सबसे अधिक ख़तरे वाला है"
+    },
+    {
+     "k": "तथ्य",
+     "v": "BIS का पूरा नाम ब्यूरो ऑफ़ इंडियन स्टैंडर्ड्स है",
+     "t": "g"
+    }
+   ],
+   "sum": "परीक्षा के लिए ध्यान रखें कि उत्तराखंड अभी ज़ोन IV और V में है, ज़ोन VI में नहीं।",
+   "quiz": {
+    "q": "लागू मानक के अनुसार उत्तराखंड किन भूकंपीय ज़ोन में आता है?",
+    "a": "ज़ोन IV और V"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c0e2c67f8b",
+   "date": "2026-02-25",
+   "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को वर्ष 2026-27 के लगभग ₹1.11 लाख करोड़ के बजट को मंज़ूरी दी। इसी बैठक में समान नागरिक संहिता (संशोधन) और जन विश्वास विधेयक 2026 भी मंज़ूर हुए।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "मंत्रिमंडल ने 2026-27 का बजट मंज़ूर किया",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet to Present ₹1.11 Lakh Crore Budget",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-111-lakh-crore-budget-fy27-dhami-187756/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "धामी कैबिनेट बैठक में आज बड़े फैसले, इन 28 प्रस्तावों को मिली मंजूरी",
+     "link": "https://uttarakhandmorningpost.com/uttarakhand-cabinet-major-decisions-taken-today-in-dhami-cabinet-meeting-these-28-proposals-got-approval/",
+     "source": "उत्तराखंड मॉर्निंग पोस्ट"
+    },
+    {
+     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
+     "source": "Uttarakhand News Network"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "वृद्धि",
+     "v": "पिछले वर्ष के बजट से लगभग 10% अधिक"
+    },
+    {
+     "k": "जन विश्वास विधेयक",
+     "v": "उत्तराखंड जन विश्वास (उपबंधों का संशोधन) विधेयक 2026, नियमों का पालन आसान करने और पुराने प्रावधान हटाने के लिए"
+    },
+    {
+     "k": "समान नागरिक संहिता",
+     "v": "जनवरी के अध्यादेश की जगह लेने वाला संशोधन विधेयक"
+    },
+    {
+     "k": "आगे",
+     "v": "बजट 9 मार्च 2026 को भराड़ीसैंण में पेश हुआ"
+    },
+    {
+     "k": "तथ्य",
+     "v": "विधानमंडल की बैठक शुरू होने के छह सप्ताह बाद अध्यादेश समाप्त हो जाता है, इसलिए विधेयक लाना ज़रूरी होता है",
+     "t": "g"
+    }
+   ],
+   "sum": "बजट सत्र से पहले सरकार ने बजट और दो अहम विधेयकों पर मुहर लगाई।",
+   "quiz": {
+    "q": "फ़रवरी 2026 में मंज़ूर जन विश्वास विधेयक का मुख्य उद्देश्य क्या है?",
+    "a": "नियमों का पालन आसान करना और पुराने प्रावधान हटाना"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "37db4d72e1",
+   "date": "2026-02-25",
+   "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को उपचारित जल के सुरक्षित पुनः उपयोग की नीति 2026 और विश्व बैंक की सहायता वाले जलापूर्ति कार्यक्रम को मंज़ूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "उपचारित जल पुनः उपयोग नीति 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "धामी कैबिनेट बैठक में आज बड़े फैसले, इन 28 प्रस्तावों को मिली मंजूरी",
+     "link": "https://uttarakhandmorningpost.com/uttarakhand-cabinet-major-decisions-taken-today-in-dhami-cabinet-meeting-these-28-proposals-got-approval/",
+     "source": "उत्तराखंड मॉर्निंग पोस्ट"
+    },
+    {
+     "title": "Uttarakhand Cabinet to Present ₹1.11 Lakh Crore Budget",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-111-lakh-crore-budget-fy27-dhami-187756/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Key Decisions On Higher Education, Agriculture, Justice",
+     "link": "https://newz24india.in/uttarakhand-cabinet-approves-education-agriculture-justice-2026/",
+     "source": "Newz24 India"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "नीति",
+     "v": "शोधित गंदे पानी को दोबारा उपयोग में लाना"
+    },
+    {
+     "k": "जलापूर्ति कार्यक्रम",
+     "v": "उत्तराखंड एफ़िशिएंट वॉटर सप्लाई प्रोग्राम"
+    },
+    {
+     "k": "सहयोग",
+     "v": "विश्व बैंक"
+    },
+    {
+     "k": "तथ्य",
+     "v": "विश्व बैंक का मुख्यालय वॉशिंगटन डी.सी. में है और इसकी स्थापना 1944 के ब्रेटन वुड्स सम्मेलन से हुई",
+     "t": "g"
+    }
+   ],
+   "sum": "शोधित पानी के दोबारा उपयोग और बेहतर जलापूर्ति, दोनों को एक साथ मंज़ूरी मिली।",
+   "quiz": {
+    "q": "उत्तराखंड एफ़िशिएंट वॉटर सप्लाई प्रोग्राम को किसकी सहायता मिल रही है?",
+    "a": "विश्व बैंक"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "37a10e406a",
+   "date": "2026-02-25",
+   "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को मौन पालन नीति 2026 और सेब की अत्याधुनिक नर्सरी विकास योजना 2026 को मंज़ूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "मौन पालन नीति और सेब नर्सरी योजना 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "धामी कैबिनेट बैठक में आज बड़े फैसले, इन 28 प्रस्तावों को मिली मंजूरी",
+     "link": "https://uttarakhandmorningpost.com/uttarakhand-cabinet-major-decisions-taken-today-in-dhami-cabinet-meeting-these-28-proposals-got-approval/",
+     "source": "उत्तराखंड मॉर्निंग पोस्ट"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Key Decisions On Higher Education, Agriculture, Justice",
+     "link": "https://newz24india.in/uttarakhand-cabinet-approves-education-agriculture-justice-2026/",
+     "source": "Newz24 India"
+    },
+    {
+     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
+     "source": "Uttarakhand News Network"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "मौन पालन",
+     "v": "मधुमक्खी पालन से शहद उत्पादन और किसानों की आय बढ़ाने के लिए"
+    },
+    {
+     "k": "प्रजातियाँ",
+     "v": "एपिस मेलिफ़ेरा और एपिस सेराना"
+    },
+    {
+     "k": "सेब नर्सरी",
+     "v": "राज्य में ही अच्छी गुणवत्ता की पौध तैयार करना"
+    },
+    {
+     "k": "तथ्य",
+     "v": "एपिस सेराना भारतीय मूल की मधुमक्खी है, जबकि एपिस मेलिफ़ेरा यूरोपीय (इटैलियन) मधुमक्खी कहलाती है",
+     "t": "g"
+    }
+   ],
+   "sum": "पहाड़ की खेती में शहद और सेब, दोनों के लिए अलग नीति और योजना आई।",
+   "quiz": {
+    "q": "मौन पालन किसके पालन को कहते हैं?",
+    "a": "मधुमक्खी पालन"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "e9809e511d",
+   "date": "2026-02-25",
+   "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को मुख्यमंत्री महिला पोषण योजना में संशोधन किया और नगर निगमों में संविदा पर पर्यावरण अभियंता रखने की मंज़ूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "महिला पोषण योजना में बदलाव और पर्यावरण अभियंता",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
+     "source": "Uttarakhand News Network"
+    },
+    {
+     "title": "उत्तराखंड में आज धामी सरकार में कैबिनेट की बैठक पर ये हुए फैसले",
+     "link": "https://tejkhabar24.com/uttarakhand-news/these-decisions-were-taken-at-the-cabinet-meeting-of-dhami-government-in-uttarakhand-today/",
+     "source": "Tej Khabar 24"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "महिला पोषण योजना",
+     "v": "अंडा, दूध और केले के साथ अन्य पौष्टिक आहार भी दिए जा सकेंगे"
+    },
+    {
+     "k": "बाल पोषण",
+     "v": "बाल पलाश योजना में 3 से 6 वर्ष के बच्चों के आहार में नई सामग्री जुड़ी"
+    },
+    {
+     "k": "पर्यावरण अभियंता",
+     "v": "राज्य के सभी 11 नगर निगमों में, संविदा पर"
+    },
+    {
+     "k": "विभाग",
+     "v": "शहरी विकास विभाग"
+    }
+   ],
+   "sum": "पोषण योजनाओं में आहार के विकल्प बढ़े और नगर निगमों को पर्यावरण विशेषज्ञ मिलेंगे।",
+   "quiz": {
+    "q": "फ़रवरी 2026 के निर्णय के अनुसार पर्यावरण अभियंता राज्य के कितने नगर निगमों में रखे जाएँगे?",
+    "a": "11"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "99aac7a773",
+   "date": "2026-02-24",
+   "fact": "भारत और जापान के संयुक्त सैन्य अभ्यास धर्म गार्जियन का 7वाँ संस्करण 24 फ़रवरी 2026 को उत्तराखंड के चौबटिया स्थित फ़ॉरेन ट्रेनिंग नोड में शुरू हुआ।",
+   "cat": "अन्य",
+   "imp": 3,
+   "tag": "भारत-जापान सैन्य अभ्यास धर्म गार्जियन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "India-Japan Joint Exercise 'Dharma Guardian' commences in Chaubattia, Uttarakhand",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2232191&reg=3&lang=1",
+     "source": "PIB"
+    },
+    {
+     "title": "Exercise Dharma Guardian 2026 opening ceremony",
+     "link": "https://x.com/adgpi/status/2026267234210033898",
+     "source": "भारतीय सेना (ADG PI)"
+    },
+    {
+     "title": "Dharma Guardian Exercise",
+     "link": "https://www.drishtiias.com/daily-updates/daily-news-analysis/dharma-guardian-exercise",
+     "source": "Drishti IAS"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "भारतीय दल",
+     "v": "लद्दाख स्काउट्स"
+    },
+    {
+     "k": "जापानी दल",
+     "v": "जापान ग्राउंड सेल्फ़ डिफ़ेंस फ़ोर्स की 32वीं इन्फ़ेंट्री रेजिमेंट"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "अर्ध-शहरी क्षेत्र में संयुक्त कार्रवाई की क्षमता बढ़ाना"
+    },
+    {
+     "k": "स्थान",
+     "v": "चौबटिया, रानीखेत के पास, अल्मोड़ा ज़िला",
+     "t": "g"
+    },
+    {
+     "k": "तथ्य",
+     "v": "यह वार्षिक अभ्यास 2018 से बारी-बारी से भारत और जापान में होता है",
+     "t": "g"
+    }
+   ],
+   "sum": "रानीखेत के पास दो सप्ताह तक भारत और जापान की थल सेनाओं ने साथ अभ्यास किया।",
+   "quiz": {
+    "q": "धर्म गार्जियन 2026 का आयोजन उत्तराखंड में कहाँ हुआ?",
+    "a": "चौबटिया (रानीखेत, अल्मोड़ा)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "0950a7f8a3",
+   "date": "2026-02-18",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 18 फ़रवरी 2026 को सात दिन के चंपावत सरस कॉर्बेट महोत्सव 2026 का वर्चुअल शुभारंभ किया। इसका आयोजन चंपावत ज़िले के टनकपुर में हुआ।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "चंपावत सरस कॉर्बेट महोत्सव 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Champawat being developed as hub for adventure tourism",
+     "link": "https://garhwalpost.in/champawat-being-developed-as-hub-for-adventure-tourism/",
+     "source": "Garhwal Post"
+    },
+    {
+     "title": "Uttarakhand CM inaugurates Champawat Saras Corbett Festival 2026 (ANI)",
+     "link": "https://www.lokmattimes.com/national/uttarakhand-cm-inaugurates-champawat-saras-corbett-festival-2026/amp/",
+     "source": "Lokmat Times / ANI"
+    },
+    {
+     "title": "Champawat Saras Corbett Festival 2026 Launched",
+     "link": "https://indianmasterminds.com/news/champawat-saras-corbett-festival-2026-uttarakhand-186441/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "दूसरा नाम",
+     "v": "विंटर कॉर्बेट फ़ेस्टिवल, शीतकालीन पर्यटन बढ़ाने के लिए"
+    },
+    {
+     "k": "गतिविधियाँ",
+     "v": "पैराग्लाइडिंग, माउंटेन बाइकिंग, राफ़्टिंग, हॉट एयर बैलून और पक्षी दर्शन"
+    },
+    {
+     "k": "संस्कृति",
+     "v": "काली कुमाऊँ की होली परंपरा, जिसमें बैठकी और खड़ी होली शामिल हैं"
+    },
+    {
+     "k": "तथ्य",
+     "v": "जिम कॉर्बेट ने 1907 में चंपावत की आदमख़ोर बाघिन का अंत किया था",
+     "t": "g"
+    }
+   ],
+   "sum": "जिम कॉर्बेट की विरासत को साहसिक और शीतकालीन पर्यटन से जोड़ा गया।",
+   "quiz": {
+    "q": "चंपावत सरस कॉर्बेट महोत्सव 2026 का आयोजन चंपावत ज़िले में कहाँ हुआ?",
+    "a": "टनकपुर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "e1a4e5b6a9",
+   "date": "2026-02-15",
+   "fact": "महाशिवरात्रि पर 15 फ़रवरी 2026 को ऊखीमठ के ओंकारेश्वर मंदिर में केदारनाथ धाम के कपाट 22 अप्रैल 2026 को सुबह 8 बजे खोलने की घोषणा हुई।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "केदारनाथ के कपाट की तिथि घोषित",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Kedarnath Dham portals to reopen for devotees on April 22, 2026",
+     "link": "https://newsable.asianetnews.com/india/kedarnath-dham-portals-to-reopen-for-devotees-on-april-22-2026-articleshow-quwgfgv",
+     "source": "Asianet Newsable / ANI"
+    },
+    {
+     "title": "Kedarnath Temple Reopening Date Announced for April 22, 2026",
+     "link": "https://www.newkerala.com/news/a/portals-shri-kedarnath-dham-officially-reopen-devotees-from-579.htm",
+     "source": "New Kerala"
+    },
+    {
+     "title": "Kedarnath and Badrinath Opening Date 2027: What We Know So Far",
+     "link": "https://www.triptoyatra.com/kedarnath-badrinath-opening-date-2027/",
+     "source": "Trip To Yatra"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "शीतकालीन गद्दी",
+     "v": "ओंकारेश्वर मंदिर, ऊखीमठ (रुद्रप्रयाग)"
+    },
+    {
+     "k": "डोली यात्रा",
+     "v": "पंचमुखी डोली ऊखीमठ से गौरीकुंड होते हुए केदारनाथ पहुँचती है"
+    },
+    {
+     "k": "बदरीनाथ",
+     "v": "23 अप्रैल 2026, केदारनाथ के अगले दिन"
+    },
+    {
+     "k": "तथ्य",
+     "v": "केदारनाथ 12 ज्योतिर्लिंगों में और पंच केदार में पहला है",
+     "t": "g"
+    }
+   ],
+   "sum": "शीतकालीन गद्दी ऊखीमठ से केदारनाथ यात्रा का कार्यक्रम घोषित हुआ।",
+   "quiz": {
+    "q": "केदारनाथ के कपाट खुलने की तिथि किस मंदिर में घोषित होती है?",
+    "a": "ओंकारेश्वर मंदिर, ऊखीमठ"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "d8c558e114",
+   "date": "2026-02-11",
+   "fact": "मंत्रिमंडल ने 11 फ़रवरी 2026 को नशे के विरुद्ध काम करने वाली एंटी नारकोटिक्स टास्क फ़ोर्स के लिए राज्य मुख्यालय पर 22 पद सृजित करते हुए अलग ढाँचा मंज़ूर किया।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "एंटी नारकोटिक्स टास्क फ़ोर्स के लिए 22 पद",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet boosts anti-drug force, clears key policy changes (ANI)",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-cabinet-boosts-antidrug-force-clears-key-policy-changes-articleshow-07d2dtk",
+     "source": "Asianet Newsable / ANI"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves 22 Anti-Narcotics Task Force Posts",
+     "link": "https://www.gktoday.in/uttarakhand-cabinet-approves-22-anti-narcotics-task-force-posts/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Anti-Drug Task Force, Forest Worker Wages, ESI Health Reforms, and Prison Law Amendments",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-approves-antf-forest-wages-esi-reforms-prison-amendment-184525/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "गठन",
+     "v": "टास्क फ़ोर्स 2022 में बनी थी"
+    },
+    {
+     "k": "पहले की व्यवस्था",
+     "v": "पुलिस से प्रतिनियुक्ति पर आए कर्मियों से काम चलता था"
+    },
+    {
+     "k": "अब",
+     "v": "राज्य स्तर पर अपना समर्पित ढाँचा होगा"
+    },
+    {
+     "k": "तथ्य",
+     "v": "देश में मादक पदार्थों पर मुख्य क़ानून नारकोटिक ड्रग्स एंड साइकोट्रोपिक सब्सटेंसेज़ एक्ट 1985 है",
+     "t": "g"
+    }
+   ],
+   "sum": "नशा तस्करी रोकने वाली इकाई को पहली बार अपने स्थायी पद मिले।",
+   "quiz": {
+    "q": "फ़रवरी 2026 में एंटी नारकोटिक्स टास्क फ़ोर्स के राज्य मुख्यालय के लिए कितने पद मंज़ूर हुए?",
+    "a": "22"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7bf11ac354",
+   "date": "2026-02-11",
+   "fact": "मंत्रिमंडल ने 11 फ़रवरी 2026 को वन विभाग के 589 दैनिक श्रमिकों को कम से कम ₹18,000 मासिक वेतन देने की मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "वन विभाग के 589 दैनिक कर्मियों को ₹18,000 न्यूनतम वेतन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Approves 22 Anti-Narcotics Task Force Posts",
+     "link": "https://www.gktoday.in/uttarakhand-cabinet-approves-22-anti-narcotics-task-force-posts/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand Cabinet boosts anti-drug force, clears key policy changes (ANI)",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-cabinet-boosts-antidrug-force-clears-key-policy-changes-articleshow-07d2dtk",
+     "source": "Asianet Newsable / ANI"
+    },
+    {
+     "title": "Uttarakhand cabinet approves revamp of anti-drug force and forest workers' minimum wages",
+     "link": "https://thenewsmill.com/2026/02/uttarakhand-cabinet-approves-revamp-of-anti-drug-force-and-forest-workers-minimum-wages/",
+     "source": "The News Mill"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कुल श्रमिक",
+     "v": "893 दैनिक श्रमिकों में से 589 को अब तक यह वेतन नहीं मिल रहा था"
+    },
+    {
+     "k": "आधार",
+     "v": "मंत्रिमंडलीय उप-समिति की सिफ़ारिश"
+    },
+    {
+     "k": "विभाग",
+     "v": "वन विभाग"
+    },
+    {
+     "k": "तथ्य",
+     "v": "राज्य का वन आवरण भौगोलिक क्षेत्र का 45.44% है",
+     "t": "g"
+    }
+   ],
+   "sum": "जंगल की सुरक्षा में लगे दैनिक श्रमिकों के लिए न्यूनतम वेतन तय हुआ।",
+   "quiz": {
+    "q": "फ़रवरी 2026 के निर्णय से वन विभाग के कितने दैनिक श्रमिकों को ₹18,000 न्यूनतम मासिक वेतन मिलेगा?",
+    "a": "589"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "781ffb8da3",
+   "date": "2026-02-11",
+   "fact": "मंत्रिमंडल ने 11 फ़रवरी 2026 को ईएसआई (एम्प्लॉइज़ स्टेट इंश्योरेंस) चिकित्सा सेवा के ढाँचे में 94 पद मंज़ूर किए और कारागार एवं सुधारात्मक सेवाएँ क़ानून में आदतन अपराधी की परिभाषा बदलने का प्रस्ताव पास किया।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "ईएसआई के 94 पद और कारागार क़ानून में संशोधन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Approves Anti-Drug Task Force, Forest Worker Wages, ESI Health Reforms, and Prison Law Amendments",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-approves-antf-forest-wages-esi-reforms-prison-amendment-184525/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Uttarakhand Cabinet boosts anti-drug force, clears key policy changes (ANI)",
+     "link": "https://newsable.asianetnews.com/india/uttarakhand-cabinet-boosts-antidrug-force-clears-key-policy-changes-articleshow-07d2dtk",
+     "source": "Asianet Newsable / ANI"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Key Reforms, Strengthens Anti-Drug Measures",
+     "link": "https://www.devdiscourse.com/article/politics/3801177-uttarakhand-cabinet-approves-key-reforms-strengthens-anti-drug-measures",
+     "source": "Devdiscourse"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कारागार क़ानून",
+     "v": "उत्तराखंड कारागार और सुधारात्मक सेवाएँ (संशोधन) विधेयक 2026"
+    },
+    {
+     "k": "कारण",
+     "v": "सर्वोच्च न्यायालय के निर्देशों के अनुरूप आदतन अपराधी की परिभाषा"
+    },
+    {
+     "k": "बोनस विधेयक",
+     "v": "बोनस भुगतान (उत्तराखंड संशोधन) विधेयक 2020 वापस लेने का निर्णय"
+    },
+    {
+     "k": "तथ्य",
+     "v": "कारागार संविधान की सातवीं अनुसूची में राज्य सूची का विषय है",
+     "t": "g"
+    }
+   ],
+   "sum": "श्रमिकों की चिकित्सा सेवा और जेल क़ानून, दोनों में बदलाव हुए।",
+   "quiz": {
+    "q": "फ़रवरी 2026 में कारागार क़ानून में किसकी परिभाषा बदलने का निर्णय हुआ?",
+    "a": "आदतन अपराधी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "16b4db78f2",
+   "date": "2026-02-03",
+   "fact": "फ़रवरी 2026 की शुरुआत में जारी पर्यटन विभाग के आँकड़ों के अनुसार वर्ष 2025 में उत्तराखंड में 6,03,21,194 पर्यटक और तीर्थयात्री आए। राज्य बनने के बाद यह संख्या पहली बार 6 करोड़ के पार गई।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "2025 में 6.03 करोड़ पर्यटक",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Garhwal Post, 3 February 2026: पर्यटन विभाग के आँकड़े 2025",
+     "link": "https://garhwalpost.in/?p=99603",
+     "source": "Garhwal Post"
+    },
+    {
+     "title": "Record number of tourists visit Uttarakhand in 2025",
+     "link": "https://pioneeredge.in/record-number-of-tourists-visit-uttarakhand-in-2025/",
+     "source": "Pioneer Edge"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "विदेशी पर्यटक",
+     "v": "1,92,533"
+    },
+    {
+     "k": "सबसे आगे",
+     "v": "हरिद्वार (लगभग 3.42 करोड़), फिर देहरादून (67 लाख) और टिहरी (53 लाख)"
+    },
+    {
+     "k": "पिछला वर्ष",
+     "v": "2024 में 5.96 करोड़"
+    },
+    {
+     "k": "चारधाम 2025",
+     "v": "अक्टूबर के अंत तक 50 लाख से अधिक यात्री"
+    }
+   ],
+   "sum": "आपदाओं वाले वर्ष में भी राज्य में पर्यटकों की संख्या का नया रिकॉर्ड बना।",
+   "quiz": {
+    "q": "वर्ष 2025 में उत्तराखंड में सबसे अधिक पर्यटक किस ज़िले में आए?",
+    "a": "हरिद्वार (लगभग 3.42 करोड़)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "31adb391ed",
+   "date": "2026-02-01",
+   "fact": "1 फ़रवरी 2026 को संसद में रखी गई सोलहवें वित्त आयोग की रिपोर्ट में केंद्रीय करों के विभाज्य पूल में उत्तराखंड का हिस्सा 1.141% तय हुआ। पंद्रहवें आयोग में यह 1.118% था।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "16वाँ वित्त आयोग: उत्तराखंड का हिस्सा 1.141%",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "सोलहवाँ वित्त आयोग: रिपोर्ट 2026-31, खंड I",
+     "link": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+     "source": "भारत सरकार, केंद्रीय बजट"
+    },
+    {
+     "title": "Report of the 16th Finance Commission for 2026-31",
+     "link": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+     "source": "PRS Legislative Research"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "अध्यक्ष",
+     "v": "डॉ. अरविंद पनगढ़िया"
+    },
+    {
+     "k": "अवधि",
+     "v": "2026-27 से 2030-31"
+    },
+    {
+     "k": "राज्यों का हिस्सा",
+     "v": "विभाज्य पूल का 41%, पंद्रहवें आयोग जितना ही"
+    },
+    {
+     "k": "राजस्व घाटा अनुदान",
+     "v": "नए आयोग ने इसे जारी नहीं रखा। पर्वतीय राज्यों के लिए यह बड़ा बदलाव है"
+    },
+    {
+     "k": "तथ्य",
+     "v": "केंद्रीय वित्त आयोग राष्ट्रपति बनाते हैं (अनुच्छेद 280), राज्य वित्त आयोग राज्यपाल (अनुच्छेद 243झ)",
+     "t": "g"
+    }
+   ],
+   "sum": "केंद्रीय करों में राज्य का हिस्सा थोड़ा बढ़ा, पर राजस्व घाटा अनुदान बंद हो गया।",
+   "quiz": {
+    "q": "सोलहवें वित्त आयोग में केंद्रीय करों के विभाज्य पूल में उत्तराखंड का हिस्सा कितना है?",
+    "a": "1.141%"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "1b7367c043",
+   "date": "2026-01-29",
+   "fact": "उत्तराखंड लोक सेवा आयोग ने 29 जनवरी 2026 को अपना 24वाँ वार्षिक प्रतिवेदन राज्यपाल को सौंपा। 25 फ़रवरी को मंत्रिमंडल ने इसे विधानसभा के पटल पर रखने की मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "लोक सेवा आयोग का 24वाँ वार्षिक प्रतिवेदन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "लोक भवन प्रेस नोट, 29 जनवरी 2026",
+     "link": "https://governoruk.gov.in/?p=56375",
+     "source": "लोक भवन उत्तराखंड"
+    },
+    {
+     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
+     "source": "Uttarakhand News Network"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "किसे सौंपा",
+     "v": "राज्य लोक सेवा आयोग अपना वार्षिक प्रतिवेदन राज्यपाल को देता है, मुख्यमंत्री को नहीं"
+    },
+    {
+     "k": "अनुच्छेद",
+     "v": "323(2) राज्य आयोग के लिए और 323(1) संघ लोक सेवा आयोग के लिए",
+     "t": "g"
+    },
+    {
+     "k": "आगे की प्रक्रिया",
+     "v": "राज्यपाल प्रतिवेदन को विधानमंडल के सामने रखवाते हैं। आयोग की सलाह न मानी गई हो तो कारण भी बताने होते हैं",
+     "t": "g"
+    },
+    {
+     "k": "मुख्यालय",
+     "v": "हरिद्वार"
+    }
+   ],
+   "sum": "अनुच्छेद 323(2) के अधीन आयोग ने राज्यपाल को वार्षिक लेखा-जोखा दिया।",
+   "quiz": {
+    "q": "राज्य लोक सेवा आयोग अपना वार्षिक प्रतिवेदन किसे सौंपता है?",
+    "a": "राज्यपाल को (अनुच्छेद 323(2))"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f3ce0c2daf",
+   "date": "2026-01-28",
+   "fact": "मंत्रिमंडल ने 28 जनवरी 2026 को राज्य में हरित हाइड्रोजन उत्पादन को बढ़ावा देने के लिए उत्तराखंड ग्रीन हाइड्रोजन नीति 2026 को मंज़ूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "उत्तराखंड ग्रीन हाइड्रोजन नीति 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand cabinet approves key decisions focused on health, land reforms, tribal welfare, industrial growth, education, energy",
+     "link": "https://aninews.in/news/national/general-news/uttarakhand-cabinet-approves-key-decisions-focused-on-health-land-reforms-tribal-welfare-industrial-growth-education-energy20260128205427/",
+     "source": "ANI"
+    },
+    {
+     "title": "Uttarakhand Approves Green Hydrogen Policy 2026 and SIDCUL Land Transfer",
+     "link": "https://www.gktoday.in/uttarakhand-approves-green-hydrogen-policy-2026-and-sidcul-land-transfer/",
+     "source": "GKToday"
+    },
+    {
+     "title": "उत्तराखंड ग्रीन हाइड्रोजन नीति 2026 को मिली कैबिनेट की मंजूरी",
+     "link": "https://garhwaledhaye.com/uttarakhand-green-hydrogen-policy-2026-gets-cabinet-approval/",
+     "source": "गढ़वालै धै"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "लक्ष्य",
+     "v": "2030 तक हर वर्ष 100 किलोटन हरित हाइड्रोजन उत्पादन क्षमता"
+    },
+    {
+     "k": "छूट",
+     "v": "नवीकरणीय बिजली से चलने वाले पात्र संयंत्रों को राज्य के भीतर पारेषण और व्हीलिंग शुल्क में 50% छूट"
+    },
+    {
+     "k": "बिजली शुल्क",
+     "v": "हरित हाइड्रोजन संयंत्र को बिजली देने वाले नवीकरणीय संयंत्र विद्युत शुल्क और क्रॉस सब्सिडी अधिभार से मुक्त"
+    },
+    {
+     "k": "तथ्य",
+     "v": "नवीकरणीय बिजली से पानी के विद्युत अपघटन द्वारा बनी हाइड्रोजन हरित हाइड्रोजन कहलाती है। राष्ट्रीय हरित हाइड्रोजन मिशन को जनवरी 2023 में मंज़ूरी मिली थी",
+     "t": "g"
+    }
+   ],
+   "sum": "जलविद्युत और सौर ऊर्जा वाले राज्य ने स्वच्छ ईंधन के लिए अलग नीति बनाई।",
+   "quiz": {
+    "q": "उत्तराखंड ग्रीन हाइड्रोजन नीति 2026 में 2030 तक कितनी वार्षिक उत्पादन क्षमता का लक्ष्य है?",
+    "a": "100 किलोटन"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "d88d2f12cc",
+   "date": "2026-01-28",
+   "fact": "मंत्रिमंडल ने 28 जनवरी 2026 को गौचर (चमोली) और चिन्यालीसौड़ (उत्तरकाशी) की हवाई पट्टियाँ रक्षा मंत्रालय को पट्टे पर देने की मंज़ूरी दी। इन्हें एडवांस्ड लैंडिंग ग्राउंड के रूप में विकसित किया जाएगा।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "गौचर और चिन्यालीसौड़ हवाई पट्टियाँ रक्षा मंत्रालय को",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand cabinet approves key decisions focused on health, land reforms, tribal welfare, industrial growth, education, energy",
+     "link": "https://aninews.in/news/national/general-news/uttarakhand-cabinet-approves-key-decisions-focused-on-health-land-reforms-tribal-welfare-industrial-growth-education-energy20260128205427/",
+     "source": "ANI"
+    },
+    {
+     "title": "Uttarakhand Approves 30-Year Lease Plan for Two Airstrips",
+     "link": "https://www.gktoday.in/uttarakhand-approves-30-year-lease-plan-for-two-airstrips/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand Cabinet Decisions 28 January 2026: Prag Farm Land, Airstrips, New University",
+     "link": "https://samvegias.com/uttarakhand-cabinet-decisions-28-january-2026-prag-farm-airstrips/",
+     "source": "Samveg IAS"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "अवधि",
+     "v": "30 वर्ष का पट्टा"
+    },
+    {
+     "k": "उपयोग",
+     "v": "नागरिक और सैन्य, दोनों तरह की उड़ानें"
+    },
+    {
+     "k": "संचालन",
+     "v": "हवाई यातायात नियंत्रण, संचार, नौवहन और रनवे का रखरखाव भारतीय वायुसेना करेगी"
+    },
+    {
+     "k": "महत्व",
+     "v": "दोनों पट्टियाँ अंतरराष्ट्रीय सीमा के निकट के ज़िलों में हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "सीमांत ज़िलों की दो हवाई पट्टियाँ अब वायुसेना के साथ साझा उपयोग में आएँगी।",
+   "quiz": {
+    "q": "जनवरी 2026 में किन दो हवाई पट्टियों को रक्षा मंत्रालय को देने की मंज़ूरी मिली?",
+    "a": "गौचर (चमोली) और चिन्यालीसौड़ (उत्तरकाशी)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "da0d514007",
+   "date": "2026-01-28",
+   "fact": "मंत्रिमंडल ने 28 जनवरी 2026 को ऊधम सिंह नगर के प्राग फ़ार्म की 1,354.14 एकड़ भूमि सिडकुल को देने वाले आदेश में संशोधन किया और देहरादून में जीआरडी उत्तराखंड विश्वविद्यालय खोलने को मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "प्राग फ़ार्म, भूमि क्रय और नया विश्वविद्यालय",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand cabinet approves key decisions focused on health, land reforms, tribal welfare, industrial growth, education, energy",
+     "link": "https://aninews.in/news/national/general-news/uttarakhand-cabinet-approves-key-decisions-focused-on-health-land-reforms-tribal-welfare-industrial-growth-education-energy20260128205427/",
+     "source": "ANI"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Land Reforms, Health Transfers and Green Hydrogen Policy",
+     "link": "https://www.newkerala.com/news/a/uttarakhand-cabinet-approves-key-decisions-focused-health-land-159.htm",
+     "source": "New Kerala"
+    },
+    {
+     "title": "Uttarakhand Cabinet Decisions 28 January 2026: Prag Farm Land, Airstrips, New University",
+     "link": "https://samvegias.com/uttarakhand-cabinet-decisions-28-january-2026-prag-farm-airstrips/",
+     "source": "Samveg IAS"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "प्राग फ़ार्म",
+     "v": "औद्योगिक आस्थान के लिए। तीन वर्ष तक उपयोग न होने पर आवंटन समाप्त होगा"
+    },
+    {
+     "k": "भूमि क्रय",
+     "v": "परियोजनाओं के लिए भू-स्वामियों से आपसी सहमति के आधार पर सीधे भूमि ख़रीदी जा सकेगी"
+    },
+    {
+     "k": "भूजल",
+     "v": "ग़ैर-कृषि उपयोग के लिए भूजल निकालने पर जल मूल्य और प्रभार लगेगा"
+    },
+    {
+     "k": "स्वास्थ्य कर्मी",
+     "v": "स्वास्थ्य कार्यकर्ता और पर्यवेक्षक पाँच वर्ष की सेवा के बाद आपसी सहमति से ज़िला बदल सकेंगे"
+    },
+    {
+     "k": "तथ्य",
+     "v": "सिडकुल का पूरा नाम स्टेट इंफ़्रास्ट्रक्चर एंड इंडस्ट्रियल डेवलपमेंट कॉर्पोरेशन ऑफ़ उत्तराखंड लिमिटेड है",
+     "t": "g"
+    }
+   ],
+   "sum": "उद्योग, भूमि और उच्च शिक्षा से जुड़े कई निर्णय एक ही बैठक में हुए।",
+   "quiz": {
+    "q": "औद्योगिक आस्थान के लिए सिडकुल को दी गई प्राग फ़ार्म की भूमि किस ज़िले में है?",
+    "a": "ऊधम सिंह नगर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "347ae0b194",
+   "date": "2026-01-26",
+   "fact": "राज्यपाल की स्वीकृति के बाद 26 जनवरी 2026 को समान नागरिक संहिता, उत्तराखंड (संशोधन) अध्यादेश 2026 तुरंत लागू हुआ। इसे संविधान के अनुच्छेद 213 के अधीन जारी किया गया।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "समान नागरिक संहिता (संशोधन) अध्यादेश 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Govt implements the UCC (Amendment) Ordinance, 2026",
+     "link": "https://www.newsonair.gov.in/uttarakhand-govt-implements-the-ucc-amendment-ordinance-2026",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Stricter rules, clearer process: UCC Amendment enforced in Uttarakhand (IANS)",
+     "link": "https://www.lokmattimes.com/national/stricter-rules-clearer-process-ucc-amendment-enforced-in-uttarakhand/",
+     "source": "Lokmat Times / IANS"
+    },
+    {
+     "title": "Uttarakhand UCC completes one year",
+     "link": "https://www.indiatvnews.com/news/india/uttarakhand-ucc-completes-one-year-cm-dhami-highlights-milestones-advancing-equality-and-justice-2026-01-27-1027692",
+     "source": "India TV"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "सक्षम अधिकारी",
+     "v": "धारा 12 में सचिव की जगह अपर सचिव सक्षम प्राधिकारी"
+    },
+    {
+     "k": "पंजीकरण",
+     "v": "उप-निबंधक तय समय में कार्रवाई न करे तो मामला अपने आप निबंधक और महानिबंधक के पास जाएगा"
+    },
+    {
+     "k": "शब्द बदला",
+     "v": "अनुसूची 2 में विधवा की जगह जीवनसाथी शब्द"
+    },
+    {
+     "k": "महानिबंधक",
+     "v": "विवाह, विवाह विच्छेद, लिव-इन संबंध और उत्तराधिकार से जुड़े पंजीकरण रद्द करने का अधिकार"
+    },
+    {
+     "k": "तथ्य",
+     "v": "संहिता 27 जनवरी 2025 को लागू हुई थी। अनुच्छेद 213 राज्यपाल को अध्यादेश जारी करने की शक्ति देता है",
+     "t": "g"
+    }
+   ],
+   "sum": "संहिता के एक वर्ष पूरे होने से एक दिन पहले प्रक्रिया और दंड से जुड़े सुधार लागू हुए।",
+   "quiz": {
+    "q": "समान नागरिक संहिता (संशोधन) अध्यादेश 2026 संविधान के किस अनुच्छेद के अधीन जारी हुआ?",
+    "a": "अनुच्छेद 213"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "795fdbc98b",
+   "date": "2026-01-25",
+   "fact": "गणतंत्र दिवस की पूर्व संध्या पर 25 जनवरी 2026 को घोषित पद्म पुरस्कारों में उत्तराखंड के पूर्व मुख्यमंत्री भगत सिंह कोश्यारी को सार्वजनिक कार्य के क्षेत्र में पद्म भूषण देने की घोषणा हुई।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "भगत सिंह कोश्यारी को पद्म भूषण की घोषणा",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "President Murmu approves conferment of 131 Padma Awards for year 2026",
+     "link": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/",
+     "source": "News On AIR"
+    },
+    {
+     "title": "लोक भवन प्रेस नोट, 25 जनवरी 2026",
+     "link": "https://governoruk.gov.in/?p=56221",
+     "source": "लोक भवन उत्तराखंड"
+    },
+    {
+     "title": "Padma awards recipients 2026",
+     "link": "https://theprint.in/india/padma-awards-recipients-2026-dharmendra-alka-yagnik-rohit-sharma-harmanpreet-kaur-shibu-soren-honoured/2836371",
+     "source": "ThePrint"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "परिचय",
+     "v": "2001 से 2002 तक उत्तराखंड के दूसरे मुख्यमंत्री, 2019 से 2023 तक महाराष्ट्र के राज्यपाल"
+    },
+    {
+     "k": "कुल पुरस्कार",
+     "v": "वर्ष 2026 के लिए 131 पद्म पुरस्कार"
+    },
+    {
+     "k": "अलंकरण",
+     "v": "राष्ट्रपति ने 25 मई 2026 को राष्ट्रपति भवन में सम्मान दिया"
+    },
+    {
+     "k": "तथ्य",
+     "v": "पद्म भूषण भारत रत्न और पद्म विभूषण के बाद देश का तीसरा सर्वोच्च नागरिक सम्मान है",
+     "t": "g"
+    }
+   ],
+   "sum": "राज्य के दूसरे मुख्यमंत्री को देश का तीसरा सर्वोच्च नागरिक सम्मान मिला।",
+   "quiz": {
+    "q": "पद्म पुरस्कार 2026 में भगत सिंह कोश्यारी को कौन-सा सम्मान घोषित हुआ?",
+    "a": "पद्म भूषण"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "eee442ee57",
+   "date": "2026-01-23",
+   "fact": "बसंत पंचमी पर 23 जनवरी 2026 को नरेंद्रनगर (टिहरी) के राजमहल में बदरीनाथ धाम के कपाट खोलने की तिथि तय हुई। पंचांग गणना के बाद 23 अप्रैल 2026 का दिन निकला।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "बदरीनाथ के कपाट की तिथि घोषित",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Chardham Yatra in Uttarakhand to start on this date in 2026",
+     "link": "https://www.sacredyatra.com/chardham-in-uttarakhand-to-open-on-these-dates.html",
+     "source": "Sacred Yatra"
+    },
+    {
+     "title": "Char Dham 2026 Opening Dates and Darshan Timings",
+     "link": "https://www.udanaviation.in/blog/chardham-yatra-opening-and-closing-dates/",
+     "source": "Udan Aviation"
+    },
+    {
+     "title": "Kedarnath Dham portals to reopen for devotees on April 22, 2026 (Badrinath on April 23)",
+     "link": "https://newsable.asianetnews.com/india/kedarnath-dham-portals-to-reopen-for-devotees-on-april-22-2026-articleshow-quwgfgv",
+     "source": "Asianet Newsable / ANI"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "कहाँ",
+     "v": "नरेंद्रनगर राजदरबार, टिहरी गढ़वाल"
+    },
+    {
+     "k": "कब",
+     "v": "हर वर्ष बसंत पंचमी (माघ शुक्ल पंचमी) पर"
+    },
+    {
+     "k": "कपाट खुले",
+     "v": "23 अप्रैल 2026, सुबह 6:15 बजे"
+    },
+    {
+     "k": "अंतर याद रखें",
+     "v": "केदारनाथ की तिथि महाशिवरात्रि पर ऊखीमठ में और गंगोत्री, यमुनोत्री के कपाट अक्षय तृतीया पर खुलते हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "परंपरा के अनुसार टिहरी राजपरिवार के नरेंद्रनगर राजमहल में बदरीनाथ की तिथि निकाली गई।",
+   "quiz": {
+    "q": "बदरीनाथ धाम के कपाट खुलने की तिथि किस पर्व पर और कहाँ तय होती है?",
+    "a": "बसंत पंचमी पर, नरेंद्रनगर राजदरबार में"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "2d52e72a74",
+   "date": "2026-01-15",
+   "fact": "मंत्रिमंडल ने 15 जनवरी 2026 को उपनल (उत्तराखंड पूर्व सैनिक कल्याण निगम लिमिटेड) के माध्यम से कार्यरत कर्मियों को चरणबद्ध रूप से समान कार्य के लिए समान वेतन देने की मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "उपनल कर्मियों को समान कार्य समान वेतन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet approves equal pay for UPNL employees, amendments to UCC",
+     "link": "https://theprint.in/india/uttarakhand-cabinet-approves-equal-pay-for-upnl-employees-amendments-to-ucc/2828397/",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "Uttarakhand Cabinet approves phased 'equal pay for equal work' benefits for UPNL personnel",
+     "link": "https://aninews.in/news/national/general-news/uttarakhand-cabinet-approves-phased-equal-pay-for-equal-work-benefits-for-upnl-personnel20260115223626/",
+     "source": "ANI"
+    },
+    {
+     "title": "Uttarakhand Cabinet Approves Phased Equal-Pay Measure for UPNL Workers",
+     "link": "https://www.gktoday.in/uttarakhand-cabinet-approves-phased-equal-pay-measure-for-upnl-workers/",
+     "source": "GKToday"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "पहला चरण",
+     "v": "10 वर्ष की लगातार सेवा पूरी कर चुके कर्मी"
+    },
+    {
+     "k": "आधार",
+     "v": "मंत्रिमंडलीय उप-समिति की सिफ़ारिश और उच्च न्यायालय का 2018 का आदेश"
+    },
+    {
+     "k": "चरणबद्ध क्यों",
+     "v": "राज्य की वित्तीय स्थिति को देखते हुए लाभ एक साथ न देकर चरणों में दिया जाएगा"
+    },
+    {
+     "k": "तथ्य",
+     "v": "समान कार्य के लिए समान वेतन राज्य के नीति निदेशक तत्वों में अनुच्छेद 39(घ) में है",
+     "t": "g"
+    }
+   ],
+   "sum": "दस साल की सेवा वाले उपनल कर्मियों से समान वेतन की शुरुआत का रास्ता खुला।",
+   "quiz": {
+    "q": "जनवरी 2026 के निर्णय के अनुसार उपनल कर्मियों को पहले चरण में समान वेतन के लिए कितनी सेवा ज़रूरी है?",
+    "a": "10 वर्ष की लगातार सेवा"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "ce607824b2",
+   "date": "2026-01-15",
+   "fact": "मंत्रिमंडल ने 15 जनवरी 2026 को उत्तराखंड पर्यटन, यात्रा व्यवसाय, होमस्टे एवं बेड एंड ब्रेकफ़ास्ट पंजीकरण नियमावली 2026 को मंज़ूरी दी। होमस्टे योजना का लाभ अब केवल राज्य के स्थायी निवासियों को मिलेगा।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "होमस्टे पंजीकरण नियमावली 2026",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Approves Revised Homestay and Tourism Rules",
+     "link": "https://www.gktoday.in/uttarakhand-approves-revised-homestay-and-tourism-rules/",
+     "source": "GKToday"
+    },
+    {
+     "title": "Uttarakhand Cabinet approves equal pay for UPNL employees, amendments to UCC",
+     "link": "https://theprint.in/india/uttarakhand-cabinet-approves-equal-pay-for-upnl-employees-amendments-to-ucc/2828397/",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "Uttarakhand Cabinet Drives Reform with Key Decisions on Pay, UCC, and Homestay Regulation",
+     "link": "https://www.devdiscourse.com/article/law-order/3771326-uttarakhand-cabinet-drives-reform-with-key-decisions-on-pay-ucc-and-homestay-regulation",
+     "source": "Devdiscourse"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "किनकी जगह",
+     "v": "यात्रा व्यवसाय पंजीकरण नियमावली 2014 और अतिथि गृह आवास (होमस्टे) पंजीकरण नियमावली 2015 के प्रावधान एक साथ लाए गए"
+    },
+    {
+     "k": "ज़ोर",
+     "v": "ग्रामीण क्षेत्र और स्थानीय लोगों का स्वरोज़गार"
+    },
+    {
+     "k": "दायरा",
+     "v": "होटल, होमस्टे और बेड एंड ब्रेकफ़ास्ट इकाइयाँ"
+    },
+    {
+     "k": "तथ्य",
+     "v": "आर्थिक सर्वेक्षण 2025-26 के अनुसार राज्य में 6,161 होमस्टे हैं, जो 2021-22 में 3,935 थे",
+     "t": "g"
+    }
+   ],
+   "sum": "दो पुरानी नियमावलियों की जगह एक नियमावली आई और होमस्टे का लाभ स्थायी निवासियों तक सीमित हुआ।",
+   "quiz": {
+    "q": "होमस्टे पंजीकरण नियमावली 2026 के अनुसार होमस्टे योजना का लाभ किसे मिलेगा?",
+    "a": "केवल उत्तराखंड के स्थायी निवासियों को"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "f23ca4634b",
+   "date": "2026-01-14",
+   "fact": "नीति आयोग के 14 जनवरी 2026 को जारी निर्यात तैयारी सूचकांक (एक्सपोर्ट प्रिपेयर्डनेस इंडेक्स) 2024 में उत्तराखंड छोटे राज्यों, पूर्वोत्तर राज्यों और केंद्र शासित प्रदेशों की श्रेणी में 52.07 अंकों के साथ पहले स्थान पर रहा।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 3,
+   "tag": "निर्यात तैयारी सूचकांक में पहला स्थान",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "NITI Aayog releases Export Preparedness Index 2024 presenting state and UT export readiness",
+     "link": "https://www.newsonair.gov.in/niti-aayog-releases-export-preparedness-index-2024-presenting-state-and-ut-export-readiness",
+     "source": "News On AIR"
+    },
+    {
+     "title": "Coastal states Maharashtra, TN, Gujarat top India's exports index",
+     "link": "https://theprint.in/economy/coastal-states-maharashtra-tn-gujarat-top-indias-exports-index-landlocked-up-a-surprise-performer/2826812/",
+     "source": "ThePrint"
+    },
+    {
+     "title": "Maharashtra Tops NITI Aayog's Export Preparedness Index",
+     "link": "https://www.etvbharat.com/en/business/maharashtra-tops-niti-aayogs-export-preparedness-index-2024-enn26011403416",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "अगले स्थान",
+     "v": "जम्मू-कश्मीर (51.08) दूसरे और नागालैंड (46.42) तीसरे स्थान पर"
+    },
+    {
+     "k": "बड़े राज्य",
+     "v": "महाराष्ट्र पहले, तमिलनाडु दूसरे और गुजरात तीसरे स्थान पर"
+    },
+    {
+     "k": "संस्करण",
+     "v": "सूचकांक का चौथा संस्करण, वित्त वर्ष 2022 से 2024 के प्रदर्शन पर आधारित"
+    },
+    {
+     "k": "ढाँचा",
+     "v": "4 स्तंभ, 13 उप-स्तंभ और 70 संकेतक। स्तंभ हैं नीति एवं शासन, निर्यात अवसंरचना, औद्योगिक तंत्र और निर्यात परिणाम",
+     "t": "g"
+    }
+   ],
+   "sum": "दवा, एफ़एमसीजी और विनिर्माण उद्योगों के बल पर राज्य अपनी श्रेणी में सबसे आगे रहा।",
+   "quiz": {
+    "q": "निर्यात तैयारी सूचकांक 2024 में छोटे राज्यों की श्रेणी में पहला स्थान किसका रहा?",
+    "a": "उत्तराखंड (52.07 अंक)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "57d509dcf3",
+   "date": "2026-01-10",
+   "fact": "न्यायमूर्ति मनोज कुमार गुप्ता ने 10 जनवरी 2026 को उत्तराखंड उच्च न्यायालय के मुख्य न्यायाधीश पद की शपथ ली। राज्यपाल लेफ़्टिनेंट जनरल गुरमीत सिंह (से.नि.) ने लोक भवन, देहरादून में शपथ दिलाई।",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "न्यायमूर्ति मनोज कुमार गुप्ता मुख्य न्यायाधीश",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Hon'ble Mr. Justice Manoj Kumar Gupta",
+     "link": "https://highcourtofuttarakhand.gov.in/whoswho/honble-mr-justice-manoj-kumar-gupta/",
+     "source": "उत्तराखंड उच्च न्यायालय"
+    },
+    {
+     "title": "Justice Manoj Gupta takes oath as Chief Justice of Uttarakhand High Court",
+     "link": "https://www.tribuneindia.com/news/uttarakhand/justice-manoj-gupta-takes-oath-as-chief-justice-of-uttarakhand-high-court",
+     "source": "The Tribune / PTI"
+    },
+    {
+     "title": "Justice Manoj Kumar Gupta Sworn-In As Chief Justice Of Uttarakhand High Court",
+     "link": "https://www.livelaw.in/high-court/uttarakhand-high-court/justice-manoj-kumar-gupta-sworn-in-chief-justice-uttarakhand-high-court-518495",
+     "source": "LiveLaw"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "पूर्ववर्ती",
+     "v": "न्यायमूर्ति गुहानाथन नरेंदर, जो 9 जनवरी 2026 को सेवानिवृत्त हुए"
+    },
+    {
+     "k": "मूल न्यायालय",
+     "v": "इलाहाबाद उच्च न्यायालय, जहाँ वे 12 अप्रैल 2013 को अपर न्यायाधीश बने थे"
+    },
+    {
+     "k": "नियुक्ति",
+     "v": "राष्ट्रपति की 8 जनवरी 2026 की अधिसूचना से, संविधान के अनुच्छेद 217(1) के अधीन"
+    },
+    {
+     "k": "आगे",
+     "v": "8 अक्टूबर 2026 को सेवानिवृत्त हुए। इसके बाद न्यायमूर्ति मनोज कुमार तिवारी कार्यवाहक मुख्य न्यायाधीश बने"
+    },
+    {
+     "k": "तथ्य",
+     "v": "उच्च न्यायालय के न्यायाधीश को शपथ राज्यपाल दिलाते हैं (अनुच्छेद 219) और सेवानिवृत्ति आयु 62 वर्ष है",
+     "t": "g"
+    }
+   ],
+   "sum": "इलाहाबाद उच्च न्यायालय के वरिष्ठ न्यायाधीश ने उत्तराखंड उच्च न्यायालय की कमान सँभाली।",
+   "quiz": {
+    "q": "10 जनवरी 2026 को उत्तराखंड उच्च न्यायालय के मुख्य न्यायाधीश पद की शपथ किसने ली?",
+    "a": "न्यायमूर्ति मनोज कुमार गुप्ता"
+   },
+   "depth": "article"
   }
  ],
  "updated": "2026-12-17T04:17:59.000Z"

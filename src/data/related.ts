@@ -29,8 +29,12 @@ const L: Record<string, string> = {
   '/exams/uttarakhand-police-constable/': 'उत्तराखंड पुलिस कांस्टेबल भर्ती 2026', '/exams/uttarakhand-police-si/': 'उत्तराखंड पुलिस SI भर्ती 2026',
   '/exams/': 'UKSSSC / UKPSC परीक्षाएँ', '/notices/': 'ताज़ा सूचनाएँ और एडमिट कार्ड', '/methodology/': 'हम सामग्री कैसे जाँचते हैं',
   '/tools/nali-calculator/': 'नाली-बीघा भूमि कैलकुलेटर',
+  '/mock-test/': 'उत्तराखंड GK मॉक टेस्ट', '/gk/uttarakhand-gk-pdf/': 'उत्तराखंड GK PDF', '/exams/uksssc-kanishth-sahayak-2026/': 'UKSSSC कनिष्ठ सहायक 2026',
 };
 const M: Record<string, string[]> = {
+  '/mock-test/': ['/pyq/series/', '/quiz/', '/gk/uttarakhand-gk-pdf/', '/exams/calendar/', '/current-affairs/'],
+  '/exams/uksssc-kanishth-sahayak-2026/': ['/mock-test/', '/hindi/', '/gk/uttarakhand-gk-pdf/', '/exams/uksssc-snatak-star-2026/', '/exams/calendar/'],
+  '/gk/uttarakhand-gk-pdf/': ['/mock-test/', '/pyq/series/', '/gk/uttarakhand-maps/', '/current-affairs/', '/quiz/'],
   '/exams/uttarakhand-police-constable/': ['/exams/uttarakhand-police-si/', '/gk/districts/', '/hindi/', '/current-affairs/', '/exams/calendar/'],
   '/geography/population-settlement/': ['/polity/contemporary-governance/', '/polity/urban-local-bodies/', '/gk/uttarakhand-tulnatmak-talikayen/', '/geography/agriculture-land-use/', '/gk/districts/'],
   '/geography/agriculture-land-use/': ['/geography/soils-vegetation/', '/geography/resources-industries/', '/gk/uttarakhand-arthvyavastha/', '/polity/land-revenue-system/', '/geography/population-settlement/'],

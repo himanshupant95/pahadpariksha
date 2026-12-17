@@ -2,13 +2,13 @@
 
 **How to make and post content: see `PLAYBOOK.md`.**
 
-| Channel | Account | Status (16 Dec 2026) |
+| Channel | Account | Status (17 Dec 2026) |
 |---|---|---|
-| Quora | quora.com/profile/Himanshu-Pant-249 (credential: Founder, Pahad Pariksha) | 4 answers live (15 Dec: most-asked UKSSSC/UKPCS/Group C topics → /pyq/series/, GK book for state exams → /gk/). Max 2–3 answers a day. Nothing posted 16 Dec |
+| Quora | quora.com/profile/Himanshu-Pant-249 (credential: Founder, Pahad Pariksha) | 5 answers live (17 Dec: "What is UKSSSC Graduate Level Recruitment 2026 and how to apply" → aavedan-kaise-karen page. 15 Dec: most-asked UKSSSC/UKPCS/Group C topics → /pyq/series/, GK book for state exams → /gk/). Max 2–3 answers a day. Nothing posted 16 Dec |
 | Pinterest | pinterest.com/pahadpariksha (business, site claimed via p:domain_verify in Base.astro) | 9 pins (16 Dec: 7 उपनाम on GK board; 15 Dec: गोरखा शासन, जनजातियाँ, पर्यावरण आंदोलन on GK board, 647 PYQ on PYQ board). Maps, Current Affairs boards empty. 3–4 pins a day |
 | Facebook | facebook.com/pahadpariksha (Creator page, run from Himanshu's new personal profile) | Welcome (pinned), 13 districts, राज्य प्रतीक (15 Dec). पंच प्रयाग 15 Dec, एक नज़र में 16 Dec 8am, 7 उपनाम 16 Dec night. Nothing scheduled this week. Next: pins 05–08 as posts |
 | YouTube | youtube.com/@pahad_pariksha (brand channel under himanshu.pant.professional, separate from NeuralTunes; @pahadpariksha was taken) | Short 1 राज्य प्रतीक live 15 Dec. 7 उपनाम live 16 Dec (e4Is5ThP2aU). नैन सिंह **scheduled 17 Dec 7:00 pm** (mAx_ENUw80w) |
-| Instagram | instagram.com/pahadpariksha (Creator, category Education website; website link must be added from the phone app; Facebook Page link pending) | Reel 1 राज्य प्रतीक live 15 Dec. 7 उपनाम live 16 Dec. **PENDING: नैन सिंह reel (`shorts/nain-singh.mp4`) is not posted or scheduled; the website cannot schedule, Business Suite needs Instagram connected to the Page.** Same Shorts as YouTube; upload with Original crop and a cover frame (ffmpeg -ss 14.5) |
+| Instagram | instagram.com/pahadpariksha (Creator, category Education website; website link must be added from the phone app; Facebook Page link pending) | Reel 1 राज्य प्रतीक live 15 Dec. 7 उपनाम live 16 Dec. नैन सिंह live 17 Dec (afternoon, same caption as YouTube). The website cannot schedule; Business Suite needs Instagram connected to the Page. Same Shorts as YouTube; upload with Original crop and a cover frame (ffmpeg -ss 14.5) |
 
 ## Rules agreed
 - Post as Himanshu / Pahad Pariksha openly; disclose the site is ours; no fake accounts.

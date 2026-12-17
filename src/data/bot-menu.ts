@@ -13,6 +13,8 @@ export const BOT_TRACKS: BotTrack[] = [
       { t: 'स्नातक स्तरीय भर्ती 2026: पद, सिलेबस, तैयारी', u: '/exams/uksssc-snatak-star-2026/' },
       { t: 'पुलिस कांस्टेबल 2026: 1694 पद, फिजिकल', u: '/exams/uttarakhand-police-constable/' },
       { t: 'पुलिस SI 2026: 200 पद', u: '/exams/uttarakhand-police-si/' },
+      { t: 'मुफ़्त मॉक टेस्ट: स्नातक, कांस्टेबल, SI, GK', u: '/mock-test/' },
+      { t: 'कनिष्ठ सहायक 2026: परीक्षा तिथि', u: '/exams/uksssc-kanishth-sahayak-2026/' },
       { t: 'सामान्य हिंदी: संधि, समास, शुद्धि', u: '/hindi/' },
       { t: 'उत्तराखंड GK: इतिहास, भूगोल, राजव्यवस्था', u: '/gk/' },
       { t: 'नई सूचनाएँ और एडमिट कार्ड', u: '/notices/' },

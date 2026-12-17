@@ -20,6 +20,38 @@ MON = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्र
 EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 # points left out of the print edition (duplicate, promotional, or conflicting with official lists)
 SKIP = {'2026-11': ['कार्तिक महादीपम उत्सव का ऐलान किया गया', 'Onyxx', 'विजय प्रसाद डिमरी']}
+# "numbers at a glance" box, per month. A month without an entry prints no box (never another month's numbers).
+NUMS = {
+    '2026-01': [
+        ('52.07', 'निर्यात तैयारी सूचकांक 2024 में अंक, अपनी श्रेणी में पहला'), ('10 वर्ष', 'उपनल कर्मियों के लिए पहले चरण की सेवा अवधि'),
+        ('100 किलोटन', '2030 तक हरित हाइड्रोजन की वार्षिक क्षमता का लक्ष्य'), ('30 वर्ष', 'गौचर और चिन्यालीसौड़ हवाई पट्टियों का पट्टा'),
+        ('1,354.14 एकड़', 'प्राग फ़ार्म की भूमि, ऊधम सिंह नगर'), ('24वाँ', 'लोक सेवा आयोग का वार्षिक प्रतिवेदन'),
+        ('अनुच्छेद 213', 'जिसके अधीन संहिता संशोधन अध्यादेश आया'), ('131', 'वर्ष 2026 के पद्म पुरस्कार'),
+        ('23 अप्रैल', 'बदरीनाथ के कपाट खुलने की घोषित तिथि'),
+    ],
+    '2026-02': [
+        ('1.141%', 'केंद्रीय करों में राज्य का हिस्सा (पहले 1.118%)'), ('41%', 'विभाज्य पूल में राज्यों का कुल हिस्सा'),
+        ('6.03 करोड़', 'वर्ष 2025 में आए पर्यटक और तीर्थयात्री'), ('22', 'एंटी नारकोटिक्स टास्क फ़ोर्स के नए पद'),
+        ('₹18,000', 'वन विभाग के 589 दैनिक श्रमिकों का न्यूनतम वेतन'), ('94', 'ईएसआई चिकित्सा सेवा के पद'),
+        ('7वाँ', 'भारत-जापान अभ्यास धर्म गार्जियन का संस्करण'), ('11', 'नगर निगम, जहाँ पर्यावरण अभियंता रखे जाएँगे'),
+        ('22 अप्रैल', 'केदारनाथ के कपाट खुलने की घोषित तिथि'),
+    ],
+    '2026-03': [
+        ('₹1,11,703.21 करोड़', 'बजट 2026-27'), ('₹3,81,889 करोड़', 'सकल राज्य घरेलू उत्पाद 2025-26'),
+        ('₹2,73,921', 'प्रति व्यक्ति आय 2025-26'), ('7.23%', 'स्थिर मूल्यों पर वृद्धि दर'),
+        ('6.92%', 'बहुआयामी गरीबी (2021-22 में 9.7%)'), ('52.5', 'राजकोषीय स्वास्थ्य सूचकांक में अंक, दूसरा स्थान'),
+        ('12', 'बजट सत्र में पारित विधेयक'), ('5', 'नए मंत्री, 20 मार्च को शपथ'),
+        ('2026 से 2031', 'छठे राज्य वित्त आयोग की अवधि'),
+    ],
+    '2026-11': [
+        ('6.92%', 'बहुआयामी गरीबी 2024-25 (2021-22 में 9.7%)'), ('₹2,73,921', 'प्रति व्यक्ति आय (अग्रिम अनुमान)'),
+        ('₹13,000 करोड़+', 'राज्य का निर्यात, पर्वतीय राज्यों में पहला'), ('659.5 हे.', 'उ.प्र. से मिलने वाली भूमि (हरिद्वार 615)'),
+        ('16वाँ', 'राष्ट्रपति पुलिस ध्वज पाने वाला राज्य'), ('5.23 लाख', 'बैणी-भुली योजना की लाभार्थी महिलाएँ'),
+        ('525', 'हाइड्रो-मौसमी सेंसर राज्य में'), ('79% / 97%', 'ऋषिकेश-कर्णप्रयाग रेल: कुल प्रगति / सुरंग'),
+        ('₹5,022 करोड़', 'जमरानी बाँध की संशोधित लागत'), ('39 लाख', 'कार्तिक पूर्णिमा पर हरिद्वार में स्नान'),
+        ('₹10,000', 'आशा कार्यकर्ता का नया मासिक मानदेय'), ('28 नवंबर', 'राज्य आपदा प्रबंधन दिवस (पहली बार 2026)'),
+    ],
+}
 # category -> (display name, colour, short code shown in the badge)
 CATS = {
     'योजना/नीति': ('योजनाएँ और नीतियाँ', '#4338ca', 'यो'),
@@ -28,6 +60,7 @@ CATS = {
     'अर्थव्यवस्था': ('अर्थव्यवस्था', '#15803d', 'अ'),
     'रिपोर्ट/रैंकिंग': ('रिपोर्ट और रैंकिंग', '#0369a1', 'रि'),
     'पर्यावरण': ('पर्यावरण, वन और वन्यजीव', '#166534', 'प'),
+    'पर्यटन/पर्यावरण': ('पर्यटन और पर्यावरण', '#0e7490', 'प'),
     'विज्ञान/शिक्षा': ('विज्ञान और शिक्षा', '#7c3aed', 'वि'),
     'संस्कृति/धर्म': ('संस्कृति, मेले और तीर्थ', '#be185d', 'सं'),
     'पुरस्कार/सम्मान': ('पुरस्कार और सम्मान', '#a16207', 'पु'),
@@ -71,10 +104,11 @@ def build(month):
     pick += easy[::max(1, len(easy) // 13)][:25 - len(pick)]
     pick.sort(key=lambda q: q['date'])
     first, last = pts[0]['date'], pts[-1]['date']
-    rng = f'{int(first[8:])} से {int(last[8:])} {MON[int(m) - 1]} {y}'
+    rng = prac.get('range') or f'{int(first[8:])} से {int(last[8:])} {MON[int(m) - 1]} {y}'
 
     groups = [(c, [p for p in pts if p['cat'] == c]) for c in ORDER]
     groups = [(c, l) for c, l in groups if l]
+    short = len(pts) < 30  # short months: topics run on, no new page per topic
     top = sorted([p for p in pts if p.get('imp') == 3], key=lambda p: p['date'])
     if len(top) > 12:  # spread the big stories across the whole month
         top = [top[round(i * (len(top) - 1) / 11)] for i in range(12)]
@@ -129,7 +163,7 @@ def build(month):
             rows = ''.join(f'<div class="kv"><dt>{e(x["k"])}</dt><dd>{e(x["v"])}</dd></div>' for x in det)
             cards.append(f'''<article class="pt" style="--c:{col}"><div class="pd"><b>{int(p['date'][8:])}</b><span>{MON[int(m) - 1]}</span></div>
 <div class="pb"><p class="pf">{'<span class="star">बड़ी ख़बर</span>' if p.get('imp') == 3 else ''}{e(p['fact'])}</p>{f'<dl>{rows}</dl>' if rows else ''}</div></article>''')
-        body.append(f'''<section class="cat"><h2 class="ch" style="--c:{col}"><span class="cb">{e(code)}</span>{e(name)}<small>{len(l)} बिंदु</small></h2>{''.join(cards)}</section>''')
+        body.append(f'''<section class="cat{'' if body else ' first'}"><h2 class="ch" style="--c:{col}"><span class="cb">{e(code)}</span>{e(name)}<small>{len(l)} बिंदु</small></h2>{''.join(cards)}</section>''')
 
     # ---------- tables ----------
     def tbl(title, cats, cols):
@@ -138,17 +172,10 @@ def build(month):
         trs = ''.join(f'<tr><td class="dt">{int(p["date"][8:])} {MON[int(m)-1][:3]}</td><td>{e(p["fact"])}</td></tr>' for p in rows)
         return f'<div class="tb"><h3>{e(title)}</h3><table><tbody>{trs}</tbody></table></div>'
 
-    nums = [
-        ('6.92%', 'बहुआयामी गरीबी 2024-25 (2021-22 में 9.7%)'), ('₹2,73,921', 'प्रति व्यक्ति आय (अग्रिम अनुमान)'),
-        ('₹13,000 करोड़+', 'राज्य का निर्यात, पर्वतीय राज्यों में पहला'), ('659.5 हे.', 'उ.प्र. से मिलने वाली भूमि (हरिद्वार 615)'),
-        ('16वाँ', 'राष्ट्रपति पुलिस ध्वज पाने वाला राज्य'), ('5.23 लाख', 'बैणी-भुली योजना की लाभार्थी महिलाएँ'),
-        ('525', 'हाइड्रो-मौसमी सेंसर राज्य में'), ('79% / 97%', 'ऋषिकेश-कर्णप्रयाग रेल: कुल प्रगति / सुरंग'),
-        ('₹5,022 करोड़', 'जमरानी बाँध की संशोधित लागत'), ('39 लाख', 'कार्तिक पूर्णिमा पर हरिद्वार में स्नान'),
-        ('₹10,000', 'आशा कार्यकर्ता का नया मासिक मानदेय'), ('28 नवंबर', 'राज्य आपदा प्रबंधन दिवस (पहली बार 2026)'),
-    ]
+    nums = NUMS.get(month, [])
     numgrid = ''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span></div>' for a, b in nums)
     tables = f'''<section class="sec"><h2 class="ph">तालिकाओं में महीना</h2>
-<h3 class="sub">एक नज़र में संख्याएँ</h3><div class="nums">{numgrid}</div>
+{f'<h3 class="sub">एक नज़र में संख्याएँ</h3><div class="nums">{numgrid}</div>' if nums else ''}
 {tbl('पुरस्कार, सम्मान और नियुक्तियाँ', ['पुरस्कार/सम्मान', 'नियुक्ति'], 2)}
 {tbl('योजनाएँ और नीतियाँ', ['योजना/नीति'], 2)}
 </section>'''
@@ -252,7 +279,7 @@ ol.st {{ margin: .5mm 0 1mm; padding-left: 6mm; font-size: 9.8pt; }} .ask {{ mar
 .keys b {{ color: var(--in); }}
 .end {{ margin-top: 5mm; font-size: 8.6pt; color: var(--mut); border-top: 1px solid var(--line); padding-top: 2.5mm; }}
 '''
-    return f'<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><title>उत्तराखंड करेंट अफेयर्स {e(label)}</title><style>{css}</style></head><body>{cover}{toppage}{"".join(body)}{tables}{quiz}</body></html>', label, len(pts)
+    return f'<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><title>उत्तराखंड करेंट अफेयर्स {e(label)}</title><style>{css}{'.cat { page-break-before: auto; margin-top: 7mm; } .cat.first { page-break-before: always; margin-top: 0; }' if short else ''}</style></head><body>{cover}{toppage}{"".join(body)}{tables}{quiz}</body></html>', label, len(pts)
 
 
 def stamp(path, month):

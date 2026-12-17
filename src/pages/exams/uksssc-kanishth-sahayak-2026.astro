@@ -1,0 +1,128 @@
+---
+import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
+// Two separate recruitments share the name "कनिष्ठ सहायक". Sources: UKSSSC notices (Advt 78 admit-card notice 11 Dec 2026,
+// Advt 80 postponement notice 4 Nov 2026). Post counts and Advt 80 paper split cross-checked in news reports. Checked 17 Dec 2026.
+const ADMIT78 = 'https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78';
+const NOTICE78 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612111233926644.pdf';
+const NOTICE80 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611041544129192.pdf';
+const faq = [
+  { q: 'उत्तराखंड कनिष्ठ सहायक का पेपर कब है?', a: 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा 20 दिसंबर 2026 को सुबह 11 बजे से दोपहर 1:30 बजे तक है। अलग-अलग विभागों वाली भर्ती (विज्ञापन 80, 553 पद) की 15 नवंबर 2026 वाली परीक्षा स्थगित है और नई तिथि अभी घोषित नहीं हुई है।' },
+  { q: 'कनिष्ठ सहायक विज्ञापन 78 का प्रवेश पत्र कहाँ से डाउनलोड करें?', a: 'आयोग के प्रवेश पत्र पोर्टल admitcard.ukssscrecruitment.in से। प्रवेश पत्र 14 दिसंबर 2026 से उपलब्ध हैं।' },
+  { q: 'विज्ञापन 78 और विज्ञापन 80 में क्या अंतर है?', a: 'विज्ञापन 78 उत्तराखंड उच्च न्यायालय के अधीन सिविल और कुटुंब न्यायालयों के पदों के लिए है। विज्ञापन 80 राज्य के अलग-अलग विभागों के इंटरमीडिएट स्तर के 553 समूह ग पदों के लिए है। दोनों की परीक्षा अलग है।' },
+  { q: 'कनिष्ठ सहायक विज्ञापन 80 की परीक्षा का पैटर्न क्या है?', a: '100 वस्तुनिष्ठ प्रश्न, 100 अंक और 2 घंटे। सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड का सामान्य ज्ञान 40 अंक। टंकण परीक्षा केवल अर्हकारी है।' },
+];
+const gk = [
+  { t: 'उत्तराखंड GK मॉक टेस्ट', d: '50 प्रश्न, टाइमर और ¼ ऋणात्मक अंक', href: '/mock-test/' },
+  { t: 'सामान्य हिंदी', d: 'संधि, समास, वर्तनी, मुहावरे, पत्र लेखन', href: '/hindi/' },
+  { t: 'उत्तराखंड का इतिहास', d: 'प्रागैतिहासिक काल से राज्य आंदोलन तक', href: '/history/' },
+  { t: 'उत्तराखंड का भूगोल', d: 'नदियाँ, हिमनद, जलवायु, वन', href: '/geography/' },
+  { t: 'राजव्यवस्था', d: 'विधानसभा, उच्च न्यायालय, ख़ास कानून', href: '/polity/' },
+  { t: 'कंप्यूटर और जनसंचार', d: 'कंप्यूटर की मूल बातें, यूनिकोड, AI', href: '/hindi/jansanchar-computer/' },
+  { t: 'करेंट अफेयर्स', d: 'रोज़ का उत्तराखंड करेंट और मासिक PDF', href: '/current-affairs/' },
+  { t: 'उत्तराखंड GK PDF', d: 'छपवाकर दोहराने के लिए', href: '/gk/uttarakhand-gk-pdf/' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'UKSSSC कनिष्ठ सहायक 2026', item: 'https://pahadpariksha.in/exams/uksssc-kanishth-sahayak-2026/' } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="UKSSSC कनिष्ठ सहायक 2026: परीक्षा तिथि, प्रवेश पत्र, पैटर्न" description="उत्तराखंड कनिष्ठ सहायक का पेपर कब है: विज्ञापन 78 (न्यायालय) 20 दिसंबर 2026, विज्ञापन 80 (553 पद) स्थगित। प्रवेश पत्र, पैटर्न और तैयारी।" schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKSSSC कनिष्ठ सहायक 2026</nav>
+
+  <header class="ph">
+    <p class="pk">UKSSSC · विज्ञापन 78 और 80 · जाँच: 17 दिसंबर 2026</p>
+    <h1>UKSSSC कनिष्ठ सहायक 2026 <span>दो अलग भर्तियाँ, दो अलग परीक्षाएँ</span></h1>
+    <div class="pstat">
+      <div><b>20 दिसंबर 2026</b><small>विज्ञापन 78 की परीक्षा, 11:00 से 1:30</small></div>
+      <div><b>स्थगित</b><small>विज्ञापन 80 की परीक्षा, नई तिथि बाकी</small></div>
+      <div><b>398</b><small>पद, विज्ञापन 78</small></div>
+      <div><b>553</b><small>पद, विज्ञापन 80</small></div>
+    </div>
+  </header>
+
+  <section class="apply" id="pravesh-patra" aria-label="प्रवेश पत्र और सूचनाएँ">
+    <p class="ah">प्रवेश पत्र और आधिकारिक सूचनाएँ</p>
+    <div class="ab">
+      <a class="btn pri" href={ADMIT78} rel="noopener" target="_blank">विज्ञापन 78 का प्रवेश पत्र<small>admitcard.ukssscrecruitment.in</small></a>
+      <a class="btn" href={NOTICE78} rel="noopener" target="_blank">विज्ञापन 78 की सूचना<small>आयोग की PDF, 11 दिसंबर 2026</small></a>
+      <a class="btn" href={NOTICE80} rel="noopener" target="_blank">विज्ञापन 80 स्थगन सूचना<small>आयोग की PDF, 4 नवंबर 2026</small></a>
+    </div>
+  </section>
+
+  <TgExamCta extra="कनिष्ठ सहायक: नई परीक्षा तिथि, उत्तर कुंजी और परिणाम आते ही चैनल पर सूचना।" />
+
+  <h2 id="antar">आपकी भर्ती कौन-सी है</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th></th><th>विज्ञापन 78</th><th>विज्ञापन 80</th></tr></thead>
+    <tbody>
+      <tr><td><b>कहाँ के पद</b></td><td>उच्च न्यायालय के अधीन सिविल और कुटुंब न्यायालय</td><td>राज्य के अलग-अलग विभाग</td></tr>
+      <tr><td><b>पद</b></td><td>कनिष्ठ सहायक, आशुलिपिक ग्रेड-1, वैयक्तिक सहायक: कुल 398, इनमें कनिष्ठ सहायक 259</td><td>कनिष्ठ सहायक, कंप्यूटर सहायक, निबंधन लिपिक, सर्वे लेखपाल और अन्य: कुल 553</td></tr>
+      <tr><td><b>आवेदन</b></td><td>पूरे हो चुके</td><td>8 सितंबर से 7 अक्टूबर 2026, पूरे हो चुके</td></tr>
+      <tr><td><b>लिखित परीक्षा</b></td><td><b>20 दिसंबर 2026</b>, सुबह 11:00 से दोपहर 1:30</td><td>15 नवंबर 2026 वाली परीक्षा <b>स्थगित</b>, नई तिथि घोषित नहीं</td></tr>
+      <tr><td><b>प्रवेश पत्र</b></td><td>14 दिसंबर 2026 से उपलब्ध</td><td>नई तिथि के साथ</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="pattern">विज्ञापन 80 का परीक्षा पैटर्न</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>विषय</th><th>अंक</th></tr></thead>
+    <tbody>
+      <tr><td>सामान्य हिंदी</td><td>20</td></tr>
+      <tr><td>सामान्य ज्ञान और सामान्य अध्ययन</td><td>40</td></tr>
+      <tr><td>उत्तराखंड का सामान्य ज्ञान</td><td>40</td></tr>
+      <tr><td><b>कुल: 100 प्रश्न, 2 घंटे</b></td><td><b>100</b></td></tr>
+    </tbody>
+  </table></div>
+  <p>टंकण परीक्षा केवल अर्हकारी है।</p>
+
+  <h2 id="taiyari">तैयारी यहाँ से करें</h2>
+  <div class="gk">{gk.map((g) => <a href={g.href}><strong>{g.t}</strong><small>{g.d}</small><span>खोलें →</span></a>)}</div>
+
+  <h2 id="faq">सवाल-जवाब</h2>
+  {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+  <div class="note">परीक्षा का समय, केंद्र और निर्देश हमेशा अपने प्रवेश पत्र और <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a> से मिलाएँ। नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>। दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/uttarakhand-police-constable/">पुलिस कांस्टेबल 2026</a>। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a>।</div>
+</Base>
+
+<style>
+  .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .ph { padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #1d4ed8 0%, #172554 50%, #0b1020 100%); box-shadow: 0 10px 30px rgba(23, 37, 84, .3); }
+  .pk { margin: 0; font-size: .8rem; font-weight: 700; color: #bfdbfe; }
+  .ph h1 { color: #fff; margin: 6px 0 14px; line-height: 1.25; }
+  .ph h1 span { display: block; font-size: 1.02rem; color: #fcd34d; font-weight: 600; }
+  .pstat { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .pstat div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 14px; padding: 10px 12px; }
+  .pstat b { display: block; font-size: 1.25rem; color: #fcd34d; }
+  .pstat small { color: #dbeafe; font-size: .8rem; }
+  .tl { list-style: none; padding: 0 0 0 18px; margin: 10px 0 20px; border-left: 3px solid #1d4ed8; }
+  .tl li { position: relative; padding: 6px 0 10px 14px; }
+  .tl li::before { content: ''; position: absolute; left: -26px; top: 10px; width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid #1d4ed8; }
+  .tl b { display: block; color: #1e3a8a; }
+  .st2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+  .st2 div { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 12px 50px; }
+  .st2 span { position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: #1d4ed8; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  .st2 p { margin: 4px 0 0; font-size: .9rem; line-height: 1.55; }
+  .box { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: #fffbeb; border-left: 5px solid #f59e0b; }
+  .gk { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 10px 0 22px; }
+  .gk a { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: inherit; transition: transform .15s, border-color .15s; }
+  .gk a:hover { transform: translateY(-2px); border-color: #1d4ed8; }
+  .gk strong { color: #1e3a8a; }
+  .gk small { color: var(--muted); font-size: .86rem; }
+  .gk span { margin-top: auto; font-size: .84rem; font-weight: 700; color: #1d4ed8; }
+  h2[id] { scroll-margin-top: 130px; }
+  .apply { margin: 16px 0 6px; padding: 14px 16px; border-radius: 16px; background: #eff6ff; border: 1px solid #bfdbfe; }
+  .apply .ah { margin: 0 0 10px; font-weight: 700; color: #1e3a8a; }
+  .ab { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+  .btn { display: flex; flex-direction: column; padding: 10px 14px; border-radius: 12px; background: #fff; border: 1px solid #93c5fd; color: #1e3a8a; font-weight: 700; text-decoration: none; }
+  .btn small { font-weight: 400; font-size: .8rem; color: var(--muted); }
+  .btn.pri { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+  .btn.pri small { color: #dbeafe; }
+  .apply .as { margin: 10px 0 0; padding-left: 18px; font-size: .9rem; }
+  .fq { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 6px; background: var(--card); }
+  .fq summary { cursor: pointer; font-weight: 600; }
+  .fq p { margin: 6px 0 0; }
+</style>
