@@ -1,7 +1,7 @@
 ---
 import ExamMock from '../../components/ExamMock.astro';
 import { MOCK_SETS } from '../../data/mock-sets';
-const files = import.meta.glob('../../data/mock/u*.json', { eager: true, import: 'default' }) as Record<string, any[]>;
+const files = import.meta.glob('../../data/mock/*.json', { eager: true, import: 'default' }) as Record<string, any[]>;
 export function getStaticPaths() { return MOCK_SETS.map((m) => ({ params: { slug: m.slug } })); }
 const { slug } = Astro.params as { slug: string };
 const questions = files[`../../data/mock/${slug}.json`];

@@ -1,5 +1,5 @@
 // Settings for the mocks at /mock-test/<slug>/. Questions: src/data/mock/<slug>.json (scripts/exam-mocks-build.py).
-export interface MockSet { slug: string; short: string; name: string; title: string; desc: string; n: number; minutes: number; group: 'exam' | 'gk'; line: string; intro: string; pattern: string; page?: [string, string]; faq: { q: string; a: string }[] }
+export interface MockSet { slug: string; short: string; name: string; title: string; desc: string; n: number; minutes: number; group: 'exam' | 'gk'; line: string; intro: string; pattern: string; page?: [string, string]; real?: string; faq: { q: string; a: string }[] }
 const gk = (k: number, focus: string): MockSet => ({
   slug: `uttarakhand-gk-${k}`, short: `GK टेस्ट ${k}`, name: `उत्तराखंड GK मॉक टेस्ट ${k}`, n: 50, minutes: 40, group: 'gk',
   title: `उत्तराखंड GK मॉक टेस्ट ${k}: 50 प्रश्न, फ़्री (हिंदी में)`,
@@ -10,6 +10,15 @@ const gk = (k: number, focus: string): MockSet => ({
   faq: [{ q: 'यह टेस्ट किन परीक्षाओं के लिए है?', a: 'उन सभी के लिए जिनमें उत्तराखंड का सामान्य ज्ञान पूछा जाता है: UKSSSC स्नातक और इंटर स्तर, पुलिस कांस्टेबल, पुलिस SI, पटवारी, कनिष्ठ सहायक, लोअर PCS और अपर PCS।' }],
 });
 export const MOCK_SETS: MockSet[] = [
+  { slug: 'patwari-lekhpal-2022-paper', short: 'पटवारी 2022 पेपर', name: 'असली पेपर: पटवारी/लेखपाल 2022', n: 94, minutes: 113, group: 'exam',
+    title: 'पटवारी/लेखपाल 2022 का असली पेपर: ऑनलाइन टेस्ट, उत्तर सहित',
+    desc: 'Uttarakhand Patwari Lekhpal Previous Year Paper: 12 फ़रवरी 2023 के पेपर के 94 असली प्रश्न, आधिकारिक उत्तर, टाइमर और व्याख्या। UKSSSC स्नातक स्तर के लिए।',
+    line: 'आयोग के असली प्रश्न, अंतिम कुंजी से उत्तर। UKSSSC स्नातक स्तर (पटवारी, लेखपाल, सहायक समीक्षा अधिकारी) के लिए',
+    intro: 'यह 12 फ़रवरी 2023 को हुई राजस्व उप निरीक्षक (पटवारी/लेखपाल) परीक्षा का असली पेपर है। UKSSSC के विज्ञापन 87/2026 में पटवारी और लेखपाल के पद स्नातक स्तर की परीक्षा में हैं, और उस परीक्षा का बँटवारा भी यही है: सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड का सामान्य ज्ञान 40।',
+    pattern: 'पेपर 100 प्रश्न और 2 घंटे का था। आयोग ने 5 प्रश्न हटा दिए थे और 1 प्रश्न चित्र पर आधारित था, इसलिए यहाँ 94 प्रश्न हैं। 113 मिनट का समय उसी चाल पर रखा गया है। समसामयिकी के कुछ प्रश्न 2022 और 2023 की घटनाओं के हैं।',
+    page: ['/exams/uksssc-snatak-star-2026/', 'UKSSSC स्नातक स्तरीय भर्ती 2026'],
+    real: 'हाँ। ये उत्तराखंड लोक सेवा आयोग की पटवारी/लेखपाल परीक्षा 2022 (12 फ़रवरी 2023, सीरीज़ A) के असली प्रश्न हैं। उत्तर आयोग की अंतिम उत्तर कुंजी से हैं। प्रश्नों की भाषा सरल की गई है और व्याख्या हमारी है।',
+    faq: [{ q: 'क्या पटवारी की नई भर्ती UKSSSC स्नातक स्तर में है?', a: 'हाँ। विज्ञापन 87/2026 में पटवारी के 60 और लेखपाल के 2 पद हैं। लिखित परीक्षा 23 मई 2027 को संभावित है।' }] },
   { slug: 'uksssc-snatak-mock-1', short: 'UKSSSC स्नातक 1', name: 'UKSSSC स्नातक स्तर मॉक टेस्ट 1', n: 60, minutes: 72, group: 'exam',
     title: 'UKSSSC स्नातक स्तर 2026 मॉक टेस्ट 1: GK और हिंदी, फ़्री',
     desc: 'UKSSSC Graduate Level 2026 का फ़्री मॉक टेस्ट: उत्तराखंड GK के 40 और सामान्य हिंदी के 20 प्रश्न, 72 मिनट, ¼ ऋणात्मक अंक, व्याख्या सहित।',

@@ -8,7 +8,7 @@ interface MQ { u: string; q: string; st: string[]; options: string[]; answer: nu
 interface Props { slug: string; questions: MQ[] }
 const { slug, questions } = Astro.props;
 const S = MOCK_SETS.find((x) => x.slug === slug)!;
-const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी' };
+const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन' };
 const MINUTES = S.minutes;
 const total = questions.length;
 const byUnit = Object.keys(UNITS).map((u) => ({ u, name: UNITS[u], n: questions.filter((q) => q.u === u).length })).filter((b) => b.n);
@@ -18,7 +18,7 @@ const faq = [
   { q: 'क्या यह मॉक टेस्ट मुफ़्त है?', a: 'हाँ, पूरी तरह मुफ़्त। न लॉगिन चाहिए, न पंजीकरण। आपके उत्तर केवल आपके फ़ोन या कंप्यूटर में रहते हैं।' },
   { q: 'ग़लत उत्तर पर कितने अंक कटते हैं?', a: 'हर सही उत्तर पर 1 अंक मिलता है और हर ग़लत उत्तर पर ¼ अंक कटता है। छोड़े गए प्रश्न पर कुछ नहीं कटता।' },
   ...S.faq,
-  { q: 'क्या ये पिछले वर्षों के प्रश्न हैं?', a: 'नहीं। ये पहाड़ परीक्षा के अध्यायों से चुने गए अभ्यास प्रश्न हैं। असली पिछले प्रश्न आधिकारिक कुंजी के साथ पिछले प्रश्नपत्र पेज पर हैं।' },
+  { q: 'क्या ये पिछले वर्षों के प्रश्न हैं?', a: S.real ?? 'नहीं। ये पहाड़ परीक्षा के अध्यायों से चुने गए अभ्यास प्रश्न हैं। असली पिछले प्रश्न आधिकारिक कुंजी के साथ पिछले प्रश्नपत्र पेज पर हैं।' },
 ];
 ---
 <Article
@@ -46,7 +46,7 @@ const faq = [
       <li>शुरू करते ही {MINUTES} मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
       <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
       <li>जमा करने के बाद आपको कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या, अध्याय के लिंक के साथ मिलेगी।</li>
-      <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>
+      {S.real ? <li>ये आयोग के असली प्रश्न हैं, उत्तर आयोग की अंतिम उत्तर कुंजी से।</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
     </ul>
     <div id="mt-resume-wrap" class="mt-resume" hidden><p id="mt-resume-text">आपका पिछला टेस्ट अधूरा है।</p><button type="button" class="mt-btn" id="mt-resume">पिछला टेस्ट जारी रखें</button></div>
     <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू करें</button>
@@ -97,7 +97,7 @@ const faq = [
   </nav>
 
   <h2 id="aage">आगे क्या करें</h2>
-  <p>जिस विषय में सबसे कम अंक आएँ, उसी के अध्याय दोबारा पढ़िए। हर प्रश्न की व्याख्या के साथ अध्याय का लिंक है। {S.page && <>इस परीक्षा के पद, तिथियाँ और पूरी जानकारी: <a href={S.page[0]}>{S.page[1]}</a>। </>}सभी टेस्ट एक जगह: <a href="/mock-test/">मॉक टेस्ट</a>। असली पिछले प्रश्न: <a href="/pyq/series/">विषयवार पिछले प्रश्न</a>।</p>
+  <p>जिस विषय में सबसे कम अंक आएँ, उसी के अध्याय दोबारा पढ़िए। {S.real ? 'हिंदी और उत्तराखंड के प्रश्नों की व्याख्या के साथ अध्याय का लिंक है।' : 'हर प्रश्न की व्याख्या के साथ अध्याय का लिंक है।'} {S.page && <>इस परीक्षा के पद, तिथियाँ और पूरी जानकारी: <a href={S.page[0]}>{S.page[1]}</a>। </>}सभी टेस्ट एक जगह: <a href="/mock-test/">मॉक टेस्ट</a>। असली पिछले प्रश्न: <a href="/pyq/series/">विषयवार पिछले प्रश्न</a>।</p>
 
   <script type="application/json" id="mt-data" set:html={payload} />
 </Article>
@@ -347,7 +347,7 @@ const faq = [
       li.querySelectorAll<HTMLInputElement>('input').forEach((inp) => { inp.disabled = true; const k = Number(inp.value); const lab = inp.closest('.mt-opt')!; lab.classList.toggle('right', k === q.a); lab.classList.toggle('wrong', a !== null && k === a && a !== q.a); });
       const v = r === 'ok' ? '<span class="v ok">आपका उत्तर सही (+1)।</span>' : r === 'no' ? '<span class="v no">आपका उत्तर ग़लत (−0.25)।</span>' : '<span class="v sk">आपने यह प्रश्न छोड़ा (0)।</span>';
       const sol = li.querySelector<HTMLElement>('.mt-sol')!;
-      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e} <a href="${q.h}">अध्याय पढ़ें</a>`;
+      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e}${q.h ? ` <a href="${q.h}">अध्याय पढ़ें</a>` : ''}`;
       sol.hidden = false;
       palBtns[i].classList.remove('d', 'm'); palBtns[i].classList.add(r === 'ok' ? 'ok' : r === 'no' ? 'no' : 'sk');
     });
