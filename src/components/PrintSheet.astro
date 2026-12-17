@@ -1,0 +1,24 @@
+---
+// One printable sheet: preview + Hindi/English downloads. Files live in /maps/kit/<file>-{hi,en}.{pdf,png|jpg,webp}
+interface Props { file: string; title: string; alt: string; ext?: 'png' | 'jpg'; eager?: boolean; svg?: string; big?: boolean }
+const { file, title, alt, ext = 'png', eager = false, svg, big = false } = Astro.props;
+const b = `/maps/kit/${file}`;
+---
+<figure class={`ps${big ? ' big' : ''}`}>
+  <a href={`${b}-hi.${ext}`} target="_blank" rel="noopener"><img src={`${b}-hi.webp`} srcset={`${b}-hi-800.webp 600w, ${b}-hi.webp 1200w`} sizes={big ? '(max-width: 860px) 100vw, 820px' : '(max-width: 560px) 92vw, 390px'} width="1200" height="1698" alt={alt} loading={eager ? 'eager' : 'lazy'} /></a>
+  <figcaption>
+    <strong>{title}</strong>
+    <span class="dl"><a class="btn" href={`${b}-hi.pdf`} download>हिंदी PDF</a><a class="btn btn-ghost" href={`${b}-en.pdf`} download>English PDF</a></span>
+    <span class="more">चित्र: <a href={`${b}-hi.${ext}`} download>हिंदी</a>, <a href={`${b}-en.${ext}`} download>English</a>{svg && <>, <a href={svg} download>SVG</a></>}</span>
+  </figcaption>
+</figure>
+<style>
+  .ps { margin: 0; background: #fff; border: 1px solid #d9e5e0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .ps.big { margin: 0 0 1.2em; }
+  img { width: 100%; height: auto; display: block; border-bottom: 1px solid #e3ece8; }
+  figcaption { padding: 12px 14px 14px; display: grid; gap: 8px; }
+  strong { font-size: 1.08rem; color: #0f3b2c; line-height: 1.45; }
+  .dl { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn-ghost { background: #fff; color: var(--green-2); border: 2px solid var(--green-2); padding: 8px 16px; }
+  .more { font-size: .95rem; color: #475569; }
+</style>

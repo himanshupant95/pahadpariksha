@@ -1,0 +1,77 @@
+---
+import Article from '../../layouts/Article.astro';
+import EmbedCode from '../../components/EmbedCode.astro';
+import { ROWS, LICENSE } from '../../lib/district-data';
+const f = (x: number) => x.toLocaleString('en-IN');
+const U = 'https://pahadpariksha.in', P = '/gk/uttarakhand-district-data/';
+const rows = [...ROWS].sort((a, b) => b.pop - a.pop);
+const cols: [string, string][] = [['id', 'पहचान (slug)'], ['district_en, district_hi', 'ज़िले का नाम, अंग्रेज़ी और हिंदी'], ['division_en, division_hi', 'मंडल'], ['headquarters_en, headquarters_hi', 'मुख्यालय'], ['hq_latitude, hq_longitude', 'मुख्यालय का अक्षांश और देशांतर (WGS 84, लगभग)'], ['area_km2', 'क्षेत्रफल, वर्ग किमी'], ['population_2011', 'जनसंख्या, जनगणना 2011'], ['density_per_km2_2011', 'जनघनत्व (जनसंख्या को क्षेत्रफल से भाग देकर)'], ['sex_ratio_2011', 'प्रति 1,000 पुरुष महिलाएँ'], ['literacy_rate_2011', 'साक्षरता दर, प्रतिशत'], ['decadal_growth_percent_2001_2011', '2001 से 2011 की वृद्धि, प्रतिशत'], ['formed_year, formed_note', 'ज़िला बनने का वर्ष और टिप्पणी']];
+const cite = 'Pahad Pariksha (2026). Uttarakhand District Data: 13 districts, Census 2011 [Data set]. https://pahadpariksha.in/gk/uttarakhand-district-data/ (CC BY 4.0)';
+const ds = {
+  '@context': 'https://schema.org', '@type': 'Dataset', '@id': U + P + '#dataset', name: 'Uttarakhand District Data: 13 districts (Census 2011)',
+  alternateName: 'उत्तराखंड के 13 ज़िलों का डेटा', description: 'Open table of the 13 districts of Uttarakhand, India: division, headquarters, area, population, density, sex ratio, literacy, decadal growth (Census of India 2011) and year of formation, with simplified district boundaries in GeoJSON. Names in English and Hindi.',
+  url: U + P, license: LICENSE, isAccessibleForFree: true, inLanguage: ['hi-IN', 'en'], version: '1.0', datePublished: '2026-12-17', dateModified: '2026-12-17',
+  creator: { '@type': 'Organization', name: 'Pahad Pariksha', url: U + '/' }, citation: cite, temporalCoverage: '2001/2011',
+  spatialCoverage: { '@type': 'Place', name: 'Uttarakhand, India', sameAs: 'https://www.wikidata.org/wiki/Q1499', geo: { '@type': 'GeoShape', box: '28.7 77.5 31.5 81.1' } },
+  keywords: ['Uttarakhand', 'districts', 'Census 2011', 'population', 'literacy rate', 'sex ratio', 'GeoJSON', 'उत्तराखंड के ज़िले'],
+  isBasedOn: ['https://censusindia.gov.in/', 'https://github.com/datameet/maps'],
+  variableMeasured: ['Area (km²)', 'Population 2011', 'Population density 2011', 'Sex ratio 2011', 'Literacy rate 2011', 'Decadal growth 2001–2011', 'Year of formation'],
+  distribution: [['CSV', 'text/csv', 'csv'], ['JSON', 'application/json', 'json'], ['GeoJSON', 'application/geo+json', 'geojson']].map(([n, m, e]) => ({ '@type': 'DataDownload', name: n, encodingFormat: m, contentUrl: `${U}/data/uttarakhand-districts.${e}` })),
+};
+const faq = [
+  { q: 'क्या यह डेटा शोध या ऐप में इस्तेमाल कर सकते हैं?', a: 'हाँ। CC BY 4.0 में शोध, पत्रकारिता, ऐप और व्यावसायिक उपयोग, सबकी अनुमति है। केवल स्रोत लिखना होता है।' },
+  { q: 'Excel में हिंदी ठीक दिखेगी?', a: 'हाँ। CSV को सीधे Excel या Google Sheets में खोल सकते हैं।' },
+  { q: 'GeoJSON की सीमाएँ कितनी सटीक हैं?', a: 'ये जनगणना 2011 की सीमाओं का सरल रूप हैं, लगभग 350 मीटर की छूट के साथ। वेब-मानचित्र और चार्ट के लिए ठीक हैं, सर्वेक्षण या कानूनी काम के लिए नहीं।' },
+];
+---
+<Article
+  title="Uttarakhand District Data: 13 ज़िलों का डेटा (CSV, JSON)"
+  description="उत्तराखंड के 13 ज़िलों का मुफ़्त डेटा: क्षेत्रफल, जनसंख्या, घनत्व, साक्षरता, लिंगानुपात, मुख्यालय और गठन वर्ष। CSV, JSON और GeoJSON डाउनलोड।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }]}
+  published="2026-12-17"
+  image="/maps/kit/og-interactive.jpg"
+  imageAlt="उत्तराखंड के 13 ज़िलों का डेटा"
+  hideHero={true}
+  faq={faq}
+>
+  <div class="keypoints">
+    <h2>डाउनलोड</h2>
+    <p class="dl"><a class="btn" href="/data/uttarakhand-districts.csv" download>CSV (Excel, Sheets)</a><a class="btn btn-ghost" href="/data/uttarakhand-districts.json" download>JSON</a><a class="btn btn-ghost" href="/data/uttarakhand-districts.geojson" download>GeoJSON (सीमाओं सहित)</a></p>
+  </div>
+
+  <h2 id="talika">13 ज़िले: जनगणना 2011</h2>
+  <div class="table-wrap"><table class="keep num">
+    <thead><tr><th>ज़िला</th><th>क्षेत्रफल (वर्ग किमी)</th><th>जनसंख्या</th><th>घनत्व</th><th>लिंगानुपात</th><th>साक्षरता %</th><th>वृद्धि %</th><th>गठन</th></tr></thead>
+    <tbody>{rows.map((r) => <tr><td><a href={`/gk/districts/${r.slug}/`}>{r.hi}</a></td><td>{f(r.area)}</td><td>{f(r.pop)}</td><td>{r.density}</td><td>{f(r.sr)}</td><td>{r.lit.toFixed(2)}</td><td>{r.gr.toFixed(2)}</td><td>{r.formed}</td></tr>)}</tbody>
+  </table></div>
+  <p>मानचित्र पर यही आँकड़े: <a href="/gk/uttarakhand-interactive-map/">इंटरैक्टिव मानचित्र</a>। ज़िलों की रैंक: <a href="/gk/uttarakhand-tulnatmak-talikayen/">तुलनात्मक तालिकाएँ</a>।</p>
+
+  <h2 id="stambh">फ़ाइल के स्तंभ</h2>
+  <div class="table-wrap"><table class="keep">
+    <thead><tr><th>नाम</th><th>अर्थ</th></tr></thead>
+    <tbody>{cols.map(([a, b]) => <tr><td style="white-space:normal;word-break:break-word"><code>{a}</code></td><td>{b}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2 id="cite">उद्धरण कैसे दें</h2>
+  <EmbedCode id="cite-txt" code={cite} label="शोध-पत्र, रिपोर्ट या लेख के लिए" />
+
+  <h2 id="srot">स्रोत और सीमाएँ</h2>
+  <ul>
+    <li>जनसंख्या, साक्षरता, लिंगानुपात, वृद्धि और क्षेत्रफल: <a href="https://censusindia.gov.in/" target="_blank" rel="noopener nofollow">भारत की जनगणना 2011</a>, अंतिम आँकड़े।</li>
+    <li>ज़िला सीमाएँ: <a href="https://github.com/datameet/maps" target="_blank" rel="noopener nofollow">जनगणना 2011, DataMeet</a> (CC BY 4.0), सरल की हुई।</li>
+    <li>गठन की तिथियाँ: ज़िलों के अपने पेज, जहाँ स्रोत दिए हैं। अल्मोड़ा के लिए 1815 कुमाऊँ ज़िले का और पौड़ी के लिए 1839-40 गढ़वाल ज़िले का वर्ष है। ऊधम सिंह नगर की तिथि पर स्रोतों में अंतर है, इसलिए केवल महीना दिया है।</li>
+    <li>ग़लती दिखे तो <a href="/contact/">हमें बताइए</a>। सुधार के बाद तीनों फ़ाइलें एक साथ बदलती हैं।</li>
+  </ul>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(ds)} />
+</Article>
+
+<style>
+  .sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin: 0 0 1.4em; }
+  .dl { display: flex; flex-wrap: wrap; gap: 10px; margin: .6rem 0 1.2rem; }
+  .btn-ghost { background: #fff; color: var(--green-2); border: 2px solid var(--green-2); padding: 8px 16px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+  .num :global(td), .num :global(th) { white-space: nowrap; } .num :global(td:first-child) { position: sticky; left: 0; }
+  .keep { width: 100%; display: table; } .keep :global(td:first-child) { white-space: nowrap; }
+  @media (max-width: 600px) { .keep { font-size: .93rem; } .keep :global(th), .keep :global(td) { padding: 8px 9px; } }
+  .tl b { color: var(--c); } .tl tr > :first-child { white-space: nowrap; }
+</style>

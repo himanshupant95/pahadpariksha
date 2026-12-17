@@ -114,7 +114,7 @@ SYS = {'yam': ('यमुना–टोंस तंत्र', '#7c3aed'), 'bh
 
 def riv_key(t):
     n = (t.get('name:en') or t.get('name') or '')
-    if 'Kali Nadi' in n or 'Kali Gad' in n: return None
+    if any(k in n for k in ('Kali Nadi', 'Kali Gad', 'Kali Rau', 'Kaliyaghat', 'Kalianl')): return None   # small streams, not the Kali (Sharda)
     nl = n.lower()
     for k, hi, s in sorted(RIV, key=lambda r: -len(r[0])):
         if k.lower() in nl:

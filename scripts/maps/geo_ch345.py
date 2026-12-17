@@ -108,10 +108,10 @@ def classify_rivers(view):
         lon = FROM_UTM.transform(g.centroid.x, g.centroid.y)[0]
         if s == 'ram' and hi == 'रामगंगा' and lon > 79.85: s = 'kal'; hi = 'रामगंगा (पूर्वी)'
         lat = FROM_UTM.transform(g.centroid.x, g.centroid.y)[1]
-        if s == 'ala' and lon > 80.05: s = 'kal'
+        if s == 'ala' and lon > 80.05 and lat < 30.55: s = 'kal'   # Girthi / upper Dhauliganga (Chamoli, lat > 30.55) stay with Alaknanda
         if s == 'kal' and lon < 79.2: minor.append(g); continue   # Kali Nadi (west UP) etc.
         if s == 'gan' and hi == 'गंगा' and not (lat < 30.2 and lon < 78.62):
-            s = 'yam' if lon < 78.0 else 'bha' if (lon < 78.95 and lat > 30.15) else 'kal' if lon > 79.9 else 'ala' if lat > 30.0 else 'ram'
+            s = 'yam' if lon < 78.0 else 'bha' if (lon < 78.95 and lat > 30.15) else 'kal' if (lon > 79.9 and lat < 30.55) else 'ala' if lat > 30.0 else 'ram'
             hi = '—'
         out[s].append((hi, g))
     return out, minor

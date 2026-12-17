@@ -1,0 +1,131 @@
+---
+// Interactive district map. Colour by a Census 2011 measure, tap a district for facts, or play "ज़िला पहचानो".
+import { ROWS, VIEW } from '../lib/district-data';
+interface Props { embed?: boolean }
+const { embed = false } = Astro.props;
+const fmt = (x: number) => x.toLocaleString('en-IN');
+const METRICS = [
+  { k: 'division', t: 'मंडल' }, { k: 'pop', t: 'जनसंख्या' }, { k: 'density', t: 'जनघनत्व' }, { k: 'area', t: 'क्षेत्रफल' },
+  { k: 'lit', t: 'साक्षरता' }, { k: 'sr', t: 'लिंगानुपात' }, { k: 'gr', t: 'दशकीय वृद्धि' },
+];
+const rank = (k: 'pop' | 'density' | 'area' | 'lit' | 'sr' | 'gr', v: number) => [...ROWS].sort((a, b) => b[k] - a[k]).findIndex((r) => r[k] === v) + 1;
+const data = ROWS.map((r) => ({ s: r.slug, n: r.hi, en: r.en, dv: r.division, hq: r.hq, f: r.formed, pop: r.pop, density: r.density, area: r.area, lit: r.lit, sr: r.sr, gr: r.gr,
+  rk: { pop: rank('pop', r.pop), density: rank('density', r.density), area: rank('area', r.area), lit: rank('lit', r.lit), sr: rank('sr', r.sr), gr: rank('gr', r.gr) } }));
+const base = embed ? 'https://pahadpariksha.in' : '';
+---
+<div class={`ukm${embed ? ' is-embed' : ''}`} id="ukm" data-base={base}>
+  <div class="ukm-modes" role="group" aria-label="मोड चुनिए">
+    <button type="button" data-mode="map" aria-pressed="true">मानचित्र देखें</button>
+    <button type="button" data-mode="quiz" aria-pressed="false">ज़िला पहचानो</button>
+  </div>
+  <div class="ukm-metrics" role="group" aria-label="रंग किस आँकड़े से भरें">
+    {METRICS.map((m, i) => <button type="button" data-k={m.k} aria-pressed={i === 0 ? 'true' : 'false'}>{m.t}</button>)}
+  </div>
+  <p class="ukm-ask" hidden aria-live="polite"></p>
+  <div class="ukm-grid">
+    <div class="ukm-map">
+      <svg viewBox={`0 0 ${VIEW.w} ${VIEW.h}`} role="group" aria-label="उत्तराखंड के 13 ज़िलों का मानचित्र">
+        {ROWS.map((r) => <path d={r.path} data-s={r.slug} tabindex="0" role="button" aria-label={r.hi} />)}
+        <g class="ukm-lab" aria-hidden="true">
+          {ROWS.map((r) => { const p = ['tehri-garhwal', 'pauri-garhwal'].includes(r.slug) ? r.hi.split(' ') : [r.hi]; return <text data-l={r.slug} x={r.x} y={r.y}>{p.map((w, i) => <tspan x={r.x} dy={i ? 21 : 0}>{w}</tspan>)}</text>; })}
+        </g>
+      </svg>
+      <div class="ukm-leg" aria-live="polite"></div>
+    </div>
+    <div class="ukm-info" aria-live="polite"><p class="ukm-hint">किसी ज़िले पर टैप कीजिए: मुख्यालय, गठन, जनसंख्या, साक्षरता और रैंक दिखेगी।</p></div>
+  </div>
+</div>
+<script type="application/json" id="ukm-data" set:html={JSON.stringify(data)} />
+<script>
+  type D = { s: string; n: string; en: string; dv: string; hq: string; f: string; pop: number; density: number; area: number; lit: number; sr: number; gr: number; rk: Record<string, number> };
+  const root = document.getElementById('ukm')!, data: D[] = JSON.parse(document.getElementById('ukm-data')!.textContent!);
+  const $ = <T extends Element = HTMLElement>(q: string) => root.querySelector(q) as T, $$ = <T extends Element = HTMLElement>(q: string) => [...root.querySelectorAll(q)] as T[];
+  const by = Object.fromEntries(data.map((d) => [d.s, d])), paths = $$<SVGPathElement>('path'), info = $('.ukm-info'), leg = $('.ukm-leg'), ask = $('.ukm-ask');
+  const UNIT: Record<string, [string, (v: number) => string]> = {
+    pop: ['जनसंख्या 2011', (v) => v.toLocaleString('en-IN')], density: ['व्यक्ति प्रति वर्ग किमी', (v) => v.toLocaleString('en-IN')], area: ['क्षेत्रफल, वर्ग किमी', (v) => v.toLocaleString('en-IN')],
+    lit: ['साक्षरता दर, %', (v) => v.toFixed(2)], sr: ['प्रति 1,000 पुरुष महिलाएँ', (v) => v.toLocaleString('en-IN')], gr: ['दशकीय वृद्धि 2001-11, %', (v) => v.toFixed(2)],
+  };
+  const RAMP = ['#dcefe4', '#9fd0b5', '#4f9f79', '#14603f'], INK = ['#123524', '#123524', '#ffffff', '#ffffff'];
+  let metric = 'division', mode = 'map', picked = '';
+  const paint = (s: string, fill: string, ink: string) => { (root.querySelector(`path[data-s="${s}"]`) as SVGPathElement).style.fill = fill; (root.querySelector(`text[data-l="${s}"]`) as SVGTextElement).style.fill = ink; };
+  const li = (c: string, t: string) => `<span><i style="background:${c}"></i>${t}</span>`;
+  function colour() {
+    if (mode === 'quiz') { data.forEach((d) => paint(d.s, '#eef4f0', '#123524')); leg.innerHTML = ''; return; }
+    if (metric === 'division') { data.forEach((d) => paint(d.s, d.dv === 'गढ़वाल' ? '#bcdcf5' : '#fbd9a5', '#142019')); leg.innerHTML = li('#bcdcf5', 'गढ़वाल मंडल (7)') + li('#fbd9a5', 'कुमाऊँ मंडल (6)'); return; }
+    const [label, f] = UNIT[metric], val = (d: D) => (d as any)[metric] as number;
+    const pos = data.filter((d) => val(d) >= 0).sort((a, b) => val(a) - val(b)), neg = data.filter((d) => val(d) < 0), size = Math.ceil(pos.length / 4);
+    let out = `<b>${label}</b>`;
+    if (neg.length) { neg.forEach((d) => paint(d.s, '#e58a6b', '#3b0d02')); out += li('#e58a6b', 'घटी (ऋणात्मक)'); }
+    for (let i = 0; i < 4; i++) { const g = pos.slice(i * size, (i + 1) * size); if (!g.length) continue; g.forEach((d) => paint(d.s, RAMP[i], INK[i])); out += li(RAMP[i], g.length > 1 ? `${f(val(g[0]))} से ${f(val(g[g.length - 1]))}` : f(val(g[0]))); }
+    leg.innerHTML = out;
+  }
+  function show(s: string) {
+    const d = by[s]; picked = s; paths.forEach((p) => p.classList.toggle('on', p.dataset.s === s));
+    const row = (a: string, b: string, k?: string) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${k ? `#${d.rk[k]}` : ''}</td></tr>`;
+    info.innerHTML = `<h3>${d.n} <small lang="en">${d.en}</small></h3><p>${d.dv} मंडल, मुख्यालय <b>${d.hq}</b>, गठन ${d.f}</p><table><thead><tr><th scope="col">जनगणना 2011</th><th scope="col">मान</th><th scope="col">रैंक</th></tr></thead><tbody>`
+      + row('जनसंख्या', UNIT.pop[1](d.pop), 'pop') + row('जनघनत्व', UNIT.density[1](d.density), 'density') + row('क्षेत्रफल (वर्ग किमी)', UNIT.area[1](d.area), 'area') + row('साक्षरता', `${UNIT.lit[1](d.lit)}%`, 'lit') + row('लिंगानुपात', UNIT.sr[1](d.sr), 'sr') + row('दशकीय वृद्धि', `${UNIT.gr[1](d.gr)}%`, 'gr')
+      + `</tbody></table><a class="ukm-go" href="${root.dataset.base}/gk/districts/${d.s}/"${root.dataset.base ? ' target="_blank" rel="noopener"' : ''}>${d.n}: पूरा परिचय</a>`;
+  }
+  let order: D[] = [], at = 0, score = 0, tries = 0;
+  const done = new Set<string>();
+  function next() {
+    if (at >= order.length) {
+      ask.innerHTML = `आपका स्कोर: <b>${score}/13</b> पहली बार में सही`;
+      info.innerHTML = `<h3>${score >= 11 ? 'बहुत बढ़िया!' : score >= 7 ? 'अच्छा प्रयास' : 'एक बार और कोशिश कीजिए'}</h3><p>नारंगी रंग वाले ज़िलों को मानचित्र में दोबारा देख लीजिए।</p><button type="button" class="ukm-go" id="ukm-again">फिर से खेलें</button>`;
+      (info.querySelector('#ukm-again') as HTMLElement).onclick = start; return;
+    }
+    tries = 0; ask.innerHTML = `${at + 1}/13 &nbsp; <b>${order[at].n}</b> कहाँ है? मानचित्र पर टैप कीजिए।`;
+  }
+  function start() { order = [...data].sort(() => Math.random() - 0.5); at = 0; score = 0; done.clear(); paths.forEach((p) => p.classList.remove('on')); $$('text').forEach((t) => t.classList.remove('vis')); colour(); info.innerHTML = '<p class="ukm-hint">हर ज़िले के लिए दो मौके हैं। हरा: पहली बार में सही। नारंगी: दूसरी बार में सही या छूटा हुआ।</p>'; next(); }
+  function answer(s: string) {
+    if (at >= order.length || done.has(s)) return;
+    const d = order[at], ok = s === d.s;
+    if (!ok && ++tries < 2) { ask.innerHTML = `वह <b>${by[s].n}</b> है। एक मौका और: <b>${d.n}</b> कहाँ है?`; return; }
+    if (ok && tries === 0) score++;
+    done.add(d.s); paint(d.s, ok && tries === 0 ? '#86cfa5' : '#f6b98a', '#142019'); (root.querySelector(`text[data-l="${d.s}"]`) as Element).classList.add('vis');
+    info.innerHTML = `<h3>${d.n}</h3><p>${ok ? 'सही।' : `आपने ${by[s].n} चुना। ${d.n} अब मानचित्र पर दिखाया गया है।`} मुख्यालय <b>${d.hq}</b>, ${d.dv} मंडल।</p>`;
+    at++; next();
+  }
+  const hit = (s: string) => (mode === 'quiz' ? answer(s) : show(s));
+  paths.forEach((p) => { p.addEventListener('click', () => hit(p.dataset.s!)); p.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hit(p.dataset.s!); } }); });
+  $$<HTMLButtonElement>('.ukm-metrics button').forEach((b) => b.addEventListener('click', () => { metric = b.dataset.k!; $$('.ukm-metrics button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); colour(); }));
+  $$<HTMLButtonElement>('.ukm-modes button').forEach((b) => b.addEventListener('click', () => {
+    mode = b.dataset.mode!; $$('.ukm-modes button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const q = mode === 'quiz'; root.classList.toggle('quiz', q); ask.hidden = !q; $('.ukm-metrics').hidden = q;
+    paths.forEach((p, i) => p.setAttribute('aria-label', q ? `क्षेत्र ${i + 1}` : by[p.dataset.s!].n));
+    if (q) start(); else { colour(); $$('text').forEach((t) => t.classList.remove('vis')); show(picked || 'chamoli'); }
+  }));
+  colour();
+</script>
+<style is:global>
+  .ukm { background: #fff; border: 1px solid #d9e5e0; border-radius: 18px; padding: 14px; margin: 0 0 1.2em; }
+  .ukm.is-embed { border: 0; border-radius: 0; margin: 0; padding: 10px; }
+  .ukm button { font: inherit; cursor: pointer; }
+  .ukm-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: #eaf2ee; border-radius: 12px; padding: 4px; max-width: 420px; }
+  .ukm-modes button { border: 0; background: none; border-radius: 9px; padding: 9px 8px; font-weight: 700; color: #0f3b2c; }
+  .ukm-modes button[aria-pressed='true'] { background: #0f3b2c; color: #fff; }
+  .ukm-metrics { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+  .ukm-metrics[hidden], .ukm-ask[hidden] { display: none; }
+  .ukm-metrics button { border: 1px solid #b9cdc4; background: #fff; color: #0f3b2c; border-radius: 999px; padding: 6px 13px; font-size: .95rem; }
+  .ukm-metrics button[aria-pressed='true'] { background: #f4b400; border-color: #f4b400; color: #142019; font-weight: 700; }
+  .ukm-ask { margin: 12px 0 0 !important; background: #fff7dd; border-radius: 12px; padding: 10px 14px; font-size: 1.1rem; }
+  .ukm-grid { display: grid; gap: 14px; margin-top: 10px; align-items: start; }
+  .ukm-map svg { width: 100%; height: auto; display: block; }
+  .ukm path { stroke: #fff; stroke-width: 2; stroke-linejoin: round; cursor: pointer; transition: fill .2s; outline: none; }
+  .ukm path:hover { filter: brightness(.94); }
+  .ukm path.on, .ukm path:focus-visible { stroke: #142019; stroke-width: 3.5; paint-order: stroke; }
+  .ukm-lab { pointer-events: none; }
+  .ukm-lab text { font: 600 18px 'Noto Sans Devanagari', sans-serif; text-anchor: middle; }
+  .ukm.quiz path { stroke: #6f9382; }
+  .ukm.quiz .ukm-lab text { visibility: hidden; } .ukm.quiz .ukm-lab text.vis { visibility: visible; }
+  .ukm-leg { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .88rem; color: #334155; align-items: center; min-height: 1.6em; }
+  .ukm-leg b { width: 100%; } .ukm-leg i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; margin-right: 6px; vertical-align: -2px; }
+  .ukm-info { background: #f6faf8; border-radius: 14px; padding: 14px 16px; }
+  .ukm-info h3 { margin: 0 0 4px; font-size: 1.3rem; color: #0f3b2c; } .ukm-info h3 small { font-weight: 500; color: #475569; font-size: .9rem; }
+  .ukm-info p { margin: 0 0 8px; line-height: 1.7; } .ukm-hint { color: #475569; }
+  .ukm-info table { display: table; width: 100%; border-collapse: collapse; font-size: .96rem; margin: 0; } .ukm-info th, .ukm-info td { text-align: left; padding: 5px 8px; border-top: 1px solid #dde8e3; background: none !important; color: #142019 !important; }
+  .ukm-info thead th { background: #0f3b2c !important; color: #fff !important; border: 0; } .ukm-info tbody th { font-weight: 500; } .ukm-info tbody td { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .ukm-go { display: inline-block; margin-top: 12px; background: #0f3b2c; color: #fff !important; border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 700; text-decoration: none; }
+  @media (max-width: 560px) { .ukm { padding: 10px; } .ukm-lab text { font-size: 25px; } .ukm-lab tspan + tspan { baseline-shift: -6px; } }
+  @media (min-width: 720px) { .ukm-grid { grid-template-columns: minmax(0, 1.5fr) minmax(250px, 1fr); } }
+</style>

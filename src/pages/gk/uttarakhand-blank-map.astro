@@ -1,0 +1,91 @@
+---
+import Article from '../../layouts/Article.astro';
+import PrintSheet from '../../components/PrintSheet.astro';
+import EmbedCode from '../../components/EmbedCode.astro';
+import { ROWS } from '../../lib/district-data';
+import { imageLd, imgEmbed, ld } from '../../lib/asset-schema';
+import rivers from '../../data/uk-rivers.json';
+const P = '/gk/uttarakhand-blank-map/';
+const faq = [
+  { q: 'उत्तराखंड का खाली मानचित्र PDF में कहाँ मिलेगा?', a: 'इसी पेज पर। केवल राज्य की सीमा, 13 ज़िलों की सीमा और 14 नदियों वाले रिक्त मानचित्र हिंदी और अंग्रेज़ी, दोनों में A4 PDF के रूप में मुफ़्त हैं। लॉगिन या ईमेल की ज़रूरत नहीं है।' },
+  { q: 'क्या इन्हें कक्षा या कोचिंग में बाँट सकते हैं?', a: 'हाँ। जितनी चाहें उतनी प्रतियाँ छापिए। पन्ने के नीचे दिया स्रोत बना रहने दीजिए।' },
+  { q: 'प्रिंट करते समय क्या ध्यान रखें?', a: 'काग़ज़ A4 चुनिए और स्केल 100% या "Fit to page" रखिए। सभी अभ्यास पन्ने श्वेत-श्याम प्रिंटर पर भी साफ़ छपते हैं।' },
+  { q: 'क्या उत्तर भी दिए गए हैं?', a: 'हाँ। ज़िलों और नदियों, दोनों अभ्यासों के उत्तर वाले रंगीन पन्ने किट में हैं और इसी पेज पर तालिका में भी हैं।' },
+];
+const ORDER = ['uttarkashi', 'dehradun', 'tehri-garhwal', 'rudraprayag', 'chamoli', 'haridwar', 'pauri-garhwal', 'pithoragarh', 'bageshwar', 'almora', 'champawat', 'nainital', 'udham-singh-nagar'].map((s) => ROWS.find((r) => r.slug === s)!);
+const imgs = [
+  imageLd('uttarakhand-outline-hi', 'उत्तराखंड का रूपरेखा मानचित्र', 'उत्तराखंड की केवल राज्य सीमा वाला रिक्त मानचित्र', P),
+  imageLd('uttarakhand-districts-blank-en', 'Uttarakhand blank district map', 'Blank outline map of Uttarakhand with 13 numbered districts', P),
+  imageLd('uttarakhand-districts-hi', 'उत्तराखंड के 13 ज़िलों का मानचित्र', '13 ज़िले और उनके मुख्यालय', P),
+  imageLd('uttarakhand-rivers-blank-en', 'Uttarakhand blank river map', 'Blank map of Uttarakhand with 14 numbered rivers', P),
+];
+---
+<Article
+  title="Uttarakhand Blank Map PDF: उत्तराखंड का रिक्त मानचित्र"
+  description="उत्तराखंड के रिक्त मानचित्र की मुफ़्त PDF: राज्य की रूपरेखा, 13 ज़िले और 14 नदियाँ। उत्तर सहित, हिंदी और अंग्रेज़ी में, A4 प्रिंट के लिए।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }, { name: 'मानचित्र', href: '/gk/uttarakhand-maps/' }]}
+  published="2026-12-17"
+  image="/maps/kit/og-blank-map.jpg"
+  imageAlt="उत्तराखंड का रिक्त मानचित्र: ज़िले और नदियाँ"
+  hideHero={true}
+  faq={faq}
+>
+  <div class="keypoints">
+    <h2>पूरी किट एक साथ</h2>
+    <p>5 पन्ने: रूपरेखा, ज़िलों का अभ्यास और उत्तर, नदियों का अभ्यास और उत्तर।</p>
+    <p class="dl"><a class="btn" href="/maps/kit/uttarakhand-blank-map-kit-hi.pdf" download>हिंदी किट (PDF, 1 MB)</a><a class="btn btn-ghost" href="/maps/kit/uttarakhand-blank-map-kit-en.pdf" download>English kit (PDF, 0.7 MB)</a></p>
+  </div>
+
+  <h2 id="blank">रिक्त मानचित्र</h2>
+  <div class="sheets">
+    <PrintSheet file="uttarakhand-outline" title="राज्य की रूपरेखा (बिना ज़िलों के)" alt="उत्तराखंड का रूपरेखा मानचित्र, केवल राज्य की सीमा" svg="/maps/kit/uttarakhand-outline.svg" eager />
+    <PrintSheet file="uttarakhand-districts-blank" title="13 ज़िलों का रिक्त मानचित्र" alt="उत्तराखंड के 13 ज़िलों का रिक्त मानचित्र, 1 से 13 संख्या और नाम लिखने की जगह" svg="/maps/kit/uttarakhand-districts.svg" eager />
+    <PrintSheet file="uttarakhand-rivers-blank" title="14 नदियों का रिक्त मानचित्र" alt="उत्तराखंड की 14 नदियों का रिक्त मानचित्र, संख्या और नाम लिखने की जगह" />
+  </div>
+
+  <h2 id="uttar">उत्तर वाले मानचित्र</h2>
+  <div class="sheets">
+    <PrintSheet file="uttarakhand-districts" title="ज़िले और मुख्यालय" alt="उत्तराखंड के 13 ज़िले और उनके मुख्यालय, रंगीन मानचित्र" />
+    <PrintSheet file="uttarakhand-rivers" title="नदियाँ, उद्गम और संगम" alt="उत्तराखंड की 14 नदियाँ, छह नदी तंत्र और पंच प्रयाग का मानचित्र" />
+  </div>
+
+  <h2 id="abhyas">अभ्यास का तरीका</h2>
+  <ol>
+    <li>पहले उत्तर वाला मानचित्र दो मिनट देखिए। गढ़वाल के 7 और कुमाऊँ के 6 ज़िले अलग-अलग याद कीजिए।</li>
+    <li>रिक्त मानचित्र पर बिना देखे नाम लिखिए, फिर मिलाइए।</li>
+    <li>ग़लत हुए ज़िलों को अगले दिन फिर भरिए। फ़ोन पर अभ्यास के लिए <a href="/gk/uttarakhand-interactive-map/">"ज़िला पहचानो" खेल</a> है।</li>
+  </ol>
+
+  <h2 id="zile-uttar">अभ्यास 1 के उत्तर: 13 ज़िले</h2>
+  <div class="table-wrap"><table class="keep">
+    <thead><tr><th>संख्या</th><th>ज़िला</th><th>मुख्यालय</th><th>मंडल</th></tr></thead>
+    <tbody>{ORDER.map((r, i) => <tr><td>{i + 1}</td><td><a href={`/gk/districts/${r.slug}/`}>{r.hi}</a></td><td>{r.hq}</td><td>{r.division}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2 id="nadi-uttar">अभ्यास 2 के उत्तर: 14 नदियाँ</h2>
+  <div class="table-wrap"><table class="keep">
+    <thead><tr><th>संख्या</th><th>नदी</th><th>उद्गम</th><th>कहाँ मिलती है</th></tr></thead>
+    <tbody>{rivers.map((r) => <tr><td>{r.n}</td><td><strong>{r.hi}</strong></td><td>{r.src}</td><td>{r.to}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2 id="embed">अपनी वेबसाइट पर लगाइए</h2>
+  <EmbedCode id="emb-blank" code={imgEmbed('uttarakhand-districts-blank-hi', P, 'उत्तराखंड के 13 ज़िलों का रिक्त मानचित्र')} />
+
+  <h2 id="srot">स्रोत और उपयोग की शर्त</h2>
+  <ul>
+    <li>ज़िला सीमाएँ: <a href="https://github.com/datameet/maps" target="_blank" rel="noopener nofollow">जनगणना 2011, DataMeet</a> (CC BY 4.0)। 2011 के बाद के छोटे प्रशासनिक बदलाव इनमें नहीं हैं। मानचित्र पढ़ाई के लिए है, कानूनी या सर्वेक्षण दस्तावेज़ नहीं।</li>
+    <li>नदियाँ: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">© OpenStreetMap contributors</a> (ODbL)। उद्गम और संगम के तथ्य <a href="/geography/rivers-drainage/">नदियों वाले अध्याय</a> से, जहाँ हर तथ्य का स्रोत दिया है।</li>
+    <li>पढ़ाई, कक्षा, कोचिंग, किताब और वेबसाइट, हर जगह मुफ़्त उपयोग कर सकते हैं (<a href="https://creativecommons.org/licenses/by/4.0/deed.hi" target="_blank" rel="noopener nofollow">CC BY 4.0</a>)। साथ में "पहाड़ परीक्षा, pahadpariksha.in" लिखिए।</li>
+  </ul>
+  {imgs.map((x) => <script type="application/ld+json" is:inline set:html={ld(x)} />)}
+</Article>
+
+<style>
+  .sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin: 0 0 1.4em; }
+  .dl { display: flex; flex-wrap: wrap; gap: 10px; margin: .6rem 0 1.2rem; }
+  .btn-ghost { background: #fff; color: var(--green-2); border: 2px solid var(--green-2); padding: 8px 16px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+  .keep { width: 100%; display: table; } .keep :global(td:first-child) { white-space: nowrap; }
+  @media (max-width: 600px) { .keep { font-size: .93rem; } .keep :global(th), .keep :global(td) { padding: 8px 9px; } }
+  .tl b { color: var(--c); } .tl tr > :first-child { white-space: nowrap; }
+</style>

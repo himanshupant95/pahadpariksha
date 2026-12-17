@@ -1,0 +1,142 @@
+[
+{
+"n": 1,
+"hi": "यमुना",
+"en": "Yamuna",
+"sys": "yam",
+"src": "यमुनोत्री (चंपासर) हिमनद, बंदरपूँछ",
+"srcEn": "Yamunotri (Champasar) Glacier, Bandarpunch",
+"to": "प्रयागराज में गंगा से",
+"toEn": "the Ganga at Prayagraj"
+},
+{
+"n": 2,
+"hi": "टोंस",
+"en": "Tons",
+"sys": "yam",
+"src": "सुपिन और रूपिन का संगम, नैटवार",
+"srcEn": "Supin and Rupin meet near Naitwar",
+"to": "कालसी के पास यमुना से",
+"toEn": "the Yamuna near Kalsi"
+},
+{
+"n": 3,
+"hi": "भागीरथी",
+"en": "Bhagirathi",
+"sys": "bha",
+"src": "गोमुख, गंगोत्री हिमनद",
+"srcEn": "Gaumukh, Gangotri Glacier",
+"to": "देवप्रयाग में अलकनंदा से",
+"toEn": "the Alaknanda at Devprayag"
+},
+{
+"n": 4,
+"hi": "भिलंगना",
+"en": "Bhilangana",
+"sys": "bha",
+"src": "खतलिंग हिमनद",
+"srcEn": "Khatling Glacier",
+"to": "टिहरी में भागीरथी से",
+"toEn": "the Bhagirathi at Tehri"
+},
+{
+"n": 5,
+"hi": "अलकनंदा",
+"en": "Alaknanda",
+"sys": "ala",
+"src": "सतोपंथ और भागीरथ खरक हिमनद",
+"srcEn": "Satopanth and Bhagirath Kharak glaciers",
+"to": "देवप्रयाग में भागीरथी से",
+"toEn": "the Bhagirathi at Devprayag"
+},
+{
+"n": 6,
+"hi": "धौलीगंगा",
+"en": "Dhauliganga",
+"sys": "ala",
+"src": "नीति दर्रे के पास",
+"srcEn": "Near Niti Pass",
+"to": "विष्णुप्रयाग में अलकनंदा से",
+"toEn": "the Alaknanda at Vishnuprayag"
+},
+{
+"n": 7,
+"hi": "मंदाकिनी",
+"en": "Mandakini",
+"sys": "ala",
+"src": "चोराबाड़ी हिमनद, केदारनाथ",
+"srcEn": "Chorabari Glacier, Kedarnath",
+"to": "रुद्रप्रयाग में अलकनंदा से",
+"toEn": "the Alaknanda at Rudraprayag"
+},
+{
+"n": 8,
+"hi": "पिंडर",
+"en": "Pindar",
+"sys": "ala",
+"src": "पिंडारी हिमनद",
+"srcEn": "Pindari Glacier",
+"to": "कर्णप्रयाग में अलकनंदा से",
+"toEn": "the Alaknanda at Karnaprayag"
+},
+{
+"n": 9,
+"hi": "गंगा",
+"en": "Ganga",
+"sys": "gan",
+"src": "देवप्रयाग: भागीरथी और अलकनंदा",
+"srcEn": "Devprayag: Bhagirathi and Alaknanda",
+"to": "हरिद्वार के बाद मैदान में",
+"toEn": "flows into the plains after Haridwar"
+},
+{
+"n": 10,
+"hi": "रामगंगा (पश्चिमी)",
+"en": "Ramganga (West)",
+"sys": "ram",
+"src": "दूधातोली श्रेणी",
+"srcEn": "Dudhatoli range",
+"to": "कन्नौज के पास गंगा से",
+"toEn": "the Ganga near Kannauj"
+},
+{
+"n": 11,
+"hi": "कोसी",
+"en": "Kosi",
+"sys": "ram",
+"src": "धारपानी धार, कौसानी के पास",
+"srcEn": "Dharpani ridge near Kausani",
+"to": "उत्तर प्रदेश में रामगंगा से",
+"toEn": "the Ramganga in Uttar Pradesh"
+},
+{
+"n": 12,
+"hi": "सरयू",
+"en": "Saryu",
+"sys": "kal",
+"src": "सरमूल, बागेश्वर",
+"srcEn": "Sarmul, Bageshwar",
+"to": "पंचेश्वर में काली से",
+"toEn": "the Kali at Pancheshwar"
+},
+{
+"n": 13,
+"hi": "गोरी गंगा",
+"en": "Goriganga",
+"sys": "kal",
+"src": "मिलम हिमनद",
+"srcEn": "Milam Glacier",
+"to": "जौलजीबी में काली से",
+"toEn": "the Kali at Jauljibi"
+},
+{
+"n": 14,
+"hi": "काली",
+"en": "Kali",
+"sys": "kal",
+"src": "कालापानी, लिपुलेख के पास",
+"srcEn": "Kalapani near Lipulekh",
+"to": "टनकपुर से शारदा, फिर घाघरा में",
+"toEn": "called Sharda from Tanakpur, joins the Ghaghara"
+}
+]

@@ -1,0 +1,36 @@
+{"eras":[
+{"id":"prag","hi":"प्रागैतिहासिक और प्राचीन","en":"Prehistoric and Ancient","color":"#92400e","link":"/history/ancient-uttarakhand/","items":[
+["पाषाण काल","Stone Age","लखुडियार (अल्मोड़ा) के शैलचित्र, जिनकी खोज 1968 में हुई","Rock paintings at Lakhudiyar (Almora), found in 1968"],
+["लगभग 250 ई.पू.","c. 250 BCE","कालसी (देहरादून) में अशोक के 14 मुख्य शिलालेख","Ashoka's 14 major rock edicts at Kalsi (Dehradun)"],
+["200 ई.पू. से 300 ई.","200 BCE – 300 CE","कुणिंद शासन और मुद्राएँ, सबसे प्रतापी राजा अमोघभूति","Kuninda rule and coins; Amoghabhuti is the most powerful king"],
+["लगभग 250 से 300 ई.","c. 250–300 CE","जगतग्राम में राजा शीलवर्मन के चार अश्वमेध यज्ञ","King Shilavarman performs four Ashvamedhas at Jagatgram"],
+["7वीं सदी","7th century","चीनी यात्री ह्वेनसांग का वर्णन: ब्रह्मपुर, स्रुघ्न, गोविषाण","Xuanzang describes Brahmapura, Srughna and Govishana"]]},
+{"id":"katyuri","hi":"कत्यूरी (कार्तिकेयपुर)","en":"Katyuri (Kartikeyapura)","color":"#b45309","link":"/history/kartikeyapur-katyuri/","items":[
+["लगभग 700 ई.","c. 700","कार्तिकेयपुर राजवंश: मध्य हिमालय में पहली राजनीतिक एकता","Kartikeyapura dynasty unites the central Himalaya for the first time"],
+["लगभग 1050 ई.","c. 1050","केंद्रीय सत्ता का पतन, कई कत्यूरी शाखाएँ बनीं","Central power breaks into several Katyuri branches"]]},
+{"id":"parmar","hi":"परमार (गढ़वाल) और चंद (कुमाऊँ)","en":"Parmar (Garhwal) and Chand (Kumaon)","color":"#15803d","link":"/history/parmar-dynasty/","items":[
+["688 या 888 ई.","688 or 888","कनकपाल ने चाँदपुर गढ़ी में परमार वंश की नींव रखी (तिथि विवादित)","Kanakpal founds the Parmar line at Chandpur Garhi (date disputed)"],
+["लगभग 1020 से 1025","c. 1020–1025","सोमचंद ने चंपावत में चंद वंश की स्थापना की","Som Chand founds the Chand dynasty at Champawat"],
+["लगभग 1506 से 1517","c. 1506–1517","अजयपाल ने 52 गढ़ों को जोड़ा, राजधानी देवलगढ़ फिर श्रीनगर","Ajaypal unites 52 forts; capital Devalgarh, then Srinagar"],
+["लगभग 1563","c. 1563","बालो कल्याणचंद ने अल्मोड़ा को राजधानी बनाया","Balo Kalyan Chand makes Almora the capital"],
+["लगभग 1635 से 1640","c. 1635–1640","रानी कर्णावती ने मुगल सेना को हराया","Rani Karnavati defeats a Mughal army"],
+["1688","1688","फतेहशाह और गुरु गोविंद सिंह के बीच भंगाणी का युद्ध","Battle of Bhangani between Fateh Shah and Guru Gobind Singh"]]},
+{"id":"gorkha","hi":"गोरखा शासन","en":"Gorkha Rule","color":"#b91c1c","link":"/history/gorkha-rule/","items":[
+["1790","1790","कुमाऊँ पर गोरखा अधिकार, चंद शासन समाप्त","Gorkhas take Kumaon; Chand rule ends"],
+["14 मई 1804","14 May 1804","खुड़बुड़ा के युद्ध में प्रद्युम्नशाह शहीद, गढ़वाल पर गोरखा अधिकार","Pradyumna Shah falls at Khurbura; Gorkhas take Garhwal"],
+["अक्टूबर से नवंबर 1814","Oct–Nov 1814","खलंगा (नालापानी) का युद्ध","Battle of Khalanga (Nalapani)"]]},
+{"id":"british","hi":"ब्रिटिश काल और टिहरी रियासत","en":"British Rule and Tehri State","color":"#1d4ed8","link":"/history/british-rule/","items":[
+["1815 से 1816","1815–1816","कुमाऊँ में कंपनी शासन, सुगौली की संधि, टिहरी रियासत की राजधानी बनी","Company rule in Kumaon, Treaty of Sugauli, Tehri becomes a princely capital"],
+["1819","1819","ट्रेल ने पटवारी के 9 पद बनाए","Traill creates nine Patwari posts"],
+["14 जनवरी 1921","14 January 1921","बागेश्वर: कुली बेगार के रजिस्टर सरयू में बहाए गए","Coolie-begar registers thrown into the Saryu at Bageshwar"],
+["23 अप्रैल 1930","23 April 1930","पेशावर कांड: चंद्र सिंह गढ़वाली","Peshawar incident: Chandra Singh Garhwali"],
+["30 मई 1930","30 May 1930","तिलाड़ी कांड (रवाईं, टिहरी रियासत)","Tilari firing (Rawain, Tehri State)"],
+["25 जुलाई 1944","25 July 1944","84 दिन के अनशन के बाद श्रीदेव सुमन का बलिदान","Sridev Suman dies after an 84-day fast"],
+["1 अगस्त 1949","1 August 1949","टिहरी रियासत का भारत में विलय","Tehri State merges with India"]]},
+{"id":"rajya","hi":"राज्य आंदोलन और उत्तराखंड","en":"Statehood Movement and Uttarakhand","color":"#7c3aed","link":"/history/statehood-movement/","items":[
+["26 मार्च 1974","26 March 1974","रैणी (चमोली) में गौरा देवी और चिपको आंदोलन","Gaura Devi and the Chipko movement at Reni (Chamoli)"],
+["24 से 25 जुलाई 1979","24–25 July 1979","मसूरी में उत्तराखंड क्रांति दल बना","Uttarakhand Kranti Dal formed at Mussoorie"],
+["1994","1994","खटीमा, मसूरी और रामपुर तिराहा गोलीकांड","Khatima, Mussoorie and Rampur Tiraha firings"],
+["9 नवंबर 2000","9 November 2000","उत्तरांचल भारत का 27वाँ राज्य बना","Uttaranchal becomes India's 27th state"],
+["1 जनवरी 2007","1 January 2007","राज्य का नाम उत्तराखंड हुआ","The state is renamed Uttarakhand"],
+["8 जून 2020","8 June 2020","गैरसैंण (भराड़ीसैंण) ग्रीष्मकालीन राजधानी अधिसूचित","Gairsain (Bhararisain) notified as summer capital"]]}]}

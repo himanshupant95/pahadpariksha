@@ -13,7 +13,7 @@ export default defineConfig({
   build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404') && !page.includes('/search/') && !THIN.has(page) && !MOVED.has(page),
+      filter: (page) => !page.includes('/404') && !page.includes('/search/') && !page.includes('/embed/') && !THIN.has(page) && !MOVED.has(page),
       // the daily current-affairs page changes every night: tell crawlers when
       serialize: (item) => (item.url === 'https://pahadpariksha.in/current-affairs/' && digestUpdated ? { ...item, lastmod: digestUpdated, changefreq: 'daily' } : item),
     }),

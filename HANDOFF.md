@@ -559,3 +559,11 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Done 17 Dec: UKSSSC letter 3011 (16 Dec 2026) cut सचिवालय रक्षक in Advt 84 from 54 to 44 posts (total 1694 → 1684). Constable page, homepage and bot menu corrected.
 - After 27 Dec the Lower PCS page shows an answer-key box (phase LPCS = over). Never delete or redirect the Lower PCS pages: chapters, mocks and the hub serve the next cycle. New official dates must be added by hand.
 - Not included: Search Console clicks (needs an API key from the owner). UKPSC notices still need the browser import. Next steps agreed: Dates tab, current-affairs tab, reels tab.
+
+## 2026-12-17: linkable assets (maps, posters, open data)
+- Hub `/resources/`. Pages: `/gk/uttarakhand-blank-map/`, `/gk/uttarakhand-interactive-map/`, `/gk/uttarakhand-river-map/`, `/gk/uttarakhand-history-timeline/`, `/gk/uttarakhand-district-data/`. Iframe page `/embed/uttarakhand-map/` (noindex, not in the sitemap; never remove it, other sites may use it).
+- Files: `public/maps/kit/` (hi + en). Rebuild from `scripts/maps`: `python3 kit.py && python3 timeline.py && bash kit_export.sh && python3 kit_og.py` (map data folder `/home/claude/mapdata`, see the `map-data` branch). Text of the timeline: `src/data/timeline.json` (poster and page share it; the count 29 is typed in the page description, hub and GK index).
+- Open data: `src/lib/district-data.ts` joins census.ts + districts.ts + uk-map.json and feeds the map, the table and `/data/uttarakhand-districts.{csv,json,geojson}`. Change a fact there and all of them change. Keep the file names stable.
+- Licence of these assets: CC BY 4.0. Embed credit uses only the brand name (no keyword anchors, Google's widget-link rule).
+- `<table class="keep">` stays a table on phones (no card stacking).
+- Fixed: the live river maps and atlas showed Girthi/upper Dhauliganga (Chamoli) and the small Kali Rau near Almora in the Kali system; the rivers chapter said Nayar joins the Alaknanda (it joins the Ganga at Vyasghat).

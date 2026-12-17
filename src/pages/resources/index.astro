@@ -1,0 +1,58 @@
+---
+import Article from '../../layouts/Article.astro';
+const items = [
+  { href: '/gk/uttarakhand-blank-map/', img: 'uttarakhand-districts-blank-hi', t: 'रिक्त मानचित्र किट', d: 'राज्य की रूपरेखा, 13 ज़िले और 14 नदियाँ, उत्तर सहित। A4 PDF, PNG, SVG' },
+  { href: '/gk/uttarakhand-river-map/', img: 'uttarakhand-river-map-hi', t: 'नदी मानचित्र पोस्टर', d: 'नदियों का उद्गम, संगम और पंच प्रयाग। A3 PDF, JPG' },
+  { href: '/gk/uttarakhand-history-timeline/', img: 'uttarakhand-history-timeline-hi', t: 'इतिहास समयरेखा पोस्टर', d: 'पाषाण काल से 2020 तक 29 घटनाएँ। A3 PDF, JPG' },
+];
+const more = [
+  ['/gk/uttarakhand-interactive-map/', 'इंटरैक्टिव मानचित्र', '13 ज़िलों के आँकड़े और "ज़िला पहचानो" खेल। वेबसाइट पर लगाने का कोड भी'],
+  ['/gk/uttarakhand-district-data/', 'ज़िलों का डेटा', 'CSV, JSON और GeoJSON, जनगणना 2011'],
+  ['/gk/uttarakhand-maps/', 'राजनीतिक और भौतिक मानचित्र', 'HD चित्र और PDF'],
+  ['/gk/uttarakhand-gk-pdf/', 'उत्तराखंड GK PDF', '733 प्रश्न और उत्तर'],
+  ['/current-affairs/abhyas/', 'करेंट अफेयर्स PDF', 'हर महीने की PDF और टेस्ट'],
+  ['/tools/nali-calculator/', 'नाली कैलकुलेटर', 'नाली, मुट्ठी और बीघा को एकड़ या हेक्टेयर में बदलिए'],
+];
+const faq = [
+  { q: 'क्या अनुमति लेनी होगी?', a: 'नहीं। मानचित्र किट, पोस्टर और ज़िलों का डेटा CC BY 4.0 में हैं। केवल "पहाड़ परीक्षा, pahadpariksha.in" लिखना काफ़ी है।' },
+  { q: 'क्या मानचित्र में बदलाव कर सकते हैं?', a: 'हाँ। SVG फ़ाइल को Inkscape, Illustrator या Canva में खोलकर रंग और नाम बदल सकते हैं। बताइए कि बदलाव आपने किया है।' },
+  { q: 'क्या विकिपीडिया या किताब में उपयोग कर सकते हैं?', a: 'हाँ। CC BY 4.0 दोनों में मान्य है। स्रोत में इस वेबसाइट के साथ मानचित्र पर लिखे मूल स्रोत भी दीजिए।' },
+];
+const list = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'उत्तराखंड: मुफ़्त मानचित्र, पोस्टर और डेटा', url: 'https://pahadpariksha.in/resources/', inLanguage: 'hi-IN', mainEntity: { '@type': 'ItemList', itemListElement: [...items.map((i) => [i.href, i.t]), ...more].map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x[1], url: 'https://pahadpariksha.in' + x[0] })) } };
+---
+<Article
+  title="उत्तराखंड के मुफ़्त मानचित्र, पोस्टर और डेटा"
+  description="शिक्षकों, छात्रों, पत्रकारों और वेबसाइटों के लिए: उत्तराखंड के रिक्त मानचित्र, नदी और इतिहास पोस्टर, इंटरैक्टिव मानचित्र और ज़िलों का डेटा। सब मुफ़्त।"
+  breadcrumbs={[]}
+  published="2026-12-17"
+  image="/maps/kit/og-resources.jpg"
+  imageAlt="उत्तराखंड के मुफ़्त मानचित्र और पोस्टर"
+  hideHero={true}
+  faq={faq}
+>
+  <h2 id="print">प्रिंट के लिए</h2>
+  <div class="cards">
+    {items.map((i, n) => <a href={i.href}><img src={`/maps/kit/${i.img}-800.webp`} width="600" height="849" alt="" loading={n ? 'lazy' : 'eager'} /><strong>{i.t}</strong><span>{i.d}</span></a>)}
+  </div>
+
+  <h2 id="aur">मानचित्र, डेटा और PDF</h2>
+  <ul class="more">{more.map(([h, t, d]) => <li><a href={h}>{t}</a><span>{d}</span></li>)}</ul>
+
+  <h2 id="shart">उपयोग कैसे करें</h2>
+  <ul>
+    <li><strong>कक्षा और कोचिंग:</strong> जितनी चाहें उतनी प्रतियाँ छापिए।</li>
+    <li><strong>वेबसाइट और ब्लॉग:</strong> हर पेज पर तैयार कोड है। कॉपी करके चिपकाइए।</li>
+    <li><strong>किताब, समाचार और शोध:</strong> साथ में लिखिए: "स्रोत: पहाड़ परीक्षा, pahadpariksha.in (CC BY 4.0)"।</li>
+  </ul>
+  <p>तथ्य किताबों, गज़ेटियर और सरकारी स्रोतों से जाँचे जाते हैं: <a href="/methodology/">हमारा तरीका</a>। किसी और मानचित्र या डेटा की ज़रूरत हो तो <a href="/contact/">लिखिए</a>।</p>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(list)} />
+</Article>
+
+<style>
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+  .cards a { display: flex; flex-direction: column; background: #fff; border: 1px solid #d9e5e0; border-radius: 16px; overflow: hidden; text-decoration: none; color: #142019; padding-bottom: 14px; }
+  .cards a:hover { border-color: #0f3b2c; }
+  .cards img { width: 100%; height: 260px; object-fit: cover; object-position: top; border-bottom: 1px solid #e3ece8; }
+  .cards strong { margin: 12px 14px 4px; font-size: 1.15rem; color: #0f3b2c; } .cards span { margin: 0 14px; line-height: 1.65; color: #334155; }
+  .more { list-style: none; padding: 0; } .more li { padding: 10px 0; border-bottom: 1px solid #e3ece8; display: grid; } .more a { font-weight: 700; } .more span { color: #334155; }
+</style>

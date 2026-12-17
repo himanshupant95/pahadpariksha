@@ -160,6 +160,7 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
             <li><a href="/quiz/">Practice Quiz <span>· क्विज़</span></a></li>
             <li><a href="/mock-test/">Mock Tests <span>· मॉक टेस्ट</span></a></li>
             <li><a href="/pyq/">Previous Papers <span>· पिछले प्रश्न</span></a></li>
+            <li><a href="/resources/">Free Maps &amp; Data <span>· मानचित्र और डेटा</span></a></li>
           </ul>
         </div>
         <div>
@@ -187,7 +188,7 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
       // phones: tables with 3+ columns become labelled cards; keep the active menu item in view
       document.querySelectorAll('main table').forEach(function (t) {
         var heads = t.querySelectorAll('thead th');
-        if (heads.length < 3) return;
+        if (heads.length < 3 || t.classList.contains('keep')) return;
         var labels = Array.prototype.map.call(heads, function (h) { return h.textContent.trim(); });
         t.querySelectorAll('tbody tr').forEach(function (tr) {
           Array.prototype.forEach.call(tr.children, function (td, i) { if (labels[i]) td.setAttribute('data-label', labels[i]); });

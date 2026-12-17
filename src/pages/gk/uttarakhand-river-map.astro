@@ -1,0 +1,65 @@
+---
+import Article from '../../layouts/Article.astro';
+import PrintSheet from '../../components/PrintSheet.astro';
+import EmbedCode from '../../components/EmbedCode.astro';
+import { imageLd, imgEmbed, ld } from '../../lib/asset-schema';
+import rivers from '../../data/uk-rivers.json';
+const P = '/gk/uttarakhand-river-map/';
+const SYS: [string, string][] = [['yam', 'यमुना तंत्र'], ['bha', 'भागीरथी तंत्र'], ['ala', 'अलकनंदा तंत्र'], ['gan', 'गंगा (देवप्रयाग के बाद)'], ['ram', 'रामगंगा और कोसी'], ['kal', 'काली (शारदा) तंत्र']];
+const prayag = [['विष्णुप्रयाग', 'धौलीगंगा'], ['नंदप्रयाग', 'नंदाकिनी'], ['कर्णप्रयाग', 'पिंडर'], ['रुद्रप्रयाग', 'मंदाकिनी'], ['देवप्रयाग', 'भागीरथी']];
+const faq = [
+  { q: 'गंगा नदी का नाम कहाँ से शुरू होता है?', a: 'देवप्रयाग से, जहाँ भागीरथी और अलकनंदा मिलती हैं।' },
+  { q: 'पंच प्रयाग किस नदी पर हैं?', a: 'पाँचों अलकनंदा पर हैं। ऊपर से नीचे: विष्णुप्रयाग, नंदप्रयाग, कर्णप्रयाग, रुद्रप्रयाग, देवप्रयाग।' },
+  { q: 'भारत और नेपाल की सीमा कौन सी नदी बनाती है?', a: 'काली नदी। टनकपुर से आगे यही शारदा कहलाती है।' },
+  { q: 'सरयू काली नदी में कहाँ मिलती है?', a: 'पंचेश्वर में। गोरी गंगा इससे ऊपर जौलजीबी में काली से मिलती है।' },
+];
+const imgs = [imageLd('uttarakhand-river-map-hi', 'उत्तराखंड का नदी मानचित्र', 'उत्तराखंड की 14 प्रमुख नदियाँ, छह नदी तंत्र और पंच प्रयाग', P, 'jpg'), imageLd('uttarakhand-river-map-en', 'Uttarakhand River Map', '14 major rivers of Uttarakhand with sources, confluences and the Panch Prayag', P, 'jpg')];
+---
+<Article
+  title="Uttarakhand River Map PDF: उत्तराखंड का नदी मानचित्र"
+  description="उत्तराखंड का नदी मानचित्र PDF में: यमुना, भागीरथी, अलकनंदा, रामगंगा, कोसी, सरयू और काली। 14 नदियों का उद्गम, संगम और पंच प्रयाग। A3 पोस्टर मुफ़्त।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }, { name: 'मानचित्र', href: '/gk/uttarakhand-maps/' }]}
+  published="2026-12-17"
+  image="/maps/kit/og-rivers.jpg"
+  imageAlt="उत्तराखंड का नदी मानचित्र"
+  hideHero={true}
+  faq={faq}
+>
+  <PrintSheet file="uttarakhand-river-map" title="उत्तराखंड का नदी तंत्र: A3 पोस्टर" alt="उत्तराखंड का नदी मानचित्र: यमुना, भागीरथी, अलकनंदा, रामगंगा-कोसी और काली नदी तंत्र, पंच प्रयाग और उद्गम की तालिका" ext="jpg" eager big />
+  <p>A4 पर भी साफ़ छपता है। नदियों के नाम ख़ुद भरने हों तो <a href="/gk/uttarakhand-blank-map/">14 नदियों का रिक्त मानचित्र</a> लीजिए।</p>
+
+  <h2 id="talika">14 प्रमुख नदियाँ: उद्गम और संगम</h2>
+  {SYS.map(([k, t]) => <><h3>{t}</h3><div class="table-wrap"><table class="keep">
+    <thead><tr><th>नदी</th><th>उद्गम</th><th>कहाँ मिलती है</th></tr></thead>
+    <tbody>{rivers.filter((r) => r.sys === k).map((r) => <tr><td><strong>{r.hi}</strong></td><td>{r.src}</td><td>{r.to}</td></tr>)}</tbody>
+  </table></div></>)}
+
+  <h2 id="prayag">पंच प्रयाग (ऊपर से नीचे)</h2>
+  <div class="table-wrap"><table class="keep">
+    <thead><tr><th>प्रयाग</th><th>अलकनंदा में कौन मिलती है</th></tr></thead>
+    <tbody>{prayag.map(([a, b]) => <tr><td><strong>{a}</strong></td><td>{b}</td></tr>)}</tbody>
+  </table></div>
+  <p>सहायक नदियाँ, बाँध और परीक्षा के प्रश्न: <a href="/geography/rivers-drainage/">नदियाँ और अपवाह तंत्र</a>।</p>
+
+  <h2 id="embed">अपनी वेबसाइट पर लगाइए</h2>
+  <EmbedCode id="emb-river" code={imgEmbed('uttarakhand-river-map-hi', P, 'उत्तराखंड का नदी मानचित्र')} />
+
+  <h2 id="srot">स्रोत और उपयोग की शर्त</h2>
+  <ul>
+    <li>ज़िला सीमाएँ: <a href="https://github.com/datameet/maps" target="_blank" rel="noopener nofollow">जनगणना 2011, DataMeet</a> (CC BY 4.0)। 2011 के बाद के छोटे प्रशासनिक बदलाव इनमें नहीं हैं। मानचित्र पढ़ाई के लिए है, कानूनी या सर्वेक्षण दस्तावेज़ नहीं।</li>
+    <li>नदियाँ: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">© OpenStreetMap contributors</a> (ODbL)। उद्गम और संगम के तथ्य <a href="/geography/rivers-drainage/">नदियों वाले अध्याय</a> से, जहाँ हर तथ्य का स्रोत दिया है।</li>
+    <li>ऊँचाई की छाया: NASA SRTM।</li>
+    <li>पढ़ाई, कक्षा, कोचिंग, किताब और वेबसाइट, हर जगह मुफ़्त उपयोग कर सकते हैं (<a href="https://creativecommons.org/licenses/by/4.0/deed.hi" target="_blank" rel="noopener nofollow">CC BY 4.0</a>)। साथ में "पहाड़ परीक्षा, pahadpariksha.in" लिखिए।</li>
+  </ul>
+  {imgs.map((x) => <script type="application/ld+json" is:inline set:html={ld(x)} />)}
+</Article>
+
+<style>
+  .sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin: 0 0 1.4em; }
+  .dl { display: flex; flex-wrap: wrap; gap: 10px; margin: .6rem 0 1.2rem; }
+  .btn-ghost { background: #fff; color: var(--green-2); border: 2px solid var(--green-2); padding: 8px 16px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+  .keep { width: 100%; display: table; } .keep :global(td:first-child) { white-space: nowrap; }
+  @media (max-width: 600px) { .keep { font-size: .93rem; } .keep :global(th), .keep :global(td) { padding: 8px 9px; } }
+  .tl b { color: var(--c); } .tl tr > :first-child { white-space: nowrap; }
+</style>

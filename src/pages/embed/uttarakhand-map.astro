@@ -1,0 +1,20 @@
+---
+// Minimal page for iframes on other websites (noindex, not in the sitemap). Main page: /gk/uttarakhand-interactive-map/
+import UkMap from '../../components/UkMap.astro';
+const main = 'https://pahadpariksha.in/gk/uttarakhand-interactive-map/';
+---
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>उत्तराखंड का इंटरैक्टिव मानचित्र</title><meta name="robots" content="noindex" /><link rel="canonical" href={main} />
+  </head>
+  <body>
+    <UkMap embed />
+    <p class="by"><a href={main} target="_blank" rel="noopener">पहाड़ परीक्षा</a> <span>आँकड़े: जनगणना 2011. सीमाएँ: DataMeet (CC BY 4.0)</span></p>
+  </body>
+</html>
+<style is:global>
+  body { margin: 0; font: 16px/1.6 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', system-ui, sans-serif; color: #142019; background: #fff; }
+  .by { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 0; padding: 8px 12px 12px; font-size: 13px; color: #475569; } .by a { font-weight: 700; color: #0f3b2c; font-size: 15px; }
+</style>

@@ -1,0 +1,61 @@
+---
+import Article from '../../layouts/Article.astro';
+import UkMap from '../../components/UkMap.astro';
+import EmbedCode from '../../components/EmbedCode.astro';
+import { ROWS } from '../../lib/district-data';
+const f = (x: number) => x.toLocaleString('en-IN');
+const top = (k: 'area' | 'pop' | 'density' | 'lit' | 'sr' | 'gr') => [...ROWS].sort((a, b) => b[k] - a[k]);
+const rec = [
+  ['क्षेत्रफल', 'area', (v: number) => `${f(v)} वर्ग किमी`], ['जनसंख्या', 'pop', f], ['जनघनत्व', 'density', (v: number) => `${f(v)} प्रति वर्ग किमी`],
+  ['साक्षरता', 'lit', (v: number) => `${v.toFixed(2)}%`], ['लिंगानुपात', 'sr', f], ['दशकीय वृद्धि', 'gr', (v: number) => `${v.toFixed(2)}%`],
+] as [string, 'area', (v: number) => string][];
+const faq = [
+  { q: 'उत्तराखंड का सबसे बड़ा और सबसे छोटा ज़िला कौन सा है?', a: `क्षेत्रफल में सबसे बड़ा ${top('area')[0].hi} (${f(top('area')[0].area)} वर्ग किमी) और सबसे छोटा ${top('area')[12].hi} (${f(top('area')[12].area)} वर्ग किमी) है (जनगणना 2011)।` },
+  { q: 'किन ज़िलों की जनसंख्या 2001 से 2011 के बीच घटी?', a: 'पौड़ी गढ़वाल (-1.41%) और अल्मोड़ा (-1.28%) की। मानचित्र में "दशकीय वृद्धि" चुनने पर ये दोनों अलग रंग में दिखते हैं।' },
+  { q: 'क्या यह मानचित्र अपनी वेबसाइट पर लगा सकते हैं?', a: 'हाँ, मुफ़्त। पेज पर दिया गया कोड कॉपी करके अपनी वेबसाइट या ब्लॉग के HTML में चिपका दीजिए।' },
+  { q: 'आँकड़े किस वर्ष के हैं?', a: 'जनगणना 2011 के अंतिम आँकड़े हैं। नई जनगणना के ज़िलेवार अंतिम आँकड़े आने तक परीक्षाओं में यही पूछे जाते हैं।' },
+];
+const code = `<iframe src="https://pahadpariksha.in/embed/uttarakhand-map/" title="उत्तराखंड का इंटरैक्टिव मानचित्र" width="100%" height="980" style="border:1px solid #d9e5e0;border-radius:12px" loading="lazy"></iframe>\n<p>मानचित्र: <a href="https://pahadpariksha.in/gk/uttarakhand-interactive-map/">पहाड़ परीक्षा</a></p>`;
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'उत्तराखंड का इंटरैक्टिव मानचित्र', alternateName: 'Uttarakhand Interactive District Map', url: 'https://pahadpariksha.in/gk/uttarakhand-interactive-map/', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', inLanguage: 'hi-IN', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, publisher: { '@type': 'Organization', name: 'Pahad Pariksha', url: 'https://pahadpariksha.in/' } };
+---
+<Article
+  title="उत्तराखंड का इंटरैक्टिव मानचित्र: 13 ज़िले"
+  description="उत्तराखंड के 13 ज़िलों का इंटरैक्टिव मानचित्र: टैप करके मुख्यालय, जनसंख्या, घनत्व, साक्षरता और रैंक देखिए, फिर ज़िला पहचानो खेल से अभ्यास कीजिए।"
+  breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }, { name: 'मानचित्र', href: '/gk/uttarakhand-maps/' }]}
+  published="2026-12-17"
+  image="/maps/kit/og-interactive.jpg"
+  imageAlt="उत्तराखंड का इंटरैक्टिव मानचित्र"
+  hideHero={true}
+  faq={faq}
+>
+  <UkMap />
+
+  <h2 id="record">सबसे ज़्यादा और सबसे कम</h2>
+  <div class="table-wrap"><table class="keep">
+    <thead><tr><th>आँकड़ा (2011)</th><th>सबसे ज़्यादा</th><th>सबसे कम</th></tr></thead>
+    <tbody>{rec.map(([t, k, g]) => { const s = top(k); return <tr><td><strong>{t}</strong></td><td><a href={`/gk/districts/${s[0].slug}/`}>{s[0].hi}</a> ({g(s[0][k])})</td><td><a href={`/gk/districts/${s[12].slug}/`}>{s[12].hi}</a> ({g(s[12][k])})</td></tr>; })}</tbody>
+  </table></div>
+  <p>सभी 13 ज़िलों का क्रम: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>। काग़ज़ पर अभ्यास: <a href="/gk/uttarakhand-blank-map/">रिक्त मानचित्र PDF</a>।</p>
+
+  <h2 id="embed">अपनी वेबसाइट पर लगाइए</h2>
+  <p>स्कूल, कोचिंग, ब्लॉग और समाचार वेबसाइट इसे मुफ़्त लगा सकते हैं।</p>
+  <EmbedCode id="emb-map" code={code} />
+
+  <h2 id="srot">स्रोत और उपयोग की शर्त</h2>
+  <ul>
+    <li>ज़िला सीमाएँ: <a href="https://github.com/datameet/maps" target="_blank" rel="noopener nofollow">जनगणना 2011, DataMeet</a> (CC BY 4.0)। 2011 के बाद के छोटे प्रशासनिक बदलाव इनमें नहीं हैं। मानचित्र पढ़ाई के लिए है, कानूनी या सर्वेक्षण दस्तावेज़ नहीं।</li>
+    <li>आँकड़े: जनगणना 2011 (अंतिम)। जनघनत्व इन्हीं आँकड़ों से निकाला गया है। पूरी तालिका: <a href="/gk/uttarakhand-district-data/">ज़िलों का डेटा (CSV, JSON, GeoJSON)</a>।</li>
+    <li>पढ़ाई, कक्षा, कोचिंग, किताब और वेबसाइट, हर जगह मुफ़्त उपयोग कर सकते हैं (<a href="https://creativecommons.org/licenses/by/4.0/deed.hi" target="_blank" rel="noopener nofollow">CC BY 4.0</a>)। साथ में "पहाड़ परीक्षा, pahadpariksha.in" लिखिए।</li>
+  </ul>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(app)} />
+</Article>
+
+<style>
+  .sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin: 0 0 1.4em; }
+  .dl { display: flex; flex-wrap: wrap; gap: 10px; margin: .6rem 0 1.2rem; }
+  .btn-ghost { background: #fff; color: var(--green-2); border: 2px solid var(--green-2); padding: 8px 16px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+  .keep { width: 100%; display: table; } .keep :global(td:first-child) { white-space: nowrap; }
+  @media (max-width: 600px) { .keep { font-size: .93rem; } .keep :global(th), .keep :global(td) { padding: 8px 9px; } }
+  .tl b { color: var(--c); } .tl tr > :first-child { white-space: nowrap; }
+</style>

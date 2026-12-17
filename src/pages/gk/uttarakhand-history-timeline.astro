@@ -1,0 +1,60 @@
+---
+import Article from '../../layouts/Article.astro';
+import PrintSheet from '../../components/PrintSheet.astro';
+import EmbedCode from '../../components/EmbedCode.astro';
+import { imageLd, imgEmbed, ld } from '../../lib/asset-schema';
+import T from '../../data/timeline.json';
+const P = '/gk/uttarakhand-history-timeline/';
+const n = T.eras.reduce((s, e) => s + e.items.length, 0);
+const LINK: Record<string, string> = { prag: 'प्राचीन उत्तराखंड', katyuri: 'कार्तिकेयपुर और कत्यूरी', parmar: 'परमार वंश', gorkha: 'गोरखा शासन', british: 'ब्रिटिश शासन', rajya: 'राज्य आंदोलन' };
+const faq = [
+  { q: 'उत्तराखंड के इतिहास में राजवंशों का क्रम क्या है?', a: 'कुणिंद, फिर कार्तिकेयपुर (कत्यूरी), उसके बाद गढ़वाल में परमार और कुमाऊँ में चंद। फिर गोरखा शासन (कुमाऊँ 1790, गढ़वाल 1804) और 1815 से ब्रिटिश शासन तथा टिहरी रियासत।' },
+  { q: 'गोरखाओं ने कुमाऊँ और गढ़वाल पर कब अधिकार किया?', a: 'कुमाऊँ पर 1790 में और गढ़वाल पर 14 मई 1804 के खुड़बुड़ा युद्ध के बाद।' },
+  { q: 'टिहरी रियासत भारत में कब मिली?', a: '1 अगस्त 1949 को।' },
+  { q: 'उत्तराखंड राज्य कब बना?', a: '9 नवंबर 2000 को, भारत के 27वें राज्य के रूप में। तब नाम उत्तरांचल था, जो 1 जनवरी 2007 से उत्तराखंड हुआ।' },
+];
+const imgs = [imageLd('uttarakhand-history-timeline-hi', 'उत्तराखंड इतिहास समयरेखा', 'पाषाण काल से 2020 तक उत्तराखंड के इतिहास की मुख्य घटनाएँ', P, 'jpg'), imageLd('uttarakhand-history-timeline-en', 'Uttarakhand History Timeline', 'Key events in the history of Uttarakhand from the Stone Age to 2020', P, 'jpg')];
+---
+<Article
+  title="Uttarakhand History Timeline: इतिहास एक पन्ने पर (PDF)"
+  description="उत्तराखंड के इतिहास की समयरेखा: कुणिंद, कत्यूरी, परमार, चंद, गोरखा, ब्रिटिश काल और राज्य आंदोलन। 29 तिथियाँ, A3 पोस्टर PDF हिंदी और अंग्रेज़ी में।"
+  breadcrumbs={[{ name: 'उत्तराखंड का इतिहास', href: '/history/' }]}
+  published="2026-12-17"
+  image="/maps/kit/og-timeline.jpg"
+  imageAlt="उत्तराखंड के इतिहास की समयरेखा"
+  hideHero={true}
+  faq={faq}
+>
+  <PrintSheet file="uttarakhand-history-timeline" title="उत्तराखंड का इतिहास: A3 पोस्टर" alt="उत्तराखंड के इतिहास की समयरेखा: प्राचीन काल, कत्यूरी, परमार और चंद, गोरखा, ब्रिटिश काल, राज्य आंदोलन" ext="jpg" eager big />
+
+  <h2 id="samayrekha">{n} मुख्य घटनाएँ, क्रम से</h2>
+  {T.eras.map((e) => <section class="tl" style={`--c:${e.color}`}><h3>{e.hi}</h3><div class="table-wrap"><table>
+    <thead><tr><th>कब</th><th>क्या हुआ</th></tr></thead>
+    <tbody>{e.items.map((x) => <tr><td><b>{x[0]}</b></td><td>{x[2]}</td></tr>)}</tbody>
+  </table></div><p>विस्तार से: <a href={e.link}>{LINK[e.id]}</a></p></section>)}
+
+  <h2 id="vivad">जिन तिथियों पर मतभेद है</h2>
+  <ul>
+    <li><strong>परमार वंश की स्थापना:</strong> कहीं 688 ई., कहीं 888 ई. मिलता है। विकल्प में जो एक दिया हो, वही चुनिए।</li>
+    <li><strong>चंद वंश की स्थापना:</strong> सोमचंद का समय अलग पुस्तकों में अलग है। यहाँ लगभग 1020 से 1025 लिया गया है।</li>
+    <li><strong>"लगभग" वाली तिथियाँ:</strong> शिलालेख, सिक्के या यात्रा-वर्णन से निकाला गया अनुमान हैं, निश्चित वर्ष नहीं।</li>
+  </ul>
+
+  <h2 id="embed">अपनी वेबसाइट पर लगाइए</h2>
+  <EmbedCode id="emb-tl" code={imgEmbed('uttarakhand-history-timeline-hi', P, 'उत्तराखंड के इतिहास की समयरेखा')} />
+
+  <h2 id="srot">स्रोत और उपयोग की शर्त</h2>
+  <ul>
+    <li>हर तिथि <a href="/history/">इतिहास शृंखला</a> के उस अध्याय से है जिसका लिंक ऊपर दिया है। अभिलेख, गज़ेटियर और पुस्तकों की सूची हर अध्याय के अंत में है। जाँच का तरीका: <a href="/methodology/">हम सामग्री कैसे जाँचते हैं</a>।</li>
+    <li>पढ़ाई, कक्षा, कोचिंग, किताब और वेबसाइट, हर जगह मुफ़्त उपयोग कर सकते हैं (<a href="https://creativecommons.org/licenses/by/4.0/deed.hi" target="_blank" rel="noopener nofollow">CC BY 4.0</a>)। साथ में "पहाड़ परीक्षा, pahadpariksha.in" लिखिए।</li>
+  </ul>
+  {imgs.map((x) => <script type="application/ld+json" is:inline set:html={ld(x)} />)}
+</Article>
+
+<style>
+  .sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin: 0 0 1.4em; }
+  .dl { display: flex; flex-wrap: wrap; gap: 10px; margin: .6rem 0 1.2rem; }
+  .btn-ghost { background: #fff; color: var(--green-2); border: 2px solid var(--green-2); padding: 8px 16px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+  .tl b { color: var(--c); } .tl tr > :first-child { white-space: nowrap; }
+</style>
