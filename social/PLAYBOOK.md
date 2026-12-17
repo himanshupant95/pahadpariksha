@@ -75,7 +75,7 @@ Keep it, but slow: 2 answers a week, never more than 2–3 in a day. Real questi
 6. Darwan Singh Negi, Victoria Cross, Festubert 1914
 7. Indramani Badoni: 24 December, his birthday
 
-Simple format: `shorts/panch-prayag.mp4` is already made. Check whether it has been posted.
+Simple format: no ready-made video left (पंच प्रयाग used 17/18 Dec). Make the next one with `make_list_card.py`.
 
 ## Automation (discussed, not built)
 
