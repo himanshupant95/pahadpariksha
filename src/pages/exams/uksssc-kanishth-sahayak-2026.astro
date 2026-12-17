@@ -1,13 +1,15 @@
 ---
 import Base from '../../layouts/Base.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
+import { phase } from '../../lib/phase';
+const over = phase('78') === 'over';
 // Two separate recruitments share the name "कनिष्ठ सहायक". Sources: UKSSSC notices (Advt 78 admit-card notice 11 Dec 2026,
 // Advt 80 postponement notice 4 Nov 2026). Post counts and Advt 80 paper split cross-checked in news reports. Checked 17 Dec 2026.
 const ADMIT78 = 'https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78';
 const NOTICE78 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612111233926644.pdf';
 const NOTICE80 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611041544129192.pdf';
 const faq = [
-  { q: 'उत्तराखंड कनिष्ठ सहायक का पेपर कब है?', a: 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा 20 दिसंबर 2026 को सुबह 11 बजे से दोपहर 1:30 बजे तक है। अलग-अलग विभागों वाली भर्ती (विज्ञापन 80, 553 पद) की 15 नवंबर 2026 वाली परीक्षा स्थगित है और नई तिथि अभी घोषित नहीं हुई है।' },
+  { q: 'उत्तराखंड कनिष्ठ सहायक का पेपर कब है?', a: (over ? 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा की तिथि 20 दिसंबर 2026 थी।' : 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा 20 दिसंबर 2026 को सुबह 11 बजे से दोपहर 1:30 बजे तक है।') + ' अलग-अलग विभागों वाली भर्ती (विज्ञापन 80, 553 पद) की 15 नवंबर 2026 वाली परीक्षा स्थगित है और नई तिथि अभी घोषित नहीं हुई है।' },
   { q: 'कनिष्ठ सहायक विज्ञापन 78 का प्रवेश पत्र कहाँ से डाउनलोड करें?', a: 'आयोग के प्रवेश पत्र पोर्टल admitcard.ukssscrecruitment.in से। प्रवेश पत्र 14 दिसंबर 2026 से उपलब्ध हैं।' },
   { q: 'विज्ञापन 78 और विज्ञापन 80 में क्या अंतर है?', a: 'विज्ञापन 78 उत्तराखंड उच्च न्यायालय के अधीन सिविल और कुटुंब न्यायालयों के पदों के लिए है। विज्ञापन 80 राज्य के अलग-अलग विभागों के इंटरमीडिएट स्तर के 553 समूह ग पदों के लिए है। दोनों की परीक्षा अलग है।' },
   { q: 'कनिष्ठ सहायक विज्ञापन 80 की परीक्षा का पैटर्न क्या है?', a: '100 वस्तुनिष्ठ प्रश्न, 100 अंक और 2 घंटे। सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड का सामान्य ज्ञान 40 अंक। टंकण परीक्षा केवल अर्हकारी है।' },
@@ -45,9 +47,9 @@ const schema = [
   </header>
 
   <section class="apply" id="pravesh-patra" aria-label="प्रवेश पत्र और सूचनाएँ">
-    <p class="ah">प्रवेश पत्र और आधिकारिक सूचनाएँ</p>
+    <p class="ah">{over ? 'आधिकारिक सूचनाएँ' : 'प्रवेश पत्र और आधिकारिक सूचनाएँ'}</p>
     <div class="ab">
-      <a class="btn pri" href={ADMIT78} rel="noopener" target="_blank">विज्ञापन 78 का प्रवेश पत्र<small>admitcard.ukssscrecruitment.in</small></a>
+      {!over && <a class="btn pri" href={ADMIT78} rel="noopener" target="_blank">विज्ञापन 78 का प्रवेश पत्र<small>admitcard.ukssscrecruitment.in</small></a>}
       <a class="btn" href={NOTICE78} rel="noopener" target="_blank">विज्ञापन 78 की सूचना<small>आयोग की PDF, 11 दिसंबर 2026</small></a>
       <a class="btn" href={NOTICE80} rel="noopener" target="_blank">विज्ञापन 80 स्थगन सूचना<small>आयोग की PDF, 4 नवंबर 2026</small></a>
     </div>

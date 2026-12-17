@@ -1,9 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { PAPERS } from '../../data/pyq';
+import { phase, statusLine } from '../../lib/phase';
 import { lssCounts, SI_POSTS, GRAD_POSTS, CONSTABLE_POSTS, UKPSC_CAL, UKPSC_CAL_URL } from '../../data/exams';
 const todayISO = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
 const lc = lssCounts();
+const lpcsOver = phase('LPCS') === 'over', ja78Over = phase('78') === 'over';
 const siTotal = SI_POSTS.reduce((a, p) => a + p[2], 0);
 const gradTotal = GRAD_POSTS.reduce((a, p) => a + p[2], 0);
 const conTotal = CONSTABLE_POSTS.reduce((a, p) => a + p[2], 0);
@@ -18,38 +20,38 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
   <h2>अभी चल रही भर्तियाँ</h2>
   <div class="xcards">
     <a class="xc grad" href="/exams/uksssc-snatak-star-2026/">
-      <small>UKSSSC · विज्ञापन 87/2026 · आवेदन चालू</small>
+      <small>UKSSSC · विज्ञापन 87/2026 · {phase('87') === 'open' ? 'आवेदन चालू' : 'आवेदन बंद'}</small>
       <strong>UKSSSC स्नातक स्तरीय भर्ती 2026</strong>
-      <p>{gradTotal} पद: पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र, सहायक समीक्षा अधिकारी और अन्य · <b>आवेदन चालू, अंतिम तिथि 10 जनवरी 2027</b> · परीक्षा 23 मई 2027 (संभावित)।</p>
+      <p>{gradTotal} पद: पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र, सहायक समीक्षा अधिकारी और अन्य · <b>{statusLine('87')}</b> · परीक्षा 23 मई 2027 (संभावित)।</p>
       <span>पूरी जानकारी और अध्याय →</span>
     </a>
     <a class="xc lpcs" href="/exams/lower-pcs-2026/">
       <small>UKPSC · लोअर PCS 2026</small>
       <strong>लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी</strong>
-      <p>प्रारंभिक परीक्षा <b>27 दिसंबर 2026</b> (प्रवेश पत्र 19 दिसंबर से) · 54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {lc.total} टॉपिक, जिनमें {lc.live} तैयार।</p>
+      <p>{lpcsOver ? <>प्रारंभिक परीक्षा <b>27 दिसंबर 2026</b> को थी</> : <>प्रारंभिक परीक्षा <b>27 दिसंबर 2026</b> (प्रवेश पत्र 19 दिसंबर से)</>} · 54 पद · 150 प्रश्न, 2 घंटे · पाठ्यक्रम की इकाई 5–10 के {lc.total} टॉपिक, जिनमें {lc.live} तैयार।</p>
       <span>तैयारी पेज खोलें →</span>
     </a>
     <a class="xc con" href="/exams/uttarakhand-police-constable/">
-      <small>UKSSSC · विज्ञापन 84/2026 · नया</small>
+      <small>UKSSSC · विज्ञापन 84/2026 · {phase('84') === 'open' ? 'आवेदन चालू' : 'आवेदन बंद'}</small>
       <strong>उत्तराखंड पुलिस कांस्टेबल भर्ती 2026</strong>
-      <p>{conTotal} पद: पुलिस, PAC/IRB, फायरमैन, वन आरक्षी, बंदीरक्षक और अन्य · 12वीं पास · आवेदन 8–30 दिसंबर 2026 · लिखित परीक्षा 4 अप्रैल 2027 (अनंतिम)।</p>
+      <p>{conTotal} पद: पुलिस, PAC/IRB, फायरमैन, वन आरक्षी, बंदीरक्षक और अन्य · 12वीं पास · <b>{statusLine('84')}</b> · लिखित परीक्षा 4 अप्रैल 2027 (अनंतिम)।</p>
       <span>पद, फिजिकल और दौड़ देखें →</span>
     </a>
     <a class="xc si" href="/exams/uttarakhand-police-si/">
-      <small>UKSSSC · विज्ञापन 85/2026</small>
+      <small>UKSSSC · विज्ञापन 85/2026 · {phase('85') === 'open' ? 'आवेदन चालू' : 'आवेदन बंद'}</small>
       <strong>उत्तराखंड पुलिस SI भर्ती 2026</strong>
-      <p>{siTotal} पद · आवेदन 1–31 दिसंबर 2026 · लिखित परीक्षा 18 अप्रैल 2027 (संभावित) · 200 अंक।</p>
+      <p>{siTotal} पद · <b>{statusLine('85')}</b> · लिखित परीक्षा 18 अप्रैल 2027 (संभावित) · 200 अंक।</p>
       <span>पूरी जानकारी देखें →</span>
     </a>
   </div>
 
   <a class="xa" href="/exams/upper-pcs-2026-prelims-analysis/"><b>नया · अपर PCS 2026 प्रारंभिक (29 नवंबर):</b> उत्तराखंड खंड के 56 प्रश्नों का विषयवार विश्लेषण और संभावित उत्तर →</a>
 
-  <a class="xa" href="/answer-key/lower-pcs-2026/"><b>📊 लोअर PCS 2026 (27 दिसंबर):</b> परीक्षा के बाद उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ →</a>
+  <a class="xa" href="/answer-key/lower-pcs-2026/"><b>📊 लोअर PCS 2026 (27 दिसंबर):</b> {lpcsOver ? '' : 'परीक्षा के बाद '}उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ →</a>
 
   <a class="xa" href="/mock-test/"><b>📝 मॉक टेस्ट:</b> UKSSSC स्नातक, कांस्टेबल, SI और उत्तराखंड GK के फ़्री टेस्ट, व्याख्या के साथ →</a>
 
-  <a class="xa" href="/exams/uksssc-kanishth-sahayak-2026/"><b>कनिष्ठ सहायक 2026:</b> विज्ञापन 78 की परीक्षा 20 दिसंबर को, विज्ञापन 80 स्थगित →</a>
+  <a class="xa" href="/exams/uksssc-kanishth-sahayak-2026/"><b>कनिष्ठ सहायक 2026:</b> {ja78Over ? 'विज्ञापन 78 की परीक्षा तिथि 20 दिसंबर 2026 थी' : 'विज्ञापन 78 की परीक्षा 20 दिसंबर को'}, विज्ञापन 80 स्थगित →</a>
 
   <a class="xa" href="/exams/calendar/"><b>📅 परीक्षा कैलेंडर:</b> UKSSSC और UKPSC की सभी आवेदन, सुधार और परीक्षा तिथियाँ, एक क्लिक में अपने फ़ोन के Google Calendar में →</a>
   <h2 id="ukpsc-calendar">UKPSC परीक्षा कैलेंडर 2026-27</h2>

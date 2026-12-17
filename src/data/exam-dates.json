@@ -1,0 +1,7 @@
+[
+ { "advt": "84", "name": "पुलिस कांस्टेबल", "page": "/exams/uttarakhand-police-constable/", "apply_start": "2026-12-08", "apply_end": "2026-12-30", "corr_start": "2026-12-31", "corr_end": "2027-01-02", "exam": "2027-04-04", "tentative": true },
+ { "advt": "85", "name": "पुलिस SI", "page": "/exams/uttarakhand-police-si/", "apply_start": "2026-12-01", "apply_end": "2026-12-31", "corr_start": "2027-01-04", "corr_end": "2027-01-06", "exam": "2027-04-18", "tentative": true },
+ { "advt": "87", "name": "UKSSSC स्नातक स्तर", "page": "/exams/uksssc-snatak-star-2026/", "apply_start": "2026-12-11", "apply_end": "2027-01-10", "corr_start": "2027-01-13", "corr_end": "2027-01-15", "exam": "2027-05-23", "tentative": true },
+ { "advt": "78", "name": "कनिष्ठ सहायक (न्यायालय)", "page": "/exams/uksssc-kanishth-sahayak-2026/", "exam": "2026-12-20", "tentative": false },
+ { "advt": "LPCS", "name": "लोअर PCS 2026 प्रारंभिक", "page": "/exams/lower-pcs-2026/", "exam": "2026-12-27", "tentative": false }
+]

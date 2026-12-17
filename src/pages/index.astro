@@ -5,6 +5,7 @@
 //   are generated below and draw in once on load (the page's only automatic motion; off under reduced motion).
 // - Subjects are grouped by the marks split of the UKSSSC graduate-level paper, not by site section.
 // - The daily question sits in an Aipan (ऐपण) chowki: geru ground, rice-paste white dots and lines.
+import { phase, examDates, hiDate, today } from '../lib/phase';
 import Base from '../layouts/Base.astro';
 import DailyQuestion from '../components/DailyQuestion.astro';
 import NoticeList from '../components/NoticeList.astro';
@@ -28,7 +29,7 @@ const chapters = hist + geo + pol + done + hindiLive.length + 8;
 const fmtN = (n: number) => n.toLocaleString('en-IN');
 
 const ist = new Date(Date.now() + 5.5 * 3600e3);
-const todayISO = ist.toISOString().slice(0, 10);
+const todayISO = today;
 const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
 const todayHi = `${ist.getUTCDate()} ${MONTHS[ist.getUTCMonth()]}`;
 const dShort = (iso: string) => { const [, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]}`; };
@@ -47,10 +48,12 @@ const notices = [...admitCards(), ...otherNotices()].slice(0, 4);
 const news = points().slice(0, 5);
 const caDay = news[0]?.date;
 
+const until = (a: string) => (phase(a) === 'open' ? { s: `आवेदन ${hiDate(examDates(a).apply_end!, false)} तक`, e: `apply by ${new Date(examDates(a).apply_end!).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })}` } : { s: `परीक्षा ${hiDate(examDates(a).exam!)}${examDates(a).tentative ? ' (संभावित)' : ''}`, e: `exam ${new Date(examDates(a).exam!).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}` });
+const lpcsOver = phase('LPCS') === 'over';
 const paths = [
-  { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: '293 पद, आवेदन 10 जनवरी तक', te: 'UKSSSC Graduate Level', se: '293 posts, apply by 10 Jan' },
-  { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: 'Prelims on 27 Dec' },
-  { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: '1694 पद, आवेदन 30 दिसंबर तक', te: 'Police Constable', se: '1694 posts, apply by 30 Dec' },
+  { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: `293 पद, ${until('87').s}`, te: 'UKSSSC Graduate Level', se: `293 posts, ${until('87').e}` },
+  { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: lpcsOver ? 'उत्तर कुंजी, मुख्य परीक्षा' : 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: lpcsOver ? 'Answer key, mains' : 'Prelims on 27 Dec' },
+  { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: `1694 पद, ${until('84').s}`, te: 'Police Constable', se: `1694 posts, ${until('84').e}` },
   { href: '/exams/uttarakhand-police-si/', t: 'पुलिस SI', s: 'उत्तराखंड खंड की तैयारी', te: 'Police SI', se: 'Uttarakhand GK section' },
   { href: '/hindi/', t: 'सामान्य हिंदी', s: `${hindiLive.length} अध्याय, नया`, te: 'General Hindi', se: `${hindiLive.length} chapters, new` },
 ];

@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
 import { CONSTABLE_POSTS } from '../../data/exams';
+import { phase, applyButton } from '../../lib/phase';
 
 // Source: UKSSSC Advt. 84/उ0अ0से0च0आ0/2026 (17 Nov 2026, 36 pages) + corrigendum 2903/अधियाचन/2026-27 (4 Dec 2026)
 // + the portal's important-dates page. Read on 14 Dec 2026.
@@ -12,9 +13,11 @@ const APPLY = 'https://ukssscrecruitment.in/';
 const DATES = 'https://ukssscrecruitment.in/UKSSSC_PAGES/Navbars/Important_Dates.aspx?id=84';
 const police = CONSTABLE_POSTS.slice(0, 3).reduce((s, p) => s + p[2], 0);
 
+const open = phase('84') === 'open';
+const btn = applyButton('84', APPLY);
 const faq = [
   { q: 'उत्तराखंड पुलिस कांस्टेबल भर्ती 2026 में कितने पद हैं?', a: `विज्ञापन 84/2026 में कुल ${total} पद हैं। इनमें नागरिक पुलिस और PAC/IRB आरक्षी ${police}, फायरमैन 201, वन आरक्षी 171, स्पेशल टाइगर गार्ड्स 75, बंदीरक्षक 117, महिला बंदीरक्षक 27, सचिवालय रक्षक 54, आबकारी सिपाही 45 और परिवहन आरक्षी 18 पद हैं।` },
-  { q: 'उत्तराखंड कांस्टेबल के लिए ऑनलाइन आवेदन कब तक कर सकते हैं?', a: 'आयोग के 4 दिसंबर 2026 के संशोधन के बाद ऑनलाइन आवेदन 8 दिसंबर से 30 दिसंबर 2026 तक ukssscrecruitment.in पर होंगे। आवेदन में सुधार 31 दिसंबर 2026 से 2 जनवरी 2027 तक होगा।' },
+  { q: 'उत्तराखंड कांस्टेबल के लिए ऑनलाइन आवेदन कब तक कर सकते हैं?', a: (open ? '' : 'आवेदन अब बंद हैं। ') + 'आयोग के 4 दिसंबर 2026 के संशोधन के बाद ऑनलाइन आवेदन 8 दिसंबर से 30 दिसंबर 2026 तक ukssscrecruitment.in पर होंगे। आवेदन में सुधार 31 दिसंबर 2026 से 2 जनवरी 2027 तक होगा।' },
   { q: 'उत्तराखंड पुलिस कांस्टेबल के लिए योग्यता क्या है?', a: 'सभी पदों के लिए इंटरमीडिएट (12वीं) या समकक्ष परीक्षा पास होना ज़रूरी है। साथ में उत्तराखंड का मूल या स्थायी निवास प्रमाणपत्र और उत्तराखंड के किसी सेवायोजन कार्यालय में पंजीकरण चाहिए। प्रादेशिक सेना में 2 वर्ष की सेवा या NCC का "बी" या "सी" प्रमाणपत्र होने पर अधिमान मिलता है।' },
   { q: 'उत्तराखंड कांस्टेबल की आयु सीमा क्या है?', a: 'आयु 1 जुलाई 2026 को गिनी जाएगी। पुलिस आरक्षी, PAC/IRB और फायरमैन 18 से 25 वर्ष, वन आरक्षी और स्पेशल टाइगर गार्ड्स 18 से 28 वर्ष (4 दिसंबर का संशोधन), सचिवालय रक्षक और परिवहन आरक्षी 18 से 30 वर्ष, बंदीरक्षक 21 से 35 वर्ष और आबकारी सिपाही 18 से 35 वर्ष। उत्तराखंड के SC, ST, OBC को 5 वर्ष की छूट है।' },
   { q: 'उत्तराखंड पुलिस कांस्टेबल की लंबाई कितनी होनी चाहिए?', a: 'पुलिस आरक्षी के लिए पुरुष: सामान्य, SC, OBC 165 सेमी, ST 157.5 सेमी, पर्वतीय क्षेत्र 160 सेमी। महिला: सामान्य, SC, OBC 152 सेमी, ST और पर्वतीय 147 सेमी। पुरुषों का सीना बिना फुलाए 78.8 सेमी और फुलाकर 83.8 सेमी (ST और पर्वतीय 76.5 और 81.5)। महिलाओं का न्यूनतम वज़न 45 किग्रा।' },
@@ -44,7 +47,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={`उत्तराखंड पुलिस कांस्टेबल भर्ती 2026: ${total} पद, फिजिकल, आयु`} description={`Uttarakhand Police Constable 2026 (UKSSSC विज्ञापन 84): ${total} पद, आवेदन 8–30 दिसंबर 2026, नोटिफिकेशन PDF, लंबाई, दौड़ और फिजिकल के अंक, आयु, योग्यता, परीक्षा पैटर्न।`} schema={schema}>
+<Base title={`उत्तराखंड पुलिस कांस्टेबल भर्ती 2026: ${total} पद, फिजिकल, आयु`} description={`Uttarakhand Police Constable 2026 (UKSSSC विज्ञापन 84): ${total} पद, ${open ? 'आवेदन 8–30 दिसंबर 2026' : 'परीक्षा 4 अप्रैल 2027 (अनंतिम)'}, नोटिफिकेशन PDF, लंबाई, दौड़ और फिजिकल के अंक, आयु, योग्यता, परीक्षा पैटर्न।`} schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › उत्तराखंड पुलिस कांस्टेबल 2026</nav>
 
   <header class="ph">
@@ -59,9 +62,9 @@ const schema = [
   </header>
 
   <section class="apply" id="aavedan" aria-label="आवेदन और नोटिफिकेशन">
-    <p class="ah">नोटिफिकेशन PDF और ऑनलाइन आवेदन (Apply Online)</p>
+    <p class="ah">{open ? 'नोटिफिकेशन PDF और ऑनलाइन आवेदन (Apply Online)' : 'नोटिफिकेशन PDF और आवेदन की स्थिति'}</p>
     <div class="ab">
-      <a class="btn pri" href={APPLY} rel="noopener" target="_blank">ऑनलाइन आवेदन करें<small>ukssscrecruitment.in · 30 दिसंबर 2026 तक</small></a>
+      {btn.href ? <a class="btn pri" href={btn.href} rel="noopener" target="_blank">{btn.label}<small>{btn.small}</small></a> : <span class="btn">{btn.label}<small>{btn.small}</small></span>}
       <a class="btn" href={ADV_PDF} rel="noopener" target="_blank">नोटिफिकेशन PDF<small>विज्ञापन 84/2026, 36 पेज</small></a>
       <a class="btn" href={CORR_PDF} rel="noopener" target="_blank">संशोधन (4 दिसंबर)<small>नई तिथियाँ, वन आरक्षी की आयु</small></a>
       <a class="btn" href={DATES} rel="noopener" target="_blank">महत्वपूर्ण तिथियाँ<small>आयोग का पेज</small></a>

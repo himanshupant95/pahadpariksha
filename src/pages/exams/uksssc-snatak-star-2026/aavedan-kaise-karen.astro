@@ -2,10 +2,13 @@
 // How to apply: UKSSSC graduate-level recruitment, Advt 87/2026 (293 posts).
 // Every rule here is from the official notification (pages 15-23): dates, age clause, eligibility
 // condition, fee table, five form steps, upload sizes, correction and cancel rules, reservation.
+import { phase, examDates, statusLine, hiDate, hiRange, today } from '../../../lib/phase';
 import Base from '../../../layouts/Base.astro';
 import { GRAD_POSTS } from '../../../data/exams';
 import { SITE } from '../../../data/site';
 
+const open = phase('87') === 'open';
+const gd = examDates('87');
 const total = GRAD_POSTS.reduce((s, p) => s + p[2], 0);
 const url = new URL('/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', SITE.url).href;
 const title = 'UKSSSC स्नातक स्तर 2026 आवेदन कैसे करें: फ़ॉर्म, शुल्क, दस्तावेज़, आयु';
@@ -83,8 +86,8 @@ const schema = [
         <p class="pill">विज्ञापन 87/उ0अ0से0च0आ0/2026, {total} पद</p>
         <h1 class="dsp">UKSSSC स्नातक स्तर 2026: आवेदन कैसे करें</h1>
         <p class="sub">फ़ॉर्म भरने से पहले पात्रता जाँचें, दस्तावेज़ तैयार रखें और पाँच चरणों में बिना गलती आवेदन करें। हर नियम आयोग की आधिकारिक विज्ञप्ति से।</p>
-        <div class="pp-alert ok" role="status"><b>आवेदन चालू:</b> विज्ञापन 87 का ऑनलाइन फ़ॉर्म आयोग के पोर्टल <a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">ukssscrecruitment.in</a> पर खुल गया है (15 दिसंबर 2026 को जाँचा)। अंतिम तिथि <b>10 जनवरी 2027</b>, सुधार 13 से 15 जनवरी। हर विज्ञापन के लिए नया पंजीकरण करना होता है, पुराना पंजीकरण काम नहीं आएगा। फ़ॉर्म केवल आयोग की वेबसाइट से भरें।</div>
-        <p class="cta-row"><a class="btn" href="https://ukssscrecruitment.in/" target="_blank" rel="noopener">आवेदन पोर्टल खोलें</a><a class="btn ghost" href="/exams/uksssc-snatak-star-2026/">पद, वेतन और पाठ्यक्रम</a></p>
+        {open ? <div class="pp-alert ok" role="status"><b>आवेदन चालू:</b> विज्ञापन 87 का ऑनलाइन फ़ॉर्म आयोग के पोर्टल <a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">ukssscrecruitment.in</a> पर खुल गया है (15 दिसंबर 2026 को जाँचा)। अंतिम तिथि <b>{hiDate(gd.apply_end!)}</b>, सुधार 13 से 15 जनवरी। हर विज्ञापन के लिए नया पंजीकरण करना होता है, पुराना पंजीकरण काम नहीं आएगा। फ़ॉर्म केवल आयोग की वेबसाइट से भरें।</div> : <div class="pp-alert" role="status"><b>{statusLine('87')}।</b> विज्ञापन 87 के ऑनलाइन आवेदन की अंतिम तिथि {hiDate(gd.apply_end!)} थी। {today <= gd.corr_end! ? `फ़ॉर्म में सुधार ${hiRange(gd.corr_start!, gd.corr_end!)} तक आयोग के पोर्टल पर। ` : ''}लिखित परीक्षा की संभावित तिथि {hiDate(gd.exam!)} है।</div>}
+        <p class="cta-row">{phase('87') !== 'closed' && phase('87') !== 'over' && <a class="btn" href="https://ukssscrecruitment.in/" target="_blank" rel="noopener">{open ? 'आवेदन पोर्टल खोलें' : 'फ़ॉर्म में सुधार करें'}</a>}<a class="btn ghost" href="/exams/uksssc-snatak-star-2026/">पद, वेतन और पाठ्यक्रम</a></p>
       </div>
       <aside class="dates" aria-labelledby="d-h">
         <h2 id="d-h">ज़रूरी तिथियाँ</h2>
