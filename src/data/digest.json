@@ -1691,9 +1691,129 @@
   "9b174eb9d1c7",
   "eb78c13c0338",
   "714ba1c32b8c",
-  "3a7e98ad74fa"
+  "3a7e98ad74fa",
+  "06c1091f49eb",
+  "6524113b94d2",
+  "4375543783c7",
+  "8dcf2e04a29a",
+  "6803e827c3cd",
+  "f4f05b4b2927",
+  "230c8421da31",
+  "537e4b4c7ad5",
+  "4cdd085f43a3",
+  "107d640d4e93",
+  "4764b088ff01",
+  "4a2d0f798e86",
+  "9fa99ca7afa3",
+  "34e2182eaf0a",
+  "d922139f9878",
+  "f04e1aed2a0d",
+  "002469441ddf",
+  "7a5888ce1a82",
+  "ec056fdadd7b",
+  "ee4269c4a3a3",
+  "a6590f35146e",
+  "c3323a4ef842",
+  "45e0c5cf4627",
+  "aa068a44c58d",
+  "214ff6b7a577",
+  "b3c7037d9287",
+  "ca3fdfd4ea30",
+  "01f32d5f25a9",
+  "808203366574",
+  "3a3721ed55e4",
+  "f1d033bd7140",
+  "f04ebf58850b",
+  "4142bd9b8a59",
+  "510a1681782d",
+  "2e48b8362b59",
+  "070657874c20",
+  "16cbd0c1973a",
+  "00b7a48bb0a8",
+  "f64bbf71b9cf",
+  "4d3d140e9589",
+  "285f1a889859",
+  "6f821cadc8e4",
+  "71de0aa16214",
+  "e1079b363caa",
+  "7991b6058db2",
+  "f0a03b412e09",
+  "86c44c5e93b5",
+  "12c71cea9740",
+  "7cbd33573f04",
+  "bd33ef884d7e",
+  "fdf462fe1582",
+  "3530ff00783c",
+  "9633aaecfb99"
  ],
  "points": [
+  {
+   "id": "87697edd40",
+   "date": "2026-12-17",
+   "fact": "उत्तराखंड उच्च न्यायालय में दो नए जज नियुक्त",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "उत्तराखंड उच्च न्यायालय",
+   "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "refs": [
+    {
+     "title": "नैनीताल: हाईकोर्ट को मिलेंगे दो नए जज, न्यायाधीश के रूप में दो न्यायिक अधिकारियों की नियुक्ति को मंजूरी",
+     "link": "https://www.amarujala.com/uttarakhand/nainital/nainital-high-court-to-get-two-new-judges-2026-12-17",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Supreme Court Collegium recommends appointment of two judicial officers as Uttarakhand High Court judges",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWF9oeHNKTTZoNjVfNHRxWlFXMWc1S09kWG8tRG9DLTd2TTJDX1pwenhMMk1FLTFFWXg4aG9YcUxieUN0RFgxMjd5Z2pHckFYMnNCQUwwbnNyNmRrbjNJUnZpckp4NlpENV9KVm8tbDE3cGppRHBxMC1mWDJGZlJ2Y0txWmlHOU82Uy1tVWgyN1JxTjhrWEtkYUppVUtya2xoazc2YmUwWDNRYWpRV2NReFNHZUNUeXRXTGRwYmQ0Zlo3UHN4cXdUVTVmaXl1YzhsdkFN0gHgAUFVX3lxTE9FMlRydUpnN2dxNDY2eGwweXBtNTJ5ektxVThtUWwwcmVCZzZNRzZOYkprRjNwUUFQWUduaFgzNF9WUzNWSnlhT3NMeTFaSDhfSENfaGQ2Z1dGalktemhnaGFOSUxTOVRoY29namhzalFFNVlmUGJ0bTlVNGNRalJULTR4Z3RfTkJlOUplVExyS1A5c2E1UDZOdFpzSG5LSGRZbEUzQjdCelJuT3dGUlJxQ1pBUnRKWkEyVjZUak41eWlGRkdKaHl3WlF5Mk83aHppU2JZX3FmWUJCTWRGdGho?oc=5",
+     "source": "Bar and Bench"
+    },
+    {
+     "title": "सुप्रीम कोर्ट कॉलेजियम का बड़ा फैसला: दिल्ली से लेकर उत्तराखंड तक, आठ हाईकोर्ट में नई नियुक्तियों की सिफारिश",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOc0tKT3VNU3JWQmx3MDMyZHU2WjY0ZEI4NVBKcUdzSXdHcDlSUzVuLUxxbUljSjNOSWlBc0pyd3RmTWlaWWF4MHlxM0lFQU1NOXZsQ0VlM1p2cW0zN1ZuRW44c3dlV1BGdFJkdTc4OU1CcEw0YWVpcFNxV2picU9uUkNka3FiSHNkbThLaUtXczRtNjlvU1JseWFrMlBjaWFtbzk2NEREanlGa2x3VHBobUw3clU4UGpiUkdnLWFjM0FmNm01UFFoRE9jb19laWdxVTJfSDFRVdIB3AFBVV95cUxQQm0zOWZiNUJDWHI0TGhSRks5LTFvemZFcnc2eVNKbkh0NDNIbEY5bzROVnd1QzM1RkdvLUVEZUlSaXFidk94Z3ktZGtvRmtPQm1qaWRsa1VIZFoyTFJUd0poUUcteHNXdGFvVmpNMGhRTERkS01LSGluVWlGaHZDMUZIZHpzaFJhaU9aOFBwOGw4ZFphSkxrQ0RjTXczbFh4R1pMSmF1Q0RzQk9SM1p5RDRTazJrX1ZtSmhyYUtoZzJweE9VUUdFSWIzUmNtdzJnc2g5NUtIbVlvMjUx?oc=5",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-17T18:47:17.458Z",
+   "details": [
+    {
+     "k": "जन्मस्थान",
+     "v": "सिकंद कुमार त्यागी का जन्म हापुड़, उत्तर प्रदेश में 20 जुलाई 1967 को हुआ"
+    },
+    {
+     "k": "जन्मतिथि",
+     "v": "प्रदीप पंत का जन्म 20 अक्टूबर 1968 को काशीपुर, ऊधम सिंह नगर में हुआ"
+    },
+    {
+     "k": "शैक्षणिक योग्यता",
+     "v": "प्रदीप पंत ने लखनऊ विश्वविद्यालय से एलएलएम में प्रथम स्थान प्राप्त किया"
+    },
+    {
+     "k": "पूर्व पद",
+     "v": "प्रदीप पंत ने देहरादून में जिला एवं सत्र न्यायाधीश के रूप में कार्य किया"
+    },
+    {
+     "k": "स्वीकृति तिथि",
+     "v": "सुप्रीम कोर्ट कॉलेजियम ने 16 दिसंबर 2026 को नियुक्ति को मंजूरी दी"
+    },
+    {
+     "k": "सेवा इतिहास",
+     "v": "सिकंद कुमार त्यागी ने 2022‑2024 में अल्मोड़ा, हरिद्वार और टिहरी गढ़वाल के जिला एवं सत्र न्यायाधीश के रूप में कार्य किया"
+    },
+    {
+     "k": "विशेष न्यायाधीश",
+     "v": "प्रदीप पंत ने सीबीआई भ्रष्टाचार विरोधी मामलों और एनडीपीएस‑एनआईए मामलों में विशेष न्यायाधीश के रूप में सेवा दी"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "उत्तराखंड उच्च न्यायालय की स्थापना 9 नवंबर 2000 को हुई",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "सुप्रीम कोर्ट कॉलेजियम ने उत्तराखंड उच्च न्यायालय के दो नए जजों की नियुक्ति कब मंजूर की?",
+    "a": "16 दिसंबर 2026"
+   },
+   "depth": "article"
+  },
   {
    "id": "ptcl16dec26",
    "date": "2026-12-16",
@@ -2025,48 +2145,6 @@
    "depth": "article"
   },
   {
-   "id": "gold15dec26",
-   "date": "2026-12-15",
-   "fact": "उत्तराखंड मंत्रिमंडल ने राज्य कर्मचारियों और पेंशनरों की गोल्डन कार्ड योजना में ओपीडी और जाँच को कैशलेस करने और मासिक अंशदान 30 प्रतिशत बढ़ाने को मंज़ूरी दी।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "गोल्डन कार्ड योजना",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "गोल्डन कार्ड पर बदले नियम: अब OPD और जांच के लिए नहीं देने होंगे पैसे, प्रीमियम में होगी बढ़ोतरी",
-     "link": "https://haldwanilive.com/dhami-cabinet-4-big-decisions-golden-card-premium-opd-cashless-treatment/",
-     "source": "Haldwani Live"
-    },
-    {
-     "title": "गोल्डन कार्ड के मासिक अंशदान में 30% की बढ़ोतरी, 25 साल से अधिक उम्र के बच्चों को भी मिलेगा आयुष्मान कार्ड का लाभ",
-     "link": "https://www.ind24.tv/uttarakhand/uttarakhand-golden-card-contribution-increase-30-percent-ayushman-card-benefits-children-above-25-years",
-     "source": "IND24"
-    }
-   ],
-   "added": "2026-12-17T04:17:59.000Z",
-   "details": [
-    {
-     "k": "आश्रित",
-     "v": "25 वर्ष तक गोल्डन कार्ड में, उससे अधिक आयु पर आयुष्मान कार्ड से ₹5 लाख तक का मुफ्त इलाज"
-    },
-    {
-     "k": "बजट",
-     "v": "योजना के लिए हर साल अलग बजट, ताकि अस्पतालों का भुगतान न रुके"
-    },
-    {
-     "k": "पेंशनर",
-     "v": "योजना से बाहर हुए लगभग 35,000 पेंशनर फिर जुड़ सकेंगे"
-    }
-   ],
-   "sum": "15 दिसंबर की कैबिनेट बैठक में कर्मचारियों और पेंशनरों की स्वास्थ्य योजना में ये बदलाव मंज़ूर हुए।",
-   "quiz": {
-    "q": "दिसंबर 2026 में गोल्डन कार्ड योजना का मासिक अंशदान कितने प्रतिशत बढ़ाया गया?",
-    "a": "30 प्रतिशत"
-   },
-   "depth": "article"
-  },
-  {
    "id": "bbhu15dec26",
    "date": "2026-12-15",
    "fact": "उत्तराखंड मंत्रिमंडल ने 15 दिसंबर को मुख्यमंत्री बैणी-भुली आर्थिक स्वावलंबन योजना को मंज़ूरी दी, जिसमें स्वयं सहायता समूह की पात्र महिला को दो किस्तों में ₹20,000 मिलेंगे।",
@@ -2222,6 +2300,48 @@
    "quiz": {
     "q": "दिसंबर 2026 में पहला कार्तिक महादीपम् उत्तराखंड के किस मंदिर में जलाया गया?",
     "a": "कार्तिक स्वामी मंदिर, रुद्रप्रयाग"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "gold15dec26",
+   "date": "2026-12-15",
+   "fact": "उत्तराखंड मंत्रिमंडल ने राज्य कर्मचारियों और पेंशनरों की गोल्डन कार्ड योजना में ओपीडी और जाँच को कैशलेस करने और मासिक अंशदान 30 प्रतिशत बढ़ाने को मंज़ूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "गोल्डन कार्ड योजना",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "गोल्डन कार्ड पर बदले नियम: अब OPD और जांच के लिए नहीं देने होंगे पैसे, प्रीमियम में होगी बढ़ोतरी",
+     "link": "https://haldwanilive.com/dhami-cabinet-4-big-decisions-golden-card-premium-opd-cashless-treatment/",
+     "source": "Haldwani Live"
+    },
+    {
+     "title": "गोल्डन कार्ड के मासिक अंशदान में 30% की बढ़ोतरी, 25 साल से अधिक उम्र के बच्चों को भी मिलेगा आयुष्मान कार्ड का लाभ",
+     "link": "https://www.ind24.tv/uttarakhand/uttarakhand-golden-card-contribution-increase-30-percent-ayushman-card-benefits-children-above-25-years",
+     "source": "IND24"
+    }
+   ],
+   "added": "2026-12-17T04:17:59.000Z",
+   "details": [
+    {
+     "k": "आश्रित",
+     "v": "25 वर्ष तक गोल्डन कार्ड में, उससे अधिक आयु पर आयुष्मान कार्ड से ₹5 लाख तक का मुफ्त इलाज"
+    },
+    {
+     "k": "बजट",
+     "v": "योजना के लिए हर साल अलग बजट, ताकि अस्पतालों का भुगतान न रुके"
+    },
+    {
+     "k": "पेंशनर",
+     "v": "योजना से बाहर हुए लगभग 35,000 पेंशनर फिर जुड़ सकेंगे"
+    }
+   ],
+   "sum": "15 दिसंबर की कैबिनेट बैठक में कर्मचारियों और पेंशनरों की स्वास्थ्य योजना में ये बदलाव मंज़ूर हुए।",
+   "quiz": {
+    "q": "दिसंबर 2026 में गोल्डन कार्ड योजना का मासिक अंशदान कितने प्रतिशत बढ़ाया गया?",
+    "a": "30 प्रतिशत"
    },
    "depth": "article"
   },
@@ -14420,62 +14540,6 @@
    "depth": "article"
   },
   {
-   "id": "c0e2c67f8b",
-   "date": "2026-02-25",
-   "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को वर्ष 2026-27 के लगभग ₹1.11 लाख करोड़ के बजट को मंज़ूरी दी। इसी बैठक में समान नागरिक संहिता (संशोधन) और जन विश्वास विधेयक 2026 भी मंज़ूर हुए।",
-   "cat": "अर्थव्यवस्था",
-   "imp": 2,
-   "tag": "मंत्रिमंडल ने 2026-27 का बजट मंज़ूर किया",
-   "model": "manual-backfill",
-   "refs": [
-    {
-     "title": "Uttarakhand Cabinet to Present ₹1.11 Lakh Crore Budget",
-     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-111-lakh-crore-budget-fy27-dhami-187756/",
-     "source": "Indian Masterminds"
-    },
-    {
-     "title": "धामी कैबिनेट बैठक में आज बड़े फैसले, इन 28 प्रस्तावों को मिली मंजूरी",
-     "link": "https://uttarakhandmorningpost.com/uttarakhand-cabinet-major-decisions-taken-today-in-dhami-cabinet-meeting-these-28-proposals-got-approval/",
-     "source": "उत्तराखंड मॉर्निंग पोस्ट"
-    },
-    {
-     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
-     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
-     "source": "Uttarakhand News Network"
-    }
-   ],
-   "added": "2026-12-17T10:00:00.000Z",
-   "details": [
-    {
-     "k": "वृद्धि",
-     "v": "पिछले वर्ष के बजट से लगभग 10% अधिक"
-    },
-    {
-     "k": "जन विश्वास विधेयक",
-     "v": "उत्तराखंड जन विश्वास (उपबंधों का संशोधन) विधेयक 2026, नियमों का पालन आसान करने और पुराने प्रावधान हटाने के लिए"
-    },
-    {
-     "k": "समान नागरिक संहिता",
-     "v": "जनवरी के अध्यादेश की जगह लेने वाला संशोधन विधेयक"
-    },
-    {
-     "k": "आगे",
-     "v": "बजट 9 मार्च 2026 को भराड़ीसैंण में पेश हुआ"
-    },
-    {
-     "k": "तथ्य",
-     "v": "विधानमंडल की बैठक शुरू होने के छह सप्ताह बाद अध्यादेश समाप्त हो जाता है, इसलिए विधेयक लाना ज़रूरी होता है",
-     "t": "g"
-    }
-   ],
-   "sum": "बजट सत्र से पहले सरकार ने बजट और दो अहम विधेयकों पर मुहर लगाई।",
-   "quiz": {
-    "q": "फ़रवरी 2026 में मंज़ूर जन विश्वास विधेयक का मुख्य उद्देश्य क्या है?",
-    "a": "नियमों का पालन आसान करना और पुराने प्रावधान हटाना"
-   },
-   "depth": "article"
-  },
-  {
    "id": "37db4d72e1",
    "date": "2026-02-25",
    "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को उपचारित जल के सुरक्षित पुनः उपयोग की नीति 2026 और विश्व बैंक की सहायता वाले जलापूर्ति कार्यक्रम को मंज़ूरी दी।",
@@ -14576,6 +14640,62 @@
    "quiz": {
     "q": "मौन पालन किसके पालन को कहते हैं?",
     "a": "मधुमक्खी पालन"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c0e2c67f8b",
+   "date": "2026-02-25",
+   "fact": "मंत्रिमंडल ने 25 फ़रवरी 2026 को वर्ष 2026-27 के लगभग ₹1.11 लाख करोड़ के बजट को मंज़ूरी दी। इसी बैठक में समान नागरिक संहिता (संशोधन) और जन विश्वास विधेयक 2026 भी मंज़ूर हुए।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "मंत्रिमंडल ने 2026-27 का बजट मंज़ूर किया",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet to Present ₹1.11 Lakh Crore Budget",
+     "link": "https://indianmasterminds.com/news/uttarakhand-cabinet-111-lakh-crore-budget-fy27-dhami-187756/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "धामी कैबिनेट बैठक में आज बड़े फैसले, इन 28 प्रस्तावों को मिली मंजूरी",
+     "link": "https://uttarakhandmorningpost.com/uttarakhand-cabinet-major-decisions-taken-today-in-dhami-cabinet-meeting-these-28-proposals-got-approval/",
+     "source": "उत्तराखंड मॉर्निंग पोस्ट"
+    },
+    {
+     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
+     "source": "Uttarakhand News Network"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "वृद्धि",
+     "v": "पिछले वर्ष के बजट से लगभग 10% अधिक"
+    },
+    {
+     "k": "जन विश्वास विधेयक",
+     "v": "उत्तराखंड जन विश्वास (उपबंधों का संशोधन) विधेयक 2026, नियमों का पालन आसान करने और पुराने प्रावधान हटाने के लिए"
+    },
+    {
+     "k": "समान नागरिक संहिता",
+     "v": "जनवरी के अध्यादेश की जगह लेने वाला संशोधन विधेयक"
+    },
+    {
+     "k": "आगे",
+     "v": "बजट 9 मार्च 2026 को भराड़ीसैंण में पेश हुआ"
+    },
+    {
+     "k": "तथ्य",
+     "v": "विधानमंडल की बैठक शुरू होने के छह सप्ताह बाद अध्यादेश समाप्त हो जाता है, इसलिए विधेयक लाना ज़रूरी होता है",
+     "t": "g"
+    }
+   ],
+   "sum": "बजट सत्र से पहले सरकार ने बजट और दो अहम विधेयकों पर मुहर लगाई।",
+   "quiz": {
+    "q": "फ़रवरी 2026 में मंज़ूर जन विश्वास विधेयक का मुख्य उद्देश्य क्या है?",
+    "a": "नियमों का पालन आसान करना और पुराने प्रावधान हटाना"
    },
    "depth": "article"
   },
@@ -15620,5 +15740,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-17T04:17:59.000Z"
+ "updated": "2026-12-17T18:48:01.330Z"
 }
