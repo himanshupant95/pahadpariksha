@@ -3,7 +3,7 @@
 //   node scripts/morning-report.mjs --dry    print only (no files, no Telegram)
 // Skips itself if today's report already exists (the second cron line is a safety net); FORCE=1 runs anyway.
 // Env: SITE, PP_TODAY (tests), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, GH_TOKEN, GITHUB_REPOSITORY
-import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
 const PUBLIC = 'https://pahadpariksha.in';
 const SITE = (process.env.SITE || PUBLIC).replace(/\/$/, '');
@@ -30,7 +30,11 @@ const add = (kind, sec, text, link = '') => rows.push({ kind, sec, text, link })
 // ---------- 1. crawl the live site ----------
 const get = async (u, method = 'GET') => {
   for (let i = 0; ; i++) {
-    try { return await fetch(u, { method, redirect: 'follow', signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'pahadpariksha-morning-report' } }); }
+    try {
+      const r = await fetch(u, { method, redirect: 'follow', signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'pahadpariksha-morning-report' } });
+      if ((r.status >= 500 || r.status === 429) && i < 4) { await new Promise((z) => setTimeout(z, 5000 * (i + 1))); continue; } // busy for a moment, not broken
+      return r;
+    }
     catch (e) { if (i >= 2) return { ok: false, status: 0, text: async () => '', err: e.message }; await new Promise((r) => setTimeout(r, 2000)); }
   }
 };
@@ -141,8 +145,9 @@ if (rows.length > MAX) blocks.push(`\nबाकी ${rows.length - MAX} पं�
 if (DRY) { console.log(csv); console.log(blocks.join('').replace(/<[^>]+>/g, '')); process.exit(0); }
 await mkdir('reports', { recursive: true });
 await writeFile(CSV, csv);
-if (!(await readFile(LOG, 'utf8').catch(() => ''))) await writeFile(LOG, line('तारीख', 'ठीक करें', 'जाँचें', 'जानकारी', 'पेज') + '\n');
-await appendFile(LOG, line(today, n('fix'), n('check'), n('info'), pages.size) + '\n');
+const old = (await readFile(LOG, 'utf8').catch(() => '')).split('\n').filter((l) => l && !l.startsWith(`"${today}"`)); // one row per day
+if (!old.length) old.push(line('तारीख', 'ठीक करें', 'जाँचें', 'जानकारी', 'पेज'));
+await writeFile(LOG, [...old, line(today, n('fix'), n('check'), n('info'), pages.size)].join('\n') + '\n');
 console.log(`report: ${rows.length} rows (${n('fix')} fix, ${n('check')} check, ${n('info')} info), deploy stale: ${deployStale}`);
 
 const { TELEGRAM_BOT_TOKEN: TOKEN, TELEGRAM_CHAT_ID: CHAT } = process.env;
