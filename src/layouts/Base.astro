@@ -97,6 +97,15 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
             if (a) gtag('event', 'join_telegram', { link_url: a.href, page: location.pathname });
             const sa = e.target instanceof Element ? e.target.closest('a[href*="facebook.com/pahadpariksha"],a[href*="pinterest.com/pahadpariksha"],a[href*="youtube.com/@pahad_pariksha"],a[href*="instagram.com/pahadpariksha"]') : null;
             if (sa) gtag('event', 'social_click', { link_url: sa.href, page: location.pathname });
+            // Key event: someone heads to the paid PDF store (Instamojo product or store link)
+            const st = e.target instanceof Element ? e.target.closest('a[href*="instamojo.com"]') : null;
+            if (st) {
+              const u = st.href;
+              const item = st.dataset.store || (u.includes('konmbo') ? 'combo' : u.includes('pyq') ? 'pyq' : u.includes('kaansttebl') ? 'kit' : 'store');
+              const price = { kit: 149, pyq: 99, combo: 199 }[item];
+              const box = st.closest('.bpdf') ? 'buy_box' : location.pathname.startsWith('/store') ? 'store_page' : 'link';
+              gtag('event', 'store_click', { item, placement: box, link_url: u, page: location.pathname, ...(price ? { value: price, currency: 'INR' } : {}), transport_type: 'beacon' });
+            }
           }, { capture: true });
           // Load the analytics library after the page is ready (or on first interaction) so it doesn't
           // compete with the page itself; the queued commands above are sent once it arrives.
