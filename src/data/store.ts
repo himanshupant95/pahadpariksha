@@ -13,11 +13,13 @@ export interface StoreItem {
   url: string;
   points: string[];
   tone: string; // card gradient, matches the cover colours
+  img: string; // cover from public/images/store/<key>-480.webp and -960.webp (square)
 }
 
 export const STORE: Record<StoreItem['key'], StoreItem> = {
   kit: {
     key: 'kit',
+    img: '/images/store/kit',
     title: 'उत्तराखंड पुलिस SI और कांस्टेबल 2027: रिवीजन किट (PDF)',
     short: 'पुलिस SI-कांस्टेबल किट',
     price: 149,
@@ -27,6 +29,7 @@ export const STORE: Record<StoreItem['key'], StoreItem> = {
   },
   pyq: {
     key: 'pyq',
+    img: '/images/store/pyq',
     title: 'उत्तराखंड GK PYQ बैंक: 571 हल प्रश्न (PDF)',
     short: 'उत्तराखंड GK PYQ बैंक',
     price: 99,
@@ -36,6 +39,7 @@ export const STORE: Record<StoreItem['key'], StoreItem> = {
   },
   combo: {
     key: 'combo',
+    img: '/images/store/combo',
     title: 'कॉम्बो: पुलिस किट + PYQ बैंक (2 PDF)',
     short: 'कॉम्बो: दोनों PDF',
     price: 199,

@@ -12,6 +12,7 @@ const list = items.map((k) => STORE[k]);
   <div class="bpdf-g">
     {list.map((p) => (
       <a class="bpdf-c" href={p.url} rel="noopener" target="_blank" style={`background:${p.tone}`} data-store={p.key}>
+        <img class="bpdf-i" src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-960.webp 960w`} sizes="(max-width: 520px) 90vw, 260px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर, ₹${p.price}`} />
         <span class="bpdf-t">{p.title}</span>
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
         <span class="bpdf-f">
@@ -30,6 +31,7 @@ const list = items.map((k) => STORE[k]);
   .bpdf-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
   .bpdf-c { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 14px; color: #e0f2fe; text-decoration: none; box-shadow: 0 6px 16px rgba(15, 23, 42, .18); }
   .bpdf-c:hover { filter: brightness(1.08); }
+  .bpdf-i { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 10px; object-fit: cover; background: rgba(255,255,255,.08); }
   .bpdf-t { color: #fff; font-weight: 800; font-size: 1rem; line-height: 1.35; }
   .bpdf-c ul { margin: 0; padding-left: 18px; font-size: .84rem; line-height: 1.5; }
   .bpdf-f { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
