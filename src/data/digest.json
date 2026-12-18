@@ -1748,9 +1748,396 @@
   "2a92c7d3bbb2",
   "69465c587932",
   "26bb5e99284d",
-  "862078f43738"
+  "862078f43738",
+  "2f721846f529",
+  "a88f862dbb2f",
+  "91ce05094728",
+  "a4fe219f7bff",
+  "155df5c6595c",
+  "54d6aa4262c1",
+  "aa52f168e5e5",
+  "374f3d6d6538",
+  "68af801e3826",
+  "45be6e96c87b",
+  "3a2a108518ef",
+  "aa17166e0e28",
+  "c16f1fc8974f",
+  "ad28fc3ef97d",
+  "11f36d6ef874",
+  "21df5bc5c54a",
+  "30df78220d0a",
+  "5a592d056493",
+  "c20816a58b4d",
+  "5d7fec8d4865",
+  "a72ad867a0a8",
+  "630bb592bafb",
+  "734849d575c3",
+  "3d3a200f533d",
+  "896d945f2b63",
+  "f375d30f646b",
+  "b7ba973f6842",
+  "36e92e27a048",
+  "06efe6d152be",
+  "d9b9a3a53236",
+  "00e05e6d7601",
+  "1d54500c8563",
+  "e94d32f1a4a5",
+  "c6cfae0d4fa9",
+  "5eff8d6b668b",
+  "0623d5eba797",
+  "eb1687dde0b6",
+  "7567e004a243",
+  "74fc221a6985",
+  "b3fc1eb730ec",
+  "a4bb10cebf88",
+  "78019f75086b",
+  "cd7e42dc7f7f",
+  "2fe9db7905e6",
+  "8e2f8c60b809",
+  "3f5e5fdf862b",
+  "ffc43bf1e54a",
+  "05b3ce0658be",
+  "fcd56de136b0",
+  "5a9bbf998c4f",
+  "cda2fde3d990",
+  "810edbe0a7af",
+  "1e3fbea8cbeb",
+  "9acfdf2acc85",
+  "6bfaf81ee54a",
+  "01f0b42641ad",
+  "3282cee0061f",
+  "62cbda199ef8",
+  "787aabab3f5a",
+  "73ab66d5a39e",
+  "2276183367e6"
  ],
  "points": [
+  {
+   "id": "8ec7f59322",
+   "date": "2026-12-18",
+   "fact": "जसपुर, उत्तराखंड के उदयमान सिंह नगर में 42 एकड़ में जैव विविधता पार्क विकसित किया जाएगा",
+   "cat": "पर्यावरण",
+   "imp": 3,
+   "tag": "जैव विविधता पार्क",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Udham Singh Nagar News: 42 एकड़ में संवरेगा प्रकृति का संसार, जसपुर को मिलेगा जैव विविधता पार्क",
+     "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/a-realm-of-nature-to-take-shape-across-42-acres-jaspur-to-get-a-biodiversity-park-kashipur-news-c-235-1-rdp1011-152633-2026-12-18",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.277Z",
+   "details": [
+    {
+     "k": "निरीक्षणकर्ता",
+     "v": "विनय कुमार रुहेला, राज्य आपदा प्रबंधन विभाग के उपाध्यक्ष, वन विभाग की टीम के साथ"
+    },
+    {
+     "k": "प्रस्तावक",
+     "v": "एसडीओ संदीप गिरि, तराई पश्चिमी वन प्रभाग, भवानीपुर वन ब्लाॅक की सीमा क्षेत्र में"
+    },
+    {
+     "k": "पर्यटक सुविधाएँ",
+     "v": "बर्ड फ्लाई सेंटर, प्रवासी पक्षियों के केंद्र, जैविक खेती शामिल"
+    },
+    {
+     "k": "स्थानीय लाभ",
+     "v": "पर्यटन में नई पहचान, रोजगार एवं स्वरोजगार के अवसर"
+    },
+    {
+     "k": "स्थिति",
+     "v": "प्रस्ताव बनाकर शासन को भेजा गया, मंजूरी का इंतजार"
+    },
+    {
+     "k": "नामकरण",
+     "v": "उद्यम सिंह, स्वतंत्रता सेनानी के नाम पर",
+     "t": "g"
+    }
+   ],
+   "sum": "जसपुर, उदयमान सिंह नगर में 42 एकड़ पर जैव विविधता पार्क बनाने की योजना पर राज्य आपदा प्रबंधन विभाग के उपाध्यक्ष विनय कुमार रुहेला ने वन विभाग के साथ निरीक्षण किया; प्रस्ताव को मंजूरी हेतु सरकार को भेजा गया।",
+   "quiz": {
+    "q": "जसपुर में जैव विविधता पार्क के प्रस्तावित स्थल का निरीक्षण किसने किया?",
+    "a": "विनय कुमार रुहेला"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "bc3f6d1e81",
+   "date": "2026-12-18",
+   "fact": "चुनाव आयोग ने उत्तराखंड के प्रत्येक विधानसभा में 70 युवा समर्पित एईआरओ नियुक्त किए",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "युवा एईआरओ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: इस बार चुनाव आयोग का युवाओं पर खास जोर, हर विधानसभा में एक समर्पित एईआरओ करेंगे प्रोत्साहित",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-assembly-election-2027-election-commission-is-placing-special-emphasis-on-youth-in-this-election-2026-12-17",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.277Z",
+   "details": [
+    {
+     "k": "जिम्मेदारी",
+     "v": "सभी कॉलेजों, विश्वविद्यालयों में मतदाता जागरूकता अभियान चलाना"
+    },
+    {
+     "k": "निर्वाचक साक्षरता क्लब",
+     "v": "2528 क्लबों को जागरूकता गतिविधियों की जिम्मेदारी दी गई"
+    },
+    {
+     "k": "डिजिटल मंच",
+     "v": "ईसीआईनेट एप 23 भाषाओं में उपलब्ध, मतदाता पंजीकरण, ई-ईपिक, बीएलओ कॉल बुक, दिव्यांग मॉड्यूल, नो योर कैंडिडेट मॉड्यूल"
+    },
+    {
+     "k": "पोलिंग स्टेशन",
+     "v": "12,498 मतदान केंद्रों पर शत-प्रतिशत वेबकास्टिंग, हर दो घंटे में वोटिंग प्रतिशत डेटा अपलोड"
+    },
+    {
+     "k": "मानदेय वृद्धि",
+     "v": "बीएलओ, बीएलओ सुपरवाइजर, एईआरओ, ईआरओ के मानदेय में बढ़ोतरी"
+    },
+    {
+     "k": "मुख्य उद्देश्य",
+     "v": "युवा मतदाताओं को मतदान केंद्र तक लाना"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "1950 में स्थापित",
+     "t": "g"
+    },
+    {
+     "k": "प्रकार",
+     "v": "संवैधानिक स्वतंत्र निकाय",
+     "t": "g"
+    }
+   ],
+   "sum": "चुनाव आयोग ने उत्तराखंड में पहली बार 70 युवा‑समर्पित सहायक निर्वाचन पंजीकरण अधिकारी (एईआरओ) नियुक्त किए, जिन्हें कॉलेज‑विश्वविद्यालयों में मतदाता जागरूकता अभियान चलाने का काम सौंपा गया।",
+   "quiz": {
+    "q": "उत्तराखंड में युवा मतदाताओं को जागरूक करने के लिए कितने एईआरओ नियुक्त किए गए?",
+    "a": "70"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "bb6b8c8c6e",
+   "date": "2026-12-18",
+   "fact": "उत्ताखंड सरकार ने छात्रों को 10‑10 हजार रुपये मूल्य के टैबलेट वितरित करने की फ्री टैबलेट योजना शुरू की",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "फ्री टैबलेट योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Free Tablet Scheme: यूपी के बाद उत्तराखंड के छात्रों को टैबलेट की सौगात, CM धामी देंगे 10-10 हजार रुपये",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOckFBakkzckEtY2kwNmtYS3J3Z1ZXNFgwQ09NbjRfN2VTYlhqMndjZXBUc0owRmdlY2s1aWR0UElUU0VXYl9MWDRHQWl0UjlRM1Y4YUxjMjAzVHAxbUdIZ0QzRW10ck9sU1dOV09DRzMxLUtjd2RndlYwMm91bThXemUyYURJcFZWTWZmNE54dUtpRzhpUFlkeHVtUHZuOEowUlhNTVRNcmV1b1BobzBaSXBOeUNyTWQ2WkNaNGhqcXhucWRsSmNqTjh2ck1zZTBuT3RiYXJmdFRqRUMtMG9BOGhvS09HTUI1UTJTQlJsTW8yWGF4VERhd3h5RFjSAYMCQVVfeXFMTTgxdGVBYmtfb2Zhb2JqV1oyMF9tRHdXcjBJcV94MzgwZDFxa1A1RE9CRVd6bnpCVHVJY1c4WDF6M0NWVHBFaWFTSkJMZWY3NEtDMGNyZ3lCQjR1bUFxc2tsc25ianh6c0JqQ3hDVm5JcWFmZUsya1MyRmNmUjJzS1hvdVZrQmQtcDdjVzN6TjhsVXNHQnl0U2NLU2FXVFVZM3RDRU9LZjRDd0NucUVlbVJKZ2tUMnJrbzV5TDFMa1lSa0d5OGhfY3lQUHJ0U2dBc0VCSGJRZllGdXp6aHhsYVRla19jNHgxeW9TTjd0RGExdTJVcVVZNmxXR0NrYUFwQ1hGdw?oc=5",
+     "source": "Jagran Josh"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.277Z",
+   "details": [
+    {
+     "k": "मुख्य कार्यकारी",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    }
+   ],
+   "sum": "उत्ताखंड सरकार ने छात्रों के लिये 10,000 रुपये मूल्य के टैबलेट मुफ्त देने की फ्री टैबलेट योजना शुरू की, जिसे मुख्यमंत्री धामी लागू करेंगे।",
+   "quiz": {
+    "q": "फ्री टैबलेट योजना में प्रत्येक टैबलेट का मूल्य कितना निर्धारित किया गया है",
+    "a": "10,000 रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "f7683f9028",
+   "date": "2026-12-18",
+   "fact": "मुख्यमंत्री ने 985 करोड़ रुपये की लागत वाले 107 विकास परियोजनाओं का शिलान्यास किया, जिसमें 73 नई सड़कों (465 किमी) शामिल हैं",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "107 विकास परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "देहरादून: सीएम ने 985 करोड़ रुपये से अधिक लागत की 107 विकास परियोजनाओं का किया शिलान्यास, गिनाई प्राथमिकता",
+     "link": "https://www.amarujala.com/dehradun/cm-dhami-unveils-107-development-projects-worth-including-73-new-roads-and-rishikesh-ganga-corridor-works-2026-12-18",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड में बनेंगी 465 किलोमीटर लंबी 73 नई सड़कें, CM धामी ने 985 करोड़ की 107 परियोजनाओं का किया शिलान्यास",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGlEQW55M3lsNV9ySFpVNFBUSFBXemR3clJkSUItdmFsQmFDTEZ3VHNNMTJDY1R2bk1JQ2tVcFRWdldpY3MwbXlXU0llQ3dyR0hKRlNXM3NqS2lDOTNWMU5CWTBTVjdfdUtsMkQwbE5LMU53NllLMG4wNmNHZzZQRERiM1hWcTliODdMNzRRYlUzVHQwMHZzZzFWLUI1ZHVDRHN5dlNfT1dxZw?oc=5",
+     "source": "MP Breaking News"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.277Z",
+   "details": [
+    {
+     "k": "कुल सड़क लंबाई",
+     "v": "465.27 किलोमीटर"
+    },
+    {
+     "k": "प्रधानमंत्री ग्राम सड़क योजना ",
+     "v": "वर्ष 2000 में",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने 985 करोड़ रुपये लागत की 107 विकास परियोजनाओं का शिलान्यास किया, जिसमें पीएमजीएसवाई‑IV के तहत 73 नई मोटर मार्ग (465 किमी) शामिल हैं।",
+   "quiz": {
+    "q": "प्रधानमंत्री ग्राम सड़क योजना‑IV के तहत कितनी मोटर मार्ग बनेंगे और उनकी कुल लंबाई क्या है",
+    "a": "73 मोटर मार्ग, 465.27 किलोमीटर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "7f616b2ffc",
+   "date": "2026-12-18",
+   "fact": "डिजिटल भूमि प्रबंधन में 'नक्शा परियोजना' के उत्कृष्ट कार्य के लिए उत्तराखंड को राष्ट्रीय पुरस्कार मिला",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 2,
+   "tag": "नक्शा परियोजना पुरस्कार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "डिजिटल भूमि प्रबंधन में उत्तराखण्ड ने लहराया परचम: ‘नक्शा परियोजना’ के उत्कृष्ट क्रियान्वयन पर मिला राष्ट्रीय अवॉर्ड - uttarakhand wins naksha achiever award for digital land management",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNTh1RFk0N0oyeXB2c3pkVWx0aVJmNTJxdE1qSjhNdmoyeURnem9VbzlPeHZzNlBPLVEwRzlqUllMUmthRVJvTl9HLTYtT2psb1ROZW9IdTFaX0dKd3BzMG5EdzFSZ2pPV3JTbUJNSFlvTkcxQ1V2RVJxTTNSamRSX1VJUklnTWczSGp4LUZ4WWlpTW9rQVdRYm03V1Z0Yk94UFViUWdoQ2dIcjRwVzNfaF9ZYVRfdjZ5VzZXTEdEaGFFaWhoSFMwag?oc=5",
+     "source": "Jagran"
+    },
+    {
+     "title": "Uttrakhand News : मुख्यमंत्री पुष्कर सिंह धामी के नेतृत्व में राज्य ने हासिल की बड़ी उपलब्धि, नक्शा परियोजना के प्रभावी क्रियान्वयन के लिए मिला राष्ट्रीय पुरस्कार",
+     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcDBXLUh2dnM5S0pkMFNmUDRVaDJDckx4c3VTSWFwbXZOb3RDSVQ1enNySUhtckxGcUluQmRuZDBCcDA5NVFOLXFyQVFxUzVtQ0pSdWVDaDg3Um9LVFFlUk82SXNGajhYZmR1MzdDMmNFTGc3VWdyS2dSVS0zSTFnbkVWdEtfbzRiTXZHMWVWZkpKRWhzcFo0TW03WHpqYkZpNTZhckd3Z1AwX0FCLWtYQ0hMTGNuMnBpVnhhYlVidmI1dWx1cGZuaEJENkVtMTJ0SmxzWlItbEg1aXBFT3o3MlZKdkVzYkNBb2NwVC1oMGJuTVp4Skt1MTdzZDZzRVVpUzJwS0hsaWFLR09Da3NNeThtaXFIeUF5dkFCRURDWE1wc2RCRkF5UFlxMEhzYTc0Z0pnaVc0NVBzZw?oc=5",
+     "source": "Khabar Fast"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.278Z",
+   "details": [
+    {
+     "k": "नेतृत्व",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी के नेतृत्व में परियोजना लागू हुई"
+    }
+   ],
+   "sum": "डिजिटल भूमि प्रबंधन में नक्शा परियोजना के उत्कृष्ट कार्य को राष्ट्रीय पुरस्कार मिला, जिसे मुख्यमंत्री पुष्कर सिंह धामी के नेतृत्व में लागू किया गया।",
+   "quiz": {
+    "q": "कौन सी परियोजना के उत्कृष्ट कार्य के लिए उत्तराखंड को राष्ट्रीय पुरस्कार मिला?",
+    "a": "नक्शा परियोजना"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "88bcdeb8e8",
+   "date": "2026-12-18",
+   "fact": "केदारनाथ‑माणा और नंदाकिनी घाटियों में स्वचालित मौसम स्टेशन स्थापित कर ग्लेशियर मॉनिटरिंग शुरू की गई",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "स्वचालित मौसम स्टेशन",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "हिमालय में पिघलते ग्लेशियरों की रियल-टाइम मॉनिटरिंग, केदारनाथ-माणा और नंदाकिनी घाटी में लगे स्वचालित मौसम स्टेशन - uttarakhand automatic weather river monitoring network",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUUZscTVoQnhHQ1p3V09tM3M1LS1BWDM3UXYwYmQzSS1CdU1fa2YzbWhxSExhV0s3VTQ0UmpvNnZIaTVteUp6NFpqY1FzY05BYnBiWkNuU1E0SlNJYUdOSTBFeE5hS01aSXJwVHROQVhJX0tnXzNWYmtaTUJtTnRYbk8ycGNkTzVmanN5QUV5VEI3WklzMDFSNEg0dDY0bFY4NXFsUUZJaHJ4NnFOR2VLUDZR?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.278Z",
+   "details": [
+    {
+     "k": "उद्देश्य",
+     "v": "हिमालय में पिघलते ग्लेशियरों की निगरानी के लिए डेटा संग्रह"
+    },
+    {
+     "k": "केदारनाथ‑माणा",
+     "v": "केदारनाथ‑माणा घाटी चमोली जिले में स्थित",
+     "t": "g"
+    },
+    {
+     "k": "नंदाकिनी",
+     "v": "नंदाकिनी घाटी उत्तराखंड के रुद्रप्रयाग (उडुपी) में स्थित",
+     "t": "g"
+    }
+   ],
+   "sum": "केदारनाथ‑माणा और नंदाकिनी घाटियों में स्वचालित मौसम स्टेशन स्थापित कर ग्लेशियरों की रियल‑टाइम मॉनिटरिंग शुरू की गई।",
+   "quiz": {
+    "q": "केदारनाथ‑माणा और नंदाकिनी घाटियों में स्थापित किए गए उपकरण कौन से हैं?",
+    "a": "स्वचालित मौसम स्टेशन"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "5d96a64dcb",
+   "date": "2026-12-18",
+   "fact": "टिहरी (लखवाड़) बांध के विस्थापितों को हरिद्वार में भूमिधर अधिकार प्रदान करने की योजना तैयार की गई",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "बांध विस्थापितों को भूमिधर अधिकार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "मुख्यमंत्री पुष्कर सिंह धामी के प्रयासों से टिहरी बांध प्रभावितों के भूमिधरी अधिकार का रास्ता हुआ साफ",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUEh3QlQ5TmdpTzlmU3pUeWlxNUJRdWxmanQ0OV9nOU9neGhPam9xZXV3akluVlE2UTE4anlKM1g2VC1FWGtuck9hZzR6dXpLWjNvVUNaVVpTbHJsMl9YU1JUdXBqTFp3d3cycXNwdlBxWXJWbDJ4bm81ckxNdUhNZEplVFlnZWQ1MktpSnBpT0VJUy1LTk5EN1RidndnT3Bxcnl2UWQ1elJ3R0dhWTFoY2JKTDU2OHdva1o0cVlZRUZHYWpmWktfT042dUpnWV9LeTBvX3l3dVEwcnBHdXNvVGR6Q1Y5YVJRTFZuUUdyQlJkRnBuQjhpLWltWWNCM0lTUkxuVXE2eXR1c2dYbzc3d0Y3cWwxMlF3?oc=5",
+     "source": "Ghamasan News"
+    },
+    {
+     "title": "टिहरी बांध विस्थापितों को हरिद्वार में मिलेगा भूमिधरी अधिकार मुख्यमंत्री धामी की सौगात देने की तैयारी",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkxETDR5QUl0T2xXRGFmbURod1ZlODJHTnJiRHp0emJsVFlacVB1TjUwUXBxZ1NKWjR1RTVrR1Y3Q2VvWWZrc181cDN1Mm5PcTJfZncxUFV5bHBwSW85N0tkaWlaTlhxb2FrSElVVTJLQW5pRVd4ZXkxcnVTLS11NExSM0liTF95V056cjVsaUR6bzlHWGFKMmFSeXppbWhhNTBMZWRoYnVzWVF3U3gyS1g4QVZRQWQyWElZ?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.278Z",
+   "details": [
+    {
+     "k": "भूमिधर अधिकार की जमीन",
+     "v": "विस्थापितों को 369 हेक्टेयर भूमि पर मालिकाना हक मिलेगा"
+    },
+    {
+     "k": "मुख्यमंत्री",
+     "v": "योजना को मुख्यमंत्री पुष्कर सिंह धामी ने तैयार किया"
+    },
+    {
+     "k": "बांध का नदी",
+     "v": "टिहरी बांध भगीरथी नदी पर स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने टिहरी (लखवाड़) बांध के विस्थापित परिवारों को हरिद्वार में 369 हेक्टेयर भूमि पर भूमिधर अधिकार देने की योजना तैयार की।",
+   "quiz": {
+    "q": "टिहरी बांध के विस्थापितों को हरिद्वार में कितनी हेक्टेयर भूमि पर भूमिधर अधिकार प्रदान किए जाएंगे?",
+    "a": "369 हेक्टेयर"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "ba4a599355",
+   "date": "2026-12-18",
+   "fact": "धामी सरकार ने विभिन्न जनपदों में कुल 63.27 करोड़ रुपये के विकास परियोजनाओं को मंजूरी दी",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "63.27 करोड़ विकास परियोजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "धामी सरकार की बड़ी सौगात: विभिन्न जनपदों की विकास परियोजनाओं को ₹63.27 करोड़ मंजूर",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzA3Y3djSVJ3d01kVzZsLXMyX3R4LXBMaWV3OHE2cVJ3c2NBamxfUTRqMG52UVROZ2txaTVnMHByWEVHQmtpUEdkVTcxUzljTG1aOEo4em1Wd0xfNjlXWU5oUFpjaGpFOG1TWE5scF9mN0tRYm9uUml3TklUNjl2bVVqRnh2VGZoRkY1em0zWW9YQ2xUeDRXZ2drbktFQlRiZnR3OTVhRXp6bkxwY3NBRkQ5NU5PcnZJN2RaNjJBU21fUXM?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.278Z",
+   "details": [
+    {
+     "k": "जिलों की संख्या",
+     "v": "यह मंजूरी उत्तराखंड के 11 जिलों में लागू होगी"
+    },
+    {
+     "k": "मुख्यमंत्री",
+     "v": "परियोजनाओं को मुख्यमंत्री पुष्कर सिंह धामी ने स्वीकृत किया"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने विभिन्न जनपदों में कुल 63.27 करोड़ रुपये की विकास परियोजनाओं को मंजूरी दी, जिससे 11 जिलों को लाभ मिलेगा।",
+   "quiz": {
+    "q": "धामी सरकार ने विकास परियोजनाओं के लिए कुल कितनी राशि मंजूर की?",
+    "a": "63.27 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "87697edd40",
    "date": "2026-12-17",
@@ -1852,6 +2239,83 @@
    "quiz": {
     "q": "लोहाघाट के पंचेश्वर टैक्सी स्टैंड पर प्रस्तावित मल्टीलेवल पार्किंग में कितने वाहन खड़े हो सकेंगे?",
     "a": "81"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "e0e0b5a5f9",
+   "date": "2026-12-17",
+   "fact": "पिथौरागढ़ में पासपोर्ट सेवा केंद्र का उद्घाटन केंद्रीय मंत्री अजय टम्टा ने किया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "पिथौरागढ़ पासपोर्ट केंद्र",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पिथौरागढ़ में खुला पासपोर्ट सेवा केंद्र, सीमांत जिले को मिली बड़ी सौगात, केंद्रीय मंत्री अजय टम्टा ने किया उद्घाटन - pithoragarh passport seva kendra a historic achievement for border district",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUkRBRExwY2RqZ2JlV2QzNlJpWEU1QTlteGduSFZqOXhXcmw2bmxfaTA2SnVKd0NNT21MMWF4TWdmNVhVTFhydVVNUG1XeXJoei1GSmNraV9lRF9nYm1MTWRDUG9JN3BEalplVVZKYW90cjlWa21qX1prck9SUTVMTDRGRlFDUC04UkJzWnNac2EyWjI4MTBpQURxRktCWkl6R3QyQmZsdFk2RHZiYkpkN3NsOXZCa1VtcE9TRDRHZFhIcDlTa0dZWnZILWc1NmY4clE?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-18T18:36:37.597Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "पिथौरागढ़, उत्तराखंड का सीमांत जिला"
+    },
+    {
+     "k": "पहले दिन की भीड़",
+     "v": "उद्घाटन के पहले दिन ही कई नागरिकों ने आवेदन करने के लिए आए"
+    },
+    {
+     "k": "सीमा",
+     "v": "पिथौरागढ़ नेपाल और चीन (तिब्बत) की सीमा के निकट स्थित है",
+     "t": "g"
+    },
+    {
+     "k": "क्षेत्रफल",
+     "v": "यह उत्तराखंड का सबसे बड़ा क्षेत्रफल वाला जिला है",
+     "t": "g"
+    }
+   ],
+   "depth": "headlines"
+  },
+  {
+   "id": "d3d25d4247",
+   "date": "2026-12-17",
+   "fact": "तनकपुर‑बागेश्वर रेल लाइन परियोजना का अनुमानित लागत 45 000 करोड़ रुपये बताया गया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "तनकपुर बागेश्वर रेल लाइन",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "रिवर्स पलायन, 45 हजार करोड़ की टनकपुर-बागेश्वर रेललाइन; सीएम धामी ने गिनाईं सरकार की बड़ी उपलब्धियां- cm pushkar singh dhami highlights reverse migration tanakpur bageshwar rail line house of himalayas ucc and land law",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbUY2MHZKeWdMMC02andpY3RTR240S0lER1hlT0t2bjhZYnVMRDFoeDhGRzE3NFJIanRRQkhrU1ZCZk1rcTFNejZhN1RrNjcyc2FHMkNNU0lPVmNEQVZXZW5hNXkxdXNQa202Vlk0Q3lYOU9QdWx4Tkl6bUhTVUxFMW1UNkNCblAwel93RzZrMkJwYXk1Wm5ZMFZFTVBjQk1ibEF5UktxUU1UZWZ3MFJubDdrWEdCalRDQmkxbjVBa2JBcmd6STd4NnpEXzE4NkhlWXlXQjhCTEQ1UXBMUnpBVm1MMlRZT2xUajc3TzRMZVZnYWQyRnFFWmVpemZwREdYZkZCStIBhAJBVV95cUxQbUY2MHZKeWdMMC02andpY3RTR240S0lER1hlT0t2bjhZYnVMRDFoeDhGRzE3NFJIanRRQkhrU1ZCZk1rcTFNejZhN1RrNjcyc2FHMkNNU0lPVmNEQVZXZW5hNXkxdXNQa202Vlk0Q3lYOU9QdWx4Tkl6bUhTVUxFMW1UNkNCblAwel93RzZrMkJwYXk1Wm5ZMFZFTVBjQk1ibEF5UktxUU1UZWZ3MFJubDdrWEdCalRDQmkxbjVBa2JBcmd6STd4NnpEXzE4NkhlWXlXQjhCTEQ1UXBMUnpBVm1MMlRZT2xUajc3TzRMZVZnYWQyRnFFWmVpemZwREdYZkZCSg?oc=5",
+     "source": "Newsnation"
+    }
+   ],
+   "added": "2026-12-18T18:36:37.597Z",
+   "details": [
+    {
+     "k": "उल्लेखकर्ता",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी ने इसे सरकार की बड़ी उपलब्धि कहा"
+    },
+    {
+     "k": "टनकपुर की सीमा स्थिति",
+     "v": "टनकपुर भारत‑नेपाल सीमा पर स्थित एक प्रमुख सीमा टाउन है",
+     "t": "g"
+    },
+    {
+     "k": "बागेश्वर का जिला",
+     "v": "बागेश्वर उत्तराखंड का एक पहाड़ी जिला है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड सरकार ने टनकपुर‑बागेश्वर रेल लाइन परियोजना की अनुमानित लागत 45 हजार करोड़ रुपये बताई, जिसे मुख्यमंत्री पुष्कर सिंह धामी ने बड़ी उपलब्धि कहा।",
+   "quiz": {
+    "q": "टनकपुर‑बागेश्वर रेल लाइन परियोजना का अनुमानित खर्च कितना बताया गया?",
+    "a": "45,000 करोड़ रुपये"
    },
    "depth": "headlines"
   },
@@ -10434,6 +10898,48 @@
    "depth": "article"
   },
   {
+   "id": "c1a88921d2",
+   "date": "2026-10-13",
+   "fact": "पर्यटन विभाग प्राकृतिक गर्म जल स्रोतों पर आधारित पर्यटन की शुरुआत पिथौरागढ़ ज़िले के मदकोट से करने की तैयारी में है, जहाँ भू-तापीय स्नान कुंड और ठहरने की सुविधा बनेगी।",
+   "cat": "पर्यटन/पर्यावरण",
+   "imp": 3,
+   "tag": "मदकोट में गर्म जल स्रोत पर्यटन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Uttarakhand Plans Hot Spring Tourism Project at Madkot in Pithoragarh",
+     "link": "https://indianmasterminds.com/news/uttarakhand-hot-spring-tourism-madkot-241088/",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-18T12:00:00.000Z",
+   "details": [
+    {
+     "k": "पहला स्थल",
+     "v": "मदकोट (पिथौरागढ़), गोरी गंगा घाटी"
+    },
+    {
+     "k": "सुविधा",
+     "v": "भू-तापीय स्नान कुंड और पर्यटकों के ठहरने की व्यवस्था, सफल होने पर दूसरे स्रोतों पर भी"
+    },
+    {
+     "k": "स्रोत",
+     "v": "वाडिया हिमालय भूविज्ञान संस्थान के शोध में राज्य में कम से कम 40 सक्रिय गर्म जल स्रोत चिह्नित हैं"
+    },
+    {
+     "k": "प्रसिद्ध गर्म कुंड",
+     "v": "बदरीनाथ का तप्त कुंड, गौरीकुंड और यमुनोत्री का सूर्य कुंड",
+     "t": "g"
+    }
+   ],
+   "sum": "पहाड़ के गर्म जल स्रोतों से वेलनेस पर्यटन की संभावना।",
+   "quiz": {
+    "q": "उत्तराखंड में गर्म जल स्रोत पर्यटन की पहली परियोजना कहाँ प्रस्तावित है?",
+    "a": "मदकोट (पिथौरागढ़)"
+   },
+   "depth": "article"
+  },
+  {
    "id": "3d3957f225",
    "date": "2026-10-13",
    "fact": "चमोली के वसुंधरा ताल पर राज्य की पहली हिमनद झील पूर्व चेतावनी प्रणाली का पहला चरण 13 अक्टूबर को पूरा हुआ। यह राष्ट्रीय GLOF जोखिम न्यूनीकरण कार्यक्रम के तहत लगी पायलट प्रणाली है।",
@@ -10473,48 +10979,6 @@
    "quiz": {
     "q": "वसुंधरा ताल पर पूर्व चेतावनी प्रणाली किस संस्था ने लगाई?",
     "a": "उत्तराखंड राज्य आपदा प्रबंधन प्राधिकरण (USDMA)"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "c1a88921d2",
-   "date": "2026-10-13",
-   "fact": "पर्यटन विभाग प्राकृतिक गर्म जल स्रोतों पर आधारित पर्यटन की शुरुआत पिथौरागढ़ ज़िले के मदकोट से करने की तैयारी में है, जहाँ भू-तापीय स्नान कुंड और ठहरने की सुविधा बनेगी।",
-   "cat": "पर्यटन/पर्यावरण",
-   "imp": 3,
-   "tag": "मदकोट में गर्म जल स्रोत पर्यटन",
-   "model": "manual-backfill",
-   "refs": [
-    {
-     "title": "Uttarakhand Plans Hot Spring Tourism Project at Madkot in Pithoragarh",
-     "link": "https://indianmasterminds.com/news/uttarakhand-hot-spring-tourism-madkot-241088/",
-     "source": "Indian Masterminds"
-    }
-   ],
-   "added": "2026-12-18T12:00:00.000Z",
-   "details": [
-    {
-     "k": "पहला स्थल",
-     "v": "मदकोट (पिथौरागढ़), गोरी गंगा घाटी"
-    },
-    {
-     "k": "सुविधा",
-     "v": "भू-तापीय स्नान कुंड और पर्यटकों के ठहरने की व्यवस्था, सफल होने पर दूसरे स्रोतों पर भी"
-    },
-    {
-     "k": "स्रोत",
-     "v": "वाडिया हिमालय भूविज्ञान संस्थान के शोध में राज्य में कम से कम 40 सक्रिय गर्म जल स्रोत चिह्नित हैं"
-    },
-    {
-     "k": "प्रसिद्ध गर्म कुंड",
-     "v": "बदरीनाथ का तप्त कुंड, गौरीकुंड और यमुनोत्री का सूर्य कुंड",
-     "t": "g"
-    }
-   ],
-   "sum": "पहाड़ के गर्म जल स्रोतों से वेलनेस पर्यटन की संभावना।",
-   "quiz": {
-    "q": "उत्तराखंड में गर्म जल स्रोत पर्यटन की पहली परियोजना कहाँ प्रस्तावित है?",
-    "a": "मदकोट (पिथौरागढ़)"
    },
    "depth": "article"
   },
@@ -16562,54 +17026,6 @@
    "depth": "article"
   },
   {
-   "id": "1b7367c043",
-   "date": "2026-01-29",
-   "fact": "उत्तराखंड लोक सेवा आयोग ने 29 जनवरी 2026 को अपना 24वाँ वार्षिक प्रतिवेदन राज्यपाल को सौंपा। 25 फ़रवरी को मंत्रिमंडल ने इसे विधानसभा के पटल पर रखने की मंज़ूरी दी।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "लोक सेवा आयोग का 24वाँ वार्षिक प्रतिवेदन",
-   "model": "manual-backfill",
-   "refs": [
-    {
-     "title": "लोक भवन प्रेस नोट, 29 जनवरी 2026",
-     "link": "https://governoruk.gov.in/?p=56375",
-     "source": "लोक भवन उत्तराखंड"
-    },
-    {
-     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
-     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
-     "source": "Uttarakhand News Network"
-    }
-   ],
-   "added": "2026-12-17T10:00:00.000Z",
-   "details": [
-    {
-     "k": "किसे सौंपा",
-     "v": "राज्य लोक सेवा आयोग अपना वार्षिक प्रतिवेदन राज्यपाल को देता है, मुख्यमंत्री को नहीं"
-    },
-    {
-     "k": "अनुच्छेद",
-     "v": "323(2) राज्य आयोग के लिए और 323(1) संघ लोक सेवा आयोग के लिए",
-     "t": "g"
-    },
-    {
-     "k": "आगे की प्रक्रिया",
-     "v": "राज्यपाल प्रतिवेदन को विधानमंडल के सामने रखवाते हैं। आयोग की सलाह न मानी गई हो तो कारण भी बताने होते हैं",
-     "t": "g"
-    },
-    {
-     "k": "मुख्यालय",
-     "v": "हरिद्वार"
-    }
-   ],
-   "sum": "अनुच्छेद 323(2) के अधीन आयोग ने राज्यपाल को वार्षिक लेखा-जोखा दिया।",
-   "quiz": {
-    "q": "राज्य लोक सेवा आयोग अपना वार्षिक प्रतिवेदन किसे सौंपता है?",
-    "a": "राज्यपाल को (अनुच्छेद 323(2))"
-   },
-   "depth": "article"
-  },
-  {
    "id": "c9abb271e5",
    "date": "2026-01-29",
    "fact": "हैदराबाद के बेगमपेट हवाई अड्डे पर 29 जनवरी 2026 को विंग्स इंडिया 2026 में उत्तराखंड को \"बेस्ट स्टेट फ़ॉर प्रमोशन ऑफ़ एविएशन इकोसिस्टम\" पुरस्कार मिला।",
@@ -16658,6 +17074,54 @@
    "quiz": {
     "q": "विंग्स इंडिया 2026 में उत्तराखंड को कौन-सा पुरस्कार मिला?",
     "a": "बेस्ट स्टेट फ़ॉर प्रमोशन ऑफ़ एविएशन इकोसिस्टम"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "1b7367c043",
+   "date": "2026-01-29",
+   "fact": "उत्तराखंड लोक सेवा आयोग ने 29 जनवरी 2026 को अपना 24वाँ वार्षिक प्रतिवेदन राज्यपाल को सौंपा। 25 फ़रवरी को मंत्रिमंडल ने इसे विधानसभा के पटल पर रखने की मंज़ूरी दी।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "लोक सेवा आयोग का 24वाँ वार्षिक प्रतिवेदन",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "लोक भवन प्रेस नोट, 29 जनवरी 2026",
+     "link": "https://governoruk.gov.in/?p=56375",
+     "source": "लोक भवन उत्तराखंड"
+    },
+    {
+     "title": "Uttarakhand cabinet approves 28 proposals; 10 percent budget hike expected",
+     "link": "https://uttarakhandnewsnetwork.com/uttarakhand-news/uttarakhand-cabinet-approves-28-proposals-10-percent-budget-hike-expected-40519/",
+     "source": "Uttarakhand News Network"
+    }
+   ],
+   "added": "2026-12-17T10:00:00.000Z",
+   "details": [
+    {
+     "k": "किसे सौंपा",
+     "v": "राज्य लोक सेवा आयोग अपना वार्षिक प्रतिवेदन राज्यपाल को देता है, मुख्यमंत्री को नहीं"
+    },
+    {
+     "k": "अनुच्छेद",
+     "v": "323(2) राज्य आयोग के लिए और 323(1) संघ लोक सेवा आयोग के लिए",
+     "t": "g"
+    },
+    {
+     "k": "आगे की प्रक्रिया",
+     "v": "राज्यपाल प्रतिवेदन को विधानमंडल के सामने रखवाते हैं। आयोग की सलाह न मानी गई हो तो कारण भी बताने होते हैं",
+     "t": "g"
+    },
+    {
+     "k": "मुख्यालय",
+     "v": "हरिद्वार"
+    }
+   ],
+   "sum": "अनुच्छेद 323(2) के अधीन आयोग ने राज्यपाल को वार्षिक लेखा-जोखा दिया।",
+   "quiz": {
+    "q": "राज्य लोक सेवा आयोग अपना वार्षिक प्रतिवेदन किसे सौंपता है?",
+    "a": "राज्यपाल को (अनुच्छेद 323(2))"
    },
    "depth": "article"
   },
@@ -17292,5 +17756,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-18T02:31:10.486Z"
+ "updated": "2026-12-18T18:42:50.464Z"
 }
