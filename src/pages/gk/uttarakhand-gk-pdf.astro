@@ -1,5 +1,6 @@
 ---
 import Article from '../../layouts/Article.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
 import meta from '../../data/gk-pdf.json';
 const PDF = '/pdf/uttarakhand-gk.pdf';
 const faq = [
@@ -21,6 +22,7 @@ const faq = [
     <li><a href="/mock-test/">फ़्री मॉक टेस्ट</a> देकर जाँचें कि याद कितना रहा।</li>
   </ol>
   <p>करेंट अफेयर्स की PDF अलग हैं: <a href="/current-affairs/abhyas/">हर महीने की PDF और टेस्ट</a>। नक्शे: <a href="/gk/uttarakhand-maps/">उत्तराखंड के नक्शे PDF में</a>।</p>
+  <BuyPdf items={['pyq', 'kit', 'combo']} head="और गहरी तैयारी के लिए" note="फ़्री PDF के साथ ये दो PDF: असली PYQ का विषयवार बैंक और पुलिस परीक्षाओं की रिवीजन किट।" />
 </Article>
 <style is:global>
   .gkdl { display: inline-flex; flex-direction: column; gap: 2px; padding: 12px 22px; border-radius: 12px; background: var(--green); color: #fff !important; font-weight: 700; font-size: 1.08rem; text-decoration: none; }

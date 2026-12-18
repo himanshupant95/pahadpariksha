@@ -1,5 +1,6 @@
 ---
 import Article from '../../layouts/Article.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
 import DATA from '../../data/pyq-hindi.json';
 import { HCHAPTERS, hHref } from '../../data/hindi';
 
@@ -55,6 +56,7 @@ const faq = [
       </ol>
     </section>
   ))}
+  <BuyPdf items={['kit', 'combo']} head="सामान्य हिंदी: पूरी रिवीजन किट" note="सामान्य हिंदी के 9 अध्याय और 200 अभ्यास प्रश्न, पुलिस SI-कांस्टेबल 2027 किट में।" />
 </Article>
 
 <style>

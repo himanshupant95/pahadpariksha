@@ -575,3 +575,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Dropped (no government or agency source found): Hemileccinum mushroom, March GLOF working group (replaced by 27 Aug ANI point), state tribal festival 25 Mar, UCC amendment act April notification, one district one sport draft 21 Apr (replaced by 2 Jul CM sports review), NSA powers to DMs, Lokayukta search committee, elephant radio-collaring, trout export to Nepal, Gori Ganga "13 km belt".
 - All 20 Drishti refs on older digest points were removed (every such point had other sources). Drishti is still cited in schemes.ts, exam-facts.ts, polity.ts, news.json, national-ca/2026-12-06 and -13, and four polity pages; not touched yet.
 - Monthly PDFs Jan–Nov regenerated. Practice sets not extended.
+
+## Paid PDF store (18 Dec 2026)
+- Instamojo store https://pahadpariksha.myinstamojo.com (free Lite plan, KYC done, payouts via Cashfree). 3 digital products, 3 downloads per buyer: SI-Constable 2027 kit ₹149, Uttarakhand GK PYQ bank ₹99, combo ZIP ₹199. Lite allows ONE product image (a second image makes Save fail with "feature not available").
+- Links and prices live in `src/data/store.ts`; `src/components/BuyPdf.astro` renders the buy box. Placed on: Police SI and Constable pages, every Hindi chapter (HindiChapter layout), every district/history/geography/polity chapter (their layouts), /pyq/, /pyq/<paper>/, /pyq/hindi/, /gk/uttarakhand-gk-pdf/. Store page /store/ (footer link "PDF Store").
+- PDFs are built by `scripts/store/` into gitignored `store-out/` (see scripts/store/README.md). Never commit them. Covers were made in ChatGPT and print the price, so a price change needs new covers too.
+- Store homepage/About/FAQ text was rewritten in the Instamojo Builder (pahadpariksha.stores.instamojo.com/builder). FAQ refund rule: no refund after download, except a broken file or one that does not match its description, reported within 7 days.

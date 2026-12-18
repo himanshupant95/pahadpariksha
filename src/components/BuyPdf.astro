@@ -1,0 +1,41 @@
+---
+// "Buy the PDF" box for paid study material on the Instamojo store. Links open the product page;
+// payment and delivery happen on Instamojo. `items` picks which products to show, in order.
+import { STORE, STORE_URL, type StoreItem } from '../data/store';
+interface Props { items?: StoreItem['key'][]; head?: string; note?: string }
+const { items = ['kit', 'pyq', 'combo'], head = 'पूरी तैयारी एक PDF में', note } = Astro.props;
+const list = items.map((k) => STORE[k]);
+---
+<aside class="bpdf notranslate" translate="no" aria-label="PDF खरीदें">
+  <p class="bpdf-h">{head}</p>
+  {note && <p class="bpdf-n">{note}</p>}
+  <div class="bpdf-g">
+    {list.map((p) => (
+      <a class="bpdf-c" href={p.url} rel="noopener" target="_blank" style={`background:${p.tone}`} data-store={p.key}>
+        <span class="bpdf-t">{p.title}</span>
+        <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
+        <span class="bpdf-f">
+          <span class="bpdf-p">{p.was && <s>₹{p.was}</s>}₹{p.price}</span>
+          <span class="bpdf-b">PDF खरीदें</span>
+        </span>
+      </a>
+    ))}
+  </div>
+  <p class="bpdf-s">UPI, कार्ड या नेट बैंकिंग से भुगतान · भुगतान के तुरंत बाद डाउनलोड लिंक ईमेल पर · <a href={STORE_URL} rel="noopener" target="_blank">सभी PDF देखें</a></p>
+</aside>
+<style>
+  .bpdf { margin: 22px 0; padding: 16px; border: 1px solid #fde68a; border-radius: 18px; background: #fffbeb; }
+  .bpdf-h { margin: 0 0 4px; font-weight: 800; font-size: 1.1rem; color: #422006; }
+  .bpdf-n { margin: 0 0 10px; font-size: .9rem; color: #713f12; }
+  .bpdf-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+  .bpdf-c { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 14px; color: #e0f2fe; text-decoration: none; box-shadow: 0 6px 16px rgba(15, 23, 42, .18); }
+  .bpdf-c:hover { filter: brightness(1.08); }
+  .bpdf-t { color: #fff; font-weight: 800; font-size: 1rem; line-height: 1.35; }
+  .bpdf-c ul { margin: 0; padding-left: 18px; font-size: .84rem; line-height: 1.5; }
+  .bpdf-f { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .bpdf-p { color: #fde68a; font-weight: 800; font-size: 1.25rem; }
+  .bpdf-p s { color: #cbd5e1; font-weight: 500; font-size: .9rem; margin-right: 6px; }
+  .bpdf-b { background: #facc15; color: #422006; font-weight: 800; padding: 7px 14px; border-radius: 99px; font-size: .9rem; }
+  .bpdf-s { margin: 10px 0 0; font-size: .82rem; color: #713f12; }
+  .bpdf-s a { color: #1d4ed8; }
+</style>

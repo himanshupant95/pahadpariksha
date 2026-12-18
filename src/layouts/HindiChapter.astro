@@ -39,6 +39,7 @@ const schema: Record<string, unknown>[] = [
 ];
 if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 import HindiPyq from '../components/HindiPyq.astro';
+import BuyPdf from '../components/BuyPdf.astro';
 ---
 <Base title={p.title} description={p.description} ogType="article" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>सामान्य हिंदी</a> › <span class="notranslate" translate="no">{me.title}</span></nav>
@@ -77,6 +78,7 @@ import HindiPyq from '../components/HindiPyq.astro';
 
       <slot />
       <HindiPyq ch={p.slug} />
+      <BuyPdf items={['kit', 'combo']} head="सामान्य हिंदी के सभी 9 अध्याय, एक PDF में" note="पुलिस SI-कांस्टेबल 2027 किट में यह अध्याय और बाकी सभी हिंदी अध्याय, 200 अभ्यास प्रश्नों के साथ।" />
       </div>
 
       {p.faq && p.faq.length > 0 && (

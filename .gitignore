@@ -16,3 +16,5 @@ public/stories/
 *-changed
 new-notices.json
 report-deploy
+# paid PDFs for the Instamojo store: never commit (public repo)
+store-out/

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
 import { SI_POSTS } from '../../data/exams';
 import { phase, applyButton } from '../../lib/phase';
 
@@ -71,6 +72,7 @@ const schema = [
   </section>
 
   <TgExamCta extra="पुलिस SI: सिलेबस, फिजिकल की तिथि और प्रवेश पत्र जारी होते ही चैनल पर सूचना।" />
+  <BuyPdf items={['kit', 'combo']} head="पुलिस SI 2027: उत्तराखंड GK + सामान्य हिंदी की रिवीजन किट" note="5 GK अध्याय, सामान्य हिंदी के 9 अध्याय और 200 अभ्यास प्रश्न, एक प्रिंट करने लायक PDF में।" />
 
   <h2 id="pad">पद और वेतन</h2>
   <div class="table-wrap"><table>
