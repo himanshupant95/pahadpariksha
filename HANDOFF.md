@@ -567,3 +567,11 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Licence of these assets: CC BY 4.0. Embed credit uses only the brand name (no keyword anchors, Google's widget-link rule).
 - `<table class="keep">` stays a table on phones (no card stacking).
 - Fixed: the live river maps and atlas showed Girthi/upper Dhauliganga (Chamoli) and the small Kali Rau near Almora in the Kali system; the rivers chapter said Nayar joins the Alaknanda (it joins the Ganga at Vyasghat).
+
+## 2026-12-18: Jan–Nov 2026 CA gap fill against Drishti IAS
+- Owner shared the merged Drishti IAS Uttarakhand monthly consolidations (Jan–Nov 2026, 550 pages). Only the Uttarakhand section was compared with `digest.json`; national items were ignored.
+- 39 missing points added by `scripts/ca-gapfill-2026-01-11.py` (model `manual-backfill`, added `2026-12-18T10:00:00.000Z`), all rewritten from scratch: Jan 4, Feb 1, Mar 7, Apr 6, May 1, Jun 6, Jul 4, Aug 4, Sep 1, Oct 5. November had no real gaps.
+- Second sources were checked for ICJS 2.0 ranking, Wings India award, Gambling Act (cabinet 6 Mar, Act notified 11 May 2026) and Jaspal Rana (died 12 Jun 2026, AIR + PMIndia). The rest rest on Drishti alone (date page or monthly PDF in refs). Where only Drishti's publication date was known, the point's date is that day and the fact text says only the month.
+- Left out on purpose: routine sanctions, district meetings, Op Prahar, Vatayan book, Agnipath explainer, Mount Mukut (height 7,045 m unclear), STI policy 2026 (Drishti says released on 30 Sep, our 30 Sep point says it was still being drafted), madrasa board (covered by 1 Jul point), forest martyrs memorial (covered 7 Dec), undated May/June items (Himkashth app, Operation Kalki, sports university land, Nanda Devi biomonitoring, ₹4,800 cr SLSWCC, Kedarnath green belt, PCU solar).
+- Monthly PDFs for Jan–Oct regenerated. Practice sets (`src/data/ca-practice/`) were NOT extended with the new points.
+- Kruti Dev text in those PDFs can be converted with a small mapping script (not committed); the Jan–Mar PDFs use broken Unicode and read as-is.
