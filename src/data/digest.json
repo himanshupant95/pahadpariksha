@@ -1747,7 +1747,8 @@
   "9633aaecfb99",
   "2a92c7d3bbb2",
   "69465c587932",
-  "26bb5e99284d"
+  "26bb5e99284d",
+  "862078f43738"
  ],
  "points": [
   {
@@ -1816,6 +1817,45 @@
     "a": "16 दिसंबर 2026"
    },
    "depth": "article"
+  },
+  {
+   "id": "c8145a4267",
+   "date": "2026-12-17",
+   "fact": "लोहागढ़, चम्पावत में मल्टीलेवल पार्किंग निर्माण का अनुमानित खर्च लगभग 10 करोड़ रुपये है।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "लोहागढ़ पार्किंग",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "CM धामी का ऐलान, लोहागढ़ में होगा मल्टीलेवल पार्किंग का निर्माण, करीब 10 करोड़ रुपये होंगे खर्च- uttarakhand champawat lohaghat pancheshwar taxi stand multilevel parking 9 96 crore project details",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQ3JuQndvVzVpQXlXQVVSc05JNlYyTEdTZE11b3JFMHVqMUMyR3U4enBMRE1hWWRvZXFVYVVCVmhtcWd1Wm94MUlMT0FFM2dXcGN5azlEcTFXeWs4a1c3QWdKSWc3Z2tFZTBaZUtnR05WRVM3R0loc1pfVy05RzZfWlRveDg0V3AxbklNZ3c4aTkzX2JmVjV1ME5HNGJqT1NsRUoyeXBKQVc4X3J5V3ZpR0ZMMW9CNmJNczNleGNUbTdIN3JEbnZZOVFsbmhEVllXbm9BLWtOdFN1blRVTlRmelVRNzNJTUdfc0l0N2VsNNIB7wFBVV95cUxPQ3JuQndvVzVpQXlXQVVSc05JNlYyTEdTZE11b3JFMHVqMUMyR3U4enBMRE1hWWRvZXFVYVVCVmhtcWd1Wm94MUlMT0FFM2dXcGN5azlEcTFXeWs4a1c3QWdKSWc3Z2tFZTBaZUtnR05WRVM3R0loc1pfVy05RzZfWlRveDg0V3AxbklNZ3c4aTkzX2JmVjV1ME5HNGJqT1NsRUoyeXBKQVc4X3J5V3ZpR0ZMMW9CNmJNczNleGNUbTdIN3JEbnZZOVFsbmhEVllXbm9BLWtOdFN1blRVTlRmelVRNzNJTUdfc0l0N2VsNA?oc=5",
+     "source": "Newsnation"
+    }
+   ],
+   "added": "2026-12-18T02:30:55.999Z",
+   "details": [
+    {
+     "k": "घोषणा करने वाला",
+     "v": "मुख्यमंत्री धमी"
+    },
+    {
+     "k": "चम्पावत जिला",
+     "v": "उत्तराखंड का एक जिला, जिसकी स्थापना 1997 में हुई",
+     "t": "g"
+    },
+    {
+     "k": "धमी का पदकाल",
+     "v": "धमी उत्तराखंड के मुख्यमंत्री, पद 2021 से",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धमी ने लोहागढ़, चम्पावत में मल्टीलेवल पार्किंग बनाने की योजना का एलान किया, जिसकी अनुमानित लागत लगभग 10 करोड़ रुपये है।",
+   "quiz": {
+    "q": "लोहागढ़, चम्पावत में मल्टीलेवल पार्किंग निर्माण की अनुमानित लागत कितनी है",
+    "a": "लगभग 10 करोड़ रुपये"
+   },
+   "depth": "headlines"
   },
   {
    "id": "ptcl16dec26",
@@ -15743,5 +15783,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-17T23:54:36.044Z"
+ "updated": "2026-12-18T02:31:10.486Z"
 }
