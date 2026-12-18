@@ -1809,60 +1809,10 @@
   "62cbda199ef8",
   "787aabab3f5a",
   "73ab66d5a39e",
-  "2276183367e6"
+  "2276183367e6",
+  "3960c586ff08"
  ],
  "points": [
-  {
-   "id": "f7683f9028",
-   "date": "2026-12-18",
-   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 18 दिसंबर 2026 को देहरादून में ₹985 करोड़ से अधिक की 107 विकास परियोजनाओं का शिलान्यास किया, जिनमें प्रधानमंत्री ग्राम सड़क योजना-IV के पहले चरण की 465.27 किमी लंबी 73 सड़कें शामिल हैं।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "107 परियोजनाओं का शिलान्यास",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "देहरादून: सीएम ने 985 करोड़ रुपये से अधिक लागत की 107 विकास परियोजनाओं का किया शिलान्यास, गिनाई प्राथमिकता",
-     "link": "https://www.amarujala.com/dehradun/cm-dhami-unveils-107-development-projects-worth-including-73-new-roads-and-rishikesh-ganga-corridor-works-2026-12-18",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "उत्तराखंड में बनेंगी 465 किलोमीटर लंबी 73 नई सड़कें, CM धामी ने 985 करोड़ की 107 परियोजनाओं का किया शिलान्यास",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGlEQW55M3lsNV9ySFpVNFBUSFBXemR3clJkSUItdmFsQmFDTEZ3VHNNMTJDY1R2bk1JQ2tVcFRWdldpY3MwbXlXU0llQ3dyR0hKRlNXM3NqS2lDOTNWMU5CWTBTVjdfdUtsMkQwbE5LMU53NllLMG4wNmNHZzZQRERiM1hWcTliODdMNzRRYlUzVHQwMHZzZzFWLUI1ZHVDRHN5dlNfT1dxZw?oc=5",
-     "source": "MP Breaking News"
-    }
-   ],
-   "added": "2026-12-18T18:38:44.277Z",
-   "details": [
-    {
-     "k": "स्थान",
-     "v": "मुख्य सेवक सदन, मुख्यमंत्री कैंप कार्यालय, देहरादून"
-    },
-    {
-     "k": "PMGSY-IV (पहला चरण)",
-     "v": "73 मोटर मार्ग, कुल 465.27 किमी, लागत ₹630.59 करोड़"
-    },
-    {
-     "k": "ऋषिकेश-गंगा कॉरिडोर",
-     "v": "कुल ₹183.06 करोड़: त्रिवेणी घाट पुनर्विकास ₹115 करोड़, लगभग 7 किमी आस्था पथ का सौंदर्यीकरण ₹35.78 करोड़, चंद्रभागा नदी पर 150 मीटर लंबा और 9 मीटर चौड़ा पैदल पुल ₹32.28 करोड़"
-    },
-    {
-     "k": "कॉरिडोर की कार्यदायी संस्था",
-     "v": "उत्तराखंड निवेश एवं आधारभूत संरचना विकास बोर्ड (UIIDB)"
-    },
-    {
-     "k": "प्रधानमंत्री ग्राम सड़क योजना",
-     "v": "25 दिसंबर 2000 को शुरू, ग्रामीण बसावटों को बारहमासी सड़क से जोड़ने के लिए",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री धामी ने 18 दिसंबर को मुख्य सेवक सदन, देहरादून में ₹985 करोड़ से अधिक की 107 परियोजनाओं का शिलान्यास किया। इनमें PMGSY-IV के पहले चरण की 73 सड़कें (465.27 किमी, ₹630.59 करोड़) और ऋषिकेश-गंगा कॉरिडोर के तीन काम (₹183.06 करोड़) हैं।",
-   "quiz": {
-    "q": "18 दिसंबर 2026 को शिलान्यास हुई PMGSY-IV की पहली खेप में उत्तराखंड की कितनी सड़कें शामिल हैं?",
-    "a": "73 सड़कें (465.27 किमी)"
-   },
-   "depth": "article"
-  },
   {
    "id": "7f616b2ffc",
    "date": "2026-12-18",
@@ -1939,70 +1889,6 @@
    "depth": "article"
   },
   {
-   "id": "88bcdeb8e8",
-   "date": "2026-12-16",
-   "fact": "राष्ट्रीय स्वच्छ गंगा मिशन (NMCG) के सहयोग से राष्ट्रीय जल विज्ञान संस्थान, रुड़की ने केदारनाथ, माणा और नंदाकिनी घाटी में नए मौसम और नदी निगरानी स्टेशन लगाए हैं; जल शक्ति मंत्रालय ने 16 दिसंबर 2026 को यह जानकारी दी।",
-   "cat": "पर्यावरण",
-   "imp": 2,
-   "tag": "ऊपरी गंगा बेसिन में ग्लेशियर निगरानी",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "From Himalayan Glaciers to the Ganga: NMCG Advances Scientific Monitoring for Long-term River Conservation",
-     "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350279",
-     "source": "PIB"
-    },
-    {
-     "title": "NMCG supporting study to assess impact of Himalayan glacier melt on Ganga flows",
-     "link": "https://theprint.in/india/nmcg-supporting-study-to-assess-impact-of-himalayan-glacier-melt-on-ganga-flows/3128644/",
-     "source": "ThePrint (PTI)"
-    },
-    {
-     "title": "हिमालय में पिघलते ग्लेशियरों की रियल-टाइम मॉनिटरिंग, केदारनाथ-माणा और नंदाकिनी घाटी में लगे स्वचालित मौसम स्टेशन - uttarakhand automatic weather river monitoring network",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUUZscTVoQnhHQ1p3V09tM3M1LS1BWDM3UXYwYmQzSS1CdU1fa2YzbWhxSExhV0s3VTQ0UmpvNnZIaTVteUp6NFpqY1FzY05BYnBiWkNuU1E0SlNJYUdOSTBFeE5hS01aSXJwVHROQVhJX0tnXzNWYmtaTUJtTnRYbk8ycGNkTzVmanN5QUV5VEI3WklzMDFSNEg0dDY0bFY4NXFsUUZJaHJ4NnFOR2VLUDZR?oc=5",
-     "source": "Jagran"
-    }
-   ],
-   "added": "2026-12-18T18:38:44.278Z",
-   "details": [
-    {
-     "k": "अध्ययन करने वाले",
-     "v": "राष्ट्रीय जल विज्ञान संस्थान (NIH), रुड़की, IIT रुड़की के साथ; 8 जनवरी 2026 से शुरू, चार वर्ष"
-    },
-    {
-     "k": "क्षेत्र",
-     "v": "देवप्रयाग तक ऊपरी गंगा बेसिन: भागीरथी और अलकनंदा के जलग्रहण क्षेत्र"
-    },
-    {
-     "k": "केदारनाथ",
-     "v": "चोराबाड़ी और कंपेनियन ग्लेशियर के पास मौसम स्टेशन, सरस्वती नदी पर जल-स्तर और प्रवाह मापने के उपकरण"
-    },
-    {
-     "k": "माणा",
-     "v": "सतोपंथ ग्लेशियर के नीचे अलकनंदा पर मौसम स्टेशन और नदी निगरानी उपकरण"
-    },
-    {
-     "k": "नंदाकिनी घाटी",
-     "v": "नंदाकिनी नदी पर मौसम स्टेशन और जल-स्तर उपकरण"
-    },
-    {
-     "k": "क्षेत्रीय अभियान",
-     "v": "19-31 अक्टूबर 2026"
-    },
-    {
-     "k": "जिले",
-     "v": "केदारनाथ रुद्रप्रयाग में; माणा और नंदाकिनी घाटी चमोली में",
-     "t": "g"
-    }
-   ],
-   "sum": "NMCG ऊपरी गंगा बेसिन (देवप्रयाग तक) में ग्लेशियर पिघलने और नदी प्रवाह के संबंध पर चार वर्ष के अध्ययन में सहयोग कर रहा है। 19-31 अक्टूबर 2026 के अभियान में केदारनाथ, माणा और नंदाकिनी घाटी में मौसम और नदी जल-स्तर निगरानी उपकरण लगाए गए।",
-   "quiz": {
-    "q": "केदारनाथ में नया मौसम निगरानी स्टेशन किन ग्लेशियरों के पास लगाया गया?",
-    "a": "चोराबाड़ी और कंपेनियन ग्लेशियर"
-   },
-   "depth": "article"
-  },
-  {
    "id": "5d96a64dcb",
    "date": "2026-12-18",
    "fact": "राज्य सरकार ने 18 दिसंबर 2026 को हरिद्वार के पथरी वन ब्लॉक भाग-1 की 369 हेक्टेयर भूमि पर बसे टिहरी बांध विस्थापितों को भूमिधरी अधिकार देने का निर्णय लिया।",
@@ -2062,6 +1948,85 @@
     "a": "हरिद्वार का पथरी वन ब्लॉक भाग-1 (369 हेक्टेयर)"
    },
    "depth": "article"
+  },
+  {
+   "id": "f7683f9028",
+   "date": "2026-12-18",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 18 दिसंबर 2026 को देहरादून में ₹985 करोड़ से अधिक की 107 विकास परियोजनाओं का शिलान्यास किया, जिनमें प्रधानमंत्री ग्राम सड़क योजना-IV के पहले चरण की 465.27 किमी लंबी 73 सड़कें शामिल हैं।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "107 परियोजनाओं का शिलान्यास",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "देहरादून: सीएम ने 985 करोड़ रुपये से अधिक लागत की 107 विकास परियोजनाओं का किया शिलान्यास, गिनाई प्राथमिकता",
+     "link": "https://www.amarujala.com/dehradun/cm-dhami-unveils-107-development-projects-worth-including-73-new-roads-and-rishikesh-ganga-corridor-works-2026-12-18",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड में बनेंगी 465 किलोमीटर लंबी 73 नई सड़कें, CM धामी ने 985 करोड़ की 107 परियोजनाओं का किया शिलान्यास",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGlEQW55M3lsNV9ySFpVNFBUSFBXemR3clJkSUItdmFsQmFDTEZ3VHNNMTJDY1R2bk1JQ2tVcFRWdldpY3MwbXlXU0llQ3dyR0hKRlNXM3NqS2lDOTNWMU5CWTBTVjdfdUtsMkQwbE5LMU53NllLMG4wNmNHZzZQRERiM1hWcTliODdMNzRRYlUzVHQwMHZzZzFWLUI1ZHVDRHN5dlNfT1dxZw?oc=5",
+     "source": "MP Breaking News"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.277Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "मुख्य सेवक सदन, मुख्यमंत्री कैंप कार्यालय, देहरादून"
+    },
+    {
+     "k": "PMGSY-IV (पहला चरण)",
+     "v": "73 मोटर मार्ग, कुल 465.27 किमी, लागत ₹630.59 करोड़"
+    },
+    {
+     "k": "ऋषिकेश-गंगा कॉरिडोर",
+     "v": "कुल ₹183.06 करोड़: त्रिवेणी घाट पुनर्विकास ₹115 करोड़, लगभग 7 किमी आस्था पथ का सौंदर्यीकरण ₹35.78 करोड़, चंद्रभागा नदी पर 150 मीटर लंबा और 9 मीटर चौड़ा पैदल पुल ₹32.28 करोड़"
+    },
+    {
+     "k": "कॉरिडोर की कार्यदायी संस्था",
+     "v": "उत्तराखंड निवेश एवं आधारभूत संरचना विकास बोर्ड (UIIDB)"
+    },
+    {
+     "k": "प्रधानमंत्री ग्राम सड़क योजना",
+     "v": "25 दिसंबर 2000 को शुरू, ग्रामीण बसावटों को बारहमासी सड़क से जोड़ने के लिए",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने 18 दिसंबर को मुख्य सेवक सदन, देहरादून में ₹985 करोड़ से अधिक की 107 परियोजनाओं का शिलान्यास किया। इनमें PMGSY-IV के पहले चरण की 73 सड़कें (465.27 किमी, ₹630.59 करोड़) और ऋषिकेश-गंगा कॉरिडोर के तीन काम (₹183.06 करोड़) हैं।",
+   "quiz": {
+    "q": "18 दिसंबर 2026 को शिलान्यास हुई PMGSY-IV की पहली खेप में उत्तराखंड की कितनी सड़कें शामिल हैं?",
+    "a": "73 सड़कें (465.27 किमी)"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "391b9cd865",
+   "date": "2026-12-18",
+   "fact": "IHCL और Pragyan TSPA फाउंडेशन ने उत्तराखंड में ‘प्रोजेक्ट उन्नति’ का शुभारंभ किया",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "प्रोजेक्ट उन्नति",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "IHCL and Pragyan TSPA Foundation Launch Project Unnati in Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLMW5qZU9vOGFkNEF1VE5JLTAwT2IxT2pjM3JpbjBjZTlmOTl1VTliZWVnMndERGFzMWNzQlRoTlpIOUZTa1FvTmlZMkpvcjFMcU90Sk5aQjNjYVozUE00QlRMbFowcmtMQUNV?oc=5",
+     "source": "https://safariindia.com/"
+    }
+   ],
+   "added": "2026-12-18T22:19:09.974Z",
+   "details": [
+    {
+     "k": "सहयोगी कंपनी",
+     "v": "IHCL (Indian Hotels Company Limited) ने परियोजना में भाग लिया"
+    }
+   ],
+   "quiz": {
+    "q": "प्रोजेक्ट उन्नति का शुभारंभ किसने किया?",
+    "a": "IHCL और Pragyan TSPA फाउंडेशन"
+   },
+   "depth": "headlines"
   },
   {
    "id": "87697edd40",
@@ -2395,6 +2360,70 @@
    "quiz": {
     "q": "1971 के भारत-पाक युद्ध में उत्तराखंड के कितने सैनिक शहीद हुए?",
     "a": "248"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "88bcdeb8e8",
+   "date": "2026-12-16",
+   "fact": "राष्ट्रीय स्वच्छ गंगा मिशन (NMCG) के सहयोग से राष्ट्रीय जल विज्ञान संस्थान, रुड़की ने केदारनाथ, माणा और नंदाकिनी घाटी में नए मौसम और नदी निगरानी स्टेशन लगाए हैं; जल शक्ति मंत्रालय ने 16 दिसंबर 2026 को यह जानकारी दी।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "ऊपरी गंगा बेसिन में ग्लेशियर निगरानी",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "From Himalayan Glaciers to the Ganga: NMCG Advances Scientific Monitoring for Long-term River Conservation",
+     "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350279",
+     "source": "PIB"
+    },
+    {
+     "title": "NMCG supporting study to assess impact of Himalayan glacier melt on Ganga flows",
+     "link": "https://theprint.in/india/nmcg-supporting-study-to-assess-impact-of-himalayan-glacier-melt-on-ganga-flows/3128644/",
+     "source": "ThePrint (PTI)"
+    },
+    {
+     "title": "हिमालय में पिघलते ग्लेशियरों की रियल-टाइम मॉनिटरिंग, केदारनाथ-माणा और नंदाकिनी घाटी में लगे स्वचालित मौसम स्टेशन - uttarakhand automatic weather river monitoring network",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUUZscTVoQnhHQ1p3V09tM3M1LS1BWDM3UXYwYmQzSS1CdU1fa2YzbWhxSExhV0s3VTQ0UmpvNnZIaTVteUp6NFpqY1FzY05BYnBiWkNuU1E0SlNJYUdOSTBFeE5hS01aSXJwVHROQVhJX0tnXzNWYmtaTUJtTnRYbk8ycGNkTzVmanN5QUV5VEI3WklzMDFSNEg0dDY0bFY4NXFsUUZJaHJ4NnFOR2VLUDZR?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-18T18:38:44.278Z",
+   "details": [
+    {
+     "k": "अध्ययन करने वाले",
+     "v": "राष्ट्रीय जल विज्ञान संस्थान (NIH), रुड़की, IIT रुड़की के साथ; 8 जनवरी 2026 से शुरू, चार वर्ष"
+    },
+    {
+     "k": "क्षेत्र",
+     "v": "देवप्रयाग तक ऊपरी गंगा बेसिन: भागीरथी और अलकनंदा के जलग्रहण क्षेत्र"
+    },
+    {
+     "k": "केदारनाथ",
+     "v": "चोराबाड़ी और कंपेनियन ग्लेशियर के पास मौसम स्टेशन, सरस्वती नदी पर जल-स्तर और प्रवाह मापने के उपकरण"
+    },
+    {
+     "k": "माणा",
+     "v": "सतोपंथ ग्लेशियर के नीचे अलकनंदा पर मौसम स्टेशन और नदी निगरानी उपकरण"
+    },
+    {
+     "k": "नंदाकिनी घाटी",
+     "v": "नंदाकिनी नदी पर मौसम स्टेशन और जल-स्तर उपकरण"
+    },
+    {
+     "k": "क्षेत्रीय अभियान",
+     "v": "19-31 अक्टूबर 2026"
+    },
+    {
+     "k": "जिले",
+     "v": "केदारनाथ रुद्रप्रयाग में; माणा और नंदाकिनी घाटी चमोली में",
+     "t": "g"
+    }
+   ],
+   "sum": "NMCG ऊपरी गंगा बेसिन (देवप्रयाग तक) में ग्लेशियर पिघलने और नदी प्रवाह के संबंध पर चार वर्ष के अध्ययन में सहयोग कर रहा है। 19-31 अक्टूबर 2026 के अभियान में केदारनाथ, माणा और नंदाकिनी घाटी में मौसम और नदी जल-स्तर निगरानी उपकरण लगाए गए।",
+   "quiz": {
+    "q": "केदारनाथ में नया मौसम निगरानी स्टेशन किन ग्लेशियरों के पास लगाया गया?",
+    "a": "चोराबाड़ी और कंपेनियन ग्लेशियर"
    },
    "depth": "article"
   },
@@ -17681,5 +17710,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-18T18:42:50.464Z"
+ "updated": "2026-12-18T22:19:31.077Z"
 }

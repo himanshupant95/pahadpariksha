@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-18T18:36:07.691Z",
+ "updated": "2026-12-18T22:18:59.396Z",
  "items": [
+  {
+   "id": "7eaf7f93c5cc",
+   "title": "Udham Singh Nagar News: धामी कैबिनेट के फैसलों पर 1500 करोड़ रुपये से अधिक होंगे खर्च",
+   "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/more-than-rs-1500-crore-will-be-spent-on-the-decisions-taken-by-the-dhami-cabinet-rudrapur-news-c-242-1-rdp1022-151104-2026-12-19",
+   "source": "Amar Ujala",
+   "published": "2026-12-18T20:03:06.000Z",
+   "lang": "hi",
+   "summary": "भाजपा प्रवक्ता व पूर्व विधायक राजेश शुक्ला ने बताया कि धामी कैबिनेट के 26 फैसलों से 10 लाख से अधिक लोगों को लाभ मिलेगा और 1500 करोड़ रुपये से अधिक खर्च होंगे।",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-18T22:18:51.997Z"
+  },
   {
    "id": "2276183367e6",
    "title": "टिहरी बांध विस्थापितों को हरिद्वार में मिलेगा भूमिधरी अधिकार मुख्यमंत्री धामी की सौगात देने की तैयारी",
@@ -10,7 +23,10 @@
    "lang": "hi",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "ThePrint Hindi",
+    "Head Topics"
+   ],
    "firstSeen": "2026-12-18T18:36:05.807Z"
   },
   {
@@ -82,7 +98,11 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Naya Bharat Live",
+    "Khabar Fast",
+    "News 127"
+   ],
    "firstSeen": "2026-12-18T18:36:05.500Z"
   },
   {
@@ -118,7 +138,9 @@
    "lang": "hi",
    "score": 7,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "liveskgnews"
+   ],
    "firstSeen": "2026-12-18T18:36:03.706Z"
   },
   {
@@ -258,6 +280,18 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-18T13:20:59.216Z"
+  },
+  {
+   "id": "3960c586ff08",
+   "title": "IHCL and Pragyan TSPA Foundation Launch Project Unnati in Uttarakhand",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLMW5qZU9vOGFkNEF1VE5JLTAwT2IxT2pjM3JpbjBjZTlmOTl1VTliZWVnMndERGFzMWNzQlRoTlpIOUZTa1FvTmlZMkpvcjFMcU90Sk5aQjNjYVozUE00QlRMbFowcmtMQUNV?oc=5",
+   "source": "https://safariindia.com/",
+   "published": "2026-12-18T07:16:57.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-18T22:18:58.042Z"
   },
   {
    "id": "b3fc1eb730ec",
