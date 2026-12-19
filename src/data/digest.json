@@ -216,7 +216,6 @@
   "375510aaeda6",
   "11bfd5c7d4c7",
   "103e30f40051",
-  "d221d90485ab",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -1810,9 +1809,314 @@
   "787aabab3f5a",
   "73ab66d5a39e",
   "2276183367e6",
-  "3960c586ff08"
+  "3960c586ff08",
+  "b979fdffdc08",
+  "7eaf7f93c5cc",
+  "ef13b9a9430f",
+  "9642d9f301f6",
+  "6ce3e45d66a5",
+  "1d25d011d8f4",
+  "941138fbe99a",
+  "73b2e5c6701b",
+  "ccfe102f0c70",
+  "8af51f71f0d6",
+  "6f32850dd036",
+  "b09fe97b8f44",
+  "6ffc4dd7994d",
+  "bda790812fb8",
+  "ed36ee318d5a",
+  "6a131388cd36",
+  "2b1172a694a6",
+  "870330a8ae5e",
+  "df20bdea6193",
+  "403395f76b96",
+  "23ace19bf3b6",
+  "9f1c2e5ab7c8",
+  "e10ee6fc50e7",
+  "d03e092d4a73",
+  "b0dfc714ff25",
+  "a063769429d7",
+  "d4d3c6351ee7",
+  "33d6b447e27f",
+  "10ce402ccc74",
+  "52be02eee9bc",
+  "fd9c1253d620",
+  "6856cf18492e",
+  "90b2575f41a1",
+  "a0df0887c8c7",
+  "adc238da1163",
+  "58b8768efe5d",
+  "9c0b80f03c4f",
+  "766290337814"
  ],
  "points": [
+  {
+   "id": "7573f842a6",
+   "date": "2026-12-19",
+   "fact": "उत्तराखंड की एसडीआरएफ को आपदा प्रबंधन में उत्कृष्ट कार्य के लिए गोल्ड स्कॉच (SKOCH) पुरस्कार मिला।",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "एसडीआरएफ स्कॉच पुरस्कार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "राष्ट्रीय स्तर पर उत्तराखंड के एसडीआरएफ का डंका, आधुनिकीकरण और क्षमता संवर्धन के लिए मिला स्वर्ण स्कॉच पुरस्कार",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVI0RnEtZzhZWVdhY3o5aHpPVDFsSU1DZGtuckpwSHZmZmktVU1fMHFKVUVKMWd1VnhfWE1JVUFUcEkxcHowbWxjbU9sbk1CeDdLaHdjT1FmQmhKQ1ZqOFpQRXVFcWVSbHhjMWNRSHkxUjNwY1JxNXJUZEViclAyMndB?oc=5",
+     "source": "News 127",
+     "read": "https://www.amarujala.com/uttarakhand/rishikesh/sdrf-receives-gold-skoch-award-rishikesh-news-c-38-1-rks1002-150176-2026-12-19"
+    },
+    {
+     "title": "Uttarakhand News : उत्तराखंड SDRF को मिला गोल्ड स्कॉच अवॉर्ड, आपदा प्रबंधन में उत्कृष्ट कार्यों के लिए मिला सम्मान",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOEdMTnhwakhwVW9pcWxPdXozV1huTWh1MFQ1UG1RSGJEenNjZHFVVmtDNE5mbUcxYjZ2czdRZVlLLUxOb2Z4WGFaZElTS2xELTF5aUh2MWZRSmVyMFQ1NHdKZzByZG9EcGpfNHZMUlFqcm05OThweWVJU20yT2diUUdqYU1xazM2a0lLLXVHRnZGMnNIdTQySEtxSTRnQVNYaVNNWjhCX01kdkUxdjREQmF2YkdEdEIwdmgtUXBRT0Foam1XUEdYRjhhV2vSAdcBQVVfeXFMT0JMWFNJMmpLWkRVUGdyeXRXa1BMejJwYzBHbFVRTDhvZFRLdTV0aHRCblBnemhqLU5aUF9HVnFBbXJ4eTBHcWRtR012R3EyYTFycmwzc240MS1VY2NrUkoyZDR4ZFljaTBaYkU2REsydWVlUXZQYXk4NzV4ZGRmMS1XNE9UZm51WWd4SUgyRGhyZ1YtYndTZzFkMTNJbkZHMVhBYUZRc3NCaGRIYTI2bjI1U1lkMnlCWF9aLXlFM0cyOEFaWEJsXzFQWmNWRFdYSUgwZ19DTWM?oc=5",
+     "source": "Amrit Vichar"
+    },
+    {
+     "title": "SDRF कमांडेंट अजय गणपति ने उत्तराखंड के लिए हासिल किया गोल्ड SKOCH सम्मान!",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzJrU0tuQWVPMm9lNzVQUXlZaVdMeWFCU2N4NTFlajRJVnZUN181ZlBTeFJxc2owUWtsQ2xGRXFqXzRpbG1WUnJiZGtCclJsVi1hbGZpU2pUOXQ3YWx2aTJzbXdSUWdSNnVoOVBRM2FycEg1X2Q5WUlsOWRYZ24tU1V6eFRvSTJDTDVqQ1UwZDhxRExTOWhPclZR?oc=5",
+     "source": "Lokjan Today"
+    },
+    {
+     "title": "उत्तराखंड एसडीआरएफ को मिला प्रतिष्ठित SKOCH अवॉर्ड",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaHJHbGJ2cTNsMHNIN1g1Ni1tUXpsNDg2clEwMTZCRnQ5N2swSmJoZTRuU2pwX1d0RXJ3cGNlMm9qY0F0dVN6N1hpTFhPU0xmLTZKcjh1ZU1jNkNjdTllWnQ5cGdVTjBxVVRidGJIbnNpQlVhNHpjeEZReWR5dWdyampIalYwYXAxZFE?oc=5",
+     "source": "Shikhar Himalaya"
+    }
+   ],
+   "added": "2026-12-19T18:37:17.296Z",
+   "details": [
+    {
+     "k": "प्रस्तुतकर्ता",
+     "v": "सेनानायक अजय गणपति ने पुरस्कार ग्रहण किया"
+    },
+    {
+     "k": "कारण",
+     "v": "आधुनिकीकरण और क्षमता संवर्धन के लिए"
+    },
+    {
+     "k": "प्राप्तकर्ता",
+     "v": "उत्तराखंड राज्य आपदा प्रतिक्रिया बल (SDRF)"
+    },
+    {
+     "k": "पहला",
+     "v": "SDRF भारत का पहला आपदा प्रतिवादन बल है"
+    },
+    {
+     "k": "प्रमाणन",
+     "v": "ISO 9001:2015 प्रमाणन प्राप्त"
+    },
+    {
+     "k": "प्रमुख अधिकारी",
+     "v": "पुलिस महानिदेशक दीपम सेठ ने बधाई दी"
+    },
+    {
+     "k": "प्रमुख अधिकारी2",
+     "v": "पुलिस महानिरीक्षक योगेंद्र सिंह रावत ने बधाई दी"
+    },
+    {
+     "k": "SKOCH पुरस्कार",
+     "v": "SKOCH अवार्ड 2010 में SKOCH फाउंडेशन द्वारा स्थापित",
+     "t": "g"
+    },
+    {
+     "k": "ISO मानक",
+     "v": "ISO 9001:2015 अंतरराष्ट्रीय गुणवत्ता प्रबंधन मानक है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड के राज्य आपदा प्रतिक्रिया बल (SDRF) को आधुनिकीकरण व क्षमता वृद्धि के लिए गोल्ड स्कॉच (SKOCH) पुरस्कार से सम्मानित किया गया।",
+   "quiz": {
+    "q": "उत्तराखंड SDRF को किस पुरस्कार से सम्मानित किया गया?",
+    "a": "गोल्ड स्कॉच (SKOCH) अवार्ड"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c115908091",
+   "date": "2026-12-19",
+   "fact": "मुख्यमंत्री धामी ने दिव्यांग खिलाड़ियों के लिए उत्तराखंड में बहु-खेल परिसर निर्माण की घोषणा की।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "दिव्यांग खेल परिसर",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand to Develop Multi-Sport Complex for Athletes with Disabilities; CM Dhami Makes Three Announcements",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmJzNkdIOEZxZlhLMUQzYmJKWW9tcTE2cm83LUVnN1dTaTZOc0pId0JqT19aYTMtUHNNSGlqVWVZYXFwWHlmOWhkcEsxcTRLMzJTR2RpaFZlMHpIelcyODlSZlRSMmVFWXhtQWpIamYxMjNHYnd1VzZIeUJzQWJ0N1JjVFBjRENIeW1PUTJJcndtNmJGTWZWdTlTaEQ4aV9yNHFfbl9vMFM0RWM?oc=5",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-19T18:37:17.296Z",
+   "details": [
+    {
+     "k": "घोषणाओं की संख्या",
+     "v": "तीन प्रमुख घोषणाएँ की गईं"
+    },
+    {
+     "k": "विशेष पहल",
+     "v": "AI अनुसंधान सुविधा भी शामिल होगी"
+    },
+    {
+     "k": "मुख्यमंत्री",
+     "v": "पुष्कर धामी ने जुलाई 2021 से उत्तराखंड के मुख्यमंत्री पद संभाला",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर धामी ने उत्तराखंड में दिव्यांग खिलाड़ियों के लिए बहु-खेल परिसर बनाने की घोषणा की।",
+   "quiz": {
+    "q": "दिव्यांग खिलाड़ियों के लिए बहु-खेल परिसर का घोषणा किसने की?",
+    "a": "मुख्यमंत्री पुष्कर धामी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "b4f08da50b",
+   "date": "2026-12-19",
+   "fact": "बुजुर्गों के लिए भारत गौरव ट्रेन से मुफ्त तीर्थयात्रा योजना का विस्तार किया गया, 6 जनवरी को पहला समूह रवाना होगा।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "बुजुर्ग तीर्थयात्रा",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के बुजुर्गों को मुफ्त में होंगे देश के तीर्थों के दर्शन, 6 जनवरी को 800 श्रद्धालुओं के साथ रवाना होगी पहली भारत गौरव ट्रेन",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWmg3akVNVDZfbnltVThXbnd6cVJwRXA0VnhJYWxoVDhrUTlWVU05ankyQWg4RTN0UnZLMVlOdW1wdElwdUtSSU1EM2RIa1JOR0hMQ0U3eFVBS2xPbVNSZmpXbjZFMEJaUTZ4U1ZEYkZVUVJ6YTZ4eF9Oa1ptcERJNWJFaHViYnVhX0FOWjd0VnVnUjRsc1lVa09DMHVmRmVGaXQ2azhCV2tBZGZ6T0FSRU9YNTFra1JQdlhLS3FzekpKaTVfZnBPU2NEanAyenZCSDNnZ21nV2RPVGdqQW9nc3F5VHY4UkXSAewBQVVfeXFMTWVxVENyZi1DRmlkU09heHVUTWNuWXMydzFGSDI1SlFnQXBfdTExRkM0NFhaZkJjZ0VFWDdlRU8xbmRYeG9JZVBvTEVnS3d1WHNLbFRFSUl3ZDI2WWVxM2NzNGxVSFQweU5SQlJBX09uck01X3FLMEZDZ3JEY1h3SjhMbXZLLVVpSEd3Nkp1SGd5NFl4RjNoVzl4eDRab1phZHV5UWQ4cG5tNWRsTjNnbnkyckdfbWJfbDM3dWIwbXEtdXoxdWRRODE3WlpGMmdDYXdyWjRMQ1JLZDBVWTgzN0FYTGVoVmE2ekVhUTM?oc=5",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "Uttarakhand News: धामी सरकार ने बढ़ाया योजना का दायरा, बुजुर्गों को तीर्थयात्रा का मिलेगा लाभ",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pVVZMNzFsbWowT05PVHdKRWhhb1FESHduU0UzM2FmOVJ5MWRLT0M2SXFHakJyZ3VLakh2a2tWY2ZfX3BQV2dvaUlRMzZ5eEtkd3dCVS04RlhYYmRSV29kaE4xSEw2Z0RfV1dRWXo1MG8zMEI4UnJfLWFB?oc=5",
+     "source": "News Watch India"
+    },
+    {
+     "title": "मातृ-पितृ तीर्थाटन योजना: 60 आयु के वरिष्ठ नागरिक करेंगे मुफ्त तीर्थयात्रा, सरकार उठाएगी पूरा खर्च; यहां करें अप्लाई - uttarakhand elders pilgrimage via bharat gaurav train",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1ktUmFrWXNyU25LV25fUFJESXVhQ1EyOFlQXzRZMWFXQkxjeURkYjM0LWhBWGNuYmdNbHZIRnNObkY5UXpNT1ExTEp6aklIeHhUbTNocXRYT2RXSmRyVFNNUHRHUThlMDN5WUhzRE9qS0JQZWdxNE1XTURuT3JVUGI0dUFqZXNOVU4xZXlrRFd2Z1NSMi1YRE8tOXJublhRRGdvbFg2S2VfMlF3Ry1yQnR6LW9kZVU?oc=5",
+     "source": "Jagran"
+    },
+    {
+     "title": "Ahead Of Assembly Elections, Uttarakhand Expands Scope Of Free Pilgrimage Scheme For Elderly",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUgwMElnVy1JWkpMdW1vSEJwVWtfVGxuem9Qb2R3ejEtX0YtaEY4dVFzd3UtV3pGM1QtZFQ4U0hCNldrOVJDbklrSkF5NWtlOVkteHJYTlZ3a2FRNGtCQlE3QzM4RU1GejBNRGhDb3N3SUJseWFiLVh3TjNxdVQ1ZGxiWW5POUdWTmZ0T0UwSW5xTlY2RUdwN2NoMTF5ZzNvSWxjYURlTnBpRGNCVUU2TUhReDN0VnlSZ3JOR0c3ajZ1Y3Y3cm9JV0UyeVNKR0FrRTh4WXQ2Zy0td9IB3wFBVV95cUxNTzdTS0hHWG13TVBsQTdCSkpCN0c2bTFzZzJURFo0MkxvMndaVkZ4cWg2dGsxcXY1RW84eGQzWU1KNkhVSm9YOHlaMHdQVG9fZjM4VEhRR2xtRm1pZlFPZkUxRnF0dTNjUzFNSTQyV2lBeGs2N2QwaGp0dkR0ajJYS2hSOUdvbU9xWGJfVGtCU2RjMFZ2QXBWU1VpcnFQa3lQSFdiRmtNcWdycUxSejk2czVpMTQ0RWREcjNPdmItLTFVQXlhVG8ydzg3UWFvM2FtT2RyaVdKVk1qbGhDSXNB?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-19T18:37:17.296Z",
+   "details": [
+    {
+     "k": "लाभार्थी संख्या",
+     "v": "800 वरिष्ठ नागरिक"
+    },
+    {
+     "k": "खर्च",
+     "v": "सरकार द्वारा पूरा खर्च उठाया जाएगा"
+    },
+    {
+     "k": "भारत गौरव ट्रेन",
+     "v": "भारतीय रेलवे द्वारा संचालित विशेष तीर्थयात्रा ट्रेन",
+     "t": "g"
+    }
+   ],
+   "sum": "बुजुर्गों के लिए भारत गौरव ट्रेन के तहत मुफ्त तीर्थयात्रा योजना का विस्तार किया गया, 6 जनवरी को 800 वरिष्ठ नागरिकों की पहली ट्रेन रवाना होगी।",
+   "quiz": {
+    "q": "बुजुर्गों के लिए मुफ्त तीर्थयात्रा योजना के तहत पहली ट्रेन कब रवाना होगी?",
+    "a": "6 जनवरी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "9609a83deb",
+   "date": "2026-12-19",
+   "fact": "हरिद्वार कुंभ 2027 की तैयारियों में 14 जनवरी को पहला स्नान निर्धारित किया गया।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "हरिद्वार कुंभ 2027",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "हरिद्वार कुंभ 2027: तैयारियों ने पकड़ी रफ्तार, संतों और प्रशासन ने संभाली व्यवस्थाएं, 14 जनवरी को पहला स्नान",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/haridwar-kumbh-2027-preparations-gain-momentum-first-holy-snan-on-january-14-makar-sankranti-2026-12-19",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-19T18:37:17.296Z",
+   "details": [
+    {
+     "k": "क्षेत्र विस्तार",
+     "v": "कुंभ क्षेत्र का दायरा देवप्रयाग तक फैला है"
+    },
+    {
+     "k": "भूमि पूजन",
+     "v": "जूना अखाड़े ने रमता पंच के साथ भूमि पूजन संपन्न किया"
+    },
+    {
+     "k": "व्यवस्था स्थल",
+     "v": "निरंजनी और आनंद अखाड़े की व्यवस्थाएं एसएमजेएन कॉलेज में शुरू हुईं"
+    },
+    {
+     "k": "मुख्यमंत्री बैठक",
+     "v": "मुख्यमंत्री के साथ हाल ही में कुंभ तैयारियों पर बैठक हुई"
+    },
+    {
+     "k": "कुंभ आवधिकता",
+     "v": "हरिद्वार में कुंभ हर बार 12 साल में आयोजित होता है",
+     "t": "g"
+    },
+    {
+     "k": "कुंभ स्थानांतरण",
+     "v": "कुंभ चार शहरों (हरिद्वार, प्रयागराज, नासिक, उज्जैन) में क्रमागत चलता है",
+     "t": "g"
+    }
+   ],
+   "sum": "हरिद्वार कुंभ 2027 की तैयारियों में 14 जनवरी को पहला स्नान निर्धारित किया गया, जिससे श्रद्धालुओं को मकर संक्रांति पर पवित्र स्नान मिलेगा।",
+   "quiz": {
+    "q": "हरिद्वार कुंभ 2027 में पहला स्नान किस तिथि को निर्धारित किया गया?",
+    "a": "14 जनवरी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "4a810e8cd3",
+   "date": "2026-12-19",
+   "fact": "पिथौरागढ़ में आदि कैलाश यात्रा मार्ग के खांगला ग्लेशियर प्वाइंट पर दसवें दिन यातायात पुनः शुरू हुआ।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "खांगला ग्लेशियर मार्ग",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पिथौरागढ़: आदि कैलाश यात्रा मार्ग के खांगला ग्लेशियर प्वाइंट पर दसवें दिन शुरू हुआ यातायात, ग्रामीणों को राहत",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/on-the-tenth-day-traffic-commenced-at-the-khangla-glacier-point-on-the-adi-kailash-pilgrimage-route-2026-12-19",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-19T18:37:17.296Z",
+   "details": [
+    {
+     "k": "बंद अवधि",
+     "v": "खांगला ग्लेशियर प्वाइंट पर लगभग 150 फीट लंबा हिस्सा बर्फ से बंद रहा"
+    },
+    {
+     "k": "साफ़ करने की टीम",
+     "v": "बीआरओ की 65 आरसीसी ग्रिफ टीम ने पांच जेसीबी मशीनों से सफाई की"
+    },
+    {
+     "k": "खुली सड़क खंड",
+     "v": "धारचूला से गुंजी, गुंजी से ओम पर्वत और गुंजी से कुटी तक सड़क खुली"
+    },
+    {
+     "k": "बचे बर्फीला हिस्सा",
+     "v": "कुटी से आगे लगभग पाँच फीट बर्फ जमा है, आगे का मार्ग अभी बंद"
+    },
+    {
+     "k": "आदि कैलाश",
+     "v": "आदि कैलाश पिथौरागढ़ जिले में स्थित एक पवित्र पर्वत है, जिसकी ऊँचाई लगभग 5,945 मीटर",
+     "t": "g"
+    }
+   ],
+   "sum": "पिथौरागढ़ में आदि कैलाश यात्रा मार्ग के खांगला ग्लेशियर प्वाइंट पर दसवें दिन बर्फ हटाकर यातायात फिर से शुरू हुआ, जिससे स्थानीय लोगों को राहत मिली।",
+   "quiz": {
+    "q": "खांगला ग्लेशियर प्वाइंट पर बंद सड़क की लंबाई कितनी थी?",
+    "a": "लगभग 150 फीट"
+   },
+   "depth": "article"
+  },
   {
    "id": "7f616b2ffc",
    "date": "2026-12-18",
@@ -17710,5 +18014,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-19T02:23:03.253Z"
+ "updated": "2026-12-19T18:39:07.429Z"
 }
