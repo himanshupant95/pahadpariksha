@@ -1909,52 +1909,6 @@
    "depth": "article"
   },
   {
-   "id": "c115908091",
-   "date": "2026-12-18",
-   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 18 दिसंबर को दिव्यांग खिलाड़ियों के लिए तीन घोषणाएँ कीं, जिनमें राज्य में दिव्यांगजनों के लिए बहु-खेल परिसर बनाना शामिल है।",
-   "cat": "खेल",
-   "imp": 3,
-   "tag": "दिव्यांग बहु-खेल परिसर",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "Dhami announces multi-sports complex, special facilities for Divyang athletes",
-     "link": "https://garhwalpost.in/dhami-announces-multi-sports-complex-special-facilities-for-divyang-athletes/",
-     "source": "Garhwal Post"
-    },
-    {
-     "title": "Uttarakhand to Develop Multi-Sport Complex for Athletes with Disabilities; CM Dhami Makes Three Announcements",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmJzNkdIOEZxZlhLMUQzYmJKWW9tcTE2cm83LUVnN1dTaTZOc0pId0JqT19aYTMtUHNNSGlqVWVZYXFwWHlmOWhkcEsxcTRLMzJTR2RpaFZlMHpIelcyODlSZlRSMmVFWXhtQWpIamYxMjNHYnd1VzZIeUJzQWJ0N1JjVFBjRENIeW1PUTJJcndtNmJGTWZWdTlTaEQ4aV9yNHFfbl9vMFM0RWM?oc=5",
-     "source": "Indian Masterminds"
-    }
-   ],
-   "added": "2026-12-19T18:37:17.296Z",
-   "details": [
-    {
-     "k": "पहली घोषणा",
-     "v": "दिव्यांगजनों के लिए बहु-खेल परिसर"
-    },
-    {
-     "k": "दूसरी घोषणा",
-     "v": "विशेष (स्पेशल) और पैरा खेलों के लिए समर्पित खेल सुविधा"
-    },
-    {
-     "k": "तीसरी घोषणा",
-     "v": "सहायक तकनीक (असिस्टिव टेक्नोलॉजी) और AI पर शोध, विशेषकर दिव्यांग बालिकाओं के लिए"
-    },
-    {
-     "k": "अवसर",
-     "v": "7वीं राष्ट्रीय दृष्टिबाधित महिला T20 क्रिकेट चैंपियनशिप, जिसमें उत्तराखंड की टीम पहली बार खेल रही है"
-    }
-   ],
-   "sum": "घोषणाएँ 7वीं राष्ट्रीय दृष्टिबाधित महिला T20 क्रिकेट चैंपियनशिप की खिलाड़ियों से मुख्यमंत्री आवास पर बातचीत के दौरान हुईं।",
-   "quiz": {
-    "q": "दिसंबर 2026 में मुख्यमंत्री धामी ने किस प्रतियोगिता की खिलाड़ियों से मिलकर दिव्यांगजनों के लिए बहु-खेल परिसर की घोषणा की?",
-    "a": "7वीं राष्ट्रीय दृष्टिबाधित महिला T20 क्रिकेट चैंपियनशिप"
-   },
-   "depth": "article"
-  },
-  {
    "id": "b4f08da50b",
    "date": "2026-12-19",
    "fact": "राज्य सरकार ने पंडित दीनदयाल उपाध्याय मातृ-पितृ तीर्थाटन योजना का दायरा राज्य से बाहर के तीर्थों तक बढ़ाया। पहली भारत गौरव पर्यटक ट्रेन 6 जनवरी 2027 को लगभग 800 वरिष्ठ नागरिकों को लेकर अयोध्या और वाराणसी जाएगी।",
@@ -2097,6 +2051,52 @@
    "quiz": {
     "q": "आदि कैलाश यात्रा मार्ग पिथौरागढ़ की किस घाटी में है?",
     "a": "व्यास घाटी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "c115908091",
+   "date": "2026-12-18",
+   "fact": "मुख्यमंत्री पुष्कर सिंह धामी ने 18 दिसंबर को दिव्यांग खिलाड़ियों के लिए तीन घोषणाएँ कीं, जिनमें राज्य में दिव्यांगजनों के लिए बहु-खेल परिसर बनाना शामिल है।",
+   "cat": "खेल",
+   "imp": 3,
+   "tag": "दिव्यांग बहु-खेल परिसर",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "Dhami announces multi-sports complex, special facilities for Divyang athletes",
+     "link": "https://garhwalpost.in/dhami-announces-multi-sports-complex-special-facilities-for-divyang-athletes/",
+     "source": "Garhwal Post"
+    },
+    {
+     "title": "Uttarakhand to Develop Multi-Sport Complex for Athletes with Disabilities; CM Dhami Makes Three Announcements",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmJzNkdIOEZxZlhLMUQzYmJKWW9tcTE2cm83LUVnN1dTaTZOc0pId0JqT19aYTMtUHNNSGlqVWVZYXFwWHlmOWhkcEsxcTRLMzJTR2RpaFZlMHpIelcyODlSZlRSMmVFWXhtQWpIamYxMjNHYnd1VzZIeUJzQWJ0N1JjVFBjRENIeW1PUTJJcndtNmJGTWZWdTlTaEQ4aV9yNHFfbl9vMFM0RWM?oc=5",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-19T18:37:17.296Z",
+   "details": [
+    {
+     "k": "पहली घोषणा",
+     "v": "दिव्यांगजनों के लिए बहु-खेल परिसर"
+    },
+    {
+     "k": "दूसरी घोषणा",
+     "v": "विशेष (स्पेशल) और पैरा खेलों के लिए समर्पित खेल सुविधा"
+    },
+    {
+     "k": "तीसरी घोषणा",
+     "v": "सहायक तकनीक (असिस्टिव टेक्नोलॉजी) और AI पर शोध, विशेषकर दिव्यांग बालिकाओं के लिए"
+    },
+    {
+     "k": "अवसर",
+     "v": "7वीं राष्ट्रीय दृष्टिबाधित महिला T20 क्रिकेट चैंपियनशिप, जिसमें उत्तराखंड की टीम पहली बार खेल रही है"
+    }
+   ],
+   "sum": "घोषणाएँ 7वीं राष्ट्रीय दृष्टिबाधित महिला T20 क्रिकेट चैंपियनशिप की खिलाड़ियों से मुख्यमंत्री आवास पर बातचीत के दौरान हुईं।",
+   "quiz": {
+    "q": "दिसंबर 2026 में मुख्यमंत्री धामी ने किस प्रतियोगिता की खिलाड़ियों से मिलकर दिव्यांगजनों के लिए बहु-खेल परिसर की घोषणा की?",
+    "a": "7वीं राष्ट्रीय दृष्टिबाधित महिला T20 क्रिकेट चैंपियनशिप"
    },
    "depth": "article"
   },
@@ -18016,5 +18016,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-19T18:39:07.429Z"
+ "updated": "2026-12-19T21:36:19.612Z"
 }

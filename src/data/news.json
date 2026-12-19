@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-19T18:35:57.193Z",
+ "updated": "2026-12-19T21:36:19.359Z",
  "items": [
+  {
+   "id": "b7c729deeeb6",
+   "title": "Dehradun News: प्रदेश के 103 केंद्रों में 21288 विद्यार्थियों ने दी छात्रवृत्ति परीक्षा",
+   "link": "https://www.amarujala.com/dehradun/21288-students-took-the-scholarship-examination-at-103-centers-across-the-state-dehradun-news-c-5-hld1006-1135801-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T19:58:10.000Z",
+   "lang": "hi",
+   "summary": "राष्ट्रीय साधन सह योग्यता छात्रवृत्ति, डॉ.शिवानंद नौटियाल एवं श्रीदेव सुमन छात्रवृत्ति परीक्षा",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-19T21:36:10.686Z"
+  },
+  {
+   "id": "3b351316751c",
+   "title": "Dehradun News: ऋषिकेश बाईपास विस्तारीकरण योजना, परामर्शदाता एजेंसी के लिए निविदा निकाली",
+   "link": "https://www.amarujala.com/dehradun/tender-issued-for-consultancy-agency-for-the-rishikesh-bypass-expansion-project-dehradun-news-c-5-hld1006-1136012-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T19:57:39.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-19T21:36:10.705Z"
+  },
+  {
+   "id": "2a9136b0df99",
+   "title": "Dehradun News: बाल भवन में प्रतियोगिताओं के विजेता बच्चे हुए सम्मानित",
+   "link": "https://www.amarujala.com/dehradun/children-who-won-competitions-at-bal-bhavan-were-felicitated-dehradun-news-c-5-hld1006-1135807-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T19:53:11.000Z",
+   "lang": "hi",
+   "summary": "पांच दिवसीय मिलकर रहना सीखो शिविर का समापन",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-19T21:36:10.719Z"
+  },
+  {
+   "id": "8ad75f726449",
+   "title": "Dehradun News: अराजपत्रित कर्मचारी संघ के अध्यक्ष बने शिव प्रकाश नैथानी",
+   "link": "https://www.amarujala.com/dehradun/shiv-prakash-naithani-becomes-president-of-the-non-gazetted-employees-union-dehradun-news-c-5-hld1006-1135796-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T19:52:08.000Z",
+   "lang": "hi",
+   "summary": "द्विवार्षिक अधिवेशन में की नई कार्यकारिणी गठित",
+   "score": 3,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-12-19T21:36:10.730Z"
+  },
+  {
+   "id": "4d0293136707",
+   "title": "Nainital News: स्टार्टअप और व्यवसाय शुरू करने की दी जानकारी",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/provided-information-on-starting-a-business-or-a-startup-nainital-news-c-418-1-ntl1004-12784-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T19:35:05.000Z",
+   "lang": "hi",
+   "summary": "स्टार्टअप और व्यवसाय शुरू करने की दी जानकारी",
+   "score": 2,
+   "cat": "अर्थव्यवस्था",
+   "sources": [],
+   "firstSeen": "2026-12-19T21:36:12.941Z"
+  },
   {
    "id": "766290337814",
    "title": "उत्तराखंड चुनाव से पहले विहिप सनातन संस्कृति और धार्मिक विरासत को देगा नई धारः विनोद बंसल",
@@ -58,7 +122,10 @@
    "lang": "hi",
    "score": 3,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
+   "sources": [
+    "Jagran",
+    "हिन्दुस्थान समाचार"
+   ],
    "firstSeen": "2026-12-19T18:35:53.456Z"
   },
   {
@@ -130,8 +197,12 @@
    "lang": "hi",
    "score": 3,
    "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-12-19T18:35:54.319Z"
+   "sources": [
+    "Amar Ujala"
+   ],
+   "firstSeen": "2026-12-19T18:35:54.319Z",
+   "summary": "जौलीग्रांट। आधुनिकीकरण और क्षमता संवर्धन के लिए एसडीआरएफ को गोल्ड स्कॉच अवार्ड मिला है।",
+   "read": "https://www.amarujala.com/uttarakhand/rishikesh/sdrf-receives-gold-skoch-award-rishikesh-news-c-38-1-rks1002-150176-2026-12-19"
   },
   {
    "id": "d4d3c6351ee7",
@@ -608,7 +679,8 @@
    "score": 7,
    "cat": "पुरस्कार/खेल",
    "sources": [
-    "liveskgnews"
+    "liveskgnews",
+    "Uttarakhand Morning Post"
    ],
    "firstSeen": "2026-12-18T18:36:03.706Z"
   },
@@ -639,7 +711,8 @@
     "News 127",
     "The Bharat Now",
     "संवाद जान्हवी",
-    "Jagran"
+    "Jagran",
+    "Dainik Bhaskar"
    ],
    "firstSeen": "2026-12-18T13:21:00.339Z"
   },
@@ -1162,7 +1235,8 @@
    "cat": "पुरस्कार/खेल",
    "sources": [
     "NewsBytes",
-    "ThePrint"
+    "ThePrint",
+    "The Meghalayan Express"
    ],
    "firstSeen": "2026-12-17T22:23:11.995Z"
   },
