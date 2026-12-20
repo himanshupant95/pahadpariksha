@@ -33,7 +33,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 15,
+  "no": 16,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -180,9 +180,19 @@
    "sec-ro-2024-pre#74",
    "sec-ro-2024-pre#77",
    "sec-ro-2024-pre#84",
-   "sec-ro-2024-pre#86"
+   "sec-ro-2024-pre#86",
+   "acf-fro-2025#6",
+   "acf-fro-2025#7",
+   "acf-fro-2025#31",
+   "acf-fro-2025#32",
+   "acf-fro-2025#34",
+   "acf-fro-2025#35",
+   "acf-fro-2025#36",
+   "acf-fro-2025#37",
+   "acf-fro-2025#38",
+   "acf-fro-2025#39"
   ],
-  "done": "2026-12-19"
+  "done": "2026-12-20"
  },
  "monthlyPdf": [
   "2026-11"
