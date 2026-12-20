@@ -1890,56 +1890,10 @@
   "b279852b7fe7",
   "0f38e1ae5108",
   "d8be517a70a9",
-  "7953de835b7a"
+  "7953de835b7a",
+  "a0173cc4c7d5"
  ],
  "points": [
-  {
-   "id": "aa1eb816ef",
-   "date": "2026-12-20",
-   "fact": "हरिद्वार कुंभ 2027 में 45 दिन का नेत्र कुंभ (नेत्र चिकित्सा महाशिविर) 12 जनवरी से 25 फरवरी 2027 तक लगेगा। उद्घाटन 12 जनवरी को होगा।",
-   "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "नेत्र कुंभ 2027",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "हरिद्वार कुंभ 2027: नेत्रकुंभ का 12 जनवरी को होगा उद्घाटन, पांच एकड़ भूमि पर हो रहा तैयार, सीएम धामी होंगे शाम",
-     "link": "https://www.amarujala.com/dehradun/haridwar-kumbh-2027-netra-kumbh-to-be-inaugurated-on-january-12-cm-dhami-to-attend-2026-12-20",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "CM धामी ने किया नेत्र कुंभ-2027 का शुभारंभ, 45 दिन चलेगा महाशिविर, 1.5 लाख श्रद्धालुओं की जांच और 10 हजार ऑपरेशन का लक्ष्य",
-     "link": "https://bhaskardigital.com/cm-dhami-inaugurated-netra-kumbh/",
-     "source": "Bhaskar Digital"
-    }
-   ],
-   "added": "2026-12-20T19:15:00.000Z",
-   "details": [
-    {
-     "k": "लक्ष्य",
-     "v": "लगभग 1.5 लाख श्रद्धालुओं की निःशुल्क आँखों की जाँच, 1 लाख मुफ्त चश्मे और 10,000 नेत्र ऑपरेशन"
-    },
-    {
-     "k": "आयोजन",
-     "v": "संस्था सक्षम की ओर से, लगभग पाँच एकड़ भूमि पर। पाँच राजकीय मेडिकल कॉलेज विशेषज्ञ डॉक्टर देंगे"
-    },
-    {
-     "k": "शुभारंभ",
-     "v": "मुख्यमंत्री धामी ने 29 नवंबर 2026 को राजकीय दून मेडिकल कॉलेज, देहरादून में नेत्र कुंभ-2027 का शंखनाद किया था"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "नेत्र कुंभ की शुरुआत 2019 के प्रयागराज कुंभ से हुई, फिर 2021 के हरिद्वार कुंभ और 2025 के प्रयागराज महाकुंभ में लगा",
-     "t": "g"
-    }
-   ],
-   "sum": "हरिद्वार कुंभ 2027 का पहला स्नान 14 जनवरी को है, उससे दो दिन पहले नेत्र कुंभ शुरू होगा।",
-   "quiz": {
-    "q": "हरिद्वार कुंभ 2027 में नेत्र कुंभ कितने दिन चलेगा?",
-    "a": "45 दिन (12 जनवरी से 25 फरवरी 2027)"
-   },
-   "depth": "article"
-  },
   {
    "id": "fd19666643",
    "date": "2026-12-20",
@@ -1988,6 +1942,90 @@
    "depth": "article"
   },
   {
+   "id": "1a4d8c84dd",
+   "date": "2026-12-20",
+   "fact": "उत्तराखंड ने 1 लाख करोड़ रुपये से अधिक निवेश दर्ज किया।",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "1 लाख करोड़ निवेश",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pushkar Singh Dhami Says Uttarakhand Records Grounding of Over ₹1 Lakh Crore in Investments, Highlights Jobs and Industrial Growth",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPem95eTV2WHYzYlVocW9YTTZjZ0ctV21ZZFNZdEROUHI1RnhSRnBFNW9qNWZXSWJXY1dWaWdYN2dVeXpmZVpZcllqeVNnd3NCNC1jUkMxaVl4WWRGd19ReWR3RWtlMzBhMWxhaUZaT2k5ckFxYWktQjhKTC1Tb3dSR0NqNjZrVHplT2RZd3dSdDdRMm9IX2tIV3RNMURGbjMtTGl1NXRnZjZKLWJhdGlHUHk0QmJQdlYtZ2ZHSHQ1czdSTk5jeUFKOHhBRGRiNGQ1VDQyUV8wUXpwR3NXTldSUEdtNlJ3SGxpNlFmNlhONklYRFNqUjAtOUpyTTdwUmpzQlFvY0hkbXAzRXdvR285Z3JZbjYxQ2PSAZcCQVVfeXFMT3pveXk1dlh2M2JVaHFvWE02Y2dHLVdtWWRTWXRETlByNUZ4UkZwRTVvajVmV0liV2NXVmlnWDdnVXl6ZmVaWXJZanlTZ3dzQjQtY1JDMWlZeFlkRndfUXlkd0VrZTMwYTFsYWlGWk9pOXJBcWFpLUI4SkwtU293UkdDajY2a1R6ZU9kWXd3UnQ3UTJvSF9rSFd0TTFERm4zLUxpdTV0Z2Y2Si1iYXRpR1B5NEJiUHZWLWdmR0h0NXM3Uk5OY3lBSjh4QURkYjRkNVQ0MlFfMFF6cEdzV05XUlBHbTZSd0hsaTZRZjZYTjZJWERTalIwLTlKck03cFJqc0JRb2NIZG1wM0V3b0dvOWdyWW42MUNj?oc=5",
+     "source": "DNP India"
+    }
+   ],
+   "added": "2026-12-20T21:51:26.549Z",
+   "details": [
+    {
+     "k": "मुख्य योजना",
+     "v": "₹985 करोड़ की ग्रामीण सड़कों व तीर्थस्थल बुनियादी ढाँचा"
+    },
+    {
+     "k": "परियोजनाओं की संख्या",
+     "v": "107 परियोजनाएँ"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "रोजगार सृजन और औद्योगिक वृद्धि"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने कहा कि राज्य ने एक लाख करोड़ रुपये से अधिक का निवेश आकर्षित किया, जिससे रोजगार और औद्योगिक विकास को बढ़ावा मिलेगा।",
+   "quiz": {
+    "q": "उत्तराखंड ने कितनी राशि के निवेश को दर्ज किया?",
+    "a": "₹1 लाख करोड़ से अधिक"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "aa1eb816ef",
+   "date": "2026-12-20",
+   "fact": "हरिद्वार कुंभ 2027 में 45 दिन का नेत्र कुंभ (नेत्र चिकित्सा महाशिविर) 12 जनवरी से 25 फरवरी 2027 तक लगेगा। उद्घाटन 12 जनवरी को होगा।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "नेत्र कुंभ 2027",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "हरिद्वार कुंभ 2027: नेत्रकुंभ का 12 जनवरी को होगा उद्घाटन, पांच एकड़ भूमि पर हो रहा तैयार, सीएम धामी होंगे शाम",
+     "link": "https://www.amarujala.com/dehradun/haridwar-kumbh-2027-netra-kumbh-to-be-inaugurated-on-january-12-cm-dhami-to-attend-2026-12-20",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "CM धामी ने किया नेत्र कुंभ-2027 का शुभारंभ, 45 दिन चलेगा महाशिविर, 1.5 लाख श्रद्धालुओं की जांच और 10 हजार ऑपरेशन का लक्ष्य",
+     "link": "https://bhaskardigital.com/cm-dhami-inaugurated-netra-kumbh/",
+     "source": "Bhaskar Digital"
+    }
+   ],
+   "added": "2026-12-20T19:15:00.000Z",
+   "details": [
+    {
+     "k": "लक्ष्य",
+     "v": "लगभग 1.5 लाख श्रद्धालुओं की निःशुल्क आँखों की जाँच, 1 लाख मुफ्त चश्मे और 10,000 नेत्र ऑपरेशन"
+    },
+    {
+     "k": "आयोजन",
+     "v": "संस्था सक्षम की ओर से, लगभग पाँच एकड़ भूमि पर। पाँच राजकीय मेडिकल कॉलेज विशेषज्ञ डॉक्टर देंगे"
+    },
+    {
+     "k": "शुभारंभ",
+     "v": "मुख्यमंत्री धामी ने 29 नवंबर 2026 को राजकीय दून मेडिकल कॉलेज, देहरादून में नेत्र कुंभ-2027 का शंखनाद किया था"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "नेत्र कुंभ की शुरुआत 2019 के प्रयागराज कुंभ से हुई, फिर 2021 के हरिद्वार कुंभ और 2025 के प्रयागराज महाकुंभ में लगा",
+     "t": "g"
+    }
+   ],
+   "sum": "हरिद्वार कुंभ 2027 का पहला स्नान 14 जनवरी को है, उससे दो दिन पहले नेत्र कुंभ शुरू होगा।",
+   "quiz": {
+    "q": "हरिद्वार कुंभ 2027 में नेत्र कुंभ कितने दिन चलेगा?",
+    "a": "45 दिन (12 जनवरी से 25 फरवरी 2027)"
+   },
+   "depth": "article"
+  },
+  {
    "id": "a7d279eb70",
    "date": "2026-12-20",
    "fact": "उत्तराखंड के अंतरराष्ट्रीय पैरा तीरंदाज गजेंद्र नेगी ने कोच्चि (केरल) में राष्ट्रीय पैरा तीरंदाजी प्रतियोगिता में कांस्य पदक जीता।",
@@ -2011,6 +2049,63 @@
    ],
    "sum": "राष्ट्रीय पैरा तीरंदाजी प्रतियोगिता में उत्तराखंड को कांस्य पदक मिला।",
    "depth": "headlines"
+  },
+  {
+   "id": "himo20dec26",
+   "date": "2026-12-20",
+   "fact": "टिहरी झील पर कोटी कॉलोनी में हुआ \"हिमालयन O2 टिहरी लेक फेस्टिवल\" सीज़न-2 (18 से 20 दिसंबर) 20 दिसंबर को संपन्न हुआ। समापन में राज्यपाल डॉ. ढाल सिंह बिसेन शामिल हुए।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "हिमालयन O2 सीज़न-2",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "टिहरी को विश्वस्तरीय एडवेंचर पर्यटन स्थल बनाने की अपार संभावनाएं-डॉ. ढाल सिंह बिसेन",
+     "link": "https://univarta.com/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%9F%E0%A4%BF%E0%A4%B9%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%B2-%E0%A4%A1%E0%A5%89-%E0%A4%AC%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%A8/283777",
+     "source": "UNI (वार्ता)"
+    },
+    {
+     "title": "उत्तराखंड में 18 से 20 दिसंबर तक सजेगा हिमालयन ओ2 टिहरी लेक फेस्टिवल सीजन-2, 14 देशों के पैराग्लाइडर्स भी दिखाएंगे हुनर",
+     "link": "https://univarta.com/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%9F%E0%A4%BF%E0%A4%B9%E0%A4%B0%E0%A5%80-%E0%A4%B2%E0%A5%87%E0%A4%95-%E0%A4%AB%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%B5%E0%A4%B2/261729",
+     "source": "UNI (वार्ता)"
+    },
+    {
+     "title": "Tehri में Himalayan O2 का भव्य समापन, राज्यपाल ने देखा पैराग्लाइडिंग का रोमांच",
+     "link": "https://frontnewsnetwork.com/tehri-himalayan-o2-festival-concludes-governor-witnesses-paragliding/",
+     "source": "Front News Network"
+    },
+    {
+     "title": "उत्तराखंड के रजत रावत ने एसआईवी चैंपियनशिप जीती: महाराष्ट्र के ओम ताकवे दूसरे और उत्तराखंड के जितेंद्र सिंह...",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYXVmX1Q2ZUdfUmd6VlpaMkQyaUcyV3JETlk2SmdSNEhsdEk0eWwtWUxSN1VzOVRjbk5NbWxFb0FxaGtvVDNxek9QX0I4Zzk1YWl1bXdQUDQyVmU3YVd6MDBOTkV4ekplN04tQTRrRG0tekhLOEdSdmJ5aHM4MXFoZ0dTbG1rSS1rVzhyQ2hHMGdNTlp3WlpjZVlUME5JYmN0STdCSTZZajlmYzJJU3U4VXhxWU8wN09vN0p1U3B1Ml8tMF9mZ09ETVRsaUJkVVBvYUdjT1oyZmdYTS1zMlI1VNIB5gFBVV95cUxQai1QOFRXTkhpdm0zZjBvNW5VTUhoZDBsNjU2UVA2RUhnZzF1cEV1azZOa09ZZW1hdmZMUjRITlliMkt1UDVJSE9VUDFiWTZFcE5fMjNMWlNtVWwwQVJmT1FVTzhDb2l6MVExb0h1bjUwV3dKaHU2Rm9pQjVVSmZHSHFncmJYY0pZRExpUUJLVDJFZm5FbXV4YXFXZ180c1JsQXc1TDV1cDdZWWF2NEhoWFBFLVNkRTk2MjdFSmZNaGluR3ZwODVqM3NwVjJBenhlcXVNWUU3TzU0S0RqSWNoQklEcGpBUQ?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-20T19:15:00.000Z",
+   "details": [
+    {
+     "k": "शुभारंभ",
+     "v": "18 दिसंबर को कैबिनेट मंत्री सुबोध उनियाल ने किया"
+    },
+    {
+     "k": "साथ में",
+     "v": "अंतरराष्ट्रीय एक्रो फेस्टिवल और SIV पैराग्लाइडिंग चैंपियनशिप, जिसमें 14 देशों के पैराग्लाइडर आमंत्रित थे"
+    },
+    {
+     "k": "SIV विजेता",
+     "v": "उत्तराखंड के रजत रावत प्रथम, महाराष्ट्र के ओम ताकवे दूसरे स्थान पर"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "हिमालयन O2 का पहला सीज़न 6 से 9 मार्च 2026 को हुआ था। SIV (सिमुलेशन ऑफ इंसिडेंट इन फ्लाइट) पैराग्लाइडिंग में आपात स्थिति संभालने का प्रशिक्षण और प्रतियोगिता है",
+     "t": "g"
+    }
+   ],
+   "sum": "राज्यपाल ने कहा कि टिहरी झील में विश्वस्तरीय साहसिक पर्यटन स्थल बनने की अपार संभावनाएं हैं।",
+   "quiz": {
+    "q": "\"हिमालयन O2\" लेक फेस्टिवल उत्तराखंड की किस झील पर होता है?",
+    "a": "टिहरी झील (कोटी कॉलोनी)"
+   },
+   "depth": "article"
   },
   {
    "id": "7573f842a6",
@@ -18176,64 +18271,7 @@
     "a": "93.46"
    },
    "depth": "article"
-  },
-  {
-   "id": "himo20dec26",
-   "date": "2026-12-20",
-   "fact": "टिहरी झील पर कोटी कॉलोनी में हुआ \"हिमालयन O2 टिहरी लेक फेस्टिवल\" सीज़न-2 (18 से 20 दिसंबर) 20 दिसंबर को संपन्न हुआ। समापन में राज्यपाल डॉ. ढाल सिंह बिसेन शामिल हुए।",
-   "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "हिमालयन O2 सीज़न-2",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "टिहरी को विश्वस्तरीय एडवेंचर पर्यटन स्थल बनाने की अपार संभावनाएं-डॉ. ढाल सिंह बिसेन",
-     "link": "https://univarta.com/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%9F%E0%A4%BF%E0%A4%B9%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%B2-%E0%A4%A1%E0%A5%89-%E0%A4%AC%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%A8/283777",
-     "source": "UNI (वार्ता)"
-    },
-    {
-     "title": "उत्तराखंड में 18 से 20 दिसंबर तक सजेगा हिमालयन ओ2 टिहरी लेक फेस्टिवल सीजन-2, 14 देशों के पैराग्लाइडर्स भी दिखाएंगे हुनर",
-     "link": "https://univarta.com/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%9F%E0%A4%BF%E0%A4%B9%E0%A4%B0%E0%A5%80-%E0%A4%B2%E0%A5%87%E0%A4%95-%E0%A4%AB%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%B5%E0%A4%B2/261729",
-     "source": "UNI (वार्ता)"
-    },
-    {
-     "title": "Tehri में Himalayan O2 का भव्य समापन, राज्यपाल ने देखा पैराग्लाइडिंग का रोमांच",
-     "link": "https://frontnewsnetwork.com/tehri-himalayan-o2-festival-concludes-governor-witnesses-paragliding/",
-     "source": "Front News Network"
-    },
-    {
-     "title": "उत्तराखंड के रजत रावत ने एसआईवी चैंपियनशिप जीती: महाराष्ट्र के ओम ताकवे दूसरे और उत्तराखंड के जितेंद्र सिंह...",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYXVmX1Q2ZUdfUmd6VlpaMkQyaUcyV3JETlk2SmdSNEhsdEk0eWwtWUxSN1VzOVRjbk5NbWxFb0FxaGtvVDNxek9QX0I4Zzk1YWl1bXdQUDQyVmU3YVd6MDBOTkV4ekplN04tQTRrRG0tekhLOEdSdmJ5aHM4MXFoZ0dTbG1rSS1rVzhyQ2hHMGdNTlp3WlpjZVlUME5JYmN0STdCSTZZajlmYzJJU3U4VXhxWU8wN09vN0p1U3B1Ml8tMF9mZ09ETVRsaUJkVVBvYUdjT1oyZmdYTS1zMlI1VNIB5gFBVV95cUxQai1QOFRXTkhpdm0zZjBvNW5VTUhoZDBsNjU2UVA2RUhnZzF1cEV1azZOa09ZZW1hdmZMUjRITlliMkt1UDVJSE9VUDFiWTZFcE5fMjNMWlNtVWwwQVJmT1FVTzhDb2l6MVExb0h1bjUwV3dKaHU2Rm9pQjVVSmZHSHFncmJYY0pZRExpUUJLVDJFZm5FbXV4YXFXZ180c1JsQXc1TDV1cDdZWWF2NEhoWFBFLVNkRTk2MjdFSmZNaGluR3ZwODVqM3NwVjJBenhlcXVNWUU3TzU0S0RqSWNoQklEcGpBUQ?oc=5",
-     "source": "Dainik Bhaskar"
-    }
-   ],
-   "added": "2026-12-20T19:15:00.000Z",
-   "details": [
-    {
-     "k": "शुभारंभ",
-     "v": "18 दिसंबर को कैबिनेट मंत्री सुबोध उनियाल ने किया"
-    },
-    {
-     "k": "साथ में",
-     "v": "अंतरराष्ट्रीय एक्रो फेस्टिवल और SIV पैराग्लाइडिंग चैंपियनशिप, जिसमें 14 देशों के पैराग्लाइडर आमंत्रित थे"
-    },
-    {
-     "k": "SIV विजेता",
-     "v": "उत्तराखंड के रजत रावत प्रथम, महाराष्ट्र के ओम ताकवे दूसरे स्थान पर"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "हिमालयन O2 का पहला सीज़न 6 से 9 मार्च 2026 को हुआ था। SIV (सिमुलेशन ऑफ इंसिडेंट इन फ्लाइट) पैराग्लाइडिंग में आपात स्थिति संभालने का प्रशिक्षण और प्रतियोगिता है",
-     "t": "g"
-    }
-   ],
-   "sum": "राज्यपाल ने कहा कि टिहरी झील में विश्वस्तरीय साहसिक पर्यटन स्थल बनने की अपार संभावनाएं हैं।",
-   "quiz": {
-    "q": "\"हिमालयन O2\" लेक फेस्टिवल उत्तराखंड की किस झील पर होता है?",
-    "a": "टिहरी झील (कोटी कॉलोनी)"
-   },
-   "depth": "article"
   }
  ],
- "updated": "2026-12-20T19:15:00.000Z"
+ "updated": "2026-12-20T21:51:36.375Z"
 }
