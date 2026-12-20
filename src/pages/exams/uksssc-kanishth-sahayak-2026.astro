@@ -7,6 +7,7 @@ const over = phase('78') === 'over';
 // Advt 80 postponement notice 4 Nov 2026). Post counts and Advt 80 paper split cross-checked in news reports. Checked 17 Dec 2026.
 const ADMIT78 = 'https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78';
 const NOTICE78 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612111233926644.pdf';
+const KEY = '/answer-key/uksssc-junior-assistant-answer-key-2026/';
 const NOTICE80 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611041544129192.pdf';
 const faq = [
   { q: 'उत्तराखंड कनिष्ठ सहायक का पेपर कब है?', a: (over ? 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा की तिथि 20 दिसंबर 2026 थी।' : 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा 20 दिसंबर 2026 को सुबह 11 बजे से दोपहर 1:30 बजे तक है।') + ' अलग-अलग विभागों वाली भर्ती (विज्ञापन 80, 553 पद) की 15 नवंबर 2026 वाली परीक्षा स्थगित है और नई तिथि अभी घोषित नहीं हुई है।' },
@@ -36,7 +37,7 @@ const schema = [
   <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKSSSC कनिष्ठ सहायक 2026</nav>
 
   <header class="ph">
-    <p class="pk">UKSSSC · विज्ञापन 78 और 80 · जाँच: 17 दिसंबर 2026</p>
+    <p class="pk">UKSSSC · विज्ञापन 78 और 80 · जाँच: 20 दिसंबर 2026</p>
     <h1>UKSSSC कनिष्ठ सहायक 2026 <span>दो अलग भर्तियाँ, दो अलग परीक्षाएँ</span></h1>
     <div class="pstat">
       <div><b>20 दिसंबर 2026</b><small>विज्ञापन 78 की परीक्षा, 11:00 से 1:30</small></div>
@@ -44,12 +45,14 @@ const schema = [
       <div><b>398</b><small>पद, विज्ञापन 78</small></div>
       <div><b>553</b><small>पद, विज्ञापन 80</small></div>
     </div>
+    <a class="kl" href={KEY}><b>20 दिसंबर के पेपर की Answer Key (Series B) और सभी 140 प्रश्न</b><small>Kanishth Sahayak answer key 2026 · स्कोर मिलाएँ · हर सीरीज़ के लिए उत्तर का पाठ</small></a>
   </header>
 
   <section class="apply" id="pravesh-patra" aria-label="प्रवेश पत्र और सूचनाएँ">
     <p class="ah">{over ? 'आधिकारिक सूचनाएँ' : 'प्रवेश पत्र और आधिकारिक सूचनाएँ'}</p>
     <div class="ab">
-      {!over && <a class="btn pri" href={ADMIT78} rel="noopener" target="_blank">विज्ञापन 78 का प्रवेश पत्र<small>admitcard.ukssscrecruitment.in</small></a>}
+      <a class="btn pri" href={KEY}>विज्ञापन 78: उत्तर कुंजी 2026<small>सीरीज़ B, सभी 140 प्रश्न उत्तर सहित</small></a>
+      {!over && <a class="btn" href={ADMIT78} rel="noopener" target="_blank">विज्ञापन 78 का प्रवेश पत्र<small>admitcard.ukssscrecruitment.in</small></a>}
       <a class="btn" href={NOTICE78} rel="noopener" target="_blank">विज्ञापन 78 की सूचना<small>आयोग की PDF, 11 दिसंबर 2026</small></a>
       <a class="btn" href={NOTICE80} rel="noopener" target="_blank">विज्ञापन 80 स्थगन सूचना<small>आयोग की PDF, 4 नवंबर 2026</small></a>
     </div>
@@ -93,6 +96,8 @@ const schema = [
 <style>
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
   .ph { padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #1d4ed8 0%, #172554 50%, #0b1020 100%); box-shadow: 0 10px 30px rgba(23, 37, 84, .3); }
+  .kl { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; padding: 12px 16px; border-radius: 14px; background: #fcd34d; color: #172554; text-decoration: none; }
+  .kl b { font-size: 1.05rem; } .kl small { font-size: .82rem; color: #1e3a8a; }
   .pk { margin: 0; font-size: .8rem; font-weight: 700; color: #bfdbfe; }
   .ph h1 { color: #fff; margin: 6px 0 14px; line-height: 1.25; }
   .ph h1 span { display: block; font-size: 1.02rem; color: #fcd34d; font-weight: 600; }

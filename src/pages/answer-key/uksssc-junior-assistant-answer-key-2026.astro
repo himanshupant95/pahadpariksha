@@ -1,0 +1,218 @@
+---
+import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
+import { QS, AREAS, KEY_B } from '../../data/kanishth-sahayak-2026';
+import '../../styles/boxes.css';
+
+// Static route; takes precedence over answer-key/[slug].astro. Not added to answer-keys.ts until the official key and the
+// negative-marking rule for Advt 78 are confirmed (the calculator there needs both).
+const URL = 'https://pahadpariksha.in/answer-key/uksssc-junior-assistant-answer-key-2026/';
+const L = ['a', 'b', 'c', 'd'] as const;
+const groups = AREAS.map((a) => ({ ...a, qs: QS.filter((q) => q.ar === a.id) }));
+const maxN = Math.max(...groups.map((g) => g.qs.length));
+const high = QS.filter((q) => q.c === 'h').length, mid = QS.filter((q) => q.c === 'm').length, unk = QS.filter((q) => q.c === 'u').length;
+
+// Coverage: only Uttarakhand GK + General Hindi count, because that is all the site teaches for UKSSSC papers.
+const scope = QS.filter((q) => q.ar === 'uk' || q.ar === 'hindi');
+const pre = scope.filter((q) => q.pre);
+const added = scope.filter((q) => !q.pre && q.href && q.a >= 0);
+const pct = (x: number, y: number) => Math.round((x / y) * 100);
+const ukPre = pre.filter((q) => q.ar === 'uk').length, ukAll = scope.filter((q) => q.ar === 'uk').length;
+const hiPre = pre.filter((q) => q.ar === 'hindi').length, hiAll = scope.filter((q) => q.ar === 'hindi').length;
+
+const faq = [
+  { q: 'UKSSSC Junior Assistant Answer Key 2026 kab aayegi?', a: 'आयोग आम तौर पर परीक्षा के कुछ दिनों बाद sssc.uk.gov.in पर अनंतिम (provisional) उत्तर कुंजी जारी करता है और आपत्तियाँ माँगता है। आपत्तियों के बाद अंतिम कुंजी आती है। तब तक यहाँ दी गई Series B कुंजी से अपने उत्तर मिलाएँ।' },
+  { q: 'Kanishth Sahayak answer key A, C, D series ke liye kaise dekhein?', a: 'हर प्रश्न पूरे पाठ और विकल्पों के साथ नीचे दिया है। अपनी पुस्तिका का प्रश्न यहाँ के खोज बॉक्स में ढूँढें और उत्तर का पाठ मिलाएँ। सीरीज़ बदलने पर क्रम और विकल्प बदल सकते हैं, उत्तर का पाठ नहीं।' },
+  { q: 'क्या यह आधिकारिक उत्तर कुंजी है?', a: 'नहीं। यह पहाड़ परीक्षा की शोध-आधारित कुंजी है। हर उत्तर पर लिखा है कि वह स्रोत से पुष्ट है या संभावित। अंतिम उत्तर कुंजी आयोग की वेबसाइट पर ही मान्य होगी।' },
+  { q: 'UKSSSC कनिष्ठ सहायक 2026 के पेपर में उत्तराखंड से कितने प्रश्न आए?', a: `140 में से ${ukAll} प्रश्न उत्तराखंड सामान्य ज्ञान से, ${hiAll} सामान्य हिंदी से, 9 कंप्यूटर से और 8 तर्कशक्ति से थे। बाकी राष्ट्रीय सामान्य अध्ययन और करेंट अफेयर्स से थे।` },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'UKSSSC कनिष्ठ सहायक 2026', item: 'https://pahadpariksha.in/exams/uksssc-kanishth-sahayak-2026/' },
+    { '@type': 'ListItem', position: 3, name: 'Answer Key 2026', item: URL } ] },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'UKSSSC Junior Assistant Answer Key 2026 (Kanishth Sahayak, 20 December): सभी 140 प्रश्न और उत्तर', datePublished: '2026-12-20', dateModified: '2026-12-20', inLanguage: 'hi', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const patterns = [
+  ['उत्तराखंड खंड 40%', `${ukAll} प्रश्न राज्य पर। इतिहास (कत्यूरी, चंद, पंवार, गोरखा, ब्रिटिश, स्वतंत्रता संग्राम) सबसे भारी रहा, फिर संस्कृति, ज़िले और संस्थान।`],
+  ['मिलान वाले प्रश्न बढ़े', 'स्थान–ज़िला, पकवान–अवयव, स्थानीय–वानस्पतिक नाम, प्राचीन–वर्तमान नाम, कत्यूरी पदनाम–कार्य। सूची बनाकर पढ़ी हो तो ये सेकंडों में हल होते हैं।'],
+  ['"पहला" और "कौन नहीं"', 'पहला खेल रत्न, पहली महिला DGP, पहली फ़िल्म, अपने नाम की मुद्रा चलाने वाला पहला पंवार राजा; और "कौन अध्यक्ष नहीं रहा", "कौन-सी जनजाति नहीं"।'],
+  ['2025-26 की ख़बरें', 'VB-G RAM G अधिनियम, योग दिवस 2026 की थीम, ऑर्किड महोत्सव, ग्रीन मेथनॉल, हंतावायरस, MSME नीति 2023 की श्रेणियाँ।'],
+  ['हिंदी: व्याकरण की बारीकी', 'वर्तनी (अक्षुण्ण, उनचास), संधि-विच्छेद (वाक्+मय), बोलियाँ (बघेली), महाप्राण-नियम, मुहावरा और विदेशी शब्द।'],
+];
+---
+<Base title="UKSSSC Junior Assistant Answer Key 2026 (20 Dec): कनिष्ठ सहायक आंसर की, सभी 140 प्रश्न" description="UKSSSC Kanishth Sahayak / Junior Assistant Answer Key 2026 (Advt 78, 20 December): Series B ki puri key, sabhi 140 prashn options ke saath, score matcher aur har series ke liye answer text." schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/uksssc-kanishth-sahayak-2026/">UKSSSC कनिष्ठ सहायक 2026</a> › Answer Key</nav>
+
+  <header class="ah">
+    <p class="ak">UKSSSC · विज्ञापन 78/2026 · कनिष्ठ सहायक, आशुलिपिक ग्रेड-1, वैयक्तिक सहायक · 20 दिसंबर 2026 · पुस्तिका कोड 50/26</p>
+    <h1>UKSSSC Junior Assistant Answer Key 2026 <span>कनिष्ठ सहायक आंसर की, सभी 140 प्रश्न</span></h1>
+    <p>Series B की पूरी कुंजी, हर प्रश्न पूरे पाठ और विकल्पों के साथ। दूसरी सीरीज़ (A, C, D) वाले प्रश्न खोजकर उत्तर का पाठ मिलाएँ।</p>
+    <div class="ast">
+      <div><b>{high}</b><span>उत्तर स्रोत से पुष्ट</span></div>
+      <div><b>{mid}</b><span>संभावित (चित्र या मतभेद)</span></div>
+      <div><b>{unk}</b><span>अपुष्ट, आयोग की कुंजी की प्रतीक्षा</span></div>
+      <div><b>{pre.length}/{scope.length}</b><span>उत्तराखंड + हिंदी प्रश्नों का विषय पहले से इस साइट पर</span></div>
+    </div>
+  </header>
+
+  <div class="box-trap"><strong><span class="tag trap">ध्यान दें</span></strong>यह आधिकारिक कुंजी नहीं है। उत्तर आधिकारिक दस्तावेज़ों, मानक ग्रंथों और समाचार स्रोतों से मिलाकर तैयार किए गए हैं। <b>अंतिम उत्तर कुंजी उत्तराखंड अधीनस्थ सेवा चयन आयोग (<a href="https://sssc.uk.gov.in/" rel="nofollow">sssc.uk.gov.in</a>) पर ही मान्य होगी।</b> आयोग की कुंजी आते ही यह पेज उसके अनुसार सुधारा जाएगा।</div>
+
+  <h2 id="kunji">UKSSSC Answer Key 20 December 2026: Series B उत्तर एक नज़र में</h2>
+  <div class="grid">{QS.map((q) => <a href={`#q${q.n}`} class={q.c}><i>{q.n}</i>{q.a < 0 ? '?' : 'ABCD'[q.a]}</a>)}</div>
+  <p class="lg"><span class="h">हरा</span> स्रोत से पुष्ट · <span class="m">पीला</span> संभावित · <span class="u">धूसर</span> अपुष्ट</p>
+
+  <h2 id="score">अपना स्कोर मिलाएँ (Series B)</h2>
+  <p>अपने 140 उत्तर क्रम से लिखें: A, B, C, D, और छोड़े गए प्रश्न के लिए - (डैश)। स्पेस या कॉमा चलेंगे। उदाहरण: <code>BADDB-…</code></p>
+  <div class="calc" data-key={KEY_B}>
+    <textarea id="mine" rows="3" placeholder="BADDBB-BCB…" aria-label="आपके उत्तर"></textarea>
+    <button type="button" id="go">स्कोर देखें</button>
+    <p id="out" aria-live="polite"></p>
+  </div>
+  <p class="note">ऋणात्मक अंकन के नियम की पुष्टि होने तक केवल सही, गलत और छोड़े गए प्रश्न गिने जाते हैं। अपुष्ट उत्तर वाले प्रश्न गिनती से बाहर हैं।</p>
+
+  <h2 id="hamari-taiyari">इस पेपर का कितना हिस्सा हमारी सामग्री से पूछा गया</h2>
+  <p>पहाड़ परीक्षा UKSSSC के लिए उत्तराखंड सामान्य ज्ञान और सामान्य हिंदी पढ़ाता है, इसलिए गिनती केवल इन्हीं {scope.length} प्रश्नों की है। गिनती में वही प्रश्न हैं जिनका उत्तर परीक्षा से पहले ही साइट के किसी पेज, क्विज़ या तालिका में मौजूद था।</p>
+  <div class="cov">
+    <div class="big"><b>{pre.length}</b><span>प्रश्न सीधे हमारी सामग्री से ({pct(pre.length, scope.length)}%)</span></div>
+    <div><b>{ukPre}/{ukAll}</b><span>उत्तराखंड सामान्य ज्ञान</span></div>
+    <div><b>{hiPre}/{hiAll}</b><span>सामान्य हिंदी</span></div>
+    <div><b>{added.length}</b><span>बाकी प्रश्नों के तथ्य अब संबंधित पेजों में जोड़ दिए गए</span></div>
+  </div>
+  <details class="covl"><summary>पहले से साइट पर मौजूद {pre.length} प्रश्न देखें</summary>
+    <ul>{pre.map((q) => <li><a href={`#q${q.n}`}>प्र. {q.n}</a>: {q.lbl} · <a href={q.href}>पेज</a></li>)}</ul>
+  </details>
+  <details class="covl"><summary>जो {added.length} तथ्य कम थे और अब जोड़े गए</summary>
+    <ul>{added.map((q) => <li><a href={`#q${q.n}`}>प्र. {q.n}</a>: {q.lbl} · <a href={q.href}>पेज</a></li>)}</ul>
+  </details>
+
+  <h2 id="vitaran">विषयवार वितरण</h2>
+  <figure class="diagram">
+    <svg viewBox={`0 0 900 ${groups.length * 46 + 20}`} role="img" aria-labelledby="dist-t"><title id="dist-t">कनिष्ठ सहायक 2026 पेपर का विषयवार वितरण</title>
+      <rect width="900" height={groups.length * 46 + 20} fill="#f8fafc"/>
+      {groups.map((g, i) => (
+        <g>
+          <text x="292" y={38 + i * 46} font-size="15" text-anchor="end" fill="#1f2937">{g.name}</text>
+          <rect x="304" y={20 + i * 46} width={(500 * g.qs.length) / maxN} height="26" rx="4" fill={g.color}/>
+          <text x={312 + (500 * g.qs.length) / maxN} y={38 + i * 46} font-size="15" font-weight="800" fill="#1f2937">{g.qs.length}</text>
+        </g>
+      ))}
+    </svg>
+    <figcaption>140 प्रश्नों में उत्तराखंड सामान्य ज्ञान और राष्ट्रीय सामान्य अध्ययन लगभग बराबर रहे।<span class="cr">चित्र: पहाड़ परीक्षा · आधार: प्रश्नपत्र सीरीज़ B</span></figcaption>
+  </figure>
+
+  <h2 id="pattern">पेपर से 5 सीख</h2>
+  <div class="pat">{patterns.map(([h, p], i) => <div><b><span>{i + 1}</span>{h}</b><p>{p}</p></div>)}</div>
+
+  <h2 id="prashn">Kanishth Sahayak Question Paper 2026 with Answers: पूरे प्रश्न और उत्तर (सभी सीरीज़)</h2>
+  <input id="find" type="search" placeholder="प्रश्न का कोई शब्द लिखें, जैसे: जियारानी, रम्माण, सलीका" aria-label="प्रश्न खोजें" />
+  <p id="cnt" class="note"></p>
+  {QS.map((q) => {
+    const g = AREAS.find((a) => a.id === q.ar)!;
+    return (
+      <article class="qc" id={`q${q.n}`} style={`--c:${g.color}`}>
+        <p class="qh"><span class="qn">{q.n}</span><span class="qt">{q.q}</span><span class="pp">{g.name}</span></p>
+        {q.st && <ol class="st">{q.st.map((s) => <li>{s}</li>)}</ol>}
+        {q.m && (
+          <div class="table-wrap"><table class="mt">
+            <thead><tr><th>सूची-I ({q.m.h[0]})</th><th>सूची-II ({q.m.h[1]})</th></tr></thead>
+            <tbody>{q.m.a.map((x, i) => <tr><td><b>{'abcd'[i]}.</b> {x}</td><td><b>{i + 1}.</b> {q.m!.b[i]}</td></tr>)}</tbody>
+          </table></div>
+        )}
+        <ol class="op">{q.o.map((o, i) => <li class={i === q.a ? 'ok' : ''}><b>({L[i].toUpperCase()})</b> {o}</li>)}</ol>
+        <p class="an">{q.a < 0 ? <b class="ab">उत्तर: आयोग की कुंजी की प्रतीक्षा</b> : <b class="ab">उत्तर: ({'ABCD'[q.a]}) {q.o[q.a]}</b>} <span class={`cf ${q.c}`}>{q.c === 'h' ? 'स्रोत से पुष्ट' : q.c === 'm' ? 'संभावित' : 'अपुष्ट'}</span></p>
+        <p class="why">{q.why}{q.href && <> <a href={q.href}>पढ़ें: {q.lbl}</a></>}</p>
+      </article>
+    );
+  })}
+
+  <TgExamCta extra="कनिष्ठ सहायक: आयोग की उत्तर कुंजी, आपत्ति की तिथि और परिणाम आते ही चैनल पर सूचना।" />
+
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  <p><a class="cta" href="/exams/uksssc-kanishth-sahayak-2026/">कनिष्ठ सहायक 2026: परीक्षा, पैटर्न और विज्ञापन 80 →</a></p>
+</Base>
+
+<script>
+  const box = document.querySelector<HTMLElement>('.calc');
+  const key = box?.dataset.key ?? '';
+  document.getElementById('go')?.addEventListener('click', () => {
+    const raw = (document.getElementById('mine') as HTMLTextAreaElement).value.toUpperCase().replace(/[^ABCD-]/g, '');
+    let r = 0, w = 0, s = 0;
+    for (let i = 0; i < 140; i++) {
+      const k = key[i], m = raw[i];
+      if (!k || k === '-') continue;
+      if (!m || m === '-') s++; else if (m === k) r++; else w++;
+    }
+    const out = document.getElementById('out')!;
+    out.textContent = raw.length < 140 ? `आपने ${raw.length} उत्तर लिखे हैं, 140 चाहिए। अभी तक: सही ${r}, गलत ${w}, छोड़े ${s}।` : `सही ${r} · गलत ${w} · छोड़े ${s} (कुल ${r + w + s} प्रश्न गिने गए)`;
+  });
+  const find = document.getElementById('find') as HTMLInputElement | null;
+  const cards = [...document.querySelectorAll<HTMLElement>('.qc')];
+  find?.addEventListener('input', () => {
+    const t = find.value.trim();
+    let n = 0;
+    cards.forEach((c) => { const show = !t || (c.textContent ?? '').includes(t); c.hidden = !show; if (show) n++; });
+    document.getElementById('cnt')!.textContent = t ? `${n} प्रश्न मिले` : '';
+  });
+</script>
+
+<style>
+  .ah { background: linear-gradient(135deg, #134e4a, #0f766e 55%, #b45309); color: #ecfdf5; border-radius: 18px; padding: 24px; margin: 8px 0 14px; }
+  .ak { margin: 0 0 6px; font-size: .82rem; font-weight: 700; color: #a7f3d0; }
+  .ah h1 { color: #fff; margin: 0 0 8px; }
+  .ah h1 span { display: block; color: #fde68a; font-size: .8em; }
+  .ah > p { margin: 0 0 14px; max-width: 780px; }
+  .ast, .cov { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .ast div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 12px; padding: 10px 12px; }
+  .ast b { display: block; font-size: 1.45rem; color: #fff; }
+  .ast span, .cov span { font-size: .8rem; }
+  .cov div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .cov b { display: block; font-size: 1.5rem; color: #0f766e; }
+  .cov .big { background: #ecfdf5; border-color: #99f6e4; }
+  .covl { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 10px 0; }
+  .covl summary { cursor: pointer; font-weight: 700; color: var(--green); }
+  .covl ul { columns: 2; font-size: .9rem; }
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
+  .grid a { display: flex; justify-content: space-between; border-radius: 6px; padding: 4px 6px; text-decoration: none; font-weight: 800; color: #14532d; background: #dcfce7; font-size: .9rem; }
+  .grid a i { font-style: normal; font-weight: 400; color: #475569; font-size: .75rem; }
+  .grid a.m { background: #fef3c7; color: #92400e; }
+  .grid a.u { background: #e5e7eb; color: #374151; }
+  .lg span { padding: 1px 8px; border-radius: 6px; } .lg .h { background: #dcfce7; } .lg .m { background: #fef3c7; } .lg .u { background: #e5e7eb; }
+  .calc textarea, #find { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 10px; }
+  .calc button { margin-top: 8px; background: var(--green); color: #fff; border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 700; cursor: pointer; }
+  #out { font-weight: 800; font-size: 1.1rem; }
+  .note { font-size: .88rem; color: var(--muted); }
+  .pat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .pat div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .pat b { display: flex; gap: 8px; align-items: center; color: #134e4a; }
+  .pat b span { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #0f766e; color: #fff; font-size: .8rem; display: grid; place-items: center; }
+  .pat p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; }
+  .qc { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 12px 14px; margin: 10px 0; scroll-margin-top: 130px; }
+  .qh { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 6px; }
+  .qh .qn { flex: none; min-width: 34px; height: 30px; border-radius: 8px; background: var(--c); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  .qh .qt { flex: 1; font-weight: 600; line-height: 1.55; }
+  .qh .pp { flex: none; font-size: .72rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .st { margin: 4px 0 6px; padding-left: 2.6em; }
+  .mt { margin: 4px 0 6px; font-size: .95rem; }
+  .op { list-style: none; margin: 4px 0 6px 44px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+  .op li.ok { color: #15803d; font-weight: 700; }
+  .an, .why { margin: 4px 0 0 44px; line-height: 1.55; }
+  .why { font-size: .92rem; }
+  .ab { color: #15803d; }
+  .cf { font-size: .74rem; color: #15803d; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .cf.m { color: #b45309; border-color: #fde68a; background: #fffbeb; }
+  .cf.u { color: #374151; border-color: #d1d5db; background: #f3f4f6; }
+  .cta { display: inline-block; background: var(--green); color: #fff; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--green); }
+  @media (max-width: 760px) {
+    .ast, .cov { grid-template-columns: repeat(2, 1fr); }
+    .grid { grid-template-columns: repeat(5, 1fr); }
+    .op { grid-template-columns: 1fr; }
+    .st, .op, .an, .why { margin-left: 6px; }
+    .covl ul { columns: 1; }
+    .qh { flex-wrap: wrap; }
+  }
+</style>
