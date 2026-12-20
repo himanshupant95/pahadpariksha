@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:42:10.353Z",
+ "updated": "2026-12-20T12:51:26.552Z",
  "items": [
   {
    "id": "bc92f6c86c2a",
@@ -26,6 +26,18 @@
    "cat": "परियोजना",
    "sources": [],
    "firstSeen": "2026-12-20T06:42:02.889Z"
+  },
+  {
+   "id": "af9435dc47d2",
+   "title": "Baini Bhuli Yojana: देहरादून की 4400 से ज्यादा महिलाओं को मिलेंगे 7.79 करोड़, जल्द जारी होने वाली है पहली किस्त",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVklBaS1YaVdjZkdRaEFCbVB3eWJfQjRpQ3Y4LUVOSjFEQUs0Rnp1S05jWmJMMzZwNlVqWF9zMUhwaGdkR3lQZnlpTXJTQnNKbU1Pc1BCR3N0SVR4YXlVV253c0RQaG9tMkZNS3VmeHJ2VFJUZVh6ZHg3blJGbXl1X092Zy05VmVlQ2lqbDhWZWhkS0RjU1RkZEFZdGdnYkVGTVlIS2xGUC1ieDhkNzBmYTRDMmNhall0dE92ZnpCaE40dw?oc=5",
+   "source": "Jagran",
+   "published": "2026-12-20T06:46:00.000Z",
+   "lang": "hi",
+   "score": 4,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-20T12:51:24.179Z"
   },
   {
    "id": "380cb9dfd96f",
@@ -61,7 +73,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Front News Network"
+   ],
    "firstSeen": "2026-12-20T06:42:06.518Z"
   },
   {
@@ -116,6 +130,32 @@
    "firstSeen": "2026-12-20T02:00:20.298Z"
   },
   {
+   "id": "aff0f06122e9",
+   "title": "Pauri News: कवि वीरेंद्र पंवार को डॉ. गोविंद चातक स्मृति आखर साहित्य सम्मान",
+   "link": "https://www.amarujala.com/uttarakhand/pauri/dr-govind-chatak-smriti-akhar-sahitya-samman-for-poet-virendra-panwar-shrinagar-news-c-53-1-sri1005-129789-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T23:39:05.000Z",
+   "lang": "hi",
+   "summary": "डॉ. गोविंद चातक की जयंती पर आखर चैरिटेबल ट्रस्ट की ओर से श्रीकोट स्थित एक होटल में स्मृति व्याख्यान एवं साहित्य सम्मान समारोह आयोजित किया गया।",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-20T12:51:19.909Z"
+  },
+  {
+   "id": "bcc50ceed3e6",
+   "title": "Pauri News: महर्षि वाल्मीकि चौक का मंत्री ने किया लोकार्पण",
+   "link": "https://www.amarujala.com/uttarakhand/pauri/minister-inaugurates-maharishi-valmiki-chowk-shrinagar-news-c-53-1-sri1005-129785-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T23:32:13.000Z",
+   "lang": "hi",
+   "summary": "पीपलचौरी के समीप कैबिनेट मंत्री डाॅ. धन सिंह रावत ने महर्षि वाल्मीकि चौक का लोकार्पण किया।",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-20T12:51:19.918Z"
+  },
+  {
    "id": "e96ba277f42a",
    "title": "केंद्र सरकार ने उत्तराखंड के लिए खोला खजाना एसएएससीआई योजना से 2355 करोड़ रुपए स्वीकृत | Kali Kumaun Khabar",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVhsd0xTVlFMcHU1NGJWUnJyclBRQXFRMnM1MVJnVzlqUnR5TGZPWHpGekpTLS1sTC1rQ0VMRFNiaWtKcHJwbjdOWTVsc0hrVlhrU3RPUkN4NHpWdllIcDhoV1IzdUFmblpEWHZCSWdWWlhLTmlDOWk3SlQ5OGhETEZCb2NSb3JQVkJOTUMtYkl2RE1TaGhvNE14c2oyVFJlYjBxRDNxYWxlODVQY1lPLTRucnlRSjNmb19JRUVaT2d1c2pTMndqYnlZX3JzcFhQ?oc=5",
@@ -126,6 +166,18 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-19T23:34:12.475Z"
+  },
+  {
+   "id": "10130cf2e167",
+   "title": "टिहरी झील महोत्सव: मिस एवं मिस्टर टिहरी प्रतियोगिता में प्रतिभागियों ने किया शानदार प्रदर्शन",
+   "link": "https://www.amarujala.com/video/uttarakhand/tehri/video-tehri-lake-festival-participants-deliver-impressive-performances-in-the-miss-and-mr-tehri-contest-2026-12-20",
+   "source": "Amar Ujala",
+   "published": "2026-12-19T20:27:44.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-20T12:51:19.961Z"
   },
   {
    "id": "b7c729deeeb6",
@@ -336,7 +388,8 @@
    "score": 3,
    "cat": "पुरस्कार/खेल",
    "sources": [
-    "Amar Ujala"
+    "Amar Ujala",
+    "ThePrint Hindi"
    ],
    "firstSeen": "2026-12-19T18:35:54.319Z",
    "summary": "जौलीग्रांट। आधुनिकीकरण और क्षमता संवर्धन के लिए एसडीआरएफ को गोल्ड स्कॉच अवार्ड मिला है।",
