@@ -10,14 +10,16 @@ const { p } = Astro.props as { p: PyqPaper };
 const topics = [...new Set(p.questions.map((q) => q.t))];
 const deleted = p.questions.filter((q) => q.a === null).length;
 const others = PAPERS.filter((x) => x.slug !== p.slug);
+const by = p.by ?? 'UKPSC', official = p.official !== false;
+const commission = by === 'UKSSSC' ? 'उत्तराखंड अधीनस्थ सेवा चयन आयोग' : 'उत्तराखंड लोक सेवा आयोग';
 const faq = [
   { q: `${p.short} में उत्तराखंड से जुड़े कितने प्रश्न थे?`, a: `इस पेज पर ${p.questions.length} प्रश्न हैं जो सीधे उत्तराखंड से जुड़े हैं (इतिहास, भूगोल, राजव्यवस्था, अर्थव्यवस्था, संस्कृति और राज्य के करेंट अफेयर्स)। बाकी प्रश्न भारत और विश्व से जुड़े थे।` },
-  { q: 'उत्तर कहाँ से लिए गए हैं?', a: `हर उत्तर उत्तराखंड लोक सेवा आयोग की ${p.keyType} (${p.keyDate}, सीरीज़ ${p.series}) से है। व्याख्या हमारी है; जहाँ आयोग का उत्तर किताबों से अलग दिखता है, वहाँ यह साफ़ लिखा है।` },
+  { q: 'उत्तर कहाँ से लिए गए हैं?', a: !official ? `आयोग की उत्तर कुंजी अभी जारी नहीं हुई है। यहाँ केवल वे प्रश्न हैं जिनका उत्तर सरकारी दस्तावेज़ों, मानक ग्रंथों या प्रामाणिक समाचार स्रोतों से पुष्ट है। ${commission} की कुंजी आने पर उत्तर उसी से मिलाए जाएँगे।` : `हर उत्तर ${commission} की ${p.keyType} (${p.keyDate}, सीरीज़ ${p.series}) से है। व्याख्या हमारी है; जहाँ आयोग का उत्तर किताबों से अलग दिखता है, वहाँ यह साफ़ लिखा है।` },
 ];
 ---
 <Article
   title={p.short.length > 36 ? `${p.short}: प्रश्न-उत्तर` : `${p.short}: उत्तराखंड प्रश्न`}
-  description={`UKPSC ${p.short} (${p.examDate}) के उत्तराखंड से जुड़े ${p.questions.length} प्रश्न, आधिकारिक उत्तर-कुंजी से उत्तर और व्याख्या के साथ।`}
+  description={`${p.short.startsWith(by) ? '' : by + ' '}${p.short} (${p.examDate}) के उत्तराखंड से जुड़े ${p.questions.length} प्रश्न, ${official ? 'आधिकारिक उत्तर-कुंजी से' : 'स्रोत से पुष्ट'} उत्तर और व्याख्या के साथ।`}
   breadcrumbs={[{ name: 'पिछले वर्षों के प्रश्न', href: '/pyq/' }]}
   published="2026-11-21"
   hideHero={true}
@@ -28,7 +30,7 @@ const faq = [
     <ul>
       <li><b>परीक्षा:</b> {p.title}</li>
       <li><b>प्रश्नपत्र:</b> {p.paper}; परीक्षा तिथि {p.examDate}</li>
-      <li><b>उत्तर:</b> UKPSC की <a href={p.keyUrl} rel="nofollow noopener" target="_blank">{p.keyType}</a>, {p.keyDate} (प्रश्न-पुस्तिका कोड {p.code}, सीरीज़ {p.series})। {deleted > 0 && <span>आयोग द्वारा हटाए गए प्रश्न: {deleted}।</span>}</li>
+      <li><b>उत्तर:</b> {official ? <>{by} की <a href={p.keyUrl} rel="nofollow noopener" target="_blank">{p.keyType}</a></> : <><a href={p.keyUrl}>{p.keyType}</a>. <b>यह आधिकारिक कुंजी नहीं है</b>; केवल स्रोत से पुष्ट उत्तर वाले प्रश्न यहाँ हैं, अंतिम उत्तर आयोग (sssc.uk.gov.in) की कुंजी से मान्य होगा</>}, {p.keyDate} (प्रश्न-पुस्तिका कोड {p.code}, सीरीज़ {p.series})। {deleted > 0 && <span>आयोग द्वारा हटाए गए प्रश्न: {deleted}।</span>}</li>
       <li>यहाँ केवल <b>उत्तराखंड से जुड़े {p.questions.length} प्रश्न</b> हैं, 1 से {p.questions.length} तक क्रम में; हर प्रश्न के साथ मूल प्रश्नपत्र का क्रमांक भी दिया है। प्रश्न हिंदी में सरल रूप में लिखे गए हैं; विवाद होने पर आयोग का मूल अंग्रेज़ी रूपांतर मान्य होता है।</li>
     </ul>
   </div>

@@ -23,6 +23,7 @@ def add(q, src, year, g):
     seen.add(k); qs.append(dict(q, _src=src, _y=year, _g=g))
 for f in glob.glob(D+'pyq/*.json'):
     p = json.load(open(f)); y = int(re.search(r'20\d\d', p['examDate']).group())
+    if p.get('official') is False: continue  # paid book keeps official-key papers only
     for q in p['questions']:
         if q['t'] in DROP_T: dropped += 1; continue
         if q['t'] not in T: print('UNMAPPED', q['t']); continue
