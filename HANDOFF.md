@@ -604,3 +604,8 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - Scanned built text, titles and descriptions for Hindi misspellings (list of common wrong forms), space/punctuation errors, repeated words, broken characters, escaped HTML, and English spelling. The site was largely clean.
 - Fixed: raw `<a href>` showing as text in the FSI row on /gk/uttarakhand-shiksha/ (table cell now uses set:html); श्रृंखला → शृंखला (7 places); space before comma (3); site-written digest strings मुफ्त/कुमाऊं/परीक्षाएं → मुफ़्त/कुमाऊँ/परीक्षाएँ (10, source headlines left as published); samas "बीच का ‘का’" quoting.
 - Left on purpose: exam questions quoted verbatim (PYQ, answer key, Upper PCS analysis), news/notice headlines, deliberate wrong forms in spelling quizzes, abbreviations (डॉ., प्रो., ले. जन.), place names (कोटी कॉलोनी, कोटी बनाल). Style still mixed: ज़िला/जिला (~470 vs ~420) and क्विज़/क्विज; both forms are correct, so not normalised.
+
+## 22 Dec 2026: daily CA fix + weekly CA 14–20 Dec
+- digest.json: removed 2 weak points (the vague "₹1 lakh crore investment" claim and the Governor's Tehri adventure-hub remark, whose "18 countries" contradicted 14), added पर्यावरण मित्र ₹600/day (21 Dec) and the national canoe slalom championship at Phoolchatti (7–9 Jan 2027), and added the ₹10,000 women street-vendor incentive to the Baini-Bhuli point.
+- national-ca/2026-12-20.json: 9 items + 12 quiz questions + PDF. The 12-13 w01 item now records the President's assent (12 Dec) to the 107th Amendment Act.
+- Next week: add the Water Awards ceremony (28 Dec) and the Parliament winter session (21–30 Dec).

@@ -1948,48 +1948,6 @@
  ],
  "points": [
   {
-   "id": "ed8c4d6eb8",
-   "date": "2026-12-21",
-   "fact": "टिहरी में विश्वस्तरीय साहसिक पर्यटन केंद्र बनाने की संभावना है",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "टिहरी पर्यटन",
-   "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-   "refs": [
-    {
-     "title": "Tehri has immense potential to become world-class adventure tourism hub: Uttarakhand governor",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBabXlvN3lZeDBpYXF5a19JVFN5WFlHTmhZVkdCUUgtamZzNXNGaTNHWWVTTmFGbkNpQXhreld4R2hndHpKbHc?oc=5",
-     "source": "DD India"
-    }
-   ],
-   "added": "2026-12-21T18:46:33.859Z",
-   "details": [
-    {
-     "k": "पर्यावरण सुरक्षा",
-     "v": "पर्यावरण और सुरक्षा से समझौता नहीं करने पर राज्यपाल ने ज़ोर दिया"
-    },
-    {
-     "k": "पैराग्लाइडिंग साइट",
-     "v": "टिहरी झील को एशिया की सबसे बेहतर पैराग्लाइडिंग साइट कहा गया"
-    },
-    {
-     "k": "अंतरराष्ट्रीय भागीदारी",
-     "v": "टिहरी एरियल स्पोर्ट्स फेस्टिवल में 18 देशों के पायलट भाग ले रहे"
-    },
-    {
-     "k": "टिहरी जलाशय",
-     "v": "टिहरी जलाशय भारत के सबसे बड़े जलाशयों में से एक है",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड के राज्यपाल ने टिहरी में विश्वस्तरीय साहसिक पर्यटन केंद्र बनाने की संभावनाओं को उजागर किया और पर्यावरण व सुरक्षा से समझौता न करने पर बल दिया।",
-   "quiz": {
-    "q": "राज्यपाल ने टिहरी में साहसिक पर्यटन केंद्र के विकास के लिए किन दो बातों पर ज़ोर दिया?",
-    "a": "पर्यावरण और सुरक्षा"
-   },
-   "depth": "headlines"
-  },
-  {
    "id": "fd19666643",
    "date": "2026-12-20",
    "fact": "देहरादून के गुनियाल गांव में बने सैन्य धाम का लोकार्पण अब 3 जनवरी 2027 को रक्षा मंत्री राजनाथ सिंह करेंगे। पहले यह 27 दिसंबर को प्रस्तावित था।",
@@ -2035,43 +1993,6 @@
     "a": "गुनियाल गांव, देहरादून"
    },
    "depth": "article"
-  },
-  {
-   "id": "1a4d8c84dd",
-   "date": "2026-12-20",
-   "fact": "उत्तराखंड ने 1 लाख करोड़ रुपये से अधिक निवेश दर्ज किया।",
-   "cat": "अर्थव्यवस्था",
-   "imp": 3,
-   "tag": "1 लाख करोड़ निवेश",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Pushkar Singh Dhami Says Uttarakhand Records Grounding of Over ₹1 Lakh Crore in Investments, Highlights Jobs and Industrial Growth",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPem95eTV2WHYzYlVocW9YTTZjZ0ctV21ZZFNZdEROUHI1RnhSRnBFNW9qNWZXSWJXY1dWaWdYN2dVeXpmZVpZcllqeVNnd3NCNC1jUkMxaVl4WWRGd19ReWR3RWtlMzBhMWxhaUZaT2k5ckFxYWktQjhKTC1Tb3dSR0NqNjZrVHplT2RZd3dSdDdRMm9IX2tIV3RNMURGbjMtTGl1NXRnZjZKLWJhdGlHUHk0QmJQdlYtZ2ZHSHQ1czdSTk5jeUFKOHhBRGRiNGQ1VDQyUV8wUXpwR3NXTldSUEdtNlJ3SGxpNlFmNlhONklYRFNqUjAtOUpyTTdwUmpzQlFvY0hkbXAzRXdvR285Z3JZbjYxQ2PSAZcCQVVfeXFMT3pveXk1dlh2M2JVaHFvWE02Y2dHLVdtWWRTWXRETlByNUZ4UkZwRTVvajVmV0liV2NXVmlnWDdnVXl6ZmVaWXJZanlTZ3dzQjQtY1JDMWlZeFlkRndfUXlkd0VrZTMwYTFsYWlGWk9pOXJBcWFpLUI4SkwtU293UkdDajY2a1R6ZU9kWXd3UnQ3UTJvSF9rSFd0TTFERm4zLUxpdTV0Z2Y2Si1iYXRpR1B5NEJiUHZWLWdmR0h0NXM3Uk5OY3lBSjh4QURkYjRkNVQ0MlFfMFF6cEdzV05XUlBHbTZSd0hsaTZRZjZYTjZJWERTalIwLTlKck03cFJqc0JRb2NIZG1wM0V3b0dvOWdyWW42MUNj?oc=5",
-     "source": "DNP India"
-    }
-   ],
-   "added": "2026-12-20T21:51:26.549Z",
-   "details": [
-    {
-     "k": "मुख्य योजना",
-     "v": "₹985 करोड़ की ग्रामीण सड़कों व तीर्थस्थल बुनियादी ढाँचा"
-    },
-    {
-     "k": "परियोजनाओं की संख्या",
-     "v": "107 परियोजनाएँ"
-    },
-    {
-     "k": "उद्देश्य",
-     "v": "रोजगार सृजन और औद्योगिक वृद्धि"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने कहा कि राज्य ने एक लाख करोड़ रुपये से अधिक का निवेश आकर्षित किया, जिससे रोजगार और औद्योगिक विकास को बढ़ावा मिलेगा।",
-   "quiz": {
-    "q": "उत्तराखंड ने कितनी राशि के निवेश को दर्ज किया?",
-    "a": "₹1 लाख करोड़ से अधिक"
-   },
-   "depth": "headlines"
   },
   {
    "id": "aa1eb816ef",
@@ -3284,6 +3205,16 @@
      "title": "उत्तराखंड कैबिनेट के बड़े फैसले: मानदेय वृद्धि, टैबलेट और श्रम सुधार",
      "link": "https://uktez.com/major-decisions-by-the-uttarakhand-cabinet-honorarium-hike-tablets-and-labor-reforms/",
      "source": "uktez"
+    },
+    {
+     "title": "उत्तराखंड की महिलाओं को मिलेंगे 20 हजार रुपये, बैणी-भुली योजना को सरकार की मंजूरी",
+     "link": "https://theindiamoves.com/story/women-in-uttarakhand-to-receive-20000-rupees-government-approves-baini-bhuli-scheme",
+     "source": "The India Moves"
+    },
+    {
+     "title": "Uttarakhand announces Rs 10,000 incentive for women street vendors under PM SVANidhi scheme",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb0lzN2R0ZUNGaUVLXzNBSzZMZFVQdlNsNGg5eUE1bnNOQ1owYXZMZEtkdXpuRVF4WDRrZFZ6emRoRXR6ZnhmRENrRTI4aW0xeS1LUUpFVWNJUW5xQk04R1lwUTJKbDJqbUJMYVpNdUZYclQ2NTFoMXMzZVNGd1MwQnQyc0dXTENyYVRQOVVYMERQbXhRTU02UjhOdnhqX213aDMxbmpscmVyaU1MRUJVdXNMZkVVbVJ2eFJQTFh5Yi04STdNNlBoMzlfeXBwSnhHLTVkOXdtd3BIak9JUHfSAeMBQVVfeXFMUEhPcWFlcUR5YkZPd1JkTHNQR1l4dHUxNmphMjJoQkpVdGFiRVpQYjFhRkhucEkxYXJNT21aYTJhYXZRcVpzUGh6Q2hUSERsRzJEd2dqVnBHYUEzSS0tUTRxYUZiQ3RrVzdUb3dEdkRkNHJtbTYwMkxZU1Utbm5SdUJjX0otSEZiM1ZETlhKUV9kdnhMYU56Sm1WVVhmZEJreUNTTUEwRFdzcXZsTloxM3lhTC1IYnV2X04xSnUwZC1vdHowQ0J0aDBRdnRLdGVTaWtQNW9Qb29LNGJNTnlLbG4ta1E?oc=5",
+     "source": "Moneycontrol.com"
     }
    ],
    "added": "2026-12-15T21:00:00.000Z",
@@ -3303,6 +3234,10 @@
     {
      "k": "बजट",
      "v": "दो वर्ष में ₹1,041.98 करोड़"
+    },
+    {
+     "k": "महिला फेरी व्यवसायी",
+     "v": "PM स्वनिधि से जुड़ी महिला स्ट्रीट वेंडर्स को अपना काम बढ़ाने के लिए ₹10,000 की अलग प्रोत्साहन राशि (21 दिसंबर को मुख्यमंत्री ने दोहराया)"
     },
     {
      "k": "शहरी महिलाएं",
@@ -18360,6 +18295,75 @@
     "a": "93.46"
    },
    "depth": "article"
+  },
+  {
+   "id": "pmitra21dec26",
+   "date": "2026-12-21",
+   "fact": "राज्य सरकार ने 21 दिसंबर 2026 को शासनादेश जारी कर पर्यावरण मित्रों (सफ़ाई कर्मचारियों) का दैनिक मानदेय ₹500 से बढ़ाकर ₹600 कर दिया।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "पर्यावरण मित्र मानदेय ₹600",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "उत्तराखंड: पर्यावरण मित्रों के लिए अच्छी खबर, प्रतिदिन मानदेय में 100 रुपये की बढोतरी, शासनादेश जारी",
+     "link": "https://www.amarujala.com/dehradun/good-news-for-environment-friends-daily-honorarium-increased-by-rs-100-uttarakhand-government-order-issued-2026-12-21",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Uttarakhand News: धामी सरकार का पर्यावरण मित्रों को तोहफा, दैनिक मानदेय ₹500 से बढ़ाकर ₹600 | News Track...",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1VIZmVhaDV1S3pITjFEbm84NGtKYXNUbmIxNHRkaUxRelN3SlZ5WXBYTl9ZNURvRy1GZXVROGpENG1nMHZna1VpNjRmd0R6WGx6d3lqNVJhaVdmdVZPZzRfLUpjSnd1RVVZZzBXb3pIcXVnXzF6T2dSMGdqbm8wNUxoX2tuTlJYOTNJMFR3SlZfYnN0djNZODdYbTJ1eXl1OWtOcm1qTzR0VDFTNElSM1RCVWQ3a3PSAbwBQVVfeXFMUDkySU1PRHViQUZleUx3Uy1MZUhsOFpONlNQekNVM20ybVBreE5Nckw3aXJDc2JzbHhWa2VtTGlZNVM1MG1XOERNUVFQRkRrWk9kU1NGZC12YXBqbGNaenlUYWRmb3lZYVRKN0RLaVFwblVfTUxDbXBFVUhkbzBETzhDMTl6ZXdsSXk3SGhMNUdNWU14RmdQQUk0V2JORWR1T2NIaVlhUTFVODczX2h2V0U2YTVZcEI2X2RNNHk?oc=5",
+     "source": "Newstrack"
+    }
+   ],
+   "details": [
+    {
+     "k": "बढ़ोतरी",
+     "v": "₹100 प्रतिदिन, ₹500 से ₹600"
+    },
+    {
+     "k": "पर्यावरण मित्र",
+     "v": "नगर निकायों में सफ़ाई का काम करने वाले कर्मचारियों को राज्य में यही नाम दिया गया है"
+    }
+   ],
+   "added": "2026-12-21T18:53:31.000Z"
+  },
+  {
+   "id": "canoe21dec26",
+   "date": "2026-12-21",
+   "fact": "14वीं राष्ट्रीय कैनो स्लालम चैंपियनशिप 7 से 9 जनवरी 2027 तक ऋषिकेश के पास फूलचट्टी में गंगा पर होगी।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "राष्ट्रीय कैनो स्लालम, फूलचट्टी",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "उत्तराखंड में 14वीं राष्ट्रीय कैनो स्लालम चैंपियनशिप का आयोजन: 7-9 जनवरी तक फूलचट्टी में जुटेंगे खिलाड़ी, र...",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEZVVzVIRE42VkNqSnRBaFg5dDBPMV9HNTl2ZXdpRld4YVZFUXU5aVpSQTZmZUc0YXpsZXRrYmpZR1RaWDQwV292c0ZMQkVieTREWnd2ZmNNNHJNc2RZQ0xkaUZTYkpqVXJyN2V2eW9KZGhaTHhleUVUemNqNjhydnZteVczSkM4XzlXeTJQU1Z4eXVUeTFmSEZjc3g5ZDlyVzloVnJnNWoyTHBqRTI0RXpkek5IWkJsc3lkWXY4WEpGbk5l0gHKAUFVX3lxTE1COTg4ZFQ0a19hSVpyWFJaak9VdTN3TXNFdEdNODVQVDA2R3lHcE5VelVCdmpPSUE4eDk1eU5zT2lveTJaUkVXUDRiaUp5NWREZzVrRFFBSExZM0xPRkEzclU0ZTdjZkt4a280QWROSFI5M1VtQXdqY3V2UXpGRmJsOGxlaWRjVFhiMXZ5SkdkUHRyTW91NVpGRU1Qd0RFa3hBN2plS05mRkh2UXdSZXlDb0pVY1FCR2poTXpqU0tpcVdaVHl5ZVo4UEE?oc=5",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "वाटर स्पोर्ट्स और एडवेंचर टूरिज्म का रोमांच, ऋषिकेश में 14वीं कैनो स्लालम राष्ट्रीय चैंपियनशिप-2026",
+     "link": "https://www.tv9hindi.com/india/the-thrill-of-water-sports-and-adventure-tourism-14th-canoe-slalom-national-championship-2026-in-rishikesh-3999280.html",
+     "source": "TV9 Bharatvarsh"
+    },
+    {
+     "title": "Rishikesh Gears Up For National Canoe Slalom Championship",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUw5dEkyVWR0VDVPSjJzdERqYWVFY18xaVJ4NHo0Z0U0WHZ0LWlEWUhyM3dLWjVxNXI5SVdvbzBFbjJSbkxhVDEzNTlOYzJrOEdxVlMyVktUa1dtZ01tVjBMd1pNOWJqOGw3UW1fT1JHVzFyQ0ZMMGE1UDZGdm5XVGt3aGNsUGMwdnFVaG05aU9XMG9mNWtiQmdLNG1YUnptNF9Fc3RoMGhXZGJ6YTdPYkFvU0dZdlQ40gG7AUFVX3lxTE9ycHYwa0hrSV9XbDJTQ0c1S29fOXNYY0VGQkc5MXJKU0dZXzdPUnZ3X0dmckg4VVdUc1dueXI0QmJYRHNWM2l0LVRrT0RvcHRlMzNwM0lQYUc3NzdRbERDeDlpT0VKbFh2UUxFUUFwbWM0UlI2Y1R2dm9kOWpSYVZFRzBCckVVWV85ZXdBOGdIa2JJV2w2anRvQjNhWDdHSnRzeHlGdTRjX3RMZEltMUV4VkRGNnlIWVVFazQ?oc=5",
+     "source": "Rediff.com"
+    }
+   ],
+   "details": [
+    {
+     "k": "तिथि और स्थान",
+     "v": "7 से 9 जनवरी 2027, फूलचट्टी (ऋषिकेश क्षेत्र)"
+    },
+    {
+     "k": "कैनो स्लालम",
+     "v": "तेज़ बहाव वाली नदी में लटके गेटों के बीच से नाव निकालने की प्रतियोगिता, ओलंपिक खेलों में शामिल"
+    }
+   ],
+   "added": "2026-12-21T18:53:31.000Z"
   }
  ],
  "updated": "2026-12-21T18:46:53.317Z"
