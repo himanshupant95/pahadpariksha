@@ -69,6 +69,8 @@ const RULES = [
 const NOISE = /हत्या|murder|दुष्कर्म|rape|बलात्कार|छेड़छाड़|चोरी|theft|लूट|robbery|गिरफ्तार|arrest|ठगी|fraud|scam|साइबर ठग|नशा तस्कर|smuggl|शराब|liquor|हादसा|accident|दुर्घटना|crash|खाई में गिरी|मौत|died|death|dead|शव|body found|आत्महत्या|suicide|घायल|injured|फायरिंग|firing|मारपीट|झगड़ा|विवाद|तेंदुआ हमला|गुलदार|leopard attack|attack|हमला|राशिफल|horoscope|आज का मौसम|weather today|बारिश का अलर्ट|rain alert|रेड अलर्ट|ऑरेंज अलर्ट|पीला अलर्ट|yellow alert|orange alert|स्टॉक|stock|IPL|मैच रिपोर्ट|live score|फिल्म|bollywood|बॉलीवुड|शादी|wedding|वायरल|viral|कांग्रेस का आरोप|आरोप लगाया|alleges|slams|निशाना|पलटवार|बयान|चुनावी|प्रचार|टिकट|ticket to|भाजपा|बीजेपी|कांग्रेस|\bbjp\b|congress|\baap\b|आप ने|सपा |चुनाव 20|election 20|विधानसभा चुनाव|assembly polls|polls|मौन उपवास|घेराव|घेराब|ponzi|पोंजी|हस्ताक्षर अभियान|की होगी जांच|जांच के आदेश|probe|consistently ranked|top engineering colleges|admission open|प्रवेश प्रारंभ|sponsored|ruckus|हंगामा|बवाल/i;
 
 const SRC_BLOCK = /youtube|facebook|instagram|x\.com|twitter|dailyhunt|sharechat|newsbreak/i;
+// Coaching institutes are never a source on this site (HANDOFF source rule), by feed URL or by publisher name.
+const COACHING = /drishti|adda247|testbook|studyiq|study ?iq|vision ?ias|visionias|vajiram|unacademy|byju|jagranjosh|jagran josh|careerpower|career power|oliveboard|safalta|physicswallah|pw ?live/i;
 
 const clean = (t) => cheerio.load(`<p>${t}</p>`)('p').text().replace(/\s+/g, ' ').trim();
 const norm = (t) => t.toLowerCase().replace(/[^\p{L}\p{M}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
@@ -105,7 +107,7 @@ async function readFeed(url, pubName = '') {
     let summary = pubName ? clean(strip(it.find('description').first().text())) : '';
     if (summary === title || summary.length < 40) summary = '';
     summary = summary.slice(0, 300);
-    if (!title || !link || isNaN(pub) || SRC_BLOCK.test(srcUrl)) return;
+    if (!title || !link || isNaN(pub) || SRC_BLOCK.test(srcUrl) || COACHING.test(srcUrl) || COACHING.test(source)) return;
     out.push({ title, link, source, published: pub.toISOString(), lang: /[ऀ-ॿ]/.test(title) ? 'hi' : 'en', ...(summary ? { summary } : {}) });
   });
   return out;

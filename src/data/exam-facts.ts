@@ -38,13 +38,12 @@ export const GROUPS: FactGroup[] = [
       },
       {
         t: '<b>"गढ़वाल समाचार"</b> गढ़वाल का पहला हिंदी समाचार पत्र था, जो मई 1902 में <b>लैंसडाउन</b> से निकला। इसके संस्थापक-संपादक <b>गिरिजा दत्त नैथाणी</b> थे। इसके बाद "गढ़वाली" (1905, देहरादून) आया।',
-        src: [{ t: 'Testbook: UKPSC प्रश्न व्याख्या', u: 'https://testbook.com/question-answer/hn/who-among-the-following-was-the-founder-editor-of--69f45ae717b00a75d2fe827b' }],
+        src: [{ t: 'डॉ. अजय सिंह रावत, "स्वतंत्रता संग्राम में उत्तराखण्ड की भूमिका" (पहाड़ परीक्षा का स्वतंत्रता संग्राम अध्याय)', u: '/history/freedom-struggle/' }],
       },
       {
         t: 'सामाजिक संगठन: <b>गढ़वाल यूनियन</b> 1901 में बनी। <b>गढ़वाल भ्रातृ मंडल</b> 1907 में <b>लखनऊ</b> में मथुरा प्रसाद नैथानी और कुछ अन्य गढ़वालियों ने बनाया। इसका पहला अधिवेशन 1908 में कोटद्वार में हुआ।',
         src: [
           { t: 'Scroll: कुली बेगार आंदोलन के सौ साल', u: 'https://scroll.in/article/983754/a-hundred-years-ago-a-fiery-speech-in-uttarakhand-escalated-the-protests-against-forced-labour' },
-          { t: 'Adda247: गढ़वाल भ्रातृ मंडल', u: 'https://www.adda247.com/question-answer/mathura-prasad-naithani-and-few-other-garhwalis-founded-garhwal-bhratri-mandal-at-which-of-the-following-place-in-1907/q.v1.8272a15d-0fca-41f3-95b0-b6b0bbdba2cf-en' },
         ],
       },
     ],
@@ -196,7 +195,7 @@ export const GROUPS: FactGroup[] = [
       },
       {
         t: '<b>मानसखंड एक्सप्रेस</b> (भारत गौरव पर्यटक ट्रेन): उत्तराखंड पर्यटन विकास परिषद (UTDB) और IRCTC की पहल। पहली यात्रा <b>22 अप्रैल 2024</b> को <b>पुणे</b> से शुरू होकर टनकपुर पहुँची, कुमाऊँ के कम प्रसिद्ध स्थलों को बढ़ावा देने के लिए।',
-        src: [{ t: 'Drishti IAS: Manaskhand Express', u: 'https://www.drishtiias.com/state-pcs-current-affairs/indian-railway-uttarakhand-tourism-launches-manaskhand-express' }],
+        src: [],
       },
     ],
   },
