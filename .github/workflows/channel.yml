@@ -43,6 +43,7 @@ jobs:
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@pahadpariksha' }}
         run: node scripts/channel.mjs "${{ inputs.mode || 'auto' }}"
       - name: Save what was posted
+        if: ${{ !cancelled() }}   # also after a failed post, so the next run resumes a half-posted set
         run: |
           [ "$(cat channel-changed 2>/dev/null)" = "1" ] || { echo "Nothing posted."; exit 0; }
           git config user.name "channel-bot"

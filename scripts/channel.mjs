@@ -30,9 +30,9 @@ const tg = async (method, payload) => {
         body: JSON.stringify({ chat_id: CHANNEL, ...payload }), signal: AbortSignal.timeout(30000),
       });
       break;
-    } catch (e) { // only connect-phase errors: the message cannot have been sent, so a retry never double-posts
+    } catch (e) { // connect-phase errors (nothing was sent) + ECONNRESET (22 Dec: Telegram dropped the connection mid-PYQ set; a rare duplicate post is better than a half set)
       const code = e.cause?.code || e.cause?.errors?.[0]?.code;
-      if (i >= 3 || !/^(ETIMEDOUT|ENETUNREACH|ECONNREFUSED|EAI_AGAIN|UND_ERR_CONNECT_TIMEOUT)$/.test(code || '')) throw e; console.log(`${method}: network error (${e.cause?.code || e.message}), retry ${i + 1}`); await new Promise((s) => setTimeout(s, 15000 * (i + 1))); }
+      if (i >= 3 || !/^(ETIMEDOUT|ENETUNREACH|ECONNREFUSED|ECONNRESET|EAI_AGAIN|UND_ERR_CONNECT_TIMEOUT)$/.test(code || '')) throw e; console.log(`${method}: network error (${e.cause?.code || e.message}), retry ${i + 1}`); await new Promise((s) => setTimeout(s, 15000 * (i + 1))); }
   }
   const j = await r.json().catch(() => ({}));
   if (!j.ok) throw new Error(`${method}: ${j.description || r.status}`);
@@ -52,7 +52,7 @@ function isoWeek(d) { // d: Date in UTC fields
 const pageLive = async (url) => { if (DRY) return true; try { return (await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(20000) })).ok; } catch { return false; } };
 const loadState = async () => JSON.parse(await readFile(STATE, 'utf8').catch(() => '{}'));
 let changed = false;
-const saveState = async (s) => { if (!DRY) { await writeFile(STATE, JSON.stringify(s, null, 1) + '\n'); changed = true; } };
+const saveState = async (s) => { if (!DRY) { await writeFile(STATE, JSON.stringify(s, null, 1) + '\n'); changed = true; await writeFile('channel-changed', '1'); } }; // flag written at once, so a run that fails midway still saves its progress
 
 async function daily(state) {
   const dg = JSON.parse(await readFile('src/data/digest.json', 'utf8'));
