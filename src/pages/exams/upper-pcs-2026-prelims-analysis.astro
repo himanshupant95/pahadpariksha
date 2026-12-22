@@ -1,4 +1,6 @@
 ---
+import BuyPdf from '../../components/BuyPdf.astro';
+import { PYQ_BOOK } from '../../data/store';
 import Base from '../../layouts/Base.astro';
 import { QS, AREAS, KEY_INFO as K } from '../../data/upper-pcs-2026';
 import '../../styles/boxes.css';
@@ -114,6 +116,7 @@ const patterns = [
   </ol>
   <p><a class="cta" href="/exams/lower-pcs-2026/">लोअर PCS 2026: उत्तराखंड खंड की पूरी तैयारी →</a></p>
 
+  <BuyPdf items={['pyq']} head="अगली UKPSC परीक्षा के लिए: उत्तराखंड GK के असली PYQ" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
   <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
   <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
 </Base>

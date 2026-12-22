@@ -1,4 +1,6 @@
 ---
+import BuyPdf from '../../components/BuyPdf.astro';
+import { PYQ_BOOK } from '../../data/store';
 import Base from '../../layouts/Base.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
 import { phase } from '../../lib/phase';
@@ -87,6 +89,7 @@ const schema = [
   <h2 id="taiyari">तैयारी यहाँ से करें</h2>
   <div class="gk">{gk.map((g) => <a href={g.href}><strong>{g.t}</strong><small>{g.d}</small><span>खोलें →</span></a>)}</div>
 
+  <BuyPdf items={['pyq']} head="कनिष्ठ सहायक और समूह ग: उत्तराखंड GK के असली PYQ" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
   <h2 id="faq">सवाल-जवाब</h2>
   {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
 
