@@ -37,5 +37,6 @@ export const NAV = [
   { href: '/exams/', label: 'Exams', hi: 'परीक्षाएँ' },
   { href: '/gk/', label: 'Uttarakhand GK', hi: 'उत्तराखंड GK' },
   { href: '/quiz/', label: 'Quiz', hi: 'क्विज़' },
+  { href: '/store/', label: 'PDF Store', hi: 'PDF स्टोर' },
   { href: '/search/', label: 'Search', hi: 'खोजें' },
 ];

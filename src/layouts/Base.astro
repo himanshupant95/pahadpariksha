@@ -109,7 +109,7 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
               const u = st.href;
               const item = st.dataset.store || (u.includes('konmbo') ? 'combo' : u.includes('pyq') ? 'pyq' : u.includes('kaansttebl') ? 'kit' : 'store');
               const price = { kit: 149, pyq: 99, combo: 199 }[item];
-              const box = st.closest('.bpdf') ? 'buy_box' : location.pathname.startsWith('/store') ? 'store_page' : 'link';
+              const box = st.dataset.place || (st.closest('.bpdf') ? 'buy_box' : location.pathname.startsWith('/store') ? 'store_page' : 'link');
               gtag('event', 'store_click', { item, placement: box, link_url: u, page: location.pathname, ...(price ? { value: price, currency: 'INR' } : {}), transport_type: 'beacon' });
             }
           }, { capture: true });

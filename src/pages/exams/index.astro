@@ -1,4 +1,5 @@
 ---
+import BuyPdf from '../../components/BuyPdf.astro';
 import Base from '../../layouts/Base.astro';
 import { PAPERS } from '../../data/pyq';
 import { phase, statusLine } from '../../lib/phase';
@@ -72,6 +73,7 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
 
   <div class="note">परीक्षा तिथि, पदों की संख्या, योग्यता और सिलेबस के लिए हमेशा आयोग की <strong>आधिकारिक विज्ञप्ति</strong> को अंतिम मानें। नई भर्तियाँ और एडमिट कार्ड <a href="/notices/">सूचनाएँ</a> पेज पर रोज़ जुड़ते हैं।</div>
 
+  <BuyPdf items={['kit', 'pyq', 'combo']} head="परीक्षा के अनुसार PDF" />
   <h2>तैयारी कहाँ से शुरू करें</h2>
   <div class="cards">
     <a class="card" href="/gk/"><h3>उत्तराखंड सामान्य ज्ञान</h3><p>लगभग हर परीक्षा का सबसे बड़ा हिस्सा। यहीं से शुरुआत करें।</p></a>
