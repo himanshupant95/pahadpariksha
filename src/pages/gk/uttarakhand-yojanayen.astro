@@ -29,7 +29,7 @@ const faq = [
 ];
 
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: 'उत्तराखंड की प्रमुख योजनाएँ (2000-2026): राज्य सरकार व उत्तराखंड से जुड़ी केंद्रीय योजनाएँ', inLanguage: 'hi', dateModified: '2026-12-12', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' }, mainEntityOfPage: url },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'उत्तराखंड की प्रमुख योजनाएँ (2000-2026): राज्य सरकार व उत्तराखंड से जुड़ी केंद्रीय योजनाएँ', inLanguage: 'hi', datePublished: '2026-11-20', dateModified: '2026-12-12', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' }, mainEntityOfPage: url },
   { '@context': 'https://schema.org', '@type': 'ItemList', name: 'उत्तराखंड की प्रमुख योजनाएँ', itemListElement: all.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${url}#${s.id}` })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [

@@ -1,16 +1,19 @@
 ---
 import Base from '../../layouts/Base.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
-import { QS, AREAS, KEY_B } from '../../data/kanishth-sahayak-2026';
+import { QS, AREAS, KEY_B, KEY_INFO as K } from '../../data/kanishth-sahayak-2026';
 import '../../styles/boxes.css';
 
-// Static route; takes precedence over answer-key/[slug].astro. Not added to answer-keys.ts until the official key and the
-// negative-marking rule for Advt 78 are confirmed (the calculator there needs both).
+// Static route; takes precedence over answer-key/[slug].astro. Not added to answer-keys.ts until the negative-marking rule
+// for Advt 78 is confirmed (the calculator there needs it). Answers follow the commission's provisional key of 22 Dec 2026.
 const URL = 'https://pahadpariksha.in/answer-key/uksssc-junior-assistant-answer-key-2026/';
 const L = ['a', 'b', 'c', 'd'] as const;
 const groups = AREAS.map((a) => ({ ...a, qs: QS.filter((q) => q.ar === a.id) }));
 const maxN = Math.max(...groups.map((g) => g.qs.length));
-const high = QS.filter((q) => q.c === 'h').length, mid = QS.filter((q) => q.c === 'm').length, unk = QS.filter((q) => q.c === 'u').length;
+const same = QS.filter((q) => q.c === 'h').length;
+const diff = QS.filter((q) => q.c === 'd');
+const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+const objOpen = today <= K.objTo;
 
 // Coverage: only Uttarakhand GK + General Hindi count, because that is all the site teaches for UKSSSC papers.
 const scope = QS.filter((q) => q.ar === 'uk' || q.ar === 'hindi');
@@ -21,9 +24,9 @@ const ukPre = pre.filter((q) => q.ar === 'uk').length, ukAll = scope.filter((q) 
 const hiPre = pre.filter((q) => q.ar === 'hindi').length, hiAll = scope.filter((q) => q.ar === 'hindi').length;
 
 const faq = [
-  { q: 'UKSSSC Junior Assistant Answer Key 2026 kab aayegi?', a: 'आयोग आम तौर पर परीक्षा के कुछ दिनों बाद sssc.uk.gov.in पर अनंतिम (provisional) उत्तर कुंजी जारी करता है और आपत्तियाँ माँगता है। आपत्तियों के बाद अंतिम कुंजी आती है। तब तक यहाँ दी गई Series B कुंजी से अपने उत्तर मिलाएँ।' },
+  { q: 'UKSSSC Junior Assistant Answer Key 2026 kab aayegi?', a: `आयोग ने औपबंधिक (provisional) उत्तर कुंजी ${K.date} को sssc.uk.gov.in पर जारी कर दी है। आपत्ति: ${K.obj}। आपत्तियों के बाद अंतिम कुंजी आएगी।` },
   { q: 'Kanishth Sahayak answer key A, C, D series ke liye kaise dekhein?', a: 'हर प्रश्न पूरे पाठ और विकल्पों के साथ नीचे दिया है। अपनी पुस्तिका का प्रश्न यहाँ के खोज बॉक्स में ढूँढें और उत्तर का पाठ मिलाएँ। सीरीज़ बदलने पर क्रम और विकल्प बदल सकते हैं, उत्तर का पाठ नहीं।' },
-  { q: 'क्या यह आधिकारिक उत्तर कुंजी है?', a: 'नहीं। यह पहाड़ परीक्षा की शोध-आधारित कुंजी है। हर उत्तर पर लिखा है कि वह स्रोत से पुष्ट है या संभावित। अंतिम उत्तर कुंजी आयोग की वेबसाइट पर ही मान्य होगी।' },
+  { q: 'क्या यह आधिकारिक उत्तर कुंजी है?', a: `यहाँ Series B के उत्तर आयोग की ${K.date} की औपबंधिक कुंजी के अनुसार हैं; व्याख्या हमारी है। अंतिम कुंजी में बदलाव हो सकता है, और वही मान्य होगी।` },
   { q: 'UKSSSC कनिष्ठ सहायक 2026 के पेपर में उत्तराखंड से कितने प्रश्न आए?', a: `140 में से ${ukAll} प्रश्न उत्तराखंड सामान्य ज्ञान से, ${hiAll} सामान्य हिंदी से, 9 कंप्यूटर से और 8 तर्कशक्ति से थे। बाकी राष्ट्रीय सामान्य अध्ययन और करेंट अफेयर्स से थे।` },
 ];
 const schema = [
@@ -31,7 +34,7 @@ const schema = [
     { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
     { '@type': 'ListItem', position: 2, name: 'UKSSSC कनिष्ठ सहायक 2026', item: 'https://pahadpariksha.in/exams/uksssc-kanishth-sahayak-2026/' },
     { '@type': 'ListItem', position: 3, name: 'Answer Key 2026', item: URL } ] },
-  { '@context': 'https://schema.org', '@type': 'Article', headline: 'UKSSSC Junior Assistant Answer Key 2026 (Kanishth Sahayak, 20 December): सभी 140 प्रश्न और उत्तर', datePublished: '2026-12-20', dateModified: '2026-12-20', inLanguage: 'hi', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' } },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'UKSSSC Junior Assistant Answer Key 2026 (Kanishth Sahayak, 20 December): सभी 140 प्रश्न और उत्तर', datePublished: '2026-12-20', dateModified: K.iso, inLanguage: 'hi', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' } },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 const patterns = [
@@ -42,26 +45,27 @@ const patterns = [
   ['हिंदी: व्याकरण की बारीकी', 'वर्तनी (अक्षुण्ण, उनचास), संधि-विच्छेद (वाक्+मय), बोलियाँ (बघेली), महाप्राण-नियम, मुहावरा और विदेशी शब्द।'],
 ];
 ---
-<Base title="UKSSSC Junior Assistant Answer Key 2026: कनिष्ठ सहायक, सभी 140 प्रश्न" description="UKSSSC Kanishth Sahayak / Junior Assistant Answer Key 2026 (Advt 78, 20 December): Series B ki puri key, sabhi 140 prashn options ke saath, score matcher aur har series ke liye answer text." schema={schema}>
+<Base title="UKSSSC Junior Assistant Answer Key 2026: कनिष्ठ सहायक, सभी 140 प्रश्न" description="UKSSSC Junior Assistant (Kanishth Sahayak) official answer key 2026: आयोग की 22 दिसंबर की औपबंधिक कुंजी से Series B के सभी 140 उत्तर, आपत्ति की तिथि और स्कोर।" schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/uksssc-kanishth-sahayak-2026/">UKSSSC कनिष्ठ सहायक 2026</a> › Answer Key</nav>
 
   <header class="ah">
     <p class="ak">UKSSSC · विज्ञापन 78/2026 · कनिष्ठ सहायक, आशुलिपिक ग्रेड-1, वैयक्तिक सहायक · 20 दिसंबर 2026 · पुस्तिका कोड 50/26</p>
     <h1>UKSSSC Junior Assistant Answer Key 2026 <span>कनिष्ठ सहायक आंसर की, सभी 140 प्रश्न</span></h1>
-    <p>Series B की पूरी कुंजी, हर प्रश्न पूरे पाठ और विकल्पों के साथ। दूसरी सीरीज़ (A, C, D) वाले प्रश्न खोजकर उत्तर का पाठ मिलाएँ।</p>
+    <p>आयोग की {K.date} की औपबंधिक कुंजी के अनुसार Series B के सभी उत्तर, हर प्रश्न पूरे पाठ और विकल्पों के साथ। दूसरी सीरीज़ (A, C, D) वाले प्रश्न खोजकर उत्तर का पाठ मिलाएँ।</p>
     <div class="ast">
-      <div><b>{high}</b><span>उत्तर स्रोत से पुष्ट</span></div>
-      <div><b>{mid}</b><span>संभावित (चित्र या मतभेद)</span></div>
-      <div><b>{unk}</b><span>अपुष्ट, आयोग की कुंजी की प्रतीक्षा</span></div>
+      <div><b>140</b><span>उत्तर आयोग की औपबंधिक कुंजी से</span></div>
+      <div><b>{same}/140</b><span>हमारे 20 दिसंबर के उत्तर कुंजी से मेल खाए</span></div>
+      <div><b>{diff.length}</b><span>उत्तर कुंजी के अनुसार बदले या जोड़े</span></div>
       <div><b>{pre.length}/{scope.length}</b><span>उत्तराखंड + हिंदी प्रश्नों का विषय पहले से इस साइट पर</span></div>
     </div>
   </header>
 
-  <div class="box-trap"><strong><span class="tag trap">ध्यान दें</span></strong>यह आधिकारिक कुंजी नहीं है। उत्तर आधिकारिक दस्तावेज़ों, मानक ग्रंथों और समाचार स्रोतों से मिलाकर तैयार किए गए हैं। <b>अंतिम उत्तर कुंजी उत्तराखंड अधीनस्थ सेवा चयन आयोग (<a href="https://sssc.uk.gov.in/" rel="nofollow">sssc.uk.gov.in</a>) पर ही मान्य होगी।</b> आयोग की कुंजी आते ही यह पेज उसके अनुसार सुधारा जाएगा।</div>
+  <div class="box-trap"><strong><span class="tag trap">आधिकारिक कुंजी जारी</span></strong>UKSSSC ने {K.date} को चारों सेट (A, B, C, D) की <a href={K.url} rel="nofollow noopener" target="_blank"><b>औपबंधिक उत्तर कुंजी (PDF)</b></a> जारी की। {objOpen ? <><b>आपत्ति कैसे दर्ज करें:</b> {K.obj}। साथ में प्रमाण अपलोड करना ज़रूरी है; डाक या ई-मेल से भेजी आपत्ति नहीं मानी जाएगी।</> : 'आपत्ति की अवधि 27 दिसंबर 2026 को पूरी हो गई।'} यह औपबंधिक कुंजी है; अंतिम कुंजी आने पर यह पेज उसके अनुसार सुधारा जाएगा।
+    <br />हमारे पहले दिए उत्तर से ये अलग हैं: {diff.map((q, i) => <>{i > 0 && ', '}<a href={`#q${q.n}`}>प्र. {q.n}</a></>)}।</div>
 
   <h2 id="kunji">UKSSSC Answer Key 20 December 2026: Series B उत्तर एक नज़र में</h2>
-  <div class="grid">{QS.map((q) => <a href={`#q${q.n}`} class={q.c}><i>{q.n}</i>{q.a < 0 ? '?' : 'ABCD'[q.a]}</a>)}</div>
-  <p class="lg"><span class="h">हरा</span> स्रोत से पुष्ट · <span class="m">पीला</span> संभावित · <span class="u">धूसर</span> अपुष्ट</p>
+  <div class="grid">{QS.map((q) => <a href={`#q${q.n}`} class={q.c === 'd' ? 'm' : 'h'}><i>{q.n}</i>{'ABCD'[q.a]}</a>)}</div>
+  <p class="lg"><span class="h">हरा</span> हमारा उत्तर और आयोग की कुंजी एक · <span class="m">पीला</span> आयोग की कुंजी के अनुसार बदला</p>
 
   <h2 id="score">अपना स्कोर मिलाएँ (Series B)</h2>
   <p>अपने 140 उत्तर क्रम से लिखें: A, B, C, D, और छोड़े गए प्रश्न के लिए - (डैश)। स्पेस या कॉमा चलेंगे। उदाहरण: <code>BADDB-…</code></p>
@@ -70,7 +74,7 @@ const patterns = [
     <button type="button" id="go">स्कोर देखें</button>
     <p id="out" aria-live="polite"></p>
   </div>
-  <p class="note">ऋणात्मक अंकन के नियम की पुष्टि होने तक केवल सही, गलत और छोड़े गए प्रश्न गिने जाते हैं। अपुष्ट उत्तर वाले प्रश्न गिनती से बाहर हैं।</p>
+  <p class="note">ऋणात्मक अंकन के नियम की पुष्टि होने तक केवल सही, गलत और छोड़े गए प्रश्न गिने जाते हैं।</p>
 
   <h2 id="hamari-taiyari">इस पेपर का कितना हिस्सा हमारी सामग्री से पूछा गया</h2>
   <p>पहाड़ परीक्षा UKSSSC के लिए उत्तराखंड सामान्य ज्ञान और सामान्य हिंदी पढ़ाता है, इसलिए गिनती केवल इन्हीं {scope.length} प्रश्नों की है। गिनती में वही प्रश्न हैं जिनका उत्तर परीक्षा से पहले ही साइट के किसी पेज, क्विज़ या तालिका में मौजूद था।</p>
@@ -87,7 +91,7 @@ const patterns = [
     <ul>{added.map((q) => <li><a href={`#q${q.n}`}>प्र. {q.n}</a>: {q.lbl} · <a href={q.href}>पेज</a></li>)}</ul>
   </details>
 
-  <p>स्रोत से पुष्ट उत्तर वाले उत्तराखंड के प्रश्न <a href="/pyq/uksssc-kanishth-sahayak-2026/">पिछले वर्षों के प्रश्न</a> खंड में और हिंदी के प्रश्न <a href="/pyq/hindi/">सामान्य हिंदी PYQ</a> में भी जोड़ दिए गए हैं।</p>
+  <p>उत्तराखंड के सभी प्रश्न <a href="/pyq/uksssc-kanishth-sahayak-2026/">पिछले वर्षों के प्रश्न</a> खंड में और हिंदी के प्रश्न <a href="/pyq/hindi/">सामान्य हिंदी PYQ</a> में भी जोड़ दिए गए हैं।</p>
 
   <h2 id="vitaran">विषयवार वितरण</h2>
   <figure class="diagram">
@@ -123,13 +127,13 @@ const patterns = [
           </table></div>
         )}
         <ol class="op">{q.o.map((o, i) => <li class={i === q.a ? 'ok' : ''}><b>({L[i].toUpperCase()})</b> {o}</li>)}</ol>
-        <p class="an">{q.a < 0 ? <b class="ab">उत्तर: आयोग की कुंजी की प्रतीक्षा</b> : <b class="ab">उत्तर: ({'ABCD'[q.a]}) {q.o[q.a]}</b>} <span class={`cf ${q.c}`}>{q.c === 'h' ? 'स्रोत से पुष्ट' : q.c === 'm' ? 'संभावित' : 'अपुष्ट'}</span></p>
+        <p class="an"><b class="ab">उत्तर: ({'ABCD'[q.a]}) {q.o[q.a]}</b> <span class={`cf${q.c === 'd' ? ' m' : ''}`}>{q.c === 'd' ? 'आयोग की कुंजी, हमारा उत्तर अलग था' : 'आयोग की कुंजी'}</span></p>
         <p class="why">{q.why}{q.href && <> <a href={q.href}>पढ़ें: {q.lbl}</a></>}</p>
       </article>
     );
   })}
 
-  <TgExamCta extra="कनिष्ठ सहायक: आयोग की उत्तर कुंजी, आपत्ति की तिथि और परिणाम आते ही चैनल पर सूचना।" />
+  <TgExamCta extra="कनिष्ठ सहायक: आयोग की अंतिम उत्तर कुंजी और परिणाम आते ही चैनल पर सूचना।" />
 
   <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
   <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>

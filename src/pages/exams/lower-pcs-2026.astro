@@ -49,6 +49,12 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
     <div class="mc-list"><a href="/answer-key/lower-pcs-2026/">उत्तर कुंजी पेज खोलें</a></div>
   </section>}
 
+  {!over && <section class="admit" aria-labelledby="admit-h">
+    <b id="admit-h">प्रवेश पत्र जारी: 27 दिसंबर की परीक्षा से पहले डाउनलोड करें</b>
+    <span>आयोग ने 19 दिसंबर 2026 को डाउनलोड लिंक जारी किया। प्रवेश पत्र और पहचान पत्र दोनों साथ रखें।</span>
+    <div><a class="ab1" href="https://pscuk.net.in/" rel="noopener" target="_blank">प्रवेश पत्र डाउनलोड करें<small>pscuk.net.in, आयोग का पोर्टल</small></a><a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">आयोग की वेबसाइट<small>psc.uk.gov.in</small></a><a href="https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf" rel="noopener" target="_blank">विज्ञप्ति<small>PDF, 11 दिसंबर 2026</small></a></div>
+  </section>}
+
   <TgExamCta />
 
   <section class="mock-cta" aria-labelledby="mock-h">
@@ -71,7 +77,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
       </div>
       <div class="cg">
         {u.cards.map((c) => c.href
-          ? <a class="cd on" href={c.href}><small>{c.tag}, उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़ें से </span></a>
+          ? <a class="cd on" href={c.href}><small>{c.tag}, उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़ें →</span></a>
           : <div class="cd soon"><small>{c.tag}, जल्द उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p></div>)}
       </div>
     </section>
@@ -87,7 +93,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
         <tr><th>आवेदन में सुधार</th><td><b>3 से 12 दिसंबर 2026</b> (सिर्फ़ एक बार)</td></tr>
         <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
         <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (वस्तुनिष्ठ): आयोग की <a href="https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 264/03/E-2/DR/LSS/2026-27, 11 दिसंबर 2026। पूरा UKPSC कैलेंडर: <a href="/exams/#ukpsc-calendar">यहाँ</a></td></tr>
-        <tr><th>प्रवेश पत्र</th><td><b>19 दिसंबर 2026</b> से psc.uk.gov.in और ukpsc.net.in पर डाउनलोड करें</td></tr>
+        <tr><th>प्रवेश पत्र</th><td><b>19 दिसंबर 2026</b> से जारी: <a href="https://pscuk.net.in/" rel="noopener" target="_blank">pscuk.net.in</a> से डाउनलोड करें (लिंक psc.uk.gov.in पर भी है)</td></tr>
         <tr><th>श्रुतलेखक (स्क्राइब)</th><td>जिन अभ्यर्थियों ने ऑनलाइन आवेदन में श्रुतलेखक माँगा है, वे विस्तृत विज्ञप्ति देखकर वांछित विवरण <b>18 दिसंबर 2026</b> तक डाक या ई-मेल (soexamtwo2@gmail.com) से आयोग को भेजें</td></tr>
         <tr><th>दिव्यांग (SD/SI) अभ्यर्थी</th><td>शासन के 10 दिसंबर 2026 के पत्र के बाद नायब तहसीलदार, पूर्ति निरीक्षक, विपणन निरीक्षक, श्रम प्रवर्तन अधिकारी, कर अधिकारी (ज़िला पंचायत) और गन्ना विकास निरीक्षक के पदों पर स्पाइनल डिफ़ॉर्मिटी/स्पाइनल इंजरी (SD/SI) उपश्रेणी भी चिह्नित हुई। ऐसे अभ्यर्थियों के लिए ऑनलाइन आवेदन लिंक <b>13 से 18 दिसंबर 2026</b> तक खुला है (आबकारी निरीक्षक पद पर कोई दिव्यांग श्रेणी चिह्नित नहीं)। आयोग की <a href="https://psc.uk.gov.in/public/uploads/recruitment/1694144536.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 266, 11 दिसंबर 2026</td></tr>
       </tbody>
@@ -105,15 +111,24 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
   <div class="how">
     <div><b>1. अध्याय पढ़ें</b><p>हर अध्याय में "एक नज़र में" बॉक्स, ट्रिक प्रश्न और "सावधान" बॉक्स हैं: इन्हें दो बार पढ़ें।</p></div>
     <div><b>2. तुरंत क्विज़</b><p>अध्याय के अंत का क्विज़ बिना देखे हल करें। गलत उत्तर की व्याख्या नोट करें।</p></div>
-    <div><b>3. पिछले प्रश्नपत्र</b><p>UKPSC के <a href="/pyq/">{PAPERS.length} प्रश्नपत्र</a> आधिकारिक उत्तर-कुंजी के साथ, प्रश्न पूछने का ढंग यहीं से समझें।</p></div>
+    <div><b>3. पिछले प्रश्नपत्र</b><p>UKPSC के <a href="/pyq/">{PAPERS.length} प्रश्नपत्र</a> उत्तर-कुंजी के साथ, प्रश्न पूछने का ढंग यहीं से समझें।</p></div>
     <div><b>4. रोज़ करेंट</b><p><a href="/current-affairs/">उत्तराखंड करेंट अफेयर्स</a> रोज़ 10 मिनट। इकाई 5 पूरी तरह इसी से आती है।</p></div>
   </div>
 
   <a class="ak-link" href="/answer-key/lower-pcs-2026/"><b>📊 परीक्षा के बाद:</b> उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ, दूसरे अभ्यर्थियों के स्कोर के साथ →</a>
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
+
   <div class="note">यह पेज तैयारी की सुविधा के लिए है। तिथि, पद और पाठ्यक्रम के लिए आयोग की <strong>आधिकारिक विज्ञप्ति</strong> ही अंतिम है। दूसरी भर्तियों के लिए देखें: <a href="/exams/">सभी परीक्षाएँ</a>, <a href="/exams/uttarakhand-police-si/">उत्तराखंड पुलिस SI 2026</a>, <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>।</div>
 </Base>
 
 <style>
+  .admit { display: grid; gap: 6px; margin: 16px 0; padding: 14px 16px; border-radius: 16px; background: #f0fdf4; border: 2px solid #16a34a; }
+  .admit b { color: #14532d; font-size: 1.08rem; } .admit > span { font-size: .92rem; }
+  .admit div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .admit a { padding: 8px 14px; border-radius: 10px; border: 1px solid #14532d; color: #14532d; background: #fff; text-decoration: none; font-weight: 700; }
+  .admit a.ab1 { background: #14532d; color: #fff; } .admit a small { display: block; font-weight: 400; font-size: .8rem; }
+  .fq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; } .fq summary { font-weight: 700; cursor: pointer; color: var(--green); }
   .ak-link { display: block; background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 12px 14px; margin: 16px 0; text-decoration: none; color: #422006; }
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
   .xh { display: flex; gap: 22px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 0% 0%, #4338ca 0%, #1e3a8a 45%, #0f3d22 100%); box-shadow: 0 10px 30px rgba(30, 58, 138, .25); }

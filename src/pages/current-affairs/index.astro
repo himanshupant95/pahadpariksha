@@ -1,4 +1,5 @@
 ---
+import { storyDays } from '../../lib/stories';
 // Daily Uttarakhand current affairs — ONE page for every day's edition (newest first), rolling 30-day window.
 // Older days live on in the weekly/monthly compilations linked at the bottom.
 import Base from '../../layouts/Base.astro';
@@ -87,6 +88,7 @@ const short = (d: string) => fmtDay(d).replace(/ \d{4}$/, '');
 const stamp = (d: string) => { const [dd, mm, yy] = fmtDay(d).split(' '); return { dd, mm, yy }; };
 const HUE: Record<string, string> = { 'योजना/नीति': 'teal', 'प्रशासन': 'blue', 'नियुक्ति': 'blue', 'परियोजना/अवसंरचना': 'amber', 'अर्थव्यवस्था': 'violet', 'रिपोर्ट/रैंकिंग': 'violet', 'पुरस्कार/सम्मान': 'pink', 'खेल': 'pink', 'पर्यावरण': 'green', 'पर्यटन/पर्यावरण': 'green', 'संस्कृति/धर्म': 'geru', 'विज्ञान/शिक्षा': 'sky' };
 const catCount = (c: string) => days.reduce((n, [, l]) => n + l.filter((p) => p.cat === c).length, 0);
+const stories = new Set(storyDays().map(([d]) => d));
 ---
 <Base {title} {description} ogType="article" {schema} {image} bleed>
   <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
@@ -150,6 +152,7 @@ const catCount = (c: string) => days.reduce((n, [, l]) => n + l.filter((p) => p.
               <p class="wd">{weekdayHi(d)}</p>
               <p class="cnt">{list.length} बिंदु</p>
               {i === 0 && <p class="newest">नवीनतम</p>}
+              {stories.has(d) && <p class="cnt"><a href={`/web-stories/${d}/`}>वेब स्टोरी</a></p>}
             </header>
             <div class="day-body">
               {i < FULL_DAYS ? <CaCards items={list} open={i === 0} /> : (

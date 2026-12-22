@@ -22,7 +22,7 @@ const elig = [
   ['बुनाई शिक्षक, बिक्री कर्ता', 'स्नातक और खादी ग्रामोद्योग आयोग या बोर्ड से संबंधित प्रशिक्षण या अनुभव प्रमाणपत्र'],
   ['सुपरवाइज़र (महिला)', 'समाजशास्त्र, समाज कार्य, गृह विज्ञान, भोजन पोषण या बाल विकास में से किसी एक विषय के साथ स्नातक'],
 ];
-const title = `UKSSSC स्नातक स्तरीय भर्ती 2026: ${total} पद, पटवारी, VPDO, सुपरवाइज़र, ARO`;
+const title = `UKSSSC स्नातक स्तरीय भर्ती 2026: ${total} पद, पटवारी, VPDO, सुपरवाइज़र`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
@@ -156,9 +156,12 @@ const schema = [
   </div>
 
   <div class="note">पद, तिथियाँ, आयु, योग्यता और शुल्क उत्तराखंड अधीनस्थ सेवा चयन आयोग के आधिकारिक विज्ञापन (1 दिसंबर 2026) से। आवेदन केवल आयोग के पोर्टल <a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">ukssscrecruitment.in</a> पर। दूसरी भर्तियाँ: <a href="/exams/uttarakhand-police-constable/">पुलिस कांस्टेबल 2026</a> · <a href="/exams/uttarakhand-police-si/">पुलिस SI 2026</a> · <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a> · सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a></div>
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
 </Base>
 
 <style>
+  .fq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; } .fq summary { font-weight: 700; cursor: pointer; color: var(--green); }
   .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; margin: 4px 6px 4px 0; border-radius: 10px; background: #0f766e; color: #fff; font-weight: 700; text-decoration: none; }
   .btn:hover { background: #134e4a; }
   .apply-cta { margin: 14px 0 6px; }

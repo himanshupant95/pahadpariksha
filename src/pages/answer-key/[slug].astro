@@ -103,6 +103,8 @@ const schema = [
     {e.keyUrl ? <>उत्तर कुंजी: <a href={e.keyUrl} target="_blank" rel="noopener">आयोग की आधिकारिक {e.keyStatus === 'final' ? 'अंतिम' : 'अनंतिम'} कुंजी</a>। </> : null}
     यह कैलकुलेटर अनुमान के लिए है; अंक, कुंजी और कटऑफ के लिए आयोग की आधिकारिक सूचना ही अंतिम है। तैयारी: <a href={e.examPage}>{short} पेज</a> · <a href="/exams/calendar/">परीक्षा कैलेंडर</a>
   </div>
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
   <script type="application/json" id="ak-data" set:html={payload} />
 </Base>
 
@@ -210,6 +212,7 @@ const schema = [
 </script>
 
 <style>
+  .fq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; } .fq summary { font-weight: 700; cursor: pointer; color: var(--green); }
   .lead { color: #3f3f46; }
   .ak-an { display: block; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 12px; padding: 12px 14px; margin: 0 0 12px; color: #312e81; text-decoration: none; }
   .ak-warn { background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 10px 14px; margin: 0 0 12px; font-size: .92rem; }

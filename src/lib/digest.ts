@@ -38,7 +38,6 @@ export const monthLabel = (m: string) => `${MONTHS[Number(m.slice(5, 7)) - 1]} $
 
 /** Compilation pages with too few points look thin to Google: they get noindex and stay out of the sitemap
  *  until they fill up (both flip back automatically on the next build). */
-export const MIN_WEEK_POINTS = 12;
 export const MIN_MONTH_POINTS = 30;
 // A hand-curated month (backfilled compilations: every point has a summary and details) is substantive with fewer points.
 export const MIN_CURATED_MONTH_POINTS = 10;
@@ -49,7 +48,8 @@ export const isThinMonth = (items: Point[]) => {
 };
 export function thinPaths(): string[] {
   return [
-    ...weeks().filter((w) => w.items.length < MIN_WEEK_POINTS).map((w) => `/current-affairs/week/${w.key}/`),
+    // weekly pages repeat the daily and monthly pages word for word, so only the monthly page is indexed
+    ...weeks().map((w) => `/current-affairs/week/${w.key}/`),
     ...months().filter((m) => isThinMonth(m.items)).map((m) => `/current-affairs/month/${m.key}/`),
   ];
 }

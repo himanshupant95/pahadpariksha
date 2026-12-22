@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { QUIZ_URL, QUIZ_GROUPS } from '../../data/quiz-index';
-import { TOTAL as PYQ_TOTAL } from '../../data/pyq';
+import { COUNTS } from '../../data/counts';
+const PYQ_TOTAL = COUNTS.pyq;
 const files = import.meta.glob('../../data/quizzes/*.json', { eager: true }) as Record<string, { default: any[] }>;
 const count: Record<string, number> = {};
 for (const [p, m] of Object.entries(files)) count[p.split('/').pop()!.replace('.json', '')] = m.default.length;
@@ -19,7 +20,7 @@ const totalQuiz = groups.reduce((a, g) => a + g.items.length, 0);
     <div><b>{totalQ}</b><span>प्रश्न</span></div>
     <div><b>{PYQ_TOTAL}</b><span>असली PYQ</span></div>
   </div>
-  <p class="note">ये क्विज़ अध्यायों पर आधारित अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं। आयोग के असली प्रश्न आधिकारिक उत्तर-कुंजी के साथ <a href="/pyq/">पिछले प्रश्नपत्र</a> पेज पर हैं।</p>
+  <p class="note">ये क्विज़ अध्यायों पर आधारित अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं। आयोग के असली प्रश्न उत्तर के साथ <a href="/pyq/">पिछले प्रश्नपत्र</a> पेज पर हैं।</p>
   <nav class="qjump" aria-label="विषय">{groups.map((g) => <a href={`#${g.id}`}>{g.title} ({g.items.length})</a>)}</nav>
   {groups.map((g) => (
     <section>
@@ -33,7 +34,7 @@ const totalQuiz = groups.reduce((a, g) => a + g.items.length, 0);
   ))}
   <h2 class="qsec">और अभ्यास</h2>
   <ul class="qgrid">
-    <li><a href="/pyq/"><span>पिछले प्रश्नपत्र (आधिकारिक कुंजी)</span><small>{PYQ_TOTAL} प्रश्न</small></a></li>
+    <li><a href="/pyq/series/"><span>पिछले प्रश्न, विषयवार</span><small>{PYQ_TOTAL} प्रश्न</small></a></li>
     <li><a href="/current-affairs/"><span>रोज़ का करेंट अफेयर्स</span><small>हर पॉइंट के साथ 1 प्रश्न</small></a></li>
     <li><a href="/current-affairs/national/"><span>राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स क्विज़</span><small>हर सप्ताह 14 प्रश्न</small></a></li>
     <li><a href="/gk/"><span>उत्तराखंड GK हब</span><small>सभी अध्याय</small></a></li>

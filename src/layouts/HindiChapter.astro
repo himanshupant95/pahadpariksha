@@ -40,8 +40,10 @@ const schema: Record<string, unknown>[] = [
 if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 import HindiPyq from '../components/HindiPyq.astro';
 import BuyPdf from '../components/BuyPdf.astro';
+// the paid kit holds 9 of the Hindi chapters (scripts/store/si_kit.py, list HI); this one is not in it
+const inKit = !Astro.url.pathname.includes('jansanchar-computer');
 ---
-<Base title={p.title} description={p.description} ogType="article" schema={schema}>
+<Base title={[...p.title].length > 65 ? p.title.replace(" | सामान्य हिंदी", "") : p.title} description={p.description} ogType="article" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>सामान्य हिंदी</a> › <span class="notranslate" translate="no">{me.title}</span></nav>
 
   <header class="hh">
@@ -78,7 +80,7 @@ import BuyPdf from '../components/BuyPdf.astro';
 
       <slot />
       <HindiPyq ch={p.slug} />
-      <BuyPdf items={['kit', 'combo']} head="सामान्य हिंदी के सभी 9 अध्याय, एक PDF में" note="पुलिस SI-कांस्टेबल 2027 किट में यह अध्याय और बाकी सभी हिंदी अध्याय, 200 अभ्यास प्रश्नों के साथ।" />
+      <BuyPdf items={['kit', 'combo']} head="सामान्य हिंदी के 9 अध्याय, एक PDF में" note={inKit ? 'पुलिस SI-कांस्टेबल 2027 किट में यह अध्याय और हिंदी के 8 दूसरे अध्याय, 200 अभ्यास प्रश्नों के साथ।' : 'पुलिस SI-कांस्टेबल 2027 किट में व्याकरण और पत्र-लेखन के 9 अध्याय हैं, 200 अभ्यास प्रश्नों के साथ। जनसंचार और कंप्यूटर वाला यह अध्याय किट में नहीं है; इसे यहीं मुफ़्त पढ़ें।'} />
       </div>
 
       {p.faq && p.faq.length > 0 && (

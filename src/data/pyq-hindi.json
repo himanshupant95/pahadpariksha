@@ -12,10 +12,9 @@
    "short": "कनिष्ठ सहायक 2026 (परीक्षा 20 दिसंबर 2026)",
    "by": "UKSSSC",
    "date": "2026-12-20",
-   "key": "स्रोत-आधारित कुंजी, आयोग की कुंजी आने तक",
-   "keyUrl": "/answer-key/uksssc-junior-assistant-answer-key-2026/",
-   "href": "/answer-key/uksssc-junior-assistant-answer-key-2026/",
-   "official": false
+   "key": "आयोग की औपबंधिक उत्तर कुंजी, 22 दिसंबर 2026",
+   "keyUrl": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf",
+   "href": "/answer-key/uksssc-junior-assistant-answer-key-2026/"
   }
  },
  "questions": [
@@ -501,6 +500,22 @@
    ],
    "a": 0,
    "e": "परि + आवरण = पर्यावरण (यण संधि)।"
+  },
+  {
+   "src": "uksssc-kanishth-sahayak-2026",
+   "n": 125,
+   "ch": "vartani-vakya-shuddhi",
+   "t": "वर्तनी",
+   "q": "निम्नलिखित में से संख्यात्मक शब्द का अशुद्ध रूप है",
+   "o": [
+    "इकतालिस",
+    "उनतालिस",
+    "उनपचास",
+    "तैंतीस"
+   ],
+   "a": 2,
+   "e": "आयोग की औपबंधिक कुंजी के अनुसार अशुद्ध रूप \"उनपचास\" है; शुद्ध रूप उनचास। मानक वर्तनी इकतालीस और उनतालीस है।",
+   "link": "/hindi/vartani-vakya-shuddhi/"
   },
   {
    "src": "uksssc-kanishth-sahayak-2026",

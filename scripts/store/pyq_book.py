@@ -23,7 +23,8 @@ def add(q, src, year, g):
     seen.add(k); qs.append(dict(q, _src=src, _y=year, _g=g))
 for f in glob.glob(D+'pyq/*.json'):
     p = json.load(open(f)); y = int(re.search(r'20\d\d', p['examDate']).group())
-    if p.get('official') is False: continue  # paid book keeps official-key papers only
+    # paid book keeps papers with a final/amended key only (a provisional key can still change after objections)
+    if p.get('official') is False or 'औपबंधिक' in p['keyType']: continue
     for q in p['questions']:
         if q['t'] in DROP_T: dropped += 1; continue
         if q['t'] not in T: print('UNMAPPED', q['t']); continue
@@ -78,14 +79,14 @@ CSS = FONTCSS + '''
 '''
 total = len(qs)
 doc = f'''<!DOCTYPE html><html lang="hi"><meta charset="utf-8"><title>उत्तराखंड GK PYQ बैंक</title><style>{CSS}</style><body>
-<div class="cover"><div><p class="b">पहाड़ परीक्षा · pahadpariksha.in</p><h1>उत्तराखंड GK<br>PYQ बैंक</h1><p class="s">UKPSC की असली परीक्षाओं के उत्तराखंड-संबंधी प्रश्न, विषयवार, उत्तर और व्याख्या सहित। उत्तर आयोग की आधिकारिक उत्तर कुंजियों से।</p>
+<div class="cover"><div><p class="b">पहाड़ परीक्षा · pahadpariksha.in</p><h1>उत्तराखंड GK<br>PYQ बैंक</h1><p class="s">UKPSC की असली परीक्षाओं के उत्तराखंड-संबंधी प्रश्न, विषयवार, उत्तर और व्याख्या सहित।</p>
 <div class="stat"><div><b>{total}</b><small>हल प्रश्न</small></div><div><b>{len(papers)}</b><small>प्रश्नपत्र</small></div><div><b>2002–2026</b><small>परीक्षा वर्ष</small></div></div></div>
 <div class="in"><p><b>अंदर क्या है</b></p><ul>{"".join(f"<li>{name} <span>{counts[name]}</span></li>" for g, name in CH)}</ul></div><p class="ft">RO/ARO · Upper/Lower PCS · UKSSSC समूह ग · पुलिस SI/कांस्टेबल · पटवारी/लेखपाल<br>संस्करण: दिसंबर 2026</p></div>
 <div class="intro"><h2>इस बुक का उपयोग कैसे करें</h2>
 <p>हर अध्याय में प्रश्न नई परीक्षा से पुरानी के क्रम में हैं। हर प्रश्न के ऊपर दाईं ओर लिखा है कि वह किस परीक्षा में आया।</p>
 <ol><li><b>पहला दौर:</b> हरे उत्तर-बॉक्स को कागज़ से ढकें, प्रश्न हल करें, फिर मिलाएँ।</li><li><b>गलत प्रश्नों पर निशान लगाएँ</b> और व्याख्या पढ़ें। व्याख्या में वही तथ्य है जो दोबारा दूसरे रूप में पूछा जाता है।</li><li><b>तीन दिन बाद</b> केवल निशान वाले प्रश्न दोहराएँ। परीक्षा से पहले एक बार पूरा बैंक।</li></ol>
 <table><tr><th>#</th><th>अध्याय</th><th>प्रश्न</th></tr>{toc}<tr><th></th><th>कुल</th><th>{total}</th></tr></table>
-<div class="box"><b>उत्तरों के बारे में:</b> उत्तर UKPSC की आधिकारिक (संशोधित या अंतिम) उत्तर कुंजियों के अनुसार हैं। जहाँ आयोग का उत्तर किसी नए आँकड़े से अलग है, वहाँ व्याख्या में यह साफ़ लिखा है। आयोग द्वारा निरस्त प्रश्न और पुराने वर्षों के करेंट अफेयर्स प्रश्न इसमें शामिल नहीं हैं, क्योंकि उनके तथ्य अब बदल चुके हैं।</div>
+<div class="box"><b>उत्तरों के बारे में:</b> 2023 से 2026 के 9 प्रश्नपत्रों के उत्तर UKPSC की आधिकारिक (संशोधित या अंतिम) उत्तर कुंजियों के अनुसार हैं। बाकी पुराने प्रश्नपत्रों के उत्तर हमने मानक स्रोतों से जाँचे हैं। जहाँ आयोग का उत्तर किसी नए आँकड़े से अलग है, वहाँ व्याख्या में यह साफ़ लिखा है। आयोग द्वारा निरस्त प्रश्न और पुराने वर्षों के करेंट अफेयर्स प्रश्न इसमें शामिल नहीं हैं, क्योंकि उनके तथ्य अब बदल चुके हैं।</div>
 <p class="src"><b>प्रश्नपत्र:</b> {srcs}</p>
 <p class="src">यह PDF आपके निजी अध्ययन के लिए है। कृपया इसे आगे शेयर न करें। नए अपडेट और फ़्री टेस्ट: pahadpariksha.in · Telegram: t.me/pahadpariksha</p></div>
 {"".join(body)}</body></html>'''
