@@ -14,7 +14,7 @@ const i = GROUPS.findIndex((x) => x.id === g.id);
 const prev = GROUPS[(i + GROUPS.length - 1) % GROUPS.length], next = GROUPS[(i + 1) % GROUPS.length];
 const L = ['a', 'b', 'c', 'd'];
 const BADGE = { official: ['आधिकारिक कुंजी', 'b-off'], confirmed: ['स्रोत से पुष्ट', 'b-ok'], probable: ['संभावित उत्तर', 'b-pr'] } as const;
-const title = `उत्तराखंड ${g.short} PYQ: UKPSC के ${qs.length} प्रश्न, उत्तर सहित`;
+const title = `उत्तराखंड ${g.short} PYQ: ${qs.length} असली प्रश्न, उत्तर सहित`;
 const url = new URL(seriesHref(g.id), SITE.url).href;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -23,14 +23,14 @@ const schema = [
     { '@type': 'ListItem', position: 3, name: g.t, item: url } ] },
 ];
 ---
-<Base title={title} description={`UKPSC की ${srcs.length} परीक्षाओं में उत्तराखंड ${g.t} से पूछे गए ${qs.length} प्रश्न एक जगह, उत्तर और व्याख्या के साथ अभ्यास मोड में।`} schema={schema}>
+<Base title={title} description={`UKPSC और UKSSSC की ${srcs.length} परीक्षाओं में उत्तराखंड ${g.t} से पूछे गए ${qs.length} प्रश्न एक जगह, उत्तर और व्याख्या के साथ अभ्यास मोड में।`} schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › <a href="/pyq/series/">PYQ सीरीज़</a> › <span>{g.t}</span></nav>
 
   <header class="band" style={`--c:${g.c}`}>
     <span class="ic">{g.icon}</span>
     <div>
       <h1>{g.t}: पिछले वर्षों के प्रश्न</h1>
-      <p>{g.d}। UKPSC की {srcs.length} परीक्षाओं से <b>{qs.length} प्रश्न</b>, सबसे नए पेपर से शुरू।</p>
+      <p>{g.d}। UKPSC और UKSSSC की {srcs.length} परीक्षाओं से <b>{qs.length} प्रश्न</b>, सबसे नए पेपर से शुरू।</p>
       <p class="read">पहले पढ़ें: {g.read.map(([h, l], k) => <>{k > 0 && ' · '}<a href={h}>{l}</a></>)}</p>
     </div>
   </header>
@@ -84,11 +84,11 @@ const schema = [
       </li>
     ))}
   </ol>
+  <button type="button" class="more" id="more" hidden></button>
   <p class="empty" id="empty" hidden>इस फ़िल्टर में कोई प्रश्न नहीं।</p>
 
   <div class="note">
-    <b>उत्तरों के बारे में:</b> 2025–26 के प्रश्नपत्रों के उत्तर UKPSC की आधिकारिक उत्तर कुंजी से हैं। Upper PCS 2026 (29 नवंबर 2026) की कुंजी अभी नहीं आई है; उसके उत्तर हमारे शोध पर आधारित हैं:
-    "स्रोत से पुष्ट" यानी सरकारी/प्राथमिक स्रोत से मिलान, "संभावित" यानी स्रोतों में मतभेद। आधिकारिक कुंजी आते ही इन्हें बदला जाएगा। 2002–2024 के पुराने प्रश्नपत्रों (PCS, लोअर PCS, UDA/LDA) के प्रश्न हिंदी में दिए गए हैं; उनके उत्तर हमने स्वयं सत्यापित किए हैं और व्याख्या हमारी है। जिन तथ्यों का उत्तर समय के साथ बदला है, वहाँ प्रश्न में वर्ष लिखा है और व्याख्या में आज की स्थिति दी है।
+    <b>उत्तरों के बारे में:</b> "आधिकारिक कुंजी" वाले प्रश्नों के उत्तर UKPSC या UKSSSC की कुंजी से हैं। Upper PCS 2026 और कनिष्ठ सहायक 2026 की कुंजी अभी औपबंधिक है (22 दिसंबर 2026); अंतिम कुंजी आने पर उत्तर उसी से मिलाए जाएँगे। "स्रोत से पुष्ट" यानी सरकारी या प्राथमिक स्रोत से मिलान, "संभावित" यानी स्रोतों में मतभेद। 2002–2024 के पुराने प्रश्नपत्रों (PCS, लोअर PCS, UDA/LDA) के प्रश्न हिंदी में दिए गए हैं; उनके उत्तर हमने स्वयं सत्यापित किए हैं और व्याख्या हमारी है। जिन तथ्यों का उत्तर समय के साथ बदला है, वहाँ प्रश्न में वर्ष लिखा है और व्याख्या में आज की स्थिति दी है।
   </div>
 
   <nav class="pn">
@@ -138,21 +138,34 @@ const schema = [
       li.querySelector('details')!.open = false;
       li.querySelectorAll<HTMLButtonElement>('.opts button').forEach((b) => { b.disabled = false; b.classList.remove('ok', 'no'); }); } });
   });
-  let fT = '', fS = '';
+  // 30 questions at a time: every question stays in the HTML (search engines, Ctrl+F after "more"), the page just isn't endless
+  const STEP = 30;
+  let fT = '', fS = '', limit = STEP;
+  const more = document.getElementById('more') as HTMLButtonElement;
   const apply = () => {
     let n = 0;
-    items.forEach((li) => { const show = (!fT || li.dataset.t === fT) && (!fS || li.dataset.src === fS); li.hidden = !show; if (show) n++; });
+    items.forEach((li) => { const match = (!fT || li.dataset.t === fT) && (!fS || li.dataset.src === fS); if (match) n++; li.hidden = !match || n > limit; });
     document.getElementById('empty')!.hidden = n > 0;
+    more.hidden = n <= limit;
+    more.textContent = `और प्रश्न दिखाएँ (${Math.min(limit, n)} / ${n})`;
   };
+  more.addEventListener('click', () => { limit += STEP; apply(); });
+  const toHash = () => {
+    const i = items.findIndex((li) => '#' + li.id === decodeURIComponent(location.hash));
+    if (i >= limit) { limit = Math.ceil((i + 1) / STEP) * STEP; apply(); items[i].scrollIntoView(); }
+  };
+  apply(); toHash(); addEventListener('hashchange', toHash);
   document.getElementById('chips')!.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
     document.querySelectorAll('#chips button').forEach((x) => x.classList.toggle('on', x === b));
-    fT = b.dataset.t ?? ''; apply();
+    fT = b.dataset.t ?? ''; limit = STEP; apply();
   });
-  document.getElementById('fsrc')!.addEventListener('change', (e) => { fS = (e.target as HTMLSelectElement).value; apply(); });
+  document.getElementById('fsrc')!.addEventListener('change', (e) => { fS = (e.target as HTMLSelectElement).value; limit = STEP; apply(); });
 </script>
 
 <style>
+  .more { display: block; width: 100%; margin: 14px 0; padding: 12px; border: 1px solid var(--green-2); border-radius: 12px; background: #fff; color: var(--green-2); font: inherit; font-weight: 700; cursor: pointer; }
+  .more[hidden] { display: none; }
   .crumbs { font-size: .88rem; color: var(--muted); }
   .crumbs a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
   .band { display: flex; gap: 16px; align-items: flex-start; border-radius: 18px; padding: 20px 22px; margin: 10px 0 14px; color: #fff;

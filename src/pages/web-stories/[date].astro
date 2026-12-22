@@ -15,7 +15,10 @@ const day = fmtDay(date);
 const weekday = ['रविवार', 'सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार'][new Date(date + 'T00:00:00Z').getUTCDay()];
 const url = `${SITE.url}/web-stories/${date}/`;
 const poster = `${SITE.url}/stories/${date}.jpg`;
-const title = `उत्तराखंड करेंट अफेयर्स ${day}: ${pts.slice(0, 2).map((p) => p.tag).join(', ')}`;
+const base = `उत्तराखंड करेंट अफेयर्स ${day}`;
+const tag = pts.map((p) => p.tag).find((t) => t && [...`${base}: ${t}`].length <= 65);
+const title = tag ? `${base}: ${tag}` : base;
+const desc = `${day} के उत्तराखंड करेंट अफेयर्स: ${pts.slice(0, 2).map((p) => p.tag).join(', ')}। UKSSSC, UKPSC के लिए तथ्य और अभ्यास प्रश्न।`;
 const clip = (s: string, n: number) => { const a = [...s]; if (a.length <= n) return s; const cut = a.slice(0, n).join(''); return cut.slice(0, cut.lastIndexOf(' ') > n * 0.6 ? cut.lastIndexOf(' ') : cut.length) + '…'; };
 const src = (p: Point) => [...new Set(p.refs.map((r) => r.source))].slice(0, 2).join(', ');
 const schema = {
@@ -36,6 +39,7 @@ amp-story-grid-layer .chip, amp-story-grid-layer .logo-row { justify-self: start
 .brand { font-size: 15px; color: #bbf7d0; font-weight: 600; letter-spacing: .2px; }
 .chip { display: inline-block; background: #c2410c; color: #fff; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; }
 h1 { font-size: 36px; line-height: 1.25; margin: 0 0 8px; }
+h2.fin { font-size: 36px; line-height: 1.25; color: #fff; margin: 0 0 8px; }
 h2 { font-size: 27px; line-height: 1.3; margin: 0 0 12px; color: #fde68a; }
 p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
 .date { font-size: 30px; font-weight: 700; color: #fde68a; margin: 0 0 6px; }
@@ -64,8 +68,18 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
   <meta charset="utf-8" />
   <title>{title}</title>
   <link rel="canonical" href={url} />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content={SITE.name} />
+  <meta property="og:locale" content="hi_IN" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={desc} />
+  <meta property="og:url" content={url} />
+  <meta property="og:image" content={poster} />
+  <meta property="og:image:width" content="720" />
+  <meta property="og:image:height" content="960" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1" />
-  <meta name="description" content={`${day} के उत्तराखंड करेंट अफेयर्स: ${pts.slice(0, 3).map((p) => p.tag).join(', ')}। UKSSSC, UKPSC के लिए तथ्य और अभ्यास प्रश्न।`} />
+  <meta name="description" content={desc} />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
   <script is:inline async src="https://cdn.ampproject.org/v0.js"></script>
@@ -132,7 +146,7 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
     <amp-story-page id="end">
       <amp-story-grid-layer template="vertical" class="pad">
         <div class="date">{day}</div>
-        <h1>पूरा विस्तार, स्थायी GK और क्विज़</h1>
+        <h2 class="fin">पूरा विस्तार, स्थायी GK और क्विज़</h2>
         <div class="cta"><b>pahadpariksha.in</b><span>हर दिन के उत्तराखंड करेंट अफेयर्स, रोज़ 10 असली PYQ और मुफ़्त मॉक टेस्ट, हिंदी में। Telegram: t.me/pahadpariksha</span></div>
       </amp-story-grid-layer>
       <amp-story-page-outlink layout="nodisplay">

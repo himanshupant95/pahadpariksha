@@ -20,7 +20,7 @@ const { title, description = SITE.description, ogType = 'website', noindex = fal
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 // Brand suffix only when the whole title still fits Google's ~60-char display; long titles keep their keywords visible instead.
 const withBrand = `${title} | ${SITE.name}`;
-const fullTitle = Astro.url.pathname === '/' ? `${SITE.name}: ${SITE.tagline}` : ([...withBrand].length <= 62 ? withBrand : title);
+const fullTitle = Astro.url.pathname === '/' ? SITE.homeTitle : ([...withBrand].length <= 62 ? withBrand : title);
 const ogImage = new URL(image ?? '/og-default.jpg', SITE.url).href;
 
 const siteSchema = {
@@ -33,8 +33,14 @@ const siteSchema = {
   publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url + '/', sameAs: SITE.social.map((s) => s.href), logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png' } },
   potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE.url + '/search/?q={search_term_string}' }, 'query-input': 'required name=search_term_string' },
 };
-const allSchema = Astro.url.pathname === '/' ? [siteSchema, ...schema] : schema;
 const path = Astro.url.pathname;
+// Breadcrumb trail for pages that don't define their own (months, weeks, about, contact, mock tests…)
+const CRUMB: Record<string, string> = { '/current-affairs/': 'करेंट अफेयर्स', '/current-affairs/abhyas/': 'मासिक टेस्ट', '/exams/': 'परीक्षाएँ', '/exams/lower-pcs-2026/': 'लोअर PCS 2026', '/gk/': 'उत्तराखंड GK', '/gk/districts/': 'ज़िले', '/history/': 'इतिहास', '/geography/': 'भूगोल', '/polity/': 'राजव्यवस्था', '/hindi/': 'सामान्य हिंदी', '/mock-test/': 'मॉक टेस्ट', '/pyq/': 'पिछले प्रश्नपत्र', '/pyq/series/': 'PYQ सीरीज़' };
+const parts = path.split('/').filter(Boolean);
+const trail = parts.slice(0, -1).map((_, i) => `/${parts.slice(0, i + 1).join('/')}/`).filter((p) => CRUMB[p]);
+const hasCrumbs = noindex || path === '/' || schema.some((s) => s['@type'] === 'BreadcrumbList') || (Astro.slots.has('head') && (await Astro.slots.render('head')).includes('BreadcrumbList'));
+const crumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['/', 'होम'], ...trail.map((p) => [p, CRUMB[p]]), [path, title.split(/ \| |: /)[0]]].map(([p, name], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE.url + p })) };
+const allSchema = path === '/' ? [siteSchema, ...schema] : hasCrumbs ? schema : [...schema, crumbSchema];
 const enUrl = `https://pahadpariksha-in.translate.goog${path}?_x_tr_sl=hi&_x_tr_tl=en&_x_tr_hl=en`;
 const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK Short', instagram: 'रोज़ एक क्विज़ Reel', facebook: 'नोट्स और अपडेट', pinterest: 'याद रखने वाले चार्ट' };
 ---
@@ -306,7 +312,9 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
   .site-header nav a:hover, .site-header nav a[aria-current='page'] { background: rgba(255,255,255,.14); color: #fff; }
 
   main { padding-top: 24px; padding-bottom: 48px; min-height: 60vh; }
+  main.wrap { padding-top: 24px; padding-bottom: 48px; }
   main.bleed { padding-top: 0; }
+  @media (max-width: 640px) { main.wrap { padding-top: 14px; } }
   .site-header.blend { background: #0f3b2c; }
   h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.35; margin: .3em 0 .5em; color: var(--green); }
   h2 { font-size: 1.4rem; margin-top: 1.8em; color: var(--green); border-bottom: 2px solid var(--green-soft); padding-bottom: 4px; }

@@ -3,6 +3,7 @@ export const SITE = {
   name: 'पहाड़ परीक्षा',
   nameEn: 'Pahad Pariksha',
   url: 'https://pahadpariksha.in',
+  homeTitle: 'UKSSSC, UKPSC तैयारी: उत्तराखंड GK, PYQ, मॉक टेस्ट | पहाड़ परीक्षा',
   tagline: 'उत्तराखंड प्रतियोगी परीक्षाओं की संपूर्ण तैयारी',
   description:
     'UKSSSC और UKPSC परीक्षाओं के लिए उत्तराखंड सामान्य ज्ञान, सिलेबस, पिछले वर्षों के प्रश्न पत्र, करेंट अफेयर्स और मुफ्त प्रैक्टिस क्विज़, हिंदी में।',

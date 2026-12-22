@@ -34,7 +34,7 @@ export const STORE: Record<StoreItem['key'], StoreItem> = {
     short: 'उत्तराखंड GK PYQ बैंक',
     price: 99,
     url: 'https://pahadpariksha.myinstamojo.com/product/uttraakhndd-gk-pyq-baink-571-hl-prshn-vissyv',
-    points: ['UKPSC के 29 असली प्रश्नपत्र, 2002 से 2026', 'विषयवार, आयोग की आधिकारिक उत्तर कुंजी से', 'हर प्रश्न के साथ व्याख्या', '76 पेज, प्रिंट करने लायक'],
+    points: ['UKPSC के 29 असली प्रश्नपत्र, 2002 से 2026', '9 हाल के प्रश्नपत्र आयोग की कुंजी से, पुराने हमारे जाँचे उत्तरों के साथ', 'हर प्रश्न के साथ व्याख्या', '76 पेज, प्रिंट करने लायक'],
     tone: 'linear-gradient(135deg,#065f46,#14532d)',
   },
   combo: {

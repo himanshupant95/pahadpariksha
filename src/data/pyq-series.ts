@@ -1,5 +1,5 @@
 // PYQ Series: every Uttarakhand question from UKPSC papers in one subject-wise bank.
-// Sources: data/pyq/*.json (official keys), data/pyq-archive.json (older UKPSC papers 2002–2025; answers verified by us, explanations our own), (official answer keys) + data/upper-pcs-2026.ts (29 Nov 2026; key awaited, our researched answers).
+// Sources: data/pyq/*.json (official keys), data/pyq-archive.json (older UKPSC papers 2002–2025; answers verified by us, explanations our own), (official answer keys) + data/upper-pcs-2026.ts (29 Nov 2026; UKPSC provisional key of 22 Dec 2026).
 import { PAPERS } from './pyq';
 import { QS } from './upper-pcs-2026';
 import ARCH from './pyq-archive.json';
@@ -33,7 +33,7 @@ const TAG2G: Record<string, GroupId> = {
 
 // Paper dates for sorting (newest first).
 const ISO: Record<string, string> = {
-  'upper-pcs-2026': '2026-11-29', 'hc-aro-2025': '2026-05-19', 'aps-2024-main': '2026-03-14', 'dso-2025': '2025-11-02',
+  'uksssc-kanishth-sahayak-2026': '2026-12-20', 'upper-pcs-2026': '2026-11-29', 'hc-aro-2025': '2026-05-19', 'aps-2024-main': '2026-03-14', 'dso-2025': '2025-11-02',
   'sec-ro-2024-main': '2025-09-25', 'ag-ro-aro-2024': '2025-07-27', 'upper-pcs-2025-pre': '2025-06-29',
   'acf-fro-2025': '2025-05-18', 'sec-ro-2024-pre': '2025-05-04', 'patwari-lekhpal-2022': '2023-02-12',
 };
@@ -47,8 +47,8 @@ export interface SQ {
 
 export const SOURCES: Src[] = [
   { slug: 'upper-pcs-2026', short: 'Upper PCS प्रारंभिक 2026', date: '29 नवंबर 2026', iso: ISO['upper-pcs-2026'],
-    href: '/exams/upper-pcs-2026-prelims-analysis/', official: false, keyNote: 'आधिकारिक उत्तर कुंजी प्रतीक्षित; उत्तर हमारे शोध पर आधारित' },
-  ...PAPERS.map((p) => ({ slug: p.slug, short: p.short, date: p.examDate, iso: ISO[p.slug] ?? '2025-01-01', href: `/pyq/${p.slug}/`, official: true, keyNote: p.keyType })),
+    href: '/exams/upper-pcs-2026-prelims-analysis/', official: true, keyNote: 'आयोग की औपबंधिक उत्तर कुंजी (22 दिसंबर 2026)' },
+  ...PAPERS.map((p) => ({ slug: p.slug, short: p.short, date: p.examDate, iso: ISO[p.slug] ?? '2025-01-01', href: `/pyq/${p.slug}/`, official: p.official !== false, keyNote: p.keyType })),
   ...Object.entries(ARCH.sources as Record<string, string>).map(([slug, short]) => ({ slug, short,
     date: short.match(/\d{4}$/)![0], iso: `${short.match(/\d{4}$/)![0]}-01-01`, href: '/pyq/series/', official: false,
     keyNote: 'पुराना प्रश्नपत्र; उत्तर हमारे शोध से सत्यापित, व्याख्या हमारी' })),
@@ -75,13 +75,13 @@ const NEW: SQ[] = QS.map((q) => {
     id: `upcs26-${q.p}`, src: srcOf('upper-pcs-2026'), n: q.sb ?? q.p, g, t, q: q.q, st,
     m: q.m && { h: q.m.h, a: q.m.a.map((x, i) => `${'ABCD'[i]}. ${x}`), b: q.m.b.map((x, i) => `${i + 1}. ${x}`) },
     tail: q.tail, o: q.o, a: q.ans ? L.indexOf(q.ans) : null,
-    status: q.c === 'h' ? 'confirmed' : 'probable', e: q.why ?? '', link: q.href, lbl: q.lbl,
+    status: 'official' as const, e: q.why ?? '', link: q.href, lbl: q.lbl,
   };
 });
 
 const OLD: SQ[] = PAPERS.flatMap((p) => p.questions.map((q) => ({
   id: `${p.slug}-${q.n}`, src: srcOf(p.slug), n: q.n, g: TAG2G[q.t] ?? 'samsamayik', t: q.t, q: q.q,
-  st: q.st as [string, string][] | undefined, m: q.m, tail: q.tail, o: q.o, a: q.a, status: 'official' as const, e: q.e, link: q.link,
+  st: q.st as [string, string][] | undefined, m: q.m, tail: q.tail, o: q.o, a: q.a, status: (p.official === false ? 'confirmed' : 'official') as SQ['status'], e: q.e, link: q.link,
 })));
 
 const cnt: Record<string, number> = {};
@@ -94,7 +94,7 @@ const PAST: SQ[] = (ARCH.questions as any[]).map((q) => {
 export const ALL: SQ[] = [...NEW, ...OLD, ...PAST].sort((x, y) => y.src.iso.localeCompare(x.src.iso) || x.n - y.n);
 export const byGroup = (g: GroupId) => ALL.filter((q) => q.g === g);
 export const STATS = {
-  total: ALL.length, papers: SOURCES.length, official: OLD.length, fresh: NEW.length, past: PAST.length,
+  total: ALL.length, papers: SOURCES.length, official: ALL.filter((q) => q.status === 'official').length, fresh: NEW.length, past: PAST.length,
   perGroup: GROUPS.map((g) => ({ ...g, n: byGroup(g.id).length, n26: NEW.filter((q) => q.g === g.id).length })),
 };
 export const seriesHref = (g: GroupId) => `/pyq/series/${g}/`;

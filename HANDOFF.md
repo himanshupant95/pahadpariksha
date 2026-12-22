@@ -609,3 +609,17 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - digest.json: removed 2 weak points (the vague "₹1 lakh crore investment" claim and the Governor's Tehri adventure-hub remark, whose "18 countries" contradicted 14), added पर्यावरण मित्र ₹600/day (21 Dec) and the national canoe slalom championship at Phoolchatti (7–9 Jan 2027), and added the ₹10,000 women street-vendor incentive to the Baini-Bhuli point.
 - national-ca/2026-12-20.json: 9 items + 12 quiz questions + PDF. The 12-13 w01 item now records the President's assent (12 Dec) to the 107th Amendment Act.
 - Next week: add the Water Awards ceremony (28 Dec) and the Parliament winter session (21–30 Dec).
+
+## 2026-12-22 (evening): official answer keys + site/SEO audit fixes
+- **Official keys.** UKSSSC (Advt 78, sets A–D) and UKPSC Upper PCS 2026 published PROVISIONAL keys on 22 Dec. `kanishth-sahayak-2026.ts` follows Set B (our 20 Dec answers matched 135/140; Q7, 12, 34, 53, 80 changed) and `upper-pcs-2026.ts` follows Series C (54/56 matched; Q76 changed, Q108 deleted). `c: 'd'` = we differed. Objections: JA 23–27 Dec 5 PM, Upper PCS 23–29 Dec. **When the final keys come:** update `KEY_INFO`, `ans`/`a`, `data/pyq/uksssc-kanishth-sahayak-2026.json`, `pyq-hindi.json`, and the word औपबंधिक on both pages and in pyq/series.
+- Q12 (first Khel Ratna): the key says Jaspal Rana, The Pioneer (10 Nov 2016) says Gurmeet Singh. The explanation says so; the culture chapter keeps the sourced fact.
+- PYQ series: `official` now comes from each paper (`p.official`); before, unofficial JA answers carried the "आधिकारिक कुंजी" badge.
+- **Paid PYQ PDF:** only 9 papers (2023–26) use the commission's key; the older ones are our verified answers. Site copy and `scripts/store/pyq_book.py` say this now. TODO (owner): rebuild and re-upload the PDF and combo, and fix the Instamojo listing if it says "official key". Provisional-key papers are skipped by the book script, so the 571 count holds.
+- Hindi buy box: जनसंचार और कंप्यूटर is not in the kit, so its box says so (`inKit` in HindiChapter.astro).
+- About, disclaimer and privacy pages now mention the paid PDF store, Instamojo and the score calculator.
+- `src/data/counts.ts` = single source for chapter/quiz/PYQ counts. Homepage "आगे क्या है" pulls every open application's last date by itself.
+- Notices: an admit card whose title has "(dd/mm/yyyy – dd/mm/yyyy)" expires after the second date.
+- The URL psc.uk.gov.in/candidate-corner/admitcards returns HTTP 500 when opened directly (it works only from inside the site). Link to pscuk.net.in (Lower PCS admit card) or the UKPSC homepage.
+- **SEO:** sitemap `lastmod` = the page's own dateModified (pages without a real date get none); all weekly CA pages noindex and out of the sitemap (monthly ones rank); web stories: og tags, one h1, titles ≤65 chars, linked from each day on /current-affairs/; automatic BreadcrumbList in Base.astro; homepage title in `SITE.homeTitle`; FAQ schema questions are visible on their pages; `localize-images.mjs` serves WebP in <img> (og:image and JSON-LD keep JPEG/PNG).
+- PYQ series pages show 30 questions at a time (all stay in the HTML; #hash links still open).
+- Not done: replacing Wikipedia / census2011.co.in / GKToday citations (about 45 pages, needs source research) and Google News links (decoding them is not allowed; use the publisher's link when adding by hand).

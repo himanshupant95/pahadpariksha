@@ -4,10 +4,12 @@
 // What: finds every upload./thumb.wikimedia.org image URL in dist/**/*.html, downloads each once
 // (cached in .cache/wm, restored by actions/cache in CI), copies it to dist/img/wm/, and rewrites the HTML.
 // Credits/links to commons.wikimedia.org/wiki/File:... are untouched. If a download fails, the original
-// URL stays, so the build never breaks. Wikimedia asks bots to send a descriptive User-Agent.
+// URL stays, so the build never breaks. <img> tags get a WebP copy (max 1280 px, usually 60-80% smaller); og:image, JSON-LD and
+// download links keep the original JPEG/PNG, which every social app can read. Wikimedia asks bots to send a descriptive User-Agent.
 import { readdir, readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
+import sharp from 'sharp';
 
 const DIST = 'dist';
 const CACHE = '.cache/wm';
@@ -73,6 +75,17 @@ await mkdir(CACHE, { recursive: true });
 await mkdir(OUT, { recursive: true });
 
 const map = new Map();
+const webp = new Map(); // original url → local .webp, only when it is really smaller
+async function toWebp(c, name) {
+  if (!/\.(jpe?g|png)$/i.test(name)) return null;
+  const wn = name.replace(/\.(jpe?g|png)$/i, '.webp'), wc = path.join(CACHE, wn);
+  try {
+    if (!(await exists(wc))) await sharp(c).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 74, effort: 5 }).toFile(wc);
+    if ((await stat(wc)).size > (await stat(c)).size * 0.9) return null;
+    await copyFile(wc, path.join(OUT, wn));
+    return wn;
+  } catch { return null; }
+}
 let fetched = 0, cached = 0;
 const failed = [];
 const queue = [...urls];
@@ -90,15 +103,17 @@ async function worker() {
     }
     await copyFile(c, path.join(OUT, name));
     map.set(u, `${SITE}/img/wm/${encodeURIComponent(name)}`);
+    const wn = await toWebp(c, name);
+    if (wn) webp.set(u, `${SITE}/img/wm/${encodeURIComponent(wn)}`);
   }
 }
 await Promise.all([worker(), worker(), worker()]);
 
 let changed = 0;
 for (const [f, t] of html) {
-  let n = t;
+  let n = t.replace(/<(?:img|source)\b[^>]*>|<link\b[^>]*rel="preload"[^>]*as="image"[^>]*>/gi, (tag) => tag.replace(RE, (u) => webp.get(u) ?? u));
   for (const [u, local] of map) n = n.split(u).join(local);
   if (n !== t) { await writeFile(f, n); changed++; }
 }
-console.log(`[localize-images] ${urls.size} Wikimedia images: ${cached} from cache, ${fetched} downloaded, ${failed.length} left as hotlinks; ${changed} HTML files rewritten`);
+console.log(`[localize-images] ${urls.size} Wikimedia images: ${cached} from cache, ${fetched} downloaded, ${failed.length} left as hotlinks; ${webp.size} served as WebP; ${changed} HTML files rewritten`);
 if (failed.length) console.log(failed.slice(0, 30).map((x) => '  ' + x).join('\n'));

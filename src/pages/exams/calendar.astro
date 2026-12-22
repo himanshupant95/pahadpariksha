@@ -65,6 +65,8 @@ const schema = [
   ))}
 
   <div class="note">तिथियाँ UKSSSC और UKPSC के आधिकारिक विज्ञापनों और <a href="/exams/#ukpsc-calendar">UKPSC परीक्षा कैलेंडर</a> से हैं। "संभावित" तिथियाँ आयोग बदल सकता है; आवेदन से पहले हमेशा आयोग की आधिकारिक सूचना देखें। नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>।</div>
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
 </Base>
 
 <script>
@@ -77,6 +79,7 @@ const schema = [
 </script>
 
 <style>
+  .fq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; } .fq summary { font-weight: 700; cursor: pointer; color: var(--green); }
   .sub { display: flex; gap: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 14px 16px; margin: 14px 0 20px; }
   .sub b { display: block; color: #14532d; font-size: 1.05rem; }
   .sub span { font-size: .92rem; color: #3f3f46; }
