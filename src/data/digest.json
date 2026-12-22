@@ -1944,9 +1944,79 @@
   "8b6d31b2dd72",
   "7714f251b005",
   "39c5fe7e4865",
-  "144c19c90665"
+  "144c19c90665",
+  "c6ad47313402"
  ],
  "points": [
+  {
+   "id": "pmitra21dec26",
+   "date": "2026-12-21",
+   "fact": "राज्य सरकार ने 21 दिसंबर 2026 को शासनादेश जारी कर पर्यावरण मित्रों (सफ़ाई कर्मचारियों) का दैनिक मानदेय ₹500 से बढ़ाकर ₹600 कर दिया।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "पर्यावरण मित्र मानदेय ₹600",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "उत्तराखंड: पर्यावरण मित्रों के लिए अच्छी खबर, प्रतिदिन मानदेय में 100 रुपये की बढोतरी, शासनादेश जारी",
+     "link": "https://www.amarujala.com/dehradun/good-news-for-environment-friends-daily-honorarium-increased-by-rs-100-uttarakhand-government-order-issued-2026-12-21",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Uttarakhand News: धामी सरकार का पर्यावरण मित्रों को तोहफा, दैनिक मानदेय ₹500 से बढ़ाकर ₹600 | News Track...",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1VIZmVhaDV1S3pITjFEbm84NGtKYXNUbmIxNHRkaUxRelN3SlZ5WXBYTl9ZNURvRy1GZXVROGpENG1nMHZna1VpNjRmd0R6WGx6d3lqNVJhaVdmdVZPZzRfLUpjSnd1RVVZZzBXb3pIcXVnXzF6T2dSMGdqbm8wNUxoX2tuTlJYOTNJMFR3SlZfYnN0djNZODdYbTJ1eXl1OWtOcm1qTzR0VDFTNElSM1RCVWQ3a3PSAbwBQVVfeXFMUDkySU1PRHViQUZleUx3Uy1MZUhsOFpONlNQekNVM20ybVBreE5Nckw3aXJDc2JzbHhWa2VtTGlZNVM1MG1XOERNUVFQRkRrWk9kU1NGZC12YXBqbGNaenlUYWRmb3lZYVRKN0RLaVFwblVfTUxDbXBFVUhkbzBETzhDMTl6ZXdsSXk3SGhMNUdNWU14RmdQQUk0V2JORWR1T2NIaVlhUTFVODczX2h2V0U2YTVZcEI2X2RNNHk?oc=5",
+     "source": "Newstrack"
+    }
+   ],
+   "details": [
+    {
+     "k": "बढ़ोतरी",
+     "v": "₹100 प्रतिदिन, ₹500 से ₹600"
+    },
+    {
+     "k": "पर्यावरण मित्र",
+     "v": "नगर निकायों में सफ़ाई का काम करने वाले कर्मचारियों को राज्य में यही नाम दिया गया है"
+    }
+   ],
+   "added": "2026-12-21T18:53:31.000Z"
+  },
+  {
+   "id": "canoe21dec26",
+   "date": "2026-12-21",
+   "fact": "14वीं राष्ट्रीय कैनो स्लालम चैंपियनशिप 7 से 9 जनवरी 2027 तक ऋषिकेश के पास फूलचट्टी में गंगा पर होगी।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "राष्ट्रीय कैनो स्लालम, फूलचट्टी",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "उत्तराखंड में 14वीं राष्ट्रीय कैनो स्लालम चैंपियनशिप का आयोजन: 7-9 जनवरी तक फूलचट्टी में जुटेंगे खिलाड़ी, र...",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEZVVzVIRE42VkNqSnRBaFg5dDBPMV9HNTl2ZXdpRld4YVZFUXU5aVpSQTZmZUc0YXpsZXRrYmpZR1RaWDQwV292c0ZMQkVieTREWnd2ZmNNNHJNc2RZQ0xkaUZTYkpqVXJyN2V2eW9KZGhaTHhleUVUemNqNjhydnZteVczSkM4XzlXeTJQU1Z4eXVUeTFmSEZjc3g5ZDlyVzloVnJnNWoyTHBqRTI0RXpkek5IWkJsc3lkWXY4WEpGbk5l0gHKAUFVX3lxTE1COTg4ZFQ0a19hSVpyWFJaak9VdTN3TXNFdEdNODVQVDA2R3lHcE5VelVCdmpPSUE4eDk1eU5zT2lveTJaUkVXUDRiaUp5NWREZzVrRFFBSExZM0xPRkEzclU0ZTdjZkt4a280QWROSFI5M1VtQXdqY3V2UXpGRmJsOGxlaWRjVFhiMXZ5SkdkUHRyTW91NVpGRU1Qd0RFa3hBN2plS05mRkh2UXdSZXlDb0pVY1FCR2poTXpqU0tpcVdaVHl5ZVo4UEE?oc=5",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "वाटर स्पोर्ट्स और एडवेंचर टूरिज्म का रोमांच, ऋषिकेश में 14वीं कैनो स्लालम राष्ट्रीय चैंपियनशिप-2026",
+     "link": "https://www.tv9hindi.com/india/the-thrill-of-water-sports-and-adventure-tourism-14th-canoe-slalom-national-championship-2026-in-rishikesh-3999280.html",
+     "source": "TV9 Bharatvarsh"
+    },
+    {
+     "title": "Rishikesh Gears Up For National Canoe Slalom Championship",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUw5dEkyVWR0VDVPSjJzdERqYWVFY18xaVJ4NHo0Z0U0WHZ0LWlEWUhyM3dLWjVxNXI5SVdvbzBFbjJSbkxhVDEzNTlOYzJrOEdxVlMyVktUa1dtZ01tVjBMd1pNOWJqOGw3UW1fT1JHVzFyQ0ZMMGE1UDZGdm5XVGt3aGNsUGMwdnFVaG05aU9XMG9mNWtiQmdLNG1YUnptNF9Fc3RoMGhXZGJ6YTdPYkFvU0dZdlQ40gG7AUFVX3lxTE9ycHYwa0hrSV9XbDJTQ0c1S29fOXNYY0VGQkc5MXJKU0dZXzdPUnZ3X0dmckg4VVdUc1dueXI0QmJYRHNWM2l0LVRrT0RvcHRlMzNwM0lQYUc3NzdRbERDeDlpT0VKbFh2UUxFUUFwbWM0UlI2Y1R2dm9kOWpSYVZFRzBCckVVWV85ZXdBOGdIa2JJV2w2anRvQjNhWDdHSnRzeHlGdTRjX3RMZEltMUV4VkRGNnlIWVVFazQ?oc=5",
+     "source": "Rediff.com"
+    }
+   ],
+   "details": [
+    {
+     "k": "तिथि और स्थान",
+     "v": "7 से 9 जनवरी 2027, फूलचट्टी (ऋषिकेश क्षेत्र)"
+    },
+    {
+     "k": "कैनो स्लालम",
+     "v": "तेज़ बहाव वाली नदी में लटके गेटों के बीच से नाव निकालने की प्रतियोगिता, ओलंपिक खेलों में शामिल"
+    }
+   ],
+   "added": "2026-12-21T18:53:31.000Z"
+  },
   {
    "id": "fd19666643",
    "date": "2026-12-20",
@@ -18295,76 +18365,7 @@
     "a": "93.46"
    },
    "depth": "article"
-  },
-  {
-   "id": "pmitra21dec26",
-   "date": "2026-12-21",
-   "fact": "राज्य सरकार ने 21 दिसंबर 2026 को शासनादेश जारी कर पर्यावरण मित्रों (सफ़ाई कर्मचारियों) का दैनिक मानदेय ₹500 से बढ़ाकर ₹600 कर दिया।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "पर्यावरण मित्र मानदेय ₹600",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "उत्तराखंड: पर्यावरण मित्रों के लिए अच्छी खबर, प्रतिदिन मानदेय में 100 रुपये की बढोतरी, शासनादेश जारी",
-     "link": "https://www.amarujala.com/dehradun/good-news-for-environment-friends-daily-honorarium-increased-by-rs-100-uttarakhand-government-order-issued-2026-12-21",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "Uttarakhand News: धामी सरकार का पर्यावरण मित्रों को तोहफा, दैनिक मानदेय ₹500 से बढ़ाकर ₹600 | News Track...",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1VIZmVhaDV1S3pITjFEbm84NGtKYXNUbmIxNHRkaUxRelN3SlZ5WXBYTl9ZNURvRy1GZXVROGpENG1nMHZna1VpNjRmd0R6WGx6d3lqNVJhaVdmdVZPZzRfLUpjSnd1RVVZZzBXb3pIcXVnXzF6T2dSMGdqbm8wNUxoX2tuTlJYOTNJMFR3SlZfYnN0djNZODdYbTJ1eXl1OWtOcm1qTzR0VDFTNElSM1RCVWQ3a3PSAbwBQVVfeXFMUDkySU1PRHViQUZleUx3Uy1MZUhsOFpONlNQekNVM20ybVBreE5Nckw3aXJDc2JzbHhWa2VtTGlZNVM1MG1XOERNUVFQRkRrWk9kU1NGZC12YXBqbGNaenlUYWRmb3lZYVRKN0RLaVFwblVfTUxDbXBFVUhkbzBETzhDMTl6ZXdsSXk3SGhMNUdNWU14RmdQQUk0V2JORWR1T2NIaVlhUTFVODczX2h2V0U2YTVZcEI2X2RNNHk?oc=5",
-     "source": "Newstrack"
-    }
-   ],
-   "details": [
-    {
-     "k": "बढ़ोतरी",
-     "v": "₹100 प्रतिदिन, ₹500 से ₹600"
-    },
-    {
-     "k": "पर्यावरण मित्र",
-     "v": "नगर निकायों में सफ़ाई का काम करने वाले कर्मचारियों को राज्य में यही नाम दिया गया है"
-    }
-   ],
-   "added": "2026-12-21T18:53:31.000Z"
-  },
-  {
-   "id": "canoe21dec26",
-   "date": "2026-12-21",
-   "fact": "14वीं राष्ट्रीय कैनो स्लालम चैंपियनशिप 7 से 9 जनवरी 2027 तक ऋषिकेश के पास फूलचट्टी में गंगा पर होगी।",
-   "cat": "खेल",
-   "imp": 2,
-   "tag": "राष्ट्रीय कैनो स्लालम, फूलचट्टी",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "उत्तराखंड में 14वीं राष्ट्रीय कैनो स्लालम चैंपियनशिप का आयोजन: 7-9 जनवरी तक फूलचट्टी में जुटेंगे खिलाड़ी, र...",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEZVVzVIRE42VkNqSnRBaFg5dDBPMV9HNTl2ZXdpRld4YVZFUXU5aVpSQTZmZUc0YXpsZXRrYmpZR1RaWDQwV292c0ZMQkVieTREWnd2ZmNNNHJNc2RZQ0xkaUZTYkpqVXJyN2V2eW9KZGhaTHhleUVUemNqNjhydnZteVczSkM4XzlXeTJQU1Z4eXVUeTFmSEZjc3g5ZDlyVzloVnJnNWoyTHBqRTI0RXpkek5IWkJsc3lkWXY4WEpGbk5l0gHKAUFVX3lxTE1COTg4ZFQ0a19hSVpyWFJaak9VdTN3TXNFdEdNODVQVDA2R3lHcE5VelVCdmpPSUE4eDk1eU5zT2lveTJaUkVXUDRiaUp5NWREZzVrRFFBSExZM0xPRkEzclU0ZTdjZkt4a280QWROSFI5M1VtQXdqY3V2UXpGRmJsOGxlaWRjVFhiMXZ5SkdkUHRyTW91NVpGRU1Qd0RFa3hBN2plS05mRkh2UXdSZXlDb0pVY1FCR2poTXpqU0tpcVdaVHl5ZVo4UEE?oc=5",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "वाटर स्पोर्ट्स और एडवेंचर टूरिज्म का रोमांच, ऋषिकेश में 14वीं कैनो स्लालम राष्ट्रीय चैंपियनशिप-2026",
-     "link": "https://www.tv9hindi.com/india/the-thrill-of-water-sports-and-adventure-tourism-14th-canoe-slalom-national-championship-2026-in-rishikesh-3999280.html",
-     "source": "TV9 Bharatvarsh"
-    },
-    {
-     "title": "Rishikesh Gears Up For National Canoe Slalom Championship",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUw5dEkyVWR0VDVPSjJzdERqYWVFY18xaVJ4NHo0Z0U0WHZ0LWlEWUhyM3dLWjVxNXI5SVdvbzBFbjJSbkxhVDEzNTlOYzJrOEdxVlMyVktUa1dtZ01tVjBMd1pNOWJqOGw3UW1fT1JHVzFyQ0ZMMGE1UDZGdm5XVGt3aGNsUGMwdnFVaG05aU9XMG9mNWtiQmdLNG1YUnptNF9Fc3RoMGhXZGJ6YTdPYkFvU0dZdlQ40gG7AUFVX3lxTE9ycHYwa0hrSV9XbDJTQ0c1S29fOXNYY0VGQkc5MXJKU0dZXzdPUnZ3X0dmckg4VVdUc1dueXI0QmJYRHNWM2l0LVRrT0RvcHRlMzNwM0lQYUc3NzdRbERDeDlpT0VKbFh2UUxFUUFwbWM0UlI2Y1R2dm9kOWpSYVZFRzBCckVVWV85ZXdBOGdIa2JJV2w2anRvQjNhWDdHSnRzeHlGdTRjX3RMZEltMUV4VkRGNnlIWVVFazQ?oc=5",
-     "source": "Rediff.com"
-    }
-   ],
-   "details": [
-    {
-     "k": "तिथि और स्थान",
-     "v": "7 से 9 जनवरी 2027, फूलचट्टी (ऋषिकेश क्षेत्र)"
-    },
-    {
-     "k": "कैनो स्लालम",
-     "v": "तेज़ बहाव वाली नदी में लटके गेटों के बीच से नाव निकालने की प्रतियोगिता, ओलंपिक खेलों में शामिल"
-    }
-   ],
-   "added": "2026-12-21T18:53:31.000Z"
   }
  ],
- "updated": "2026-12-21T18:46:53.317Z"
+ "updated": "2026-12-22T00:57:19.224Z"
 }
