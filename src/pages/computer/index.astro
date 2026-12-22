@@ -1,0 +1,75 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/hindi.css';
+import { SITE } from '../../data/site';
+import { CSERIES, CCHAPTERS, cHref, CPYQ } from '../../data/computer';
+
+const live = CCHAPTERS.filter((c) => c.live);
+const title = 'कंप्यूटर का आधारभूत ज्ञान: UKSSSC VDO, VPDO, पटवारी पाठ्यक्रम';
+const description = 'UKSSSC स्नातक स्तरीय (VDO, VPDO, पटवारी, लेखपाल, ARO) पाठ्यक्रम की कंप्यूटर इकाई के छह अध्याय: मूल बातें, OS, ऑफ़िस, नेटवर्क, इंटरनेट-HTML, साइबर सुरक्षा। क्विज़ सहित।';
+const url = new URL(CSERIES.href, SITE.url).href;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: 'hi-IN', url,
+    hasPart: live.map((c) => ({ '@type': 'Article', headline: c.title, url: new URL(cHref(c), SITE.url).href })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url },
+    { '@type': 'ListItem', position: 2, name: 'कंप्यूटर', item: url } ] },
+];
+const plan: [string, string, string][] = [
+  ['दिन 1-2', 'मूल बातें और ऑपरेटिंग सिस्टम', 'सबसे ज़्यादा प्रश्न यहीं से: इनपुट-आउटपुट, मेमोरी, OS के कार्य, शॉर्टकट।'],
+  ['दिन 3', 'ऑफ़िस ऑटोमेशन', 'एक्सेल के फ़ंक्शन और फ़ॉर्मूले, फ़ाइल एक्सटेंशन, वर्ड और पावरपॉइंट के शॉर्टकट।'],
+  ['दिन 4', 'नेटवर्क और इंटरनेट', 'टोपोलॉजी, OSI परतें, IP-URL-DNS, पोर्ट नंबर और HTML टैग।'],
+  ['दिन 5', 'साइबर सुरक्षा और नई तकनीक', 'मालवेयर के प्रकार, IT अधिनियम की धाराएँ, AI, क्लाउड और ब्लॉकचेन।'],
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <header class="hh cs">
+    <span class="hh-glyph" aria-hidden="true">01</span>
+    <div class="hh-in">
+      <p class="hh-chips"><span class="hh-chip">UKSSSC स्नातक स्तरीय</span><span class="hh-chip soft">{live.length} अध्याय</span><span class="hh-chip soft">{live.length * 15} क्विज़ प्रश्न</span><span class="hh-chip soft">{CPYQ.length} असली प्रश्न</span></p>
+      <h1>{CSERIES.name}</h1>
+      <p class="hh-sub">UKSSSC के स्नातक स्तरीय पाठ्यक्रम (25 अगस्त 2026) में "कंप्यूटर का आधारभूत ज्ञान" सामान्य ज्ञान एवं सामान्य अध्ययन (40 अंक) का हिस्सा है। यह VDO, VPDO, पटवारी, लेखपाल और ARO जैसे पदों की परीक्षा में आता है। अध्याय पाठ्यक्रम की छह इकाइयों के क्रम में हैं। 20 दिसंबर 2026 के कनिष्ठ सहायक प्रश्नपत्र में भी कंप्यूटर के 9 प्रश्न थे।</p>
+    </div>
+  </header>
+
+  <div class="hub-wrap">
+    <h2 class="hub-h">अध्याय</h2>
+    <div class="hub-g">
+      {CCHAPTERS.map((c) => (
+        <a class="hub-c on" href={cHref(c)}><span class="hub-i">{c.icon}</span><small>अध्याय {c.part}</small><strong>{c.title}</strong><p>{c.hook}</p><em>पाठ्यक्रम: <span lang="en">{c.syl}</span></em><span class="hub-go">पढ़ें</span></a>
+      ))}
+    </div>
+
+    <h2 class="hub-h">पाँच दिन की योजना</h2>
+    <div class="hub-plan">{plan.map((p) => <div><small>{p[0]}</small><b>{p[1]}</b><p>{p[2]}</p></div>)}</div>
+
+    <div class="key">
+      <span class="ic">✦</span><p><strong>हर अध्याय में क्या मिलेगा</strong>आसान परिभाषाएँ, तुलना की तालिकाएँ, परीक्षा के जाल, असली प्रश्न आयोग की उत्तर कुंजी के साथ, टैप करके जाँचने वाले कार्ड, दोहराव शृंखला और 15 प्रश्नों का क्विज़। हिंदी टाइपिंग, यूनिकोड और AI कंपनियों के लिए <a href="/hindi/jansanchar-computer/">सामान्य हिंदी का अध्याय 10</a> देखें।</p>
+    </div>
+    <div class="key">
+      <span class="ic">📋</span><p><strong>भर्ती की जानकारी</strong>पद, योग्यता और तिथियाँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तरीय भर्ती</a>। VPDO के लिए CCC या उसके समकक्ष कंप्यूटर प्रमाणपत्र भी ज़रूरी है, इसलिए यह विषय वहाँ दोहरा काम आता है।</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .hh.cs { background: linear-gradient(135deg, #0f766e, #115e59 55%, #1e3a8a); }
+  .hub-wrap { max-width: 1100px; margin: 0 auto; padding: 8px 16px 40px; }
+  .hub-h { font-size: 1.35rem; margin: 28px 0 12px; }
+  .hub-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .hub-c { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 18px; border-radius: 18px; text-decoration: none; overflow: hidden; color: inherit; border: 1px solid #99f6e4; background: linear-gradient(160deg, #f0fdfa, var(--card) 60%); transition: transform .15s, box-shadow .15s; }
+  .hub-c:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(15, 118, 110, .16); }
+  .hub-i { font-size: 1.5rem; font-weight: 800; color: #0f766e; line-height: 1.2; }
+  .hub-c small { color: #15803d; font-weight: 600; font-size: .78rem; }
+  .hub-c strong { font-size: 1.08rem; }
+  .hub-c p { margin: 0; font-size: .92rem; }
+  .hub-c em { font-style: normal; font-size: .76rem; color: #4b5563; }
+  .hub-go { margin-top: auto; padding-top: 6px; color: #0f766e; font-weight: 700; }
+  .hub-plan { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .hub-plan div { border-left: 4px solid #14b8a6; background: var(--card); border-radius: 12px; padding: 12px 14px; }
+  .hub-plan small { color: #0f766e; font-weight: 700; }
+  .hub-plan b { display: block; margin: 2px 0; }
+  .hub-plan p { margin: 0; font-size: .9rem; }
+  .key { margin-top: 24px; }
+  .key a { color: #fde68a; }
+</style>
