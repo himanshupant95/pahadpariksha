@@ -156,6 +156,7 @@ const patterns = [
     }
     const out = document.getElementById('out')!;
     out.textContent = raw.length < 140 ? `आपने ${raw.length} उत्तर लिखे हैं, 140 चाहिए। अभी तक: सही ${r}, गलत ${w}, छोड़े ${s}।` : `सही ${r} · गलत ${w} · छोड़े ${s} (कुल ${r + w + s} प्रश्न गिने गए)`;
+    if (raw.length >= 140) document.dispatchEvent(new CustomEvent('pp:result', { detail: { anchor: out, score: r, total: r + w + s, label: 'UKSSSC कनिष्ठ सहायक 2026 (मेरा स्कोर, औपबंधिक कुंजी)' } }));
   });
   const find = document.getElementById('find') as HTMLInputElement | null;
   const cards = [...document.querySelectorAll<HTMLElement>('.qc')];
