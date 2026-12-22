@@ -6,8 +6,14 @@
 //   score:  number (may be fractional, e.g. 37.75 with negative marking); total: max marks; label: what was attempted
 // The image is drawn on the student's own phone (canvas), so there is no server cost.
 import { SITE } from '../data/site';
+import { STORE, PYQ_BOOK } from '../data/store';
+// Paid PDF offer under the result: police pages/mocks get the kit, everything else the PYQ bank.
+const offer = {
+  kit: { u: STORE.kit.url, t: `${STORE.kit.short}: ₹${STORE.kit.price}`, s: 'उत्तराखंड GK + सामान्य हिंदी, 200 अभ्यास प्रश्न, प्रिंट करने लायक PDF।' },
+  pyq: { u: STORE.pyq.url, t: `${PYQ_BOOK.qs} असली PYQ एक PDF में: ₹${STORE.pyq.price}`, s: `UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्र, विषयवार, हर उत्तर की व्याख्या के साथ।` },
+};
 ---
-<script is:inline define:vars={{ brand: SITE.name, tg: SITE.telegram }}>
+<script is:inline define:vars={{ brand: SITE.name, tg: SITE.telegram, offer }}>
 (() => {
   const fmt = (n) => (Math.round(n * 100) / 100).toString();
   const msgFor = (p) => (p >= 90 ? 'शानदार प्रदर्शन!' : p >= 70 ? 'बहुत बढ़िया!' : p >= 50 ? 'अच्छा प्रयास!' : 'तैयारी जारी है!');
@@ -93,6 +99,8 @@ import { SITE } from '../data/site';
       '<a class="pp-btn pp-wa" target="_blank" rel="noopener" href="' + wa + '">WhatsApp पर भेजें</a></div>' +
       '<a class="pp-tg" href="' + tg + '" target="_blank" rel="noopener"><b>✈️ Telegram चैनल जॉइन करें</b>' +
       '<span>हर दिन 10 असली PYQ, उत्तराखंड करेंट अफेयर्स और अभ्यास प्रश्न सीधे फ़ोन पर, मुफ़्त।</span></a>';
+    const o = /police|constable|si-/.test(location.pathname) ? offer.kit : offer.pyq;
+    box.insertAdjacentHTML('beforeend', '<a class="pp-buy" data-store="' + (o === offer.kit ? 'kit' : 'pyq') + '" data-place="result" href="' + o.u + '" target="_blank" rel="noopener"><b>📘 ' + o.t + '</b><span>' + o.s + '</span></a>');
     box.querySelector('.pp-img').addEventListener('click', (ev) => share(d, ev.currentTarget));
     box.querySelector('.pp-wa').addEventListener('click', () => window.gtag?.('event', 'score_share', { kind: 'whatsapp', label: d.label, page: location.pathname }));
     box.querySelector('.pp-tg').addEventListener('click', () => window.gtag?.('event', 'telegram_join_click', { from: 'result', page: location.pathname }));
@@ -111,5 +119,8 @@ import { SITE } from '../data/site';
   .pp-btn:disabled { opacity: .7; cursor: progress; }
   .pp-tg { display: block; margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: #e0f2fe; color: #0c4a6e; text-decoration: none; }
   .pp-tg b { display: block; }
+  .pp-buy { display: block; margin-top: 10px; padding: 10px 14px; border-radius: 12px; background: #fef3c7; color: #78350f; text-decoration: none; border: 1px solid #fcd34d; }
+  .pp-buy b { display: block; }
+  .pp-buy span { font-size: .9rem; }
   .pp-tg span { font-size: .9rem; }
 </style>

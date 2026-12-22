@@ -2,6 +2,9 @@
 // The PDF files themselves are NOT in this repo (public repo = free download). They are built by
 // scripts/store/ into store-out/ (gitignored) and uploaded to Instamojo by hand.
 // Change a price here AND on Instamojo AND on the cover image (the covers print the price).
+// Counts printed by scripts/store/pyq_book.py for the current PDF (and on the cover image). Rebuild → update here.
+export const PYQ_BOOK = { qs: 553, papers: 28, pages: 73, official: 8 };
+
 export const STORE_URL = 'https://pahadpariksha.myinstamojo.com/';
 
 export interface StoreItem {
@@ -30,11 +33,11 @@ export const STORE: Record<StoreItem['key'], StoreItem> = {
   pyq: {
     key: 'pyq',
     img: '/images/store/pyq',
-    title: 'उत्तराखंड GK PYQ बैंक: 571 हल प्रश्न (PDF)',
+    title: `उत्तराखंड GK PYQ बैंक: ${PYQ_BOOK.qs} हल प्रश्न (PDF)`,
     short: 'उत्तराखंड GK PYQ बैंक',
     price: 99,
     url: 'https://pahadpariksha.myinstamojo.com/product/uttraakhndd-gk-pyq-baink-571-hl-prshn-vissyv',
-    points: ['UKPSC के 29 असली प्रश्नपत्र, 2002 से 2026', '9 हाल के प्रश्नपत्र आयोग की कुंजी से, पुराने हमारे जाँचे उत्तरों के साथ', 'हर प्रश्न के साथ व्याख्या', '76 पेज, प्रिंट करने लायक'],
+    points: [`UKPSC के ${PYQ_BOOK.papers} असली प्रश्नपत्र, 2002 से 2026`, `${PYQ_BOOK.official} हाल के प्रश्नपत्र आयोग की अंतिम कुंजी से, पुराने हमारे जाँचे उत्तरों के साथ`, 'हर प्रश्न के साथ व्याख्या', `${PYQ_BOOK.pages} पेज, प्रिंट करने लायक`],
     tone: 'linear-gradient(135deg,#065f46,#14532d)',
   },
   combo: {
@@ -45,7 +48,7 @@ export const STORE: Record<StoreItem['key'], StoreItem> = {
     price: 199,
     was: 248,
     url: 'https://pahadpariksha.myinstamojo.com/product/konmbo-pulis-si-kaansttebl-riviijn-kitt-uttr',
-    points: ['रिवीजन किट (122 पेज) + PYQ बैंक (76 पेज)', 'एक ZIP फ़ाइल में दोनों PDF', '₹49 की बचत'],
+    points: [`रिवीजन किट (122 पेज) + PYQ बैंक (${PYQ_BOOK.pages} पेज)`, 'एक ZIP फ़ाइल में दोनों PDF', '₹49 की बचत'],
     tone: 'linear-gradient(135deg,#7c2d12,#1e3a8a)',
   },
 };

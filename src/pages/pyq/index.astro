@@ -1,4 +1,5 @@
 ---
+import { PYQ_BOOK } from '../../data/store';
 import Article from '../../layouts/Article.astro';
 import BuyPdf from '../../components/BuyPdf.astro';
 import { PAPERS, TOTAL } from '../../data/pyq';
@@ -38,7 +39,7 @@ const topics = Object.entries(byTopic).sort((a, b) => b[1] - a[1]);
   <h2 id="vishay">किस विषय से कितने प्रश्न</h2>
   <p class="chips">{topics.map(([t, n]) => <span>{t} ({n})</span>)}</p>
   <p>इतिहास और भूगोल से सबसे ज़्यादा प्रश्न आते हैं, पर पिछले एक साल के राज्य के करेंट अफेयर्स (बजट, सूचकांक, पुरस्कार, आयोजन) भी हर पेपर में हैं। इनके लिए देखें: <a href="/gk/uttarakhand-varsh-2025-26/">उत्तराखंड वर्ष 2025–26</a>, <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना</a> और <a href="/gk/uttarakhand-sanskriti-janjatiyan/">संस्कृति और जनजातियाँ</a>।</p>
-  <BuyPdf items={['pyq', 'combo']} head="सभी PYQ एक PDF में, विषयवार" note="UKPSC के 29 प्रश्नपत्रों (2002 से 2026) के उत्तराखंड GK के 571 प्रश्न, व्याख्या सहित, प्रिंट करने लायक।" />
+  <BuyPdf items={['pyq', 'combo']} head="सभी PYQ एक PDF में, विषयवार" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों (2002 से 2026) के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, व्याख्या सहित, प्रिंट करने लायक।`} />
 </Article>
 
 <style>
