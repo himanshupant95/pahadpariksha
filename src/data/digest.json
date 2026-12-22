@@ -212,8 +212,6 @@
   "0a92f828ddac",
   "6f1b44f10221",
   "375510aaeda6",
-  "11bfd5c7d4c7",
-  "103e30f40051",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -1945,9 +1943,107 @@
   "7714f251b005",
   "39c5fe7e4865",
   "144c19c90665",
-  "c6ad47313402"
+  "c6ad47313402",
+  "e9040306aaee",
+  "82659d8101ab",
+  "db3e98db6913",
+  "7fc9bbc35f0c",
+  "0cfed747ad84",
+  "32b27dac3483",
+  "a10f5fc37ffb",
+  "d8e34a57edd9",
+  "8a33923cefee",
+  "82ea9384e99a",
+  "13ef758cf68b",
+  "132eb848817c",
+  "55e60befd0b7",
+  "35fd59e55c48",
+  "d5b0f8beb182",
+  "15ada349153e",
+  "f1d2ea28aa33",
+  "05bf141c6636",
+  "5d17e488d0ac",
+  "53ebc36666a0",
+  "e9be774a39d0",
+  "25058a968709",
+  "eff067bc6c4b",
+  "5f1f74342fc6",
+  "50c34738f2bc",
+  "d578762c6570",
+  "9c65374760fe",
+  "2adc2415d1c3",
+  "795c91b04207",
+  "996891bc3bc0",
+  "176462843765",
+  "858b0a1ef8ce",
+  "754256283315",
+  "48edbcea2fce",
+  "4b6dae290257",
+  "9b89a5fb8c4a",
+  "e9e7b99a78bb",
+  "433d89c64cf8",
+  "263d87c84bea",
+  "86c7ed294a7c",
+  "d4fbd96e38b3",
+  "33086727f8ab",
+  "3b3f7095211b",
+  "7945965bfaaf",
+  "b48bb6b42bdd",
+  "c8dfa5d829b3",
+  "072197d2f8b7",
+  "a36aedad045f",
+  "1564aafa1b39",
+  "c16003ee6703",
+  "ff6793ed06b2",
+  "0b5a1bfef083",
+  "d9f50e2ee64b",
+  "95ce6c63b1f4",
+  "d3d7b5e418b0",
+  "5bc1d56d9012",
+  "b5b28e67c098",
+  "1c0e7ba0d62c",
+  "24975b20521c",
+  "36c13a63124d",
+  "3b29833d7b72",
+  "422a0fdc664b",
+  "1042afe6dc06",
+  "35e5453f80de"
  ],
  "points": [
+  {
+   "id": "594d7331b7",
+   "date": "2026-12-22",
+   "fact": "उत्तराखंड के सैनिक कल्याण स्वयंसेवकों का मानदेय ₹10,000 कर दिया गया",
+   "cat": "नियुक्ति",
+   "imp": 2,
+   "tag": "सैनिक कल्याण स्वयंसेवक मानदेय",
+   "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "refs": [
+    {
+     "title": "उत्तराखंड के 3 जिलों, J&K और लद्दाख में विदेशियों को लेनी होगी परमिशन, संरक्षित क्षेत्रों की नई सूची जारी",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2l5Nm5zMm9wTTRUMFZwZGhQMDVBb0pzdXBJVlF5TE1FRHQzZUZYSWlNc1cyM2ZsVEFxLXpMTVBPUnNsWXlCQjFpUEl6S1hXclZIak5MU3ZaS2tYcmxYMzFBS2hKd1FtdTVnZFZlb3pCN1QtUkVEc1JKMzVYazFSNmZ5YWQ1UkVrN2YzQndVUFcyTG91S3N6cXJSNWo0R1A1d0YweUN6VWR3U2hZaXlFTTUxaE9TcFAxOXVwS0JHVEV0cS1OZnl3T0lDZkxsUXZKWmV5MktUTzZrV0tnRW5PVnpscmVzQdIB6wFBVV95cUxQcE8wZ3VhMkc5YV94MDllUW5HRUxobHRFLTFTdE1JVWIxaDk3TXQybnBaYzZRSTd4SlZSc3A3WDJwYktCRVdmR0hPWWJ6bWp4MGNoQnE2Q0ZwQWlnU0dYbTRGY0E4OXdHa2NHVGdrbW9nNmxDaWpXMTI1dmxITVJHWEZxWlRjR2ZDZnZUTWd6MGhmNWdzVW5NcEdCMnNpS2dzM2k5dm1Eb1YyNG1wNTRjU1B1UE9hcDB6NE9jZ1NGOVFEZ0JtR3VFdUlqRlZ2bTl6bkt3TUJ4RFhnYk9wNWxNWVFvVkZsTHdjSzNv?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-22T18:46:47.851Z",
+   "details": [
+    {
+     "k": "पहला मानदेय",
+     "v": "₹8,000 प्रति माह"
+    },
+    {
+     "k": "कार्य",
+     "v": "सैनिक कल्याण विभाग उत्तराखंड सरकार का विभाग है जो सैनिकों और उनके परिवारों के कल्याण के लिये काम करता है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड के सैनिक कल्याण विभाग ने ब्लॉक प्रतिनिधियों (स्वयंसेवकों) का मानदेय 8,000 रुपये से बढ़ाकर 10,000 रुपये प्रति माह किया, जिससे उनका आर्थिक समर्थन बढ़ेगा।",
+   "quiz": {
+    "q": "सैनिक कल्याण विभाग के ब्लॉक प्रतिनिधियों का नया मानदेय कितना है?",
+    "a": "₹10,000 प्रति माह"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "pmitra21dec26",
    "date": "2026-12-21",
@@ -18367,5 +18463,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-22T03:59:07.337Z"
+ "updated": "2026-12-22T18:46:54.458Z"
 }
