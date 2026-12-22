@@ -2013,28 +2013,36 @@
   {
    "id": "594d7331b7",
    "date": "2026-12-22",
-   "fact": "उत्तराखंड के सैनिक कल्याण स्वयंसेवकों का मानदेय ₹10,000 कर दिया गया",
-   "cat": "नियुक्ति",
+   "fact": "राज्य सरकार ने सैनिक कल्याण विभाग के ब्लॉक (प्रखंड) प्रतिनिधियों का मासिक मानदेय ₹8,000 से बढ़ाकर ₹10,000 कर दिया। बढ़ोतरी तत्काल प्रभाव से लागू है।",
+   "cat": "योजना/नीति",
    "imp": 2,
-   "tag": "सैनिक कल्याण स्वयंसेवक मानदेय",
-   "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "tag": "सैनिक कल्याण ब्लॉक प्रतिनिधि मानदेय",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड के 3 जिलों, J&K और लद्दाख में विदेशियों को लेनी होगी परमिशन, संरक्षित क्षेत्रों की नई सूची जारी",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2l5Nm5zMm9wTTRUMFZwZGhQMDVBb0pzdXBJVlF5TE1FRHQzZUZYSWlNc1cyM2ZsVEFxLXpMTVBPUnNsWXlCQjFpUEl6S1hXclZIak5MU3ZaS2tYcmxYMzFBS2hKd1FtdTVnZFZlb3pCN1QtUkVEc1JKMzVYazFSNmZ5YWQ1UkVrN2YzQndVUFcyTG91S3N6cXJSNWo0R1A1d0YweUN6VWR3U2hZaXlFTTUxaE9TcFAxOXVwS0JHVEV0cS1OZnl3T0lDZkxsUXZKWmV5MktUTzZrV0tnRW5PVnpscmVzQdIB6wFBVV95cUxQcE8wZ3VhMkc5YV94MDllUW5HRUxobHRFLTFTdE1JVWIxaDk3TXQybnBaYzZRSTd4SlZSc3A3WDJwYktCRVdmR0hPWWJ6bWp4MGNoQnE2Q0ZwQWlnU0dYbTRGY0E4OXdHa2NHVGdrbW9nNmxDaWpXMTI1dmxITVJHWEZxWlRjR2ZDZnZUTWd6MGhmNWdzVW5NcEdCMnNpS2dzM2k5dm1Eb1YyNG1wNTRjU1B1UE9hcDB6NE9jZ1NGOVFEZ0JtR3VFdUlqRlZ2bTl6bkt3TUJ4RFhnYk9wNWxNWVFvVkZsTHdjSzNv?oc=5",
-     "source": "ETV Bharat"
+     "title": "उत्तराखंड ने सैनिक कल्याण स्वयंसेवकों का मानदेय बढ़ाकर 10 हजार रुपये प्रतिमाह किया",
+     "link": "https://hindi.theprint.in/india/uttarakhand-increased-the-honorarium-of-sainik-kalyan-volunteers-to-rs-10000-per-month/1100911/",
+     "source": "ThePrint हिंदी (भाषा)"
+    },
+    {
+     "title": "Ahead of Uttarakhand polls, Dhami Cabinet clears aid for women, hikes for teachers and others",
+     "link": "https://theprint.in/india/ahead-of-uttarakhand-polls-dhami-cabinet-clears-aid-for-women-hikes-for-teachers-and-others/3127593/",
+     "source": "ThePrint (PTI)"
     }
    ],
    "added": "2026-12-22T18:46:47.851Z",
    "details": [
     {
-     "k": "पहला मानदेय",
-     "v": "₹8,000 प्रति माह"
+     "k": "बढ़ोतरी",
+     "v": "₹2,000 प्रति माह, ₹8,000 से ₹10,000"
     },
     {
-     "k": "कार्य",
-     "v": "सैनिक कल्याण विभाग उत्तराखंड सरकार का विभाग है जो सैनिकों और उनके परिवारों के कल्याण के लिये काम करता है",
-     "t": "g"
+     "k": "ब्लॉक प्रतिनिधि का काम",
+     "v": "ब्लॉक स्तर पर सैनिकों, पूर्व सैनिकों और उनके आश्रितों के कल्याण कार्यों का समन्वय"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "15 दिसंबर 2026 की कैबिनेट बैठक में गौरव सेनानियों का मानदेय भी ₹8,000 से ₹10,000 किया गया था। सैनिक कल्याण मंत्री: गणेश जोशी"
     }
    ],
    "sum": "उत्तराखंड के सैनिक कल्याण विभाग ने ब्लॉक प्रतिनिधियों (स्वयंसेवकों) का मानदेय 8,000 रुपये से बढ़ाकर 10,000 रुपये प्रति माह किया, जिससे उनका आर्थिक समर्थन बढ़ेगा।",
@@ -18461,7 +18469,88 @@
     "a": "93.46"
    },
    "depth": "article"
+  },
+  {
+   "id": "pap22dec26",
+   "date": "2026-12-22",
+   "fact": "केंद्रीय गृह मंत्रालय ने आप्रवास और विदेशी (द्वितीय संशोधन) आदेश, 2026 जारी कर संरक्षित क्षेत्रों की नई गाँव-वार सूची लागू की। उत्तराखंड में उत्तरकाशी, पिथौरागढ़ और चमोली के गाँव शामिल हैं।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "संरक्षित क्षेत्र परमिट (PAP)",
+   "model": "manual-review",
+   "details": [
+    {
+     "k": "क्या बदला",
+     "v": "अब इनर लाइन और अंतरराष्ट्रीय सीमा के बीच के पूरे क्षेत्र की जगह गाँव-वार सूची है। आदेश 22 दिसंबर 2026 से तुरंत लागू"
+    },
+    {
+     "k": "दायरा",
+     "v": "जम्मू-कश्मीर के 13 ज़िले, लद्दाख के 4 सेक्टर और उत्तराखंड के 3 ज़िले"
+    },
+    {
+     "k": "विदेशियों के लिए",
+     "v": "इन क्षेत्रों में जाने के लिए संरक्षित क्षेत्र परमिट (PAP) या प्रतिबंधित क्षेत्र परमिट (RAP) ज़रूरी; e-FRRO पोर्टल से आवेदन"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "यह आदेश आप्रवास और विदेशी आदेश, 2025 की तीसरी अनुसूची को बदलता है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Centre Revises Protected Areas for Foreigners in J&K, Ladakh, Uttarakhand",
+     "link": "https://thechenabtimes.com/2026/12/22/centre-revises-protected-area-regulations-for-foreign-nationals-in-jammu-and-kashmir-ladakh-uttarakhand/",
+     "source": "The Chenab Times"
+    },
+    {
+     "title": "Centre Revises Protected Area List for Foreigners in J&K, Ladakh and Uttarakhand",
+     "link": "https://english.gujaratsamachar.com/news/national/centre-revises-protected-area-list-for-foreigners-in-jandk-ladakh-and-uttarakhand-allows-visits-to-9-buddhist-monasteries-59221843313",
+     "source": "Gujarat Samachar"
+    }
+   ],
+   "added": "2026-12-22T19:42:36.000Z"
+  },
+  {
+   "id": "rajaji22dec26",
+   "date": "2026-12-22",
+   "fact": "वन विभाग हरिद्वार कुंभ 2027 के बाद कॉर्बेट टाइगर रिज़र्व से पाँच और बाघ राजाजी टाइगर रिज़र्व के पश्चिमी भाग में लाएगा। यह बाघ पुनर्स्थापना का दूसरा चरण होगा।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "राजाजी बाघ स्थानांतरण चरण-2",
+   "model": "manual-review",
+   "details": [
+    {
+     "k": "चरण-1",
+     "v": "2020 से 2025 के बीच कॉर्बेट से पाँच बाघ (दो नर, तीन मादा) राजाजी के पश्चिमी भाग में लाए गए। NTCA ने 2016 में इसकी मंज़ूरी दी थी"
+    },
+    {
+     "k": "चरण-2",
+     "v": "पाँच और बाघ (तीन बाघिन, दो नर) लाने की योजना, कुंभ 2027 के बाद"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "राजाजी टाइगर रिज़र्व विश्व में बाघों के प्राकृतिक क्षेत्र की सबसे पश्चिमी सीमा है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Uttarakhand foresters to translocate five new bigcats in Rajaji after Kumbh 2027",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ3FGRU1iNHN4U3RmbDhXeVpoZjBtRkxYMTdKLUhZX1VNVmVhaEpPNm9MWHRlaWdYa3RnSTlaQUVpTmdpcDAxdGdSbVhrY1ZtT3NnUl8xNDljYlNOX1lZcC1OdGFiblhCbU8zT1U2bEtYYnRtelRkSjcxMmF3TzE4X05TRm40NnVwT2MyblUxREQ3U0syTG51ZU80ZUkyWG5tVHlVZk05V2U0R3NJQkhDb3FLa0FZYmlRaHVPUzJlMDM2VnEzS0xwLW9zZ9IB0AFBVV95cUxNd0w1SDI1aFk4MjJ1bC16dmNGOGdhaDFTTmF4MVBXT2h1cEZHdHhGb1BaQnpHaUw0N3BGVEFlcjhiSElRanpYYS1NNHNnbGx0TVNMYmp3aHQ1bkFNdldUWFBNTEFKakJKTlVuRnJIYWxmaVRxelJ3d2NIU0pPSlpXaDZJUTZjZlREMXZDc1JZRlpyQ3Y0LTNIb2l5THNTZV9kdGFGTXZpVDBIOHllSFNzSVZXVmR6UFdhY2hSY3dEb0pWOWo5ZHpPa0s0Y3BzeGFk?oc=5",
+     "source": "The Statesman"
+    },
+    {
+     "title": "5 more tigers to be relocated from Corbett to Rajaji in second phase",
+     "link": "https://indianmasterminds.com/news/5-more-tigers-to-be-relocated-from-corbett-to-rajaji-in-second-phase-of-conservation-plan-all-details-mentioned-here-120569/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Restoring the roar",
+     "link": "https://wwfindia.org/news_facts/feature_stories/restoring_the_roar",
+     "source": "WWF India"
+    }
+   ],
+   "added": "2026-12-22T19:42:36.000Z"
   }
  ],
- "updated": "2026-12-22T18:46:54.458Z"
+ "updated": "2026-12-22T19:42:36.000Z"
 }
