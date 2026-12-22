@@ -2007,9 +2007,51 @@
   "3b29833d7b72",
   "422a0fdc664b",
   "1042afe6dc06",
-  "35e5453f80de"
+  "35e5453f80de",
+  "5f3874ad6897",
+  "f22164f314c1"
  ],
  "points": [
+  {
+   "id": "pap22dec26",
+   "date": "2026-12-22",
+   "fact": "केंद्रीय गृह मंत्रालय ने आप्रवास और विदेशी (द्वितीय संशोधन) आदेश, 2026 जारी कर संरक्षित क्षेत्रों की नई गाँव-वार सूची लागू की। उत्तराखंड में उत्तरकाशी, पिथौरागढ़ और चमोली के गाँव शामिल हैं।",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "संरक्षित क्षेत्र परमिट (PAP)",
+   "model": "manual-review",
+   "details": [
+    {
+     "k": "क्या बदला",
+     "v": "अब इनर लाइन और अंतरराष्ट्रीय सीमा के बीच के पूरे क्षेत्र की जगह गाँव-वार सूची है। आदेश 22 दिसंबर 2026 से तुरंत लागू"
+    },
+    {
+     "k": "दायरा",
+     "v": "जम्मू-कश्मीर के 13 ज़िले, लद्दाख के 4 सेक्टर और उत्तराखंड के 3 ज़िले"
+    },
+    {
+     "k": "विदेशियों के लिए",
+     "v": "इन क्षेत्रों में जाने के लिए संरक्षित क्षेत्र परमिट (PAP) या प्रतिबंधित क्षेत्र परमिट (RAP) ज़रूरी; e-FRRO पोर्टल से आवेदन"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "यह आदेश आप्रवास और विदेशी आदेश, 2025 की तीसरी अनुसूची को बदलता है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Centre Revises Protected Areas for Foreigners in J&K, Ladakh, Uttarakhand",
+     "link": "https://thechenabtimes.com/2026/12/22/centre-revises-protected-area-regulations-for-foreign-nationals-in-jammu-and-kashmir-ladakh-uttarakhand/",
+     "source": "The Chenab Times"
+    },
+    {
+     "title": "Centre Revises Protected Area List for Foreigners in J&K, Ladakh and Uttarakhand",
+     "link": "https://english.gujaratsamachar.com/news/national/centre-revises-protected-area-list-for-foreigners-in-jandk-ladakh-and-uttarakhand-allows-visits-to-9-buddhist-monasteries-59221843313",
+     "source": "Gujarat Samachar"
+    }
+   ],
+   "added": "2026-12-22T19:42:36.000Z"
+  },
   {
    "id": "594d7331b7",
    "date": "2026-12-22",
@@ -2051,6 +2093,47 @@
     "a": "₹10,000 प्रति माह"
    },
    "depth": "headlines"
+  },
+  {
+   "id": "rajaji22dec26",
+   "date": "2026-12-22",
+   "fact": "वन विभाग हरिद्वार कुंभ 2027 के बाद कॉर्बेट टाइगर रिज़र्व से पाँच और बाघ राजाजी टाइगर रिज़र्व के पश्चिमी भाग में लाएगा। यह बाघ पुनर्स्थापना का दूसरा चरण होगा।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "राजाजी बाघ स्थानांतरण चरण-2",
+   "model": "manual-review",
+   "details": [
+    {
+     "k": "चरण-1",
+     "v": "2020 से 2025 के बीच कॉर्बेट से पाँच बाघ (दो नर, तीन मादा) राजाजी के पश्चिमी भाग में लाए गए। NTCA ने 2016 में इसकी मंज़ूरी दी थी"
+    },
+    {
+     "k": "चरण-2",
+     "v": "पाँच और बाघ (तीन बाघिन, दो नर) लाने की योजना, कुंभ 2027 के बाद"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "राजाजी टाइगर रिज़र्व विश्व में बाघों के प्राकृतिक क्षेत्र की सबसे पश्चिमी सीमा है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Uttarakhand foresters to translocate five new bigcats in Rajaji after Kumbh 2027",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ3FGRU1iNHN4U3RmbDhXeVpoZjBtRkxYMTdKLUhZX1VNVmVhaEpPNm9MWHRlaWdYa3RnSTlaQUVpTmdpcDAxdGdSbVhrY1ZtT3NnUl8xNDljYlNOX1lZcC1OdGFiblhCbU8zT1U2bEtYYnRtelRkSjcxMmF3TzE4X05TRm40NnVwT2MyblUxREQ3U0syTG51ZU80ZUkyWG5tVHlVZk05V2U0R3NJQkhDb3FLa0FZYmlRaHVPUzJlMDM2VnEzS0xwLW9zZ9IB0AFBVV95cUxNd0w1SDI1aFk4MjJ1bC16dmNGOGdhaDFTTmF4MVBXT2h1cEZHdHhGb1BaQnpHaUw0N3BGVEFlcjhiSElRanpYYS1NNHNnbGx0TVNMYmp3aHQ1bkFNdldUWFBNTEFKakJKTlVuRnJIYWxmaVRxelJ3d2NIU0pPSlpXaDZJUTZjZlREMXZDc1JZRlpyQ3Y0LTNIb2l5THNTZV9kdGFGTXZpVDBIOHllSFNzSVZXVmR6UFdhY2hSY3dEb0pWOWo5ZHpPa0s0Y3BzeGFk?oc=5",
+     "source": "The Statesman"
+    },
+    {
+     "title": "5 more tigers to be relocated from Corbett to Rajaji in second phase",
+     "link": "https://indianmasterminds.com/news/5-more-tigers-to-be-relocated-from-corbett-to-rajaji-in-second-phase-of-conservation-plan-all-details-mentioned-here-120569/",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "Restoring the roar",
+     "link": "https://wwfindia.org/news_facts/feature_stories/restoring_the_roar",
+     "source": "WWF India"
+    }
+   ],
+   "added": "2026-12-22T19:42:36.000Z"
   },
   {
    "id": "pmitra21dec26",
@@ -18469,88 +18552,7 @@
     "a": "93.46"
    },
    "depth": "article"
-  },
-  {
-   "id": "pap22dec26",
-   "date": "2026-12-22",
-   "fact": "केंद्रीय गृह मंत्रालय ने आप्रवास और विदेशी (द्वितीय संशोधन) आदेश, 2026 जारी कर संरक्षित क्षेत्रों की नई गाँव-वार सूची लागू की। उत्तराखंड में उत्तरकाशी, पिथौरागढ़ और चमोली के गाँव शामिल हैं।",
-   "cat": "प्रशासन",
-   "imp": 3,
-   "tag": "संरक्षित क्षेत्र परमिट (PAP)",
-   "model": "manual-review",
-   "details": [
-    {
-     "k": "क्या बदला",
-     "v": "अब इनर लाइन और अंतरराष्ट्रीय सीमा के बीच के पूरे क्षेत्र की जगह गाँव-वार सूची है। आदेश 22 दिसंबर 2026 से तुरंत लागू"
-    },
-    {
-     "k": "दायरा",
-     "v": "जम्मू-कश्मीर के 13 ज़िले, लद्दाख के 4 सेक्टर और उत्तराखंड के 3 ज़िले"
-    },
-    {
-     "k": "विदेशियों के लिए",
-     "v": "इन क्षेत्रों में जाने के लिए संरक्षित क्षेत्र परमिट (PAP) या प्रतिबंधित क्षेत्र परमिट (RAP) ज़रूरी; e-FRRO पोर्टल से आवेदन"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "यह आदेश आप्रवास और विदेशी आदेश, 2025 की तीसरी अनुसूची को बदलता है"
-    }
-   ],
-   "refs": [
-    {
-     "title": "Centre Revises Protected Areas for Foreigners in J&K, Ladakh, Uttarakhand",
-     "link": "https://thechenabtimes.com/2026/12/22/centre-revises-protected-area-regulations-for-foreign-nationals-in-jammu-and-kashmir-ladakh-uttarakhand/",
-     "source": "The Chenab Times"
-    },
-    {
-     "title": "Centre Revises Protected Area List for Foreigners in J&K, Ladakh and Uttarakhand",
-     "link": "https://english.gujaratsamachar.com/news/national/centre-revises-protected-area-list-for-foreigners-in-jandk-ladakh-and-uttarakhand-allows-visits-to-9-buddhist-monasteries-59221843313",
-     "source": "Gujarat Samachar"
-    }
-   ],
-   "added": "2026-12-22T19:42:36.000Z"
-  },
-  {
-   "id": "rajaji22dec26",
-   "date": "2026-12-22",
-   "fact": "वन विभाग हरिद्वार कुंभ 2027 के बाद कॉर्बेट टाइगर रिज़र्व से पाँच और बाघ राजाजी टाइगर रिज़र्व के पश्चिमी भाग में लाएगा। यह बाघ पुनर्स्थापना का दूसरा चरण होगा।",
-   "cat": "पर्यावरण",
-   "imp": 2,
-   "tag": "राजाजी बाघ स्थानांतरण चरण-2",
-   "model": "manual-review",
-   "details": [
-    {
-     "k": "चरण-1",
-     "v": "2020 से 2025 के बीच कॉर्बेट से पाँच बाघ (दो नर, तीन मादा) राजाजी के पश्चिमी भाग में लाए गए। NTCA ने 2016 में इसकी मंज़ूरी दी थी"
-    },
-    {
-     "k": "चरण-2",
-     "v": "पाँच और बाघ (तीन बाघिन, दो नर) लाने की योजना, कुंभ 2027 के बाद"
-    },
-    {
-     "k": "पृष्ठभूमि",
-     "v": "राजाजी टाइगर रिज़र्व विश्व में बाघों के प्राकृतिक क्षेत्र की सबसे पश्चिमी सीमा है"
-    }
-   ],
-   "refs": [
-    {
-     "title": "Uttarakhand foresters to translocate five new bigcats in Rajaji after Kumbh 2027",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ3FGRU1iNHN4U3RmbDhXeVpoZjBtRkxYMTdKLUhZX1VNVmVhaEpPNm9MWHRlaWdYa3RnSTlaQUVpTmdpcDAxdGdSbVhrY1ZtT3NnUl8xNDljYlNOX1lZcC1OdGFiblhCbU8zT1U2bEtYYnRtelRkSjcxMmF3TzE4X05TRm40NnVwT2MyblUxREQ3U0syTG51ZU80ZUkyWG5tVHlVZk05V2U0R3NJQkhDb3FLa0FZYmlRaHVPUzJlMDM2VnEzS0xwLW9zZ9IB0AFBVV95cUxNd0w1SDI1aFk4MjJ1bC16dmNGOGdhaDFTTmF4MVBXT2h1cEZHdHhGb1BaQnpHaUw0N3BGVEFlcjhiSElRanpYYS1NNHNnbGx0TVNMYmp3aHQ1bkFNdldUWFBNTEFKakJKTlVuRnJIYWxmaVRxelJ3d2NIU0pPSlpXaDZJUTZjZlREMXZDc1JZRlpyQ3Y0LTNIb2l5THNTZV9kdGFGTXZpVDBIOHllSFNzSVZXVmR6UFdhY2hSY3dEb0pWOWo5ZHpPa0s0Y3BzeGFk?oc=5",
-     "source": "The Statesman"
-    },
-    {
-     "title": "5 more tigers to be relocated from Corbett to Rajaji in second phase",
-     "link": "https://indianmasterminds.com/news/5-more-tigers-to-be-relocated-from-corbett-to-rajaji-in-second-phase-of-conservation-plan-all-details-mentioned-here-120569/",
-     "source": "Indian Masterminds"
-    },
-    {
-     "title": "Restoring the roar",
-     "link": "https://wwfindia.org/news_facts/feature_stories/restoring_the_roar",
-     "source": "WWF India"
-    }
-   ],
-   "added": "2026-12-22T19:42:36.000Z"
   }
  ],
- "updated": "2026-12-22T19:42:36.000Z"
+ "updated": "2026-12-22T23:28:09.515Z"
 }
