@@ -1,5 +1,6 @@
 ---
 import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import Figure from '../../components/Figure.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
 import Cloudburst from '../../components/geo/diagrams/Cloudburst.astro';
 import DMCycle from '../../components/geo/diagrams/DMCycle.astro';
@@ -60,6 +61,7 @@ const sources = [
   { label: 'ब्रिटैनिका: चिपको आंदोलन, दशोली ग्राम स्वराज्य संघ (1964)', url: 'https://www.britannica.com/topic/Chipko-movement' },
   { label: 'नैनीताल समाचार या डाउन टु अर्थ, कल्याण सिंह रावत और मैती आंदोलन (1995, ग्वालदम)', url: 'https://nainitalsamachar.org/kaun-hai-kalyan-singh-rawat/' },
   { label: 'द ट्रिब्यून: रक्षासूत्र आंदोलन (1994 से)', url: 'https://m.tribuneindia.com/news/archive/features/raksha-sutra-carries-forward-tree-conservation-legacy-89551' },
+  { label: 'चित्र: Wikimedia Commons: Vaibhav78545 (CC BY-SA 4.0), Ministry of Defence, Government of India (GODL-India)' },
 ];
 
 const H = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg/${w}px-Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg`;
@@ -88,7 +90,7 @@ const timeline: [string, string, string, string][] = [
   image={H(1280)} heroSrcset={`${H(500)} 500w, ${H(960)} 960w, ${H(1280)} 1280w`}
   imageAlt="केदारनाथ घाटी के गौरीकुंड में 2013 की आपदा के बाद सशस्त्र बलों का बचाव और राहत अभियान"
   heroCredit={{ text: 'गौरीकुंड (केदारनाथ घाटी) में बचाव अभियान, 2013: रक्षा मंत्रालय, भारत सरकार, GODL-India, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Rescue_and_relief_operations_by_Armed_forces,_at_Gauri_Kund,_in_Kedarnath_valley,_Uttarakhand.jpg' }}
-  published="2026-11-29" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-29" updated="2026-12-23" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">पहाड़ हमें पानी, जंगल और रोज़ी देते हैं, पर वे "जवान" और बेचैन भी हैं। इस अध्याय में हम समझेंगे कि उत्तराखंड में आपदाएँ बार-बार क्यों आती हैं, सरकार उनसे कैसे निपटती है, और पहाड़ के लोगों ने अपने जंगल-पानी बचाने के लिए कौन-से आंदोलन किए।</p>
@@ -109,6 +111,7 @@ const timeline: [string, string, string, string][] = [
 
 <section id="bhuskhalan">
   <h2>भूस्खलन और भू-धँसाव</h2>
+  <Figure file="d/dc/Joshimath_Snow.jpg" alt="बर्फ़ से ढका जोशीमठ नगर" caption="जोशीमठ (चमोली): पुराने भूस्खलन के मलबे पर बसा नगर, जहाँ जनवरी 2023 में भू-धँसाव से घरों में दरारें आईं।" author="Vaibhav78545" license="CC BY-SA 4.0" w={960} />
   <p><b>भूस्खलन</b> का अर्थ है गुरुत्व के कारण ढाल से मिट्टी, चट्टान या मलबे का नीचे खिसकना। पहाड़ में हर बरसात सड़कों के "बंद" होने की ख़बरें इसी की होती हैं।</p>
   <div class="table-wrap"><table>
     <thead><tr><th>तथ्य</th><th>विवरण</th></tr></thead>
@@ -132,6 +135,7 @@ const timeline: [string, string, string, string][] = [
     <li>कारणों पर चर्चा: कमज़ोर ज़मीन, जल-निकासी की कमी, बढ़ता निर्माण और भूमिगत जल का रिसाव।</li>
   </ul>
   <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>सिलक्यारा (2023) प्राकृतिक नहीं, <b>मानव-जनित</b> आपदा का उदाहरण है: निर्माणाधीन सुरंग में लगभग 60 मीटर हिस्से में मलबा गिरा, 41 श्रमिक फँसे और 17वें दिन "रैट-होल" खनिकों ने हाथ से खुदाई कर रास्ता बनाया।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>भूस्खलन</b> यानी ढलान से नीचे खिसकना, <b>भू-धँसाव</b> यानी ज़मीन का अपनी जगह पर नीचे बैठना। जोशीमठ में दूसरा हुआ, घरों में दरारें आईं।</div>
 </section>
 
 <section id="bhukamp">
@@ -152,6 +156,7 @@ const timeline: [string, string, string, string][] = [
     <li>दोनों भूकंपों के परिमाण (6.6 और 6.8) अलग-अलग स्रोतों में आपस में बदलकर लिखे मिलते हैं, इसलिए परीक्षा में तिथि और स्थान ज़्यादा भरोसेमंद हैं।</li>
     <li>वैज्ञानिक मानते हैं कि मध्य हिमालय में लगभग 200 वर्षों से कोई बहुत बड़ा भूकंप नहीं आया, इसलिए यहाँ ऊर्जा जमा है ("भूकंपीय अंतराल")। (विस्तार: <a href="/geography/himalaya-formation-geology/">अध्याय 2</a>)</li>
   </ul>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>उत्तराखंड के भूकंप ज़ोन: पहाड़ का बड़ा हिस्सा सबसे ख़तरनाक ज़ोनों में। नियम एक लाइन में, <b>ज़ोन नंबर जितना बड़ा, ख़तरा उतना बड़ा</b>।</div>
 </section>
 
 <section id="badal">
@@ -195,10 +200,12 @@ const timeline: [string, string, string, string][] = [
     <li>गृह मंत्रालय के अनुसार कुल <b>204 लापता</b>, अधिकांश परियोजना-श्रमिक।</li>
     <li>पहले इसे "ग्लेशियर फटना" कहा गया, पर वैज्ञानिक अध्ययन (Science, 2021) ने इसे <b>चट्टान-बर्फ़ हिमस्खलन</b> बताया, यह अंतर ट्रिक प्रश्न बन सकता है।</li>
   </ul>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>तीन शब्द, तीन फ़र्क़: <b>बादल फटना</b> यानी आसमान से बहुत पानी, <b>फ़्लैश फ़्लड</b> यानी नदी में अचानक बाढ़, <b>GLOF</b> यानी हिमनद की झील का टूटना। पहला कारण, दूसरा नतीजा, तीसरा ऊपर से आई आफ़त।</div>
 </section>
 
 <section id="samayrekha">
   <h2>उत्तराखंड की बड़ी आपदाएँ: समयरेखा</h2>
+  <Figure file="5/58/The_Indian_Air_Force_personnel_unloading_relief_materials_from_a_chopper_during_their_flood_relief_operations%2C_at_Guptakashi_near_flood-hit_Kedarnath%2C_in_Uttarakhand.jpg" alt="2013 की आपदा में गुप्तकाशी में हेलीकॉप्टर से राहत सामग्री उतारते वायुसेना के जवान" caption="जून 2013: केदारनाथ आपदा के बाद गुप्तकाशी में वायुसेना का राहत अभियान, देश के सबसे बड़े हवाई बचाव अभियानों में।" author="Ministry of Defence, Government of India" license="GODL-India" w={960} />
   <ol class="dtl">
     {timeline.map(([y, t, w, tag]) => (
       <li><span class="y">{y}</span><div><b>{t}</b> <em>{tag}</em><p>{w}</p></div></li>
@@ -226,6 +233,7 @@ const timeline: [string, string, string, string][] = [
     <li>राज्य का अपना पुराना कानून: <b>उत्तरांचल आपदा न्यूनीकरण, प्रबंधन एवं निवारण अधिनियम, 2005</b>।</li>
     <li><b>उत्तराखंड राज्य आपदा प्रबंधन योजना</b> (2020): हर विभाग और हर ज़िले की अलग योजना।</li>
   </ul>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>अध्यक्ष कौन, तीन स्तर: <b>NDMA</b> के प्रधानमंत्री, <b>SDMA</b> के मुख्यमंत्री, <b>DDMA</b> के ज़िलाधिकारी। यानी देश, राज्य, ज़िला, तीनों के मुखिया।</div>
 </section>
 
 <section id="jal">
@@ -243,6 +251,7 @@ const timeline: [string, string, string, string][] = [
   </ul>
   <div class="box-hist"><strong><span class="tag hist">आंदोलन से जुड़ाव</span></strong>पौड़ी के उफरैंखाल में सच्चिदानंद भारती के <b>पानी राखो आंदोलन</b> ने हज़ारों खाल-चाल बनवाकर सूखी धारा को फिर बहाया, यह जलागम प्रबंधन का सबसे प्रसिद्ध लोक-उदाहरण है।</div>
   <p><b>दूरस्थ क्षेत्रों की समस्याएँ</b> (पाठ्यक्रम का भाग): सीमांत गाँवों तक सड़क, बिजली, संचार और स्वास्थ्य सेवा पहुँचाना कठिन। आपदा में संपर्क कटना। इसी से पलायन बढ़ता है: विस्तार अगले अध्याय <a href="/geography/population-settlement/">जनसंख्या और पलायन</a> में।</p>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>पहाड़ के पारंपरिक जल-स्रोत: <b>नौला</b> यानी पत्थर से बना छोटा कुंड, <b>धारा</b> यानी पत्थर की नाली से बहता पानी, <b>खाल-चाल</b> यानी बारिश रोकने वाले छोटे गड्ढे।</div>
 </section>
 
 <section id="andolan">
@@ -272,6 +281,7 @@ const timeline: [string, string, string, string][] = [
     <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tehri_Dam_India.jpg/960px-Tehri_Dam_India.jpg" alt="भागीरथी नदी पर बना टिहरी बाँध और उसकी झील" width="960" height="611" loading="lazy" referrerpolicy="no-referrer" />
     <figcaption>टिहरी बाँध (भागीरथी): विकास बनाम विस्थापन और भूकंपीय सुरक्षा की बहस का प्रतीक।<span class="cr">चित्र: <a href="https://commons.wikimedia.org/wiki/File:Tehri_Dam_India.jpg" target="_blank" rel="noopener nofollow">Dr Vikramjit Kakati, CC BY-SA 4.0, Wikimedia Commons</a></span></figcaption>
   </figure>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>आंदोलन और नेता की जोड़ियाँ: <b>चिपको</b> में गौरा देवी (रैणी 1974), <b>मैती</b> में कल्याण सिंह रावत, <b>बीज बचाओ</b> में विजय जड़धारी। चिपको यानी चिपक जाना, पेड़ से लिपटकर उसे बचाना।</div>
 </section>
 
 <section id="samajik">

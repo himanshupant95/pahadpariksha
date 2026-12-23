@@ -1,5 +1,6 @@
 ---
 import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import Figure from '../../components/Figure.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
 import Quiz from '../../components/Quiz.astro';
 import questions from '../../data/quizzes/geo-population.json';
@@ -69,6 +70,7 @@ const sources = [
   { label: 'Garhwal Post: उत्तराखंड: मकान सूचीकरण 25 अप्रैल से 24 मई 2026। हिमाच्छादित 131 गाँव, 3 कस्बे', url: 'https://garhwalpost.in/?p=103332' },
   { label: 'लोक भवन उत्तराखंड (10.4.2026): राज्यपाल द्वारा स्व-गणना से जनगणना की शुरुआत', url: 'https://governoruk.gov.in/10-04-2026-the-process-of-census-2027-in-uttarakhand-was-formally-launched-today-april-10-2026-by-the-governor-through-self-enumeration-at-lok-bhavan/' },
   { label: 'डेक्कन हेराल्ड: जनगणना 2027: मकान सूचीकरण 1 अप्रैल से 30 सितंबर 2026', url: 'https://www.deccanherald.com/amp/story/india%2Fhouselisting-first-phase-of-census-2027-to-take-place-between-april-september-ministry-of-home-affairs-3854508' },
+  { label: 'चित्र: Wikimedia Commons: Sachinbauriyan (CC BY-SA 4.0)' },
 ];
 
 const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Vacant_houses_in_the_Pauri_district.jpg`;
@@ -81,7 +83,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
   image={H(1280)}
   imageAlt="पौड़ी गढ़वाल के एक पलायन-प्रभावित गाँव में ख़ाली पड़े पत्थर के मकान"
   heroCredit={{ text: 'पौड़ी ज़िले के ख़ाली मकान: Migration scholar, CC0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Vacant_houses_in_the_Pauri_district.jpg' }}
-  published="2026-11-29" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-29" updated="2026-12-23" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">उत्तराखंड की जनसंख्या की कहानी एक वाक्य में: लोग पहाड़ से उतरकर मैदान और शहरों की ओर जा रहे हैं। इस अध्याय में हम आँकड़ों, चित्रों और कारणों के साथ समझेंगे कि ऐसा क्यों है और इसका असर क्या है।</p>
@@ -114,6 +116,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
 
 <section id="aankde">
   <h2>जनगणना 2011: मुख्य आँकड़े</h2>
+  <div class="talk"><div><p>2011 की जनगणना में उत्तराखंड की आबादी लगभग एक करोड़ थी। पर असली कहानी आँकड़ों के अंदर है। ज़्यादातर लोग चार मैदानी ज़िलों में रहते हैं, और कई पहाड़ी ज़िलों की आबादी बढ़ने के बजाय घटी है।</p></div></div>
   <div class="stat-grid">
     <div><b>1,00,86,292</b><span>कुल जनसंख्या (देश का लगभग 0.83%)</span></div>
     <div><b>18.81%</b><span>दशकीय वृद्धि 2001-11 (पिछले दशक 19.20%)</span></div>
@@ -126,6 +129,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
   </div>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>राज्य का कुल लिंगानुपात (963) ऊँचा दिखता है, पर <b>शिशु लिंगानुपात 908 से गिरकर 890</b> हो गया, यह चिंता का संकेत है। कुल लिंगानुपात पहाड़ में ऊँचा इसलिए भी है क्योंकि वहाँ से पुरुष रोज़गार के लिए बाहर गए हैं, यानी यह हमेशा "अच्छी ख़बर" नहीं।</div>
   <p class="muted">जनजातियाँ (थारू, जौनसारी, बुक्सा, भोटिया, राजी) का विस्तार: <a href="/gk/uttarakhand-sanskriti-janjatiyan/">संस्कृति और जनजातियाँ</a>।</p>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>चार ख़ास अंक: आबादी लगभग <b>1 करोड़</b>, घनत्व <b>189</b>, लिंगानुपात <b>963</b>, साक्षरता लगभग <b>79</b> प्रतिशत। लिंगानुपात देश (940) से बेहतर।</div>
 </section>
 
 <section id="vitaran">
@@ -151,6 +155,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
 
 <section id="vriddhi">
   <h2>वृद्धि दर: जहाँ आबादी घटी</h2>
+  <div class="talk"><div><p>जब किसी ज़िले की आबादी दस साल में घट जाए, तो समझिए कि लोग वहाँ से जा रहे हैं। 2001 से 2011 के बीच अल्मोड़ा और पौड़ी, दोनों की आबादी घटी। जबकि मैदानी ज़िलों में आबादी 30 प्रतिशत से भी ज़्यादा बढ़ी।</p></div></div>
   <p>दशकीय वृद्धि दर का अर्थ है 10 साल में आबादी कितने प्रतिशत बढ़ी। राज्य की वृद्धि 18.81% रही, पर अंदर की तस्वीर बिल्कुल अलग है:</p>
   <figure class="diagram">
     <svg viewBox={`0 0 ${BW} ${byGr.length * 30 + 50}`} role="img" aria-labelledby="gr-t"><title id="gr-t">2001 से 2011 की दशकीय वृद्धि दर: ऊधम सिंह नगर, देहरादून, हरिद्वार में 30 प्रतिशत से अधिक, जबकि पौड़ी और अल्मोड़ा में ऋणात्मक</title>
@@ -172,6 +177,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
     <figcaption>लाल पट्टियाँ: <b>पौड़ी (−1.41%)</b> और <b>अल्मोड़ा (−1.28%)</b>: 2001 से 2011 के बीच आबादी घटी। ऊपर: ऊधम सिंह नगर, देहरादून, हरिद्वार में 30% से अधिक वृद्धि।<span class="cr">चित्र: पहाड़ परीक्षा, आँकड़े: जनगणना 2011, तालिका A-2</span></figcaption>
   </figure>
   <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>"किस ज़िले की दशकीय वृद्धि दर ऋणात्मक रही?", <b>पौड़ी और अल्मोड़ा</b>। सबसे अधिक वृद्धि: <b>ऊधम सिंह नगर (33.45%)</b>। यह पलायन का सबसे ठोस आँकड़ा है जो जनगणना से मिलता है।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>आबादी घटने वाले दो ज़िले: <b>अ-पौ</b>, यानी अल्मोड़ा और पौड़ी। दोनों पुराने, दोनों पहाड़ के बड़े ज़िले।</div>
 </section>
 
 <section id="ghanatva">
@@ -187,10 +193,12 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
   </table></div>
   <p class="muted">घनत्व यहाँ जनसंख्या ÷ क्षेत्रफल से निकाला गया है, इसलिए कुछ पुस्तकों से 1-3 अंक का अंतर हो सकता है। क्रम वही रहता है। पूरी तालिका: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>।</p>
   <div class="box-myth"><strong><span class="tag myth">पैटर्न पहचानिए</span></strong>जिन पहाड़ी ज़िलों (अल्मोड़ा, पौड़ी, रुद्रप्रयाग, बागेश्वर) में लिंगानुपात 1,000 से ऊपर है, वहीं से पुरुषों का पलायन सबसे अधिक है। और जहाँ लिंगानुपात सबसे कम है (हरिद्वार), वहाँ बाहर से काम करने आए पुरुष अधिक हैं।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>घनत्व में सबसे ज़्यादा <b>हरिद्वार</b>, सबसे कम <b>उत्तरकाशी</b>। लिंगानुपात में सबसे अच्छा <b>अल्मोड़ा</b>, सबसे कम <b>हरिद्वार</b>। यानी हरिद्वार भीड़ में आगे, बेटियों में पीछे।</div>
 </section>
 
 <section id="bastiyan">
   <h2>बस्तियाँ और नगरीकरण</h2>
+  <Figure file="9/97/Almora%2C_Uttarakhand.jpg" alt="पहाड़ी कटक पर बसा अल्मोड़ा नगर" caption="अल्मोड़ा: घोड़े की काठी जैसी कटक पर बसा पहाड़ी नगर। पहाड़ में कस्बे अक्सर कटक, धूप वाली ढलान या नदी-संगम पर बसते हैं।" author="Sachinbauriyan" license="CC BY-SA 4.0" w={960} />
   <ul>
     <li><b>ग्रामीण राज्य:</b> लगभग 70% लोग गाँवों में रहते हैं। पहाड़ के गाँव छोटे और बिखरे हुए हैं, अक्सर धूप वाली (दक्षिणमुखी) ढलान, पानी के स्रोत और खेतों के पास।</li>
     <li><b>बस्तियों के प्रकार:</b> पहाड़ में <b>बिखरी या पुरवा बस्तियाँ</b> (कुछ घरों के झुंड "तोक"), घाटियों और मैदानों में <b>सघन बस्तियाँ</b>। नदी-घाटी और सड़क के किनारे "रेखीय" बाज़ार बस्तियाँ।</li>
@@ -201,6 +209,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
 
 <section id="palayan">
   <h2>पलायन: कारण, आँकड़े और असर</h2>
+  <div class="talk"><div><p>पहाड़ में आज कई गाँव ऐसे हैं जहाँ घर हैं, खेत हैं, पर लोग नहीं। लोग रोज़गार, पढ़ाई और इलाज के लिए शहरों की ओर चले गए। इन्हें भूतिया गाँव भी कहा जाने लगा है। पलायन उत्तराखंड का सबसे बड़ा सामाजिक सवाल है।</p></div></div>
   <p><b>पलायन</b> का अर्थ है लोगों का एक जगह छोड़कर दूसरी जगह बसना। आयोग इसे दो भागों में बाँटता है, इन्हें ध्यान से समझिए, यहीं से प्रश्न बनते हैं:</p>
   <div class="mig">
     <div class="m1"><small>स्थायी पलायन</small><b>1,18,981</b><span>लोग, 3,946 ग्राम पंचायतों से (2008-2018)</span><b class="dn">28,531</b><span>लोग (जनवरी 2018 से सितंबर 2022): दर घटी</span><p>जो लौटने का इरादा नहीं रखते: पूरा परिवार गाँव छोड़ देता है।</p></div>
@@ -230,6 +239,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
     <li><b>राजनीतिक भूगोल:</b> आबादी घटने से भविष्य के परिसीमन में पहाड़ी विधानसभा सीटें घटने की आशंका, क्योंकि सीटें जनसंख्या के आधार पर बनती हैं।</li>
     <li><b>शहरों पर दबाव:</b> देहरादून, हल्द्वानी जैसे नगरों में भीड़, पानी और यातायात की समस्या।</li>
   </ul>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>पलायन के दो रूप: <b>स्थायी</b> यानी हमेशा के लिए गए, <b>अस्थायी</b> यानी कमाने गए पर गाँव से नाता बाक़ी। आयोग के अनुसार सबसे बड़ा कारण <b>रोज़गार</b>।</div>
 </section>
 
 <section id="ayog">
@@ -245,6 +255,7 @@ const H = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/d/d4/Va
     <li><b>मुख्यमंत्री स्वरोज़गार योजना</b>, होमस्टे योजना, बागवानी व मिलेट नीति: पहाड़ में ही आय के अवसर। योजनाओं का विस्तार: <a href="/gk/uttarakhand-yojanayen/">उत्तराखंड की योजनाएँ</a>।</li>
     <li><b>वाइब्रेंट विलेजेज़ कार्यक्रम</b> (केंद्र): सीमांत गाँवों में बुनियादी ढाँचा, ताकि सीमा के पास आबादी बनी रहे।</li>
   </ul>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>पलायन आयोग: <b>2017</b> में बना, मुख्यालय <b>पौड़ी</b>, उपाध्यक्ष <b>डॉ. एस.एस. नेगी</b>। याद रखने के लिए जोड़िए, वही पौड़ी जिसकी आबादी 2001-11 में घटी।</div>
 </section>
 
 <section id="janganana">

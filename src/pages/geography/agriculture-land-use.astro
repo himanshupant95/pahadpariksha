@@ -1,5 +1,6 @@
 ---
 import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import Figure from '../../components/Figure.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
 import Quiz from '../../components/Quiz.astro';
 import questions from '../../data/quizzes/geo-agriculture.json';
@@ -63,6 +64,7 @@ const sources = [
   { label: 'उद्यान विभाग के आँकड़े (Climate Trends के माध्यम से, 2024): सेब क्षेत्रफल 2016-17 बनाम 2022-23', url: 'https://aninews.in/news/national/general-news/uttarakhand-saw-54-pc-decline-in-area-under-horticulture-production-in-last-six-years-research20240529181057/' },
   { label: 'उत्तराखंड आर्थिक सर्वेक्षण 2025-26: दूध उत्पादन, औषधीय-सगंध खेती', url: '/gk/uttarakhand-arthik-sarvekshan-2025-26/#krishi' },
   { label: 'GBPUAT पंतनगर: देश का पहला कृषि विश्वविद्यालय (17 नवंबर 1960)', url: 'https://gbpuat.ac.in/colleges/COA/' },
+  { label: 'चित्र: Wikimedia Commons: Ramwik (CC BY-SA 3.0)' },
 ];
 
 const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg/${w}px-Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg`;
@@ -75,7 +77,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
   image={W(960)} heroSrcset={`${W(500)} 500w, ${W(960)} 960w, ${W(1280)} 1280w`}
   imageAlt="कुमाऊँ में सीढ़ीदार खेतों में धान की खेती"
   heroCredit={{ text: 'कुमाऊँ के सीढ़ीदार खेतों में धान, Ramwik, CC BY-SA 3.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Terraced_farming,_paddy_cultivation_in_Kumaon,_Uttarakhand_-_1.jpeg' }}
-  published="2026-11-29" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-29" updated="2026-12-23" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">पहाड़ का किसान ज़मीन कम, मेहनत ज़्यादा और भरोसा आसमान पर रखता है। इस अध्याय में हम समझेंगे कि ऐसा क्यों है, और सरकार इसे बदलने के लिए क्या कर रही है।</p>
@@ -110,10 +112,12 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
   </table></div>
   <div class="box-myth"><strong><span class="tag myth">स्रोतों में अंतर</span></strong>शुद्ध बोए गए क्षेत्र के आँकड़े अलग-अलग वर्षों और स्रोतों में 7.0 से 7.65 लाख हेक्टेयर तक मिलते हैं, क्योंकि बंजर छोड़े जा रहे खेतों से यह हर साल थोड़ा बदलता है। परीक्षा में <b>"लगभग 14%"</b> और <b>"सिंचाई लगभग 45%"</b> सबसे सुरक्षित उत्तर हैं।</div>
   <div class="box-exam"><strong><span class="tag exam">भूमि के पारंपरिक नाम</span></strong><b>सेरा</b>: सिंचित, घाटी की उपजाऊ भूमि। <b>तलाऊँ</b>: सिंचित निचली भूमि। <b>उपराऊँ</b>: बिना सिंचाई की ऊपरी भूमि। <b>इजरान</b>: असिंचित, कम उपजाऊ भूमि। <b>कटील</b>: जंगल काटकर बनाई गई, कुछ वर्ष खेती के बाद छोड़ दी जाने वाली भूमि। ध्यान दें: <b>सिरती</b> भूमि नहीं, चंद काल का नकद कर था।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>14</b> बनाम <b>43</b>: उत्तराखंड में केवल 14 प्रतिशत ज़मीन पर खेती, देश में 43। यानी लगभग एक-तिहाई। उलटकर देखिए, 14 को तीन से गुणा करें तो लगभग 43।</div>
 </section>
 
 <section id="jot">
   <h2>कृषि जोतें: खेत इतने छोटे क्यों?</h2>
+  <div class="talk"><div><p>पहाड़ में एक परिवार के खेत अक्सर एक जगह नहीं, गाँव के चारों ओर छोटे-छोटे टुकड़ों में बिखरे होते हैं। पीढ़ी-दर-पीढ़ी बँटवारे से खेत और छोटे होते गए। इतने छोटे खेत में ट्रैक्टर नहीं चल सकता और कमाई भी कम होती है।</p></div></div>
   <p><b>जोत</b> (operational holding) का मतलब है वह कुल ज़मीन जिस पर एक किसान-परिवार खेती करता है। भारत सरकार हर पाँच साल में <b>कृषि गणना</b> कराती है और जोतों को पाँच वर्गों में बाँटती है: सीमांत (1 हेक्टेयर से कम), लघु (1-2), अर्ध-मध्यम (2-4), मध्यम (4-10) और बड़ी (10 हेक्टेयर से अधिक)।</p>
   <div class="table-wrap"><table>
     <thead><tr><th>कृषि गणना 2015-16</th><th>उत्तराखंड</th><th>भारत</th></tr></thead>
@@ -141,6 +145,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
     <li>पहाड़ में हर खेत की ढलान, पानी और उपज अलग होने से "बराबर अदला-बदली" कठिन है, इसलिए अमल बहुत धीमा रहा है। विस्तार: <a href="/polity/land-revenue-system/#chakbandi">भूमि व्यवस्था अध्याय</a>।</li>
   </ul>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>"उत्तराखंड का औसत जोत आकार 0.95 हेक्टेयर" भी कई पुस्तकों में मिलता है, यह <b>पुरानी कृषि गणना</b> का आँकड़ा है। नवीनतम राज्यवार प्रकाशित (2015-16) आँकड़ा <b>0.85 हेक्टेयर</b> है।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>जोत के पाँच वर्ग छोटे से बड़े: <b>सी-ल-अ-म-ब</b>, यानी सीमांत (1 हेक्टेयर से कम), लघु, अर्ध-मध्यम, मध्यम, बड़ी। उत्तराखंड में सबसे ज़्यादा <b>सीमांत</b>।</div>
 </section>
 
 <section id="sinchai">
@@ -159,10 +164,12 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
   </table></div>
   <p><b>दो शब्द ज़रूर याद रखें:</b> पहाड़ में सिंचित खेत को <b>तलाऊँ</b> (या घाटी की सिंचित भूमि <b>सेरा</b>) और असिंचित, ढलान वाले खेत को <b>उपराऊँ</b> कहते हैं। उपराऊँ खेतों में ही मंडुवा, झंगोरा जैसे मोटे अनाज होते हैं, क्योंकि उन्हें कम पानी चाहिए।</p>
   <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>राज्य स्तर पर नलकूप पहला, नहर दूसरा स्रोत है: पर यह मैदानों के कारण है। <b>पहाड़ों</b> में सबसे बड़ा स्रोत प्राकृतिक जल-धाराएँ और गूलें हैं।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>पहाड़ में <b>गूल</b> यानी नदी-नाले से खेत तक की छोटी नहर, <b>हाइड्रम</b> यानी बिना बिजली पानी ऊपर चढ़ाने वाला पंप। मैदान में नहर और ट्यूबवेल।</div>
 </section>
 
 <section id="fasal">
   <h2>प्रमुख फ़सलें</h2>
+  <Figure file="6/64/Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg" alt="कुमाऊँ में सीढ़ीदार खेतों में धान की खेती" caption="कुमाऊँ के सीढ़ीदार खेतों में धान: पहाड़ में ख़रीफ़ ही मुख्य मौसम है, क्योंकि पानी बरसात से ही आता है।" author="Ramwik" license="CC BY-SA 3.0" w={960} />
   <p>भारत की तरह उत्तराखंड में भी दो मुख्य फ़सल-मौसम हैं: <b>ख़रीफ़</b> (बरसात में बोई, अक्टूबर तक कटी) और <b>रबी</b> (सर्दी में बोई, अप्रैल-मई में कटी)। पहाड़ में ख़रीफ़ ही मुख्य मौसम है, क्योंकि बरसात ही पानी देती है।</p>
   <div class="table-wrap"><table>
     <thead><tr><th>मौसम</th><th>पहाड़ की फ़सलें</th><th>मैदान की फ़सलें</th></tr></thead>
@@ -191,6 +198,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
     <li><b>बेमौसमी सब्ज़ियाँ:</b> पहाड़ की ठंडी जलवायु में मटर, टमाटर, आलू, गोभी तब उगती हैं जब मैदानों में उनका मौसम ख़त्म हो चुका होता है, इसलिए बेहतर दाम मिलते हैं।</li>
     <li><b>दालें:</b> राजमा (हर्षिल, मुनस्यारी), गहत (कुलथ), भट्ट (काला सोयाबीन) पहाड़ की पहचान हैं। कई को GI टैग मिला है, सूची <a href="/gk/uttarakhand-arthvyavastha/#gi">GI टैग पेज</a> पर।</li>
   </ul>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>ख़</b>रीफ़ यानी <b>ख़</b>ूब बरसात, धान-मंडुवा। <b>र</b>बी यानी <b>र</b>ज़ाई वाली सर्दी, गेहूँ-जौ। पहाड़ में ख़रीफ़ बड़ा।</div>
 </section>
 
 <section id="chakra">
@@ -203,6 +211,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
     <li><b>गाँव के खेतों का बँटवारा</b>पारंपरिक रूप से गाँव के खेतों को दो हिस्सों में बाँटा जाता था, ताकि एक हिस्से में फ़सल हो और दूसरे में पशु चरें। इससे खाद अपने-आप मिल जाती थी।</li>
   </ol>
   <div class="box-hist"><strong><span class="tag hist">आंदोलन से जुड़ाव</span></strong>टिहरी के "बीज बचाओ आंदोलन" ने बारहनाजा और पारंपरिक बीजों को बचाने का काम किया। आंदोलनों का विस्तार इस तैयारी शृंखला के "आपदा और पर्यावरण आंदोलन" अध्याय में आएगा।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>बारहनाजा</b> यानी बारह अनाज एक साथ, एक ही खेत में। अगर एक फ़सल ख़राब हुई तो बाक़ी बचा लेती हैं, यह पहाड़ का पुराना बीमा है।</div>
 </section>
 
 <section id="millet">
@@ -235,6 +244,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
     </li>
   </ul>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>मिलेट नीति का लक्ष्य <b>70,000 हेक्टेयर</b> है और कीवी नीति का <b>3,500 हेक्टेयर</b>। दोनों नीतियाँ एक ही दिन घोषित हुईं, इसलिए परीक्षा में आँकड़े आपस में बदलकर विकल्प बनाए जा सकते हैं।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>मंडुवा</b> यानी रागी, <b>झंगोरा</b> यानी साँवा (बार्नयार्ड मिलेट)। दोनों पहाड़ के, दोनों अब श्री अन्न।</div>
 </section>
 
 <section id="bagwani">
@@ -273,6 +283,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
     <li>फल पौधशालाओं पर नियंत्रण के लिए <b>उत्तराखंड फल पौधशाला (विनियमन) अधिनियम, 2019</b>।</li>
   </ul>
   <div class="box-exam"><strong><span class="tag exam">ताज़ा तथ्य (2026)</span></strong><b>देहरादून की लीची</b> अपनी मिठास, लाल रंग और सुगंध के लिए प्रसिद्ध है। प्रमुख किस्में <b>रोज़ सेंटेड, कलकत्तिया और बेदाना</b>। <b>18 जून 2026</b> को <b>APEDA</b> (कृषि एवं प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण) ने देहरादून से <b>इटली</b> को 1 मीट्रिक टन ताज़ी लीची की <b>पहली निर्यात खेप</b> भेजी, उत्तराखंड की लीची का यूरोपीय बाज़ार में प्रवेश। किसानों को घरेलू बाज़ार से लगभग 25% अधिक दाम मिले। लीची मुख्यतः देहरादून, हरिद्वार, नैनीताल और ऊधम सिंह नगर में होती है।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>ऊँचाई का बाग़ नियम: नीचे <b>आम-लीची</b>, बीच में <b>आड़ू-पुलम-नाशपाती</b>, ऊपर <b>सेब</b>। जितना ठंडा, उतना सेब।</div>
 </section>
 
 <section id="jaivik">
@@ -337,6 +348,7 @@ const W = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/6/
       <tr><td><b>ICAR-विवेकानंद पर्वतीय कृषि अनुसंधान संस्थान</b> (VPKAS)</td><td>अल्मोड़ा</td><td>पहाड़ी फ़सलों की उन्नत किस्में। मंडुवा, धान आदि की "VL" किस्में इसी की देन (VL = विवेकानंद लैबोरेटरी)</td></tr>
     </tbody>
   </table></div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>पंतनगर</b> यानी देश का <b>पहला</b> कृषि विश्वविद्यालय, <b>1960</b> में। हरित क्रांति के बीज यहीं से निकले।</div>
 </section>
 
 <section id="samasya">
