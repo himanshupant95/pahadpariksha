@@ -18608,7 +18608,186 @@
     "a": "93.46"
    },
    "depth": "article"
+  },
+  {
+   "id": "champawat1640",
+   "date": "2026-12-22",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "पूर्णागिरि शरदोत्सव-2026, चम्पावत को ₹1,640 करोड़",
+   "fact": "मुख्यमंत्री धामी ने 22 दिसंबर 2026 को टनकपुर में माँ पूर्णागिरि शरदोत्सव-2026 और दीदी-बैणी कौथिग का शुभारंभ किया और चम्पावत ज़िले को लगभग ₹1,640 करोड़ की 187 विकास योजनाएँ दीं।",
+   "details": [
+    {
+     "k": "लोकार्पण",
+     "v": "लगभग ₹1,005 करोड़ की 93 योजनाएँ"
+    },
+    {
+     "k": "शिलान्यास",
+     "v": "लगभग ₹635 करोड़ की 94 योजनाएँ"
+    },
+    {
+     "k": "प्रमुख काम",
+     "v": "शारदा घाट पुनर्विकास का पहला चरण ₹107.35 करोड़ और टनकपुर में ₹106.60 करोड़ का इंटीग्रेटेड क्राउड मैनेजमेंट सेंटर"
+    },
+    {
+     "k": "याद रखें",
+     "v": "टनकपुर चम्पावत ज़िले में है और माँ पूर्णागिरि धाम भी इसी ज़िले में"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Uttarakhand CM Dhami inaugurates Maa Purnagiri Sharadotsav in Tanakpur, unveils Rs 1,640 crore projects",
+     "link": "https://www.aninews.in/news/national/general-news/uttarakhand-cm-dhami-inaugurates-maa-purnagiri-sharadotsav-in-tanakpur-unveils-rs-1640-crore-projects20261222235849/",
+     "source": "ANI"
+    },
+    {
+     "title": "टनकपुर में मां पूर्णागिरि शरदोत्सव-2026 का शुभारंभ, सीएम धामी ने दी 1,640 करोड़ की विकास योजनाओं की सौगात",
+     "link": "https://www.newsnationtv.com/states/uttarakhand/cm-pushkar-singh-dhami-inaugurates-maa-purnagiri-sharadotsav-2026-in-tanakpur-gifts-187-projects-worth-1640-crore-12937983",
+     "source": "News Nation"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-23T19:20:00.000Z"
+  },
+  {
+   "id": "nashamukt22dec26",
+   "date": "2026-12-22",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "नशामुक्त उत्तराखंड: 2026-2029 कार्ययोजना",
+   "fact": "मुख्य सचिव आनंद बर्द्धन ने 22 दिसंबर 2026 को नशामुक्ति अभियान की समीक्षा में हर ज़िले और विभाग को 2026 से 2029 तक की तीन वर्षीय कार्ययोजना बनाने और अभियान को जन आंदोलन बनाने के निर्देश दिए।",
+   "details": [
+    {
+     "k": "तीन मोर्चे",
+     "v": "सप्लाई रिडक्शन, डिमांड रिडक्शन और हार्म रिडक्शन पर बराबर ध्यान"
+    },
+    {
+     "k": "विशेष निगरानी",
+     "v": "ऊधम सिंह नगर और पिथौरागढ़, साथ ही नेपाल से लगी चम्पावत सीमा पर तस्करी के रास्ते रोकने की रणनीति"
+    },
+    {
+     "k": "याद रखें",
+     "v": "आनंद बर्द्धन 1 अप्रैल 2025 से उत्तराखंड के मुख्य सचिव हैं"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Uttarakhand chief secretary puts state's anti-drug drive on 'mission mode'",
+     "link": "https://theprint.in/india/uttarakhand-chief-secretary-puts-states-anti-drug-drive-on-mission-mode/3134023/",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "नशामुक्त उत्तराखंड के लिए मिशन मोड में करें कामः सीएस",
+     "link": "https://shikharhimalaya.com/work-in-mission-mode-for-a-drug-free-uttarakhand-chief-secretary/",
+     "source": "Shikhar Himalaya"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-23T19:20:00.000Z"
+  },
+  {
+   "id": "bainibhuli23dec26",
+   "date": "2026-12-23",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "बैणी-भुली योजना: पहली किस्त 30 दिसंबर",
+   "fact": "मुख्यमंत्री धामी ने 23 दिसंबर 2026 को पिथौरागढ़ के देवसिंह मैदान में मातृशक्ति सम्मेलन में बताया कि मुख्यमंत्री बैणी-भुली योजना की ₹10,000 की पहली किस्त 30 दिसंबर 2026 को साढ़े पाँच लाख से अधिक महिलाओं के बैंक खातों में भेजी जाएगी।",
+   "details": [
+    {
+     "k": "कुल सहायता",
+     "v": "हर पात्र महिला को ₹20,000, दो किस्तों में"
+    },
+    {
+     "k": "किसके लिए",
+     "v": "स्वयं सहायता समूहों से जुड़ी ग्रामीण महिलाएँ"
+    },
+    {
+     "k": "पृष्ठभूमि",
+     "v": "घोषणा 17 नवंबर 2026 को, मंत्रिमंडल की मंज़ूरी 15 दिसंबर 2026 को"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड: प्रदेश की 5.5 लाख महिलाओं को मिलेंगे 20-20 हजार रुपये, 30 दिसंबर को जारी की जाएगी पहली किस्त",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-baini-bhuli-scheme-over-5-5-lakh-women-to-receive-rs-20-000-first-installment-on-dec-30-2026-12-23",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "पिथौरागढ़ में मातृशक्ति सम्मेलन में शामिल हुए मुख्यमंत्री धामी",
+     "link": "https://janswar.com/chief-minister-dhami-who-attended-the-matru-shakti-sammelan-in-pithoragarh-cheques-worth-rs-76-lakh-and-mahalakshmi-kits-were-distributed-to-women-www-janswar-com/",
+     "source": "Janswar"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-23T19:20:00.000Z"
+  },
+  {
+   "id": "rkrail23dec26",
+   "date": "2026-12-23",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "ऋषिकेश-कर्णप्रयाग रेल: 102 किमी मुख्य सुरंगें पूरी",
+   "fact": "रेल मंत्री अश्विनी वैष्णव ने 23 दिसंबर 2026 को लोकसभा में बताया कि 125 किलोमीटर लंबी ऋषिकेश-कर्णप्रयाग रेल परियोजना में 102 किलोमीटर से अधिक मुख्य लाइन सुरंगें और 96 किलोमीटर से अधिक की 10 एस्केप सुरंगें पूरी हो चुकी हैं।",
+   "details": [
+    {
+     "k": "कुल सुरंगें",
+     "v": "16 मुख्य लाइन सुरंगें (लगभग 104 किमी) और 12 एस्केप सुरंगें (लगभग 98 किमी)"
+    },
+    {
+     "k": "पुल",
+     "v": "19 बड़े पुलों में से 8 पूरे"
+    },
+    {
+     "k": "सवाल किसने पूछा",
+     "v": "गढ़वाल सांसद अनिल बलूनी, लिखित उत्तर में"
+    },
+    {
+     "k": "याद रखें",
+     "v": "देवप्रयाग-जनासू के बीच 14.58 किमी की सुरंग-8 देश की सबसे लंबी परिवहन सुरंग है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Rishikesh-Karnaprayag rail project: Construction of over 102 km main line tunnels completed",
+     "link": "https://theprint.in/india/rishikesh-karnaprayag-rail-project-construction-of-over-102-km-main-line-tunnels-completed/3134474/",
+     "source": "ThePrint / PTI"
+    },
+    {
+     "title": "Over 102 km of main tunnels completed on Rishikesh-Karnaprayag rail project",
+     "link": "https://www.tribuneindia.com/news/uttarakhand/over-102-km-of-main-tunnels-completed-on-rishikesh-karnaprayag-rail-project",
+     "source": "The Tribune"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-23T19:20:00.000Z"
+  },
+  {
+   "id": "uerc23dec26",
+   "date": "2026-12-23",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "₹42.10 करोड़ की तीन पारेषण परियोजनाएँ",
+   "fact": "उत्तराखंड विद्युत नियामक आयोग (UERC) ने पिटकुल (PTCUL) की ₹42.10 करोड़ की तीन पारेषण परियोजनाओं को सैद्धांतिक निवेश स्वीकृति दी, ताकि गढ़वाल से कुमाऊं तक बिजली आपूर्ति मज़बूत हो।",
+   "details": [
+    {
+     "k": "एक परियोजना",
+     "v": "132 केवी हल्द्वानी-काठगोदाम सिंगल सर्किट लाइन की क्षमता वृद्धि के लिए ₹9.41 करोड़"
+    },
+    {
+     "k": "याद रखें",
+     "v": "UJVNL बिजली बनाता है, PTCUL (पिटकुल) पारेषण करता है और UPCL वितरण करता है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड: गढ़वाल से कुमाऊं तक बिजली आपूर्ति को मिलेगी मजबूती, 42.10 करोड़ की तीन पारेषण परियोजनाओं को मंजूरी",
+     "link": "https://www.amarujala.com/dehradun/uttarakhand-power-supply-to-improve-as-three-transmission-projects-get-approval-garhwal-kumaun-2026-12-23",
+     "source": "Amar Ujala"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-23T19:20:00.000Z"
   }
  ],
- "updated": "2026-12-23T18:46:41.812Z"
+ "updated": "2026-12-23T19:20:00.000Z"
 }
