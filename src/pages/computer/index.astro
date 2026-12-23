@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/hindi.css';
 import { SITE } from '../../data/site';
-import { CSERIES, CCHAPTERS, cHref, CPYQ } from '../../data/computer';
+import { CSERIES, CCHAPTERS, cHref, CPYQ, CPYQ_SRC } from '../../data/computer';
 
 const live = CCHAPTERS.filter((c) => c.live);
 const title = 'कंप्यूटर का आधारभूत ज्ञान: UKSSSC VDO, VPDO, पटवारी पाठ्यक्रम';
@@ -44,6 +44,9 @@ const plan: [string, string, string][] = [
       ))}
     </div>
 
+    <h2 class="hub-h" id="pyq-list">UKSSSC परीक्षा में पूछे गए कंप्यूटर के प्रश्न ({CPYQ.length})</h2>
+    <p class="pyq-n">ये प्रश्न UKSSSC की कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026) में आए थे। हर प्रश्न का उत्तर, आयोग की कुंजी के अनुसार, और आसान व्याख्या उसके अध्याय में है।</p>
+    <ol class="pyq-l">{CPYQ.map((q) => { const c = CCHAPTERS.find((x) => x.slug === q.ch)!; return <li><span>{q.q}</span> <a href={`${cHref(c)}#pyq`}>उत्तर: {c.title} →</a><small>{CPYQ_SRC[q.src].by} {CPYQ_SRC[q.src].short}, प्र. {q.n}</small></li>; })}</ol>
     <h2 class="hub-h">पाँच दिन की योजना</h2>
     <div class="hub-plan">{plan.map((p) => <div><small>{p[0]}</small><b>{p[1]}</b><p>{p[2]}</p></div>)}</div>
 
@@ -65,6 +68,11 @@ const plan: [string, string, string][] = [
   @media (max-width: 520px) { .dg-promo { grid-template-columns: 1fr; } }
   .hub-wrap { max-width: 1100px; margin: 0 auto; padding: 8px 16px 40px; }
   .hub-h { font-size: 1.35rem; margin: 28px 0 12px; }
+  .pyq-n { color: #57534e; font-size: .95rem; margin: -4px 0 10px; }
+  .pyq-l { padding-left: 1.4em; }
+  .pyq-l li { margin: 10px 0; line-height: 1.6; }
+  .pyq-l li a { font-weight: 700; white-space: nowrap; }
+  .pyq-l li small { display: block; color: #78716c; font-size: .8rem; }
   .hub-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
   .hub-c { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 18px; border-radius: 18px; text-decoration: none; overflow: hidden; color: inherit; border: 1px solid #99f6e4; background: linear-gradient(160deg, #f0fdfa, var(--card) 60%); transition: transform .15s, box-shadow .15s; }
   .hub-c:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(15, 118, 110, .16); }
