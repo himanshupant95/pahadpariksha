@@ -41,7 +41,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
 const pyq = CPYQ.filter((q) => q.ch === p.slug);
 const L = ['a', 'b', 'c', 'd'];
 ---
-<Base title={[...p.title].length > 65 ? p.title.replace(" | कंप्यूटर", "") : p.title} description={p.description} ogType="article" schema={schema}>
+<Base title={p.title.replace(" | कंप्यूटर", "")} description={p.description} ogType="article" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>कंप्यूटर</a> › <span class="notranslate" translate="no">{me.title}</span></nav>
 
   <header class="hh cs">

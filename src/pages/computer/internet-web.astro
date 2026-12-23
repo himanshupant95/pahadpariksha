@@ -159,7 +159,7 @@ const sources = [
   <div class="box-trap"><strong>IP पता बनाम MAC पता</strong>IP पता नेटवर्क देता है और जगह बदलने पर बदल सकता है (स्टैटिक या डायनेमिक)। MAC पता नेटवर्क कार्ड में बनाते समय डाला गया स्थायी 48-बिट पता है। <b>127.0.0.1</b> (localhost) हमेशा अपने ही कंप्यूटर को दर्शाता है।</div>
 
   <h2 id="url"><span class="n">4</span>URL, डोमेन नाम और DNS</h2>
-  <p><b>URL (Uniform Resource Locator)</b> इंटरनेट पर किसी पेज या फ़ाइल का पूरा पता है। उदाहरण: <code>https://www.pahadpariksha.in/computer/#quiz</code></p>
+  <p><b>URL (Uniform Resource Locator)</b> इंटरनेट पर किसी पेज या फ़ाइल का पूरा पता है। उदाहरण: <code>https://pahadpariksha.in/computer/#quiz</code></p>
   <div class="pr">{urlParts.map((u) => <div><span><code>{u[0]}</code></span><b>{u[1]}</b></div>)}</div>
   <p>IP पते याद रखना कठिन है, इसलिए उनकी जगह शब्दों वाला <b>डोमेन नाम</b> रखा जाता है। <b>DNS (Domain Name System)</b> डोमेन नाम को IP पते में बदलता है। <i>यह प्रश्न <a href="#pyq">UKSSSC कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</a> में पूछा जा चुका है।</i></p>
   <Diagram {...cd('url-anatomy-dns')} />
