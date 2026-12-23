@@ -83,7 +83,7 @@ const kumaon = DISTRICTS.filter((d) => d.division === 'कुमाऊँ');
 
 const latest = [
   { href: '/computer/', tag: 'कंप्यूटर · नया', t: `कंप्यूटर का आधारभूत ज्ञान: ${compLive.length} अध्याय, फ़ुल फ़ॉर्म, असली प्रश्न और क्विज़`, img: '/diagrams/computer/block-diagram.png' },
-  { href: '/computer/diagrams/', tag: 'मुफ़्त डायग्राम', t: 'कंप्यूटर के 11 हिंदी डायग्राम: OSI मॉडल, टोपोलॉजी, मेमोरी पिरामिड', img: '/diagrams/computer/network-topologies.png' },
+  { href: '/computer/diagrams/', tag: 'मुफ़्त डायग्राम', t: 'कंप्यूटर के 13 हिंदी डायग्राम: LLM, OSI मॉडल, टोपोलॉजी, मेमोरी पिरामिड', img: '/diagrams/computer/network-topologies.png' },
   { href: '/mock-test/', tag: 'मॉक टेस्ट', t: 'उत्तराखंड GK, UKSSSC स्नातक, कांस्टेबल और SI के फ़्री मॉक टेस्ट', img: '/images/mountain-study-thumb.webp' },
   { href: '/hindi/', tag: 'सामान्य हिंदी', t: `संधि से उपसर्ग-प्रत्यय तक: ${hindiLive.length} अध्याय, ${hindiLive.length * 15} क्विज़ प्रश्न`, img: '/images/mountain-study-thumb.webp' },
   { href: '/gk/uttarakhand-vibhutiyan/', tag: 'उत्तराखंड GK', t: 'प्रमुख विभूतियाँ: 60+ व्यक्तित्व, चित्र, उपाधियाँ और परीक्षा बिंदु', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Sumitranandan_Pant_2015_stamp_of_India.jpg/330px-Sumitranandan_Pant_2015_stamp_of_India.jpg' },
@@ -215,7 +215,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
       <article class="pane comp">
         <header><h3 class="dsp">कंप्यूटर का आधारभूत ज्ञान</h3><span class="marks">सामान्य अध्ययन में, नया</span></header>
         <ul class="cgrid">{compLive.map((c) => <li><a href={cHref(c)}><span class="cg-i" aria-hidden="true">{c.icon}</span><span><b>{c.title}</b><small>{c.hook}</small></span></a></li>)}</ul>
-        <p class="comp-more"><a class="pane-all" href="/computer/">कंप्यूटर के सभी अध्याय</a><a class="pane-all" href="/computer/diagrams/">11 मुफ़्त हिंदी डायग्राम</a></p>
+        <p class="comp-more"><a class="pane-all" href="/computer/">कंप्यूटर के सभी अध्याय</a><a class="pane-all" href="/computer/diagrams/">13 मुफ़्त हिंदी डायग्राम</a></p>
       </article>
       <article class="pane ca">
         <header><h3 class="dsp">करेंट अफेयर्स</h3><span class="marks">हर दिन</span></header>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="LLM अगला शब्द कैसे चुनता है">
+<title>LLM अगला शब्द कैसे चुनता है</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="900" height="650" fill="#fafaf9"/>
+<rect x="0" y="0" width="900" height="8" fill="#0f766e"/>
+<text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >LLM अगला शब्द कैसे चुनता है</text>
+<text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >जनरेटिव AI (जैसे ChatGPT) उत्तर कैसे बनाता है: एक आसान उदाहरण</text>
+<rect x="60" y="120" width="780" height="70" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="450" y="152" font-size="14" font-weight="600" fill="#57534e" text-anchor="middle" >आपने लिखा (प्रॉम्प्ट):</text>
+<text x="450" y="178" font-size="19" font-weight="700" fill="#1e293b" text-anchor="middle" >"उत्तराखंड का राज्य पुष्प ___ है।"</text>
+<line x1="450" y1="194" x2="450" y2="228" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="250" y="232" width="400" height="64" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="450" y="260" font-size="17" font-weight="700" fill="#0f766e" text-anchor="middle" >LLM (Large Language Model)</text>
+<text x="450" y="283" font-size="12" font-weight="400" fill="#57534e" text-anchor="middle" >अरबों वाक्यों से सीखा, हर शब्द की संभावना निकालता है</text>
+<line x1="450" y1="300" x2="450" y2="330" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="250" y="367" font-size="16" font-weight="700" fill="#1c1917" text-anchor="end" >ब्रह्मकमल</text>
+<rect x="265" y="349" width="416" height="26" rx="6" fill="#0f766e" opacity="1"/>
+<text x="695" y="367" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >86%</text>
+<text x="250" y="413" font-size="16" font-weight="700" fill="#1c1917" text-anchor="end" >बुरांश</text>
+<rect x="265" y="395" width="42" height="26" rx="6" fill="#b45309" opacity="0.55"/>
+<text x="321" y="413" font-size="14" font-weight="700" fill="#b45309" text-anchor="start" >8%</text>
+<text x="250" y="459" font-size="16" font-weight="700" fill="#1c1917" text-anchor="end" >फ्योंली</text>
+<rect x="265" y="441" width="23" height="26" rx="6" fill="#0369a1" opacity="0.55"/>
+<text x="302" y="459" font-size="14" font-weight="700" fill="#0369a1" text-anchor="start" >4%</text>
+<text x="250" y="505" font-size="16" font-weight="700" fill="#1c1917" text-anchor="end" >कमल</text>
+<rect x="265" y="487" width="13" height="26" rx="6" fill="#57534e" opacity="0.55"/>
+<text x="292" y="505" font-size="14" font-weight="700" fill="#57534e" text-anchor="start" >2%</text>
+<text x="450" y="552" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" >सबसे ज़्यादा संभावना वाला शब्द चुना जाता है, फिर अगला, फिर अगला: ऐसे पूरा उत्तर बनता है</text>
+<text x="450" y="578" font-size="13" font-weight="400" fill="#be123c" text-anchor="middle" >प्रतिशत केवल उदाहरण हैं। मॉडल "सच" नहीं, "संभावना" देखता है, इसलिए कभी-कभी ग़लत उत्तर (हैलुसिनेशन) देता है</text>
+<line x1="24" y1="612" x2="876" y2="612" stroke="#d6d3d1"/>
+<text x="24" y="635" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="876" y="635" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

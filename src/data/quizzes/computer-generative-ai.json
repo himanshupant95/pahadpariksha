@@ -1,0 +1,17 @@
+[
+ {"q": "\"Artificial Intelligence\" शब्द सबसे पहले किसने दिया?", "options": ["एलन ट्यूरिंग", "जॉन मैकार्थी", "चार्ल्स बैबेज", "आर्थर सैमुअल"], "answer": 1, "explain": "जॉन मैकार्थी ने 1956 के डार्टमाउथ सम्मेलन में। ट्यूरिंग: ट्यूरिंग टेस्ट (1950); सैमुअल: Machine Learning शब्द (1959)।"},
+ {"q": "GPT का पूरा नाम क्या है?", "options": ["General Purpose Technology", "Generative Pre-trained Transformer", "Global Processing Tool", "Generated Pattern Text"], "answer": 1, "explain": "Generative Pre-trained Transformer।"},
+ {"q": "ChatGPT किस कंपनी ने जारी किया?", "options": ["Google", "Microsoft", "OpenAI", "Meta"], "answer": 2, "explain": "OpenAI ने 30 नवंबर 2022 को।"},
+ {"q": "आज की सारी व्यावहारिक AI (जैसे चेहरा पहचान, ChatGPT) किस श्रेणी में आती है?", "options": ["Narrow AI (ANI)", "General AI (AGI)", "Super AI (ASI)", "Self-aware AI"], "answer": 0, "explain": "एक काम में माहिर AI संकीर्ण (Narrow) AI है; AGI और ASI अभी बने नहीं।"},
+ {"q": "इनाम और दंड के आधार पर सीखने वाली मशीन लर्निंग कहलाती है:", "options": ["सुपरवाइज़्ड", "अनसुपरवाइज़्ड", "रीइन्फ़ोर्समेंट", "ट्रांसफ़र"], "answer": 2, "explain": "रीइन्फ़ोर्समेंट लर्निंग; उदाहरण AlphaGo।"},
+ {"q": "1997 में शतरंज चैंपियन गैरी कास्पारोव को हराने वाला कंप्यूटर था:", "options": ["AlphaGo", "Deep Blue", "Watson", "ELIZA"], "answer": 1, "explain": "IBM का Deep Blue। AlphaGo ने 2016 में गो खेल जीता।"},
+ {"q": "आधुनिक LLM किस तकनीक पर आधारित हैं, जो 2017 के गूगल शोध-पत्र से आई?", "options": ["GAN", "Transformer", "Blockchain", "Expert System"], "answer": 1, "explain": "\"Attention Is All You Need\" (2017) ने Transformer दिया।"},
+ {"q": "AI का आत्मविश्वास से ग़लत या मनगढ़ंत उत्तर देना कहलाता है:", "options": ["बायस", "हैलुसिनेशन", "फ़ाइन-ट्यूनिंग", "क्लस्टरिंग"], "answer": 1, "explain": "हैलुसिनेशन; इसलिए AI के उत्तर को स्रोत से जाँचना चाहिए।"},
+ {"q": "डीपफ़ेक बनाने में मुख्य रूप से प्रयुक्त तकनीक है:", "options": ["GAN", "RFID", "OCR", "DNS"], "answer": 0, "explain": "GAN (Generative Adversarial Network), इयान गुडफ़ेलो, 2014।"},
+ {"q": "बिग डेटा के 'V' में कौन-सा शामिल नहीं है?", "options": ["Volume", "Velocity", "Variety", "Visibility"], "answer": 3, "explain": "पाँच V: Volume, Velocity, Variety, Veracity, Value।"},
+ {"q": "FASTag किस तकनीक का उदाहरण है?", "options": ["ब्लॉकचेन", "RFID आधारित IoT", "वर्चुअल रियलिटी", "क्वांटम कंप्यूटिंग"], "answer": 1, "explain": "FASTag में RFID टैग से टोल अपने-आप कटता है, यह IoT का उदाहरण है।"},
+ {"q": "IndiaAI मिशन का स्वीकृत बजट कितना है?", "options": ["₹6,003.65 करोड़", "₹10,371.92 करोड़", "₹76,000 करोड़", "₹1,000 करोड़"], "answer": 1, "explain": "मार्च 2024, पाँच वर्ष के लिए ₹10,371.92 करोड़। ₹6,003.65 करोड़ क्वांटम मिशन का है।"},
+ {"q": "AI इम्पैक्ट समिट 2026 कहाँ आयोजित हुआ?", "options": ["पेरिस", "सियोल", "भारत मंडपम, नई दिल्ली", "ब्लेचली पार्क"], "answer": 2, "explain": "16–20 फ़रवरी 2026, भारत मंडपम, नई दिल्ली; ग्लोबल साउथ में पहला वैश्विक AI शिखर सम्मेलन।"},
+ {"q": "BharatGen पहल का नेतृत्व कौन-सा संस्थान करता है?", "options": ["IIT मद्रास", "IIT बॉम्बे", "IISc बेंगलुरु", "IIT रुड़की"], "answer": 1, "explain": "IIT बॉम्बे; इसका Param2 मॉडल 17 अरब पैरामीटर का है।"},
+ {"q": "उत्तराखंड का \"AI on Wheels\" क्या है?", "options": ["AI से चलने वाली बस सेवा", "चलता-फिरता AI केंद्र", "AI आधारित यातायात नियंत्रण", "सरकारी AI ऐप"], "answer": 1, "explain": "14 मई 2026 को लोक भवन देहरादून से शुरू चलता-फिरता AI केंद्र, दूरदराज़ पहाड़ी गाँवों के विद्यार्थियों के लिए।"}
+]

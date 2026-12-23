@@ -4,7 +4,7 @@
 
 export const CSERIES = {
   name: 'कंप्यूटर का आधारभूत ज्ञान',
-  tagline: 'UKSSSC पाठ्यक्रम की छह इकाइयाँ, आसान हिंदी में',
+  tagline: 'UKSSSC पाठ्यक्रम की छह इकाइयाँ, सात अध्याय, आसान हिंदी में',
   href: '/computer/',
 };
 
@@ -16,7 +16,8 @@ export const CCHAPTERS: CChapter[] = [
   { part: 3, slug: 'office-automation', title: 'ऑफ़िस ऑटोमेशन: वर्ड, स्प्रेडशीट, प्रेज़ेंटेशन', syl: 'Word processing, spreadsheets and presentation software', hook: 'वर्ड, एक्सेल और पावरपॉइंट के फ़ीचर, फ़ॉर्मूले, फ़ंक्शन, शॉर्टकट और फ़ाइल एक्सटेंशन', icon: 'Σ', en: 'Office automation tools', live: true },
   { part: 4, slug: 'computer-networks', title: 'कंप्यूटर नेटवर्क', syl: 'Network characteristics, types and components, topologies, OSI model', hook: 'LAN से WAN तक, राउटर-स्विच-हब, पाँच टोपोलॉजी और OSI की सात परतें', icon: 'LAN', en: 'Computer networks', live: true },
   { part: 5, slug: 'internet-web', title: 'इंटरनेट, वेब और HTML', syl: 'Internet, WWW, IP address, URL, domain name, email, browser, search engine, protocols, website, HTML', hook: 'IP पता, URL के हिस्से, DNS, ई-मेल प्रोटोकॉल, पोर्ट नंबर और HTML के मूल टैग', icon: 'www', en: 'Internet, web and HTML', live: true },
-  { part: 6, slug: 'cyber-security', title: 'साइबर सुरक्षा और उभरती तकनीकें', syl: 'Cyber security, threats, Indian IT Act, firewalls, cookies, AI, data science, ML, IoT, blockchain, cloud, big data, edge computing, generative AI, AR/VR, green computing', hook: 'मालवेयर और फ़िशिंग, IT अधिनियम की धाराएँ, DPDP, फ़ायरवॉल, कुकीज़ और AI से ग्रीन कंप्यूटिंग तक', icon: '🔒', en: 'Cyber security and emerging technologies', live: true },
+  { part: 6, slug: 'cyber-security', title: 'साइबर सुरक्षा और IT अधिनियम', syl: 'Cyber security, threats, Indian IT Act, firewalls, cookies, AI, data science, ML, IoT, blockchain, cloud, big data, edge computing, generative AI, AR/VR, green computing', hook: 'मालवेयर, फ़िशिंग, डिजिटल अरेस्ट, फ़ायरवॉल, कुकीज़, IT अधिनियम की धाराएँ, CERT-In, 1930 और DPDP', icon: '🔒', en: 'Cyber security and emerging technologies', live: true },
+  { part: 7, slug: 'generative-ai', title: 'जनरेटिव AI और उभरती तकनीकें', syl: 'Artificial Intelligence, Data Science, Machine Learning, IoT, Blockchain, Cloud Computing, Big Data, Edge Computing, Generative AI, AR/VR, Green Computing', hook: 'AI, ML, LLM और ChatGPT कैसे काम करते हैं, डीपफ़ेक, IoT, ब्लॉकचेन, क्लाउड, IndiaAI मिशन और उत्तराखंड AI मिशन', icon: 'AI', en: 'Generative AI and emerging technologies', live: true },
 ];
 
 export const cHref = (c: CChapter) => `/computer/${c.slug}/`;

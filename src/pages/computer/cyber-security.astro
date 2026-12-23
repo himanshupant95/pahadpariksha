@@ -10,7 +10,7 @@ import questions from '../../data/quizzes/computer-cyber-security.json';
 const toc = [
   { id: 'cyber', label: 'साइबर सुरक्षा क्या है' }, { id: 'malware', label: 'मालवेयर के प्रकार' }, { id: 'threat', label: 'साइबर ख़तरे और धोखे' },
   { id: 'bachav', label: 'बचाव: फ़ायरवॉल, एन्क्रिप्शन, कुकीज़' }, { id: 'itact', label: 'भारतीय IT अधिनियम 2000' }, { id: 'sanstha', label: 'संस्थाएँ, हेल्पलाइन, DPDP' },
-  { id: 'ai', label: 'AI, ML, डेटा साइंस, जनरेटिव AI' }, { id: 'tech', label: 'IoT, ब्लॉकचेन, क्लाउड और अन्य' },
+  { id: 'ai', label: 'उभरती तकनीकें: एक नज़र में' },
   { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
@@ -161,8 +161,8 @@ const sources = [
 ];
 ---
 <ComputerChapter slug="cyber-security" glyph="AI"
-  title="साइबर सुरक्षा, IT अधिनियम और उभरती तकनीकें (AI, IoT, ब्लॉकचेन) | कंप्यूटर"
-  description="मालवेयर, फ़िशिंग-विशिंग-स्मिशिंग, DDoS, फ़ायरवॉल, कुकीज़, एन्क्रिप्शन, IT अधिनियम 2000 की धाराएँ, CERT-In, 1930, DPDP, AI-ML, डेटा साइंस, IoT, ब्लॉकचेन, क्लाउड, बिग डेटा, एज, जनरेटिव AI, AR-VR और ग्रीन कंप्यूटिंग।"
+  title="साइबर सुरक्षा, IT अधिनियम, CERT-In और DPDP | कंप्यूटर"
+  description="मालवेयर, फ़िशिंग-विशिंग-स्मिशिंग, डिजिटल अरेस्ट, DDoS, फ़ायरवॉल, कुकीज़, एन्क्रिप्शन, डिजिटल हस्ताक्षर, IT अधिनियम 2000 की धाराएँ, CERT-In, I4C, 1930 हेल्पलाइन और DPDP अधिनियम। UKSSSC के असली प्रश्न और क्विज़।"
   sub="ऑनलाइन ख़तरे, उनसे बचाव, भारत का साइबर क़ानून और नई तकनीकें"
   published="2026-12-23" minutes={24} toc={toc} facts={facts} sources={sources} faq={faq}>
 
@@ -205,32 +205,34 @@ const sources = [
     <div class="rule-b"><p>राष्ट्रपति की स्वीकृति <b>11 अगस्त 2023</b>। इसके नियम नवंबर 2025 में अधिसूचित हुए। डेटा देने वाला व्यक्ति <b>डेटा प्रिंसिपल</b> और डेटा इकट्ठा करने वाली संस्था <b>डेटा फ़िड्यूशरी</b> कहलाती है; डेटा लेने से पहले <b>सहमति</b> ज़रूरी है। शिकायतें <b>डेटा संरक्षण बोर्ड</b> सुनता है। इस क़ानून की पृष्ठभूमि में 2017 का पुट्टस्वामी फ़ैसला है, जिसमें निजता को मौलिक अधिकार माना गया।</p></div>
   </div>
 
-  <h2 id="ai"><span class="n">7</span>AI, मशीन लर्निंग, डेटा साइंस और जनरेटिव AI</h2>
-  <table><thead><tr><th>तकनीक</th><th>अर्थ और उदाहरण</th></tr></thead><tbody>{ai.map((a) => <tr><td><b>{a[0]}</b></td><td>{a[1]}</td></tr>)}</tbody></table>
-  <Diagram {...cd('ai-ml-deep-learning')} />
-  <div class="key"><span class="ic">🎯</span><p><strong>संबंध याद रखें</strong>AI सबसे बड़ा घेरा है, उसके अंदर ML, ML के अंदर डीप लर्निंग, और जनरेटिव AI डीप लर्निंग पर बना है। सरकार ने मार्च 2024 में <b>इंडियाAI मिशन</b> को स्वीकृति दी।</p></div>
+  <h2 id="ai"><span class="n">7</span>उभरती तकनीकें: एक नज़र में</h2>
+  <p>पाठ्यक्रम की इसी इकाई में AI, डेटा साइंस, मशीन लर्निंग, IoT, ब्लॉकचेन, क्लाउड, बिग डेटा, एज कंप्यूटिंग, जनरेटिव AI, AR-VR और ग्रीन कंप्यूटिंग भी हैं। इनका पूरा अध्याय, चित्रों, IndiaAI मिशन और उत्तराखंड AI मिशन के साथ, अलग है: <a href="/computer/generative-ai/"><b>जनरेटिव AI और उभरती तकनीकें</b></a>। यहाँ झटपट दोहराव:</p>
+  <table><thead><tr><th>तकनीक</th><th>एक लाइन में</th></tr></thead><tbody>
+    <tr><td><b>AI (Artificial Intelligence)</b></td><td>मशीन में सीखने और फ़ैसले लेने की क्षमता; शब्द जॉन मैकार्थी (1956)</td></tr>
+    <tr><td><b>ML (Machine Learning)</b></td><td>डेटा से ख़ुद सीखना: सुपरवाइज़्ड, अनसुपरवाइज़्ड, रीइन्फ़ोर्समेंट</td></tr>
+    <tr><td><b>जनरेटिव AI</b></td><td>नई सामग्री बनाने वाला AI; ChatGPT (OpenAI, 2022), GPT = Generative Pre-trained Transformer</td></tr>
+    <tr><td><b>बिग डेटा</b></td><td>5 V: Volume, Velocity, Variety, Veracity, Value</td></tr>
+    <tr><td><b>IoT (Internet of Things)</b></td><td>सेंसर वाली चीज़ें इंटरनेट से जुड़ें: स्मार्ट मीटर, FASTag</td></tr>
+    <tr><td><b>ब्लॉकचेन</b></td><td>विकेंद्रीकृत, न बदलने वाला बही-खाता; बिटकॉइन का आधार</td></tr>
+    <tr><td><b>क्लाउड</b></td><td>इंटरनेट पर किराए का भंडारण और सॉफ़्टवेयर: IaaS, PaaS, SaaS</td></tr>
+    <tr><td><b>एज कंप्यूटिंग</b></td><td>डेटा को स्रोत के पास प्रोसेस करना, ताकि देरी कम हो</td></tr>
+    <tr><td><b>AR / VR</b></td><td>असली दुनिया पर डिजिटल परत / पूरी आभासी दुनिया</td></tr>
+    <tr><td><b>ग्रीन कंप्यूटिंग</b></td><td>कम बिजली, ई-कचरे का पुनर्चक्रण, पर्यावरण के अनुकूल कंप्यूटिंग</td></tr>
+  </tbody></table>
 
-  <h2 id="tech"><span class="n">8</span>IoT, ब्लॉकचेन, क्लाउड और अन्य तकनीकें</h2>
-  <div class="table-wrap"><table><thead><tr><th>तकनीक</th><th>अर्थ और उदाहरण</th></tr></thead><tbody>{tech.map((t) => <tr><td><b>{t[0]}</b></td><td>{t[1]}</td></tr>)}</tbody></table></div>
-  <div class="pgrid"><Figure file="b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg" alt="डेटा सेंटर में सर्वर रैक" caption="क्लाउड असल में ऐसे डेटा सेंटर हैं: हज़ारों सर्वरों की कतारें।" author="Carl Lender" license="CC BY 2.0" w={500} /><Figure file="f/f1/Raspberry_Pi_4_Model_B_-_Side.jpg" alt="रास्पबेरी पाई छोटा कंप्यूटर" caption="रास्पबेरी पाई: हथेली जितना कंप्यूटर, जिससे IoT उपकरण बनाए जाते हैं।" author="Laserlicht" license="CC BY-SA 4.0" w={500} /></div>
-  <h3>क्लाउड के सेवा मॉडल</h3>
-  <table><thead><tr><th>मॉडल</th><th>क्या मिलता है</th><th>उदाहरण</th></tr></thead><tbody>{cloud.map((c) => <tr><td><b>{c[0]}</b></td><td>{c[1]}</td><td>{c[2]}</td></tr>)}</tbody></table>
-  <Diagram {...cd('cloud-service-models')} />
-  <div class="box-trap"><strong>AR बनाम VR</strong><b>AR</b> असली दुनिया दिखती रहती है, ऊपर डिजिटल परत जुड़ती है (कैमरा फ़िल्टर)। <b>VR</b> में असली दुनिया छिप जाती है, पूरी नक़ली दुनिया दिखती है (हेडसेट)।</div>
-
-  <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
+  <h2 id="fullform"><span class="n">8</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
   <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>IT Act</b></td><td lang="en">Information Technology Act, 2000</td><td>सूचना प्रौद्योगिकी अधिनियम</td></tr><tr><td><b>CERT-In</b></td><td lang="en">Indian Computer Emergency Response Team</td><td>भारतीय कंप्यूटर आपात प्रतिक्रिया दल</td></tr><tr><td><b>I4C</b></td><td lang="en">Indian Cyber Crime Coordination Centre</td><td>भारतीय साइबर अपराध समन्वय केंद्र</td></tr><tr><td><b>NCIIPC</b></td><td lang="en">National Critical Information Infrastructure Protection Centre</td><td>राष्ट्रीय महत्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र</td></tr><tr><td><b>DPDP</b></td><td lang="en">Digital Personal Data Protection</td><td>डिजिटल व्यक्तिगत डेटा संरक्षण</td></tr><tr><td><b>DoS / DDoS</b></td><td lang="en">Denial of Service / Distributed Denial of Service</td><td>सेवा ठप करने वाला हमला</td></tr><tr><td><b>VPN</b></td><td lang="en">Virtual Private Network</td><td>आभासी निजी नेटवर्क</td></tr><tr><td><b>2FA / MFA</b></td><td lang="en">Two-Factor / Multi-Factor Authentication</td><td>दो या अधिक चरणों में पहचान</td></tr><tr><td><b>OTP</b></td><td lang="en">One Time Password</td><td>एक बार काम आने वाला पासवर्ड</td></tr><tr><td><b>CAPTCHA</b></td><td lang="en">Completely Automated Public Turing test to tell Computers and Humans Apart</td><td>इंसान और बॉट में अंतर की जाँच</td></tr><tr><td><b>CA / CCA</b></td><td lang="en">Certifying Authority / Controller of Certifying Authorities</td><td>डिजिटल प्रमाणपत्र देने वाले / उनका नियंत्रक</td></tr><tr><td><b>AI</b></td><td lang="en">Artificial Intelligence</td><td>कृत्रिम बुद्धि</td></tr><tr><td><b>ML</b></td><td lang="en">Machine Learning</td><td>मशीन द्वारा सीखना</td></tr><tr><td><b>LLM</b></td><td lang="en">Large Language Model</td><td>बड़ा भाषा मॉडल</td></tr><tr><td><b>GPT</b></td><td lang="en">Generative Pre-trained Transformer</td><td>ChatGPT में "GPT"</td></tr><tr><td><b>IoT</b></td><td lang="en">Internet of Things</td><td>चीज़ों का इंटरनेट</td></tr><tr><td><b>AR</b></td><td lang="en">Augmented Reality</td><td>संवर्धित वास्तविकता</td></tr><tr><td><b>VR</b></td><td lang="en">Virtual Reality</td><td>आभासी वास्तविकता</td></tr><tr><td><b>MR</b></td><td lang="en">Mixed Reality</td><td>मिश्रित वास्तविकता</td></tr><tr><td><b>IaaS</b></td><td lang="en">Infrastructure as a Service</td><td>ढाँचा सेवा के रूप में</td></tr><tr><td><b>PaaS</b></td><td lang="en">Platform as a Service</td><td>प्लेटफ़ॉर्म सेवा के रूप में</td></tr><tr><td><b>SaaS</b></td><td lang="en">Software as a Service</td><td>सॉफ़्टवेयर सेवा के रूप में</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">10</span>खुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">9</span>खुद जाँचें: टैप करें</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>
-  <MatchSeries id="milan-series" title="साइबर सुरक्षा और उभरती तकनीकें: झटपट दोहराव" items={milan} />
+  <h2 id="milan"><span class="n">10</span>दोहराव शृंखला</h2>
+  <MatchSeries id="milan-series" title="साइबर सुरक्षा: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">12</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">11</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं। UKSSSC परीक्षा में पूछे गए असली प्रश्न ऊपर <a href="#pyq">UKSSSC परीक्षा में पूछे गए प्रश्न</a> खंड में हैं।</p>
-  <Quiz id="computer-cyber-security" title="साइबर सुरक्षा और उभरती तकनीकें क्विज़" questions={questions} />
+  <Quiz id="computer-cyber-security" title="साइबर सुरक्षा क्विज़" questions={questions} />
 </ComputerChapter>

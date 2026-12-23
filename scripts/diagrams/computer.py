@@ -282,5 +282,39 @@ def excel():
     page('excel-cell-reference', 1000, 540, 'एक्सेल: सेल का पता और संदर्भ', 'B3 का मतलब, और A1, $A$1, $A1 में अंतर', '\n'.join(b))
 
 
-for fn in (block, pyramid, generations, flowchart, os_layers, topologies, osi, url_dns, cloud, ai, excel):
+# 12. How an LLM predicts the next word
+def llm_next():
+    b = []
+    b.append(box(60, 120, 780, 70, SKY_L, SKY)); b.append(t(450, 152, 'आपने लिखा (प्रॉम्प्ट):', 14, 600, MUTED))
+    b.append(t(450, 178, '"उत्तराखंड का राज्य पुष्प ___ है।"', 19, 700, NAVY))
+    b.append(arrow(450, 194, 450, 228))
+    b.append(box(250, 232, 400, 64, TEAL_L, TEAL)); b.append(t(450, 260, 'LLM (Large Language Model)', 17, 700, TEAL)); b.append(t(450, 283, 'अरबों वाक्यों से सीखा, हर शब्द की संभावना निकालता है', 12, 400, MUTED))
+    b.append(arrow(450, 300, 450, 330))
+    rows = [('ब्रह्मकमल', 0.86, TEAL), ('बुरांश', 0.08, AMBER), ('फ्योंली', 0.04, SKY), ('कमल', 0.02, MUTED)]
+    for i, (w, pr, c) in enumerate(rows):
+        y = 345 + i * 46
+        b.append(t(250, y + 22, w, 16, 700, INK, 'end'))
+        b.append(f'<rect x="265" y="{y+4}" width="{int(480*pr)+4}" height="26" rx="6" fill="{c}" opacity="{1 if i==0 else 0.55}"/>')
+        b.append(t(275 + int(480 * pr) + 8, y + 22, f'{int(pr*100)}%', 14, 700, c, 'start'))
+    b.append(t(450, 552, 'सबसे ज़्यादा संभावना वाला शब्द चुना जाता है, फिर अगला, फिर अगला: ऐसे पूरा उत्तर बनता है', 15, 700, NAVY))
+    b.append(t(450, 578, 'प्रतिशत केवल उदाहरण हैं। मॉडल "सच" नहीं, "संभावना" देखता है, इसलिए कभी-कभी ग़लत उत्तर (हैलुसिनेशन) देता है', 13, 400, ROSE))
+    page('llm-next-word', 900, 650, 'LLM अगला शब्द कैसे चुनता है', 'जनरेटिव AI (जैसे ChatGPT) उत्तर कैसे बनाता है: एक आसान उदाहरण', '\n'.join(b))
+
+
+# 13. IndiaAI Mission: 7 pillars
+def indiaai():
+    b = []
+    b.append(box(200, 112, 500, 76, NAVY, NAVY, 14)); b.append(t(450, 144, 'IndiaAI Mission (मार्च 2024)', 21, 700, '#fff')); b.append(t(450, 172, '₹10,371.92 करोड़ · 5 वर्ष · MeitY', 15, 600, '#ccfbf1'))
+    P = [('Compute', 'सस्ते GPU (38,000+)', TEAL, TEAL_L), ('Application Development', 'सरकारी समस्याओं के AI हल', SKY, SKY_L), ('AIKosh', 'डेटासेट का राष्ट्रीय मंच', VIO, VIO_L),
+         ('Foundation Models', 'भारतीय LLM (Sarvam, BharatGen)', ROSE, ROSE_L), ('FutureSkills', 'AI की पढ़ाई और कौशल', AMBER, AMBER_L), ('Startup Financing', 'AI स्टार्टअप को पूँजी', TEAL, TEAL_L), ('Safe & Trusted AI', 'सुरक्षित, ज़िम्मेदार AI', MUTED, '#f5f5f4')]
+    for i, (n, d, c, l) in enumerate(P):
+        col = i % 4 if i < 4 else (i - 4) % 3; row = 0 if i < 4 else 1
+        x = 40 + col * 210 + (105 if row == 1 else 0); y = 225 + row * 130
+        b.append(box(x, y, 190, 100, l, c)); b.append(f'<circle cx="{x+24}" cy="{y+24}" r="14" fill="{c}"/>'); b.append(t(x + 24, y + 29, str(i + 1), 13, 700, '#fff'))
+        b.append(t(x + 100, y + 56, n, 13.5, 700, c)); b.append(t(x + 95, y + 80, d, 12, 400, MUTED))
+    b.append(t(450, 510, 'लक्ष्य: "Making AI in India, Making AI Work for India"', 16, 700, NAVY))
+    page('indiaai-mission-pillars', 900, 580, 'IndiaAI मिशन के 7 स्तंभ', 'भारत सरकार का AI मिशन: बजट, उद्देश्य और सात हिस्से', '\n'.join(b))
+
+
+for fn in (block, pyramid, generations, flowchart, os_layers, topologies, osi, url_dns, cloud, ai, excel, llm_next, indiaai):
     fn()
