@@ -1,5 +1,6 @@
 ---
 import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import Figure from '../../components/Figure.astro';
 import GeoMap from '../../components/geo/GeoMap.astro';
 import Atlas from '../../components/geo/Atlas.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
@@ -55,6 +56,7 @@ const sources = [
   { label: 'Dobhal et al.: डोकरियानी व चोराबाड़ी हिमनदों पर WIHG के द्रव्यमान-संतुलन अध्ययन (Current Science)' },
   { label: 'UNESCO World Heritage: Nanda Devi and Valley of Flowers National Parks (1988, विस्तार 2005)', url: 'https://whc.unesco.org/en/list/335/' },
   { label: 'हिमनद मानचित्र: हिमनद-आकृतियाँ © OpenStreetMap contributors (ODbL), सीमाएँ DataMeet/Survey of India (CC BY 4.0)' },
+  { label: 'चित्र: Wikimedia Commons: Yann (CC BY-SA 4.0), Pathupawar (CC BY-SA 4.0), NASA Earth Observatory (Public domain)' },
 ];
 
 const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Gaumukh_-_gangotri_national_park.jpg/${w}px-Gaumukh_-_gangotri_national_park.jpg`;
@@ -67,13 +69,14 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   image={img(960)} heroSrcset={`${img(500)} 500w, ${img(960)} 960w, ${img(1280)} 1280w`}
   imageAlt="गंगोत्री हिमनद का मुहाना गोमुख: मलबे से ढकी बर्फ़ की ऊँची दीवार और उसके नीचे से निकलती भागीरथी"
   heroCredit={{ text: 'गोमुख, गंगोत्री हिमनद: Gauravkaintura1234, CC BY-SA 4.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Gaumukh_-_gangotri_national_park.jpg' }}
-  published="2026-11-19" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-19" updated="2026-12-23" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">गंगा, यमुना, अलकनंदा, काली: उत्तराखंड की हर बड़ी नदी किसी हिमनद की बेटी है। गर्मियों में जब मैदान सूखते हैं, तब यही बर्फ़ पिघलकर नदियों को बहता रखती है।</p>
 
 <section id="kya">
   <h2>हिमनद क्या है?</h2>
+  <div class="talk"><div><p>हिमनद को बर्फ़ की नदी समझिए। फ़र्क़ बस इतना कि यह नदी बहुत धीरे बहती है, दिन में कुछ सेंटीमीटर से कुछ मीटर। ऊँचे पहाड़ों पर हर साल जितनी बर्फ़ गिरती है, उतनी पिघलती नहीं। परत पर परत दबकर बर्फ़ ठोस हो जाती है और अपने ही भार से नीचे खिसकने लगती है।</p></div></div>
   <ol class="steps">
     <li><b>क्या</b>बर्फ़ का विशाल, स्थायी पिंड जो अपने भार से धीरे-धीरे ढाल की ओर बहता है, "बर्फ़ की नदी"। हिमनद की गति आमतौर पर कुछ सेंटीमीटर से कुछ मीटर प्रतिदिन होती है।</li>
     <li><b>कैसे बनता है</b>हिम-रेखा (snowline) से ऊपर हर वर्ष गिरने वाली बर्फ़ पूरी नहीं पिघलती। परत-दर-परत दबकर पहले दानेदार <b>फ़र्न या नेवे</b> और फिर ठोस नीली <b>हिमनद-बर्फ़</b> बनती है।</li>
@@ -84,6 +87,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="sanrachna">
   <h2>हिमनद की संरचना</h2>
+  <div class="talk"><div><p>हिमनद के दो हिस्से होते हैं। ऊपर जहाँ बर्फ़ जमा होती है, और नीचे जहाँ पिघलती है। सबसे निचला सिरा, जहाँ से पानी नदी बनकर निकलता है, स्नाउट या मुहाना कहलाता है। गंगोत्री हिमनद का स्नाउट ही गोमुख है।</p></div></div>
   <GlacierAnatomy />
   <dl class="kv">
     <dt>संचय क्षेत्र (Accumulation zone)</dt><dd>ऊपरी भाग जहाँ वर्ष में जितनी बर्फ़ पिघलती है उससे अधिक गिरती है।</dd>
@@ -95,10 +99,12 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
     <dt>द्रव्यमान-संतुलन</dt><dd>वर्ष में बर्फ़ की कुल कमाई − कुल हानि। ऋणात्मक हो तो हिमनद पतला या छोटा होता है।</dd>
   </dl>
   <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>उत्तराखंड के कई हिमनद (गंगोत्री, मिलम, चोराबाड़ी) के निचले भाग <b>मलबे से ढके</b> (debris-covered) हैं, इसलिए ऊपर से सफ़ेद नहीं, भूरे-काले दिखते हैं। मोटा मलबा बर्फ़ को कुछ हद तक पिघलने से बचाता है, पतला मलबा पिघलना तेज़ करता है।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>ऊपर <b>संचय</b>, यानी बचत खाता, जमा ज़्यादा। नीचे <b>अपक्षय</b>, यानी ख़र्च, पिघलना ज़्यादा। बीच की रेखा <b>ELA</b>, जहाँ जमा और ख़र्च बराबर।</div>
 </section>
 
 <section id="sankhya">
   <h2>कितने हिमनद? आँकड़े और उनका अंतर</h2>
+  <div class="talk"><div><p>उत्तराखंड में कितने हिमनद हैं, इसका उत्तर इस बात पर निर्भर करता है कि किसने और कब गिना। अलग-अलग अध्ययन अलग संख्या देते हैं। परीक्षा के लिए GSI की सूची वाला आँकड़ा याद रखिए, और यह भी कि नए अध्ययन संख्या बढ़ती बताते हैं।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>स्रोत</th><th>हिमनद</th><th>क्षेत्रफल</th><th>टिप्पणी</th></tr></thead>
     <tbody>
@@ -117,6 +123,8 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="pramukh">
   <h2>प्रमुख हिमनद</h2>
+  <div class="talk"><div><p>हर बड़ी नदी किसी न किसी हिमनद की बेटी है। गंगोत्री से भागीरथी, सतोपंथ और भागीरथ खरक से अलकनंदा, मिलम से गोरी गंगा, पिंडारी से पिंडर। नदी और हिमनद की जोड़ियाँ परीक्षा का पसंदीदा सवाल हैं।</p></div></div>
+  <Figure file="9/9a/Pindari_glacier_from_Zero_Point%2C_Uttarakhand.jpg" alt="ज़ीरो पॉइंट से दिखता पिंडारी हिमनद" caption="पिंडारी हिमनद (बागेश्वर), ज़ीरो पॉइंट से: यहीं से पिंडर नदी निकलती है, जो कर्णप्रयाग में अलकनंदा से मिलती है।" author="Yann" license="CC BY-SA 4.0" w={960} />
   <div class="table-wrap"><table>
     <thead><tr><th>हिमनद</th><th>ज़िला</th><th>नदी (स्रोत)</th><th>लंबाई (लगभग)</th><th>विशेष</th></tr></thead>
     <tbody>
@@ -138,10 +146,13 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Mount_Neelkanth_viewed_from_junction_of_Bhagirathi_Kharak_Glacier_and_Satopanth_Glacier.jpg/960px-Mount_Neelkanth_viewed_from_junction_of_Bhagirathi_Kharak_Glacier_and_Satopanth_Glacier.jpg" alt="भागीरथ खरक और सतोपंथ हिमनदों के संगम से दिखती नीलकंठ चोटी। आगे मलबे से ढका हिमनद" width="960" height="720" loading="lazy" referrerpolicy="no-referrer" />
     <figcaption>भागीरथ खरक और सतोपंथ हिमनदों के मिलन-स्थल से नीलकंठ, यही अलकनंदा का उद्गम-क्षेत्र है। ध्यान दें, हिमनद की सतह मलबे से ढकी है।<span class="cr">चित्र: <a href="https://commons.wikimedia.org/wiki/File:Mount_Neelkanth_viewed_from_junction_of_Bhagirathi_Kharak_Glacier_and_Satopanth_Glacier.jpg" target="_blank" rel="noopener nofollow">Bodhisattwa, CC BY-SA 4.0, Wikimedia Commons</a></span></figcaption>
   </figure>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>हिमनद और नदी की जोड़ियाँ: <b>गंगोत्री-भागीरथी</b>, <b>सतोपंथ-अलकनंदा</b>, <b>मिलम-गोरी</b>, <b>पिंडारी-पिंडर</b>। ध्यान दीजिए, पिंडारी और पिंडर, नाम ही मिलते हैं। राज्य का सबसे बड़ा <b>गंगोत्री</b>, कुमाऊँ का सबसे लंबा <b>मिलम</b>।</div>
 </section>
 
 <section id="gangotri">
   <h2>गंगोत्री हिमनद विस्तार से</h2>
+  <div class="talk"><div><p>गंगोत्री उत्तराखंड का सबसे बड़ा हिमनद है, लगभग 30 किलोमीटर लंबा। गंगोत्री धाम से लगभग 18-19 किलोमीटर ऊपर इसका मुहाना है, गोमुख। चारों ओर शिवलिंग, भागीरथी, चौखंबा जैसी ऊँची चोटियाँ इसे घेरे हुए हैं।</p></div></div>
+  <Figure file="2/2c/Terminus_of_Gangotri_Glacier_in_2017.jpg" alt="2017 में गंगोत्री हिमनद का मुहाना गोमुख" caption="गंगोत्री हिमनद का मुहाना (2017): 1935 से 2022 के बीच यह लगभग 1,700 मीटर पीछे खिसक चुका है।" author="Pathupawar" license="CC BY-SA 4.0" w={960} />
   <div class="table-wrap"><table>
     <tbody>
       <tr><th>लंबाई और चौड़ाई</th><td>लगभग 30 किमी लंबा, 0.5 से 2.5 किमी चौड़ा</td></tr>
@@ -158,6 +169,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="bhuakriti">
   <h2>हिमनदीय भू-आकृतियाँ</h2>
+  <div class="talk"><div><p>हिमनद एक विशाल रेगमाल की तरह काम करता है। जहाँ से गुज़रता है, घाटी को घिसकर अंग्रेज़ी के U जैसा बना देता है। नदी की घाटी V जैसी होती है, हिमनद की U जैसी। फूलों की घाटी इसका सुंदर उदाहरण है।</p></div></div>
   <Valleys />
   <div class="table-wrap"><table>
     <thead><tr><th>भू-आकृति</th><th>कैसे बनती है</th><th>उत्तराखंड में उदाहरण</th></tr></thead>
@@ -177,10 +189,12 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
       <figcaption>फूलों की घाटी (चमोली): हिमनद द्वारा गढ़ी चौड़ी घाटी। नंदा देवी के साथ UNESCO विश्व धरोहर (2005 में विस्तार)।<span class="cr">चित्र: <a href="https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India.jpg" target="_blank" rel="noopener nofollow">Rohit Sharma, CC BY-SA 4.0, Wikimedia Commons</a></span></figcaption>
     </figure>
   </div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong><b>V</b> यानी <b>व</b>हती नदी की घाटी, <b>U</b> यानी हिमनद की घाटी। और <b>सर्क</b> यानी कटोरा, जहाँ हिमनद पैदा होता है।</div>
 </section>
 
 <section id="jheel">
   <h2>हिमनदीय झीलें (ताल)</h2>
+  <div class="talk"><div><p>हिमनद जब पीछे हटता है तो अपने पीछे झीलें छोड़ जाता है, जिन्हें पहाड़ में ताल कहते हैं। इनमें सबसे रहस्यमय है रूपकुंड, जहाँ सैकड़ों पुराने कंकाल मिले हैं, इसलिए इसे कंकाल झील भी कहते हैं।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>झील</th><th>ज़िला</th><th>प्रकार और विशेष</th></tr></thead>
     <tbody>
@@ -198,6 +212,8 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="peeche">
   <h2>पीछे हटते हिमनद</h2>
+  <div class="talk"><div><p>दुनिया के गर्म होने का सबसे साफ़ सबूत हिमनदों में दिखता है। गंगोत्री हर साल कई मीटर पीछे खिसक रहा है। इसका असर केवल पहाड़ पर नहीं, नीचे मैदानों के करोड़ों लोगों के पानी पर भी पड़ेगा।</p></div></div>
+  <Figure file="b/bc/Gangotri_Glacier%2C_retreat_from_1780_to_2001.jpg" alt="उपग्रह चित्र पर 1780 से 2001 तक गंगोत्री हिमनद के पीछे हटने की रेखाएँ" caption="गंगोत्री हिमनद का पीछे हटना, 1780 से 2001 तक: रंगीन रेखाएँ अलग-अलग वर्षों में मुहाने की जगह दिखाती हैं।" author="NASA Earth Observatory" license="Public domain" orig narrow />
   <div class="table-wrap"><table>
     <thead><tr><th>हिमनद</th><th>पीछे हटने की दर (अध्ययन-अवधि)</th></tr></thead>
     <tbody>
@@ -215,6 +231,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="glof">
   <h2>GLOF व हिमनद-संबंधी आपदाएँ</h2>
+  <div class="talk"><div><p>हिमनद के आगे बनी झील का किनारा अक्सर ढीले पत्थर-मिट्टी या बर्फ़ से बना होता है। अगर वह अचानक टूट जाए, तो झील का सारा पानी एक साथ नीचे आता है। इसे GLOF कहते हैं। 2013 में केदारनाथ की तबाही के पीछे भी ऊपर की चोराबाड़ी झील का टूटना था।</p></div></div>
   <ol class="steps">
     <li><b>GLOF क्या</b>Glacial Lake Outburst Flood: हिमनदीय झील का बाँध (मोरेन या बर्फ़) अचानक टूटना और भारी बाढ़।</li>
     <li><b>ट्रिगर</b>भूकंप, हिमस्खलन या चट्टान गिरना झील में, अत्यधिक वर्षा, बर्फ़-कोर का पिघलना।</li>
@@ -233,6 +250,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="mahatva">
   <h2>हिमनदों का महत्व</h2>
+  <div class="talk"><div><p>हिमनदों को जल-मीनार कहा जाता है, यानी पानी की टंकी जो गर्मियों में धीरे-धीरे पानी छोड़ती है। इन्हीं की वजह से हमारी नदियाँ बारहों महीने बहती हैं, और बिजली बनती है।</p></div></div>
   <ul>
     <li><b>"जल-मीनार":</b> गंगा-यमुना बेसिन की करोड़ों की आबादी के लिए गर्मियों-शरद में जल-प्रवाह।</li>
     <li><b>ऊर्जा:</b> बारहमासी नदियाँ जलविद्युत को संभव बनाती हैं।</li>
