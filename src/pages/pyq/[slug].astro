@@ -31,7 +31,7 @@ const faq = [
     <ul>
       <li><b>परीक्षा:</b> {p.title}</li>
       <li><b>प्रश्नपत्र:</b> {p.paper}; परीक्षा तिथि {p.examDate}</li>
-      <li><b>उत्तर:</b> {official ? <>{by} की <a href={p.keyUrl} rel="nofollow noopener" target="_blank">{p.keyType}</a></> : <><a href={p.keyUrl}>{p.keyType}</a>. <b>यह आधिकारिक कुंजी नहीं है</b>; केवल स्रोत से पुष्ट उत्तर वाले प्रश्न यहाँ हैं, अंतिम उत्तर आयोग (sssc.uk.gov.in) की कुंजी से मान्य होगा</>}, {p.keyDate} (प्रश्न-पुस्तिका कोड {p.code}, सीरीज़ {p.series})। {deleted > 0 && <span>आयोग द्वारा हटाए गए प्रश्न: {deleted}।</span>}</li>
+      <li><b>उत्तर:</b> {official ? <>{by} की <a href={p.keyUrl} rel="nofollow noopener" target="_blank">{p.keyType}</a></> : <><a href={p.keyUrl}>{p.keyType}</a>. <b>यह आधिकारिक कुंजी नहीं है</b>; केवल स्रोत से पुष्ट उत्तर वाले प्रश्न यहाँ हैं, अंतिम उत्तर आयोग (sssc.uk.gov.in) की कुंजी से मान्य होगा</>}, {p.keyDate} (प्रश्न-पुस्तिका कोड {p.code}, सीरीज़ {p.series})। {deleted > 0 && <span>आयोग द्वारा हटाए गए या बोनस प्रश्न: {deleted}।</span>}</li>
       <li>यहाँ केवल <b>उत्तराखंड से जुड़े {p.questions.length} प्रश्न</b> हैं, 1 से {p.questions.length} तक क्रम में; हर प्रश्न के साथ मूल प्रश्नपत्र का क्रमांक भी दिया है। प्रश्न हिंदी में सरल रूप में लिखे गए हैं; विवाद होने पर आयोग का मूल अंग्रेज़ी रूपांतर मान्य होता है।</li>
     </ul>
   </div>
@@ -58,7 +58,7 @@ const faq = [
         <details>
           <summary>उत्तर देखें</summary>
           {q.a === null
-            ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया (Deleted)।</p>
+            ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class="ans">उत्तर: ({LETTER[q.a].toLowerCase()}) {q.o[q.a]}</p>}
           <p>{q.e} {q.link && <a href={q.link}>विस्तार से पढ़ें</a>}</p>
         </details>

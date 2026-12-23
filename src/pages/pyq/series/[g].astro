@@ -73,7 +73,7 @@ const schema = [
         <details>
           <summary>उत्तर और व्याख्या</summary>
           {q.a === null
-            ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया (Deleted)।</p>
+            ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class="ans">उत्तर: ({L[q.a]}) {q.o[q.a]}</p>}
           {q.e && <p class="ex">{q.e}</p>}
           <p class="foot">
