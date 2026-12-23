@@ -69,15 +69,15 @@ def block():
 def pyramid():
     rows = [('रजिस्टर', 'CPU के अंदर', ROSE, ROSE_L), ('कैश', 'CPU और RAM के बीच', AMBER, AMBER_L), ('RAM', 'मुख्य मेमोरी, अस्थायी', TEAL, TEAL_L),
             ('SSD', 'फ़्लैश, स्थायी', SKY, SKY_L), ('हार्ड डिस्क', 'चुंबकीय, स्थायी', VIO, VIO_L), ('CD / DVD / टेप', 'सबसे धीमे, सस्ते', MUTED, '#f5f5f4')]
-    b = []; cx = 400; top = 115; hgt = 62
+    b = []; cx = 450; top = 115; hgt = 62
     for i, (n, d, c, l) in enumerate(rows):
-        y = top + i * hgt; w1 = 120 + i * 92; w2 = 120 + (i + 1) * 92
+        y = top + i * hgt; w1 = 110 + i * 80; w2 = 110 + (i + 1) * 80
         pts = f'{cx-w1/2},{y} {cx+w1/2},{y} {cx+w2/2},{y+hgt-4} {cx-w2/2},{y+hgt-4}'
         b.append(f'<polygon points="{pts}" fill="{l}" stroke="{c}" stroke-width="2"/>')
         b.append(t(cx, y + 28, n, 19, 700, c)); b.append(t(cx, y + 48, d, 13, 400, MUTED))
-    b.append(arrow(70, 480, 70, 130, ROSE)); b.append(t(55, 300, 'गति और क़ीमत बढ़ती है', 15, 700, ROSE, 'middle', 'transform="rotate(-90 55 300)"'))
-    b.append(arrow(830, 130, 830, 480, SKY)); b.append(t(848, 300, 'क्षमता बढ़ती है', 15, 700, SKY, 'middle', 'transform="rotate(90 848 300)"'))
-    b.append(t(400, 520, 'ऊपर: छोटी, तेज़, महँगी · नीचे: बड़ी, धीमी, सस्ती', 16, 600, NAVY))
+    b.append(arrow(95, 480, 95, 125, ROSE)); b.append(t(72, 302, 'गति और क़ीमत बढ़ती है', 15, 700, ROSE, 'middle', 'transform="rotate(-90 72 302)"'))
+    b.append(arrow(805, 125, 805, 480, SKY)); b.append(t(828, 302, 'क्षमता बढ़ती है', 15, 700, SKY, 'middle', 'transform="rotate(-90 828 302)"'))
+    b.append(t(450, 520, 'ऊपर: छोटी, तेज़, महँगी · नीचे: बड़ी, धीमी, सस्ती', 16, 600, NAVY))
     page('memory-hierarchy', 900, 590, 'मेमोरी का पिरामिड', 'सबसे तेज़ से सबसे धीमी मेमोरी तक का क्रम', '\n'.join(b))
 
 
