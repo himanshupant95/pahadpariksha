@@ -27,7 +27,7 @@ const TAG2G: Record<string, GroupId> = {
   'संस्कृति': 'sanskriti', 'जनजाति': 'sanskriti', 'साहित्य': 'sanskriti',
   'भूगोल': 'bhugol', 'पर्यावरण': 'bhugol', 'आपदा': 'bhugol', 'वन': 'bhugol', 'जनगणना': 'bhugol', 'परियोजना': 'bhugol', 'कृषि': 'bhugol',
   'राजव्यवस्था': 'rajvyavastha', 'पंचायती राज': 'rajvyavastha',
-  'अर्थव्यवस्था': 'arth', 'उद्योग': 'arth', 'योजनाएँ': 'arth', 'सूचकांक': 'arth',
+  'अर्थव्यवस्था': 'arth', 'उद्योग': 'arth', 'योजनाएँ': 'arth', 'योजना': 'arth', 'सूचकांक': 'arth', 'शिक्षा': 'samsamayik',
   'करेंट अफेयर्स': 'samsamayik', 'विविध': 'samsamayik', 'खेल': 'samsamayik', 'पुरस्कार': 'samsamayik',
 };
 
@@ -36,6 +36,11 @@ const ISO: Record<string, string> = {
   'uksssc-kanishth-sahayak-2026': '2026-12-20', 'upper-pcs-2026': '2026-11-29', 'hc-aro-2025': '2026-05-19', 'aps-2024-main': '2026-03-14', 'dso-2025': '2025-11-02',
   'sec-ro-2024-main': '2025-09-25', 'ag-ro-aro-2024': '2025-07-27', 'upper-pcs-2025-pre': '2025-06-29',
   'acf-fro-2025': '2025-05-18', 'sec-ro-2024-pre': '2025-05-04', 'patwari-lekhpal-2022': '2023-02-12',
+  'lower-pcs-2024-pre': '2025-05-11', 'ro-aro-accounts-2024': '2025-03-01', 'dsp-telecom-2024': '2024-12-18', 'vet-officer-2023': '2024-02-21',
+  'agri-groupc-2023': '2024-01-07', 'ro-aro-2023-pre': '2023-12-17', 'eo-tri-2023': '2023-11-26', 'draftsman-2023': '2023-11-05',
+  'jail-warders-2022': '2023-10-15', 'rakshak-2023': '2023-08-06', 'deo-2023': '2023-06-07', 'forest-guard-2022': '2023-04-09',
+  'ri-technical-2022': '2023-03-01', 'junior-assistant-2022': '2023-03-05', 'geology-groupc-2021': '2022-06-01', 'cfo-2021': '2022-05-01',
+  'ag-ro-aro-2021': '2022-03-27', 'apo-2021': '2022-02-01', 'aps-ag-2021': '2022-01-30', 'lower-pcs-2021-pre': '2021-12-12', 'ro-aro-accounts-2021': '2021-08-01',
 };
 
 export interface Src { slug: string; short: string; date: string; iso: string; href: string; official: boolean; keyNote: string }
