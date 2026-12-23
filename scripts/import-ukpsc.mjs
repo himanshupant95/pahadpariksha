@@ -22,6 +22,7 @@ const fresh = [];
 for (const r of raw) {
   if (!r.href || !r.title) continue;
   if (/^instructions?$/i.test(r.title.trim())) continue; // every answer key has an "Instructions" PDF — noise
+  if (/^(format\b|.*\bproforma$|.*certificate format$)/i.test(r.title.trim())) continue; // blank forms attached to DV notices — noise
   const date = toISO(r.date || '');
   if (since && date && date < since) continue;
   const title = clean(r.adv && !r.title.includes(r.adv) ? `${r.adv} — ${r.title}` : r.title);

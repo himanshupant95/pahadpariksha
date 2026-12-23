@@ -19,7 +19,7 @@ export const SOURCES = [
     // scripts/import-ukpsc.mjs. The rules below are shared with that script.
     disabled: true,
     // each link points at its section page — use that for the category
-    categoryFromUrl: (u) => /answerkey/.test(u) ? 'उत्तर कुंजी' : /admitcard/.test(u) ? 'प्रवेश पत्र' : /result/.test(u) ? 'परिणाम'
+    categoryFromUrl: (u) => /answerkey/.test(u) ? 'उत्तर कुंजी' : /verifydocs/i.test(u) ? 'अभिलेख सत्यापन' : /\/interview\//.test(u) ? 'साक्षात्कार' : /admitcard/.test(u) ? 'प्रवेश पत्र' : /result/.test(u) ? 'परिणाम'
       : /recruitment/.test(u) ? 'भर्ती/विज्ञापन' : /calendar|exam-?schedule/.test(u) ? 'परीक्षा तिथि' : null,
     keep: (title, href) => !/tenders/.test(href),
   },

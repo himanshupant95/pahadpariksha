@@ -4,7 +4,7 @@
 //   S.No | Advertisement Name | Title | Publish Date | End Date | View | Link To Apply
 // where Title / dates / View hold small inner tables whose rows line up one-to-one.
 (async () => {
-  const SECTIONS = ['results', 'answerkey', 'admitcards', 'recruitment'];
+  const SECTIONS = ['results', 'answerkey', 'admitcards', 'recruitment', 'verifydocs', 'interview'];
   const txt = (el) => (el?.textContent || '').replace(/\s+/g, ' ').trim();
   const rowsOf = (cell) => { if (!cell) return []; const t = cell.querySelectorAll('table tr'); return t.length ? [...t] : [cell]; };
   const dmy = (el) => (txt(el).match(/\d{2}-\d{2}-\d{4}/) || [''])[0];
