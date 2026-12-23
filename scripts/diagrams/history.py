@@ -39,7 +39,7 @@ def ladder(name, title, sub, rows, w=900):
         if i < len(rows) - 1: b.append(arrow(w / 2, y + bh + 2, w / 2, y + bh + gap - 2))
     page(name, w, h, title, sub, '\n'.join(b))
 
-def steps(name, title, sub, items, w=960, per_row=4):
+def steps(name, title, sub, items=None, w=960, per_row=4):
     """items: (year, who, what)"""
     rows = (len(items) + per_row - 1) // per_row
     cw, ch, gx, gy = (w - 80 - (per_row - 1) * 24) / per_row, 150, 24, 40
@@ -60,7 +60,7 @@ def steps(name, title, sub, items, w=960, per_row=4):
             b.append(arrow(x + cw + 2, y + ch / 2, x + cw + gx - 2, y + ch / 2))
     page(name, w, h, title, sub, '\n'.join(b))
 
-steps('chand-safar', 'चंद राजवंश की कहानी: 8 पड़ाव', 'चंपावत से अल्मोड़ा तक, लगभग 1025 से 1790 ई.', [
+steps('chand-safar', 'चंद राजवंश की कहानी: 8 पड़ाव', 'चंपावत से अल्मोड़ा तक, लगभग 1025 से 1790 ई.', w=720, per_row=2, items=[
     ('लगभग 1025', 'सोमचंद', 'झूसी से आए|राजधानी चंपावत'),
     ('1365-1420', 'गरुड़ ज्ञानचंद', 'फ़िरोज़ तुगलक से तराई|सोर की विजय'),
     ('लगभग 1451', 'भारतीचंद', '12 वर्ष का घेरा|डोटी से आज़ादी'),
