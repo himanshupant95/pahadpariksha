@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="पुराने नाम, आज के स्थान">
+<title>पुराने नाम, आज के स्थान</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="900" height="520" fill="#fafaf9"/>
+<rect x="0" y="0" width="900" height="8" fill="#b45309"/>
+<text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >पुराने नाम, आज के स्थान</text>
+<text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >ग्रंथों और यात्रा-विवरणों के नाम आज कहाँ हैं</text>
+<rect x="40.0" y="110" width="257.3333333333333" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="70.0" cy="140" r="18" fill="#b45309"/><text x="70.0" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="98.0" y="147" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >पुराना नाम</text>
+<text x="168.66666666666666" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >गोविषाण</text>
+<text x="168.66666666666666" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >आज का काशीपुर</text>
+<text x="168.66666666666666" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >ऊधम सिंह नगर</text>
+<rect x="321.3333333333333" y="110" width="257.3333333333333" height="150" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="351.3333333333333" cy="140" r="18" fill="#0f766e"/><text x="351.3333333333333" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="379.3333333333333" y="147" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" >पुराना नाम</text>
+<text x="450.0" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >मायापुर</text>
+<text x="450.0" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >आज का हरिद्वार</text>
+<text x="450.0" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >गंगाद्वार भी कहा गया</text>
+<rect x="602.6666666666666" y="110" width="257.3333333333333" height="150" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="632.6666666666666" cy="140" r="18" fill="#0369a1"/><text x="632.6666666666666" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="660.6666666666666" y="147" font-size="17" font-weight="700" fill="#0369a1" text-anchor="start" >पुराना नाम</text>
+<text x="731.3333333333333" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >गोथला</text>
+<text x="731.3333333333333" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >आज का गोपेश्वर</text>
+<text x="731.3333333333333" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >चमोली</text>
+<rect x="40.0" y="300" width="257.3333333333333" height="150" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<circle cx="70.0" cy="330" r="18" fill="#6d28d9"/><text x="70.0" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="98.0" y="337" font-size="17" font-weight="700" fill="#6d28d9" text-anchor="start" >पुराना नाम</text>
+<text x="168.66666666666666" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >बाड़ाहाट</text>
+<text x="168.66666666666666" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >आज का उत्तरकाशी</text>
+<text x="168.66666666666666" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >भागीरथी तट</text>
+<rect x="321.3333333333333" y="300" width="257.3333333333333" height="150" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="351.3333333333333" cy="330" r="18" fill="#be123c"/><text x="351.3333333333333" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="379.3333333333333" y="337" font-size="17" font-weight="700" fill="#be123c" text-anchor="start" >पुराना नाम</text>
+<text x="450.0" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >ब्रह्मपुर</text>
+<text x="450.0" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >लखनपुर-वैराटपट्टन</text>
+<text x="450.0" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >चौखुटिया क्षेत्र माना जाता</text>
+<rect x="602.6666666666666" y="300" width="257.3333333333333" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="632.6666666666666" cy="330" r="18" fill="#b45309"/><text x="632.6666666666666" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >6</text>
+<text x="660.6666666666666" y="337" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >पुराना नाम</text>
+<text x="731.3333333333333" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >स्रुघ्न</text>
+<text x="731.3333333333333" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >यमुना क्षेत्र</text>
+<text x="731.3333333333333" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >कालसी के पास</text>
+<line x1="24" y1="482" x2="876" y2="482" stroke="#d6d3d1"/>
+<text x="24" y="505" font-size="14" font-weight="700" fill="#b45309" text-anchor="start" >pahadpariksha.in · उत्तराखंड का इतिहास</text>
+<text x="876" y="505" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0</text>
+</svg>

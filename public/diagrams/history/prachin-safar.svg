@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="प्राचीन उत्तराखंड की कहानी: 8 पड़ाव">
+<title>प्राचीन उत्तराखंड की कहानी: 8 पड़ाव</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="720" height="900" fill="#fafaf9"/>
+<rect x="0" y="0" width="720" height="8" fill="#b45309"/>
+<text x="360.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >प्राचीन उत्तराखंड की कहानी: 8 पड़ाव</text>
+<text x="360.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >ग्रंथों के संकेत से ब्रह्मपुर के पतन तक</text>
+<rect x="40.0" y="110" width="308.0" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="70.0" cy="140" r="18" fill="#b45309"/><text x="70.0" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="98.0" y="147" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >ग्रंथ</text>
+<text x="194.0" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >केदारखंड, मानसखंड</text>
+<text x="194.0" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >स्कंद पुराण के खंड</text>
+<text x="194.0" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >गढ़वाल और कुमाऊँ</text>
+<line x1="350.0" y1="185.0" x2="370.0" y2="185.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="110" width="308.0" height="150" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="402.0" cy="140" r="18" fill="#0f766e"/><text x="402.0" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="430.0" y="147" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" >लगभग 250 ई.पू.</text>
+<text x="526.0" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >कालसी</text>
+<text x="526.0" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >अशोक के 14 शिलालेख</text>
+<text x="526.0" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >प्राकृत, ब्राह्मी</text>
+<rect x="40.0" y="300" width="308.0" height="150" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="70.0" cy="330" r="18" fill="#0369a1"/><text x="70.0" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="98.0" y="337" font-size="17" font-weight="700" fill="#0369a1" text-anchor="start" >200 ई.पू.-300 ई.</text>
+<text x="194.0" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >कुणिंद</text>
+<text x="194.0" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >पहली ज्ञात राजसत्ता</text>
+<text x="194.0" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >अमोघभूति के सिक्के</text>
+<line x1="350.0" y1="375.0" x2="370.0" y2="375.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="300" width="308.0" height="150" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<circle cx="402.0" cy="330" r="18" fill="#6d28d9"/><text x="402.0" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="430.0" y="337" font-size="17" font-weight="700" fill="#6d28d9" text-anchor="start" >पहली-चौथी सदी</text>
+<text x="526.0" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >कुषाण, यौधेय</text>
+<text x="526.0" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >मैदान और तराई में</text>
+<text x="526.0" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >पहाड़ में कुणिंद बने रहे</text>
+<rect x="40.0" y="490" width="308.0" height="150" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="70.0" cy="520" r="18" fill="#be123c"/><text x="70.0" y="527" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="98.0" y="527" font-size="17" font-weight="700" fill="#be123c" text-anchor="start" >तीसरी सदी</text>
+<text x="194.0" y="570" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >शीलवर्मन</text>
+<text x="194.0" y="598" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >जगतग्राम में</text>
+<text x="194.0" y="620" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >चार अश्वमेध यज्ञ</text>
+<line x1="350.0" y1="565.0" x2="370.0" y2="565.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="490" width="308.0" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="402.0" cy="520" r="18" fill="#b45309"/><text x="402.0" y="527" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >6</text>
+<text x="430.0" y="527" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >चौथी सदी</text>
+<text x="526.0" y="570" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >कर्तृपुर</text>
+<text x="526.0" y="598" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >समुद्रगुप्त की</text>
+<text x="526.0" y="620" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >प्रयाग प्रशस्ति में नाम</text>
+<rect x="40.0" y="680" width="308.0" height="150" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="70.0" cy="710" r="18" fill="#0f766e"/><text x="70.0" y="717" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >7</text>
+<text x="98.0" y="717" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" >लाखामंडल</text>
+<text x="194.0" y="760" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >सिंहपुर के यादव</text>
+<text x="194.0" y="788" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >राजकुमारी ईश्वरा</text>
+<text x="194.0" y="810" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >शिव मंदिर, प्रशस्ति</text>
+<line x1="350.0" y1="755.0" x2="370.0" y2="755.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="680" width="308.0" height="150" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="402.0" cy="710" r="18" fill="#0369a1"/><text x="402.0" y="717" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >8</text>
+<text x="430.0" y="717" font-size="17" font-weight="700" fill="#0369a1" text-anchor="start" >सातवीं सदी</text>
+<text x="526.0" y="760" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >ह्वेनसांग</text>
+<text x="526.0" y="788" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >स्रुघ्न, ब्रह्मपुर</text>
+<text x="526.0" y="810" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >गोविषाण का वर्णन</text>
+<line x1="24" y1="862" x2="696" y2="862" stroke="#d6d3d1"/>
+<text x="24" y="885" font-size="14" font-weight="700" fill="#b45309" text-anchor="start" >pahadpariksha.in · उत्तराखंड का इतिहास</text>
+<text x="696" y="885" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0</text>
+</svg>
