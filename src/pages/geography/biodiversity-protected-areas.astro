@@ -1,6 +1,7 @@
 ---
 import ExamFacts from '../../components/ExamFacts.astro';
 import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import Figure from '../../components/Figure.astro';
 import GeoMap from '../../components/geo/GeoMap.astro';
 import Atlas from '../../components/geo/Atlas.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
@@ -59,6 +60,7 @@ const sources = [
   { label: 'Ramsar Convention: भारत का देश-प्रोफ़ाइल और रामसर स्थलों की सूची', url: 'https://www.ramsar.org/country-profile/india' },
   { label: 'Wikipedia: List of Uttarakhand state symbols (राज्य तितली 7 नवंबर 2016, राज्य मछली गोल्डन महसीर)', url: 'https://en.wikipedia.org/wiki/List_of_Uttarakhand_state_symbols' },
   { label: 'मानचित्र: पहाड़ परीक्षा: संरक्षित क्षेत्र सीमाएँ © OpenStreetMap contributors (ODbL), सीमाएँ DataMeet/Survey of India (CC BY 4.0)' },
+  { label: 'चित्र: Wikimedia Commons: Timothy Gonsalves (CC BY-SA 4.0), Rohit Sharma (CC BY-SA 4.0), Wang.QG (CC BY 4.0), Mildeep (CC BY-SA 4.0)' },
 ];
 
 const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Himalayan_Monal%2C_Chopta%2C_Uttarakhand.jpg/${w}px-Himalayan_Monal%2C_Chopta%2C_Uttarakhand.jpg`;
@@ -71,13 +73,14 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   image={img(960)} heroSrcset={`${img(500)} 500w, ${img(960)} 960w, ${img(1280)} 1280w`}
   imageAlt="चोपता (रुद्रप्रयाग) में हिमालयी मोनाल: इंद्रधनुषी नीले-हरे-तांबई पंखों वाला नर पक्षी"
   heroCredit={{ text: 'हिमालयी मोनाल (राज्य पक्षी), चोपता: Anjan Kumar Kundu, CC BY 4.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Himalayan_Monal,_Chopta,_Uttarakhand.jpg' }}
-  published="2026-11-20" updated="2026-11-21" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-20" updated="2026-12-23" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">कॉर्बेट के साल वनों में बाघ और गंगोत्री की चट्टानों पर हिम तेंदुआ, दोनों एक ही राज्य में, केवल 250 किमी के अंतर पर। यही ऊँचाई की विविधता उत्तराखंड की जैव विविधता का रहस्य है।</p>
 
 <section id="kya">
   <h2>जैव विविधता क्या है?</h2>
+  <div class="talk"><div><p>जैव विविधता यानी किसी जगह कितने तरह का जीवन है, पेड़, फूल, जानवर, पक्षी, कीड़े। उत्तराखंड इस मामले में बहुत अमीर है, क्योंकि यहाँ तराई के घने जंगल से लेकर बर्फ़ीले बुग्याल तक, हर तरह की जगह है। और हर जगह के अपने ख़ास जीव।</p></div></div>
   <dl class="kv">
     <dt>जैव विविधता</dt><dd>किसी क्षेत्र में जीवन की विविधता, तीन स्तरों पर: <b>आनुवंशिक</b> (एक प्रजाति के भीतर भिन्नता, जैसे मंडुवा की स्थानीय किस्में), <b>प्रजातीय</b> (कितनी प्रजातियाँ) और <b>पारिस्थितिक तंत्र</b> (वन, बुग्याल, नदी, आर्द्रभूमि)।</dd>
     <dt>स्थानिक (Endemic)</dt><dd>वह प्रजाति जो केवल किसी विशेष क्षेत्र में पाई जाती है।</dd>
@@ -89,6 +92,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="shreniyan">
   <h2>संरक्षित क्षेत्रों की श्रेणियाँ</h2>
+  <div class="talk"><div><p>सरकार जंगलों और जीवों को बचाने के लिए अलग-अलग स्तर के संरक्षित क्षेत्र बनाती है। सबसे कड़े नियम राष्ट्रीय उद्यान में, उससे कम अभयारण्य में, और सबसे लचीले संरक्षण आरक्षित में, जहाँ आसपास के लोगों की भागीदारी भी होती है।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>श्रेणी</th><th>कानून और संस्था</th><th>मानवीय गतिविधि</th><th>उत्तराखंड में संख्या</th></tr></thead>
     <tbody>
@@ -101,6 +105,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
       <tr><td><b>विश्व धरोहर (प्राकृतिक)</b></td><td>UNESCO</td><td>-</td><td>1 (नंदा देवी व फूलों की घाटी रा.उ.)</td></tr>
     </tbody>
   </table></div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>संख्याएँ <b>6-7-4</b>: <b>6</b> राष्ट्रीय उद्यान, <b>7</b> अभयारण्य, <b>4</b> संरक्षण आरक्षित। बढ़ते और फिर घटते क्रम में, छह, सात, चार।</div>
 </section>
 
 <section id="naksha">
@@ -111,6 +116,9 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="np">
   <h2>6 राष्ट्रीय उद्यान</h2>
+  <div class="talk"><div><p>उत्तराखंड के छह राष्ट्रीय उद्यानों में से सबसे मशहूर है कॉर्बेट, जो भारत का पहला राष्ट्रीय उद्यान भी है। 1936 में इसका नाम हेली नेशनल पार्क था। ऊपर के इलाक़ों में नंदा देवी और फूलों की घाटी हैं, जो मिलकर विश्व धरोहर हैं।</p></div></div>
+  <Figure file="5/50/Valley_of_flowers_national_park%2C_Uttarakhand%2C_India_03_%28edit%29.jpg" alt="फूलों की घाटी राष्ट्रीय उद्यान में फूलों से भरा घास का मैदान" caption="फूलों की घाटी (चमोली): हिमनद से बनी U-आकार घाटी, जो मानसून में रंग-बिरंगे फूलों से भर जाती है।" author="Rohit Sharma" license="CC BY-SA 4.0" w={960} />
+  <Figure file="c/ca/Elephants_Grass_Sal_Dhikala_Corbett_Reserve_Dec2019_R16_02266.jpg" alt="कॉर्बेट के ढिकाला में घास के मैदान में हाथियों का झुंड" caption="कॉर्बेट के ढिकाला क्षेत्र में हाथी: पीछे साल के जंगल और आगे घास के मैदान, तराई-भाबर का यही रूप है।" author="Timothy Gonsalves" license="CC BY-SA 4.0" w={960} />
   <div class="table-wrap"><table>
     <thead><tr><th>राष्ट्रीय उद्यान</th><th>स्थापना</th><th>क्षेत्रफल (वर्ग किमी, लगभग)</th><th>ज़िला</th><th>विशेष</th></tr></thead>
     <tbody>
@@ -126,10 +134,12 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Elephants%40JimCorbettNationalParkIndia.jpg/960px-Elephants%40JimCorbettNationalParkIndia.jpg" alt="जिम कॉर्बेट राष्ट्रीय उद्यान के घास के मैदान में एशियाई हाथियों का झुंड" width="960" height="640" loading="lazy" referrerpolicy="no-referrer" />
     <figcaption>कॉर्बेट के चौड़ (घास के मैदान) में हाथी: शिवालिक-तराई भूदृश्य उत्तर भारत का सबसे बड़ा हाथी-आवास है।<span class="cr">चित्र: <a href="https://commons.wikimedia.org/wiki/File:Elephants@JimCorbettNationalParkIndia.jpg" target="_blank" rel="noopener nofollow">Samarchauhan01, CC BY-SA 4.0, Wikimedia Commons</a></span></figcaption>
   </figure>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>पहला राष्ट्रीय उद्यान: <b>कॉर्बेट 1936</b>, तब नाम <b>हेली</b>, फिर रामगंगा, फिर कॉर्बेट। और फूलों की घाटी व नंदा देवी साथ-साथ, दोनों <b>चमोली</b> में, दोनों विश्व धरोहर।</div>
 </section>
 
 <section id="ws">
   <h2>7 वन्यजीव अभयारण्य</h2>
+  <div class="talk"><div><p>अभयारण्यों के नाम अक्सर उस जीव के नाम पर हैं जिसे बचाना है। जैसे केदारनाथ और अस्कोट, दोनों कस्तूरी मृग अभयारण्य। कस्तूरी मृग उत्तराखंड का राज्य पशु है, और इसकी नाभि की कस्तूरी के लिए इसका अवैध शिकार होता रहा है।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>अभयारण्य</th><th>स्थापना</th><th>क्षेत्रफल (वर्ग किमी, लगभग)</th><th>ज़िला</th><th>विशेष</th></tr></thead>
     <tbody>
@@ -144,10 +154,12 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   </table></div>
   <div class="box-myth"><strong><span class="tag myth">आँकड़ों में अंतर</span></strong>अभयारण्यों के क्षेत्रफल अधिसूचना, पुनर्सीमांकन और स्रोत के अनुसार बदलते हैं (जैसे केदारनाथ 957 या 975 वर्ग किमी, अस्कोट 1986 या 1987)। ऊपर दिए वर्ष WII राष्ट्रीय वन्यजीव डेटाबेस व अधिकांश स्रोतों के अनुसार हैं।</div>
   <p>हमारी गणना: 6 राष्ट्रीय उद्यान (लगभग 4,915 वर्ग किमी) + 7 अभयारण्य (लगभग 2,670 वर्ग किमी) लगभग 7,585 वर्ग किमी: राज्य के क्षेत्रफल का लगभग <b>14%</b> (संरक्षण आरक्षित जोड़कर लगभग 14.6%)।</p>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>सबसे पुराना <b>गोविंद</b> (1955, उत्तरकाशी), सबसे बड़ा <b>केदारनाथ</b>। गोविंद 1955 का, यानी आज़ादी के आठ साल बाद, बाक़ी सब बाद के।</div>
 </section>
 
 <section id="cr">
   <h2>संरक्षण आरक्षित व रामसर स्थल</h2>
+  <div class="talk"><div><p>पानी के किनारे के इलाक़े, यानी आर्द्रभूमि, प्रवासी पक्षियों के लिए होटल जैसे हैं। देहरादून का आसन बैराज ऐसी ही जगह है, जहाँ सर्दियों में दूर-दूर से पक्षी आते हैं। इसी वजह से यह उत्तराखंड का पहला रामसर स्थल बना।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>संरक्षण आरक्षित</th><th>स्थापना</th><th>ज़िला</th><th>विशेष</th></tr></thead>
     <tbody>
@@ -162,6 +174,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="vishesh">
   <h2>टाइगर रिज़र्व, बायोस्फ़ीयर रिज़र्व, विश्व धरोहर</h2>
+  <div class="talk"><div><p>कुछ क्षेत्रों को और ऊँचा दर्जा मिला है। कॉर्बेट 1973 में प्रोजेक्ट टाइगर की शुरुआत वाला रिज़र्व था। नंदा देवी बायोस्फ़ीयर रिज़र्व को UNESCO ने विश्व नेटवर्क में शामिल किया। ये दर्जे बताते हैं कि दुनिया इन जगहों को कितना कीमती मानती है।</p></div></div>
   <ul>
     <li><b>कॉर्बेट टाइगर रिज़र्व</b>: 1973 में प्रोजेक्ट टाइगर के पहले 9 रिज़र्व में। रा.उ. + सोनानदी अभयारण्य + बफ़र।</li>
     <li><b>राजाजी टाइगर रिज़र्व</b>: 2015 में घोषित (देश का 48वाँ)।</li>
@@ -173,11 +186,14 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="jeev">
   <h2>वन्यजीव: ऊँचाई के अनुसार</h2>
+  <div class="talk"><div><p>जैसे पेड़ ऊँचाई के साथ बदलते हैं, वैसे ही जानवर भी। नीचे हाथी, बाघ और घड़ियाल, बीच में गुलदार और काकड़, और ऊपर कस्तूरी मृग, भरल और हिम तेंदुआ।</p></div></div>
+  <Figure file="2/23/Moschus_chrysogaster_287858485_%28cropped%29.jpg" alt="अल्पाइन कस्तूरी मृग" caption="अल्पाइन कस्तूरी मृग: उत्तराखंड का राज्य पशु, ऊँचे बुग्यालों और झाड़ियों का जीव।" author="Wang.QG" license="CC BY 4.0" w={500} narrow />
   <FaunaZones />
 </section>
 
 <section id="ganana">
   <h2>वन्यजीव गणना (नवीनतम आधिकारिक)</h2>
+  <div class="talk"><div><p>बाघों की गिनती में उत्तराखंड देश के अग्रणी राज्यों में है। 2006 में 178 बाघ थे, 2022 में 560। यानी लगभग तीन गुना। हिम तेंदुए में भी यह देश में दूसरे स्थान पर है।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>प्रजाति</th><th>उत्तराखंड</th><th>गणना प्रति वर्ष</th><th>टिप्पणी</th></tr></thead>
     <tbody>
@@ -187,10 +203,13 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
     </tbody>
   </table></div>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>राष्ट्रीय स्तर पर SAIEE में हाथी 22,446 आँके गए। कई समाचारों ने इसे 2017 की तुलना में "गिरावट" बताया, पर WII की रिपोर्ट स्वयं इसे <b>नई आधार-रेखा</b> कहती है। "उत्तराखंड में हाथी घटे" लिखने से पहले यह शर्त जोड़ें।</div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>बाघ <b>560</b>, हिम तेंदुआ <b>124</b>। हिम तेंदुए में पहले <b>लद्दाख</b>, फिर <b>उत्तराखंड</b>।</div>
 </section>
 
 <section id="pratik">
   <h2>राज्य प्रतीक</h2>
+  <div class="talk"><div><p>हर राज्य के कुछ प्रतीक होते हैं, जैसे राज्य पशु, पक्षी, पेड़ और फूल। उत्तराखंड के सारे प्रतीक पहाड़ के हैं, कस्तूरी मृग, मोनाल, बुरांश और ब्रह्मकमल। इनमें से मोनाल अपने चमकीले रंगों के लिए मशहूर है।</p></div></div>
+  <Figure file="e/e7/HMonal.jpg" alt="चमकीले रंगों वाला हिमालयी मोनाल पक्षी" caption="हिमालयी मोनाल: उत्तराखंड का राज्य पक्षी, नर के पंख धूप में नीले-हरे-ताँबई रंग में चमकते हैं।" author="Mildeep" license="CC BY-SA 4.0" w={500} narrow />
   <div class="table-wrap"><table>
     <thead><tr><th>प्रतीक</th><th>नाम</th><th>वैज्ञानिक नाम</th></tr></thead>
     <tbody>
@@ -203,10 +222,12 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
     </tbody>
   </table></div>
   <p class="muted">पशु, पक्षी, वृक्ष, पुष्प 2001 में घोषित हुए।</p>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>चारों प्रतीक: <b>क-मो-बु-ब्र</b>, यानी कस्तूरी मृग (पशु), मोनाल (पक्षी), बुरांश (वृक्ष), ब्रह्मकमल (पुष्प)। बोलिए कमो बुब्र। और राज्य तितली <b>कॉमन पीकॉक</b>, 2016 में।</div>
 </section>
 
 <section id="sangharsh">
   <h2>मानव-वन्यजीव संघर्ष व ख़तरे</h2>
+  <div class="talk"><div><p>जंगल और गाँव जब पास-पास हों, तो इंसान और जानवर टकराते हैं। पहाड़ के गाँवों में गुलदार सबसे बड़ा डर है, और बंदर-सूअर खेत उजाड़ते हैं। कई गाँवों में खेती छूटने की एक बड़ी वजह यही है।</p></div></div>
   <ul>
     <li><b>संघर्ष:</b> गुलदार (तेंदुआ) पहाड़ी गाँवों में सबसे बड़ा ख़तरा। तराई-भाबर में हाथी व बाघ। बंदर-सूअर से फ़सल हानि (खेत बंजर होने का एक कारण)। वन्यजीव हमलों में मृत्यु: 2021 में 71, 2022 में 82, 2023 में 66 (राज्य आँकड़े, समाचार-संकलन)।</li>
     <li><b>अवैध शिकार:</b> कस्तूरी (मृग), बाघ-गुलदार की खाल-हड्डी, कीड़ाजड़ी जैसे वन-उत्पादों का अवैध व्यापार।</li>
@@ -218,6 +239,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="sansthan">
   <h2>संस्थान व संरक्षण प्रयास</h2>
+  <div class="talk"><div><p>देहरादून को भारत की वन राजधानी कह सकते हैं। यहाँ वन अनुसंधान संस्थान, भारतीय वन्यजीव संस्थान और भारतीय वन सर्वेक्षण, तीनों हैं। देश की वन रिपोर्ट भी यहीं से जारी होती है।</p></div></div>
   <div class="table-wrap"><table>
     <thead><tr><th>संस्थान</th><th>स्थान</th><th>कार्य</th></tr></thead>
     <tbody>
@@ -229,6 +251,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
       <tr><td>उत्तराखंड जैव विविधता बोर्ड</td><td>देहरादून</td><td>जैव विविधता अधिनियम 2002 के तहत। जैव विविधता प्रबंधन समितियाँ, लोक जैव विविधता रजिस्टर</td></tr>
     </tbody>
   </table></div>
+  <div class="trick"><strong>याद रखने की ट्रिक</strong>देहरादून के तीन संस्थान: <b>FRI</b> यानी वन विज्ञान, <b>WII</b> यानी वन्यजीव, <b>FSI</b> यानी वन सर्वे और ISFR रिपोर्ट।</div>
 </section>
 
 <section id="atlas">
