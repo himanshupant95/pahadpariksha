@@ -10,13 +10,15 @@
 <text x="125" y="266" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >कीबोर्ड, माउस,</text>
 <text x="125" y="286" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >स्कैनर, माइक</text>
 <rect x="290" y="120" width="320" height="260" rx="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
-<text x="450" y="152" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle" >CPU (मस्तिष्क)</text>
+<text x="450" y="152" font-size="21" font-weight="700" fill="#0f766e" text-anchor="middle" >CPU (Central Processing Unit)</text>
 <rect x="310" y="170" width="135" height="80" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
-<text x="377" y="204" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle" >ALU</text>
-<text x="377" y="228" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >गणना, तुलना</text>
+<text x="377" y="196" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle" >ALU</text>
+<text x="377" y="216" font-size="11" font-weight="600" fill="#0f766e" text-anchor="middle" >Arithmetic Logic Unit</text>
+<text x="377" y="236" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >गणना, तुलना</text>
 <rect x="455" y="170" width="135" height="80" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
-<text x="522" y="204" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle" >CU</text>
-<text x="522" y="228" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >नियंत्रण</text>
+<text x="522" y="196" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle" >CU</text>
+<text x="522" y="216" font-size="11" font-weight="600" fill="#0f766e" text-anchor="middle" >Control Unit</text>
+<text x="522" y="236" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >नियंत्रण</text>
 <rect x="310" y="262" width="280" height="44" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
 <text x="450" y="290" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >रजिस्टर: सबसे तेज़ अस्थायी भंडार</text>
 <text x="450" y="340" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle" >ALU + CU + रजिस्टर = CPU</text>

@@ -11,7 +11,7 @@ const toc = [
   { id: 'os', label: 'ऑपरेटिंग सिस्टम क्या है' }, { id: 'karya', label: 'OS के कार्य' }, { id: 'prakar', label: 'OS के प्रकार' },
   { id: 'open', label: 'ओपन-सोर्स और प्रोप्राइटरी' }, { id: 'windows', label: 'विंडोज़: संस्करण और फ़ीचर' }, { id: 'shortcut', label: 'कीबोर्ड शॉर्टकट' },
   { id: 'install', label: 'सॉफ़्टवेयर इंस्टॉल और हटाना' }, { id: 'control', label: 'कंट्रोल पैनल और सिस्टम टूल' }, { id: 'linux', label: 'लिनक्स की मूल बातें' },
-  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
   { k: 'OS', v: 'उपयोगकर्ता और हार्डवेयर के बीच का सिस्टम सॉफ़्टवेयर। OS का केंद्र: कर्नेल' },
@@ -35,7 +35,7 @@ const prakar: [string, string][] = [
   ['टाइम-शेयरिंग (मल्टी-यूज़र)', 'CPU का समय कई उपयोगकर्ताओं में बाँटना, सबको लगे कि कंप्यूटर उन्हीं का है। UNIX'],
   ['मल्टीटास्किंग', 'एक उपयोगकर्ता के कई प्रोग्राम एक साथ: गाना भी, टाइपिंग भी'],
   ['मल्टीप्रोसेसिंग', 'एक से अधिक CPU (या कोर) मिलकर काम करें'],
-  ['रियल-टाइम (RTOS)', 'तय समय-सीमा में जवाब देना अनिवार्य: मिसाइल, ABS ब्रेक, पेसमेकर, औद्योगिक रोबोट'],
+  ['रियल-टाइम OS (RTOS: Real-Time Operating System)', 'तय समय-सीमा में जवाब देना अनिवार्य: मिसाइल, ABS ब्रेक, पेसमेकर, औद्योगिक रोबोट'],
   ['डिस्ट्रिब्यूटेड', 'कई जुड़े हुए कंप्यूटर एक सिस्टम की तरह काम करें'],
   ['मोबाइल OS', 'स्मार्टफ़ोन के लिए: एंड्रॉयड (गूगल, लिनक्स कर्नेल पर), iOS (ऐपल)'],
 ];
@@ -43,10 +43,10 @@ const prakar: [string, string][] = [
 const osList: [string, string, string][] = [
   ['लिनक्स', 'ओपन-सोर्स', 'लिनस टोरवाल्ड्स, 1991। उबुंटू, फ़ेडोरा, डेबियन, रेड हैट इसके वितरण (डिस्ट्रो) हैं'],
   ['एंड्रॉयड', 'ओपन-सोर्स (AOSP)', 'गूगल, लिनक्स कर्नेल पर। दुनिया का सबसे ज़्यादा इस्तेमाल होने वाला मोबाइल OS'],
-  ['BOSS लिनक्स', 'ओपन-सोर्स', 'भारत ऑपरेटिंग सिस्टम सॉल्यूशंस, सी-डैक ने बनाया, भारतीय भाषाओं के साथ'],
+  ['BOSS लिनक्स', 'ओपन-सोर्स', 'Bharat Operating System Solutions, सी-डैक (C-DAC) ने बनाया, भारतीय भाषाओं के साथ'],
   ['विंडोज़', 'प्रोप्राइटरी', 'माइक्रोसॉफ़्ट, डेस्कटॉप पर सबसे ज़्यादा'],
   ['macOS, iOS', 'प्रोप्राइटरी', 'ऐपल, मैक कंप्यूटर और आईफ़ोन के लिए'],
-  ['MS-DOS', 'प्रोप्राइटरी', 'माइक्रोसॉफ़्ट, 1981, केवल कमांड (CLI), कोई चित्र नहीं'],
+  ['MS-DOS (Microsoft Disk Operating System)', 'प्रोप्राइटरी', 'माइक्रोसॉफ़्ट, 1981, केवल कमांड (CLI), कोई चित्र नहीं'],
 ];
 
 const winVer: [string, string, string][] = [
@@ -152,12 +152,12 @@ const sources = [
 
   <h2 id="os"><span class="n">1</span>ऑपरेटिंग सिस्टम क्या है</h2>
   <p><b>ऑपरेटिंग सिस्टम (OS)</b> वह सिस्टम सॉफ़्टवेयर है जो उपयोगकर्ता और हार्डवेयर के बीच <b>मध्यस्थ (इंटरफ़ेस)</b> का काम करता है और बाकी सभी प्रोग्रामों को चलने की जगह देता है। OS का केंद्रीय हिस्सा <b>कर्नेल</b> है, जो हार्डवेयर से सीधे बात करता है। उपयोगकर्ता के कमांड कर्नेल तक पहुँचाने वाला हिस्सा <b>शेल</b> कहलाता है।</p>
-  <p>कंप्यूटर चालू करने पर पहले ROM में रखा <b>BIOS (या UEFI)</b> हार्डवेयर की जाँच (<b>POST</b>) करता है, फिर OS को हार्ड डिस्क से RAM में लाता है। इस प्रक्रिया को <b>बूटिंग</b> कहते हैं। बंद कंप्यूटर को चालू करना <b>कोल्ड बूट</b> और चालू कंप्यूटर को रीस्टार्ट करना <b>वॉर्म बूट</b> है।</p>
+  <p>कंप्यूटर चालू करने पर पहले ROM में रखा <b>BIOS (Basic Input Output System)</b> या उसका नया रूप UEFI हार्डवेयर की जाँच (<b>POST: Power-On Self-Test</b>, यानी चालू होते ही ख़ुद की जाँच) करता है, फिर OS को हार्ड डिस्क से RAM में लाता है। इस प्रक्रिया को <b>बूटिंग</b> कहते हैं। बंद कंप्यूटर को चालू करना <b>कोल्ड बूट</b> और चालू कंप्यूटर को रीस्टार्ट करना <b>वॉर्म बूट</b> है।</p>
   <div class="easy"><h3>आसान भाषा में: OS को स्कूल से समझें</h3><ul><li><b>ऑपरेटिंग सिस्टम</b> = प्रिंसिपल, जो तय करता है कि कौन-सी कक्षा (प्रोग्राम) कब और किस कमरे (मेमोरी) में चलेगी</li><li><b>कर्नेल</b> = प्रिंसिपल का दफ़्तर, जहाँ असली फ़ैसले होते हैं</li><li><b>डिवाइस ड्राइवर</b> = अनुवादक, जो OS की बात प्रिंटर जैसी मशीन की भाषा में समझाता है</li><li><b>रीसायकल बिन</b> = रद्दी की टोकरी: फेंकी चीज़ वापस निकाल सकते हैं, खाली करने तक</li><li><b>बूटिंग</b> = सुबह स्कूल खुलना: पहले जाँच (POST), फिर काम शुरू</li></ul></div>
   <Diagram {...cd('os-layers')} />
   <div class="idg">
-    <div class="idc"><b>GUI</b><span class="u">ग्राफ़िकल यूज़र इंटरफ़ेस: आइकन, विंडो, माउस। विंडोज़, macOS।</span></div>
-    <div class="idc lk"><b>CLI</b><span class="u">कमांड लाइन इंटरफ़ेस: कमांड टाइप करना। MS-DOS, लिनक्स टर्मिनल।</span></div>
+    <div class="idc"><b>GUI (Graphical User Interface)</b><span class="u">हिंदी में: चित्रों वाला इंटरफ़ेस। आइकन, विंडो, माउस। विंडोज़, macOS।</span></div>
+    <div class="idc lk"><b>CLI (Command Line Interface)</b><span class="u">हिंदी में: कमांड लिखने वाला इंटरफ़ेस। कमांड टाइप करना। MS-DOS, लिनक्स टर्मिनल।</span></div>
   </div>
 
   <h2 id="karya"><span class="n">2</span>OS के कार्य</h2>
@@ -206,13 +206,19 @@ const sources = [
   </div>
   <table><thead><tr><th>कमांड</th><th>काम</th></tr></thead><tbody>{cmd.map((c) => <tr><td><b><code>{c[0]}</code></b></td><td>{c[1]}</td></tr>)}</tbody></table>
 
-  <h2 id="abhyas"><span class="n">10</span>खुद जाँचें: टैप करें</h2>
+  <h2 id="fullform"><span class="n">10</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
+  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>OS</b></td><td lang="en">Operating System</td><td>ऑपरेटिंग सिस्टम (प्रचालन तंत्र)</td></tr><tr><td><b>GUI</b></td><td lang="en">Graphical User Interface</td><td>चित्रों वाला इंटरफ़ेस</td></tr><tr><td><b>CLI</b></td><td lang="en">Command Line Interface</td><td>कमांड लिखने वाला इंटरफ़ेस</td></tr><tr><td><b>BIOS</b></td><td lang="en">Basic Input Output System</td><td>कंप्यूटर चालू करने वाला फ़र्मवेयर</td></tr><tr><td><b>POST</b></td><td lang="en">Power-On Self-Test</td><td>चालू होते ही हार्डवेयर की जाँच</td></tr><tr><td><b>RTOS</b></td><td lang="en">Real-Time Operating System</td><td>तय समय में जवाब देने वाला OS</td></tr><tr><td><b>DOS / MS-DOS</b></td><td lang="en">Disk Operating System / Microsoft DOS</td><td>कमांड वाला पुराना OS</td></tr><tr><td><b>BOSS</b></td><td lang="en">Bharat Operating System Solutions</td><td>सी-डैक का भारतीय लिनक्स</td></tr><tr><td><b>GNU</b></td><td lang="en">GNU's Not Unix</td><td>मुफ़्त सॉफ़्टवेयर परियोजना</td></tr><tr><td><b>GPL</b></td><td lang="en">General Public License</td><td>लिनक्स का मुफ़्त लाइसेंस</td></tr><tr><td><b>NTFS</b></td><td lang="en">New Technology File System</td><td>विंडोज़ की फ़ाइल व्यवस्था</td></tr><tr><td><b>FAT</b></td><td lang="en">File Allocation Table</td><td>पुरानी फ़ाइल व्यवस्था (FAT32)</td></tr><tr><td><b>iOS</b></td><td lang="en">iPhone Operating System</td><td>ऐपल का मोबाइल OS</td></tr><tr><td><b>AOSP</b></td><td lang="en">Android Open Source Project</td><td>एंड्रॉयड का खुला कोड</td></tr><tr><td><b>sudo</b></td><td lang="en">superuser do</td><td>एडमिन अधिकार से कमांड चलाना</td></tr><tr><td><b>pwd</b></td><td lang="en">print working directory</td><td>वर्तमान फ़ोल्डर का रास्ता</td></tr></tbody></table></div>
+  <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
+
+  <h2 id="abhyas"><span class="n">11</span>खुद जाँचें: टैप करें</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>
+  <h2 id="milan"><span class="n">12</span>दोहराव शृंखला</h2>
   <MatchSeries id="milan-series" title="ऑपरेटिंग सिस्टम: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">12</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">13</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं। UKSSSC परीक्षा में पूछे गए असली प्रश्न ऊपर <a href="#pyq">UKSSSC परीक्षा में पूछे गए प्रश्न</a> खंड में हैं।</p>
   <Quiz id="computer-operating-system" title="ऑपरेटिंग सिस्टम क्विज़" questions={questions} />
 </ComputerChapter>

@@ -51,9 +51,9 @@ def block():
     b = []
     b.append(box(40, 190, 170, 120, SKY_L, SKY)); b.append(t(125, 238, 'इनपुट यूनिट', 20, 700, SKY))
     b.append(t(125, 266, 'कीबोर्ड, माउस,', 14, 400, MUTED)); b.append(t(125, 286, 'स्कैनर, माइक', 14, 400, MUTED))
-    b.append(box(290, 120, 320, 260, TEAL_L, TEAL, 18, 3)); b.append(t(450, 152, 'CPU (मस्तिष्क)', 22, 700, TEAL))
-    b.append(box(310, 170, 135, 80, '#fff', TEAL)); b.append(t(377, 204, 'ALU', 20, 700)); b.append(t(377, 228, 'गणना, तुलना', 13, 400, MUTED))
-    b.append(box(455, 170, 135, 80, '#fff', TEAL)); b.append(t(522, 204, 'CU', 20, 700)); b.append(t(522, 228, 'नियंत्रण', 13, 400, MUTED))
+    b.append(box(290, 120, 320, 260, TEAL_L, TEAL, 18, 3)); b.append(t(450, 152, 'CPU (Central Processing Unit)', 21, 700, TEAL))
+    b.append(box(310, 170, 135, 80, '#fff', TEAL)); b.append(t(377, 196, 'ALU', 20, 700)); b.append(t(377, 216, 'Arithmetic Logic Unit', 11, 600, TEAL)); b.append(t(377, 236, 'गणना, तुलना', 13, 400, MUTED))
+    b.append(box(455, 170, 135, 80, '#fff', TEAL)); b.append(t(522, 196, 'CU', 20, 700)); b.append(t(522, 216, 'Control Unit', 11, 600, TEAL)); b.append(t(522, 236, 'नियंत्रण', 13, 400, MUTED))
     b.append(box(310, 262, 280, 44, '#fff', TEAL)); b.append(t(450, 290, 'रजिस्टर: सबसे तेज़ अस्थायी भंडार', 14, 600))
     b.append(t(450, 340, 'ALU + CU + रजिस्टर = CPU', 15, 700, TEAL))
     b.append(box(690, 190, 170, 120, AMBER_L, AMBER)); b.append(t(775, 238, 'आउटपुट यूनिट', 20, 700, AMBER))
@@ -231,11 +231,11 @@ def url_dns():
 # 9. Cloud models
 def cloud():
     layers = ['ऐप्लिकेशन', 'डेटा', 'रनटाइम', 'ऑपरेटिंग सिस्टम', 'वर्चुअलाइज़ेशन', 'सर्वर', 'स्टोरेज', 'नेटवर्क']
-    cols = [('अपना सर्वर', 'सब आपका', 8), ('IaaS', 'जैसे Amazon EC2', 4), ('PaaS', 'जैसे Google App Engine', 2), ('SaaS', 'जैसे Gmail', 0)]
+    cols = [('अपना सर्वर', 'सब आपका', 8), ('IaaS', 'Infrastructure as a Service · Amazon EC2', 4), ('PaaS', 'Platform as a Service · App Engine', 2), ('SaaS', 'Software as a Service · Gmail', 0)]
     b = []
     for ci, (name, ex, mine) in enumerate(cols):
         x = 40 + ci * 230
-        b.append(t(x + 100, 118, name, 21, 700, NAVY)); b.append(t(x + 100, 140, ex, 13, 400, MUTED))
+        b.append(t(x + 100, 118, name, 21, 700, NAVY)); b.append(t(x + 100, 140, ex, 11.5, 600, MUTED))
         for li, ln_ in enumerate(layers):
             y = 155 + li * 44; own = li < mine
             b.append(box(x, y, 200, 38, ROSE_L if own else TEAL_L, ROSE if own else TEAL, 8, 1.5)); b.append(t(x + 100, y + 25, ln_, 14, 600))
@@ -247,10 +247,10 @@ def cloud():
 # 10. AI ⊃ ML ⊃ DL ⊃ GenAI
 def ai():
     b = []
-    c = [(450, 330, 330, 230, 'कृत्रिम बुद्धि (AI)', 'मशीन में सोचने-समझने की क्षमता', VIO, VIO_L, 140),
-         (450, 360, 245, 165, 'मशीन लर्निंग (ML)', 'डेटा से ख़ुद सीखना', SKY, SKY_L, 225),
-         (450, 390, 165, 108, 'डीप लर्निंग', 'कई परतों वाला न्यूरल नेटवर्क', TEAL, TEAL_L, 310),
-         (450, 425, 90, 55, 'जनरेटिव AI', '', ROSE, ROSE_L, 430)]
+    c = [(450, 330, 330, 230, 'AI (Artificial Intelligence)', 'कृत्रिम बुद्धि: मशीन में सोचने-समझने की क्षमता', VIO, VIO_L, 140),
+         (450, 360, 245, 165, 'ML (Machine Learning)', 'डेटा से ख़ुद सीखना', SKY, SKY_L, 225),
+         (450, 390, 165, 108, 'Deep Learning', 'कई परतों वाला न्यूरल नेटवर्क', TEAL, TEAL_L, 310),
+         (450, 425, 90, 55, 'Generative AI', '', ROSE, ROSE_L, 430)]
     for cx, cy, rx, ry, n, d, col, l, ty in c:
         b.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{l}" stroke="{col}" stroke-width="3"/>')
         b.append(t(cx, ty, n, 19, 700, col))

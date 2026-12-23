@@ -11,7 +11,7 @@ const toc = [
   { id: 'office', label: 'ऑफ़िस ऑटोमेशन क्या है' }, { id: 'word', label: 'वर्ड प्रोसेसर (MS Word)' }, { id: 'excel', label: 'स्प्रेडशीट (MS Excel)' },
   { id: 'formula', label: 'एक्सेल के फ़ॉर्मूले और फ़ंक्शन' }, { id: 'chart', label: 'चार्ट, सॉर्ट, फ़िल्टर' }, { id: 'ppt', label: 'प्रेज़ेंटेशन (PowerPoint)' },
   { id: 'shortcut', label: 'ऑफ़िस के शॉर्टकट' }, { id: 'ext', label: 'फ़ाइल एक्सटेंशन' },
-  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
   { k: 'तीन टूल', v: 'वर्ड प्रोसेसर (Word, Writer), स्प्रेडशीट (Excel, Calc), प्रेज़ेंटेशन (PowerPoint, Impress)' },
@@ -98,8 +98,8 @@ const sc: [string, string, string][] = [
 const ext: [string, string][] = [
   ['.docx / .doc', 'Word दस्तावेज़ (नया / 2003 तक)'], ['.xlsx / .xls', 'Excel वर्कबुक'], ['.xlsm', 'मैक्रो वाली Excel फ़ाइल'],
   ['.pptx / .ppt', 'PowerPoint प्रेज़ेंटेशन'], ['.ppsx', 'सीधे स्लाइड शो में खुलने वाली फ़ाइल'], ['.dotx, .xltx, .potx', 'टेम्पलेट'],
-  ['.odt, .ods, .odp', 'ओपन डॉक्यूमेंट फ़ॉर्मेट (लिब्रेऑफ़िस): लेख, शीट, प्रेज़ेंटेशन'], ['.txt', 'सादा पाठ (नोटपैड)'], ['.rtf', 'रिच टेक्स्ट, फ़ॉर्मेटिंग के साथ, लगभग हर प्रोग्राम में खुलता है'],
-  ['.pdf', 'अडोब का पोर्टेबल डॉक्यूमेंट फ़ॉर्मेट, हर जगह एक जैसा दिखता है'], ['.csv', 'कॉमा से अलग किया गया सादा तालिका-डेटा'], ['.accdb (पहले .mdb)', 'MS Access डेटाबेस'],
+  ['.odt, .ods, .odp', 'ODF (Open Document Format, लिब्रेऑफ़िस): लेख, शीट, प्रेज़ेंटेशन'], ['.txt', 'सादा पाठ (नोटपैड)'], ['.rtf', 'RTF (Rich Text Format), फ़ॉर्मेटिंग के साथ, लगभग हर प्रोग्राम में खुलता है'],
+  ['.pdf', 'PDF (Portable Document Format), अडोब का फ़ॉर्मेट, हर जगह एक जैसा दिखता है'], ['.csv', 'CSV (Comma-Separated Values): कॉमा से अलग किया गया सादा तालिका-डेटा'], ['.accdb (पहले .mdb)', 'MS Access डेटाबेस'],
 ];
 
 const flip: [string, string][] = [
@@ -203,13 +203,19 @@ const sources = [
   <h2 id="ext"><span class="n">8</span>फ़ाइल एक्सटेंशन</h2>
   <table><thead><tr><th>एक्सटेंशन</th><th>फ़ाइल</th></tr></thead><tbody>{ext.map((e) => <tr><td><b><code>{e[0]}</code></b></td><td>{e[1]}</td></tr>)}</tbody></table>
 
-  <h2 id="abhyas"><span class="n">9</span>खुद जाँचें: टैप करें</h2>
+  <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
+  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>MS</b></td><td lang="en">Microsoft</td><td>माइक्रोसॉफ़्ट</td></tr><tr><td><b>PDF</b></td><td lang="en">Portable Document Format</td><td>हर जगह एक जैसा दिखने वाला दस्तावेज़</td></tr><tr><td><b>CSV</b></td><td lang="en">Comma-Separated Values</td><td>कॉमा से अलग किया तालिका-डेटा</td></tr><tr><td><b>RTF</b></td><td lang="en">Rich Text Format</td><td>फ़ॉर्मेटिंग वाला सरल दस्तावेज़</td></tr><tr><td><b>ODF</b></td><td lang="en">Open Document Format</td><td>लिब्रेऑफ़िस का खुला फ़ॉर्मेट</td></tr><tr><td><b>XML</b></td><td lang="en">Extensible Markup Language</td><td>.docx, .xlsx के "x" का अर्थ</td></tr><tr><td><b>WYSIWYG</b></td><td lang="en">What You See Is What You Get</td><td>जैसा स्क्रीन पर, वैसा ही छपेगा</td></tr><tr><td><b>VLOOKUP / HLOOKUP</b></td><td lang="en">Vertical Lookup / Horizontal Lookup</td><td>खड़ी / आड़ी खोज</td></tr><tr><td><b>SUM, AVG, MAX, MIN</b></td><td lang="en">Sum, Average, Maximum, Minimum</td><td>जोड़, औसत, अधिकतम, न्यूनतम</td></tr></tbody></table></div>
+  <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
+
+  <h2 id="abhyas"><span class="n">10</span>खुद जाँचें: टैप करें</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">10</span>दोहराव शृंखला</h2>
+  <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>
   <MatchSeries id="milan-series" title="ऑफ़िस ऑटोमेशन: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">11</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">12</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं। UKSSSC परीक्षा में पूछे गए असली प्रश्न ऊपर <a href="#pyq">UKSSSC परीक्षा में पूछे गए प्रश्न</a> खंड में हैं।</p>
   <Quiz id="computer-office-automation" title="ऑफ़िस ऑटोमेशन क्विज़" questions={questions} />
 </ComputerChapter>

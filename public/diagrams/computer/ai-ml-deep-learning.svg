@@ -6,16 +6,16 @@
 <text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >AI, मशीन लर्निंग, डीप लर्निंग और जनरेटिव AI</text>
 <text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >ये चारों आपस में कैसे जुड़े हैं</text>
 <ellipse cx="450" cy="330" rx="330" ry="230" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
-<text x="450" y="140" font-size="19" font-weight="700" fill="#6d28d9" text-anchor="middle" >कृत्रिम बुद्धि (AI)</text>
-<text x="450" y="162" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >मशीन में सोचने-समझने की क्षमता</text>
+<text x="450" y="140" font-size="19" font-weight="700" fill="#6d28d9" text-anchor="middle" >AI (Artificial Intelligence)</text>
+<text x="450" y="162" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >कृत्रिम बुद्धि: मशीन में सोचने-समझने की क्षमता</text>
 <ellipse cx="450" cy="360" rx="245" ry="165" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
-<text x="450" y="225" font-size="19" font-weight="700" fill="#0369a1" text-anchor="middle" >मशीन लर्निंग (ML)</text>
+<text x="450" y="225" font-size="19" font-weight="700" fill="#0369a1" text-anchor="middle" >ML (Machine Learning)</text>
 <text x="450" y="247" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >डेटा से ख़ुद सीखना</text>
 <ellipse cx="450" cy="390" rx="165" ry="108" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
-<text x="450" y="310" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle" >डीप लर्निंग</text>
+<text x="450" y="310" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle" >Deep Learning</text>
 <text x="450" y="332" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >कई परतों वाला न्यूरल नेटवर्क</text>
 <ellipse cx="450" cy="425" rx="90" ry="55" fill="#ffe4e6" stroke="#be123c" stroke-width="3"/>
-<text x="450" y="430" font-size="19" font-weight="700" fill="#be123c" text-anchor="middle" >जनरेटिव AI</text>
+<text x="450" y="430" font-size="19" font-weight="700" fill="#be123c" text-anchor="middle" >Generative AI</text>
 <text x="450" y="600" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle" >हर बड़ा घेरा छोटे को अपने अंदर रखता है: जनरेटिव AI ⊂ डीप लर्निंग ⊂ ML ⊂ AI</text>
 <line x1="24" y1="632" x2="876" y2="632" stroke="#d6d3d1"/>
 <text x="24" y="655" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>

@@ -11,7 +11,7 @@ const toc = [
   { id: 'network', label: 'नेटवर्क क्या है, विशेषताएँ' }, { id: 'prakar', label: 'नेटवर्क के प्रकार' }, { id: 'device', label: 'नेटवर्क डिवाइस' },
   { id: 'media', label: 'संचार माध्यम' }, { id: 'mode', label: 'संचार के तरीके' }, { id: 'topology', label: 'नेटवर्क टोपोलॉजी' },
   { id: 'osi', label: 'OSI मॉडल' }, { id: 'tcpip', label: 'TCP/IP मॉडल' },
-  { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
   { k: 'प्रकार (दायरे से)', v: 'PAN (कुछ मीटर) < LAN (भवन) < MAN (शहर) < WAN (देश-दुनिया)। सबसे बड़ा WAN: इंटरनेट' },
@@ -31,27 +31,27 @@ const visheshta: [string, string][] = [
 ];
 
 const prakar: [string, string, string][] = [
-  ['PAN (पर्सनल एरिया नेटवर्क)', 'लगभग 10 मीटर तक, एक व्यक्ति के डिवाइस', 'ब्लूटूथ से फ़ोन और ईयरफ़ोन, USB'],
-  ['LAN (लोकल एरिया नेटवर्क)', 'एक कमरा, भवन या परिसर', 'स्कूल की कंप्यूटर लैब, दफ़्तर। ईथरनेट, वाई-फ़ाई (WLAN)'],
-  ['CAN (कैंपस एरिया नेटवर्क)', 'कई भवनों वाला परिसर', 'विश्वविद्यालय, सैन्य छावनी'],
-  ['MAN (मेट्रोपॉलिटन एरिया नेटवर्क)', 'एक शहर', 'शहर की केबल टीवी, शहरभर की बैंक शाखाएँ'],
-  ['WAN (वाइड एरिया नेटवर्क)', 'देश, महाद्वीप, पूरी दुनिया', 'इंटरनेट (सबसे बड़ा), रेलवे आरक्षण, ATM नेटवर्क'],
+  ['PAN (Personal Area Network)', 'लगभग 10 मीटर तक, एक व्यक्ति के डिवाइस', 'ब्लूटूथ से फ़ोन और ईयरफ़ोन, USB'],
+  ['LAN (Local Area Network)', 'एक कमरा, भवन या परिसर', 'स्कूल की कंप्यूटर लैब, दफ़्तर। ईथरनेट, वाई-फ़ाई (WLAN)'],
+  ['CAN (Campus Area Network)', 'कई भवनों वाला परिसर', 'विश्वविद्यालय, सैन्य छावनी'],
+  ['MAN (Metropolitan Area Network)', 'एक शहर', 'शहर की केबल टीवी, शहरभर की बैंक शाखाएँ'],
+  ['WAN (Wide Area Network)', 'देश, महाद्वीप, पूरी दुनिया', 'इंटरनेट (सबसे बड़ा), रेलवे आरक्षण, ATM नेटवर्क'],
 ];
 
 const device: [string, string, string][] = [
-  ['NIC (नेटवर्क इंटरफ़ेस कार्ड)', 'फ़िज़िकल/डेटा लिंक', 'कंप्यूटर को नेटवर्क से जोड़ता है। हर NIC का अपना 48-बिट MAC पता'],
+  ['NIC (Network Interface Card)', 'फ़िज़िकल/डेटा लिंक', 'कंप्यूटर को नेटवर्क से जोड़ता है। हर NIC का अपना 48-बिट MAC (Media Access Control) पता'],
   ['हब', 'फ़िज़िकल (परत 1)', 'आया डेटा सभी पोर्ट पर भेज देता है, "बुद्धिहीन"'],
   ['रिपीटर', 'फ़िज़िकल (परत 1)', 'कमज़ोर हुए सिग्नल को फिर से मज़बूत करके आगे भेजता है'],
   ['ब्रिज', 'डेटा लिंक (परत 2)', 'एक ही प्रकार के दो LAN जोड़ता है'],
   ['स्विच', 'डेटा लिंक (परत 2)', 'MAC पता देखकर डेटा केवल सही कंप्यूटर को भेजता है'],
   ['राउटर', 'नेटवर्क (परत 3)', 'अलग-अलग नेटवर्क जोड़ता है, IP पता देखकर सबसे अच्छा रास्ता चुनता है। घर का वाई-फ़ाई राउटर'],
   ['गेटवे', 'सभी परतें तक', 'अलग-अलग प्रोटोकॉल वाले नेटवर्कों के बीच अनुवादक'],
-  ['मॉडेम', 'फ़िज़िकल', 'मॉड्यूलेटर-डिमॉड्यूलेटर: डिजिटल सिग्नल को एनालॉग में और वापस बदलता है (टेलीफ़ोन लाइन से इंटरनेट)'],
+  ['मॉडेम', 'फ़िज़िकल', 'MOdulator-DEModulator: डिजिटल सिग्नल को एनालॉग में और वापस बदलता है (टेलीफ़ोन लाइन से इंटरनेट)'],
   ['एक्सेस पॉइंट', 'डेटा लिंक', 'तार वाले नेटवर्क से वाई-फ़ाई डिवाइस जोड़ता है'],
 ];
 
 const media: [string, string, string][] = [
-  ['ट्विस्टेड पेयर', 'तार वाला (गाइडेड)', 'तांबे के तारों के मरोड़े जोड़े; LAN में सबसे आम (Cat5e, Cat6, RJ-45 कनेक्टर)। UTP बिना कवच, STP कवच वाला'],
+  ['ट्विस्टेड पेयर', 'तार वाला (गाइडेड)', 'तांबे के तारों के मरोड़े जोड़े; LAN में सबसे आम (Cat5e, Cat6, RJ-45 कनेक्टर)। UTP (Unshielded Twisted Pair) बिना कवच, STP (Shielded Twisted Pair) कवच वाला'],
   ['कोएक्सियल केबल', 'तार वाला', 'केंद्र में तांबा, चारों ओर जाली की ढाल; केबल टीवी'],
   ['ऑप्टिकल फ़ाइबर', 'तार वाला', 'काँच या प्लास्टिक के रेशे में प्रकाश; पूर्ण आंतरिक परावर्तन (टोटल इंटरनल रिफ़्लेक्शन) पर आधारित, सबसे तेज़, लंबी दूरी, बिजली के हस्तक्षेप से मुक्त'],
   ['रेडियो तरंगें', 'बिना तार (अनगाइडेड)', 'वाई-फ़ाई, FM रेडियो, मोबाइल'],
@@ -60,9 +60,9 @@ const media: [string, string, string][] = [
 ];
 const wireless: [string, string][] = [
   ['ब्लूटूथ', 'छोटी दूरी (PAN), 2.4 GHz। नाम डेनमार्क के राजा हेराल्ड ब्लूटूथ पर'],
-  ['वाई-फ़ाई', 'IEEE 802.11 मानक, 2.4 GHz और 5 GHz (नए में 6 GHz भी)'],
-  ['NFC', 'कुछ सेंटीमीटर, टैप करके भुगतान'],
-  ['Li-Fi', 'प्रकाश (LED) से डेटा, शब्द हेराल्ड हास ने दिया (2011)'],
+  ['Wi-Fi (Wireless Fidelity)', 'IEEE 802.11 मानक, 2.4 GHz और 5 GHz (नए में 6 GHz भी)'],
+  ['NFC (Near Field Communication)', 'कुछ सेंटीमीटर, टैप करके भुगतान'],
+  ['Li-Fi (Light Fidelity)', 'प्रकाश (LED) से डेटा, शब्द हेराल्ड हास ने दिया (2011)'],
 ];
 
 const mode: [string, string, string][] = [
@@ -169,13 +169,13 @@ const sources = [
   <div class="box-exam"><strong>गणना वाला प्रश्न</strong>पूर्ण मेश में <b>n(n−1)/2</b> केबल और हर कंप्यूटर पर <b>n−1</b> पोर्ट। 5 कंप्यूटर: 5×4/2 = <b>10 केबल</b>, हर कंप्यूटर पर 4 पोर्ट। स्टार में n कंप्यूटर के लिए n केबल।</div>
 
   <h2 id="osi"><span class="n">7</span>OSI मॉडल</h2>
-  <p><b>OSI (ओपन सिस्टम्स इंटरकनेक्शन)</b> मॉडल को <b>ISO</b> (अंतरराष्ट्रीय मानकीकरण संगठन) ने 1984 में मानक के रूप में अपनाया। यह नेटवर्क संचार को <b>7 परतों</b> में बाँटकर समझाने वाला वैचारिक ढाँचा है; हर परत अपने ऊपर वाली परत को सेवा देती है।</p>
+  <p><b>OSI (Open Systems Interconnection)</b> मॉडल को <b>ISO</b> (International Organization for Standardization, अंतरराष्ट्रीय मानकीकरण संगठन) ने 1984 में मानक के रूप में अपनाया। यह नेटवर्क संचार को <b>7 परतों</b> में बाँटकर समझाने वाला वैचारिक ढाँचा है; हर परत अपने ऊपर वाली परत को सेवा देती है।</p>
   <div class="table-wrap"><table><thead><tr><th>परत</th><th>नाम</th><th>काम</th><th>उदाहरण</th></tr></thead><tbody>{osi.map((o) => <tr><td><b>{o[0]}</b></td><td><b>{o[1]}</b></td><td>{o[2]}</td><td>{o[3]}</td></tr>)}</tbody></table></div>
   <Diagram {...cd('osi-tcpip-model')} />
   <div class="key"><span class="ic">🧠</span><p><strong>क्रम याद करें</strong>नीचे से ऊपर: <b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way = फ़िज़िकल, डेटा लिंक, नेटवर्क, ट्रांसपोर्ट, सेशन, प्रेज़ेंटेशन, एप्लिकेशन।</p></div>
 
   <h2 id="tcpip"><span class="n">8</span>TCP/IP मॉडल</h2>
-  <p>इंटरनेट असल में <b>TCP/IP</b> मॉडल पर चलता है, जिसे विंटन सर्फ़ और रॉबर्ट कान ने विकसित किया; ARPANET ने 1 जनवरी 1983 को इसे अपनाया। इसमें <b>4 परतें</b> हैं:</p>
+  <p>इंटरनेट असल में <b>TCP/IP</b> (Transmission Control Protocol / Internet Protocol) मॉडल पर चलता है, जिसे विंटन सर्फ़ और रॉबर्ट कान ने विकसित किया; ARPANET ने 1 जनवरी 1983 को इसे अपनाया। इसमें <b>4 परतें</b> हैं:</p>
   <div class="pr">
     <div><span>एप्लिकेशन</span><b>OSI की 5, 6, 7 (HTTP, DNS, SMTP)</b></div>
     <div><span>ट्रांसपोर्ट</span><b>OSI की 4 (TCP, UDP)</b></div>
@@ -183,18 +183,24 @@ const sources = [
     <div><span>नेटवर्क एक्सेस (लिंक)</span><b>OSI की 1, 2 (ईथरनेट, वाई-फ़ाई)</b></div>
   </div>
   <div class="idg">
-    <div class="idc"><b>TCP</b><span class="u">कनेक्शन बनाकर भेजता है, हर पैकेट की पुष्टि, खोया हुआ दोबारा। भरोसेमंद, थोड़ा धीमा: वेब, ईमेल।</span></div>
-    <div class="idc lk"><b>UDP</b><span class="u">बिना कनेक्शन, बिना पुष्टि। तेज़, पर कुछ पैकेट खो सकते हैं: लाइव वीडियो, ऑनलाइन गेम, DNS।</span></div>
+    <div class="idc"><b>TCP (Transmission Control Protocol)</b><span class="u">कनेक्शन बनाकर भेजता है, हर पैकेट की पुष्टि, खोया हुआ दोबारा। भरोसेमंद, थोड़ा धीमा: वेब, ईमेल।</span></div>
+    <div class="idc lk"><b>UDP (User Datagram Protocol)</b><span class="u">बिना कनेक्शन, बिना पुष्टि। तेज़, पर कुछ पैकेट खो सकते हैं: लाइव वीडियो, ऑनलाइन गेम, DNS।</span></div>
   </div>
   <p>IP पते, DNS और इंटरनेट के प्रोटोकॉल <a href="/computer/internet-web/">अध्याय 5</a> में।</p>
 
-  <h2 id="abhyas"><span class="n">9</span>खुद जाँचें: टैप करें</h2>
+  <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
+  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>LAN</b></td><td lang="en">Local Area Network</td><td>स्थानीय नेटवर्क (भवन)</td></tr><tr><td><b>WLAN</b></td><td lang="en">Wireless Local Area Network</td><td>बिना तार का LAN (वाई-फ़ाई)</td></tr><tr><td><b>MAN</b></td><td lang="en">Metropolitan Area Network</td><td>शहर स्तर का नेटवर्क</td></tr><tr><td><b>WAN</b></td><td lang="en">Wide Area Network</td><td>विस्तृत क्षेत्र नेटवर्क</td></tr><tr><td><b>PAN</b></td><td lang="en">Personal Area Network</td><td>व्यक्तिगत नेटवर्क</td></tr><tr><td><b>CAN</b></td><td lang="en">Campus Area Network</td><td>परिसर नेटवर्क</td></tr><tr><td><b>NIC</b></td><td lang="en">Network Interface Card</td><td>नेटवर्क कार्ड</td></tr><tr><td><b>MAC</b></td><td lang="en">Media Access Control</td><td>हार्डवेयर का स्थायी पता</td></tr><tr><td><b>OSI</b></td><td lang="en">Open Systems Interconnection</td><td>7 परतों वाला मॉडल</td></tr><tr><td><b>ISO</b></td><td lang="en">International Organization for Standardization</td><td>अंतरराष्ट्रीय मानकीकरण संगठन</td></tr><tr><td><b>TCP</b></td><td lang="en">Transmission Control Protocol</td><td>भरोसेमंद डेटा भेजने का नियम</td></tr><tr><td><b>UDP</b></td><td lang="en">User Datagram Protocol</td><td>तेज़, बिना पुष्टि वाला नियम</td></tr><tr><td><b>IP</b></td><td lang="en">Internet Protocol</td><td>पते और रास्ते का नियम</td></tr><tr><td><b>UTP / STP</b></td><td lang="en">Unshielded / Shielded Twisted Pair</td><td>बिना कवच / कवच वाली केबल</td></tr><tr><td><b>Wi-Fi</b></td><td lang="en">Wireless Fidelity</td><td>बिना तार का इंटरनेट</td></tr><tr><td><b>Li-Fi</b></td><td lang="en">Light Fidelity</td><td>प्रकाश से डेटा</td></tr><tr><td><b>NFC</b></td><td lang="en">Near Field Communication</td><td>बहुत पास का संचार</td></tr><tr><td><b>Modem</b></td><td lang="en">Modulator-Demodulator</td><td>डिजिटल को एनालॉग और वापस बदलने वाला</td></tr><tr><td><b>IEEE</b></td><td lang="en">Institute of Electrical and Electronics Engineers</td><td>मानक बनाने वाली संस्था (802.11)</td></tr><tr><td><b>RJ-45</b></td><td lang="en">Registered Jack 45</td><td>LAN केबल का कनेक्टर</td></tr><tr><td><b>bps</b></td><td lang="en">bits per second</td><td>डेटा गति की इकाई</td></tr><tr><td><b>P2P</b></td><td lang="en">Peer-to-Peer</td><td>बराबरी वाला नेटवर्क</td></tr></tbody></table></div>
+  <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
+
+  <h2 id="abhyas"><span class="n">10</span>खुद जाँचें: टैप करें</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">10</span>दोहराव शृंखला</h2>
+  <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>
   <MatchSeries id="milan-series" title="कंप्यूटर नेटवर्क: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">11</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">12</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं।</p>
   <Quiz id="computer-computer-networks" title="कंप्यूटर नेटवर्क क्विज़" questions={questions} />
 </ComputerChapter>
