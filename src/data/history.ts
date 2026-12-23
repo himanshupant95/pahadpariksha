@@ -27,8 +27,10 @@ export const CHAPTERS: Chapter[] = [
     img: thumb('e/e3/Royal_Palace_of_Narendra_Nagar%2C_Uttarakhand_WTK20150913-DSC00029.jpg') },
   { part: 8, slug: 'freedom-struggle', title: 'स्वतंत्रता संग्राम व जन आंदोलन', period: '1857 से 1949 ई.', hook: 'कालू महरा, कुली बेगार, पेशावर कांड, तिलाड़ी, सल्ट-सालम, श्रीदेव सुमन, टिहरी का विलय', live: true,
     img: thumb('e/eb/Kausani%2C_Uttarakhand_263639%2C_India_-_panoramio.jpg') },
-  { part: 9, slug: 'statehood-movement', title: 'राज्य आंदोलन और राज्य निर्माण', period: '1938 से 2026', hook: 'उक्रांद, कौशिक समिति, खटीमा-मसूरी-रामपुर तिराहा, 9 नवंबर 2000, गैरसैंण, मुख्यमंत्री, UCC, रजत जयंती', live: true,
+  { part: 9, slug: 'statehood-movement', title: 'राज्य आंदोलन और राज्य निर्माण', period: '1938 से 2000', hook: 'उक्रांद, कौशिक समिति, खटीमा-मसूरी-रामपुर तिराहा, 9 नवंबर 2000, गैरसैंण', live: true,
     img: thumb('e/e1/Bhararisain-Vidhan-sabha-Uttarakhand.jpg') },
+  { part: 10, slug: 'uttarakhand-since-2000', title: 'उत्तराखंड राज्य: 2000 से 2026', period: '2000 से 2026', hook: '10 मुख्यमंत्री, 9 राज्यपाल, पाँच चुनाव, UCC और भू-कानून, केदारनाथ से धराली तक आपदाएँ, रजत जयंती', live: true,
+    img: thumb('6/63/The_President_of_India%2C_Smt._Droupadi_Murmu%2C_addressed_the_Uttarakhand_Legislative_Assembly_in_Dehradun%2C_Uttarakhand%2C_on_November_03%2C_2025.jpg') },
 ];
 
 export const chapterHref = (c: Chapter) => `/history/${c.slug}/`;
