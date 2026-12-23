@@ -1,5 +1,6 @@
 ---
 import PolityChapter from '../../layouts/PolityChapter.astro';
+import Figure from '../../components/Figure.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
 import Quiz from '../../components/Quiz.astro';
 import questions from '../../data/quizzes/polity-elections-parties.json';
@@ -45,6 +46,7 @@ const sources = [
   { label: 'मुख्य निर्वाचन अधिकारी, उत्तराखंड: राज्यसभा चुनाव 2026 (अधिसूचना 22 सितंबर 2026)', url: 'https://ceo.uk.gov.in/document-category/rajya-sabha-election-2026/' },
   { label: 'मुख्य निर्वाचन अधिकारी, उत्तराखंड: निर्वाचन क्षेत्रों की सूचियाँ (परिसीमन 2008)', url: 'https://ceo.uk.gov.in/pages/view/55-backgroundinformation2009' },
   { label: 'पहाड़ परीक्षा: उत्तराखंड राज्य: 2000 से 2026 (विधानसभा चुनावों के नतीजे 2002-2022)', url: '/history/uttarakhand-since-2000/' },
+  { label: 'चित्र: Wikimedia Commons: Shagil Kannur (CC BY-SA 4.0)' },
 ];
 ---
 <PolityChapter
@@ -52,7 +54,7 @@ const sources = [
   sub="भारत निर्वाचन आयोग और राज्य निर्वाचन आयोग का फ़र्क़, अनुच्छेद 324 से 329, लोक प्रतिनिधित्व अधिनियम, उत्तराखंड की 70, 5 और 3 सीटें, 2002 से अब तक के चुनाव और उपचुनाव, SIR 2026, राजनीतिक दल और दल-बदल।"
   title="उत्तराखंड में चुनाव: सीटें, नतीजे, SIR 2026 और दल"
   description="उत्तराखंड में चुनाव: अनुच्छेद 324-329, लोक प्रतिनिधित्व अधिनियम, 70 विधानसभा, 5 लोकसभा, 3 राज्यसभा सीटें, 2002-2022 के नतीजे, उपचुनाव, SIR 2026 और उक्रांद।"
-  published="2026-12-01"
+  published="2026-12-01" updated="2026-12-23"
   toc={toc} facts={facts} faq={faq} sources={sources}
 >
   <section id="shuruaat">
@@ -93,7 +95,8 @@ const sources = [
       <li><b>लोक प्रतिनिधित्व अधिनियम, 1951:</b> चुनाव कैसे होंगे, उम्मीदवार की योग्यता और अयोग्यता, भ्रष्ट आचरण, और चुनाव याचिका। इसकी धारा 151A के अनुसार ख़ाली सीट पर 6 महीने में उपचुनाव होता है, बशर्ते कार्यकाल एक साल से ज़्यादा बचा हो। यही नियम 2021 में तीरथ सिंह रावत के इस्तीफ़े की वजह बना।</li>
     </ul>
     <div class="box-exam"><strong><span class="tag exam">परीक्षा बिंदु</span></strong>विधानसभा चुनाव की <b>चुनाव याचिका उच्च न्यायालय</b> में दायर होती है। उत्तराखंड में यह नैनीताल का उच्च न्यायालय है।</div>
-  </section>
+    <div class="trick"><strong>याद रखने की ट्रिक</strong>भारत निर्वाचन आयोग <b>324</b>, राज्य निर्वाचन आयोग पंचायत के लिए <b>243K</b>, नगर निकाय के लिए <b>243ZA</b>। बड़े चुनाव 324, छोटे चुनाव 243।</div>
+</section>
 
   <section id="tantra">
     <h2>चुनाव कौन कराता है: आयोग से बूथ तक</h2>
@@ -114,7 +117,8 @@ const sources = [
       <li><b>राज्यसभा: 3 सीटें</b>। इनके सदस्य विधायक चुनते हैं। हर दो साल में एक सीट ख़ाली होती है, जैसे 2022, 2024 और 2026 में चुनाव हुए। 2026 के चुनाव की अधिसूचना <b>22 सितंबर 2026</b> को आई।</li>
     </ul>
     <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>2008 के परिसीमन से पहले अल्मोड़ा लोकसभा सीट सामान्य थी और टिहरी, गढ़वाल, नैनीताल, हरिद्वार के साथ सीमाएँ अलग थीं। आज के प्रश्नों में 2008 के बाद वाली व्यवस्था ही मानें।</div>
-  </section>
+    <div class="trick"><strong>याद रखने की ट्रिक</strong>दो ST सीटें: <b>चकराता</b> और <b>नानकमत्ता</b>, यानी पश्चिम में जौनसार और पूरब में थारू इलाक़ा। लोकसभा <b>5</b>, राज्यसभा <b>3</b>।</div>
+</section>
 
   <section id="nateeje">
     <h2>अब तक के चुनाव और उपचुनाव</h2>
@@ -162,6 +166,7 @@ const sources = [
 
   <section id="sudhar">
     <h2>EVM, VVPAT, NOTA और आचार संहिता</h2>
+  <Figure file="2/28/Contr_Unit_of_Electronic_Voting_Machine_2.jpg" alt="इलेक्ट्रॉनिक वोटिंग मशीन की कंट्रोल यूनिट" caption="EVM की कंट्रोल यूनिट: यह पीठासीन अधिकारी के पास रहती है, और मतदाता बैलेट यूनिट पर बटन दबाता है।" author="Shagil Kannur" license="CC BY-SA 4.0" w={500} narrow />
     <div class="table-wrap"><table>
       <thead><tr><th>व्यवस्था</th><th>क्या है</th></tr></thead>
       <tbody>

@@ -1,5 +1,6 @@
 ---
 import PolityChapter from '../../layouts/PolityChapter.astro';
+import Figure from '../../components/Figure.astro';
 import ChapterEnd from '../../components/geo/ChapterEnd.astro';
 import Quiz from '../../components/Quiz.astro';
 import questions from '../../data/quizzes/polity-judiciary.json';
@@ -57,6 +58,7 @@ const sources = [
   { label: 'LiveLaw (7 सितंबर 2026): ज़मीन चिह्नित करने के चरण में याचिका समय से पहले, ख़ारिज', url: 'https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-dismisses-challenge-proposed-uttarakhand-high-court-shift-548985' },
   { label: 'भारत का संविधान: अनुच्छेद 214-237, 39A (विधायी विभाग)', url: 'https://legislative.gov.in/constitution-of-india/' },
   { label: 'पहाड़ परीक्षा राजव्यवस्था हब: समयरेखा (2016 राष्ट्रपति शासन, 2017 गंगा-यमुना फ़ैसला, लोकायुक्त 2014)', url: '/polity/' },
+  { label: 'चित्र: Wikimedia Commons: Harshit.S.R (CC BY-SA 4.0)' },
 ];
 ---
 <PolityChapter
@@ -64,7 +66,7 @@ const sources = [
   sub="नैनीताल का उच्च न्यायालय, न्यायाधीशों की नियुक्ति, रिट और जनहित याचिका, ज़िला अदालतें, लोक अदालत, लोक सेवा अधिकरण और लोकायुक्त। पाठ्यक्रम की हर लाइन।"
   title="उत्तराखंड उच्च न्यायालय, निचली अदालतें और लोकायुक्त"
   description="उत्तराखंड उच्च न्यायालय (नैनीताल, 2000): न्यायाधीशों की नियुक्ति, अनुच्छेद 226-227, ज़िला अदालतें, लोक अदालत, लोक सेवा अधिकरण और लोकायुक्त।"
-  published="2026-11-21"
+  published="2026-11-21" updated="2026-12-23"
   toc={toc} facts={facts} faq={faq} sources={sources}
 >
   <section id="shuruaat">
@@ -80,6 +82,7 @@ const sources = [
 
   <section id="uchch">
     <h2>उत्तराखंड उच्च न्यायालय</h2>
+  <Figure file="7/7e/High_court_of_Uttarakhand%2C_Nainital.jpg" alt="नैनीताल में उत्तराखंड उच्च न्यायालय का भवन" caption="नैनीताल का उत्तराखंड उच्च न्यायालय: राज्य बनने के दिन, 9 नवंबर 2000 से काम कर रहा है।" author="Harshit.S.R" license="CC BY-SA 4.0" w={960} />
     <p>राज्य बनने के दिन, <b>9 नवंबर 2000</b> को ही नैनीताल में उच्च न्यायालय शुरू हुआ। इससे पहले यह इलाका इलाहाबाद उच्च न्यायालय के अधीन था। पहले मुख्य न्यायाधीश <b>अशोक ए. देसाई</b> इलाहाबाद उच्च न्यायालय से आए थे।</p>
     <div class="cards4">
       <div class="hl"><span class="num">2000</span><b>स्थापना</b><p>9 नवंबर 2000, नैनीताल। उत्तर प्रदेश पुनर्गठन अधिनियम, 2000 से।</p></div>
@@ -115,7 +118,8 @@ const sources = [
       <div><span class="num">PIL</span><b>जनहित याचिका</b><p>आम लोगों के हित में कोई भी अर्ज़ी दे सकता है। उत्तराखंड में पर्यावरण, खनन, राजस्व पुलिस जैसे कई मामले PIL से उठे।</p></div>
     </div>
     <div class="box-exam"><strong><span class="tag exam">अनुच्छेद 32 बनाम 226</span></strong>अनुच्छेद <b>32</b> (सर्वोच्च न्यायालय) सिर्फ़ मौलिक अधिकारों के लिए है और ख़ुद एक मौलिक अधिकार है। अनुच्छेद <b>226</b> (उच्च न्यायालय) का दायरा <b>बड़ा</b> है: मौलिक और दूसरे कानूनी अधिकार दोनों।</div>
-  </section>
+    <div class="trick"><strong>याद रखने की ट्रिक</strong>रिट उच्च न्यायालय में <b>226</b>, सर्वोच्च न्यायालय में <b>32</b>। पाँच रिट: <b>बं-प-प्र-उ-अ</b>, यानी बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण, अधिकार-पृच्छा।</div>
+</section>
 
   <section id="nichli">
     <h2>ज़िला और निचली अदालतें</h2>
@@ -136,7 +140,8 @@ const sources = [
       <li>लोक अदालत का फ़ैसला <b>अंतिम</b> है, इसके ख़िलाफ़ <b>अपील नहीं</b> होती।</li>
       <li>महिलाएँ, बच्चे, SC/ST, आपदा पीड़ित और कम आय वाले लोग <b>मुफ़्त वकील</b> पा सकते हैं।</li>
     </ul>
-  </section>
+    <div class="trick"><strong>याद रखने की ट्रिक</strong>मुफ़्त कानूनी मदद का अनुच्छेद <b>39A</b>, यानी नीति-निदेशक तत्वों में। A यानी <b>A</b>ll के लिए न्याय।</div>
+</section>
 
   <section id="adhikaran">
     <h2>उत्तराखंड लोक सेवा अधिकरण</h2>
