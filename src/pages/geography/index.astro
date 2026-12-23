@@ -65,7 +65,7 @@ const faq = [
         <ol class="chs">
           {list.map((c) => c.live ? (
             <li><a class="ch" href={gHref(c)}>
-              {c.img && <img src={c.img} alt="" loading="lazy" />}
+              {c.img && <img src={c.img} alt="" width="150" height="110" loading="lazy" />}
               <span class="in"><small>अध्याय {c.part}</small><strong>{c.title}</strong><span>{c.hook}</span></span>
             </a></li>
           ) : (

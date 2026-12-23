@@ -31,7 +31,7 @@ const schema = {
   <ol class="chs">
     {CHAPTERS.map((c) => c.live ? (
       <li><a class="ch" href={chapterHref(c)}>
-        {c.img && <img src={c.img} alt="" loading="lazy" referrerpolicy="no-referrer" />}
+        {c.img && <img src={c.img} alt="" width="150" height="110" loading="lazy" referrerpolicy="no-referrer" />}
         <span class="in"><small>अध्याय {c.part} · {c.period}</small><strong>{c.title}</strong><span>{c.hook}</span></span>
       </a></li>
     ) : (

@@ -29,6 +29,7 @@ const schema = {
   mainEntityOfPage: url,
 };
 const css = `
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 amp-story { font-family: 'Noto Sans Devanagari', sans-serif; color: #fff; }
 amp-story-page { background: linear-gradient(170deg, #0b3a20 0%, #14532d 55%, #052e16 100%); }
 .pad { padding: 56px 24px 32px; align-content: center; }
@@ -107,7 +108,7 @@ p { font-size: 18px; line-height: 1.55; margin: 0 0 12px; }
         <span class="chip mt">दैनिक करेंट अफेयर्स</span>
       </amp-story-grid-layer>
       <amp-story-grid-layer template="vertical" class="pad end">
-        <h1 class="big" animate-in="fly-in-bottom">उत्तराखंड करेंट अफेयर्स</h1>
+        <h1 class="big" animate-in="fly-in-bottom">उत्तराखंड करेंट अफेयर्स<span class="vh"> {day}</span></h1>
         <div class="date">{day}</div>
         <p class="meta">{weekday} · {items.length} परीक्षा बिंदु · UKSSSC · UKPSC</p>
         <ul class="topics">{pts.slice(0, 4).map((p) => <li>• {clip(p.tag || p.fact, 30)}</li>)}</ul>

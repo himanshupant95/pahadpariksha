@@ -14,7 +14,7 @@ if (!g) throw new Error(`ExamFacts: unknown group "${group}"`);
       <li>
         <span set:html={f.t} />
         {f.trap && <span class="ef-trap"><b>ध्यान दें:</b> {f.trap}</span>}
-        <span class="ef-src">स्रोत: {f.src.map((s, i) => <>{i > 0 && ', '}<a href={s.u} target="_blank" rel="noopener nofollow">{s.t}</a></>)}</span>
+        <span class="ef-src">स्रोत: {f.src.map((s, i) => <>{i > 0 && ', '}<a href={s.u} target={s.u.startsWith('/') ? undefined : '_blank'} rel={(s.u.startsWith('/') ? 'noopener' : 'noopener nofollow')}>{s.t}</a></>)}</span>
       </li>
     ))}
   </ol>

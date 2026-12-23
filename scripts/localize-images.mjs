@@ -6,7 +6,7 @@
 // Credits/links to commons.wikimedia.org/wiki/File:... are untouched. If a download fails, the original
 // URL stays, so the build never breaks. <img> tags get a WebP copy (max 1280 px, usually 60-80% smaller); og:image, JSON-LD and
 // download links keep the original JPEG/PNG, which every social app can read. Wikimedia asks bots to send a descriptive User-Agent.
-import { readdir, readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir, copyFile, stat, rename } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -81,6 +81,8 @@ async function toWebp(c, name) {
   const wn = name.replace(/\.(jpe?g|png)$/i, '.webp'), wc = path.join(CACHE, wn);
   try {
     if (!(await exists(wc))) await sharp(c).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 74, effort: 5 }).toFile(wc);
+    // keep every photo under 100 KB: shrink once more if the first pass is too heavy
+    if ((await stat(wc)).size > 100_000) await sharp(c).rotate().resize({ width: 1000, withoutEnlargement: true }).webp({ quality: 62, effort: 6 }).toFile(wc + '.tmp').then(() => rename(wc + '.tmp', wc));
     if ((await stat(wc)).size > (await stat(c)).size * 0.9) return null;
     await copyFile(wc, path.join(OUT, wn));
     return wn;
@@ -113,6 +115,8 @@ let changed = 0;
 for (const [f, t] of html) {
   let n = t.replace(/<(?:img|source)\b[^>]*>|<link\b[^>]*rel="preload"[^>]*as="image"[^>]*>/gi, (tag) => tag.replace(RE, (u) => webp.get(u) ?? u));
   for (const [u, local] of map) n = n.split(u).join(local);
+  // our own pages are never nofollow: drop nofollow (and the new tab) on internal links, but keep it on report/contact links
+  n = n.replace(/<a\b[^>]*\bhref="\/(?!\/)[^"]*"[^>]*>/gi, (tag) => /href="\/contact\//.test(tag) ? tag : tag.replace(/\srel="noopener nofollow"/, '').replace(/\starget="_blank"/, ''));
   if (n !== t) { await writeFile(f, n); changed++; }
 }
 console.log(`[localize-images] ${urls.size} Wikimedia images: ${cached} from cache, ${fetched} downloaded, ${failed.length} left as hotlinks; ${webp.size} served as WebP; ${changed} HTML files rewritten`);
