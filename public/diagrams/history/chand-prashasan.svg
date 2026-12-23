@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="चंद प्रशासन की सीढ़ी">
+<title>चंद प्रशासन की सीढ़ी</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="900" height="600" fill="#fafaf9"/>
+<rect x="0" y="0" width="900" height="8" fill="#b45309"/>
+<text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >चंद प्रशासन की सीढ़ी</text>
+<text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >राजा से गाँव तक कौन किसके ऊपर था</text>
+<rect x="60" y="110" width="780" height="64" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="84" y="138" font-size="22" font-weight="700" fill="#1e293b" text-anchor="start" >राजा</text>
+<text x="84" y="162" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >भूमि का स्वामी, सबसे बड़ा न्यायाधीश, दीवान और बक्सी साथ में</text>
+<text x="816" y="150" font-size="18" font-weight="700" fill="#b45309" text-anchor="end" >सर्वोच्च</text>
+<line x1="450.0" y1="176" x2="450.0" y2="198" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="88" y="200" width="724" height="64" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="112" y="228" font-size="22" font-weight="700" fill="#1e293b" text-anchor="start" >मंडल</text>
+<text x="112" y="252" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >जीते हुए राज्य, पुराने शासक ही सामंत बने</text>
+<text x="788" y="240" font-size="18" font-weight="700" fill="#be123c" text-anchor="end" >सामंत (रजवार)</text>
+<line x1="450.0" y1="266" x2="450.0" y2="288" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="116" y="290" width="668" height="64" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="140" y="318" font-size="22" font-weight="700" fill="#1e293b" text-anchor="start" >परगना</text>
+<text x="140" y="342" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >जैसे काली कुमाऊँ, सोर, सीरा, पाली पछाऊँ</text>
+<text x="760" y="330" font-size="18" font-weight="700" fill="#0369a1" text-anchor="end" >सीकदार या बक्सी</text>
+<line x1="450.0" y1="356" x2="450.0" y2="378" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="144" y="380" width="612" height="64" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="168" y="408" font-size="22" font-weight="700" fill="#1e293b" text-anchor="start" >गर्खा (पट्टी)</text>
+<text x="168" y="432" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >नेगी पद का नाम था, जाति का नहीं</text>
+<text x="732" y="420" font-size="18" font-weight="700" fill="#6d28d9" text-anchor="end" >नेगी</text>
+<line x1="450.0" y1="446" x2="450.0" y2="468" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="172" y="470" width="556" height="64" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="196" y="498" font-size="22" font-weight="700" fill="#1e293b" text-anchor="start" >गाँव</text>
+<text x="196" y="522" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >साथ में पधान, कोटाल (हिसाब), पहरी (चौकीदार)</text>
+<text x="704" y="510" font-size="18" font-weight="700" fill="#0f766e" text-anchor="end" >सयाना या बूढ़ा</text>
+<line x1="24" y1="562" x2="876" y2="562" stroke="#d6d3d1"/>
+<text x="24" y="585" font-size="14" font-weight="700" fill="#b45309" text-anchor="start" >pahadpariksha.in · उत्तराखंड का इतिहास</text>
+<text x="876" y="585" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0</text>
+</svg>
