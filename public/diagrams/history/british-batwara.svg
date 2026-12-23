@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="1815 का बँटवारा: एक प्रदेश, तीन हिस्से">
+<title>1815 का बँटवारा: एक प्रदेश, तीन हिस्से</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="900" height="330" fill="#fafaf9"/>
+<rect x="0" y="0" width="900" height="8" fill="#b45309"/>
+<text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >1815 का बँटवारा: एक प्रदेश, तीन हिस्से</text>
+<text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >गोरखों के जाने के बाद यह व्यवस्था 1949 तक चली</text>
+<rect x="40.0" y="110" width="257.3333333333333" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="70.0" cy="140" r="18" fill="#b45309"/><text x="70.0" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="98.0" y="147" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >अंग्रेज़ों का सीधा राज</text>
+<text x="168.66666666666666" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >कुमाऊँ कमिश्नरी</text>
+<text x="168.66666666666666" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >कुमाऊँ और पूर्वी गढ़वाल</text>
+<text x="168.66666666666666" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >पहले कमिश्नर गार्डनर</text>
+<line x1="299.3333333333333" y1="185.0" x2="319.3333333333333" y2="185.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="321.3333333333333" y="110" width="257.3333333333333" height="150" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="351.3333333333333" cy="140" r="18" fill="#0f766e"/><text x="351.3333333333333" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="379.3333333333333" y="147" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" >मैदान से जुड़ा</text>
+<text x="450.0" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >देहरादून</text>
+<text x="450.0" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >पहले सहारनपुर के साथ</text>
+<text x="450.0" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >1871 से अलग जिला</text>
+<line x1="580.6666666666666" y1="185.0" x2="600.6666666666666" y2="185.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="602.6666666666666" y="110" width="257.3333333333333" height="150" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="632.6666666666666" cy="140" r="18" fill="#0369a1"/><text x="632.6666666666666" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="660.6666666666666" y="147" font-size="17" font-weight="700" fill="#0369a1" text-anchor="start" >पुराने वंश को लौटा</text>
+<text x="731.3333333333333" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >टिहरी रियासत</text>
+<text x="731.3333333333333" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >राजा सुदर्शन शाह</text>
+<text x="731.3333333333333" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >1 अगस्त 1949 को विलय</text>
+<line x1="24" y1="292" x2="876" y2="292" stroke="#d6d3d1"/>
+<text x="24" y="315" font-size="14" font-weight="700" fill="#b45309" text-anchor="start" >pahadpariksha.in · उत्तराखंड का इतिहास</text>
+<text x="876" y="315" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 710" width="720" height="710" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="टिहरी रियासत के छह राजा">
+<title>टिहरी रियासत के छह राजा</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="720" height="710" fill="#fafaf9"/>
+<rect x="0" y="0" width="720" height="8" fill="#b45309"/>
+<text x="360.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >टिहरी रियासत के छह राजा</text>
+<text x="360.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >1815 से 1949 तक, हर राजा की एक पहचान</text>
+<rect x="40.0" y="110" width="308.0" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="70.0" cy="140" r="18" fill="#b45309"/><text x="70.0" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="98.0" y="147" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >1815-1859</text>
+<text x="194.0" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >सुदर्शन शाह</text>
+<text x="194.0" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >टिहरी राजधानी बसाई</text>
+<text x="194.0" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >सभासार ग्रंथ</text>
+<line x1="350.0" y1="185.0" x2="370.0" y2="185.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="110" width="308.0" height="150" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="402.0" cy="140" r="18" fill="#0f766e"/><text x="402.0" y="147" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="430.0" y="147" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" >1859-1871</text>
+<text x="526.0" y="190" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >भवानी शाह</text>
+<text x="526.0" y="218" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >रैमजे की मदद से गद्दी</text>
+<text x="526.0" y="240" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >साधु प्रकृति</text>
+<rect x="40.0" y="300" width="308.0" height="150" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="70.0" cy="330" r="18" fill="#0369a1"/><text x="70.0" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="98.0" y="337" font-size="17" font-weight="700" fill="#0369a1" text-anchor="start" >1871-1886</text>
+<text x="194.0" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >प्रताप शाह</text>
+<text x="194.0" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >प्रतापनगर बसाया</text>
+<text x="194.0" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >अंग्रेज़ी शिक्षा शुरू</text>
+<line x1="350.0" y1="375.0" x2="370.0" y2="375.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="300" width="308.0" height="150" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<circle cx="402.0" cy="330" r="18" fill="#6d28d9"/><text x="402.0" y="337" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="430.0" y="337" font-size="17" font-weight="700" fill="#6d28d9" text-anchor="start" >1886-1913</text>
+<text x="526.0" y="380" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >कीर्ति शाह</text>
+<text x="526.0" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >कीर्तिनगर, बिजली</text>
+<text x="526.0" y="430" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >नगरपालिका, रामतीर्थ</text>
+<rect x="40.0" y="490" width="308.0" height="150" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="70.0" cy="520" r="18" fill="#be123c"/><text x="70.0" y="527" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="98.0" y="527" font-size="17" font-weight="700" fill="#be123c" text-anchor="start" >1913-1946</text>
+<text x="194.0" y="570" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >नरेंद्र शाह</text>
+<text x="194.0" y="598" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >नरेंद्रनगर राजधानी</text>
+<text x="194.0" y="620" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >तिलाड़ी कांड, सुमन</text>
+<line x1="350.0" y1="565.0" x2="370.0" y2="565.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="372.0" y="490" width="308.0" height="150" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="402.0" cy="520" r="18" fill="#b45309"/><text x="402.0" y="527" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >6</text>
+<text x="430.0" y="527" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" >1946-1949</text>
+<text x="526.0" y="570" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle" >मानवेंद्र शाह</text>
+<text x="526.0" y="598" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >प्रजामंडल मंत्रिमंडल</text>
+<text x="526.0" y="620" font-size="15" font-weight="400" fill="#57534e" text-anchor="middle" >भारत में विलय</text>
+<line x1="24" y1="672" x2="696" y2="672" stroke="#d6d3d1"/>
+<text x="24" y="695" font-size="14" font-weight="700" fill="#b45309" text-anchor="start" >pahadpariksha.in · उत्तराखंड का इतिहास</text>
+<text x="696" y="695" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0</text>
+</svg>
