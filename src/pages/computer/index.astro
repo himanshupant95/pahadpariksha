@@ -28,11 +28,15 @@ const plan: [string, string, string][] = [
     <div class="hh-in">
       <p class="hh-chips"><span class="hh-chip">UKSSSC स्नातक स्तरीय</span><span class="hh-chip soft">{live.length} अध्याय</span><span class="hh-chip soft">{live.length * 15} क्विज़ प्रश्न</span><span class="hh-chip soft">{CPYQ.length} असली प्रश्न</span></p>
       <h1>{CSERIES.name}</h1>
-      <p class="hh-sub">UKSSSC के स्नातक स्तरीय पाठ्यक्रम (25 अगस्त 2026) में "कंप्यूटर का आधारभूत ज्ञान" सामान्य ज्ञान एवं सामान्य अध्ययन (40 अंक) का हिस्सा है। यह VDO, VPDO, पटवारी, लेखपाल और ARO जैसे पदों की परीक्षा में आता है। अध्याय पाठ्यक्रम की छह इकाइयों के क्रम में हैं। 20 दिसंबर 2026 के कनिष्ठ सहायक प्रश्नपत्र में भी कंप्यूटर के 9 प्रश्न थे।</p>
+      <p class="hh-sub">कंप्यूटर के प्रश्न अब UKSSSC की हर स्नातक स्तरीय परीक्षा (VDO, VPDO, पटवारी, लेखपाल, ARO) में आते हैं। यहाँ पूरा कंप्यूटर पाठ्यक्रम छह आसान अध्यायों में है: रोज़ की ज़िंदगी के उदाहरण, असली मशीनों की तस्वीरें, समझाने वाले चित्र और हर अध्याय के अंत में क्विज़। 20 दिसंबर 2026 की कनिष्ठ सहायक परीक्षा में कंप्यूटर के 9 प्रश्न थे, वे भी उत्तर के साथ अध्यायों में हैं।</p>
     </div>
   </header>
 
   <div class="hub-wrap">
+    <a class="dg-promo" href="/computer/diagrams/">
+      <img src="/diagrams/computer/block-diagram.png" alt="कंप्यूटर का ब्लॉक आरेख" width="900" height="650" loading="lazy" />
+      <span><strong>चित्रों में समझें: कंप्यूटर के 11 मुफ़्त हिंदी डायग्राम</strong>ब्लॉक आरेख, मेमोरी पिरामिड, OSI मॉडल, नेटवर्क टोपोलॉजी, क्लाउड और AI। डाउनलोड करें, प्रिंट करें या अपने नोट्स और ब्लॉग में लगाएँ →</span>
+    </a>
     <h2 class="hub-h">अध्याय</h2>
     <div class="hub-g">
       {CCHAPTERS.map((c) => (
@@ -54,6 +58,11 @@ const plan: [string, string, string][] = [
 
 <style>
   .hh.cs { background: linear-gradient(135deg, #0f766e, #115e59 55%, #1e3a8a); }
+  .dg-promo { display: grid; grid-template-columns: 160px 1fr; gap: 14px; align-items: center; margin: 18px 0 6px; padding: 10px; border: 1px solid #99f6e4; background: #f0fdfa; border-radius: 14px; text-decoration: none; color: inherit; }
+  .dg-promo img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e7e5e4; }
+  .dg-promo strong { display: block; color: #0f766e; font-size: 1.02rem; margin-bottom: 2px; }
+  .dg-promo span { font-size: .9rem; line-height: 1.55; }
+  @media (max-width: 520px) { .dg-promo { grid-template-columns: 1fr; } }
   .hub-wrap { max-width: 1100px; margin: 0 auto; padding: 8px 16px 40px; }
   .hub-h { font-size: 1.35rem; margin: 28px 0 12px; }
   .hub-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }

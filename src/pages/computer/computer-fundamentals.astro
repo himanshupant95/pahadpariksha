@@ -2,6 +2,9 @@
 import ComputerChapter from '../../layouts/ComputerChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
+import Figure from '../../components/Figure.astro';
+import Diagram from '../../components/Diagram.astro';
+import { cd } from '../../data/computer-diagrams';
 import questions from '../../data/quizzes/computer-fundamentals.json';
 
 const toc = [
@@ -174,9 +177,13 @@ const sources = [
   <table><thead><tr><th>विशेषता</th><th>अर्थ</th></tr></thead><tbody>{visheshta.map((v) => <tr><td><b>{v[0]}</b></td><td>{v[1]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>कंप्यूटर की सीमा</strong>कंप्यूटर में अपनी बुद्धि (IQ) या भावना नहीं होती। वह वही करता है जो प्रोग्राम कहता है। "कंप्यूटर कभी ग़लती नहीं करता" का अर्थ है: ग़लत इनपुट देंगे तो ग़लत आउटपुट मिलेगा (GIGO)।</div>
 
+  <div class="easy"><h3>आसान भाषा में: कंप्यूटर को इंसान से समझें</h3><ul><li><b>CPU</b> = दिमाग, जो सोचता और फ़ैसला करता है</li><li><b>RAM</b> = पढ़ाई की मेज़: अभी जो काम चल रहा है वह यहीं खुला रहता है</li><li><b>हार्ड डिस्क / SSD</b> = अलमारी: सब कुछ हमेशा के लिए सँभालकर रखी जगह</li><li><b>इनपुट डिवाइस</b> = आँख और कान, जिनसे कंप्यूटर जानकारी लेता है</li><li><b>आउटपुट डिवाइस</b> = मुँह और हाथ, जिनसे वह जवाब देता है</li><li><b>सॉफ़्टवेयर</b> = रेसिपी, जिसके निर्देशों पर हार्डवेयर (रसोई) काम करती है</li></ul></div>
+  <Figure file="4/45/Difference_engine.JPG" alt="चार्ल्स बैबेज के डिज़ाइन पर बना डिफ़रेंस इंजन" caption="चार्ल्स बैबेज के डिज़ाइन पर बना डिफ़रेंस इंजन: गियर और लीवर से गणना करने वाली मशीन, आज के कंप्यूटर की पूर्वज।" author="Allan J. Cronin" license="CC BY-SA 3.0" w={960} />
   <h2 id="pidhi"><span class="n">2</span>कंप्यूटर की पीढ़ियाँ</h2>
   <table><thead><tr><th>पीढ़ी</th><th>समय</th><th>मुख्य तकनीक</th><th>उदाहरण और पहचान</th></tr></thead>
     <tbody>{pidhi.map((p) => <tr><td><b>{p[0]}</b></td><td>{p[1]}</td><td>{p[2]}</td><td>{p[3]}</td></tr>)}</tbody></table>
+  <Diagram {...cd('computer-generations')} />
+  <div class="pgrid"><Figure file="9/9f/RCA_%E2%80%99808%E2%80%99_Power_Vacuum_Tube.jpg" alt="वैक्यूम ट्यूब" caption="पहली पीढ़ी: वैक्यूम ट्यूब। बल्ब जैसी, बहुत गर्म होने वाली।" author="Masaki Ikeda" license="सार्वजनिक डोमेन" w={500} /><Figure file="5/5a/Transistors.agr.jpg" alt="अलग-अलग आकार के ट्रांज़िस्टर" caption="दूसरी पीढ़ी: ट्रांज़िस्टर। ट्यूब से कहीं छोटे और ठंडे।" author="ArnoldReinhold" license="CC BY-SA 3.0" w={500} /><Figure file="5/55/Intel_C4004.jpg" alt="इंटेल 4004 माइक्रोप्रोसेसर" caption="चौथी पीढ़ी की शुरुआत: इंटेल 4004 (1971), दुनिया का पहला माइक्रोप्रोसेसर।" author="Thomas Nguyen" license="CC BY-SA 4.0" w={500} /></div>
   <div class="key"><span class="ic">💡</span><p><strong>याद रखने का क्रम</strong>ट्यूब, ट्रांज़िस्टर, IC, माइक्रोप्रोसेसर, AI। हर पीढ़ी में कंप्यूटर छोटा, सस्ता, तेज़ और कम गर्म होता गया।</p></div>
 
   <h2 id="vargikaran"><span class="n">3</span>कंप्यूटर के प्रकार</h2>
@@ -194,14 +201,19 @@ const sources = [
     <div class="idc"><b>रजिस्टर</b><span class="u">CPU के अंदर सबसे तेज़, छोटे अस्थायी भंडार।</span></div>
     <div class="idc lk"><b>मदरबोर्ड</b><span class="u">मुख्य सर्किट बोर्ड, जिस पर CPU, RAM और पोर्ट लगे होते हैं।</span></div>
   </div>
+  <Diagram {...cd('block-diagram')} />
   <p>CPU को कंप्यूटर का <b>मस्तिष्क</b> कहते हैं। आज यह एक चिप (<b>माइक्रोप्रोसेसर</b>) पर होता है। इसकी गति (क्लॉक स्पीड) <b>गीगाहर्ट्ज़ (GHz)</b> में मापी जाती है। पहला माइक्रोप्रोसेसर <b>Intel 4004</b> (1971) 4-बिट का था। IBM PC (1981) और PC/XT (1983) में <b>Intel 8088</b> था, जो अंदर से 16-बिट था।</p>
 
+  <Figure file="6/68/Computer_motherboard.jpg" alt="कंप्यूटर का मदरबोर्ड" caption="मदरबोर्ड: इसी बोर्ड पर CPU, RAM और सारे पोर्ट लगते हैं। इसे कंप्यूटर की "रीढ़" समझिए।" author="Kurt Kaiser" license="CC0" w={500} narrow />
   <h2 id="io"><span class="n">5</span>इनपुट और आउटपुट डिवाइस</h2>
   <table><thead><tr><th>डिवाइस</th><th>प्रकार</th><th>काम</th></tr></thead><tbody>{io.map((d) => <tr><td><b>{d[0]}</b></td><td>{d[1]}</td><td>{d[2]}</td></tr>)}</tbody></table>
+  <Figure file="0/0a/QWERTY_keyboard.jpg" alt="QWERTY कीबोर्ड" caption="सबसे आम इनपुट डिवाइस: QWERTY कीबोर्ड। नाम ऊपर की पंक्ति के पहले छह अक्षरों से पड़ा।" author="MichaelMaggs" license="CC BY-SA 3.0" w={960} />
   <div class="box-trap"><strong>तीन अक्षर, तीन काम</strong><b>MICR</b> = चेक (चुंबकीय स्याही), <b>OMR</b> = उत्तर-पत्रक के गोले, <b>OCR</b> = छपे अक्षर पहचानकर पाठ बनाना। स्कैनर और माइक्रोफ़ोन इनपुट हैं, प्लॉटर आउटपुट है। आउटपुट की स्क्रीन पर दिखने वाली प्रति <b>सॉफ़्ट कॉपी</b> और छपी प्रति <b>हार्ड कॉपी</b> कहलाती है।</div>
 
   <h2 id="memory"><span class="n">6</span>मेमोरी और भंडारण</h2>
   <table><thead><tr><th>मेमोरी</th><th>प्रकार</th><th>पहचान</th></tr></thead><tbody>{mem.map((m) => <tr><td><b>{m[0]}</b></td><td>{m[1]}</td><td>{m[2]}</td></tr>)}</tbody></table>
+  <Diagram {...cd('memory-hierarchy')} />
+  <div class="pgrid"><Figure file="6/6c/RAM_Module_%28SDRAM-DDR4%29.jpg" alt="DDR4 RAM मॉड्यूल" caption="RAM की पट्टी (DDR4)। बिजली जाते ही इसका डेटा मिट जाता है।" author="ElooKoN" license="CC BY-SA 4.0" w={500} /><Figure file="f/f8/Laptop-hard-drive-exposed.jpg" alt="खुली हुई लैपटॉप हार्ड डिस्क" caption="हार्ड डिस्क के अंदर: घूमती चुंबकीय प्लेट और उस पर पढ़ने वाली सुई (हेड)।" author="Evan-Amos" license="CC BY-SA 3.0" w={500} /><Figure file="3/3e/SSD_vs_HDD.jpg" alt="SSD और हार्ड डिस्क की तुलना" caption="बाएँ SSD (चिप वाली, कोई हिलता हिस्सा नहीं), दाएँ HDD (घूमती प्लेट)।" author="BlooodMotion" license="CC BY-SA 3.0" w={500} /></div>
   <div class="key"><span class="ic">⚡</span><p><strong>गति का क्रम (सबसे तेज़ से)</strong>रजिस्टर, कैश, RAM, SSD, हार्ड डिस्क, ऑप्टिकल डिस्क। गति जितनी ज़्यादा, क़ीमत प्रति GB उतनी ज़्यादा और क्षमता उतनी कम।</p></div>
   <h3>मापने की इकाइयाँ</h3>
   <div class="pr">{ikai.map((k) => <div><span>{k[0]}</span><b>{k[1]}</b></div>)}</div>
@@ -210,6 +222,7 @@ const sources = [
   <p>पोर्ट कंप्यूटर के वे सॉकेट हैं जिनसे बाहरी डिवाइस जुड़ते हैं।</p>
   <table><thead><tr><th>पोर्ट</th><th>किसके लिए</th></tr></thead><tbody>{port.map((p) => <tr><td><b>{p[0]}</b></td><td>{p[1]}</td></tr>)}</tbody></table>
 
+  <Figure file="d/d6/Usb_connectors.JPG" alt="अलग-अलग प्रकार के USB कनेक्टर" caption="USB के अलग-अलग कनेक्टर। आज के फ़ोन और लैपटॉप में USB टाइप-C सबसे आम है।" author="Viljo Viitanen" license="सार्वजनिक डोमेन" w={960} />
   <h2 id="software"><span class="n">8</span>हार्डवेयर, सॉफ़्टवेयर और फ़र्मवेयर</h2>
   <p>कंप्यूटर के जिन हिस्सों को छू सकते हैं (कीबोर्ड, CPU, मॉनिटर) वे <b>हार्डवेयर</b> हैं। प्रोग्राम और निर्देशों का समूह <b>सॉफ़्टवेयर</b> है, जिसे छुआ नहीं जा सकता। ROM जैसी चिप में स्थायी रूप से रखा सॉफ़्टवेयर <b>फ़र्मवेयर</b> कहलाता है, जैसे कंप्यूटर चालू करने वाला <b>BIOS</b> (अब UEFI)। सॉफ़्टवेयर बिना हार्डवेयर के नहीं चलता और हार्डवेयर बिना सॉफ़्टवेयर के कुछ नहीं करता।</p>
   <table><thead><tr><th>प्रकार</th><th>काम</th><th>उदाहरण</th></tr></thead><tbody>{soft.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td><td>{s[2]}</td></tr>)}</tbody></table>
@@ -219,6 +232,7 @@ const sources = [
   <h2 id="algo"><span class="n">9</span>एल्गोरिदम और फ़्लोचार्ट</h2>
   <p>किसी समस्या को हल करने के <b>क्रमबद्ध, सीमित और स्पष्ट चरणों</b> को <b>एल्गोरिदम</b> कहते हैं। अच्छे एल्गोरिदम के गुण: इनपुट, आउटपुट, सीमितता (कुछ चरणों में ख़त्म हो), स्पष्टता (हर चरण का एक ही अर्थ) और प्रभावशीलता। एल्गोरिदम को चित्रों से दिखाना <b>फ़्लोचार्ट</b> है, और साधारण भाषा में प्रोग्राम जैसा लिखना <b>स्यूडोकोड</b>।</p>
   <table><thead><tr><th>फ़्लोचार्ट चिह्न</th><th>अर्थ</th></tr></thead><tbody>{flowSym.map((f) => <tr><td><b>{f[0]}</b></td><td>{f[1]}</td></tr>)}</tbody></table>
+  <Diagram {...cd('flowchart-symbols')} />
   <div class="rule">
     <div class="rule-h"><h3>उदाहरण: दो संख्याओं में बड़ी</h3><span class="tagline">एल्गोरिदम के पाँच चरण</span></div>
     <div class="rule-b">
@@ -241,6 +255,7 @@ const sources = [
   <h3>कंपाइलर बनाम इंटरप्रेटर</h3>
   <table><thead><tr><th></th><th>कंपाइलर</th><th>इंटरप्रेटर</th></tr></thead><tbody>{anuvadak.map((a) => <tr><td><b>{a[0]}</b></td><td>{a[1]}</td><td>{a[2]}</td></tr>)}</tbody></table>
   <h3>मुख्य भाषाएँ और उनके निर्माता</h3>
+  
   <table><thead><tr><th>भाषा</th><th>वर्ष</th><th>निर्माता और पहचान</th></tr></thead><tbody>{langs.map((l) => <tr><td><b>{l[0]}</b></td><td>{l[1]}</td><td>{l[2]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>HTML प्रोग्रामिंग भाषा नहीं है</strong>HTML एक <b>मार्कअप भाषा</b> है जो वेब पेज की बनावट बताती है; इसमें शर्त या लूप नहीं होते। इसका विस्तार <a href="/computer/internet-web/#html">अध्याय 5</a> में। Java और JavaScript भी अलग-अलग भाषाएँ हैं।</div>
 

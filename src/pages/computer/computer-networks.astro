@@ -2,6 +2,9 @@
 import ComputerChapter from '../../layouts/ComputerChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
+import Figure from '../../components/Figure.astro';
+import Diagram from '../../components/Diagram.astro';
+import { cd } from '../../data/computer-diagrams';
 import questions from '../../data/quizzes/computer-computer-networks.json';
 
 const toc = [
@@ -134,6 +137,7 @@ const sources = [
 
   <h2 id="network"><span class="n">1</span>नेटवर्क क्या है, विशेषताएँ</h2>
   <p>दो या अधिक कंप्यूटर (या डिवाइस) जब तार या बिना तार के माध्यम से आपस में जुड़कर डेटा और संसाधन साझा करें, तो उसे <b>कंप्यूटर नेटवर्क</b> कहते हैं। नेटवर्क से जुड़ा हर डिवाइस <b>नोड</b> कहलाता है। संचार के नियमों के समूह को <b>प्रोटोकॉल</b> कहते हैं।</p>
+  <div class="easy"><h3>आसान भाषा में: नेटवर्क को डाक व्यवस्था से समझें</h3><ul><li><b>IP पता</b> = घर का पता, जिस पर चिट्ठी (डेटा) पहुँचती है</li><li><b>MAC पता</b> = आपका आधार नंबर: मशीन के साथ हमेशा वही रहता है</li><li><b>राउटर</b> = डाकघर: शहर-शहर (नेटवर्क-नेटवर्क) के बीच सही रास्ता चुनता है</li><li><b>स्विच</b> = मोहल्ले का डाकिया: चिट्ठी सही घर में ही देता है</li><li><b>हब</b> = लाउडस्पीकर: बात सबको सुना देता है, चाहे किसी एक के लिए हो</li><li><b>प्रोटोकॉल</b> = चिट्ठी लिखने के तय नियम, ताकि सब समझ सकें</li></ul></div>
   <table><thead><tr><th>विशेषता (लाभ)</th><th>अर्थ</th></tr></thead><tbody>{visheshta.map((v) => <tr><td><b>{v[0]}</b></td><td>{v[1]}</td></tr>)}</tbody></table>
   <div class="idg">
     <div class="idc"><b>क्लाइंट-सर्वर</b><span class="u">एक शक्तिशाली कंप्यूटर (सर्वर) सेवा देता है, बाकी (क्लाइंट) माँगते हैं। वेबसाइट, बैंक।</span></div>
@@ -148,8 +152,10 @@ const sources = [
   <h2 id="device"><span class="n">3</span>नेटवर्क डिवाइस</h2>
   <table><thead><tr><th>डिवाइस</th><th>OSI परत</th><th>काम</th></tr></thead><tbody>{device.map((d) => <tr><td><b>{d[0]}</b></td><td>{d[1]}</td><td>{d[2]}</td></tr>)}</tbody></table>
 
+  <div class="pgrid"><Figure file="e/e5/Network_switches.jpg" alt="रैक में लगे नेटवर्क स्विच" caption="नेटवर्क स्विच: हर पोर्ट में एक कंप्यूटर की केबल लगती है।" author="ShakataGaNai" license="CC BY-SA 3.0" w={500} /><Figure file="3/34/Linksys-Wireless-G-Router.jpg" alt="वायरलेस राउटर" caption="घर का वाई-फ़ाई राउटर: आपके नेटवर्क को इंटरनेट से जोड़ता है।" author="Evan-Amos" license="सार्वजनिक डोमेन" w={500} /><Figure file="d/d7/Ethernet_RJ45_connector_p1160054.jpg" alt="ईथरनेट केबल का RJ-45 कनेक्टर" caption="LAN केबल का RJ-45 कनेक्टर: अंदर तांबे के 8 तार।" author="David Monniaux" license="CC BY-SA 3.0" w={500} /></div>
   <h2 id="media"><span class="n">4</span>संचार माध्यम</h2>
   <table><thead><tr><th>माध्यम</th><th>प्रकार</th><th>पहचान</th></tr></thead><tbody>{media.map((m) => <tr><td><b>{m[0]}</b></td><td>{m[1]}</td><td>{m[2]}</td></tr>)}</tbody></table>
+  <div class="pgrid"><Figure file="5/5e/Twisted-pair-cable.png" alt="ट्विस्टेड पेयर केबल की बनावट" caption="ट्विस्टेड पेयर: तारों को आपस में मरोड़ने से बाहरी शोर (हस्तक्षेप) कम होता है।" author="Sphl" license="CC BY-SA 3.0" w={500} orig /><Figure file="4/49/Fibreoptic.jpg" alt="प्रकाश ले जाते ऑप्टिकल फ़ाइबर के रेशे" caption="ऑप्टिकल फ़ाइबर: बाल जितने पतले काँच के रेशों में प्रकाश के रूप में डेटा।" author="BigRiz" license="CC BY-SA 3.0" w={500} orig /></div>
   <h3>वायरलेस तकनीकें</h3>
   <table><thead><tr><th>तकनीक</th><th>पहचान</th></tr></thead><tbody>{wireless.map((w) => <tr><td><b>{w[0]}</b></td><td>{w[1]}</td></tr>)}</tbody></table>
 
@@ -159,11 +165,13 @@ const sources = [
   <h2 id="topology"><span class="n">6</span>नेटवर्क टोपोलॉजी</h2>
   <p>नेटवर्क में कंप्यूटर किस ज्यामितीय ढंग से जुड़े हैं, उस बनावट को <b>टोपोलॉजी</b> कहते हैं।</p>
   <div class="table-wrap"><table><thead><tr><th>टोपोलॉजी</th><th>बनावट</th><th>लाभ</th><th>कमी</th></tr></thead><tbody>{topo.map((t) => <tr><td><b>{t[0]}</b></td><td>{t[1]}</td><td>{t[2]}</td><td>{t[3]}</td></tr>)}</tbody></table></div>
+  <Diagram {...cd('network-topologies')} />
   <div class="box-exam"><strong>गणना वाला प्रश्न</strong>पूर्ण मेश में <b>n(n−1)/2</b> केबल और हर कंप्यूटर पर <b>n−1</b> पोर्ट। 5 कंप्यूटर: 5×4/2 = <b>10 केबल</b>, हर कंप्यूटर पर 4 पोर्ट। स्टार में n कंप्यूटर के लिए n केबल।</div>
 
   <h2 id="osi"><span class="n">7</span>OSI मॉडल</h2>
   <p><b>OSI (ओपन सिस्टम्स इंटरकनेक्शन)</b> मॉडल को <b>ISO</b> (अंतरराष्ट्रीय मानकीकरण संगठन) ने 1984 में मानक के रूप में अपनाया। यह नेटवर्क संचार को <b>7 परतों</b> में बाँटकर समझाने वाला वैचारिक ढाँचा है; हर परत अपने ऊपर वाली परत को सेवा देती है।</p>
   <div class="table-wrap"><table><thead><tr><th>परत</th><th>नाम</th><th>काम</th><th>उदाहरण</th></tr></thead><tbody>{osi.map((o) => <tr><td><b>{o[0]}</b></td><td><b>{o[1]}</b></td><td>{o[2]}</td><td>{o[3]}</td></tr>)}</tbody></table></div>
+  <Diagram {...cd('osi-tcpip-model')} />
   <div class="key"><span class="ic">🧠</span><p><strong>क्रम याद करें</strong>नीचे से ऊपर: <b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way = फ़िज़िकल, डेटा लिंक, नेटवर्क, ट्रांसपोर्ट, सेशन, प्रेज़ेंटेशन, एप्लिकेशन।</p></div>
 
   <h2 id="tcpip"><span class="n">8</span>TCP/IP मॉडल</h2>

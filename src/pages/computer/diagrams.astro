@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import Diagram from '../../components/Diagram.astro';
+import '../../styles/hindi.css';
+import { SITE } from '../../data/site';
+import { CDIAGRAMS } from '../../data/computer-diagrams';
+
+const title = 'कंप्यूटर के मुफ़्त हिंदी चित्र और डायग्राम (CC BY 4.0) | पहाड़ परीक्षा';
+const description = `कंप्यूटर के ${CDIAGRAMS.length} मुफ़्त हिंदी डायग्राम: ब्लॉक आरेख, मेमोरी पिरामिड, पीढ़ियाँ, फ़्लोचार्ट, OS की परतें, नेटवर्क टोपोलॉजी, OSI मॉडल, URL-DNS, क्लाउड, AI-ML। PNG और SVG डाउनलोड, कक्षा, ब्लॉग और नोट्स में प्रयोग के लिए।`;
+const url = new URL('/computer/diagrams/', SITE.url).href;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: 'hi-IN', url, license: 'https://creativecommons.org/licenses/by/4.0/' },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url },
+    { '@type': 'ListItem', position: 2, name: 'कंप्यूटर', item: new URL('/computer/', SITE.url).href },
+    { '@type': 'ListItem', position: 3, name: 'चित्र और डायग्राम', item: url } ] },
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <header class="hh cs">
+    <span class="hh-glyph" aria-hidden="true">चित्र</span>
+    <div class="hh-in">
+      <p class="hh-chips"><span class="hh-chip">मुफ़्त · CC BY 4.0</span><span class="hh-chip soft">{CDIAGRAMS.length} डायग्राम</span><span class="hh-chip soft">PNG + SVG</span></p>
+      <h1>कंप्यूटर के हिंदी चित्र और डायग्राम</h1>
+      <p class="hh-sub">कंप्यूटर की कठिन बातें एक चित्र में। सारे डायग्राम पहाड़ परीक्षा ने ख़ुद बनाए हैं और मुफ़्त हैं: पढ़िए, डाउनलोड कीजिए, प्रिंट कीजिए, या अपनी वेबसाइट, ब्लॉग, यूट्यूब वीडियो और कक्षा के नोट्स में लगाइए।</p>
+    </div>
+  </header>
+
+  <div class="dg-wrap">
+    <div class="dg-how">
+      <h2>प्रयोग कैसे करें</h2>
+      <ol>
+        <li><b>पढ़ने के लिए:</b> चित्र पर टैप करें, बड़ा खुल जाएगा।</li>
+        <li><b>प्रिंट या नोट्स के लिए:</b> "डाउनलोड" खोलें और PNG या SVG लें। SVG कितना भी बड़ा प्रिंट करें, धुंधला नहीं होता।</li>
+        <li><b>अपनी वेबसाइट या ब्लॉग पर:</b> "कोड कॉपी करें" दबाकर कोड अपने पेज में चिपकाएँ। उसमें स्रोत का लिंक पहले से है।</li>
+        <li><b>शर्त सिर्फ़ एक (CC BY 4.0):</b> जहाँ भी लगाएँ, "स्रोत: पहाड़ परीक्षा (pahadpariksha.in)" लिखें या लिंक दें। व्यावसायिक प्रयोग भी मान्य है।</li>
+      </ol>
+    </div>
+    <nav class="dg-toc" aria-label="डायग्राम सूची">
+      {CDIAGRAMS.map((d, i) => <a href={`#dg-${d.name}`}>{i + 1}. {d.alt}</a>)}
+    </nav>
+    {CDIAGRAMS.map((d) => (
+      <section class="dg-item">
+        <h2>{d.alt}</h2>
+        <Diagram {...d} />
+        <p class="dg-more">पूरा विषय पढ़ें: <a href={d.page}>{d.page.split('#')[0] === '/computer/computer-fundamentals/' ? 'कंप्यूटर की मूल बातें' : d.page.includes('operating') ? 'ऑपरेटिंग सिस्टम' : d.page.includes('office') ? 'ऑफ़िस ऑटोमेशन' : d.page.includes('networks') ? 'कंप्यूटर नेटवर्क' : d.page.includes('internet') ? 'इंटरनेट और वेब' : 'साइबर सुरक्षा और उभरती तकनीकें'} →</a></p>
+      </section>
+    ))}
+    <p class="dg-back"><a href="/computer/">← कंप्यूटर के सभी अध्याय</a></p>
+  </div>
+</Base>
+
+<style>
+  .hh.cs { background: linear-gradient(135deg, #0f766e, #115e59 55%, #1e3a8a); }
+  .dg-wrap { max-width: 980px; margin: 0 auto; padding: 8px 16px 40px; }
+  .dg-how { background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 14px; padding: 6px 18px; margin: 18px 0; }
+  .dg-how h2 { font-size: 1.15rem; color: #0f766e; }
+  .dg-how li { margin: 6px 0; line-height: 1.6; }
+  .dg-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 18px; }
+  .dg-toc a { font-size: .86rem; padding: 6px 12px; border: 1px solid #d6d3d1; border-radius: 999px; text-decoration: none; background: #fff; }
+  .dg-item { margin: 26px 0; }
+  .dg-item h2 { font-size: 1.25rem; margin-bottom: 4px; }
+  .dg-more { font-size: .92rem; margin-top: 4px; }
+  .dg-back { margin-top: 24px; }
+</style>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="URL के हिस्से और DNS">
+<title>URL के हिस्से और DNS</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="1000" height="540" fill="#fafaf9"/>
+<rect x="0" y="0" width="1000" height="8" fill="#0f766e"/>
+<text x="500.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >URL के हिस्से और DNS</text>
+<text x="500.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >एक वेब पता किन टुकड़ों से बनता है और खुलता कैसे है</text>
+<rect x="180.0" y="125" width="110" height="50" fill="#fff" stroke="#be123c" stroke-width="3"/>
+<text x="235.0" y="158" font-size="19" font-weight="700" fill="#be123c" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">https://</text>
+<line x1="235.0" y1="178" x2="235.0" y2="200" stroke="#be123c" stroke-width="2"/>
+<text x="235.0" y="222" font-size="15" font-weight="700" fill="#be123c" text-anchor="middle" >प्रोटोकॉल</text>
+<rect x="290.0" y="125" width="70" height="50" fill="#fff" stroke="#b45309" stroke-width="3"/>
+<text x="325.0" y="158" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">www.</text>
+<line x1="325.0" y1="178" x2="325.0" y2="200" stroke="#b45309" stroke-width="2"/>
+<text x="325.0" y="222" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle" >सबडोमेन</text>
+<rect x="360.0" y="125" width="190" height="50" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+<text x="455.0" y="158" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">pahadpariksha</text>
+<line x1="455.0" y1="178" x2="455.0" y2="200" stroke="#0f766e" stroke-width="2"/>
+<text x="455.0" y="222" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle" >डोमेन नाम</text>
+<rect x="550.0" y="125" width="50" height="50" fill="#fff" stroke="#0369a1" stroke-width="3"/>
+<text x="575.0" y="158" font-size="19" font-weight="700" fill="#0369a1" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">.in</text>
+<line x1="575.0" y1="178" x2="575.0" y2="200" stroke="#0369a1" stroke-width="2"/>
+<text x="575.0" y="222" font-size="15" font-weight="700" fill="#0369a1" text-anchor="middle" >TLD (देश)</text>
+<rect x="600.0" y="125" width="140" height="50" fill="#fff" stroke="#6d28d9" stroke-width="3"/>
+<text x="670.0" y="158" font-size="19" font-weight="700" fill="#6d28d9" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">/computer/</text>
+<line x1="670.0" y1="178" x2="670.0" y2="200" stroke="#6d28d9" stroke-width="2"/>
+<text x="670.0" y="222" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle" >पाथ</text>
+<rect x="740.0" y="125" width="80" height="50" fill="#fff" stroke="#57534e" stroke-width="3"/>
+<text x="780.0" y="158" font-size="19" font-weight="700" fill="#57534e" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">#quiz</text>
+<line x1="780.0" y1="178" x2="780.0" y2="200" stroke="#57534e" stroke-width="2"/>
+<text x="780.0" y="222" font-size="15" font-weight="700" fill="#57534e" text-anchor="middle" >पेज का हिस्सा</text>
+<text x="500" y="290" font-size="21" font-weight="700" fill="#1e293b" text-anchor="middle" >DNS: नाम से IP पता कैसे मिलता है</text>
+<rect x="40" y="320" width="200" height="110" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="140" cy="320" r="16" fill="#1e293b"/>
+<text x="140" y="326" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="140" y="368" font-size="16" font-weight="700" fill="#1c1917" text-anchor="middle" >आप ब्राउज़र में</text>
+<text x="140" y="394" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >pahadpariksha.in लिखते हैं</text>
+<line x1="244" y1="375" x2="276" y2="375" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="280" y="320" width="200" height="110" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="380" cy="320" r="16" fill="#1e293b"/>
+<text x="380" y="326" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="380" y="368" font-size="16" font-weight="700" fill="#1c1917" text-anchor="middle" >ब्राउज़र DNS से</text>
+<text x="380" y="394" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >पूछता है: इसका IP?</text>
+<line x1="484" y1="375" x2="516" y2="375" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="520" y="320" width="200" height="110" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="620" cy="320" r="16" fill="#1e293b"/>
+<text x="620" y="326" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="620" y="368" font-size="16" font-weight="700" fill="#1c1917" text-anchor="middle" >DNS बताता है</text>
+<text x="620" y="394" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >IP पता (जैसे 185.199.x.x)</text>
+<line x1="724" y1="375" x2="756" y2="375" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="760" y="320" width="200" height="110" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="860" cy="320" r="16" fill="#1e293b"/>
+<text x="860" y="326" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="860" y="368" font-size="16" font-weight="700" fill="#1c1917" text-anchor="middle" >ब्राउज़र उस सर्वर से</text>
+<text x="860" y="394" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >पेज लाकर दिखाता है</text>
+<text x="500" y="470" font-size="16" font-weight="600" fill="#57534e" text-anchor="middle" >DNS = इंटरनेट की "फ़ोन बुक": नाम याद रखिए, नंबर DNS ढूँढ देगा</text>
+<line x1="24" y1="502" x2="976" y2="502" stroke="#d6d3d1"/>
+<text x="24" y="525" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="976" y="525" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

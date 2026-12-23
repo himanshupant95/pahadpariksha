@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 680" width="940" height="680" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="OSI और TCP/IP मॉडल">
+<title>OSI और TCP/IP मॉडल</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="940" height="680" fill="#fafaf9"/>
+<rect x="0" y="0" width="940" height="8" fill="#0f766e"/>
+<text x="470.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >OSI और TCP/IP मॉडल</text>
+<text x="470.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >नेटवर्क संचार की परतें, उनके प्रोटोकॉल और डिवाइस</text>
+<text x="270" y="118" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle" >OSI मॉडल (7 परतें)</text>
+<text x="720" y="118" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle" >TCP/IP मॉडल (4 परतें)</text>
+<rect x="60" y="135" width="420" height="54" rx="10" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="92" cy="162" r="17" fill="#be123c"/>
+<text x="92" y="168" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >7</text>
+<text x="122" y="160" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >एप्लिकेशन</text>
+<text x="122" y="180" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >HTTP, FTP, SMTP, DNS</text>
+<rect x="60" y="197" width="420" height="54" rx="10" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="92" cy="224" r="17" fill="#be123c"/>
+<text x="92" y="230" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >6</text>
+<text x="122" y="222" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >प्रेज़ेंटेशन</text>
+<text x="122" y="242" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >एन्क्रिप्शन, कम्प्रेशन</text>
+<rect x="60" y="259" width="420" height="54" rx="10" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="92" cy="286" r="17" fill="#be123c"/>
+<text x="92" y="292" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="122" y="284" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >सेशन</text>
+<text x="122" y="304" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >संवाद शुरू/बंद</text>
+<rect x="60" y="321" width="420" height="54" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="92" cy="348" r="17" fill="#b45309"/>
+<text x="92" y="354" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="122" y="346" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >ट्रांसपोर्ट</text>
+<text x="122" y="366" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >TCP, UDP · सेगमेंट</text>
+<rect x="60" y="383" width="420" height="54" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="92" cy="410" r="17" fill="#0f766e"/>
+<text x="92" y="416" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="122" y="408" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >नेटवर्क</text>
+<text x="122" y="428" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >IP, राउटर · पैकेट</text>
+<rect x="60" y="445" width="420" height="54" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="92" cy="472" r="17" fill="#0369a1"/>
+<text x="92" y="478" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="122" y="470" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >डेटा लिंक</text>
+<text x="122" y="490" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >MAC, स्विच · फ़्रेम</text>
+<rect x="60" y="507" width="420" height="54" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="92" cy="534" r="17" fill="#0369a1"/>
+<text x="92" y="540" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="122" y="532" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >फ़िज़िकल</text>
+<text x="122" y="552" font-size="13" font-weight="400" fill="#57534e" text-anchor="start" >केबल, हब · बिट</text>
+<rect x="560" y="135" width="320" height="178" rx="10" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="720" y="231.0" font-size="19" font-weight="700" fill="#be123c" text-anchor="middle" >एप्लिकेशन</text>
+<line x1="486" y1="224.0" x2="554" y2="224.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="321" width="320" height="54" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="720" y="355.0" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" >ट्रांसपोर्ट</text>
+<line x1="486" y1="348.0" x2="554" y2="348.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="383" width="320" height="54" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="720" y="417.0" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle" >इंटरनेट</text>
+<line x1="486" y1="410.0" x2="554" y2="410.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="445" width="320" height="116" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="720" y="510.0" font-size="19" font-weight="700" fill="#0369a1" text-anchor="middle" >नेटवर्क एक्सेस (लिंक)</text>
+<line x1="486" y1="503.0" x2="554" y2="503.0" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="470" y="600" font-size="15" font-weight="600" fill="#57534e" text-anchor="middle" >याद करें (नीचे से ऊपर): Please Do Not Throw Sausage Pizza Away</text>
+<line x1="24" y1="642" x2="916" y2="642" stroke="#d6d3d1"/>
+<text x="24" y="665" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="916" y="665" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="ऑपरेटिंग सिस्टम की परतें">
+<title>ऑपरेटिंग सिस्टम की परतें</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="900" height="630" fill="#fafaf9"/>
+<rect x="0" y="0" width="900" height="8" fill="#0f766e"/>
+<text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >ऑपरेटिंग सिस्टम की परतें</text>
+<text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >आपका क्लिक हार्डवेयर तक कैसे पहुँचता है</text>
+<rect x="120" y="120" width="660" height="66" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="450" y="150" font-size="20" font-weight="700" fill="#be123c" text-anchor="middle" >उपयोगकर्ता (आप)</text>
+<text x="450" y="174" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >माउस से क्लिक, कमांड टाइप</text>
+<rect x="150" y="202" width="600" height="66" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="450" y="232" font-size="20" font-weight="700" fill="#b45309" text-anchor="middle" >एप्लिकेशन</text>
+<text x="450" y="256" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >Word, ब्राउज़र, गेम</text>
+<rect x="180" y="284" width="540" height="66" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="450" y="314" font-size="20" font-weight="700" fill="#0369a1" text-anchor="middle" >शेल</text>
+<text x="450" y="338" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >आपकी बात कर्नेल तक पहुँचाता है</text>
+<rect x="210" y="366" width="480" height="66" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="450" y="396" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle" >कर्नेल (OS का केंद्र)</text>
+<text x="450" y="420" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >प्रोसेस, मेमोरी, फ़ाइल, डिवाइस प्रबंधन</text>
+<rect x="240" y="448" width="420" height="66" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="450" y="478" font-size="20" font-weight="700" fill="#6d28d9" text-anchor="middle" >हार्डवेयर</text>
+<text x="450" y="502" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >CPU, RAM, डिस्क, प्रिंटर</text>
+<path d="M70,135 L70,500" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="52" y="320" font-size="14" font-weight="700" fill="#57534e" text-anchor="middle" transform="rotate(-90 52 320)">आपका निर्देश नीचे जाता है</text>
+<text x="450" y="560" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle" >OS = उपयोगकर्ता और हार्डवेयर के बीच का "मैनेजर"</text>
+<line x1="24" y1="592" x2="876" y2="592" stroke="#d6d3d1"/>
+<text x="24" y="615" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="876" y="615" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

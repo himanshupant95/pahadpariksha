@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="एक्सेल: सेल का पता और संदर्भ">
+<title>एक्सेल: सेल का पता और संदर्भ</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="1000" height="540" fill="#fafaf9"/>
+<rect x="0" y="0" width="1000" height="8" fill="#0f766e"/>
+<text x="500.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >एक्सेल: सेल का पता और संदर्भ</text>
+<text x="500.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >B3 का मतलब, और A1, $A$1, $A1 में अंतर</text>
+<rect x="120" y="130" width="110" height="34" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="175.0" y="153" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >A</text>
+<rect x="230" y="130" width="110" height="34" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="285.0" y="153" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >B</text>
+<rect x="340" y="130" width="110" height="34" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="395.0" y="153" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >C</text>
+<rect x="450" y="130" width="110" height="34" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="505.0" y="153" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >D</text>
+<rect x="70" y="164" width="50" height="44" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="95" y="192" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >1</text>
+<rect x="120" y="164" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="230" y="164" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="340" y="164" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="450" y="164" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="70" y="208" width="50" height="44" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="95" y="236" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >2</text>
+<rect x="120" y="208" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="230" y="208" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="340" y="208" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="450" y="208" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="70" y="252" width="50" height="44" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="95" y="280" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >3</text>
+<rect x="120" y="252" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="230" y="252" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="340" y="252" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="450" y="252" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="70" y="296" width="50" height="44" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="95" y="324" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >4</text>
+<rect x="120" y="296" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="230" y="296" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="340" y="296" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="450" y="296" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="70" y="340" width="50" height="44" rx="0" fill="#e7e5e4" stroke="#d6d3d1" stroke-width="1"/>
+<text x="95" y="368" font-size="16" font-weight="700" fill="#57534e" text-anchor="middle" >5</text>
+<rect x="120" y="340" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="230" y="340" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="340" y="340" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="450" y="340" width="110" height="44" rx="0" fill="#fff" stroke="#d6d3d1" stroke-width="1"/>
+<rect x="230" y="252" width="110" height="44" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<text x="285.0" y="280" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle" >B3</text>
+<text x="285.0" y="414" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle" >स्तंभ B + पंक्ति 3 = सेल B3</text>
+<rect x="600" y="140" width="360" height="88" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="620" y="176" font-size="22" font-weight="700" fill="#0369a1" text-anchor="start" font-family="ui-monospace,Consolas,monospace">A1</text>
+<text x="940" y="176" font-size="18" font-weight="700" fill="#1c1917" text-anchor="end" >सापेक्ष</text>
+<text x="620" y="208" font-size="14" font-weight="400" fill="#57534e" text-anchor="start" >कॉपी करने पर बदलता है (A1 → A2)</text>
+<rect x="600" y="245" width="360" height="88" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="620" y="281" font-size="22" font-weight="700" fill="#be123c" text-anchor="start" font-family="ui-monospace,Consolas,monospace">$A$1</text>
+<text x="940" y="281" font-size="18" font-weight="700" fill="#1c1917" text-anchor="end" >निरपेक्ष</text>
+<text x="620" y="313" font-size="14" font-weight="400" fill="#57534e" text-anchor="start" >कभी नहीं बदलता · F4 दबाएँ</text>
+<rect x="600" y="350" width="360" height="88" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="620" y="386" font-size="22" font-weight="700" fill="#b45309" text-anchor="start" font-family="ui-monospace,Consolas,monospace">$A1 / A$1</text>
+<text x="940" y="386" font-size="18" font-weight="700" fill="#1c1917" text-anchor="end" >मिश्रित</text>
+<text x="620" y="418" font-size="14" font-weight="400" fill="#57534e" text-anchor="start" >केवल स्तंभ या केवल पंक्ति स्थिर</text>
+<text x="500" y="470" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle" >एक्सेल 2007 से: 1,048,576 पंक्तियाँ × 16,384 स्तंभ (अंतिम स्तंभ XFD)</text>
+<line x1="24" y1="502" x2="976" y2="502" stroke="#d6d3d1"/>
+<text x="24" y="525" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="976" y="525" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

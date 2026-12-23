@@ -2,6 +2,9 @@
 import ComputerChapter from '../../layouts/ComputerChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
+import Figure from '../../components/Figure.astro';
+import Diagram from '../../components/Diagram.astro';
+import { cd } from '../../data/computer-diagrams';
 import questions from '../../data/quizzes/computer-internet-web.json';
 
 const toc = [
@@ -136,11 +139,13 @@ const sources = [
 
   <h2 id="internet"><span class="n">1</span>इंटरनेट: इतिहास</h2>
   <p><b>इंटरनेट</b> दुनिया भर के कंप्यूटर नेटवर्कों का नेटवर्क है, जो <b>TCP/IP</b> प्रोटोकॉल से आपस में बात करते हैं। इसका कोई एक मालिक नहीं है। उपयोगकर्ताओं को इंटरनेट से जोड़ने वाली कंपनी <b>ISP</b> (इंटरनेट सर्विस प्रोवाइडर) कहलाती है, जैसे BSNL, जियो, एयरटेल।</p>
+  <div class="easy"><h3>आसान भाषा में: इंटरनेट को शहर से समझें</h3><ul><li><b>इंटरनेट</b> = सड़कों का जाल, जो दुनिया के कंप्यूटरों को जोड़ता है</li><li><b>WWW</b> = उन सड़कों के किनारे की दुकानें (वेबसाइटें)</li><li><b>ब्राउज़र</b> = गाड़ी, जिसमें बैठकर आप दुकान तक जाते हैं</li><li><b>URL</b> = दुकान का पूरा पता</li><li><b>DNS</b> = फ़ोन बुक: नाम दीजिए, नंबर (IP पता) ढूँढ देगा</li><li><b>HTTPS</b> = सीलबंद लिफ़ाफ़ा: रास्ते में कोई पढ़ नहीं सकता</li></ul></div>
   <table><thead><tr><th>वर्ष</th><th>घटना</th></tr></thead><tbody>{itihas.map((i) => <tr><td><b>{i[0]}</b></td><td>{i[1]}</td></tr>)}</tbody></table>
   <p><b>विंटन सर्फ़</b> और <b>रॉबर्ट कान</b> को TCP/IP बनाने के कारण "इंटरनेट के जनक" कहा जाता है।</p>
 
   <h2 id="www"><span class="n">2</span>WWW, वेबसाइट और वेब पेज</h2>
   <p><b>वर्ल्ड वाइड वेब (WWW)</b> इंटरनेट पर रखे, <b>हाइपरलिंक</b> से जुड़े दस्तावेज़ों (वेब पेजों) की व्यवस्था है। इसके तीन आधार टिम बर्नर्स-ली ने बनाए: <b>HTML</b> (पेज की भाषा), <b>URL</b> (पता) और <b>HTTP</b> (भेजने का नियम)। WWW के मानक <b>W3C</b> (1994 में स्थापित) तय करता है।</p>
+  <Figure file="d/d1/First_Web_Server.jpg" alt="CERN में रखा दुनिया का पहला वेब सर्वर" caption="दुनिया का पहला वेब सर्वर: CERN का यह NeXT कंप्यूटर, जिस पर पहली वेबसाइट info.cern.ch चली।" author="Coolcaesar" license="CC BY-SA 3.0" w={960} />
   <div class="idg">
     <div class="idc"><b>वेब पेज</b><span class="u">HTML में लिखा एक दस्तावेज़, जो ब्राउज़र में खुलता है।</span></div>
     <div class="idc lk"><b>वेबसाइट</b><span class="u">एक ही डोमेन के अंतर्गत आपस में जुड़े वेब पेजों का समूह। पहला पेज: होम पेज।</span></div>
@@ -157,6 +162,7 @@ const sources = [
   <p><b>URL (यूनिफ़ॉर्म रिसोर्स लोकेटर)</b> इंटरनेट पर किसी पेज या फ़ाइल का पूरा पता है। उदाहरण: <code>https://www.pahadpariksha.in/computer/#quiz</code></p>
   <div class="pr">{urlParts.map((u) => <div><span><code>{u[0]}</code></span><b>{u[1]}</b></div>)}</div>
   <p>IP पते याद रखना कठिन है, इसलिए उनकी जगह शब्दों वाला <b>डोमेन नाम</b> रखा जाता है। <b>DNS (डोमेन नेम सिस्टम)</b> डोमेन नाम को IP पते में बदलता है। <i>यह प्रश्न <a href="#pyq">UKSSSC कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</a> में पूछा जा चुका है।</i></p>
+  <Diagram {...cd('url-anatomy-dns')} />
   <h3>टॉप-लेवल डोमेन</h3>
   <table><thead><tr><th>डोमेन</th><th>किसके लिए</th></tr></thead><tbody>{tld.map((t) => <tr><td><b><code>{t[0]}</code></b></td><td>{t[1]}</td></tr>)}</tbody></table>
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="फ़्लोचार्ट के चिह्न">
+<title>फ़्लोचार्ट के चिह्न</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="960" height="560" fill="#fafaf9"/>
+<rect x="0" y="0" width="960" height="8" fill="#0f766e"/>
+<text x="480.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >फ़्लोचार्ट के चिह्न</text>
+<text x="480.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >हर चिह्न का अर्थ और एक छोटा उदाहरण</text>
+<ellipse cx="110" cy="155" rx="60" ry="24" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="190" y="152" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >अंडाकार</text>
+<text x="190" y="174" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >आरंभ / समाप्ति</text>
+<polygon points="60,256 80,210 170,210 150,256" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="190" y="230" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >समांतर चतुर्भुज</text>
+<text x="190" y="252" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >इनपुट / आउटपुट</text>
+<rect x="55" y="288" width="110" height="46" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="190" y="308" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >आयत</text>
+<text x="190" y="330" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >प्रक्रिया / गणना</text>
+<polygon points="110,360 162,389 110,418 58,389" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="190" y="386" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >हीरा</text>
+<text x="190" y="408" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >निर्णय (हाँ / नहीं)</text>
+<line x1="60" y1="467" x2="160" y2="467" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="190" y="464" font-size="18" font-weight="700" fill="#1c1917" text-anchor="start" >तीर</text>
+<text x="190" y="486" font-size="15" font-weight="400" fill="#57534e" text-anchor="start" >प्रवाह की दिशा</text>
+<text x="640" y="125" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle" >उदाहरण: दो संख्याओं में बड़ी</text>
+<ellipse cx="640" cy="165" rx="60" ry="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="640" y="171" font-size="16" font-weight="600" fill="#1c1917" text-anchor="middle" >आरंभ</text>
+<line x1="640" y1="188" x2="640" y2="212" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<polygon points="560,262 580,216 720,216 700,262" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="640" y="245" font-size="16" font-weight="600" fill="#1c1917" text-anchor="middle" >A और B पढ़ो</text>
+<line x1="640" y1="264" x2="640" y2="288" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<polygon points="640,290 710,335 640,380 570,335" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="640" y="341" font-size="16" font-weight="700" fill="#1c1917" text-anchor="middle" >A &gt; B ?</text>
+<line x1="570" y1="335" x2="490" y2="335" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="530" y="325" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle" >हाँ</text>
+<line x1="710" y1="335" x2="790" y2="335" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="750" y="325" font-size="14" font-weight="700" fill="#be123c" text-anchor="middle" >नहीं</text>
+<polygon points="390,380 408,350 490,350 472,380" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="440" y="370" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >A छापो</text>
+<polygon points="790,380 808,350 890,350 872,380" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="840" y="370" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >B छापो</text>
+<path d="M440,382 L440,440 L578,440" fill="none" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M840,382 L840,440 L702,440" fill="none" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<ellipse cx="640" cy="440" rx="60" ry="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="640" y="446" font-size="16" font-weight="600" fill="#1c1917" text-anchor="middle" >समाप्त</text>
+<line x1="24" y1="522" x2="936" y2="522" stroke="#d6d3d1"/>
+<text x="24" y="545" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="936" y="545" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

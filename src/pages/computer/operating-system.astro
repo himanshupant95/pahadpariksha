@@ -2,6 +2,9 @@
 import ComputerChapter from '../../layouts/ComputerChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
+import Figure from '../../components/Figure.astro';
+import Diagram from '../../components/Diagram.astro';
+import { cd } from '../../data/computer-diagrams';
 import questions from '../../data/quizzes/computer-operating-system.json';
 
 const toc = [
@@ -150,6 +153,8 @@ const sources = [
   <h2 id="os"><span class="n">1</span>ऑपरेटिंग सिस्टम क्या है</h2>
   <p><b>ऑपरेटिंग सिस्टम (OS)</b> वह सिस्टम सॉफ़्टवेयर है जो उपयोगकर्ता और हार्डवेयर के बीच <b>मध्यस्थ (इंटरफ़ेस)</b> का काम करता है और बाकी सभी प्रोग्रामों को चलने की जगह देता है। OS का केंद्रीय हिस्सा <b>कर्नेल</b> है, जो हार्डवेयर से सीधे बात करता है। उपयोगकर्ता के कमांड कर्नेल तक पहुँचाने वाला हिस्सा <b>शेल</b> कहलाता है।</p>
   <p>कंप्यूटर चालू करने पर पहले ROM में रखा <b>BIOS (या UEFI)</b> हार्डवेयर की जाँच (<b>POST</b>) करता है, फिर OS को हार्ड डिस्क से RAM में लाता है। इस प्रक्रिया को <b>बूटिंग</b> कहते हैं। बंद कंप्यूटर को चालू करना <b>कोल्ड बूट</b> और चालू कंप्यूटर को रीस्टार्ट करना <b>वॉर्म बूट</b> है।</p>
+  <div class="easy"><h3>आसान भाषा में: OS को स्कूल से समझें</h3><ul><li><b>ऑपरेटिंग सिस्टम</b> = प्रिंसिपल, जो तय करता है कि कौन-सी कक्षा (प्रोग्राम) कब और किस कमरे (मेमोरी) में चलेगी</li><li><b>कर्नेल</b> = प्रिंसिपल का दफ़्तर, जहाँ असली फ़ैसले होते हैं</li><li><b>डिवाइस ड्राइवर</b> = अनुवादक, जो OS की बात प्रिंटर जैसी मशीन की भाषा में समझाता है</li><li><b>रीसायकल बिन</b> = रद्दी की टोकरी: फेंकी चीज़ वापस निकाल सकते हैं, खाली करने तक</li><li><b>बूटिंग</b> = सुबह स्कूल खुलना: पहले जाँच (POST), फिर काम शुरू</li></ul></div>
+  <Diagram {...cd('os-layers')} />
   <div class="idg">
     <div class="idc"><b>GUI</b><span class="u">ग्राफ़िकल यूज़र इंटरफ़ेस: आइकन, विंडो, माउस। विंडोज़, macOS।</span></div>
     <div class="idc lk"><b>CLI</b><span class="u">कमांड लाइन इंटरफ़ेस: कमांड टाइप करना। MS-DOS, लिनक्स टर्मिनल।</span></div>
@@ -193,6 +198,7 @@ const sources = [
 
   <h2 id="linux"><span class="n">9</span>लिनक्स की मूल बातें</h2>
   <p><b>लिनक्स</b> एक ओपन-सोर्स, UNIX जैसा OS है। इसका कर्नेल <b>लिनस टोरवाल्ड्स</b> ने 1991 में बनाया और यह GNU GPL लाइसेंस के तहत मुफ़्त है। इसका शुभंकर <b>टक्स</b> नाम का पेंगुइन है। सर्वर, सुपरकंप्यूटर और एंड्रॉयड फ़ोन लिनक्स पर चलते हैं।</p>
+  <Figure file="3/35/Tux.svg" alt="लिनक्स का शुभंकर टक्स पेंगुइन" caption="लिनक्स का शुभंकर: टक्स पेंगुइन।" author="Larry Ewing, Simon Budig, Garrett LeSage" license="श्रेय सहित मुक्त प्रयोग" w={500} orig narrow />
   <div class="idg">
     <div class="idc"><b>कर्नेल, शेल, टर्मिनल</b><span class="u">कर्नेल हार्डवेयर सँभालता है, शेल (जैसे bash) कमांड समझता है, टर्मिनल वह विंडो है जिसमें कमांड लिखते हैं।</span></div>
     <div class="idc lk"><b>रूट उपयोगकर्ता</b><span class="u">सबसे ज़्यादा अधिकार वाला खाता (एडमिन)। <code>sudo</code> से अस्थायी रूप से रूट के अधिकार मिलते हैं।</span></div>

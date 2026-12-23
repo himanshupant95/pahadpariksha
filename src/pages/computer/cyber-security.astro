@@ -2,6 +2,9 @@
 import ComputerChapter from '../../layouts/ComputerChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
+import Figure from '../../components/Figure.astro';
+import Diagram from '../../components/Diagram.astro';
+import { cd } from '../../data/computer-diagrams';
 import questions from '../../data/quizzes/computer-cyber-security.json';
 
 const toc = [
@@ -165,6 +168,7 @@ const sources = [
 
   <h2 id="cyber"><span class="n">1</span>साइबर सुरक्षा क्या है</h2>
   <p>कंप्यूटर, नेटवर्क, प्रोग्राम और डेटा को अनधिकृत पहुँच, चोरी और नुक़सान से बचाने की तकनीकों और तरीकों को <b>साइबर सुरक्षा</b> कहते हैं। इसके तीन मूल लक्ष्य <b>CIA त्रय</b> कहलाते हैं:</p>
+  <div class="easy"><h3>आसान भाषा में: साइबर सुरक्षा को घर की हिफ़ाज़त से समझें</h3><ul><li><b>फ़ायरवॉल</b> = गेट का चौकीदार: जाने-पहचाने को अंदर, अनजान को बाहर</li><li><b>एंटीवायरस</b> = डॉक्टर: अंदर घुस आई बीमारी (मालवेयर) पकड़कर हटाता है</li><li><b>एन्क्रिप्शन</b> = ताला-चाबी: चाबी के बिना संदेश कोई नहीं पढ़ सकता</li><li><b>फ़िशिंग</b> = नक़ली बैंक वाला, जो मीठी बातों से आपका PIN माँगता है</li><li><b>2FA</b> = दरवाज़े पर दो ताले: पासवर्ड भी, OTP भी</li><li><b>कुकी</b> = दुकान का टोकन, जिससे दुकानदार अगली बार आपको पहचान लेता है</li></ul></div>
   <table><thead><tr><th>लक्ष्य</th><th>अर्थ</th></tr></thead><tbody>{cia.map((c) => <tr><td><b>{c[0]}</b></td><td>{c[1]}</td></tr>)}</tbody></table>
   <p>भारत की <b>राष्ट्रीय साइबर सुरक्षा नीति 2013</b> में आई। 30 नवंबर को <b>कंप्यूटर सुरक्षा दिवस</b> और अक्टूबर में <b>साइबर सुरक्षा जागरूकता माह</b> मनाया जाता है।</p>
 
@@ -203,12 +207,15 @@ const sources = [
 
   <h2 id="ai"><span class="n">7</span>AI, मशीन लर्निंग, डेटा साइंस और जनरेटिव AI</h2>
   <table><thead><tr><th>तकनीक</th><th>अर्थ और उदाहरण</th></tr></thead><tbody>{ai.map((a) => <tr><td><b>{a[0]}</b></td><td>{a[1]}</td></tr>)}</tbody></table>
+  <Diagram {...cd('ai-ml-deep-learning')} />
   <div class="key"><span class="ic">🎯</span><p><strong>संबंध याद रखें</strong>AI सबसे बड़ा घेरा है, उसके अंदर ML, ML के अंदर डीप लर्निंग, और जनरेटिव AI डीप लर्निंग पर बना है। सरकार ने मार्च 2024 में <b>इंडियाAI मिशन</b> को स्वीकृति दी।</p></div>
 
   <h2 id="tech"><span class="n">8</span>IoT, ब्लॉकचेन, क्लाउड और अन्य तकनीकें</h2>
   <div class="table-wrap"><table><thead><tr><th>तकनीक</th><th>अर्थ और उदाहरण</th></tr></thead><tbody>{tech.map((t) => <tr><td><b>{t[0]}</b></td><td>{t[1]}</td></tr>)}</tbody></table></div>
+  <div class="pgrid"><Figure file="b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg" alt="डेटा सेंटर में सर्वर रैक" caption="क्लाउड असल में ऐसे डेटा सेंटर हैं: हज़ारों सर्वरों की कतारें।" author="Carl Lender" license="CC BY 2.0" w={500} /><Figure file="f/f1/Raspberry_Pi_4_Model_B_-_Side.jpg" alt="रास्पबेरी पाई छोटा कंप्यूटर" caption="रास्पबेरी पाई: हथेली जितना कंप्यूटर, जिससे IoT उपकरण बनाए जाते हैं।" author="Laserlicht" license="CC BY-SA 4.0" w={500} /></div>
   <h3>क्लाउड के सेवा मॉडल</h3>
   <table><thead><tr><th>मॉडल</th><th>क्या मिलता है</th><th>उदाहरण</th></tr></thead><tbody>{cloud.map((c) => <tr><td><b>{c[0]}</b></td><td>{c[1]}</td><td>{c[2]}</td></tr>)}</tbody></table>
+  <Diagram {...cd('cloud-service-models')} />
   <div class="box-trap"><strong>AR बनाम VR</strong><b>AR</b> असली दुनिया दिखती रहती है, ऊपर डिजिटल परत जुड़ती है (कैमरा फ़िल्टर)। <b>VR</b> में असली दुनिया छिप जाती है, पूरी नक़ली दुनिया दिखती है (हेडसेट)।</div>
 
   <h2 id="abhyas"><span class="n">9</span>खुद जाँचें: टैप करें</h2>

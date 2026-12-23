@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="कंप्यूटर का ब्लॉक आरेख">
+<title>कंप्यूटर का ब्लॉक आरेख</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="900" height="650" fill="#fafaf9"/>
+<rect x="0" y="0" width="900" height="8" fill="#0f766e"/>
+<text x="450.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >कंप्यूटर का ब्लॉक आरेख</text>
+<text x="450.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >कंप्यूटर के मुख्य हिस्से और डेटा किस क्रम में चलता है</text>
+<rect x="40" y="190" width="170" height="120" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="125" y="238" font-size="20" font-weight="700" fill="#0369a1" text-anchor="middle" >इनपुट यूनिट</text>
+<text x="125" y="266" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >कीबोर्ड, माउस,</text>
+<text x="125" y="286" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >स्कैनर, माइक</text>
+<rect x="290" y="120" width="320" height="260" rx="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<text x="450" y="152" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle" >CPU (मस्तिष्क)</text>
+<rect x="310" y="170" width="135" height="80" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+<text x="377" y="204" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle" >ALU</text>
+<text x="377" y="228" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >गणना, तुलना</text>
+<rect x="455" y="170" width="135" height="80" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+<text x="522" y="204" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle" >CU</text>
+<text x="522" y="228" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >नियंत्रण</text>
+<rect x="310" y="262" width="280" height="44" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+<text x="450" y="290" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >रजिस्टर: सबसे तेज़ अस्थायी भंडार</text>
+<text x="450" y="340" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle" >ALU + CU + रजिस्टर = CPU</text>
+<rect x="690" y="190" width="170" height="120" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="775" y="238" font-size="20" font-weight="700" fill="#b45309" text-anchor="middle" >आउटपुट यूनिट</text>
+<text x="775" y="266" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >मॉनिटर, प्रिंटर,</text>
+<text x="775" y="286" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >स्पीकर</text>
+<rect x="290" y="445" width="320" height="80" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="450" y="479" font-size="20" font-weight="700" fill="#6d28d9" text-anchor="middle" >मेमोरी</text>
+<text x="450" y="505" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >प्राथमिक: RAM, ROM, कैश</text>
+<line x1="212" y1="250" x2="286" y2="250" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="612" y1="250" x2="686" y2="250" stroke="#57534e" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="450" y1="386" x2="450" y2="440" stroke="#57534e" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="450" y="575" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle" >डेटा का रास्ता: इनपुट → प्रोसेस (CPU) → आउटपुट, बीच में भंडारण (मेमोरी)</text>
+<line x1="24" y1="612" x2="876" y2="612" stroke="#d6d3d1"/>
+<text x="24" y="635" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="876" y="635" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

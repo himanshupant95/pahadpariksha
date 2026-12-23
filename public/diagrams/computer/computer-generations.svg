@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="कंप्यूटर की पाँच पीढ़ियाँ">
+<title>कंप्यूटर की पाँच पीढ़ियाँ</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="1100" height="480" fill="#fafaf9"/>
+<rect x="0" y="0" width="1100" height="8" fill="#0f766e"/>
+<text x="550.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >कंप्यूटर की पाँच पीढ़ियाँ</text>
+<text x="550.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >हर पीढ़ी की मुख्य तकनीक और उदाहरण</text>
+<line x1="60" y1="300" x2="1040" y2="300" stroke="#d6d3d1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="150" cy="300" r="16" fill="#be123c"/>
+<rect x="65" y="130" width="170" height="140" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<text x="150" y="166" font-size="19" font-weight="700" fill="#be123c" text-anchor="middle" >पहली पीढ़ी</text>
+<text x="150" y="192" font-size="15" font-weight="600" fill="#57534e" text-anchor="middle" >1940–56</text>
+<text x="150" y="226" font-size="18" font-weight="700" fill="#1c1917" text-anchor="middle" >वैक्यूम ट्यूब</text>
+<text x="150" y="252" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >ENIAC</text>
+<circle cx="350" cy="300" r="16" fill="#b45309"/>
+<rect x="265" y="130" width="170" height="140" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="350" y="166" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" >दूसरी पीढ़ी</text>
+<text x="350" y="192" font-size="15" font-weight="600" fill="#57534e" text-anchor="middle" >1956–63</text>
+<text x="350" y="226" font-size="18" font-weight="700" fill="#1c1917" text-anchor="middle" >ट्रांज़िस्टर</text>
+<text x="350" y="252" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >IBM 1401</text>
+<circle cx="550" cy="300" r="16" fill="#0f766e"/>
+<rect x="465" y="130" width="170" height="140" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="550" y="166" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle" >तीसरी पीढ़ी</text>
+<text x="550" y="192" font-size="15" font-weight="600" fill="#57534e" text-anchor="middle" >1964–71</text>
+<text x="550" y="226" font-size="18" font-weight="700" fill="#1c1917" text-anchor="middle" >IC (चिप)</text>
+<text x="550" y="252" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >IBM 360</text>
+<circle cx="750" cy="300" r="16" fill="#0369a1"/>
+<rect x="665" y="130" width="170" height="140" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="750" y="166" font-size="19" font-weight="700" fill="#0369a1" text-anchor="middle" >चौथी पीढ़ी</text>
+<text x="750" y="192" font-size="15" font-weight="600" fill="#57534e" text-anchor="middle" >1971–अब</text>
+<text x="750" y="226" font-size="18" font-weight="700" fill="#1c1917" text-anchor="middle" >माइक्रोप्रोसेसर</text>
+<text x="750" y="252" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >PC, लैपटॉप</text>
+<circle cx="950" cy="300" r="16" fill="#6d28d9"/>
+<rect x="865" y="130" width="170" height="140" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="950" y="166" font-size="19" font-weight="700" fill="#6d28d9" text-anchor="middle" >पाँचवीं पीढ़ी</text>
+<text x="950" y="192" font-size="15" font-weight="600" fill="#57534e" text-anchor="middle" >वर्तमान</text>
+<text x="950" y="226" font-size="18" font-weight="700" fill="#1c1917" text-anchor="middle" >AI, समानांतर</text>
+<text x="950" y="252" font-size="14" font-weight="400" fill="#57534e" text-anchor="middle" >रोबोट, AI</text>
+<text x="550" y="370" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle" >हर पीढ़ी में कंप्यूटर: छोटा → सस्ता → तेज़ → कम गर्म</text>
+<text x="550" y="402" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >याद रखें: ट्यूब, ट्रांज़िस्टर, IC, माइक्रोप्रोसेसर, AI</text>
+<line x1="24" y1="442" x2="1076" y2="442" stroke="#d6d3d1"/>
+<text x="24" y="465" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="1076" y="465" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>

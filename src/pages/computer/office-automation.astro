@@ -2,6 +2,9 @@
 import ComputerChapter from '../../layouts/ComputerChapter.astro';
 import Quiz from '../../components/Quiz.astro';
 import MatchSeries from '../../components/MatchSeries.astro';
+import Figure from '../../components/Figure.astro';
+import Diagram from '../../components/Diagram.astro';
+import { cd } from '../../data/computer-diagrams';
 import questions from '../../data/quizzes/computer-office-automation.json';
 
 const toc = [
@@ -147,6 +150,7 @@ const sources = [
 
   <h2 id="office"><span class="n">1</span>ऑफ़िस ऑटोमेशन क्या है</h2>
   <p>दफ़्तर के काम (पत्र लिखना, हिसाब रखना, प्रस्तुति देना, डेटा सँभालना) कंप्यूटर से करने के सॉफ़्टवेयर <b>ऑफ़िस ऑटोमेशन टूल</b> या <b>ऑफ़िस सूट</b> कहलाते हैं। सबसे प्रसिद्ध <b>माइक्रोसॉफ़्ट ऑफ़िस</b> (अब Microsoft 365) है; मुफ़्त ओपन-सोर्स विकल्प <b>लिब्रेऑफ़िस</b> है और ऑनलाइन विकल्प <b>गूगल वर्कस्पेस</b>।</p>
+  <div class="easy"><h3>आसान भाषा में: तीनों टूल किस काम के</h3><ul><li><b>वर्ड</b> = कॉपी और पेन: पत्र, आवेदन, नोट्स लिखने के लिए</li><li><b>एक्सेल</b> = हिसाब का रजिस्टर, जो जोड़-घटाव ख़ुद कर देता है</li><li><b>पावरपॉइंट</b> = ब्लैकबोर्ड पर लगने वाले चार्ट, एक-एक करके दिखाने के लिए</li><li><b>वर्कबुक / वर्कशीट</b> = पूरा रजिस्टर / उसका एक पन्ना</li><li><b>सेल</b> = रजिस्टर का एक ख़ाना, जिसका पता B3 जैसा होता है</li><li><b>फ़ॉर्मूला</b> = ख़ाने में बैठा कैलकुलेटर: = से शुरू</li></ul></div>
   <table><thead><tr><th>काम</th><th>माइक्रोसॉफ़्ट</th><th>लिब्रेऑफ़िस</th><th>गूगल</th></tr></thead><tbody>{suite.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td><td>{s[2]}</td><td>{s[3]}</td></tr>)}</tbody></table>
   <p>Office 2007 से मेनू की जगह <b>रिबन</b> आया, जिसमें टैब (होम, इन्सर्ट, लेआउट, रेफ़रेंसेज़, मेलिंग्स, रिव्यू, व्यू) होते हैं। सबसे ऊपर <b>क्विक एक्सेस टूलबार</b> (सेव, अंडू) और नीचे <b>स्टेटस बार</b> (पेज नंबर, शब्द-गिनती, ज़ूम) होता है।</p>
 
@@ -158,6 +162,7 @@ const sources = [
   <h2 id="excel"><span class="n">3</span>स्प्रेडशीट (MS Excel)</h2>
   <p>पंक्तियों (rows, संख्याएँ 1, 2, 3) और स्तंभों (columns, अक्षर A, B, C) की तालिका में गणना करने का सॉफ़्टवेयर। नई फ़ाइल का डिफ़ॉल्ट नाम <b>Book1</b>।</p>
   <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{excelTerm.map((e) => <tr><td><b>{e[0]}</b></td><td>{e[1]}</td></tr>)}</tbody></table>
+  <Diagram {...cd('excel-cell-reference')} />
   <div class="key"><span class="ic">📊</span><p><strong>आकार (एक्सेल 2007 से)</strong><b>1,048,576 पंक्तियाँ</b> (2²⁰) × <b>16,384 स्तंभ</b> (2¹⁴), अंतिम सेल <b>XFD1048576</b>। एक्सेल 2003 तक: 65,536 पंक्तियाँ × 256 स्तंभ (अंतिम IV)।</p></div>
 
   <h2 id="formula"><span class="n">4</span>एक्सेल के फ़ॉर्मूले और फ़ंक्शन</h2>

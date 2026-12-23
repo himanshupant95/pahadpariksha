@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="'Noto Sans Devanagari','Nirmala UI','Mangal','Mukta',sans-serif" role="img" aria-label="क्लाउड के सेवा मॉडल: IaaS, PaaS, SaaS">
+<title>क्लाउड के सेवा मॉडल: IaaS, PaaS, SaaS</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57534e"/></marker></defs>
+<rect width="960" height="620" fill="#fafaf9"/>
+<rect x="0" y="0" width="960" height="8" fill="#0f766e"/>
+<text x="480.0" y="52" font-size="28" font-weight="700" fill="#1e293b" text-anchor="middle" >क्लाउड के सेवा मॉडल: IaaS, PaaS, SaaS</text>
+<text x="480.0" y="82" font-size="16" font-weight="400" fill="#57534e" text-anchor="middle" >किस मॉडल में कौन-सा हिस्सा कौन सँभालता है</text>
+<text x="140" y="118" font-size="21" font-weight="700" fill="#1e293b" text-anchor="middle" >अपना सर्वर</text>
+<text x="140" y="140" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >सब आपका</text>
+<rect x="40" y="155" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="180" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऐप्लिकेशन</text>
+<rect x="40" y="199" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="224" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >डेटा</text>
+<rect x="40" y="243" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="268" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >रनटाइम</text>
+<rect x="40" y="287" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="312" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऑपरेटिंग सिस्टम</text>
+<rect x="40" y="331" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="356" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >वर्चुअलाइज़ेशन</text>
+<rect x="40" y="375" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="400" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >सर्वर</text>
+<rect x="40" y="419" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="444" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >स्टोरेज</text>
+<rect x="40" y="463" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="140" y="488" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >नेटवर्क</text>
+<text x="370" y="118" font-size="21" font-weight="700" fill="#1e293b" text-anchor="middle" >IaaS</text>
+<text x="370" y="140" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >जैसे Amazon EC2</text>
+<rect x="270" y="155" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="370" y="180" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऐप्लिकेशन</text>
+<rect x="270" y="199" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="370" y="224" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >डेटा</text>
+<rect x="270" y="243" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="370" y="268" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >रनटाइम</text>
+<rect x="270" y="287" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="370" y="312" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऑपरेटिंग सिस्टम</text>
+<rect x="270" y="331" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="370" y="356" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >वर्चुअलाइज़ेशन</text>
+<rect x="270" y="375" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="370" y="400" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >सर्वर</text>
+<rect x="270" y="419" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="370" y="444" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >स्टोरेज</text>
+<rect x="270" y="463" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="370" y="488" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >नेटवर्क</text>
+<text x="600" y="118" font-size="21" font-weight="700" fill="#1e293b" text-anchor="middle" >PaaS</text>
+<text x="600" y="140" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >जैसे Google App Engine</text>
+<rect x="500" y="155" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="600" y="180" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऐप्लिकेशन</text>
+<rect x="500" y="199" width="200" height="38" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="600" y="224" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >डेटा</text>
+<rect x="500" y="243" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="600" y="268" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >रनटाइम</text>
+<rect x="500" y="287" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="600" y="312" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऑपरेटिंग सिस्टम</text>
+<rect x="500" y="331" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="600" y="356" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >वर्चुअलाइज़ेशन</text>
+<rect x="500" y="375" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="600" y="400" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >सर्वर</text>
+<rect x="500" y="419" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="600" y="444" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >स्टोरेज</text>
+<rect x="500" y="463" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="600" y="488" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >नेटवर्क</text>
+<text x="830" y="118" font-size="21" font-weight="700" fill="#1e293b" text-anchor="middle" >SaaS</text>
+<text x="830" y="140" font-size="13" font-weight="400" fill="#57534e" text-anchor="middle" >जैसे Gmail</text>
+<rect x="730" y="155" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="180" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऐप्लिकेशन</text>
+<rect x="730" y="199" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="224" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >डेटा</text>
+<rect x="730" y="243" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="268" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >रनटाइम</text>
+<rect x="730" y="287" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="312" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >ऑपरेटिंग सिस्टम</text>
+<rect x="730" y="331" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="356" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >वर्चुअलाइज़ेशन</text>
+<rect x="730" y="375" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="400" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >सर्वर</text>
+<rect x="730" y="419" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="444" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >स्टोरेज</text>
+<rect x="730" y="463" width="200" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="830" y="488" font-size="14" font-weight="600" fill="#1c1917" text-anchor="middle" >नेटवर्क</text>
+<rect x="250" y="525" width="22" height="22" rx="4" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="280" y="542" font-size="15" font-weight="600" fill="#1c1917" text-anchor="start" >आप सँभालते हैं</text>
+<rect x="520" y="525" width="22" height="22" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="550" y="542" font-size="15" font-weight="600" fill="#1c1917" text-anchor="start" >क्लाउड कंपनी सँभालती है</text>
+<line x1="24" y1="582" x2="936" y2="582" stroke="#d6d3d1"/>
+<text x="24" y="605" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" >pahadpariksha.in · कंप्यूटर का आधारभूत ज्ञान</text>
+<text x="936" y="605" font-size="13" font-weight="400" fill="#57534e" text-anchor="end" >CC BY 4.0 · स्रोत लिखकर मुफ़्त प्रयोग करें</text>
+</svg>
