@@ -76,6 +76,7 @@ const schema = [
             ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class="ans">उत्तर: ({L[q.a]}) {q.o[q.a]}</p>}
           {q.e && <p class="ex">{q.e}</p>}
+          {q.now && <p class="ex"><b>स्थिति अब (दिसंबर 2026):</b> {q.now}</p>}
           <p class="foot">
             {q.id.includes('-x') ? q.src.short : <>मूल प्रश्नपत्र में क्र. {q.n} · {q.src.date}</>}
             {q.link && <> · <a href={q.link}>{q.lbl ?? 'विस्तार से पढ़ें'} →</a></>}

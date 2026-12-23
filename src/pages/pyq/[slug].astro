@@ -61,6 +61,7 @@ const faq = [
             ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class="ans">उत्तर: ({LETTER[q.a].toLowerCase()}) {q.o[q.a]}</p>}
           <p>{q.e} {q.link && <a href={q.link}>विस्तार से पढ़ें</a>}</p>
+          {q.now && <p class="now"><b>स्थिति अब (दिसंबर 2026):</b> {q.now}</p>}
         </details>
       </li>
     ))}
@@ -93,4 +94,5 @@ const faq = [
   details summary { cursor: pointer; color: #166534; font-weight: 600; }
   .ans { font-weight: 700; color: #14532d; margin: 6px 0 2px; }
   .ans.del { color: #b91c1c; }
+  .now { background: #ecfeff; border-left: 4px solid #0891b2; border-radius: 6px; padding: 6px 10px; font-size: .93rem; }
 </style>

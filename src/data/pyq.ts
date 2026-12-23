@@ -1,6 +1,6 @@
 // Previous-year question bank (Uttarakhand-related questions only), answers from the commissions' official keys,
 // except papers marked official:false (our source-backed key, shown with a clear notice until the official key is out).
-export interface PyqQ { n: number; t: string; q: string; o: string[]; a: number | null; e: string; link?: string; st?: string[][]; tail?: string; m?: { h: string[]; a: string[]; b: string[] } }
+export interface PyqQ { n: number; t: string; q: string; o: string[]; a: number | null; e: string; link?: string; st?: string[][]; tail?: string; now?: string; m?: { h: string[]; a: string[]; b: string[] } }
 export interface PyqPaper {
   slug: string; title: string; short: string; paper: string; examDate: string; code: string; series: string;
   keyType: string; keyDate: string; keyUrl: string; order?: number;

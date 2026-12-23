@@ -1,4 +1,5 @@
 ---
+import ChapterPyq from '../components/ChapterPyq.astro';
 import { PYQ_BOOK } from '../data/store';
 // History-chapter template (series "उत्तराखंड का इतिहास"): same look as the district pages
 // hero, sticky TOC, fact box, tags, timelines: with chapter navigation. Content goes in the slot.
@@ -89,6 +90,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       </div>
 
       <slot />
+      <ChapterPyq />
       <BuyPdf items={['pyq', 'combo']} head="इस विषय के असली PYQ, व्याख्या सहित" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, उत्तर और व्याख्या सहित।`} />
 
       {p.faq && p.faq.length > 0 && (

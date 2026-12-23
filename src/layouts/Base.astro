@@ -16,7 +16,15 @@ interface Props {
   bleed?: boolean;
 }
 
-const { title, description = SITE.description, ogType = 'website', noindex = false, schema = [], image, bleed = false } = Astro.props;
+const { title, description: rawDesc = SITE.description, ogType = 'website', noindex = false, schema = [], image, bleed = false } = Astro.props;
+// Keep the meta description inside what search results show (about 160 characters), cut at a comma or full stop.
+const description = (() => {
+  const d = rawDesc.trim();
+  if (d.length <= 160) return d;
+  const cut = d.slice(0, 158);
+  const i = Math.max(cut.lastIndexOf(','), cut.lastIndexOf('।'), cut.lastIndexOf('.'));
+  return (i > 100 ? cut.slice(0, i) : cut.slice(0, cut.lastIndexOf(' '))).replace(/[,\s]+$/, '') + '।';
+})();
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 // Brand suffix only when the whole title still fits Google's ~60-char display; long titles keep their keywords visible instead.
 const withBrand = `${title} | ${SITE.name}`;
