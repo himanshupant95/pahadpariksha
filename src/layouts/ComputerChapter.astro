@@ -1,0 +1,146 @@
+---
+// "कंप्यूटर का आधारभूत ज्ञान" chapter template (hub /computer/). Reuses the Hindi series visual system (src/styles/hindi.css)
+// with a teal accent (.cs). Past questions come from CPYQ in src/data/computer.ts.
+import Base from './Base.astro';
+import '../styles/boxes.css';
+import '../styles/hindi.css';
+import { SITE } from '../data/site';
+import { CSERIES as HSERIES, CCHAPTERS as HCHAPTERS, cHref as hHref, CPYQ, CPYQ_SRC } from '../data/computer';
+
+interface Toc { id: string; label: string }
+interface Fact { k: string; v: string }
+interface Props {
+  slug: string; title: string; description: string; sub: string; glyph: string;
+  published: string; updated?: string; toc: Toc[]; facts: Fact[]; minutes: number;
+  faq?: { q: string; a: string }[]; sources: { label: string; url?: string }[];
+}
+const p = Astro.props;
+const me = HCHAPTERS.find((c) => c.slug === p.slug)!;
+const live = HCHAPTERS.filter((c) => c.live);
+const i = live.findIndex((c) => c.slug === p.slug);
+const prev = i > 0 ? live[i - 1] : undefined;
+const next = i >= 0 && i < live.length - 1 ? live[i + 1] : undefined;
+const soon = HCHAPTERS.find((c) => !c.live);
+const updated = p.updated ?? p.published;
+const url = new URL(Astro.url.pathname, SITE.url).href;
+const fmt = (d: string) => new Date(d).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+const schema: Record<string, unknown>[] = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, inLanguage: 'hi-IN',
+    datePublished: p.published, dateModified: updated, mainEntityOfPage: url,
+    about: { '@type': 'Thing', name: `Computer fundamentals: ${me.en}` },
+    isPartOf: { '@type': 'CreativeWorkSeries', name: 'कंप्यूटर का आधारभूत ज्ञान (Fundamentals of Computers)', url: SITE.url + HSERIES.href },
+    educationalLevel: 'UKSSSC, UKPSC', learningResourceType: 'chapter',
+    author: { '@type': 'Person', name: SITE.author.nameEn, url: SITE.url + SITE.author.url },
+    publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png' } } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'कंप्यूटर', item: SITE.url + HSERIES.href },
+    { '@type': 'ListItem', position: 3, name: me.title, item: url } ] },
+];
+if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+const pyq = CPYQ.filter((q) => q.ch === p.slug);
+const L = ['a', 'b', 'c', 'd'];
+---
+<Base title={[...p.title].length > 65 ? p.title.replace(" | कंप्यूटर", "") : p.title} description={p.description} ogType="article" schema={schema}>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href={HSERIES.href}>कंप्यूटर</a> › <span class="notranslate" translate="no">{me.title}</span></nav>
+
+  <header class="hh cs">
+    <span class="hh-glyph notranslate" translate="no" aria-hidden="true">{p.glyph}</span>
+    <div class="hh-in">
+      <p class="hh-chips">
+        <a href={HSERIES.href} class="hh-chip">कंप्यूटर, अध्याय {me.part}</a>
+        <span class="hh-chip soft">UKSSSC स्नातक स्तरीय, सामान्य अध्ययन</span>
+        <span class="hh-chip soft">{p.minutes} मिनट में पढ़ें</span>
+      </p>
+      <h1 class="notranslate" translate="no">{me.title}</h1>
+      <p class="hh-en en-only notranslate" translate="no" lang="en">Fundamentals of Computers, chapter {me.part}: {me.en}</p>
+      <p class="hh-sub">{p.sub}</p>
+      <p class="hh-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
+    </div>
+  </header>
+
+  <div class="hg">
+    <aside class="h-toc" aria-label="इस पेज पर">
+      <details open id="toc-details">
+        <summary>इस पेज पर</summary>
+        <ol class="notranslate" translate="no">{p.toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol>
+      </details>
+      <script is:inline>if (matchMedia('(max-width: 900px)').matches) document.getElementById('toc-details').removeAttribute('open');</script>
+<style>
+  .hh.cs { background: linear-gradient(135deg, #0f766e, #115e59 55%, #1e3a8a); }
+  .hpyq { margin: 28px 0; padding: 14px 18px; border: 1px solid #fde68a; background: #fffbeb; border-radius: 14px; }
+  .hpyq h2 { margin-top: 0; }
+  .hpyq-n { font-size: .92rem; color: #57534e; }
+  .hpyq > ol > li { margin: 12px 0; }
+  .hq { font-weight: 600; margin: 0 0 4px; }
+  .ho { margin: 4px 0; }
+  pre.cd { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 10px; overflow-x: auto; font-size: .88rem; line-height: 1.5; }
+  code { font-family: ui-monospace, Consolas, monospace; }
+</style>
+    </aside>
+
+    <article class="h-body">
+            <div>
+      <section class="h-facts" id="ek-nazar">
+        <h2>एक नज़र में</h2>
+        <dl>{p.facts.map((f) => <div><dt>{f.k}</dt><dd set:html={f.v} /></div>)}</dl>
+      </section>
+
+      <slot />
+      {pyq.length > 0 && (
+        <section id="pyq" class="hpyq">
+          <h2>पिछली परीक्षा में पूछे गए प्रश्न ({pyq.length})</h2>
+          <p class="hpyq-n">असली प्रश्नपत्र से, आयोग की उत्तर कुंजी के अनुसार। पहले ख़ुद सोचें, फिर उत्तर खोलें।</p>
+          <ol>
+            {pyq.map((q) => (
+              <li>
+                <p class="hq">{q.q} <small>(<a href={CPYQ_SRC[q.src].href}>{CPYQ_SRC[q.src].by} {CPYQ_SRC[q.src].short}</a>, प्र. {q.n})</small></p>
+                <ol class="ho" type="a">{q.o.map((o) => <li>{o}</li>)}</ol>
+                <details><summary>उत्तर देखें</summary><p><b>({L[q.a]}) {q.o[q.a]}</b>: {q.e}</p></details>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+      </div>
+
+      {p.faq && p.faq.length > 0 && (
+        <section id="faq">
+          <h2>अक्सर पूछे जाने वाले सवाल</h2>
+          {p.faq.map((f) => (<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
+        </section>
+      )}
+
+      <nav class="h-nav" aria-label="कंप्यूटर के अध्याय">
+        <p class="h-nav-t"><a href={HSERIES.href}>{HSERIES.name}</a>: {HSERIES.tagline}</p>
+        <div class="h-nav-row">
+          {prev ? <a class="h-nb" href={hHref(prev)}><small>पिछला: अध्याय {prev.part}</small><strong class="notranslate" translate="no">{prev.title}</strong></a> : <span />}
+          {next ? <a class="h-nb nx" href={hHref(next)}><small>अगला: अध्याय {next.part}</small><strong class="notranslate" translate="no">{next.title}</strong></a>
+            : soon ? <span class="h-nb nx soon"><small>अध्याय {soon.part}, जल्द</small><strong class="notranslate" translate="no">{soon.title}</strong></span> : <span />}
+        </div>
+      </nav>
+
+      <section id="srot" class="h-src">
+        <h2>स्रोत</h2>
+        <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य या उदाहरण ग़लत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+      </section>
+    </article>
+  </div>
+</Base>
+
+<script>
+  // search box above a lookup table: <input data-filter="TABLE_ID">, optional following .sq-none message
+  document.querySelectorAll<HTMLInputElement>('input[data-filter]').forEach((inp) => {
+    const table = document.getElementById(inp.dataset.filter!);
+    if (!table) return;
+    const rows = [...table.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    const none = table.closest('.table-wrap')?.nextElementSibling as HTMLElement | null;
+    const norm = (t: string) => t.replace(/[\s\-+]/g, '').toLowerCase();
+    inp.addEventListener('input', () => {
+      const q = norm(inp.value); let shown = 0;
+      rows.forEach((r) => { const ok = !q || norm(r.textContent || '').includes(q); r.hidden = !ok; if (ok) shown++; });
+      if (none?.classList.contains('sq-none')) none.hidden = shown > 0;
+    });
+  });
+</script>
