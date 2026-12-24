@@ -93,7 +93,7 @@ const schema = [
       <article class={`st-card${p.key === 'combo' ? ' st-best' : ''}`}>
         {p.key === 'combo' && <span class="st-badge">सबसे फ़ायदेमंद · ₹{(p.was ?? p.price) - p.price} की बचत</span>}
         <a href={p.url} rel="noopener" target="_blank" data-store={p.key}>
-          <img src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-960.webp 960w`} sizes="(max-width: 700px) 90vw, 320px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर`} />
+          <img src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 700px) 90vw, 320px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर`} />
         </a>
         <h3>{p.title}</h3>
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>

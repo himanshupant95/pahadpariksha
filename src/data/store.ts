@@ -16,7 +16,7 @@ export interface StoreItem {
   url: string;
   points: string[];
   tone: string; // card gradient, matches the cover colours
-  img: string; // cover from public/images/store/<key>-480.webp and -960.webp (square)
+  img: string; // cover from public/images/store/<key>-480.webp, -640.webp and -960.webp (square)
 }
 
 export const STORE: Record<StoreItem['key'], StoreItem> = {

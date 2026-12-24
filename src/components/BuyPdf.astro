@@ -12,7 +12,7 @@ const list = items.map((k) => STORE[k]);
   <div class="bpdf-g">
     {list.map((p) => (
       <a class="bpdf-c" href={p.url} rel="noopener" target="_blank" style={`background:${p.tone}`} data-store={p.key}>
-        <img class="bpdf-i" src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-960.webp 960w`} sizes="(max-width: 520px) 90vw, 260px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर, ₹${p.price}`} />
+        <img class="bpdf-i" src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 520px) calc(100vw - 94px), 260px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर, ₹${p.price}`} />
         <span class="bpdf-t">{p.title}</span>
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
         <span class="bpdf-f">
