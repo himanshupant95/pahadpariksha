@@ -1,0 +1,71 @@
+---
+// Free sample of the 200-topic 2026 book: PDF + the same 20 topics to read here. Data: scripts/ca200/sample20.py → src/data/ca2026-sample.json
+import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
+import { SITE } from '../../data/site';
+import data from '../../data/ca2026-sample.json';
+const PDF = '/pdf/uttarakhand-2026-20-khabar-50-fact.pdf', url = `${SITE.url}/current-affairs/uttarakhand-2026/`;
+const topics = data.topics as any[], facts = data.facts as [string, string[]][];
+const L = ['क', 'ख', 'ग', 'घ'];
+const starts = facts.map((_, i) => facts.slice(0, i).reduce((a, f) => a + f[1].length, 0) + 1);
+const title = 'उत्तराखंड करेंट अफेयर्स 2026 PDF: 20 बड़ी ख़बरें, 50 फ़ैक्ट';
+const description = 'उत्तराखंड करेंट अफेयर्स 2026 की फ़्री PDF: 20 सबसे ज़रूरी ख़बरें जगह की कहानी, नक़्शे, पिछले प्रश्न और MCQ के साथ, और आख़िरी दिन के लिए 50 फ़ैक्ट।';
+const faq = [
+  { q: 'यह PDF किन परीक्षाओं के लिए है?', a: 'लोअर PCS, पुलिस SI, कांस्टेबल, UKSSSC स्नातक स्तर (पटवारी, VPDO) और RO/ARO, यानी जिन परीक्षाओं में उत्तराखंड का करेंट अफेयर्स आता है।' },
+  { q: 'क्या यह PDF फ़्री है?', a: 'हाँ, यह 26 पेज की PDF फ़्री है और इसके लिए नाम या फ़ोन नंबर नहीं देना पड़ता। 200 ख़बरों वाली पूरी किताब जनवरी 2027 में अलग से आएगी।' },
+  { q: 'तथ्य कब तक के हैं?', a: 'जनवरी से दिसंबर 2026 की ख़बरें हैं और तथ्य 24 दिसंबर 2026 तक जाँचे गए हैं।' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['होम', '/'], ['करेंट अफेयर्स', '/current-affairs/'], ['उत्तराखंड 2026', '/current-affairs/uttarakhand-2026/']].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE.url + u })) },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'hi', datePublished: '2026-12-24', dateModified: '2026-12-24', image: `${SITE.url}/images/uttarakhand-2026-og.jpg`, mainEntityOfPage: url, author: { '@type': 'Person', name: 'हिमांशु पंत' }, publisher: { '@type': 'Organization', name: SITE.name } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} description={description} schema={schema} ogType="article" image="/images/uttarakhand-2026-og.jpg">
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/current-affairs/">करेंट अफेयर्स</a> › उत्तराखंड 2026</nav>
+  <header class="y26">
+    <div>
+      <p class="k">फ़्री PDF · 26 पेज</p>
+      <h1>उत्तराखंड करेंट अफेयर्स 2026: 20 बड़ी ख़बरें और 50 फ़ैक्ट</h1>
+      <p>परीक्षा में अक्सर ख़बर नहीं, ख़बर के पीछे की जगह पूछी जाती है। इसलिए हर ख़बर के साथ उसकी जगह, नदी, इतिहास, नक़्शा और फँसाने वाली बात।</p>
+      <a class="dl" href={PDF} download>⬇ PDF डाउनलोड करें<small>26 पेज, 2.1 MB, नाम या नंबर की ज़रूरत नहीं</small></a>
+    </div>
+    <div class="pv"><img src="/images/uk2026-cover.webp" width="420" height="630" alt="उत्तराखंड 2026 PDF का कवर: पहाड़ी गाँव में अख़बार पढ़ते दो विद्यार्थी" fetchpriority="high" /><img src="/images/uk2026-p2.webp" width="420" height="630" alt="PDF का एक पेज: वसुंधरा ताल की ख़बर, नक़्शा और प्रश्न" /></div>
+  </header>
+  <TgExamCta />
+  <h2 id="khabar">2026 की 20 ख़बरें, यहीं पढ़ें</h2>
+  <p>किसी भी ख़बर पर टैप करें। PDF में हर ख़बर के साथ ज़िले का नक़्शा भी है।</p>
+  {topics.map((t, i) => (
+    <details class="nw" id={`k${i + 1}`} open={i === 0}>
+      <summary><span class="n">{i + 1}</span><span><small>{t.cat} · {t.when}</small>{t.title}</span></summary>
+      <p set:html={t.news} />
+      <h3>{t.place ? `जगह: ${t.place}` : 'पीछे की कहानी'}</h3>
+      <p set:html={t.why} />
+      <ul>{t.angles.map((a: string) => <li set:html={a} />)}</ul>
+      <p class="tr"><b>यहाँ लोग फँसते हैं:</b> <Fragment set:html={t.trap} /></p>
+      {t.pyq && <p class="pq"><b>पहले पूछा जा चुका है:</b> {t.pyq[0]} उत्तर: <b>{t.pyq[1]}</b> ({t.pyq[2]})</p>}
+      <div class="mq"><p><b>प्रश्न:</b> <Fragment set:html={t.mcq[0]} /></p><ol>{t.mcq[1].map((o: string, k: number) => <li>{L[k]}. {o}</li>)}</ol><details><summary>उत्तर देखें</summary><p><b>{L[t.mcq[2]]}. {t.mcq[1][t.mcq[2]]}।</b> {t.mcq[3]}</p></details></div>
+    </details>
+  ))}
+  <h2 id="fact">आख़िरी दिन: 2026 के 50 फ़ैक्ट</h2>
+  <div class="fx">{facts.map(([h, xs], i) => <section><h3>{h}</h3><ol start={starts[i]}>{xs.map((x) => <li>{x}</li>)}</ol></section>)}</div>
+  <div class="note"><b>पूरी किताब:</b> 2026 की 200 ख़बरें, 200 MCQ और आख़िरी दिन की रिवीज़न किट, इसी अंदाज़ में, जनवरी 2027 में। सबसे पहले सूचना <a href="https://t.me/pahadpariksha" target="_blank" rel="noopener">Telegram चैनल</a> पर।</div>
+  <h2 id="faq">सवाल-जवाब</h2>
+  {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  <p class="muted">तथ्य 24 दिसंबर 2026 तक जाँचे गए। तिथि और आँकड़े बदल सकते हैं। PDF के चित्र सांकेतिक हैं, कुछ AI से बने हैं और उनमें दिखे लोग काल्पनिक हैं।</p>
+</Base>
+<style>
+  .y26 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 26px; align-items: center; background: linear-gradient(135deg, #0f3f24, #14532d 60%, #7c2d12); color: #fff; border-radius: 20px; padding: 28px; margin: 10px 0 16px; }
+  .y26 h1 { color: #fff; font-size: clamp(1.6rem, 3.6vw, 2.5rem); line-height: 1.25; margin: 6px 0 10px; border: 0; padding: 0; } .y26 p { color: #ecfdf5; margin: 0; } .y26 .k { color: #fde68a; font-weight: 700; }
+  .dl { display: inline-block; margin-top: 16px; background: #facc15; color: #422006; font-weight: 800; font-size: 1.1rem; padding: 11px 22px; border-radius: 14px; text-decoration: none; } .dl small { display: block; font-size: .8rem; font-weight: 600; }
+  .pv { display: flex; justify-content: center; } .pv img { width: 52%; height: auto; border-radius: 10px; box-shadow: 0 12px 30px rgba(0, 0, 0, .4); } .pv img + img { margin-left: -9%; transform: rotate(4deg) translateY(12px); }
+  .nw { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 16px; margin-bottom: 9px; } .nw[open] { padding-bottom: 14px; border-color: #86b89a; }
+  .nw > summary { display: flex; gap: 12px; align-items: center; cursor: pointer; padding: 10px 0; font-weight: 700; font-size: 1.08rem; color: #0f3f24; list-style: none; } .nw > summary::-webkit-details-marker { display: none; } .nw summary small { display: block; font-weight: 600; font-size: .8rem; color: #8a3f04; }
+  .n { flex: none; width: 34px; height: 34px; border-radius: 10px; background: #14532d; color: #fff; display: grid; place-items: center; }
+  .nw h3 { font-size: 1rem; color: #9a3f04; margin: 10px 0 2px; } .nw p { margin: 6px 0; } .nw ul { margin: 6px 0; padding-left: 20px; }
+  .tr { background: #fff1f0; border-left: 4px solid #c2410c; padding: 7px 12px; border-radius: 0 9px 9px 0; } .pq { border: 1px dashed #3f7d58; border-radius: 9px; padding: 7px 12px; }
+  .mq { background: #eef6f0; border-radius: 11px; padding: 6px 14px 10px; } .mq ol { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; } .mq summary { cursor: pointer; font-weight: 700; color: #14532d; }
+  .fx { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .fx section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; } .fx h3 { margin: 0 0 6px; color: #14532d; } .fx ol { margin: 0; padding-left: 28px; } .fx li { margin: 3px 0; }
+  .fq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; } .fq summary { font-weight: 700; cursor: pointer; }
+  @media (max-width: 760px) { .y26 { grid-template-columns: 1fr; padding: 20px 16px; } .pv img { width: 42%; } .fx, .mq ol { grid-template-columns: 1fr; } }
+</style>

@@ -675,3 +675,6 @@ SI, constable, snatak-star and RO/ARO heroes use `src/components/HeroPhoto.astro
 
 ### 24 Dec 2026: official-source cross-check
 All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov.in (PDFs read in the browser). Adverts 84, 85, 87, UKPSC calendar (letter 128) and both answer-key objection windows matched. Added: Advt 79 exam 17 Jan 2027 (notice 2091), Advt 86 corrections 11-13 Jan and exam 2 May 2027, UKSSSC exam table on /exams/ (`SSSC_EXAMS`), `CONFIRMED` dates in calendar.ts (add a UKPSC date there when its admit card is out). Still open at the commission: new date for Advt 80, any date for Advt 81, syllabus for 84 and 85.
+
+### 24 Dec 2026: "उत्तराखंड 2026" free sample
+`/current-affairs/uttarakhand-2026/` + `public/pdf/uttarakhand-2026-20-khabar-50-fact.pdf`: 20 topics and 50 facts, free. Built by `scripts/ca200/build.py` from `sample20.py`, page data in `src/data/ca2026-sample.json` (regenerate it when sample20.py changes). The paid 200-topic book (January 2027, same layout) must keep its content OUT of this public repo. 132nd Amendment Bill is law since 12 Dec 2026 as the 107th Amendment Act: polity and varsh pages corrected.
