@@ -7,7 +7,7 @@ export const GSERIES = {
   href: '/geography/',
 };
 
-export interface GChapter { part: number; slug: string; title: string; unit: string; hook: string; live?: boolean; img?: string; see?: [string, string] }
+export interface GChapter { part: number; slug: string; title: string; unit: string; hook: string; live?: boolean; img?: string; see?: [string, string]; href?: string }
 
 export const UNITS = [
   { id: 'I', name: 'भाग I: भौगोलिक आधार' },
@@ -31,9 +31,9 @@ export const GCHAPTERS: GChapter[] = [
   { part: 10, slug: 'agriculture-land-use', unit: 'IV', title: 'कृषि, बागवानी और पशुपालन', hook: 'फ़सलें, फ़सल चक्र, बारहनाजा, सिंचाई, जोतें-चकबंदी, सेब-कीवी, मिलेट नीति, बद्री गाय, मंडियाँ', live: true, img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg/500px-Terraced_farming%2C_paddy_cultivation_in_Kumaon%2C_Uttarakhand_-_1.jpeg' },
   { part: 11, slug: 'resources-industries', unit: 'IV', title: 'संसाधन, उद्योग और परिवहन', hook: 'वन, जल, खनिज, जलविद्युत, पर्यटन, औद्योगिक पट्टी', live: true, img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tehri_Dam_India.jpg/500px-Tehri_Dam_India.jpg' },
   { part: 12, slug: 'disasters-environment', unit: 'V', title: 'आपदाएँ, पर्यावरण और जन-आंदोलन', hook: 'भूस्खलन, भूकंप, बादल फटना, केदारनाथ 2013, चमोली 2021, आपदा प्रबंधन, नौले-धारे, चिपको, मैती', live: true, img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg/500px-Rescue_and_relief_operations_by_Armed_forces%2C_at_Gauri_Kund%2C_in_Kedarnath_valley%2C_Uttarakhand.jpg' },
-  { part: 13, slug: 'exam-guide', unit: 'VII', title: 'परीक्षा-दृष्टि: UPSC व UKPSC', hook: 'प्रारंभिक व मुख्य परीक्षा के लिए विषयवार तैयारी' },
-  { part: 14, slug: 'map-practice', unit: 'VII', title: 'मानचित्र आधारित अभ्यास', hook: 'रिक्त मानचित्र, पहचान अभ्यास, उत्तर सहित' },
-  { part: 15, slug: 'practice-questions', unit: 'VII', title: 'अभ्यास प्रश्न-पत्र (UKPSC स्तर)', hook: 'अध्याय-वार मिश्रित MCQ और विश्लेषणात्मक प्रश्न' },
+  { part: 13, slug: 'exam-guide', unit: 'VII', title: 'भूगोल से क्या पूछा जाता है', hook: 'आयोग के असली प्रश्नों की गिनती: कौन-सा अध्याय पहले पढ़ें', live: true },
+  { part: 14, slug: 'map-practice', unit: 'VII', title: 'मानचित्र अभ्यास: ज़िले और मुख्यालय', hook: 'नक्शे पर टैप करके 13 ज़िले और मुख्यालय पहचानें', live: true },
+  { part: 15, slug: 'practice-questions', unit: 'VII', title: 'भूगोल टेस्ट: 50 असली प्रश्न', hook: '40 मिनट, ऋणात्मक अंक और हर उत्तर की व्याख्या', live: true, href: '/mock-test/uttarakhand-bhugol-1/' },
 ];
 
-export const gHref = (c: Pick<GChapter, 'slug'>) => `/geography/${c.slug}/`;
+export const gHref = (c: Pick<GChapter, 'slug' | 'href'>) => c.href ?? `/geography/${c.slug}/`;

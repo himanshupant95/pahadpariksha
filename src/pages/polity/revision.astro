@@ -1,0 +1,76 @@
+---
+import PolityChapter from '../../layouts/PolityChapter.astro';
+import { PCHAPTERS, PUNITS, pHref } from '../../data/polity';
+import { chapterFacts } from '../../lib/chapter-facts';
+const ch = PCHAPTERS.filter((c) => c.live && !c.href && c.slug !== 'revision').map((c) => ({ ...c, facts: chapterFacts('polity', c.slug) }));
+const n = ch.reduce((a, c) => a + c.facts.length, 0);
+const units = PUNITS.filter((u) => ch.some((c) => c.unit === u.id));
+const toc = [{ id: 'card', label: 'फ़्लैशकार्ड' }, ...units.map((u) => ({ id: `u-${u.id}`, label: u.name.replace(/^भाग \d+: /, '') })), { id: 'aage', label: 'अब टेस्ट दें' }, { id: 'faq', label: 'FAQ' }];
+const facts = [
+  { k: 'इस पन्ने पर', v: `<b>${ch.length}</b> अध्याय, <b>${n}</b> मुख्य तथ्य` },
+  { k: 'कैसे दोहराएँ', v: 'पहले फ़्लैशकार्ड, फिर जो अटके उसका अध्याय, अंत में 50 प्रश्नों का टेस्ट' },
+  { k: 'मौजूदा पदाधिकारी', v: '<a href="/polity/#dashboard">राजव्यवस्था के मुख्य पेज</a> पर, जाँच की तारीख़ के साथ' },
+];
+const faq = [
+  { q: 'उत्तराखंड राजव्यवस्था का दोहराव कैसे करें?', a: 'पहले इस पन्ने के फ़्लैशकार्ड से ख़ुद को जाँचें। जो तथ्य याद न हों, उनका अध्याय दोबारा पढ़ें। फिर आयोग के 50 असली प्रश्नों का टेस्ट 40 मिनट में दें।' },
+  { q: 'क्या राज्यपाल और मुख्यमंत्री जैसे मौजूदा नाम यहाँ हैं?', a: 'ये नाम बदलते रहते हैं, इसलिए वे राजव्यवस्था के मुख्य पेज पर जाँच की तारीख़ के साथ रखे हैं।' },
+];
+const cards = JSON.stringify(ch.flatMap((c) => c.facts.map((f) => ({ k: f.k, v: f.v, c: c.title, h: pHref(c) }))));
+---
+<PolityChapter name="दोहराव: सभी अध्यायों का सार" nameEn="Uttarakhand Polity Revision" slug="revision" sub={`${ch.length} अध्यायों के ${n} मुख्य तथ्य एक पन्ने पर, फ़्लैशकार्ड के साथ`}
+  title="उत्तराखंड राजव्यवस्था दोहराव: मुख्य तथ्य और फ़्लैशकार्ड" description={`Uttarakhand Polity Revision in Hindi: राज्यपाल, विधानसभा, पंचायत, नगर निकाय, न्यायपालिका और ख़ास कानून के ${n} मुख्य तथ्य एक पन्ने पर, फ़्लैशकार्ड के साथ।`}
+  published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: 'सभी तथ्य पहाड़ परीक्षा के राजव्यवस्था अध्यायों से। हर तथ्य का स्रोत उसके अध्याय में नीचे दिया है।', url: 'https://pahadpariksha.in/polity/' }]}>
+  <h2 id="card">फ़्लैशकार्ड</h2>
+  <p>पहले ख़ुद उत्तर सोचें, फिर कार्ड पर टैप करें। जो न आए उसे "फिर से" में डालें, वह दोबारा आएगा।</p>
+  <div class="fc" id="fc">
+    <p class="fc-n" id="fc-n" aria-live="polite"></p>
+    <button type="button" class="fc-card" id="fc-card"><small id="fc-c"></small><strong id="fc-k"></strong><span id="fc-v" hidden></span><em id="fc-t">उत्तर देखने के लिए टैप करें</em></button>
+    <div class="fc-b" id="fc-b" hidden><button type="button" id="fc-no">फिर से</button><button type="button" id="fc-yes">याद है</button></div>
+    <p class="fc-end" id="fc-end" hidden><b>सब दोहरा लिए।</b> <button type="button" id="fc-re">दोबारा शुरू करें</button></p>
+  </div>
+  {units.map((u) => (
+    <section>
+      <h2 id={`u-${u.id}`}>{u.name}</h2>
+      {ch.filter((c) => c.unit === u.id).map((c) => (
+        <>
+          <h3><a href={pHref(c)}>{c.title}</a></h3>
+          <div class="table-wrap"><table class="rv"><tbody>{c.facts.map((f) => <tr><th scope="row">{f.k}</th><td set:html={f.v} /></tr>)}</tbody></table></div>
+        </>
+      ))}
+    </section>
+  ))}
+  <h2 id="aage">अब टेस्ट दें</h2>
+  <ul>
+    <li><a href="/mock-test/uttarakhand-rajvyavastha-1/">राजव्यवस्था के 50 असली प्रश्न</a>: 40 मिनट, व्याख्या सहित।</li>
+    <li><a href="/pyq/series/rajvyavastha/">राजव्यवस्था के सभी पिछले प्रश्न</a>: परीक्षा के अनुसार छाँटकर पढ़ें।</li>
+    <li><a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>: पाठ्यक्रम और मॉक टेस्ट।</li>
+  </ul>
+</PolityChapter>
+<script id="fc-d" type="application/json" is:inline set:html={cards.replace(/</g, '\\u003c')} />
+<script>
+  const $ = (i: string) => document.getElementById(i)!;
+  const all = JSON.parse($('fc-d').textContent!) as { k: string; v: string; c: string; h: string }[];
+  let q: typeof all = [], done = 0;
+  const show = () => {
+    const end = !q.length; $('fc-card').hidden = end; $('fc-end').hidden = !end; $('fc-b').hidden = true;
+    $('fc-n').textContent = `याद हुए ${done} / ${all.length}`;
+    if (end) return;
+    $('fc-c').textContent = q[0].c; $('fc-k').textContent = q[0].k; $('fc-v').innerHTML = q[0].v; $('fc-v').hidden = true; $('fc-t').hidden = false;
+  };
+  const start = () => { q = [...all]; for (let i = q.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [q[i], q[j]] = [q[j], q[i]]; } done = 0; show(); };
+  $('fc-card').addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) return; $('fc-v').hidden = false; $('fc-t').hidden = true; $('fc-b').hidden = false; });
+  $('fc-yes').addEventListener('click', () => { q.shift(); done++; show(); });
+  $('fc-no').addEventListener('click', () => { const x = q.shift()!; q.splice(Math.min(5, q.length), 0, x); show(); });
+  $('fc-re').addEventListener('click', start);
+  start();
+</script>
+<style is:global>
+  .fc { max-width: 560px; margin: 12px 0 26px; }
+  .fc-n { margin: 0 0 6px; font-weight: 700; color: var(--muted); }
+  .fc-card { display: flex; flex-direction: column; gap: 8px; width: 100%; min-height: 190px; justify-content: center; align-items: center; text-align: center; padding: 20px; border: 2px solid #4338ca; border-radius: 16px; background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
+  .fc-card[hidden], .fc-b[hidden], .fc-card [hidden] { display: none; }
+  .fc-card small { color: var(--muted); } .fc-card strong { font-size: 1.3rem; } .fc-card span { font-size: 1.1rem; line-height: 1.6; } .fc-card em { font-style: normal; font-size: .88rem; color: #4338ca; }
+  .fc-b { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+  .fc-b button, .fc-end button { min-height: 46px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; color: #fff; background: #15803d; cursor: pointer; padding: 0 16px; } .fc-b #fc-no { background: #b45309; }
+  .rv { width: 100%; } .rv th { width: 34%; text-align: left; }
+</style>

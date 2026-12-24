@@ -1,0 +1,87 @@
+---
+import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import map from '../../data/uk-map.json';
+import { DISTRICTS } from '../../data/districts';
+const by = (s: string) => DISTRICTS.find((d) => d.slug === s)!;
+const ds = map.d.map((d) => ({ ...d, name: by(d.s).name, hook: by(d.s).hook }));
+const toc = [{ id: 'naksha', label: 'नक्शे पर पहचानें' }, { id: 'talika', label: 'ज़िले और मुख्यालय' }, { id: 'yaad', label: 'याद कैसे रखें' }, { id: 'aage', label: 'और नक्शे' }, { id: 'faq', label: 'FAQ' }];
+const facts = [
+  { k: 'ज़िले और मंडल', v: '<b>13</b> ज़िले: गढ़वाल में <b>7</b>, कुमाऊँ में <b>6</b>' },
+  { k: 'चीन से लगे ज़िले', v: '<b>उत्तरकाशी, चमोली, पिथौरागढ़</b>' },
+  { k: 'नेपाल से लगे ज़िले', v: '<b>पिथौरागढ़, चंपावत, ऊधम सिंह नगर</b>' },
+  { k: 'दोनों देशों से लगा ज़िला', v: '<b>पिथौरागढ़</b>' },
+];
+const faq = [
+  { q: 'उत्तराखंड के किन ज़िलों का मुख्यालय ज़िले के नाम से अलग है?', a: 'चार ज़िलों का: टिहरी गढ़वाल (नई टिहरी), चमोली (गोपेश्वर), पौड़ी गढ़वाल (पौड़ी) और ऊधम सिंह नगर (रुद्रपुर)।' },
+  { q: 'छपवाने के लिए उत्तराखंड का ख़ाली नक्शा कहाँ मिलेगा?', a: 'रिक्त मानचित्र पेज पर मुफ़्त PDF है। उसे छपवाकर ज़िलों के नाम ख़ुद लिखें।' },
+];
+---
+<GeographyChapter name="मानचित्र अभ्यास: ज़िले और मुख्यालय" nameEn="Uttarakhand Map Practice" slug="map-practice" sub="नाम पढ़ें, नक्शे पर सही ज़िला छुएँ। 13 प्रश्न, अंत में अंक"
+  title="उत्तराखंड मानचित्र अभ्यास: 13 ज़िले नक्शे पर पहचानें" description="Uttarakhand Map Quiz in Hindi: नक्शे पर टैप करके उत्तराखंड के 13 ज़िले और उनके मुख्यालय पहचानें। मुफ़्त अभ्यास, तुरंत सही-गलत और ज़िलों की पूरी तालिका।"
+  published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: 'ज़िलों का मुख्यालय और मंडल: उत्तराखंड सरकार', url: 'https://uk.gov.in/', tier: 1 }, { label: 'सीमा-रेखाएँ: पहाड़ परीक्षा का ज़िला डेटा और उसका स्रोत', url: 'https://pahadpariksha.in/gk/uttarakhand-district-data/' }]}>
+  <h2 id="naksha">नक्शे पर पहचानें</h2>
+  <div class="mp" id="mp">
+    <div class="mp-m" role="group" aria-label="अभ्यास चुनें"><button type="button" data-m="n" aria-pressed="true">ज़िला पहचानें</button><button type="button" data-m="h" aria-pressed="false">मुख्यालय से पहचानें</button></div>
+    <p class="mp-q" id="mp-q" aria-live="polite">नीचे के नक्शे पर ज़िला छुएँ</p>
+    <svg viewBox={`0 0 ${map.w} ${map.h}`} role="group" aria-label="उत्तराखंड का ज़िला नक्शा">
+      {ds.map((d, i) => <path d={d.p} data-s={d.s} tabindex="0" role="button" aria-label={`नक्शे का भाग ${i + 1}`}></path>)}
+      <g id="mp-l" aria-hidden="true"></g>
+    </svg>
+    <p class="mp-f" id="mp-f" aria-live="polite"></p>
+    <button type="button" class="mp-r" id="mp-r">फिर से शुरू करें</button>
+  </div>
+  <h2 id="talika">ज़िले और मुख्यालय</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>ज़िला</th><th>मुख्यालय</th><th>मंडल</th></tr></thead>
+    <tbody>{ds.map((d) => <tr><td><a href={`/gk/districts/${d.s}/`}>{d.name}</a></td><td>{d.hq}</td><td>{d.dv === 'G' ? 'गढ़वाल' : 'कुमाऊँ'}</td></tr>)}</tbody>
+  </table></div>
+  <h2 id="yaad">याद कैसे रखें</h2>
+  <ul>
+    <li><b>ऊपर की कतार (चीन से लगे):</b> पश्चिम से पूर्व की ओर उत्तरकाशी, चमोली, पिथौरागढ़।</li>
+    <li><b>नीचे की कतार (मैदान):</b> पश्चिम में हरिद्वार, पूर्व में ऊधम सिंह नगर।</li>
+    <li><b>नेपाल की ओर, ऊपर से नीचे:</b> पिथौरागढ़, चंपावत, ऊधम सिंह नगर।</li>
+    <li><b>चार अलग मुख्यालय:</b> नई टिहरी, गोपेश्वर, पौड़ी और रुद्रपुर।</li>
+  </ul>
+  <h2 id="aage">और नक्शे</h2>
+  <ul>
+    <li><a href="/gk/uttarakhand-blank-map/">रिक्त मानचित्र PDF</a>: छपवाकर भरने के लिए।</li>
+    <li><a href="/gk/uttarakhand-interactive-map/">इंटरैक्टिव मानचित्र</a>: क्षेत्रफल, जनसंख्या और साक्षरता से तुलना।</li>
+    <li><a href="/gk/uttarakhand-river-map/">नदी मानचित्र</a> और <a href="/geography/rivers-drainage/">नदियों का अध्याय</a>।</li>
+    <li><a href="/mock-test/uttarakhand-bhugol-1/">भूगोल के 50 असली प्रश्न</a>: 40 मिनट का टेस्ट।</li>
+  </ul>
+</GeographyChapter>
+<script id="mp-d" type="application/json" is:inline set:html={JSON.stringify(ds.map(({ s, name, hq, x, y, hook }) => ({ s, name, hq, x, y, hook })))} />
+<script>
+  const $ = (i: string) => document.getElementById(i)!;
+  const D = JSON.parse($('mp-d').textContent!) as { s: string; name: string; hq: string; x: number; y: number; hook: string }[];
+  const paths = [...document.querySelectorAll<SVGPathElement>('#mp path')];
+  let mode = 'n', q: typeof D = [], right = 0, asked = 0, wait = false;
+  const ask = () => {
+    if (!q.length) { $('mp-q').textContent = `पूरा हुआ: ${D.length} में से ${right} सही`; $('mp-f').textContent = right === D.length ? 'बहुत बढ़िया! अब मुख्यालय वाला अभ्यास दें।' : 'लाल रंग वाले ज़िले फिर देखें और दोबारा कोशिश करें।'; return; }
+    asked++; $('mp-q').textContent = `${asked}/${D.length}: ${mode === 'n' ? q[0].name + ' कहाँ है?' : q[0].hq + ' किस ज़िले का मुख्यालय है?'}`;
+  };
+  const start = () => {
+    q = [...D]; for (let i = q.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [q[i], q[j]] = [q[j], q[i]]; }
+    right = asked = 0; wait = false; paths.forEach((p) => p.removeAttribute('class')); $('mp-l').innerHTML = ''; $('mp-f').textContent = ''; ask();
+  };
+  const pick = (p: SVGPathElement) => {
+    if (wait || !q.length || p.classList.contains('ok') || p.classList.contains('no')) return;
+    const t = q.shift()!, ok = p.dataset.s === t.s, el = paths.find((x) => x.dataset.s === t.s)!, got = D.find((d) => d.s === p.dataset.s)!;
+    if (ok) right++;
+    el.classList.add(ok ? 'ok' : 'no');
+    const tx = document.createElementNS('http://www.w3.org/2000/svg', 'text'); tx.setAttribute('x', String(t.x)); tx.setAttribute('y', String(t.y)); tx.textContent = t.name; $('mp-l').append(tx);
+    $('mp-f').textContent = ok ? `सही। ${t.name}: ${t.hook}` : `गलत। आपने ${got.name} छुआ। ${t.name} अब लाल रंग में दिख रहा है।`;
+    wait = true; setTimeout(() => { wait = false; ask(); }, ok ? 700 : 1500);
+  };
+  paths.forEach((p) => { p.addEventListener('click', () => pick(p)); p.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(p); } }); });
+  document.querySelectorAll<HTMLButtonElement>('.mp-m button').forEach((b) => b.addEventListener('click', () => { mode = b.dataset.m!; document.querySelectorAll('.mp-m button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); start(); }));
+  $('mp-r').addEventListener('click', start);
+  start();
+</script>
+<style is:global>
+  .mp { margin: 10px 0 26px; max-width: 640px; }
+  .mp-m { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .mp-m button, .mp-r { min-height: 44px; border: 1px solid #0f766e; border-radius: 12px; background: var(--card); color: #0f766e; font: inherit; font-weight: 700; cursor: pointer; padding: 4px 10px; } .mp-m button[aria-pressed='true'] { background: #0f766e; color: #fff; }
+  .mp-q { font-size: 1.2rem; font-weight: 700; margin: 14px 0 6px; } .mp-f { min-height: 3.2em; margin: 6px 0 10px; }
+  .mp svg { display: block; width: 100%; height: auto; } .mp path { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2; cursor: pointer; } .mp path:hover, .mp path:focus { fill: #99f6e4; outline: none; stroke-width: 4; } .mp path.ok { fill: #86efac; } .mp path.no { fill: #fca5a5; }
+  .mp text { font-size: 21px; font-weight: 700; text-anchor: middle; fill: #0b1020; pointer-events: none; }
+</style>

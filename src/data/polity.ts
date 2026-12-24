@@ -17,7 +17,7 @@ export const PSERIES = {
 
 export type Kind = 'संवैधानिक' | 'वैधानिक' | 'प्रशासनिक' | 'न्यायिक' | 'समसामयिक';
 
-export interface PChapter { part: number; slug: string; title: string; unit: string; hook: string; arts: string; live?: boolean; img?: string }
+export interface PChapter { part: number; slug: string; title: string; unit: string; hook: string; arts: string; live?: boolean; img?: string; href?: string }
 
 export const PUNITS = [
   { id: '0', name: 'पृष्ठभूमि: इतिहास शृंखला में पहले से उपलब्ध' },
@@ -57,11 +57,11 @@ export const PCHAPTERS: PChapter[] = [
   { part: 14, unit: 'V', slug: 'land-revenue-system', title: 'भूमि व्यवस्था और राजस्व प्रशासन', hook: 'गोरखा और अंग्रेज़ी भू-बंदोबस्त, थोकदार-पधान-पटवारी, वन पंचायत, सिविल-सोयम वन, बेनाप, नजूल, नयाबाद, ज़मींदारी उन्मूलन, चकबंदी, राजस्व पुलिस और भू-कानून 2025', arts: 'अनुच्छेद 31A, 300A, सातवीं अनुसूची (राज्य सूची 18, 45)', live: true },
   { part: 15, unit: 'V', slug: 'special-laws', title: 'उत्तराखंड के ख़ास कानून', hook: 'समान नागरिक संहिता 2024, भू-कानून संशोधन 2025, सेवा का अधिकार 2011, लोकायुक्त 2014, आरक्षण के कानून और राजभाषा', arts: 'अनुच्छेद 44, 254(2), 345', live: true },
   { part: 16, unit: 'V', slug: 'contemporary-governance', title: 'आज के शासन के मुद्दे', hook: 'पलायन, आपदा प्रबंधन, बिजली परियोजनाएँ, वन अधिकार, इंसान और जंगली जानवरों का टकराव, पर्यटन, ई-गवर्नेंस और सामाजिक अंकेक्षण', arts: 'अनुच्छेद 21, 48A, 51A(g)', live: true },
-  { part: 17, unit: 'VI', slug: 'question-bank', title: 'प्रश्न बैंक (UKPSC, UKSSSC, UPSC)', hook: 'हर अध्याय के MCQ, कथन वाले प्रश्न, अभिकथन-कारण और मुख्य परीक्षा के प्रश्न। सभी साफ़ तौर पर "अभ्यास प्रश्न" लिखे होंगे', arts: 'सभी' },
-  { part: 18, unit: 'VI', slug: 'revision', title: 'दोहराव', hook: 'एक पन्ने का सार, तालिकाएँ, फ़्लैशकार्ड, समयरेखा और उलझाने वाले प्रश्न', arts: 'सभी' },
+  { part: 17, unit: 'VI', slug: 'question-bank', title: 'राजव्यवस्था टेस्ट: 50 असली प्रश्न', hook: 'आयोग के पिछले प्रश्नपत्रों से, 40 मिनट, हर उत्तर की व्याख्या', arts: 'सभी', live: true, href: '/mock-test/uttarakhand-rajvyavastha-1/' },
+  { part: 18, unit: 'VI', slug: 'revision', title: 'दोहराव: सभी अध्यायों का सार', hook: 'हर अध्याय के मुख्य तथ्य एक पन्ने पर, फ़्लैशकार्ड के साथ', arts: 'सभी', live: true },
 ];
 
-export const pHref = (c: Pick<PChapter, 'slug'>) => `/polity/${c.slug}/`;
+export const pHref = (c: Pick<PChapter, 'slug' | 'href'>) => c.href ?? `/polity/${c.slug}/`;
 
 export interface Fact { k: string; v: string; kind: Kind; src: { t: string; u: string } }
 

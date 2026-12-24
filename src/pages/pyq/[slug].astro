@@ -45,6 +45,7 @@ const faq = [
   {p.slug === 'uttarakhand-constable-2025' && <p><a class="btn" href="/mock-test/uttarakhand-constable-2025-paper/">पूरा पेपर टाइमर के साथ दें: 92 प्रश्न, सामान्य अध्ययन, तर्कशक्ति और हिंदी सहित</a></p>}
   {p.slug === 'uttarakhand-constable-2022' && <p><a class="btn" href="/mock-test/uttarakhand-constable-2022-paper/">पूरा पेपर टाइमर के साथ दें: 95 प्रश्न, हिंदी और सामान्य अध्ययन सहित</a></p>}
 
+  {/ro-aro|sec-ro|hc-aro/.test(p.slug) && <p>RO/ARO 2026 की प्रारंभिक परीक्षा 30 मई 2027 (संभावित) को है: <a href="/exams/ukpsc-ro-aro-2026/">पैटर्न, पिछला कट-ऑफ़ और बाकी RO/ARO पेपर देखें</a>।</p>}
   <p class="chips">{topics.map((t) => <span>{t} ({p.questions.filter((q) => q.t === t).length})</span>)}</p>
   <p class="small">पहले ख़ुद उत्तर सोचें, फिर "उत्तर देखें" पर क्लिक करें।</p>
 

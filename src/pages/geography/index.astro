@@ -54,7 +54,7 @@ const faq = [
     <h1>{GSERIES.name} <span>{GSERIES.tagline}</span></h1>
     <p>{GSERIES.blurb}</p>
     <div class="prog" aria-label={`${done} of ${GCHAPTERS.length} published`}><div style={`width:${(done / GCHAPTERS.length) * 100}%`}></div></div>
-    <p class="pl">{done} / {GCHAPTERS.length} अध्याय प्रकाशित · नए अध्याय क्रम से जुड़ रहे हैं</p>
+    <p class="pl">{done} / {GCHAPTERS.length} अध्याय प्रकाशित{done < GCHAPTERS.length ? ' · नए अध्याय क्रम से जुड़ रहे हैं' : ''}</p>
   </header>
 
   {UNITS.map((u) => {

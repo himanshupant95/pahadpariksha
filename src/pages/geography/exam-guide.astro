@@ -1,0 +1,57 @@
+---
+import GeographyChapter from '../../layouts/GeographyChapter.astro';
+import { GCHAPTERS, gHref } from '../../data/geography';
+import { PAPERS } from '../../data/pyq';
+import { chapterFacts } from '../../lib/chapter-facts';
+const strip = (l?: string) => (l ?? '').split('#')[0];
+const rows = GCHAPTERS.filter((c) => c.part <= 12).map((c) => {
+  const qs = PAPERS.flatMap((p) => p.questions.filter((q) => strip(q.link) === gHref(c)).map((q) => ({ p, q })));
+  return { ...c, n: qs.length, papers: new Set(qs.map((x) => x.p.slug)).size, facts: chapterFacts('geography', c.slug).slice(0, 4), eg: qs.filter((x) => x.q.a !== null && !x.q.st && !x.q.m && !x.q.tail).slice(0, 2) };
+}).sort((a, b) => b.n - a.n);
+const total = rows.reduce((a, r) => a + r.n, 0), max = rows[0].n;
+const top3 = rows.slice(0, 3), top6 = rows.slice(0, 6), share = Math.round((top6.reduce((a, r) => a + r.n, 0) / total) * 100);
+const facts = [
+  { k: 'गिने गए प्रश्न', v: `<b>${total}</b> असली प्रश्न, <b>${PAPERS.length}</b> प्रश्नपत्रों में से` },
+  { k: 'सबसे ज़्यादा पूछे गए', v: top3.map((r) => `<b>${r.title}</b> (${r.n})`).join(', ') },
+  { k: 'पहले पढ़ें', v: `ऊपर के 6 अध्यायों से <b>${share}%</b> प्रश्न आए` },
+];
+const toc = [{ id: 'ginti', label: 'किस अध्याय से कितने प्रश्न' }, { id: 'kram', label: 'किस क्रम में पढ़ें' }, { id: 'saar', label: 'हर अध्याय का सार' }, { id: 'aage', label: 'अभ्यास' }, { id: 'faq', label: 'FAQ' }];
+const faq = [
+  { q: 'उत्तराखंड भूगोल में सबसे ज़्यादा प्रश्न किस अध्याय से आते हैं?', a: `हमारी गिनती में सबसे ज़्यादा प्रश्न ${rows[0].title} से हैं (${rows[0].n}), फिर ${rows[1].title} (${rows[1].n}) और ${rows[2].title} (${rows[2].n})।` },
+  { q: 'यह गिनती कैसे की गई है?', a: `साइट पर मौजूद ${PAPERS.length} प्रश्नपत्रों के उत्तराखंड वाले प्रश्नों को उस अध्याय से जोड़ा गया है जिससे उनका उत्तर मिलता है। ज़िलों, वन रिपोर्ट और परियोजनाओं के अलग पेजों से जुड़े प्रश्न इस गिनती में नहीं हैं।` },
+];
+---
+<GeographyChapter name="भूगोल से क्या पूछा जाता है" nameEn="Uttarakhand Geography Exam Guide" slug="exam-guide" sub="आयोग के असली प्रश्नों की गिनती से तय करें कि कौन-सा अध्याय पहले पढ़ना है"
+  title="उत्तराखंड भूगोल: किस अध्याय से कितने प्रश्न आते हैं" description={`उत्तराखंड भूगोल की तैयारी: ${total} असली प्रश्नों की अध्यायवार गिनती, पढ़ने का सही क्रम, हर अध्याय के मुख्य तथ्य और 50 प्रश्नों का फ़्री टेस्ट।`}
+  published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: `UKPSC और UKSSSC के ${PAPERS.length} प्रश्नपत्र, उत्तर कुंजी के लिंक सहित`, url: 'https://pahadpariksha.in/pyq/', tier: 1 }]}>
+  <h2 id="ginti">किस अध्याय से कितने प्रश्न</h2>
+  <p>अध्याय के नाम पर टैप करके उसे खोलें।</p>
+  <ol class="gb">
+    {rows.map((r) => <li><a href={gHref(r)}>{r.title}</a><span class="gb-b"><i style={`width:${Math.max(3, Math.round((r.n / max) * 100))}%`}></i></span><b>{r.n}</b><small>{r.papers} प्रश्नपत्रों में</small></li>)}
+  </ol>
+  <h2 id="kram">किस क्रम में पढ़ें</h2>
+  <ol>
+    <li><b>पहले नींव:</b> <a href="/geography/location-extent-boundaries/">स्थिति और सीमाएँ</a>, <a href="/geography/physiographic-divisions/">भौतिक विभाजन</a> और <a href="/geography/map-practice/">मानचित्र अभ्यास</a>। बाकी सब इसी पर टिका है।</li>
+    <li><b>फिर ज़्यादा अंक वाले अध्याय:</b> {top6.map((r, i) => <>{i > 0 && ', '}<a href={gHref(r)}>{r.title}</a></>)}।</li>
+    <li><b>अंत में बाकी अध्याय:</b> {rows.slice(6).filter((r) => !['location-extent-boundaries', 'physiographic-divisions'].includes(r.slug)).map((r, i) => <>{i > 0 && ', '}<a href={gHref(r)}>{r.title}</a></>)}।</li>
+  </ol>
+  <h2 id="saar">हर अध्याय का सार और असली प्रश्न</h2>
+  {rows.map((r) => (
+    <>
+      <h3><a href={gHref(r)}>{r.title}</a></h3>
+      <ul>{r.facts.map((f) => <li><b>{f.k}:</b> <Fragment set:html={f.v} /></li>)}</ul>
+      {r.eg.map(({ p, q }) => <details class="faq"><summary>{q.q}</summary><p><b>{q.o[q.a!]}</b>। <a href={`/pyq/${p.slug}/#q${p.questions.indexOf(q) + 1}`}>{p.short}</a></p></details>)}
+    </>
+  ))}
+  <h2 id="aage">अभ्यास</h2>
+  <ul>
+    <li><a href="/mock-test/uttarakhand-bhugol-1/">भूगोल के 50 असली प्रश्न</a>: 40 मिनट, व्याख्या सहित।</li>
+    <li><a href="/geography/map-practice/">मानचित्र अभ्यास</a>: 13 ज़िले और मुख्यालय नक्शे पर पहचानें।</li>
+    <li><a href="/pyq/series/bhugol/">भूगोल के सभी पिछले प्रश्न</a>: परीक्षा के अनुसार छाँटकर पढ़ें।</li>
+    <li><a href="/gk/districts/">13 ज़िलों के पेज</a> और <a href="/gk/uttarakhand-pariyojanayen/">प्रमुख परियोजनाएँ</a>।</li>
+  </ul>
+</GeographyChapter>
+<style>
+  .gb { list-style: none; padding: 0; margin: 10px 0 24px; } .gb li { display: grid; grid-template-columns: 1fr 34px; gap: 2px 10px; align-items: center; margin: 0 0 12px; }
+  .gb a { font-weight: 700; } .gb b { grid-column: 2; grid-row: 1; text-align: right; } .gb-b { grid-column: 1 / -1; height: 12px; border-radius: 6px; background: var(--line); overflow: hidden; } .gb-b i { display: block; height: 100%; background: #0f766e; border-radius: 6px; } .gb small { grid-column: 1 / -1; color: var(--muted); }
+</style>

@@ -659,3 +659,11 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - New `/exams/ukpsc-ro-aro-2026/`: date from the UKPSC calendar, 2023 pattern and cut-off from Careers360 (UKPSC's syllabus page returned a 500 error). When the 2026 advertisement comes, replace the 2023 pattern and add posts, eligibility, pay, fee and dates.
 - Samas list 124 → 135 words, taken from GSC searches. Left out because the answer is disputed or unverified: सपरिवार, कुपुत्र, योगदान, सरासर, मुक्कनयवा.
 - Not built: Tax and Revenue Inspector (25 Apr 2027), no searches in GSC yet.
+
+## 2026-12-24 (night): site audit, unfinished chapters, links
+- **Wrong answers fixed** in `pyq/lower-pcs-2021-pre.json`: Q61 SC seats 5 → 13, Q63 State Finance Commission मुख्यमंत्री → राज्यपाल; explanations of Q28 and Q73 corrected. Checked against the site's own polity facts, not the commission's key (UKPSC's page was not reachable). The paid PYQ PDF still has the old text: rebuild and re-upload.
+- Consistency check over all PYQ, archive, quiz, mock and CA questions (answer option vs explanation): no other mismatch.
+- New: `/geography/exam-guide/` (question counts from src/data/pyq at build time), `/geography/map-practice/`, `/polity/revision/` (facts read from the chapter files by `src/lib/chapter-facts.ts`; keep the `const facts = [` one-row-per-line format), and three subject tests from real questions (`scripts/subject-tests-build.py`). Geography 15 and Polity 17 point to those tests through `href`. No "जल्द उपलब्ध" left.
+- Links: exam pages, answer keys, calendar, CA archive and chapters in `related.ts`; RO papers link to the RO/ARO page; home page has RO/ARO.
+- District titles, descriptions and FAQ answer "कब बना" (GSC searches).
+- GSC "Not found": /hi/en and /960px- are strings Google guessed, not links on the site.

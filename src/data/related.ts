@@ -27,7 +27,12 @@ const L: Record<string, string> = {
   '/exams/uksssc-snatak-star-2026/': 'UKSSSC स्नातक स्तरीय भर्ती 2026', '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/': 'UKSSSC स्नातक स्तर 2026: आवेदन कैसे करें', '/gk/uttarakhand-shiksha/': 'उत्तराखंड में शिक्षा: संस्थान और पहलें', '/gk/uttarakhand-vibhutiyan/': 'उत्तराखंड की प्रमुख विभूतियाँ', '/hindi/': 'सामान्य हिंदी: सभी अध्याय', '/hindi/sandhi/': 'संधि और संधि-विच्छेद', '/hindi/samas/': 'समास और समास-विग्रह', '/hindi/vartani-vakya-shuddhi/': 'वर्तनी और वाक्य-शुद्धि', '/hindi/muhavare-lokoktiyan/': 'मुहावरे और लोकोक्तियाँ', '/hindi/shabd-bhandar/': 'शब्द-भंडार: तत्सम, तद्भव, पर्याय, विलोम', '/hindi/shabd-sanrachna/': 'संज्ञा से क्रिया तक, उपसर्ग और प्रत्यय', '/hindi/varn-vichar/': 'हिंदी भाषा, देवनागरी और वर्ण-विचार', '/hindi/vakya-parichay/': 'वाक्य परिचय', '/hindi/patra-lekhan/': 'पत्र-लेखन और कार्यालयी हिंदी', '/hindi/jansanchar-computer/': 'जनसंचार और हिंदी में कंप्यूटर',
   '/gk/uttarakhand-yojanayen/': 'उत्तराखंड की योजनाएँ', '/gk/uttarakhand-arthvyavastha/': 'अर्थव्यवस्था और GI टैग', '/gk/uttarakhand-maps/': 'उत्तराखंड के नक्शे', '/gk/uttarakhand-blank-map/': 'रिक्त मानचित्र PDF: ज़िले और नदियाँ', '/gk/uttarakhand-interactive-map/': 'इंटरैक्टिव मानचित्र और ज़िला पहचानो खेल', '/gk/uttarakhand-river-map/': 'नदी मानचित्र (A3 पोस्टर)', '/gk/uttarakhand-history-timeline/': 'इतिहास की समयरेखा (A3 पोस्टर)', '/gk/uttarakhand-district-data/': '13 ज़िलों का डेटा (CSV)', '/resources/': 'मुफ़्त मानचित्र, पोस्टर और डेटा',
   '/pyq/': 'पिछले प्रश्नपत्र (आधिकारिक कुंजी)', '/quiz/': 'सभी क्विज़', '/current-affairs/': 'रोज़ का करेंट अफेयर्स', '/current-affairs/national/': 'साप्ताहिक राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स',
-  '/exams/ukpsc-ro-aro-2026/': 'UKPSC RO/ARO 2026',
+  '/exams/ukpsc-ro-aro-2026/': 'UKPSC RO/ARO 2026', '/exams/lower-pcs-2026/': 'लोअर PCS 2026', '/answer-key/lower-pcs-2026/': 'लोअर PCS 2026 उत्तर कुंजी',
+  '/answer-key/uksssc-junior-assistant-answer-key-2026/': 'कनिष्ठ सहायक 2026 उत्तर कुंजी', '/exams/upper-pcs-2026-prelims-analysis/': 'अपर PCS 2026 विश्लेषण',
+  '/mock-test/uttarakhand-itihas-1/': 'इतिहास: 50 असली प्रश्न', '/mock-test/uttarakhand-bhugol-1/': 'भूगोल: 50 असली प्रश्न', '/mock-test/uttarakhand-rajvyavastha-1/': 'राजव्यवस्था: 50 असली प्रश्न',
+  '/mock-test/uttarakhand-si-2025-paper-1/': 'पुलिस SI 2025 का असली पेपर', '/mock-test/uttarakhand-constable-2025-paper/': 'कांस्टेबल 2025 का असली पेपर', '/mock-test/uksssc-full-mock-1/': 'UKSSSC पूरा मॉक टेस्ट',
+  '/geography/exam-guide/': 'भूगोल से क्या पूछा जाता है', '/geography/map-practice/': 'मानचित्र अभ्यास', '/polity/revision/': 'राजव्यवस्था का दोहराव',
+  '/current-affairs/archive/': 'करेंट अफेयर्स का पूरा संग्रह', '/current-affairs/abhyas/': 'मासिक करेंट अफेयर्स टेस्ट', '/web-stories/': 'रोज़ की वेब स्टोरी',
   '/exams/uttarakhand-police-constable/': 'उत्तराखंड पुलिस कांस्टेबल भर्ती 2026', '/exams/uttarakhand-police-si/': 'उत्तराखंड पुलिस SI भर्ती 2026',
   '/exams/': 'UKSSSC / UKPSC परीक्षाएँ', '/notices/': 'ताज़ा सूचनाएँ और एडमिट कार्ड', '/methodology/': 'हम सामग्री कैसे जाँचते हैं',
   '/tools/nali-calculator/': 'नाली-बीघा भूमि कैलकुलेटर',
@@ -37,6 +42,19 @@ const L: Record<string, string> = {
   '/computer/cyber-security/': 'साइबर सुरक्षा और IT अधिनियम', '/computer/generative-ai/': 'जनरेटिव AI, ChatGPT और उभरती तकनीकें', '/computer/diagrams/': 'कंप्यूटर के मुफ़्त हिंदी डायग्राम', '/hindi/jansanchar-computer/': 'जनसंचार और हिंदी में कंप्यूटर',
 };
 const M: Record<string, string[]> = {
+  // परीक्षा पेज
+  '/exams/uttarakhand-police-si/': ['/mock-test/uttarakhand-si-2025-paper-1/', '/exams/uttarakhand-police-constable/', '/mock-test/uksssc-full-mock-1/', '/hindi/', '/current-affairs/', '/exams/calendar/'],
+  '/exams/ukpsc-ro-aro-2026/': ['/exams/lower-pcs-2026/', '/exams/upper-pcs-2026-prelims-analysis/', '/mock-test/uttarakhand-itihas-1/', '/mock-test/uttarakhand-bhugol-1/', '/mock-test/uttarakhand-rajvyavastha-1/', '/exams/calendar/'],
+  '/exams/lower-pcs-2026/': ['/answer-key/lower-pcs-2026/', '/exams/ukpsc-ro-aro-2026/', '/exams/upper-pcs-2026-prelims-analysis/', '/geography/exam-guide/', '/polity/revision/', '/exams/calendar/'],
+  '/answer-key/lower-pcs-2026/': ['/exams/lower-pcs-2026/', '/exams/ukpsc-ro-aro-2026/', '/exams/upper-pcs-2026-prelims-analysis/', '/pyq/', '/exams/calendar/'],
+  '/exams/upper-pcs-2026-prelims-analysis/': ['/exams/lower-pcs-2026/', '/exams/ukpsc-ro-aro-2026/', '/answer-key/lower-pcs-2026/', '/pyq/series/', '/exams/calendar/'],
+  '/answer-key/uksssc-junior-assistant-answer-key-2026/': ['/exams/uksssc-kanishth-sahayak-2026/', '/exams/uksssc-snatak-star-2026/', '/mock-test/uksssc-full-mock-1/', '/hindi/', '/computer/', '/exams/calendar/'],
+  '/exams/uksssc-snatak-star-2026/': ['/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', '/exams/uksssc-kanishth-sahayak-2026/', '/mock-test/uksssc-full-mock-1/', '/geography/exam-guide/', '/polity/revision/', '/exams/calendar/'],
+  '/exams/calendar/': ['/exams/', '/exams/uttarakhand-police-si/', '/exams/uttarakhand-police-constable/', '/exams/uksssc-snatak-star-2026/', '/exams/uksssc-kanishth-sahayak-2026/', '/exams/ukpsc-ro-aro-2026/', '/notices/'],
+  '/geography/exam-guide/': ['/geography/map-practice/', '/mock-test/uttarakhand-bhugol-1/', '/polity/revision/', '/exams/ukpsc-ro-aro-2026/'],
+  '/geography/map-practice/': ['/geography/exam-guide/', '/gk/uttarakhand-blank-map/', '/gk/uttarakhand-interactive-map/', '/gk/districts/'],
+  '/polity/revision/': ['/mock-test/uttarakhand-rajvyavastha-1/', '/polity/', '/geography/exam-guide/', '/exams/ukpsc-ro-aro-2026/'],
+  '/current-affairs/archive/': ['/current-affairs/', '/current-affairs/abhyas/', '/current-affairs/national/', '/web-stories/'],
   '/gk/uttarakhand-maps/': ['/gk/uttarakhand-blank-map/', '/gk/uttarakhand-interactive-map/', '/gk/uttarakhand-river-map/', '/geography/location-extent-boundaries/', '/resources/'],
   '/gk/uttarakhand-blank-map/': ['/gk/uttarakhand-interactive-map/', '/gk/uttarakhand-river-map/', '/gk/uttarakhand-maps/', '/gk/districts/', '/resources/'],
   '/gk/uttarakhand-interactive-map/': ['/gk/uttarakhand-blank-map/', '/gk/uttarakhand-district-data/', '/gk/uttarakhand-tulnatmak-talikayen/', '/gk/districts/', '/mock-test/'],
@@ -45,9 +63,9 @@ const M: Record<string, string[]> = {
   '/gk/uttarakhand-district-data/': ['/gk/uttarakhand-interactive-map/', '/gk/uttarakhand-tulnatmak-talikayen/', '/gk/districts/', '/gk/uttarakhand-blank-map/', '/resources/'],
   '/resources/': ['/gk/', '/gk/uttarakhand-gk-pdf/', '/mock-test/', '/methodology/'],
   '/mock-test/': ['/pyq/series/', '/quiz/', '/computer/', '/gk/uttarakhand-gk-pdf/', '/exams/calendar/', '/current-affairs/'],
-  '/exams/uksssc-kanishth-sahayak-2026/': ['/mock-test/', '/hindi/', '/computer/', '/gk/uttarakhand-gk-pdf/', '/exams/uksssc-snatak-star-2026/', '/exams/calendar/'],
+  '/exams/uksssc-kanishth-sahayak-2026/': ['/answer-key/uksssc-junior-assistant-answer-key-2026/', '/mock-test/', '/hindi/', '/computer/', '/gk/uttarakhand-gk-pdf/', '/exams/uksssc-snatak-star-2026/', '/exams/calendar/'],
   '/gk/uttarakhand-gk-pdf/': ['/mock-test/', '/pyq/series/', '/gk/uttarakhand-maps/', '/current-affairs/', '/quiz/'],
-  '/exams/uttarakhand-police-constable/': ['/exams/uttarakhand-police-si/', '/gk/districts/', '/hindi/', '/current-affairs/', '/exams/calendar/'],
+  '/exams/uttarakhand-police-constable/': ['/exams/uttarakhand-police-si/', '/mock-test/uttarakhand-constable-2025-paper/', '/gk/districts/', '/hindi/', '/current-affairs/', '/exams/calendar/'],
   '/geography/population-settlement/': ['/polity/contemporary-governance/', '/polity/urban-local-bodies/', '/gk/uttarakhand-tulnatmak-talikayen/', '/geography/agriculture-land-use/', '/gk/districts/'],
   '/geography/agriculture-land-use/': ['/geography/soils-vegetation/', '/geography/resources-industries/', '/gk/uttarakhand-arthvyavastha/', '/polity/land-revenue-system/', '/geography/population-settlement/'],
   '/geography/disasters-environment/': ['/polity/contemporary-governance/', '/polity/administrative-structure/', '/geography/climate/', '/geography/glaciers/', '/geography/himalaya-formation-geology/', '/gk/uttarakhand-vibhutiyan/'],
@@ -143,7 +161,7 @@ const M: Record<string, string[]> = {
   '/computer/diagrams/': ['/computer/', '/computer/computer-fundamentals/', '/computer/computer-networks/', '/computer/cyber-security/', '/exams/uksssc-snatak-star-2026/'],
   '/hindi/jansanchar-computer/': ['/computer/', '/computer/internet-web/', '/computer/generative-ai/', '/hindi/', '/computer/diagrams/'],
   '/pyq/': ['/gk/uttarakhand-pariksha-tathya/', '/exams/', '/notices/', '/methodology/', '/computer/'],
-  '/current-affairs/': ['/current-affairs/national/', '/gk/uttarakhand-pariksha-tathya/', '/exams/', '/notices/'],
+  '/current-affairs/': ['/current-affairs/national/', '/current-affairs/abhyas/', '/current-affairs/archive/', '/web-stories/', '/gk/uttarakhand-pariksha-tathya/', '/exams/', '/notices/'],
   '/current-affairs/national/': ['/current-affairs/', '/quiz/', '/computer/generative-ai/', '/exams/', '/gk/uttarakhand-varsh-2025-26/'],
   '/exams/': ['/notices/', '/pyq/', '/computer/', '/hindi/', '/tools/nali-calculator/'],
   '/tools/nali-calculator/': ['/polity/land-revenue-system/', '/gk/uttarakhand-pariksha-tathya/'],
@@ -154,8 +172,12 @@ const M: Record<string, string[]> = {
 const DISTRICT_COMMON = ['/gk/uttarakhand-tulnatmak-talikayen/', '/gk/districts/', '/pyq/'];
 export function relatedFor(path: string): { href: string; label: string }[] {
   const p = path.endsWith('/') ? path : path + '/';
-  let list = [...(M[p] || [])];
+  const list = [...(M[p] || [])];
+  if (p.startsWith('/gk/districts/')) list.push('/geography/map-practice/');
   if (p.startsWith('/gk/districts/') && p !== '/gk/districts/') list.push(...DISTRICT_COMMON);
-  if ((p.startsWith('/history/') || p.startsWith('/geography/') || p.startsWith('/polity/')) && list.length) list.push('/exams/lower-pcs-2026/mock-test-1/', '/pyq/', '/quiz/');
+  if ((p.startsWith('/history/') || p.startsWith('/geography/') || p.startsWith('/polity/')) && list.length) {
+    const [t, extra] = p.startsWith('/history/') ? ['/mock-test/uttarakhand-itihas-1/', []] : p.startsWith('/geography/') ? ['/mock-test/uttarakhand-bhugol-1/', ['/geography/exam-guide/']] : ['/mock-test/uttarakhand-rajvyavastha-1/', ['/polity/revision/']];
+    list.push(t as string, ...(extra as string[]), '/pyq/', '/quiz/');
+  }
   return [...new Set(list)].filter((h) => h !== p && L[h]).map((h) => ({ href: h, label: L[h] }));
 }
