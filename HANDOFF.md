@@ -637,3 +637,10 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - The paid PYQ book will pick up both papers at its next rebuild. Until then the store counts (553, 28 papers) stay correct for the PDF on sale.
 - Next: SI paper of 12 Jan 2025 and the older constable papers, then full mocks 2 and 3.
 - **Pause (24 Dec):** both test players (`ExamMock.astro`, `LpcsMock.astro`) have a रोकें button. It stores the remaining ms as `left` in the saved state, covers the questions and moves `end` forward on resume; time used excludes the pause. A paused test never expires on reload. Same code in both files: change them together.
+
+## 2026-12-24: Police SI paper (held 12 Jan 2025)
+- `scripts/pyq-si-build.py` + `si2025_part1.py` / `si2025_part2.py` write `/mock-test/uttarakhand-si-2025-paper-1/` (Hindi 100 + GS 71, 103 min), `/mock-test/uttarakhand-si-2025-paper-2/` (maths 75 + reasoning 43, 71 min), `/pyq/uttarakhand-si-2025/` (28 Uttarakhand questions) and 100 rows in `pyq-hindi.json`.
+- Key: UKPSC Amended Answer Key, 28 Feb 2025, series D (4 deleted: 117, 122, 157, 160). It changed 131 to C and 271 to A from the provisional key. The marks list of 29 Aug 2025 shows 5 discarded questions. No later key names the fifth.
+- 7 figure questions left out: 269, 271, 273, 276, 277, 278, 291. Fractions and signs were checked against the commission's own paper (series A PDF); the TheExamPillar copy has errors (Q197, 203, 211, 238, 248, 250, 261, 286, 290).
+- New unit `ganit` in `ExamMock.astro`. SI page has the official cut-off table (UKPSC, 29 Aug 2025, out of 300).
+

@@ -8,9 +8,10 @@ interface MQ { u: string; q: string; st: string[]; options: string[]; answer: nu
 interface Props { slug: string; questions: MQ[] }
 const { slug, questions } = Astro.props;
 const S = MOCK_SETS.find((x) => x.slug === slug)!;
-const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन', tark: 'तर्कशक्ति और गणित' };
+const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन', ganit: 'गणित', tark: 'तर्कशक्ति और गणित' };
 const MINUTES = S.minutes;
 const total = questions.length;
+if (questions.some((q) => q.u === 'ganit')) UNITS.tark = 'तर्कशक्ति';
 const byUnit = Object.keys(UNITS).map((u) => ({ u, name: UNITS[u], n: questions.filter((q) => q.u === u).length })).filter((b) => b.n);
 const letters = ['A', 'B', 'C', 'D'];
 const payload = JSON.stringify({ n: slug, minutes: MINUTES, units: UNITS, q: questions.map((q) => ({ u: q.u, a: q.answer, e: q.explain, h: q.href })) });
@@ -47,7 +48,7 @@ const faq = [
       <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
       <li>बीच में उठना पड़े तो पट्टी का रोकें बटन दबाइए। घड़ी रुक जाएगी और प्रश्न छिप जाएँगे। असली परीक्षा में रुकने की सुविधा नहीं होती, इसलिए कम से कम एक बार बिना रोके टेस्ट दीजिए।</li>
       <li>जमा करने के बाद आपको कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या, अध्याय के लिंक के साथ मिलेगी।</li>
-      {S.real ? <li>ये आयोग के असली प्रश्न हैं, उत्तर आयोग की अंतिम उत्तर कुंजी से।</li> : S.origin ? <li>{S.origin}</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
+      {S.real ? <li>ये आयोग के असली प्रश्न हैं और उत्तर आयोग की उत्तर कुंजी से हैं।</li> : S.origin ? <li>{S.origin}</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
     </ul>
     <div id="mt-resume-wrap" class="mt-resume" hidden><p id="mt-resume-text">आपका पिछला टेस्ट अधूरा है।</p><button type="button" class="mt-btn" id="mt-resume">पिछला टेस्ट जारी रखें</button></div>
     <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू करें</button>
