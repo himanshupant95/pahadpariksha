@@ -83,5 +83,6 @@ const faq = [
   .mp-m { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .mp-m button, .mp-r { min-height: 44px; border: 1px solid #0f766e; border-radius: 12px; background: var(--card); color: #0f766e; font: inherit; font-weight: 700; cursor: pointer; padding: 4px 10px; } .mp-m button[aria-pressed='true'] { background: #0f766e; color: #fff; }
   .mp-q { font-size: 1.2rem; font-weight: 700; margin: 14px 0 6px; } .mp-f { min-height: 3.2em; margin: 6px 0 10px; }
   .mp svg { display: block; width: 100%; height: auto; } .mp path { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2; cursor: pointer; } .mp path:hover, .mp path:focus { fill: #99f6e4; outline: none; stroke-width: 4; } .mp path.ok { fill: #86efac; } .mp path.no { fill: #fca5a5; }
-  .mp text { font-size: 21px; font-weight: 700; text-anchor: middle; fill: #0b1020; pointer-events: none; }
+  .mp text { font-size: 21px; font-weight: 700; text-anchor: middle; fill: #0b1020; stroke: #fff; stroke-width: 5px; paint-order: stroke; pointer-events: none; }
+  @media (max-width: 640px) { .mp text { font-size: 28px; } }
 </style>
