@@ -644,3 +644,5 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - 7 figure questions left out: 269, 271, 273, 276, 277, 278, 291. Fractions and signs were checked against the commission's own paper (series A PDF); the TheExamPillar copy has errors (Q197, 203, 211, 238, 248, 250, 261, 286, 290).
 - New unit `ganit` in `ExamMock.astro`. SI page has the official cut-off table (UKPSC, 29 Aug 2025, out of 300).
 
+## 2026-12-24: UKSSSC full mocks 2 and 3
+- `scripts/full-mocks-build.py` + `full_mock_2.py` / `full_mock_3.py` write `/mock-test/uksssc-full-mock-2/` and `-3/`: 100 new questions each, 20 Hindi / 28 GS + 12 reasoning / 40 Uttarakhand, 6-7 with matching or statements. The build stops on an exact repeat and prints near-repeats from quizzes, mocks, PYQ and ca-practice.
