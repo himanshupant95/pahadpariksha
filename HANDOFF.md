@@ -636,3 +636,4 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - `ExamMock.astro`: new unit `tark` (तर्कशक्ति और गणित). `MockSet` got optional `date` and `origin` (text for self-made tests that are not from chapters).
 - The paid PYQ book will pick up both papers at its next rebuild. Until then the store counts (553, 28 papers) stay correct for the PDF on sale.
 - Next: SI paper of 12 Jan 2025 and the older constable papers, then full mocks 2 and 3.
+- **Pause (24 Dec):** both test players (`ExamMock.astro`, `LpcsMock.astro`) have a रोकें button. It stores the remaining ms as `left` in the saved state, covers the questions and moves `end` forward on resume; time used excludes the pause. A paused test never expires on reload. Same code in both files: change them together.

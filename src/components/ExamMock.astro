@@ -45,6 +45,7 @@ const faq = [
     <ul class="mt-rules">
       <li>शुरू करते ही {MINUTES} मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
       <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
+      <li>बीच में उठना पड़े तो पट्टी का रोकें बटन दबाइए। घड़ी रुक जाएगी और प्रश्न छिप जाएँगे। असली परीक्षा में रुकने की सुविधा नहीं होती, इसलिए कम से कम एक बार बिना रोके टेस्ट दीजिए।</li>
       <li>जमा करने के बाद आपको कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या, अध्याय के लिंक के साथ मिलेगी।</li>
       {S.real ? <li>ये आयोग के असली प्रश्न हैं, उत्तर आयोग की अंतिम उत्तर कुंजी से।</li> : S.origin ? <li>{S.origin}</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
     </ul>
@@ -79,7 +80,15 @@ const faq = [
     <span class="mt-time" id="mt-time" aria-live="off">{MINUTES}:00</span>
     <span class="mt-count" id="mt-count">0 / {total}</span>
     <button type="button" class="mt-mini" id="mt-pal-btn" aria-expanded="false">प्रश्न-सूची</button>
+    <button type="button" class="mt-mini mt-pause" id="mt-pause" aria-label="टेस्ट रोकें"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z"/></svg><span>रोकें</span></button>
     <button type="button" class="mt-btn mt-submit" id="mt-submit">जमा करें</button>
+  </div>
+  <div class="mt-paused" id="mt-paused" role="dialog" aria-modal="true" aria-labelledby="mt-paused-t" hidden>
+    <div>
+      <p class="mt-paused-t" id="mt-paused-t">टेस्ट रुका हुआ है</p>
+      <p id="mt-paused-text"></p>
+      <button type="button" class="mt-btn" id="mt-continue">टेस्ट जारी रखें</button>
+    </div>
   </div>
   <div class="mt-confirm" id="mt-confirm" hidden>
     <p id="mt-confirm-text">क्या आप टेस्ट जमा करना चाहते हैं?</p>
@@ -123,7 +132,7 @@ const faq = [
   .mt-resume { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 12px 14px; margin: 14px 0 0; }
   .mt-resume p { margin: 0 0 10px; }
   .mt-resume .mt-btn { width: 100%; }
-  .mt-hide, .mt-bar[hidden], .mt-confirm[hidden], .mt-pal[hidden] { display: none; }
+  .mt-hide, .mt-bar[hidden], .mt-confirm[hidden], .mt-pal[hidden], .mt-paused[hidden] { display: none; }
   .mt-list { list-style: none; padding: 0; margin: 14px 0 120px; }
   .mt-q { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; scroll-margin-top: 72px; }
   .mt-q.marked { border-color: #c4b5fd; box-shadow: 0 0 0 2px #ede9fe; }
@@ -147,6 +156,13 @@ const faq = [
   .mt-time.low { color: #b91c1c; }
   .mt-count { font-size: .9rem; color: var(--muted); }
   .mt-submit { padding: 8px 16px; }
+  .mt-pause { display: inline-flex; align-items: center; gap: 6px; }
+  .mt-bar > * { white-space: nowrap; flex: none; }
+  @media (max-width: 480px) { .mt-bar { gap: 6px; padding-left: 10px; padding-right: 10px; justify-content: space-between; } .mt-bar .mt-time { font-size: 1rem; min-width: 0; } .mt-bar .mt-count { font-size: .8rem; margin: 0; } .mt-bar .mt-mini { padding: 6px 10px; font-size: .82rem; min-height: 40px; } .mt-bar .mt-submit { padding: 8px 12px; font-size: .92rem; } .mt-pause span { display: none; } }
+  .mt-paused { position: fixed; inset: 0; z-index: 60; background: #fafaf9; display: grid; place-items: center; padding: 20px; text-align: center; }
+  .mt-paused > div { max-width: 420px; }
+  .mt-paused p { margin: 0 0 16px; line-height: 1.6; }
+  .mt-paused .mt-paused-t { font-size: 1.4rem; font-weight: 700; color: var(--green); margin-bottom: 8px; }
   .mt-confirm, .mt-pal { position: fixed; left: 8px; right: 8px; bottom: 70px; z-index: 7; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.18); padding: 12px 14px; max-width: 560px; margin: 0 auto; }
   .mt-confirm p { margin: 0 0 10px; }
   .mt-confirm .mt-btn { margin-right: 8px; }
@@ -199,7 +215,7 @@ const faq = [
   const list = $('mt-list'), bar = $('mt-bar'), pal = $('mt-pal'), confirmBox = $('mt-confirm'), result = $('mt-result');
   const qs = Array.from(list.querySelectorAll<HTMLLIElement>('.mt-q'));
   const palBtns = Array.from(pal.querySelectorAll<HTMLButtonElement>('[data-go]'));
-  type State = { ans: (number | null)[]; mark: boolean[]; end: number; start: number; done: boolean; fin?: number };
+  type State = { ans: (number | null)[]; mark: boolean[]; end: number; start: number; done: boolean; fin?: number; left?: number }; // left = ms remaining while paused
   let st: State = { ans: Array(N).fill(null), mark: Array(N).fill(false), end: 0, start: 0, done: false };
   let tick = 0;
 
@@ -235,7 +251,32 @@ const faq = [
     if (left <= 0) submit(true);
   }
 
+  // Pause: keep the remaining time, stop the clock and cover the questions. Resuming moves the end time forward.
+  const pausedBox = $('mt-paused');
+  function cover(on: boolean) {
+    pausedBox.hidden = !on; list.inert = on; bar.inert = on;
+    document.documentElement.style.overflow = on ? 'hidden' : '';
+  }
+  function pause() {
+    const left = st.end - Date.now();
+    if (st.done || st.left || left <= 0) return;
+    st.left = left; clearInterval(tick); save();
+    confirmBox.hidden = true; pal.hidden = true; $('mt-pal-btn').setAttribute('aria-expanded', 'false');
+    const done = st.ans.filter((a) => a !== null).length;
+    $('mt-paused-text').textContent = `घड़ी ${$('mt-time').textContent} पर रुकी है और ${done} प्रश्न हल हैं। आपके उत्तर इसी फ़ोन या कंप्यूटर में सुरक्षित हैं, चाहें तो पेज बंद करके बाद में लौटें।`;
+    cover(true); $('mt-continue').focus();
+  }
+  function unpause() {
+    if (!st.left) return;
+    st.end = Date.now() + st.left; delete st.left; save();
+    cover(false); clearInterval(tick); tick = window.setInterval(clock, 1000); clock();
+    $('mt-pause').focus({ preventScroll: true });
+  }
+  $('mt-pause').addEventListener('click', pause);
+  $('mt-continue').addEventListener('click', unpause);
+
   function begin(resume: boolean) {
+    if (resume && st.left) { st.end = Date.now() + st.left; delete st.left; }
     if (!resume) st = { ans: Array(N).fill(null), mark: Array(N).fill(false), start: Date.now(), end: Date.now() + D.minutes * 60000, done: false };
     $('mt-intro').hidden = true;
     result.hidden = true;
@@ -301,7 +342,7 @@ const faq = [
     const blank = N - right - wrong;
     const score = right - wrong * 0.25;
     const pct = Math.max(0, (score / N) * 100);
-    const used = Math.max(0, Math.min(D.minutes * 60, Math.round(((st.fin ?? Math.min(Date.now(), st.end)) - st.start) / 1000)));
+    const used = Math.max(0, Math.min(D.minutes * 60, Math.round((D.minutes * 60000 - (st.end - (st.fin ?? Math.min(Date.now(), st.end)))) / 1000)));
     const msg = pct >= 70 ? 'बहुत बढ़िया! इन विषयों पर आपकी पकड़ मज़बूत है। अब ग़लत उत्तरों की व्याख्या पढ़कर बची हुई कमियाँ दूर कीजिए।'
       : pct >= 50 ? 'अच्छा प्रयास। नीचे जिस विषय में अंक कम हैं, उसके अध्याय दोबारा पढ़िए और कुछ दिन बाद यह टेस्ट फिर दीजिए।'
       : 'अभी और तैयारी चाहिए। घबराइए नहीं, हर ग़लत उत्तर के नीचे अध्याय का लिंक है। एक-एक विषय पक्का कीजिए।';
@@ -358,10 +399,10 @@ const faq = [
   // Start or resume
   const old = load();
   if (old && old.done) { st = old; restoreInputs(); showResult(false); }
-  else if (old && old.end > Date.now()) {
+  else if (old && (old.left || old.end > Date.now())) {
     const done = old.ans.filter((a) => a !== null).length;
-    const mins = Math.max(1, Math.round((old.end - Date.now()) / 60000));
-    $('mt-resume-text').textContent = `आपका पिछला टेस्ट अधूरा है। आपने ${done} प्रश्न हल किए थे और लगभग ${mins} मिनट बाकी हैं। घड़ी आपके जाने के बाद भी चलती रही, जैसे परीक्षा भवन में चलती है।`;
+    const mins = Math.max(1, Math.round((old.left ?? old.end - Date.now()) / 60000));
+    $('mt-resume-text').textContent = `आपका पिछला टेस्ट अधूरा है। आपने ${done} प्रश्न हल किए थे और लगभग ${mins} मिनट बाकी हैं। ${old.left ? 'आपने टेस्ट रोका था, इसलिए घड़ी वहीं से चलेगी।' : 'घड़ी आपके जाने के बाद भी चलती रही, जैसे परीक्षा भवन में चलती है।'}`;
     $('mt-start').textContent = 'नया टेस्ट शुरू करें (पिछले उत्तर मिट जाएँगे)'; $('mt-start').classList.add('mt-alt');
     $('mt-resume-wrap').hidden = false;
     $('mt-resume').addEventListener('click', () => { st = old; begin(true); });
