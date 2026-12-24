@@ -2122,11 +2122,32 @@
   {
    "id": "18da249331",
    "date": "2026-12-24",
-   "fact": "प्रधानमंत्री ग्राम सड़क योजना के तहत उत्तराखंड को 491 सड़क कार्यों की स्वीकृति मिली",
    "cat": "परियोजना/अवसंरचना",
    "imp": 3,
-   "tag": "प्रधानमंत्री ग्राम सड़क योजना",
-   "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "tag": "PMGSY-IV: 491 सड़कें, ₹4,225.53 करोड़",
+   "fact": "केंद्र सरकार ने 24 दिसंबर 2026 को प्रधानमंत्री ग्राम सड़क योजना के चौथे चरण (PMGSY-IV) में उत्तराखंड के लिए ₹4,225.53 करोड़ की 491 सड़क परियोजनाएँ मंज़ूर कीं।",
+   "details": [
+    {
+     "k": "लंबाई",
+     "v": "2,776.81 किलोमीटर"
+    },
+    {
+     "k": "लाभ",
+     "v": "944 बसावटें पहली बार बारहमासी सड़क से जुड़ेंगी"
+    },
+    {
+     "k": "जानकारी किसने दी",
+     "v": "केंद्रीय ग्रामीण विकास मंत्री शिवराज सिंह चौहान ने मुख्यमंत्री धामी को पत्र भेजकर"
+    },
+    {
+     "k": "राज्य में अब तक",
+     "v": "योजना में 2,808 सड़कें (23,801 किमी) और 375 पुल स्वीकृत; 2,502 सड़कें और 332 पुल पूरे"
+    },
+    {
+     "k": "याद रखें",
+     "v": "प्रधानमंत्री ग्राम सड़क योजना 25 दिसंबर 2000 को शुरू हुई थी"
+    }
+   ],
    "refs": [
     {
      "title": "प्रधानमंत्री ग्राम सड़क योजना: केंद्र सरकार की उत्तराखंड को बड़ी सौगात, 491 सड़क कार्यों को मिली स्वीकृति",
@@ -2135,77 +2156,207 @@
     },
     {
      "title": "उत्तराखंड को केंद्र की बड़ी सौगात: 4,225 करोड़ रुपये से बनेंगी 491 सड़कें, 944 गांव पहली बार ऑल-वेदर रोड से जुड़ेंगे",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ1FEWW1QN1lhVnUzMzl6Q3pWSVRKZnFsS0xBNV9SRlJ5SHA1LU1xY1F2Ml9XVFdYdWNlclAtcVkzbnAxMl96V1FHNE5QNGFocXFDR0NoY0ExSTNueEcyMjJkMUV4cm15WVVaQU9ER1hNdFk2Z3RNQ2VrZElValMxdFFEYXB2MmlhSTJja2x1UFVEbUFWaTRZNHFqR3pKWkp5aTc1OFhhNUNtUWJBMV9NQkh0Z1c2eVVXX0NCbzRpRUVjbmlWeFA3aHNOSGE3TEJGQnpGekhnMNIB3AFBVV95cUxOMEVWcDA3YWJvUG9SQm1HU3l4a0twckk0OFZNNS01YVI4SnlQSjJCeUdBMWFnMW1COGpyRE1xbl9YbnVrQUk4ZmdLMW16Wk1QVnpBb29lOWhvSXhEUXZjcHRnaUJDNkVjUmdkMkVhaHVYZ1p0X1hhbUk2QTJpcThpNXYwLWJqT3pJOGhMRWFTTV9MVlZtd3JUdFV5VDhCLVhQRjBCai1WT2gyMnhUQzctM21xOGJndzF5Z3JIVWdZRmRIQndjLVJISE5pYjlnRTNPN1Q4MGtQa0RacHFy?oc=5",
+     "link": "https://www.aajtak.in/india/uttarakhand/story/uttarakhand-pmgsy-iv-491-road-projects-4225-crore-944-habitations-lcln-dskc-2730233-2026-12-24",
      "source": "AajTak"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z",
+   "quiz": {
+    "q": "PMGSY-IV में उत्तराखंड के लिए दिसंबर 2026 में कितनी सड़क परियोजनाएँ मंज़ूर हुईं?",
+    "a": "491"
+   }
+  },
+  {
+   "id": "satpuli24dec26",
+   "date": "2026-12-24",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "सतपुली झील का लोकार्पण",
+   "fact": "मुख्यमंत्री धामी ने 24 दिसंबर 2026 को पौड़ी गढ़वाल के सतपुली में ₹97.45 करोड़ से बनी सतपुली झील का लोकार्पण किया।",
+   "details": [
+    {
+     "k": "कुल योजनाएँ",
+     "v": "₹984.16 करोड़ की 17 योजनाएँ: ₹132.69 करोड़ की 4 का लोकार्पण और ₹851.47 करोड़ की 13 का शिलान्यास"
     },
     {
-     "title": "सतपुली झील परियोजना का सीएम धामी ने किया उद्घाटन, बोटिंग और वाटर स्पोर्ट्स से बढ़ेगी पर्यटन गतिविधियां",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVW4yRkVOSkdwU0VxelZIQmhQMXFyUXMwMTJOLUU0WktjeFVCMDlneVliRl9DaDRxOHBUeFV3U2wyblFYdlhBanNseEpudXZoX3p0czhBMm8xSWJCMkdwa19fbm1SSnUxZkZKdm9aSkFlMFJxbkNsV3FoOC1ON1ZjdlR5RFZxT0x6M3RlRnVMRjgxOFEzQ01YRE9yOW9wNGk0bEhwVGNOS2FtSmhqS3RMLVFiVjh5RXlLRHQ0UF8xTEwxMzZWMm1zTC16MVlFUi12aHpIV28yNXRHLTh6aElIbE1ibHNJMWhzZV9r0gHwAUFVX3lxTE9rS2EwU0JPbUJrUXFSXzFCRk8zSjc0cFRfczA5Z3hNTHlkRjk5VHZYbHdvNHlxLVJZeW0waVk2QUpMd3NKUS1mTE83S29KVV8zN1ZXam53RFQ0NjRKOFdtdEJmNE44N2lnQ0plQTFJaXFabnNPbzQyYmNZY3EwMDkyMmVxWDZZTUxPVXFYS29VcjlKUnVRR0V6RFJWZXJjUndJdGE5ZzFna3FHYUU0Y2R2aDRzOW54ZXNmYXNGOXlJMjZaWGQwNF9aYjBaR2Z2QmlpNUZMWnR2d0NoTmhrWjU1SjVfdDljMTBOUTlvaVhHRA?oc=5",
-     "source": "ETV Bharat"
+     "k": "झील की क्षमता",
+     "v": "लगभग 59,000 घन मीटर पानी, लगभग 8 हेक्टेयर भूमि की सिंचाई"
     },
     {
-     "title": "CM धामी ने कलाकारों को किया सम्मानित, नरेंद्र सिंह नेगी, हेमंत पांडे को मिला सम्मान",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZucEZsdVlyWGZ0d2MzQkRKYUxIcDJvLTJYajdXQVByTGV4ZkRhWDJCa0xmYjlyeDN4Q244UzFsb0FqbXJMMHFXUVgxWTFQU05US1pNLU9BUlhfbEx0aHAxdTZ0VDhnQTQwX1czTkFMZHAtMHQwVG53RkF5Qm1tbldrTVljUzluWHYtSjR0cDBmQkMzQWJBRy1FX3ctS09LNlNQUEZ3cw?oc=5",
-     "source": "Khabar Fast"
+     "k": "उद्देश्य",
+     "v": "पर्यटन, साहसिक खेल, सिंचाई और स्वरोजगार"
     },
+    {
+     "k": "याद रखें",
+     "v": "पूर्वी और पश्चिमी नयार सतपुली के पास मिलती हैं और नयार व्यासघाट में गंगा से मिलती है"
+    }
+   ],
+   "refs": [
     {
      "title": "Uttarakhand CM Dhami inaugurates, lays foundation stones for 17 projects worth Rs 984.16 crore in Paui Garhwal",
      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeXhqVnZXRzJBMUFWcWxuNjlVN2o4ZWNRWmdaZTJ3RDdEY2xieGJHZ28xQjFPMmJxT3VLV2g4MnJmZVVZTEVGdldGMTQ4ZEJaWHNpYlhjYlllaHpfVkQwV1d3LWJWUTd6bE5FSUp5YUlRTjJaU21FTjdtTDN3UHRpcUdjY1RKOGhuQlQzbW9Gc2JKN3YzRlZqY1JVeGVudW1YRF9NbEl4ejM1ODA2NkNwTXItaTZNZ19NZUdQUHE3d0JjZ1Z2SWlkbDg2VUtwMWZReG9ZdWpVRFRLelcydTRGN0lPWTRlbFY5UG5yb1dvVzZ6U1hvVXZkMzJBczUyY2RLclQw?oc=5",
      "source": "ANI News"
     },
     {
-     "title": "उत्तराखंड के मुख्यमंत्री पुष्कर सिंह धामी ने पौड़ी गढ़वाल में 984.16 करोड़ रुपये की 17 विकास परियोजनाओं का ...",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY1JCTDNTamxsVFEwTU92MVJJQ2Q0aExyOTZtamhBellFVDhia3RXdjRLbGhTd2FyTU1qY0RGc3FEcjZBamRlTUM4ZHJWZnNMX2lVdjcwZDB2LTlLMjFSR0djMTlkT09MV1dVRGo4X3VHX19NaFBJa1ZGOXc1VlY1dUZjU2l1aEZza2FTLUkxampnSENEalgxWGE3Qm9kQ2VnZkpqdEQwUUxYV3NPSWd1VFYzWTlIRndJUXpVcGI2Z1V6anNMY0xFRFJJX0YxMUJYaFVpbERYVS1Rbzc5eVYxY0pvMWF5N3M4bVFB0gHwAUFVX3lxTE5jVS1mbXk0SkZCbDVUTlF5TVgyT2ExcWFpOUlxdG5PaWludGhYdEFDckRJZm53SGtyeFdTb2hnUndnQlo2TTlEQ1h5VlZJMTR6WWlaRTRGSDZFOTFCaU9yWXhrSnppSjB4cDlZakxuSjhPUTZiRk1UcmNmczlRcDRFR09DZ012V1B1UUZaSU00Ti0zTWpfbTYzdm93OGxHbThWdENHc1dBOFRtM3hOb0xmTnVSZDNrRElkTEItVmNJM3FNX0VjbmJrbWFSSld3TjZZR19OaEp1TmdneGlDWE5jdW8ycGJQZ0RBWERtS0NYWg?oc=5",
-     "source": "Lokmat News Hindi"
+     "title": "सतपुली झील से पर्यटन, सिंचाई और स्वरोजगार को मिलेगी नई गति : मुख्यमंत्री धामी",
+     "link": "https://panchjanya.com/2026/12/24/504063/bharat/uttarakhand/satpuli-lake-boost-tourism-irrigation-self-employment-uttarakhand-cm-dhami/",
+     "source": "Panchjanya"
     }
    ],
-   "added": "2026-12-24T18:48:01.712Z",
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z"
+  },
+  {
+   "id": "film24dec26",
+   "date": "2026-12-24",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "प्रथम उत्तराखंड फिल्म पुरस्कार",
+   "fact": "देहरादून में 24 दिसंबर 2026 को पहला उत्तराखंड फिल्म पुरस्कार समारोह हुआ। लोकगायक नरेंद्र सिंह नेगी को 2024 का और अभिनेता हेमंत पांडे को 2025 का लाइफटाइम अचीवमेंट पुरस्कार मिला।",
    "details": [
     {
-     "k": "अनुमानित लागत",
-     "v": "4,225.53 करोड़ रुपये"
+     "k": "आयोजक",
+     "v": "उत्तराखंड फिल्म विकास परिषद"
     },
     {
-     "k": "कुल लंबाई",
-     "v": "2,776.81 किलोमीटर"
+     "k": "सर्वश्रेष्ठ उत्तराखंडी फिल्म",
+     "v": "2024: घपरोल, 2025: रैबार"
     },
     {
-     "k": "जुड़ने वाले गांव",
-     "v": "944 ग्रामीण बस्तियों को पहली बार बारहमासी सड़क से जोड़ा जाएगा"
+     "k": "सर्वश्रेष्ठ हिंदी फिल्म 2025",
+     "v": "मन्नू क्या करेगा"
     },
     {
-     "k": "केंद्रीय मंत्री",
-     "v": "शिवराज सिंह चौहान ने स्वीकृति की सूचना दी"
+     "k": "हिंदी फिल्म 2025 के कलाकार",
+     "v": "अभिनेता अक्षय कुमार और अभिनेत्री अनन्या पांडे, दोनों केसरी चैप्टर 2 के लिए"
     },
     {
-     "k": "कुल स्वीकृत सड़क कार्य",
-     "v": "अब तक उत्तराखंड में 2,808 सड़क कार्य स्वीकृत हैं, कुल 23,801 किलोमीटर"
-    },
-    {
-     "k": "स्वीकृत पुलों की संख्या",
-     "v": "375 पुलों को मंजूरी मिली है"
-    },
-    {
-     "k": "पूरा किए गए कार्य",
-     "v": "2,502 सड़क कार्य, 21,929 किलोमीटर और 332 पुल पहले ही पूर्ण हो चुके हैं"
-    },
-    {
-     "k": "योजना की शुरुआत",
-     "v": "प्रधानमंत्री ग्राम सड़क योजना वर्ष 2000 में शुरू हुई",
-     "t": "g"
-    },
-    {
-     "k": "कार्यक्रम का प्रबंधन",
-     "v": "केंद्रीय ग्रामीण विकास मंत्रालय योजना का कार्यान्वयन करता है",
-     "t": "g"
+     "k": "फिल्म नीति-2024",
+     "v": "गढ़वाली, कुमाऊँनी और जौनसारी फिल्मों के अनुदान की सीमा ₹25 लाख से बढ़कर ₹2 करोड़"
     }
    ],
-   "sum": "प्रधानमंत्री ग्राम सड़क योजना के चौथे चरण में उत्तराखंड को 4,225.53 करोड़ रुपये की लागत से 491 सड़क कार्यों की स्वीकृति मिली, जिससे 944 गांव पहली बार बारहमासी सड़क से जुड़ेंगे।",
-   "quiz": {
-    "q": "प्रधानमंत्री ग्राम सड़क योजना के तहत उत्तराखंड को कितनी सड़क कार्यों की स्वीकृति मिली?",
-    "a": "491"
-   },
-   "depth": "article"
+   "refs": [
+    {
+     "title": "Negida gets life time achievement, Akshay Kumar, Ananya Panday win top acting honours at first Uttarakhand Film Awards",
+     "link": "https://www.prashantnews.com/negida-gets-life-time-achievement-akshay-kumar-ananya-panday-win-top-acting-honours-at-first-uttarakhand-film-awards/",
+     "source": "Prashant News"
+    },
+    {
+     "title": "CM धामी ने प्रथम उत्तराखण्ड फिल्म पुरस्कार समारोह में प्रतिभाओं को किया सम्मानित, हेमंत पांडे को लाइफ टाइम अचीवमेंट अवॉर्ड",
+     "link": "https://www.newsnationtv.com/states/uttarakhand/cm-dhami-honored-talented-individuals-at-the-first-uttarakhand-film-awards-ceremony-12945984",
+     "source": "News Nation"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z"
+  },
+  {
+   "id": "juna24dec26",
+   "date": "2026-12-24",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "जूना अखाड़े की धर्मध्वजा, कुंभ 2027",
+   "fact": "जूना अखाड़े ने 24 दिसंबर 2026 को हरिद्वार में कुंभ 2027 के लिए धर्मध्वजा स्थापित की। 13 अखाड़ों में ऐसा करने वाला यह पहला अखाड़ा है।",
+   "details": [
+    {
+     "k": "पहली बार",
+     "v": "पेड़ काटकर बने लकड़ी के दंड की जगह अष्टधातु (आठ धातुओं) का ध्वजदंड"
+    },
+    {
+     "k": "ध्वजदंड का प्रतीक",
+     "v": "जूना अखाड़े की 52 मढ़ियाँ"
+    },
+    {
+     "k": "पूरा नाम",
+     "v": "श्री पंचदशनाम जूना अखाड़ा"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Haridwar Kumbh to begins with hoisting of Juna Akhara Dharma Dhwaja",
+     "link": "https://www.thestatesman.com/india/haridwar-kumbh-to-begins-with-hoisting-of-juna-akhara-dharma-dhwaja-1503678327.html",
+     "source": "The Statesman"
+    },
+    {
+     "title": "Haridwar News: पहली बार अखाड़े ने 52 मढ़ियों के प्रतीक धातु ध्वजदंड पर स्थापित की धर्मध्वजा",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/for-the-first-time-the-akhada-installed-the-dharma-dhwaja-haridwar-news-c-149-1-hrd1003-6856-2026-12-24",
+     "source": "Amar Ujala"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z"
+  },
+  {
+   "id": "swachh24dec26",
+   "date": "2026-12-24",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 2,
+   "tag": "स्वच्छ सर्वेक्षण: शहरों की राष्ट्रीय रैंक",
+   "fact": "स्वच्छ सर्वेक्षण की राष्ट्रीय रैंकिंग में 50 हज़ार से 3 लाख आबादी वाले शहरों में काशीपुर 30वें और रुद्रपुर 40वें स्थान पर रहा।",
+   "details": [
+    {
+     "k": "इसी श्रेणी में",
+     "v": "रुड़की 95वाँ, ऋषिकेश 134वाँ, हरिद्वार 137वाँ (कुल 895 निकाय)"
+    },
+    {
+     "k": "3 से 10 लाख आबादी",
+     "v": "देहरादून 62वाँ (कुल 109 शहर)"
+    },
+    {
+     "k": "20 हज़ार से कम आबादी",
+     "v": "भीमताल 87वाँ (कुल 2,071 निकाय)"
+    },
+    {
+     "k": "याद रखें",
+     "v": "स्वच्छ सर्वेक्षण केंद्रीय आवासन और शहरी कार्य मंत्रालय कराता है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "स्वच्छता सर्वेक्षण: शहरी रैंकिंग में उत्तराखंड का 'धमाका', टॉप 50 में काशीपुर और रुद्रपुर",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmJLZHlIemRNRnB2ZUhIaml2dHkxdWxlc0Rlb3VOUzlMWlVQTUJJNmhfTm93RjQ5dEJtSURVZmp0Z19Wd3NlSUdwQzBvcnJUbXVkNFZicXhBckN5Q3FyLVYxR3ZHbzR0aC1od2JfQmExcklRWk5QZE9zV3RiNWMxQjllTERQdFh0b2R2UnpoOHk0RUlBUXh5aGtKbVBPWTFRYTJ6WmNGX1M1ai1FeVR4XzdTYi1Bd3VkaFNwNV9PUDBZX2o3SDd3M3JDSGV0dUNlcDdrcWpHTFU3Z3VhYkRhR01mRGs4SW9FUUJKZEs2dWhxcDJ3cU1HWDhNYTdrQQ?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z"
+  },
+  {
+   "id": "badoni24dec26",
+   "date": "2026-12-24",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "लोक संस्कृति दिवस, इंद्रमणि बडोनी",
+   "fact": "उत्तराखंड में 24 दिसंबर 2026 को इंद्रमणि बडोनी की 101वीं जयंती लोक संस्कृति दिवस के रूप में मनाई गई।",
+   "details": [
+    {
+     "k": "उपनाम",
+     "v": "उत्तराखंड का गांधी"
+    },
+    {
+     "k": "जन्म",
+     "v": "24 दिसंबर 1925, अखोड़ी (टिहरी)"
+    },
+    {
+     "k": "निधन",
+     "v": "18 अगस्त 1999"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड प्री-बोर्ड परीक्षा कार्यक्रम में संशोधन, लोक संस्कृति दिवस के चलते बदला शेड्यूल, जानें नया शेड्यूल",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeDhrSERILUlLTlduZVl0X1hhdTB5S3N1STdsNlBoS2dBUzVXOUljeFNQRUo0YkF6dUZ2NC04bWxWdHczZEJUMmdJTWpsdmZzQWhGcjhkTDl0QUl2MXdFUzdZOHJkcFB0WHBVaXd1emh1dkdpWHhfd1ZWdFJ2WDBYQUlvQ2dPU0o3R09vMnB0QmVKaHk4b0hVU2FWWmZ2aDBoSzJfUFR6VlV0WXNRandOcl9zMDRsZW05ZXFHbzF3?oc=5",
+     "source": "Jagran"
+    },
+    {
+     "title": "उत्तराखंड लोक संस्कृति दिवस.... इंद्रमणि बडोनी जी की 101वीं जयंती .",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtdFUxMGJEM0FYMGZTVTFPbWd3OUpDOXhPSldqbTl0VU5kaUVqMERRS2djby1JNnI2bVZMeGd4Wm10MFJlemhTYzIwWjBmZWQxdWVnN3YzNEU0QTN5NlE?oc=5",
+     "source": "AIMA Media"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z"
   },
   {
    "id": "bainibhuli23dec26",
@@ -2309,6 +2460,33 @@
    ],
    "model": "manual-review",
    "added": "2026-12-23T19:20:00.000Z"
+  },
+  {
+   "id": "mandor22dec26",
+   "date": "2026-12-22",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "मंडोर एक्सप्रेस ऋषिकेश तक",
+   "fact": "रेल मंत्री अश्विनी वैष्णव ने 22 दिसंबर 2026 को जोधपुर-दिल्ली मंडोर एक्सप्रेस को योग नगरी ऋषिकेश तक बढ़ाने की घोषणा की।",
+   "details": [
+    {
+     "k": "उत्तराखंड में मार्ग",
+     "v": "रुड़की और हरिद्वार होते हुए योग नगरी ऋषिकेश"
+    },
+    {
+     "k": "कब से",
+     "v": "चलने की तारीख अभी घोषित नहीं"
+    }
+   ],
+   "refs": [
+    {
+     "title": "मंडोर एक्सप्रेस का ऋषिकेश तक होगा विस्तार, धामी ने प्रधानमंत्री और रेल मंत्री का जताया आभार",
+     "link": "https://www.varta24live.com/state/--735658",
+     "source": "भाषा"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-24T20:30:00.000Z"
   },
   {
    "id": "pap22dec26",
@@ -18928,5 +19106,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-24T18:48:25.143Z"
+ "updated": "2026-12-24T20:30:00.000Z"
 }
