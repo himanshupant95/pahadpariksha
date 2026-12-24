@@ -56,7 +56,7 @@ export interface LssUnit { id: string; n: string; name: string; syl: string; car
 const geo = (slugs: string[]): LssCard[] => slugs.map((sl) => { const c = GCHAPTERS.find((x) => x.slug === sl)!; return { t: c.title, d: c.hook, href: c.live ? gHref(c) : undefined, tag: `भूगोल, अध्याय ${c.part}` }; });
 const pol = (skip: string[]): LssCard[] => PCHAPTERS.filter((c) => c.unit !== 'VI' && !skip.includes(c.slug)).map((c) => ({ t: c.title, d: c.hook, href: c.live ? pHref(c) : undefined, tag: `राजव्यवस्था, अध्याय ${c.part}` }));
 export const LSS_UNITS: LssUnit[] = [
-  { id: 'ikai-5', n: '5', name: 'सामयिक घटनाएँ', syl: 'राज्य, राष्ट्रीय व अंतरराष्ट्रीय महत्व की सामयिक घटनाएँ', cards: [
+  { id: 'ikai-5', n: '5', name: 'सामयिक घटनाएँ', syl: 'राज्य, राष्ट्रीय व अंतरराष्ट्रीय महत्त्व की सामयिक घटनाएँ', cards: [
     { t: 'उत्तराखंड करेंट अफेयर्स (रोज़)', d: 'हर दिन के परीक्षा-उपयोगी बिंदु, तथ्य और क्विज़', href: '/current-affairs/', tag: 'करेंट' },
     { t: 'राष्ट्रीय-अंतरराष्ट्रीय करेंट (साप्ताहिक)', d: 'PIB और आधिकारिक स्रोतों से सत्यापित, PDF सहित', href: '/current-affairs/national/', tag: 'करेंट' },
     { t: 'मासिक संकलन: नवंबर 2026', d: 'पूरे महीने के उत्तराखंड बिंदु एक जगह', href: '/current-affairs/month/2026-11/', tag: 'करेंट' },

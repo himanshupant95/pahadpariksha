@@ -13,7 +13,7 @@ const weeks = Object.values(files).sort((a, b) => b.week.slug.localeCompare(a.we
 const latest = weeks[0];
 
 const CAT_ORDER = ['राजव्यवस्था व शासन', 'अर्थव्यवस्था', 'सरकारी योजनाएँ व पहल', 'रिपोर्ट व सूचकांक', 'अंतरराष्ट्रीय संबंध व संगठन',
-  'पर्यावरण व पारिस्थितिकी', 'विज्ञान, प्रौद्योगिकी, अंतरिक्ष व रक्षा', 'पुरस्कार व सम्मान', 'नियुक्तियाँ', 'खेल', 'कला, संस्कृति व फ़िल्म', 'महत्वपूर्ण दिवस'];
+  'पर्यावरण व पारिस्थितिकी', 'विज्ञान, प्रौद्योगिकी, अंतरिक्ष व रक्षा', 'पुरस्कार व सम्मान', 'नियुक्तियाँ', 'खेल', 'कला, संस्कृति व फ़िल्म', 'महत्त्वपूर्ण दिवस'];
 const grouped = (w: Week) => {
   const cats = [...CAT_ORDER, ...new Set(w.items.map((i) => i.cat).filter((c) => !CAT_ORDER.includes(c)))];
   return cats.map((c) => [c, w.items.filter((i) => i.cat === c)] as const).filter(([, l]) => l.length);

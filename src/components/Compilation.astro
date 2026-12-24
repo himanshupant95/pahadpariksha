@@ -10,7 +10,7 @@ const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
 ---
 <div class="print-brand"><span class="notranslate" translate="no">पहाड़ परीक्षा</span>, pahadpariksha.in: उत्तराखंड करेंट अफेयर्स</div>
 <h1>उत्तराखंड करेंट अफेयर्स: {kind} संकलन <span class="sub">{label}</span></h1>
-<p class="lead">{items.length} परीक्षा-उपयोगी बिंदु, जिनमें <strong>{top.length} अति महत्वपूर्ण (★)</strong>। विषयवार क्रम में, हर बिंदु के साथ तिथि और स्रोत।</p>
+<p class="lead">{items.length} परीक्षा-उपयोगी बिंदु, जिनमें <strong>{top.length} अति महत्त्वपूर्ण (★)</strong>। विषयवार क्रम में, हर बिंदु के साथ तिथि और स्रोत।</p>
 {kind === 'मासिक' ? (!hasPdf && (
 <p class="muted no-print">इस महीने की सुव्यवस्थित PDF महीने के अंत में जारी की जाएगी।</p>
 )) : (
@@ -22,7 +22,7 @@ const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
 
 {items.length === 0 ? <p class="muted">इस अवधि के बिंदु अभी उपलब्ध नहीं।</p> : (<>
   {top.length > 0 && (<section>
-    <h2>★ सबसे महत्वपूर्ण ({top.length})</h2>
+    <h2>★ सबसे महत्त्वपूर्ण ({top.length})</h2>
     <PointList items={top} showDate numbered compact />
   </section>)}
 

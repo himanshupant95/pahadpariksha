@@ -18,7 +18,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
       <button type="button" class="chip" data-f="g" data-v="" aria-pressed="true">सभी विषय</button>
       {Object.entries(GROUPS).map(([k, v]) => <button type="button" class="chip" data-f="g" data-v={k} aria-pressed="false">{v}</button>)}
     </div>
-    <div class="chips" role="group" aria-label="महत्व-स्तर">
+    <div class="chips" role="group" aria-label="महत्त्व-स्तर">
       <button type="button" class="chip" data-f="l" data-v="" aria-pressed="true">हर स्तर</button>
       {Object.entries(LEVELS).map(([k, v]) => <button type="button" class="chip" data-f="l" data-v={k} aria-pressed="false">{v} ({counts[k]})</button>)}
     </div>

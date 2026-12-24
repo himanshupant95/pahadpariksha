@@ -8,8 +8,8 @@ import Base from '../layouts/Base.astro';
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
     window.addEventListener('DOMContentLoaded', () => {
-      // one spelling in the index: accept जिला for ज़िला, क़ानून for कानून
-      const ui = new PagefindUI({ element: '#search', showSubResults: true, processTerm: (t) => { const N = '\u093c'; t = t.normalize('NFD').replace(/([कग])\u093c/g, '$1'); [["जिला", "ज़िला"], ["जिले", "ज़िले"], ["जिलों", "ज़िलों"], ["फसल", "फ़सल"], ["फरवरी", "फ़रवरी"], ["अंग्रेज", "अंग्रेज़"], ["रोजगार", "रोज़गार"], ["जमीन", "ज़मीन"], ["सफेद", "सफ़ेद"], ["खर्च", "ख़र्च"], ["राइफल", "राइफ़ल"], ["फायरमैन", "फ़ायरमैन"], ["मंजूरी", "मंज़ूरी"], ["अखबार", "अख़बार"], ["फिल्म", "फ़िल्म"], ["सॉफ्टवेयर", "सॉफ़्टवेयर"], ["रैमजे", "रैमज़े"], ["रैम्से", "रैमज़े"], ["फतेह", "फ़तेह"], ["बर्फ", "बर्फ़"]].forEach(([a, b]) => { t = t.replace(new RegExp(a + '(?!' + N + ')', 'g'), b); }); return t; }, translations: { placeholder: 'टॉपिक खोजें, जैसे: पंच प्रयाग', zero_results: '"[SEARCH_TERM]" के लिए कोई परिणाम नहीं मिला' } });
+      // the index has no dots under क ख ग ज फ (see astro.config.mjs), so drop them from the search too
+      const ui = new PagefindUI({ element: '#search', showSubResults: true, processTerm: (t) => t.normalize('NFD').replace(/([कखगजफ])\u093c/g, '$1').normalize('NFC').replace(/रैम्से/g, 'रैमजे'), translations: { placeholder: 'टॉपिक खोजें, जैसे: पंच प्रयाग', zero_results: '"[SEARCH_TERM]" के लिए कोई परिणाम नहीं मिला' } });
       const q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);
     });

@@ -27,7 +27,7 @@ const gk = (p: Point) => (p.details || []).filter((d) => d.t === 'g');
           <summary>
             <span class="fact">{p.fact}</span>
             <span class="p-meta">
-              {p.imp >= 3 && <span class="star">★ महत्वपूर्ण</span>}
+              {p.imp >= 3 && <span class="star">★ महत्त्वपूर्ण</span>}
               {showCat && <span class="cat">{p.cat}</span>}
               {p.tag && <span class="tag">#{p.tag}</span>}
               {showDate && <span class="dt">{fmtShort(p.date)}</span>}
@@ -51,7 +51,7 @@ const gk = (p: Point) => (p.details || []).filter((d) => d.t === 'g');
         <p class="fact">{p.fact}</p>
         {has && <ul class="dets">{F.map((d) => <li><b>{d.k}:</b> {d.v}</li>)}{G.map((d) => <li class="g"><b>📚 {d.k}:</b> {d.v}</li>)}</ul>}
         <div class="p-meta">
-          {p.imp >= 3 && <span class="star">★ महत्वपूर्ण</span>}
+          {p.imp >= 3 && <span class="star">★ महत्त्वपूर्ण</span>}
           {showCat && <span class="cat">{p.cat}</span>}
           {p.tag && <span class="tag">#{p.tag}</span>}
           {showDate && <span class="dt">{fmtShort(p.date)}</span>}
