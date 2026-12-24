@@ -64,7 +64,7 @@ const mustCount = ARTICLES.filter((a) => a.lvl === 'must').length;
     <h2>एक नज़र में: उत्तराखंड की राजव्यवस्था</h2>
     <dl class="dash">
       {DASH.map((f) => (
-        <div><dt>{f.k} <span class={`kind k-${f.kind}`}>{f.kind}</span></dt><dd set:html={f.v} /><a class="src" href={f.src.u} target="_blank" rel="noopener nofollow">स्रोत: {f.src.t} ↗</a></div>
+        <div><dt>{f.k} <span class={`kind k-${f.kind}`}>{f.kind}</span></dt><dd set:html={f.v} /><dd class="sd"><a class="src" href={f.src.u} target="_blank" rel="noopener nofollow">स्रोत: {f.src.t} ↗</a></dd></div>
       ))}
     </dl>
     <div class="office">

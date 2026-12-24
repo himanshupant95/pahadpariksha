@@ -9,12 +9,12 @@ const schema = {
 ---
 <Base title="उत्तराखंड का इतिहास: शैलचित्रों से राज्य आंदोलन तक" description="उत्तराखंड का इतिहास हिंदी में, 10 अध्याय: प्रागैतिहासिक काल, कत्यूरी, चंद, परमार, गोरखा, ब्रिटिश शासन, स्वतंत्रता संग्राम, राज्य आंदोलन और 2000 के बाद का राज्य। क्विज़ सहित।">
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › इतिहास</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › इतिहास</nav>
   <header class="sh">
     <p class="kick">शृंखला: History of Uttarakhand</p>
     <h1>{HSERIES.name} <span>{HSERIES.tagline}</span></h1>
     <p>{HSERIES.blurb}</p>
-    <div class="prog" aria-label={`${done} of ${CHAPTERS.length} published`}><div style={`width:${(done / CHAPTERS.length) * 100}%`}></div></div>
+    <div class="prog" role="img" aria-label={`${done} of ${CHAPTERS.length} published`}><div style={`width:${(done / CHAPTERS.length) * 100}%`}></div></div>
     <p class="pl">{done} / {CHAPTERS.length} अध्याय प्रकाशित</p>
   </header>
 

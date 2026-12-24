@@ -8,7 +8,7 @@ export const HSERIES = {
 
 export interface Chapter { part: number; slug: string; title: string; period: string; hook: string; live?: boolean; img?: string }
 
-const thumb = (file: string, w = 500) => `https://upload.wikimedia.org/wikipedia/commons/thumb/${file}/${w}px-${file.split('/').pop()}`;
+const thumb = (file: string, w = 330) => `https://upload.wikimedia.org/wikipedia/commons/thumb/${file}/${w}px-${file.split('/').pop()}`;
 
 export const CHAPTERS: Chapter[] = [
   { part: 1, slug: 'prehistoric-uttarakhand', title: 'प्रागैतिहासिक उत्तराखंड', period: 'पाषाण युग से लौह युग', hook: 'लखुडियार के शैलचित्र, ताम्र मानवाकृतियाँ, महाश्म और मलारी की समाधियाँ', live: true,

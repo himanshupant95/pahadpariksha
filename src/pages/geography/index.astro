@@ -48,12 +48,12 @@ const faq = [
 ---
 <Base title={`उत्तराखंड का भूगोल: ${done} अध्याय, मानचित्रों सहित`} description={`उत्तराखंड का भूगोल हिंदी में, ${done} अध्याय: स्थिति, हिमालय, नदियाँ, हिमनद, जलवायु, मिट्टी-वन, कृषि, जनसंख्या, संसाधन और आपदाएँ। मानचित्र और क्विज़ सहित।`}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › भूगोल</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › भूगोल</nav>
   <header class="sh">
     <p class="kick">शृंखला: Uttarakhand Geography</p>
     <h1>{GSERIES.name} <span>{GSERIES.tagline}</span></h1>
     <p>{GSERIES.blurb}</p>
-    <div class="prog" aria-label={`${done} of ${GCHAPTERS.length} published`}><div style={`width:${(done / GCHAPTERS.length) * 100}%`}></div></div>
+    <div class="prog" role="img" aria-label={`${done} of ${GCHAPTERS.length} published`}><div style={`width:${(done / GCHAPTERS.length) * 100}%`}></div></div>
     <p class="pl">{done} / {GCHAPTERS.length} अध्याय प्रकाशित{done < GCHAPTERS.length ? ' · नए अध्याय क्रम से जुड़ रहे हैं' : ''}</p>
   </header>
 

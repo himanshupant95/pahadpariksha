@@ -45,7 +45,7 @@ if (d.apply_end && d.apply_end >= today) schema.push({
 });
 ---
 <Base title={title} description={description} schema={schema}>
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/bharti/">भर्तियाँ</a> › {name}</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/bharti/">भर्तियाँ</a> › {name}</nav>
   <p class="kick">{a.commission}{a.advt_no ? ` · विज्ञापन ${a.advt_no}` : ''}{a.published ? ` · ${hi(a.published)}` : ''}</p>
   <h1>{a.commission} {name}</h1>
   <p class="sub">{a.title}</p>

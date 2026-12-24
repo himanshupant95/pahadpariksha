@@ -22,7 +22,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
 ---
 <Base title={title} description={`${s.label} (${s.range}) के उत्तराखंड करेंट अफेयर्स पर ${n} UKPSC स्तर के प्रश्न: कथन-आधारित, सुमेलन, टाइमर और +1/−¼ अंक-पद्धति के साथ। मासिक PDF भी।`}>
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
-  <nav class="crumb"><a href="/current-affairs/">करेंट अफेयर्स</a> › <a href="/current-affairs/abhyas/">मासिक अभ्यास</a> › {s.label}</nav>
+  <nav class="crumb" aria-label="ब्रेडक्रम्ब"><a href="/current-affairs/">करेंट अफेयर्स</a> › <a href="/current-affairs/abhyas/">मासिक अभ्यास</a> › {s.label}</nav>
   <header class="ab-hero">
     <p class="kick">मासिक करेंट अफेयर्स अभ्यास · {s.range}</p>
     <h1>उत्तराखंड करेंट अफेयर्स {s.label}<br /><span>UKPSC स्तर का मासिक टेस्ट</span></h1>

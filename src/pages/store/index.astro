@@ -93,7 +93,7 @@ const schema = [
       <article class={`st-card${p.key === 'combo' ? ' st-best' : ''}`}>
         {p.key === 'combo' && <span class="st-badge">सबसे फ़ायदेमंद · ₹{(p.was ?? p.price) - p.price} की बचत</span>}
         <a href={p.url} rel="noopener" target="_blank" data-store={p.key}>
-          <img src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 700px) 90vw, 320px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर`} />
+          <img src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 700px) calc(100vw - 68px), 320px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर`} />
         </a>
         <h3>{p.title}</h3>
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
@@ -168,13 +168,13 @@ const schema = [
   .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 12px 0 8px; }
   .st-card { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); box-shadow: 0 6px 18px rgba(15,23,42,.06); }
   .st-best { border: 2px solid #f59e0b; box-shadow: 0 10px 26px rgba(245,158,11,.22); }
-  .st-badge { position: absolute; top: -12px; left: 14px; background: #f59e0b; color: #fff; font-size: .78rem; font-weight: 800; padding: 3px 10px; border-radius: 99px; }
+  .st-badge { position: absolute; top: -12px; left: 14px; background: #b45309; color: #fff; font-size: .78rem; font-weight: 800; padding: 3px 10px; border-radius: 99px; }
   .st-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 12px; object-fit: cover; }
   .st-card h3 { margin: 4px 0 0; font-size: 1.02rem; line-height: 1.4; }
   .st-card ul { margin: 0; padding-left: 18px; font-size: .88rem; line-height: 1.55; }
   .st-buy { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 6px; }
   .st-price { font-size: 1.5rem; font-weight: 900; color: #15803d; }
-  .st-price s { font-size: .95rem; font-weight: 500; color: #94a3b8; margin-right: 6px; }
+  .st-price s { font-size: .95rem; font-weight: 500; color: #64748b; margin-right: 6px; }
 
   .st-tbl { overflow-x: auto; margin: 10px 0; }
   .st-tbl table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 520px; }
@@ -184,7 +184,7 @@ const schema = [
 
   .st-det { margin: 18px 0; padding: 16px 18px; border-radius: 16px; border-left: 5px solid #16a34a; background: var(--card); border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .st-det h2 { margin-top: 0; }
-  .st-det h2 small { display: block; font-size: .85rem; font-weight: 600; opacity: .7; margin-top: 2px; }
+  .st-det h2 small { display: block; font-size: .85rem; font-weight: 600; opacity: .9; margin-top: 2px; }
   .st-det ul { padding-left: 20px; line-height: 1.6; }
   .st-not { font-size: .88rem; opacity: .8; }
 

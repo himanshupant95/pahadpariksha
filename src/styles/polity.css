@@ -79,7 +79,7 @@ a.pch:hover { border-color: #4f46e5; }
 .bx.c { background: #e0e7ff; border-color: #a5b4fc; }
 .bx.s { background: #f1f5f9; border-color: #cbd5e1; }
 .bx.e { background: #dcfce7; border-color: #86efac; }
-.hier .ar { color: #94a3b8; }
+.hier .ar { color: #64748b; }
 .hlegend { display: flex; flex-wrap: wrap; gap: 6px; font-size: .78rem; margin-top: 8px; justify-content: center; }
 .hlegend span { border-radius: 6px; padding: 0 8px; border: 1px solid; }
 .lists3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -94,7 +94,7 @@ a.pch:hover { border-color: #4f46e5; }
 .anat { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 10px 14px; font-size: .92rem; line-height: 1.7; }
 .anat .p { display: block; padding-left: calc(var(--d, 0) * 18px); }
 .anat .lb { display: inline-block; min-width: 92px; font-size: .74rem; font-weight: 700; color: #fff; border-radius: 6px; padding: 0 6px; margin-right: 6px; text-align: center; }
-.lb.a { background: #3730a3; } .lb.c { background: #4f46e5; } .lb.sc { background: #6366f1; } .lb.pv { background: #c2410c; } .lb.ex { background: #0f766e; } .lb.sh { background: #166534; } .lb.am { background: #86198f; }
+.lb.a { background: #3730a3; } .lb.c { background: #4f46e5; } .lb.sc { background: #5457d6; } .lb.pv { background: #c2410c; } .lb.ex { background: #0f766e; } .lb.sh { background: #166534; } .lb.am { background: #86198f; }
 
 /* explorer */
 .ex-ctl { position: sticky; top: 64px; z-index: 3; background: var(--bg); padding: 8px 0 6px; border-bottom: 1px solid var(--line); }

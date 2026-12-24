@@ -31,7 +31,7 @@ const schema = [
 ];
 ---
 <Base title={title} description={`UKPSC और UKSSSC की परीक्षाओं में उत्तराखंड ${g.t} से पूछे गए ${allQs.length} प्रश्न, उत्तर और व्याख्या के साथ अभ्यास मोड में।` + (page > 1 ? ` भाग ${page}: प्रश्न ${startNo + 1} से ${startNo + qs.length}।` : '')} schema={schema}>
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/pyq/series/">PYQ सीरीज़</a> › <span>{g.t}</span></nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/pyq/series/">PYQ सीरीज़</a> › <span>{g.t}</span></nav>
 
   <header class="band" style={`--c:${g.c}`}>
     <span class="ic">{g.icon}</span>
@@ -101,7 +101,7 @@ const schema = [
   <p class="empty" id="empty" hidden>इस फ़िल्टर में कोई प्रश्न नहीं।</p>
 
   {pages > 1 && (
-    <nav class="pager" aria-label="भाग">
+    <nav class="pager" aria-label="भाग (नीचे)">
       {Array.from({ length: pages }, (_, k) => k + 1).map((k) => k === page ? <span class="cur">भाग {k}</span> : <a href={pageHref(k)}>भाग {k}</a>)}
     </nav>
   )}

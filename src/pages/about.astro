@@ -6,7 +6,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
   mainEntity: { '@type': 'Organization', name: SITE.nameEn, alternateName: SITE.name, url: SITE.url, sameAs: SITE.social.map((s) => s.href), founder: { '@type': 'Person', name: SITE.author.nameEn, url: SITE.url + SITE.author.url, sameAs: SITE.founderSameAs } } }];
 ---
 <Base title="हमारे बारे में: पहाड़ परीक्षा कौन चलाता है" description="पहाड़ परीक्षा उत्तराखंड की प्रतियोगी परीक्षाओं के लिए मुफ़्त हिंदी वेबसाइट है। जानिए इसे कौन चलाता है, सामग्री कैसे जाँची जाती है और गलती कैसे ठीक होती है।" schema={schema}>
-  <nav class="crumbs"><a href="/">होम</a> › हमारे बारे में</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › हमारे बारे में</nav>
   <h1>हमारे बारे में</h1>
   <p class="lead"><strong>{SITE.name}</strong> उत्तराखंड की सरकारी भर्ती परीक्षाओं (UKSSSC और UKPSC) की तैयारी के लिए एक <b>स्वतंत्र</b> हिंदी वेबसाइट है। साइट के सभी अध्याय, क्विज़, मॉक टेस्ट और करेंट अफेयर्स <b>मुफ़्त</b> हैं। इसका किसी आयोग या सरकारी विभाग से कोई संबंध नहीं है।</p>
 

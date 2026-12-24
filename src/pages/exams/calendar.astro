@@ -29,7 +29,7 @@ const schema = [
 ];
 ---
 <Base title={title} description={description} schema={schema}>
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › परीक्षा कैलेंडर</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › परीक्षा कैलेंडर</nav>
   <h1>UKSSSC और UKPSC परीक्षा कैलेंडर</h1>
   <p>उत्तराखंड की हर भर्ती की <b>आवेदन शुरू, अंतिम तिथि, सुधार और परीक्षा</b> की तिथियाँ एक जगह। नई भर्ती आते ही यह सूची अपने आप अपडेट होती है।</p>
 
@@ -99,6 +99,6 @@ const schema = [
   .k-exam time { color: #b91c1c; }
   .k-apply-end time { color: #c2410c; }
   .add { font-size: .82rem; margin-right: 12px; }
-  .past { opacity: .5; }
+  .past { filter: grayscale(1); }
   @media (max-width: 560px) { .ev li { grid-template-columns: 1fr; gap: 2px; } }
 </style>

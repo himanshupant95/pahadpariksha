@@ -27,7 +27,7 @@ const schema = [
 const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')).map((p) => Number(p.match(/mock-test-(\d+)/)![1])).sort((a, b) => a - b);
 ---
 <Base title="लोअर PCS 2026: उत्तराखंड खंड की तैयारी और पाठ्यक्रम" description="UKPSC लोअर PCS 2026: परीक्षा पैटर्न, तिथियाँ, उत्तराखंड की इकाइयाँ 5 से 10, और हर विषय का अध्याय, आधिकारिक स्रोतों और क्विज़ के साथ।" schema={schema}>
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › लोअर PCS 2026</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › लोअर PCS 2026</nav>
 
   <header class="xh">
     <div class="xh-in">
@@ -168,7 +168,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
   .cd.on { border: 2px solid #16a34a; box-shadow: 0 4px 14px rgba(22, 163, 74, .1); transition: transform .15s, box-shadow .15s; }
   .cd.on:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(22, 163, 74, .18); }
   .cd.on small { color: #15803d; }
-  .cd.on span { margin-top: auto; padding-top: 6px; font-size: .84rem; font-weight: 700; color: #16a34a; }
+  .cd.on span { margin-top: auto; padding-top: 6px; font-size: .84rem; font-weight: 700; color: #15803d; }
   .cd.soon { background: repeating-linear-gradient(135deg, var(--card), var(--card) 10px, #f8fafc 10px, #f8fafc 20px); opacity: .85; }
   .lead { color: var(--muted); max-width: 760px; }
   .card-x { margin: 10px 0 24px; padding: 18px; border-radius: 16px; background: linear-gradient(135deg, #eef2ff, #f0fdf4); border: 1px solid var(--line); }

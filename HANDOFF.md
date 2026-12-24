@@ -668,3 +668,4 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - District titles, descriptions and FAQ answer "कब बना" (GSC searches).
 - GSC "Not found": /hi/en and /960px- are strings Google guessed, not links on the site.
 - PageSpeed (mobile, 24 Dec, 9 page types): 99–100 performance, 100 for the rest. Store covers now have a 640px size (make it with every new cover), logo is WebP, geography hub thumbnails are 320px.
+- Accessibility: axe run over all 295 indexable pages, contrast and ARIA issues fixed. Text on white needs #64748b or darker (not #94a3b8), green text #15803d (not #16a34a), white text on orange needs #b45309.

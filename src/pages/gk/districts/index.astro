@@ -54,7 +54,7 @@ const schema = {
 <Base title="उत्तराखंड के 13 ज़िले: पूरी लिस्ट, मंडल और मुख्यालय (2026)" description="उत्तराखंड में 13 ज़िले हैं: गढ़वाल मंडल में 7, कुमाऊँ में 6। हर ज़िले का मुख्यालय, गठन वर्ष, क्षेत्रफल, जनसंख्या, सबसे बड़ा-छोटा ज़िला और क्विज़।">
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} slot="head" />
-  <nav class="crumbs"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › {SERIES.name}</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/gk/">उत्तराखंड GK</a> › {SERIES.name}</nav>
   <header class="sh">
     <p class="kick">{SERIES.name} शृंखला: {SERIES.tagline}</p>
     <h1>उत्तराखंड के 13 ज़िले और 2 मंडल <span>नाम, मुख्यालय, गठन वर्ष और हर ज़िले का पूरा पेज</span></h1>
@@ -75,7 +75,7 @@ const schema = {
 
   <div class="sh">
     <p>{SERIES.blurb}</p>
-    <div class="prog" aria-label={`${done} of 13 published`}><div style={`width:${(done / 13) * 100}%`}></div></div>
+    <div class="prog" role="img" aria-label={`${done} of 13 published`}><div style={`width:${(done / 13) * 100}%`}></div></div>
     <p class="pl">{done === 13 ? 'सभी 13 भाग प्रकाशित: शृंखला पूर्ण' : `${done} / 13 भाग प्रकाशित, हर नए भाग की सूचना होमपेज पर`}</p>
   </div>
 

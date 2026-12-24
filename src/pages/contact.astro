@@ -4,7 +4,7 @@ import ContactForm from '../components/ContactForm.astro';
 import { SITE } from '../data/site';
 ---
 <Base title="संपर्क करें: गलती बताएँ, सुझाव दें" description="पहाड़ परीक्षा से संपर्क करें: किसी तथ्य में गलती, नया टॉपिक, या सुझाव के लिए फ़ॉर्म भरें। स्रोत के साथ भेजी गई सूचना जल्दी जाँची जाती है।">
-  <nav class="crumbs"><a href="/">होम</a> › संपर्क</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › संपर्क</nav>
   <h1>संपर्क करें</h1>
   <p>किसी तथ्य में गलती दिखी, कोई नया टॉपिक चाहिए, या कोई सुझाव है? नीचे फ़ॉर्म भरें। संदेश सीधे साइट चलाने वाले <a href={SITE.author.url}>{SITE.author.name}</a> तक पहुँचता है।</p>
 
