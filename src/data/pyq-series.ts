@@ -1,4 +1,4 @@
-// PYQ Series: every Uttarakhand question from UKPSC papers in one subject-wise bank.
+// PYQ Series: every Uttarakhand question from UKPSC and UKSSSC papers in one subject-wise bank.
 // Sources: data/pyq/*.json (official keys), data/pyq-archive.json (older UKPSC papers 2002–2025; answers verified by us, explanations our own), (official answer keys) + data/upper-pcs-2026.ts (29 Nov 2026; UKPSC provisional key of 22 Dec 2026).
 import { PAPERS } from './pyq';
 import { QS } from './upper-pcs-2026';
@@ -35,7 +35,7 @@ const TAG2G: Record<string, GroupId> = {
 const ISO: Record<string, string> = {
   'uksssc-kanishth-sahayak-2026': '2026-12-20', 'upper-pcs-2026': '2026-11-29', 'hc-aro-2025': '2026-05-19', 'aps-2024-main': '2026-03-14', 'dso-2025': '2025-11-02',
   'sec-ro-2024-main': '2025-09-25', 'ag-ro-aro-2024': '2025-07-27', 'upper-pcs-2025-pre': '2025-06-29',
-  'acf-fro-2025': '2025-05-18', 'sec-ro-2024-pre': '2025-05-04', 'patwari-lekhpal-2022': '2023-02-12',
+  'acf-fro-2025': '2025-05-18', 'sec-ro-2024-pre': '2025-05-04', 'patwari-lekhpal-2022': '2023-02-12', 'uttarakhand-constable-2025': '2025-08-03', 'uttarakhand-constable-2022': '2022-12-18',
   'lower-pcs-2024-pre': '2025-05-11', 'ro-aro-accounts-2024': '2025-03-01', 'dsp-telecom-2024': '2024-12-18', 'vet-officer-2023': '2024-02-21',
   'agri-groupc-2023': '2024-01-07', 'ro-aro-2023-pre': '2023-12-17', 'eo-tri-2023': '2023-11-26', 'draftsman-2023': '2023-11-05',
   'jail-warders-2022': '2023-10-15', 'rakshak-2023': '2023-08-06', 'deo-2023': '2023-06-07', 'forest-guard-2022': '2023-04-09',

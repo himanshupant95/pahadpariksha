@@ -38,6 +38,9 @@ const faq = [
 
   {p.slug === 'patwari-lekhpal-2022' && <p><a class="btn" href="/mock-test/patwari-lekhpal-2022-paper/">पूरा पेपर टाइमर के साथ दें: 94 प्रश्न, हिंदी और सामान्य अध्ययन सहित</a></p>}
 
+  {p.slug === 'uttarakhand-constable-2025' && <p><a class="btn" href="/mock-test/uttarakhand-constable-2025-paper/">पूरा पेपर टाइमर के साथ दें: 92 प्रश्न, सामान्य अध्ययन, तर्कशक्ति और हिंदी सहित</a></p>}
+  {p.slug === 'uttarakhand-constable-2022' && <p><a class="btn" href="/mock-test/uttarakhand-constable-2022-paper/">पूरा पेपर टाइमर के साथ दें: 95 प्रश्न, हिंदी और सामान्य अध्ययन सहित</a></p>}
+
   <p class="chips">{topics.map((t) => <span>{t} ({p.questions.filter((q) => q.t === t).length})</span>)}</p>
   <p class="small">पहले ख़ुद उत्तर सोचें, फिर "उत्तर देखें" पर क्लिक करें।</p>
 
@@ -88,7 +91,7 @@ const faq = [
   .st { list-style: none; margin: 6px 0; padding: 8px 12px; background: #f8fafc; border-left: 3px solid #86efac; border-radius: 8px; }
   .st li { margin: 4px 0; }
   table.mt { margin: 6px 0 8px; font-size: .95rem; }
-  table.mt th { background: #f0fdf4; }
+  table.mt th { background: #f0fdf4; color: var(--ink); }
   .opts { margin: 4px 0 8px 1.2em; padding: 0; }
   .opts li { margin: 2px 0; }
   details summary { cursor: pointer; color: #166534; font-weight: 600; }

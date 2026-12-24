@@ -8,7 +8,7 @@ interface MQ { u: string; q: string; st: string[]; options: string[]; answer: nu
 interface Props { slug: string; questions: MQ[] }
 const { slug, questions } = Astro.props;
 const S = MOCK_SETS.find((x) => x.slug === slug)!;
-const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन' };
+const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन', tark: 'तर्कशक्ति और गणित' };
 const MINUTES = S.minutes;
 const total = questions.length;
 const byUnit = Object.keys(UNITS).map((u) => ({ u, name: UNITS[u], n: questions.filter((q) => q.u === u).length })).filter((b) => b.n);
@@ -18,13 +18,13 @@ const faq = [
   { q: 'क्या यह मॉक टेस्ट मुफ़्त है?', a: 'हाँ, पूरी तरह मुफ़्त। न लॉगिन चाहिए, न पंजीकरण। आपके उत्तर केवल आपके फ़ोन या कंप्यूटर में रहते हैं।' },
   { q: 'ग़लत उत्तर पर कितने अंक कटते हैं?', a: 'हर सही उत्तर पर 1 अंक मिलता है और हर ग़लत उत्तर पर ¼ अंक कटता है। छोड़े गए प्रश्न पर कुछ नहीं कटता।' },
   ...S.faq,
-  { q: 'क्या ये पिछले वर्षों के प्रश्न हैं?', a: S.real ?? 'नहीं। ये पहाड़ परीक्षा के अध्यायों से चुने गए अभ्यास प्रश्न हैं। असली पिछले प्रश्न आधिकारिक कुंजी के साथ पिछले प्रश्नपत्र पेज पर हैं।' },
+  { q: 'क्या ये पिछले वर्षों के प्रश्न हैं?', a: S.real ?? S.origin ?? 'नहीं। ये पहाड़ परीक्षा के अध्यायों से चुने गए अभ्यास प्रश्न हैं। असली पिछले प्रश्न आधिकारिक कुंजी के साथ पिछले प्रश्नपत्र पेज पर हैं।' },
 ];
 ---
 <Article
   title={S.title}
   description={S.desc}
-  published="2026-12-17"
+  published={S.date ?? '2026-12-17'}
   breadcrumbs={[{ name: 'मॉक टेस्ट', href: '/mock-test/' }]}
   faq={faq}
 >
@@ -46,7 +46,7 @@ const faq = [
       <li>शुरू करते ही {MINUTES} मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
       <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
       <li>जमा करने के बाद आपको कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या, अध्याय के लिंक के साथ मिलेगी।</li>
-      {S.real ? <li>ये आयोग के असली प्रश्न हैं, उत्तर आयोग की अंतिम उत्तर कुंजी से।</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
+      {S.real ? <li>ये आयोग के असली प्रश्न हैं, उत्तर आयोग की अंतिम उत्तर कुंजी से।</li> : S.origin ? <li>{S.origin}</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
     </ul>
     <div id="mt-resume-wrap" class="mt-resume" hidden><p id="mt-resume-text">आपका पिछला टेस्ट अधूरा है।</p><button type="button" class="mt-btn" id="mt-resume">पिछला टेस्ट जारी रखें</button></div>
     <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू करें</button>
@@ -59,8 +59,8 @@ const faq = [
       <li class="mt-q" id={`q${i + 1}`} data-i={i}>
         <p class="mt-qh"><span class="mt-no">प्रश्न {i + 1}</span><span class="mt-unit">{UNITS[q.u]}</span></p>
         <p class="mt-text">{q.q}</p>
-        {q.st.length > 0 && <ol class="mt-st">{q.st.map((s) => <li>{s}</li>)}</ol>}
-        {q.st.length > 0 && <p class="mt-ask">{q.q.includes('कालक्रम') ? 'नीचे दिए कूट से सही क्रम चुनिए:' : 'ऊपर दिए कथनों के आधार पर सही विकल्प चुनिए:'}</p>}
+        {q.st.length > 0 && <ol class:list={['mt-st', q.q.includes('सुमेलित कीजिए') && 'match']}>{q.st.map((s) => <li>{s}</li>)}</ol>}
+        {q.st.length > 0 && <p class="mt-ask">{q.q.includes('सुमेलित') ? 'नीचे दिए कूट से सही मिलान चुनिए:' : q.q.includes('कालक्रम') ? 'नीचे दिए कूट से सही क्रम चुनिए:' : 'ऊपर दिए कथनों के आधार पर सही विकल्प चुनिए:'}</p>}
         <div class="mt-opts" role="radiogroup" aria-label={`प्रश्न ${i + 1} के विकल्प`}>
           {q.options.map((o, k) => (
             <label class="mt-opt"><input type="radio" name={`q${i}`} value={String(k)} /><span class="mt-l">{letters[k]}</span><span class="mt-o">{o}</span></label>
@@ -132,6 +132,7 @@ const faq = [
   .mt-text { margin: 0 0 8px; font-weight: 600; line-height: 1.6; }
   .mt-st { margin: 0 0 6px; padding-left: 1.6em; }
   .mt-st li { margin: 3px 0; }
+  .mt-st.match { list-style: none; padding-left: 0; }
   .mt-ask { margin: 4px 0 8px; font-size: .92rem; color: var(--muted); }
   .mt-opts { display: grid; gap: 8px; }
   .mt-opt { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; cursor: pointer; line-height: 1.5; min-height: 44px; }
