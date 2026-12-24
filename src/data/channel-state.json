@@ -37,7 +37,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 19,
+  "no": 20,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -224,9 +224,19 @@
    "uksssc-kanishth-sahayak-2026#62",
    "uksssc-kanishth-sahayak-2026#64",
    "uksssc-kanishth-sahayak-2026#66",
-   "uksssc-kanishth-sahayak-2026#68"
+   "uksssc-kanishth-sahayak-2026#68",
+   "uksssc-kanishth-sahayak-2026#71",
+   "uksssc-kanishth-sahayak-2026#73",
+   "uksssc-kanishth-sahayak-2026#76",
+   "uksssc-kanishth-sahayak-2026#77",
+   "uksssc-kanishth-sahayak-2026#81",
+   "uksssc-kanishth-sahayak-2026#83",
+   "uksssc-kanishth-sahayak-2026#84",
+   "uksssc-kanishth-sahayak-2026#85",
+   "uksssc-kanishth-sahayak-2026#87",
+   "uksssc-kanishth-sahayak-2026#89"
   ],
-  "done": "2026-12-23"
+  "done": "2026-12-24"
  },
  "monthlyPdf": [
   "2026-11"
