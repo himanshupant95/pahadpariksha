@@ -672,3 +672,6 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 
 ### 24 Dec 2026: exam page hero photos
 SI, constable, snatak-star and RO/ARO heroes use `src/components/HeroPhoto.astro` + `public/images/exam-hero/` (built by `scripts/exam-hero/build.py <folder>`). Photos are AI-generated (Canva design DAHepTlm_II), fictional people, no emblems; keep the AI label on the hero. Built from the 1920x1080 JPG export (files named si, constable, group-c, ro-aro).
+
+### 24 Dec 2026: official-source cross-check
+All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov.in (PDFs read in the browser). Adverts 84, 85, 87, UKPSC calendar (letter 128) and both answer-key objection windows matched. Added: Advt 79 exam 17 Jan 2027 (notice 2091), Advt 86 corrections 11-13 Jan and exam 2 May 2027, UKSSSC exam table on /exams/ (`SSSC_EXAMS`), `CONFIRMED` dates in calendar.ts (add a UKPSC date there when its admit card is out). Still open at the commission: new date for Advt 80, any date for Advt 81, syllabus for 84 and 85.

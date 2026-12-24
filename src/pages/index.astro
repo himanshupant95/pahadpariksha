@@ -42,6 +42,7 @@ const MILESTONES: [string, string, string?][] = [
   // last dates of every open application (exam-dates.json for exams with a page here, the portal scrape for the rest)
   ...['84', '85', '87'].filter((a) => phase(a) === 'open').map((a): [string, string, string?] => [examDates(a).apply_end!, `${examDates(a).name}: आवेदन की अंतिम तिथि`, a === '87' ? '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/' : examDates(a).page]),
   ...calendarEvents().filter((e) => e.kind === 'apply-end' && !/^uksssc-(84|85|87)-end$/.test(e.id)).map((e): [string, string, string?] => [e.date, e.title.replace(/^UKSSSC विज्ञापन \d+: /, '').replace(', अंतिम तिथि', ': आवेदन की अंतिम तिथि'), e.href ?? '/notices/#open']),
+  ...calendarEvents().filter((e) => /^uksssc-(79|86)-exam$/.test(e.id)).map((e): [string, string, string?] => [e.date, e.title.replace(/ \(विज्ञापन[^)]*\)/, ''), e.href]),
   ...UKPSC_CAL.map(([iso, , e]): [string, string, string?] => [iso, e.replace(/^सम्मिलित राज्य सिविल या अवर अधीनस्थ सेवा \(लोअर PCS\)/, 'लोअर PCS').replace(/^सम्मिलित राज्य सिविल या प्रवर अधीनस्थ सेवा \(अपर PCS\)/, 'अपर PCS'), e.includes('लोअर PCS') ? '/exams/lower-pcs-2026/' : undefined]),
 ];
 const ahead = MILESTONES.filter(([iso]) => iso >= todayISO).sort((a, b) => a[0].localeCompare(b[0])).slice(0, 7);

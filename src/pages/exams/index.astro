@@ -12,6 +12,15 @@ const gradTotal = GRAD_POSTS.reduce((a, p) => a + p[2], 0);
 const conTotal = CONSTABLE_POSTS.reduce((a, p) => a + p[2], 0);
 const sssc = ['कनिष्ठ सहायक / आशुलिपिक (JA/Steno)', 'पटवारी / लेखपाल', 'ग्राम विकास अधिकारी (VDO) / ग्राम पंचायत विकास अधिकारी (VPDO)', 'वन आरक्षी (Forest Guard)', 'पुलिस आरक्षी (कांस्टेबल) / उपनिरीक्षक'];
 const psc = ['सम्मिलित राज्य (सिविल) प्रवर अधीनस्थ सेवा (Upper PCS)', 'सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा (Lower PCS)', 'राजस्व उप निरीक्षक (Revenue Inspector)', 'समीक्षा अधिकारी / सहायक समीक्षा अधिकारी (RO/ARO)', 'सहायक वन संरक्षक / वन क्षेत्राधिकारी (ACF/FRO)', 'सहायक अध्यापक (LT) / प्रवक्ता'];
+// UKSSSC written exams still ahead, read from the official notices (24 Dec 2026)
+const SSSC_EXAMS: [string, string, string, string, string][] = [
+  ['2027-01-17', '17 जनवरी 2027 (रवि)', 'लेखाकार, सहायक लेखाकार, कार्यालय सहायक तृतीय (विज्ञापन 79, 379 पद)', 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203979874631.pdf', 'तय'],
+  ['2027-04-04', '4 अप्रैल 2027 (रवि)', 'पुलिस कांस्टेबल और वर्दीधारी सिपाही (विज्ञापन 84)', '/exams/uttarakhand-police-constable/', 'संभावित'],
+  ['2027-04-18', '18 अप्रैल 2027 (रवि)', 'पुलिस SI और वर्दीधारी उप निरीक्षक (विज्ञापन 85)', '/exams/uttarakhand-police-si/', 'संभावित'],
+  ['2027-05-02', '2 मई 2027 (रवि)', 'प्रारूपकार, सर्वेयर, मानचित्रकार (विज्ञापन 86, 186 पद)', 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf', 'संभावित'],
+  ['2027-05-23', '23 मई 2027 (रवि)', 'स्नातक स्तरीय: पटवारी, VPDO, सुपरवाइज़र (विज्ञापन 87)', '/exams/uksssc-snatak-star-2026/', 'संभावित'],
+  ['', 'नई तिथि बाकी', 'कनिष्ठ सहायक, कंप्यूटर सहायक (विज्ञापन 80, 553 पद)', '/exams/uksssc-kanishth-sahayak-2026/', 'स्थगित'],
+];
 ---
 <Base title="UKSSSC और UKPSC परीक्षाएँ: लोअर PCS, कांस्टेबल, पुलिस SI" description="उत्तराखंड की भर्ती परीक्षाएँ: UKPSC लोअर PCS 2026, UKSSSC पुलिस कांस्टेबल, पुलिस SI और स्नातक स्तर 2026 की तैयारी, पैटर्न, तिथियाँ।">
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › परीक्षाएँ</nav>
@@ -61,6 +70,13 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
     <li><a href="/answer-key/uksssc-junior-assistant-answer-key-2026/"><b>कनिष्ठ सहायक 2026 उत्तर कुंजी</b><small>आयोग की औपबंधिक कुंजी (22 दिसंबर), सभी 140 प्रश्न और स्कोर</small></a></li>
     <li><a href="/exams/uksssc-kanishth-sahayak-2026/"><b>कनिष्ठ सहायक 2026</b><small>{ja78Over ? 'विज्ञापन 78 की परीक्षा 20 दिसंबर को हुई' : 'विज्ञापन 78 की परीक्षा 20 दिसंबर को'}, विज्ञापन 80 स्थगित</small></a></li>
   </ul>
+
+  <h2 id="uksssc-tithiyan">UKSSSC की आने वाली परीक्षाएँ</h2>
+  <p>आयोग के विज्ञापनों और सूचनाओं से, 24 दिसंबर 2026 को जाँचा।</p>
+  <div class="table-wrap"><table class="cal keep">
+    <thead><tr><th>तिथि</th><th>परीक्षा</th></tr></thead>
+    <tbody>{SSSC_EXAMS.map(([iso, d, e, href, st]) => <tr class={iso && iso < todayISO ? 'past' : iso === todayISO ? 'today' : undefined}><td><b>{d}</b><br /><small>{st}</small></td><td><a href={href}>{e}</a></td></tr>)}</tbody>
+  </table></div>
 
   <h2 id="ukpsc-calendar">UKPSC परीक्षा कैलेंडर 2026-27</h2>
   <p>आयोग का अद्यतन कैलेंडर (पत्रांक 128/2026-27, हरिद्वार, 23 नवंबर 2026)। सभी तिथियाँ <b>संभावित</b> हैं; आयोग इनमें बदलाव कर सकता है। <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">मूल PDF देखें</a>।</p>

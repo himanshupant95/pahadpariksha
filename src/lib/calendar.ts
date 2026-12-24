@@ -27,12 +27,17 @@ const advtNo = (s: string) => (s.match(/(\d{2,3})\s*\//) || [])[1] || '';
 const MANUAL: (CalEvent & { advt?: string })[] = [
   { id: 'uksssc-87-start', advt: '87', date: '2026-12-11', title: 'UKSSSC स्नातक स्तरीय 2026: ऑनलाइन आवेदन शुरू', kind: 'other', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', official: 'https://ukssscrecruitment.in/' },
   { id: 'uksssc-87-end', advt: '87', date: '2027-01-10', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन की अंतिम तिथि', kind: 'apply-end', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/', official: 'https://ukssscrecruitment.in/' },
-  { id: 'uksssc-87-corr', advt: '87', date: '2027-01-13', end: '2027-01-15', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन में सुधार (विज्ञापन के अनुसार)', kind: 'correction', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/', tentative: true },
+  { id: 'uksssc-87-corr', advt: '87', date: '2027-01-13', end: '2027-01-15', title: 'UKSSSC स्नातक स्तरीय 2026: आवेदन में सुधार', kind: 'correction', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/' },
   { id: 'uksssc-87-exam', advt: '87', date: '2027-05-23', title: 'UKSSSC स्नातक स्तरीय 2026: लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/uksssc-snatak-star-2026/', tentative: true },
   { id: 'uksssc-84-corr', advt: '84', date: '2026-12-31', end: '2027-01-02', title: 'उत्तराखंड पुलिस कांस्टेबल 2026: आवेदन में सुधार', kind: 'correction', source: 'UKSSSC', href: '/exams/uttarakhand-police-constable/' },
   { id: 'uksssc-84-exam', advt: '84', date: '2027-04-04', title: 'उत्तराखंड पुलिस कांस्टेबल 2026: लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/uttarakhand-police-constable/', tentative: true },
   { id: 'uksssc-85-corr', advt: '85', date: '2027-01-04', end: '2027-01-06', title: 'उत्तराखंड पुलिस SI 2026: आवेदन में सुधार', kind: 'correction', source: 'UKSSSC', href: '/exams/uttarakhand-police-si/' },
   { id: 'uksssc-85-exam', advt: '85', date: '2027-04-18', title: 'उत्तराखंड पुलिस SI 2026: लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/uttarakhand-police-si/', tentative: true },
+  // Advt 79: notice 2091 (3 Dec 2026). Advt 86: advertisement of 30 Nov 2026, page 1. Both read on 24 Dec 2026.
+  { id: 'uksssc-79-exam', advt: '79', date: '2027-01-17', title: 'UKSSSC लेखाकार, सहायक लेखाकार, कार्यालय सहायक तृतीय (विज्ञापन 79, 379 पद): लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/#uksssc-tithiyan', official: 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203979874631.pdf' },
+  { id: 'uksssc-86-corr', advt: '86', date: '2027-01-11', end: '2027-01-13', title: 'UKSSSC प्रारूपकार, सर्वेयर, मानचित्रकार (विज्ञापन 86): आवेदन में सुधार', kind: 'correction', source: 'UKSSSC', href: '/exams/#uksssc-tithiyan', official: 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf' },
+  { id: 'uksssc-86-exam', advt: '86', date: '2027-05-02', title: 'UKSSSC प्रारूपकार, सर्वेयर, मानचित्रकार (विज्ञापन 86, 186 पद): लिखित परीक्षा', kind: 'exam', source: 'UKSSSC', href: '/exams/#uksssc-tithiyan', official: 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf', tentative: true },
+  { id: 'ukpsc-ap21-interview', date: '2027-01-12', title: 'UKPSC असिस्टेंट प्रोफ़ेसर (राजकीय महाविद्यालय) चयन 2021: साक्षात्कार, सुबह 10 बजे', kind: 'other', source: 'UKPSC', href: '/notices/', official: 'https://psc.uk.gov.in/public/uploads/interview/836327322.pdf' },
   { id: 'ukpsc-lpcs-ph', date: '2026-12-13', end: '2026-12-18', title: 'लोअर PCS 2026: दिव्यांग SD/SI उपश्रेणी के लिए ऑनलाइन आवेदन', kind: 'other', source: 'UKPSC', href: '/exams/lower-pcs-2026/', official: 'https://psc.uk.gov.in/public/uploads/recruitment/1694144536.pdf' },
   { id: 'uksssc-78-admit', advt: '78', date: '2026-12-14', title: 'HC कनिष्ठ सहायक/आशुलिपिक ग्रेड-1 (सिविल/कुटुंब न्यायालय): प्रवेश पत्र जारी', kind: 'other', source: 'UKSSSC', href: '/notices/', official: 'https://sssc.uk.gov.in/' },
   { id: 'uksssc-78-exam', advt: '78', date: '2026-12-20', title: 'HC कनिष्ठ सहायक/आशुलिपिक ग्रेड-1 (सिविल/कुटुंब न्यायालय): लिखित परीक्षा, सुबह 11 से 1:30', kind: 'exam', source: 'UKSSSC', href: '/notices/', official: 'https://sssc.uk.gov.in/' },
@@ -43,6 +48,9 @@ const MANUAL: (CalEvent & { advt?: string })[] = [
   { id: 'ukpsc-upcs26-objection', date: '2026-12-23', end: '2026-12-29', title: 'अपर PCS 2026 प्रारंभिक: औपबंधिक उत्तर कुंजी पर आपत्ति', kind: 'other', source: 'UKPSC', href: '/exams/upper-pcs-2026-prelims-analysis/', official: 'https://psc.uk.gov.in/public/uploads/answerkey/1119934112.pdf' },
   { id: 'ukpsc-lpcs-corr', date: '2026-12-03', end: '2026-12-12', title: 'लोअर PCS 2026: आवेदन में सुधार (एक बार)', kind: 'correction', source: 'UKPSC', href: '/exams/lower-pcs-2026/' },
 ];
+
+// UKPSC calendar rows whose date is fixed by an admit-card notice (or already held): add the date when the admit card is out
+const CONFIRMED = new Set(['2026-11-29', '2026-12-06', '2026-12-27', '2027-01-06']);
 
 const short = (t: string) => t.replace(/\s*के रिक्त पदों पर चयन हेतु\s*$/, '').replace(/\s+/g, ' ').trim();
 const clip = (t: string, n = 70) => (t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t);
@@ -79,7 +87,7 @@ export function calendarEvents(): CalEvent[] {
     if (range) { const [y, m] = iso.split('-'); end = `${y}-${m}-${String(Number(range[2])).padStart(2, '0')}`; }
     const span = disp.match(/^\d+\s+\S+\s*[:–-]\s*(\d+)\s+(\S+)\s+(\d{4})/); // "26 जून: 1 जुलाई 2027"
     if (!range && span) { const mi = HI_MONTHS.indexOf(span[2]); if (mi >= 0) end = `${span[3]}-${String(mi + 1).padStart(2, '0')}-${span[1].padStart(2, '0')}`; }
-    add({ id: `ukpsc-${iso}-${t.slice(0, 12)}`, date: iso, end, title: `UKPSC: ${t}`, kind: 'exam', source: 'UKPSC', href: t.startsWith('लोअर PCS') ? '/exams/lower-pcs-2026/' : t.includes('(RO/ARO) 2026') ? '/exams/ukpsc-ro-aro-2026/' : '/exams/#ukpsc-calendar', tentative: !(iso === '2026-12-27' && t.startsWith('लोअर PCS')) });
+    add({ id: `ukpsc-${iso}-${t.slice(0, 12)}`, date: iso, end, title: `UKPSC: ${t}`, kind: 'exam', source: 'UKPSC', href: t.startsWith('लोअर PCS') ? '/exams/lower-pcs-2026/' : t.includes('(RO/ARO) 2026') ? '/exams/ukpsc-ro-aro-2026/' : '/exams/#ukpsc-calendar', tentative: !CONFIRMED.has(iso) });
   }
   return out.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
 }
