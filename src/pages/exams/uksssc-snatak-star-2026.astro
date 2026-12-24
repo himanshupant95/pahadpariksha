@@ -3,6 +3,7 @@ import BuyPdf from '../../components/BuyPdf.astro';
 import { PYQ_BOOK } from '../../data/store';
 import { phase, examDates, statusLine, hiDate, hiRange, today } from '../../lib/phase';
 import Base from '../../layouts/Base.astro';
+import HeroPhoto from '../../components/HeroPhoto.astro';
 import { GRAD_POSTS, LSS_UNITS } from '../../data/exams';
 import { HCHAPTERS, hHref } from '../../data/hindi';
 
@@ -41,7 +42,8 @@ const schema = [
 <Base title={title} description={`UKSSSC विज्ञापन 87/2026: ${total} स्नातक स्तरीय पद, परीक्षा 23 मई 2027 (संभावित)। पद, वेतन, आयु, योग्यता, परीक्षा पैटर्न और उत्तराखंड GK की पूरी तैयारी।`} schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKSSSC स्नातक स्तरीय 2026</nav>
 
-  <header class="ph">
+  <header class="ph photo" style="--hc:#0c2b2c">
+    <HeroPhoto name="group-c" alt="ग्राम पंचायत विकास अधिकारी और पटवारी पहाड़ी गाँव में बुज़ुर्ग महिला से बात करते हुए" />
     <div class="ph-l">
       <p class="pk">UKSSSC · विज्ञापन 87/उ0अ0से0च0आ0/2026 · 1 दिसंबर 2026</p>
       <h1>UKSSSC स्नातक स्तरीय भर्ती 2026 <span>पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र, सहायक समीक्षा अधिकारी और अन्य समूह "ग" पद</span></h1>
@@ -52,9 +54,7 @@ const schema = [
         <div><b>100</b><small>अंक · 2 घंटे · ¼ ऋणात्मक</small></div>
       </div>
     </div>
-    <div class="ring" style={`--p:${pct}`} aria-label={`${live} of ${cards.length} Uttarakhand topics available`}>
-      <div><b>{live}/{cards.length}</b><small>उत्तराखंड टॉपिक तैयार</small></div>
-    </div>
+    <p class="ph-t">✓ उत्तराखंड के {live}/{cards.length} टॉपिक तैयार</p>
   </header>
 
   {open ? <div class="pp-alert ok" role="status"><b>आवेदन चालू:</b> विज्ञापन 87 का ऑनलाइन फ़ॉर्म आयोग के पोर्टल <a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">ukssscrecruitment.in</a> पर खुल गया है (15 दिसंबर 2026 को जाँचा)। अंतिम तिथि <b>{hiDate(gd.apply_end!)}</b>, सुधार 13 से 15 जनवरी। हर विज्ञापन के लिए नया पंजीकरण करना होता है, पुराना पंजीकरण काम नहीं आएगा। फ़ॉर्म केवल आयोग की वेबसाइट से भरें।</div> : <div class="pp-alert" role="status"><b>{statusLine('87')}।</b> विज्ञापन 87 के ऑनलाइन आवेदन की अंतिम तिथि {hiDate(gd.apply_end!)} थी। {today <= gd.corr_end! ? `फ़ॉर्म में सुधार ${hiRange(gd.corr_start!, gd.corr_end!)} तक आयोग के पोर्टल पर। ` : ''}लिखित परीक्षा की संभावित तिथि {hiDate(gd.exam!)} है।</div>}
@@ -180,10 +180,6 @@ const schema = [
   .pstat div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 14px; padding: 10px 12px; }
   .pstat b { display: block; font-size: 1.2rem; color: #fde68a; }
   .pstat small { color: #ccfbf1; font-size: .8rem; }
-  .ring { --p: 0; width: 132px; height: 132px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(#fde68a calc(var(--p) * 1%), rgba(255,255,255,.18) 0); flex: none; }
-  .ring > div { width: 104px; height: 104px; border-radius: 50%; background: #134e4a; display: grid; place-content: center; text-align: center; }
-  .ring b { font-size: 1.6rem; line-height: 1; }
-  .ring small { font-size: .7rem; color: #ccfbf1; margin-top: 4px; padding: 0 8px; }
   .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
   .jump a { padding: 6px 14px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); font-weight: 700; font-size: .88rem; text-decoration: none; color: #0f766e; }
   .jump a:hover { border-color: #0f766e; }

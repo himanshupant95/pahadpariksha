@@ -1,6 +1,7 @@
 ---
 import { PYQ_BOOK } from '../../data/store';
 import Base from '../../layouts/Base.astro';
+import HeroPhoto from '../../components/HeroPhoto.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
 import BuyPdf from '../../components/BuyPdf.astro';
 import { SI_POSTS } from '../../data/exams';
@@ -58,7 +59,8 @@ const schema = [
 <Base title={open ? 'उत्तराखंड SI भर्ती 2026: फ़ॉर्म 31 दिसंबर तक, परीक्षा तिथि' : 'उत्तराखंड SI भर्ती 2026: परीक्षा तिथि, फ़िज़िकल, सिलेबस'} description={open ? 'Uttarakhand SI Bharti 2026: फ़ॉर्म की अंतिम तिथि 31 दिसंबर, परीक्षा 18 अप्रैल 2027 (संभावित), 200 पद। फ़िज़िकल, सिलेबस, योग्यता, आयु और आवेदन लिंक।' : 'Uttarakhand SI Bharti 2026: लिखित परीक्षा 18 अप्रैल 2027 (संभावित), 200 पद। फ़िज़िकल, सिलेबस, एडमिट कार्ड, योग्यता, आयु और परीक्षा पैटर्न।'} schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › उत्तराखंड पुलिस SI 2026</nav>
 
-  <header class="ph">
+  <header class="ph photo" style="--hc:#0b1630">
+    <HeroPhoto name="si" alt="उत्तराखंड पुलिस SI: ख़ाकी वर्दी में पुरुष और महिला उप निरीक्षक, पीछे देवदार और पहाड़" />
     <p class="pk">UKSSSC · विज्ञापन 85/उ0अ0से0च0आ0/2026 · 25 नवंबर 2026</p>
     <h1>उत्तराखंड पुलिस SI भर्ती 2026 <span>उप निरीक्षक, प्लाटून कमांडर और समकक्ष समूह "ग" पद</span></h1>
     <div class="pstat">

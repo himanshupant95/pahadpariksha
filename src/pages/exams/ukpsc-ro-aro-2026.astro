@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import HeroPhoto from '../../components/HeroPhoto.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
 import BuyPdf from '../../components/BuyPdf.astro';
 import { UKPSC_CAL_URL } from '../../data/exams';
@@ -37,7 +38,8 @@ const schema = [
 <Base title="UKPSC RO/ARO 2026: परीक्षा तिथि, पैटर्न, कट-ऑफ़ और पेपर" description="उत्तराखंड समीक्षा अधिकारी (RO/ARO) 2026: प्रारंभिक परीक्षा 30 मई 2027 (संभावित)। विज्ञापन की स्थिति, 2023 का पैटर्न और कट-ऑफ़, 8 असली पेपर।" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKPSC RO/ARO 2026</nav>
 
-  <header class="ph">
+  <header class="ph photo" style="--hc:#2a1140">
+    <HeroPhoto name="ro-aro" alt="समीक्षा अधिकारी दफ़्तर में फ़ाइल देखती हुई, पीछे सहायक समीक्षा अधिकारी" />
     <p class="pk">UKPSC · जाँच: 24 दिसंबर 2026</p>
     <h1>UKPSC RO/ARO 2026 <span>समीक्षा अधिकारी और सहायक समीक्षा अधिकारी, उत्तराखंड</span></h1>
     <div class="pstat">

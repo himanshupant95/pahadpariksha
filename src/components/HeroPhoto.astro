@@ -1,0 +1,30 @@
+---
+// Photo behind an exam page hero (.ph). Files: scripts/exam-hero/build.py. --hc = the dark colour the photo fades into.
+interface Props { name: 'si' | 'constable' | 'group-c' | 'ro-aro'; alt: string }
+const { name, alt } = Astro.props; const b = `/images/exam-hero/${name}`;
+---
+<picture class="hp">
+  <source media="(max-width: 700px)" srcset={`${b}-m.webp`} width="760" height="737" />
+  <img src={`${b}-900.webp`} srcset={`${b}-900.webp 900w, ${b}-1600.webp 1600w`} sizes="(max-width: 1000px) 100vw, 960px" width="1600" height="900" alt={alt} fetchpriority="high" decoding="async" />
+</picture>
+<small class="hp-c">चित्र AI से बना है, लोग काल्पनिक हैं</small>
+<style is:global>
+  header.ph.photo.photo { position: relative; isolation: isolate; overflow: hidden; display: block; background: var(--hc); padding: 34px 28px 30px; min-height: 400px; }
+  header.ph.photo.photo .hp { position: absolute; inset: 0; z-index: -2; }
+  header.ph.photo.photo .hp img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 25%; display: block; }
+  header.ph.photo.photo::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--hc) 0%, color-mix(in srgb, var(--hc) 88%, transparent) 38%, transparent 68%), linear-gradient(0deg, color-mix(in srgb, var(--hc) 60%, transparent), transparent 34%); }
+  header.ph.photo.photo > :is(.pk, h1, .pstat, .ph-l, .ph-t) { max-width: 57%; }
+  header.ph.photo.photo .pstat div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  header.ph.photo.photo h1 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); text-shadow: 0 2px 14px rgba(0, 0, 0, .55); }
+  header.ph.photo.photo .pstat { grid-template-columns: 1fr 1fr; }
+  header.ph.photo.photo .pstat div { background: color-mix(in srgb, var(--hc) 72%, transparent); border-color: rgba(255, 255, 255, .28); }
+  header.ph.photo.photo .ph-t { margin: 12px 0 0; font-weight: 700; font-size: .92rem; color: #fff; }
+  .hp-c { position: absolute; right: 12px; bottom: 8px; font-size: .68rem; color: #fff; background: rgba(0, 0, 0, .55); border-radius: 6px; padding: 1px 7px; }
+  @media (max-width: 700px) {
+    header.ph.photo.photo { padding: 236px 16px 34px; min-height: 0; }
+    header.ph.photo.photo .hp { inset: 0 0 auto; height: 300px; } header.ph.photo.photo .hp img { object-position: 50% 12%; }
+    header.ph.photo.photo::after { inset: 0 0 auto; height: 301px; background: linear-gradient(0deg, var(--hc) 2%, color-mix(in srgb, var(--hc) 78%, transparent) 26%, transparent 62%); }
+    header.ph.photo.photo > :is(.pk, h1, .pstat, .ph-l, .ph-t) { max-width: none; }
+    header.ph.photo.photo .pstat b { font-size: 1.1rem; }
+  }
+</style>

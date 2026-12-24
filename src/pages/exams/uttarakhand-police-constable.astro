@@ -1,6 +1,7 @@
 ---
 import { PYQ_BOOK } from '../../data/store';
 import Base from '../../layouts/Base.astro';
+import HeroPhoto from '../../components/HeroPhoto.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
 import BuyPdf from '../../components/BuyPdf.astro';
 import { CONSTABLE_POSTS } from '../../data/exams';
@@ -58,7 +59,8 @@ const schema = [
 <Base title={`उत्तराखंड पुलिस कांस्टेबल भर्ती 2026: ${total} पद, फ़िज़िकल, आयु`} description={`Uttarakhand Police Constable 2026 (UKSSSC विज्ञापन 84): ${total} पद, ${open ? 'आवेदन 8–30 दिसंबर 2026' : 'परीक्षा 4 अप्रैल 2027 (अनंतिम)'}, नोटिफिकेशन PDF, लंबाई, दौड़ और फ़िज़िकल के अंक, आयु, योग्यता, परीक्षा पैटर्न।`} schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › उत्तराखंड पुलिस कांस्टेबल 2026</nav>
 
-  <header class="ph">
+  <header class="ph photo" style="--hc:#1c0f08">
+    <HeroPhoto name="constable" alt="पुलिस कांस्टेबल: ख़ाकी वर्दी में सिपाही, पीछे मैदान में दौड़ का अभ्यास" />
     <p class="pk">UKSSSC · विज्ञापन 84/उ0अ0से0च0आ0/2026 · 17 नवंबर 2026</p>
     <h1>उत्तराखंड पुलिस कांस्टेबल भर्ती 2026 <span>वर्दीधारी सिपाही: पुलिस, PAC/IRB, फ़ायरमैन, वन आरक्षी, बंदीरक्षक और अन्य</span></h1>
     <div class="pstat">
