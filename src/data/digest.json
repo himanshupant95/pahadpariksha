@@ -2069,9 +2069,144 @@
   "38f5379b7fe8",
   "cf03d6dc9edb",
   "51bb0b392182",
-  "f76a1ee9327e"
+  "f76a1ee9327e",
+  "de91e1812ea5",
+  "71a1356a5332",
+  "f0f886ade83d",
+  "bb37d104310d",
+  "135c676c530a",
+  "64b6b256b43b",
+  "75daba06ade2",
+  "f7f5ca1f2871",
+  "e16df945fe84",
+  "20a2bfca17b2",
+  "6167b847f1aa",
+  "fbc47d76055b",
+  "073efbc960bc",
+  "b98e8590cb5e",
+  "21bc9c3b3b12",
+  "c268ef2ccbb8",
+  "a949b2d77a68",
+  "e688eb28206c",
+  "84d7aef6b329",
+  "0cc80f8705d3",
+  "d93341ee2bb4",
+  "bebb0e79fcb5",
+  "4837e0eae1fe",
+  "f704417fe13f",
+  "f3242c11087c",
+  "e55c13f742c4",
+  "04421a4b6967",
+  "c338b577ec4a",
+  "eb4339cd6e2f",
+  "8c1609fd2767",
+  "edc289ac40d1",
+  "7aedc308e590",
+  "5991bb29ad90",
+  "047dd8c0bb45",
+  "e2481888385a",
+  "5a4eba9a3bfe",
+  "275132084bd3",
+  "9ea764558b30",
+  "bca941a9436f",
+  "f8787493fdf7",
+  "96aad95626e1",
+  "12cddcbd2981",
+  "56661bf68c23",
+  "b93ab69c0fed",
+  "5a9794ac64ad",
+  "2c7a18805e69",
+  "94c64a579499"
  ],
  "points": [
+  {
+   "id": "18da249331",
+   "date": "2026-12-24",
+   "fact": "प्रधानमंत्री ग्राम सड़क योजना के तहत उत्तराखंड को 491 सड़क कार्यों की स्वीकृति मिली",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "प्रधानमंत्री ग्राम सड़क योजना",
+   "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "refs": [
+    {
+     "title": "प्रधानमंत्री ग्राम सड़क योजना: केंद्र सरकार की उत्तराखंड को बड़ी सौगात, 491 सड़क कार्यों को मिली स्वीकृति",
+     "link": "https://www.amarujala.com/dehradun/pradhan-mantri-gram-sadak-yojana-491-road-projects-approved-for-uttarakhand-2026-12-24",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "उत्तराखंड को केंद्र की बड़ी सौगात: 4,225 करोड़ रुपये से बनेंगी 491 सड़कें, 944 गांव पहली बार ऑल-वेदर रोड से जुड़ेंगे",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ1FEWW1QN1lhVnUzMzl6Q3pWSVRKZnFsS0xBNV9SRlJ5SHA1LU1xY1F2Ml9XVFdYdWNlclAtcVkzbnAxMl96V1FHNE5QNGFocXFDR0NoY0ExSTNueEcyMjJkMUV4cm15WVVaQU9ER1hNdFk2Z3RNQ2VrZElValMxdFFEYXB2MmlhSTJja2x1UFVEbUFWaTRZNHFqR3pKWkp5aTc1OFhhNUNtUWJBMV9NQkh0Z1c2eVVXX0NCbzRpRUVjbmlWeFA3aHNOSGE3TEJGQnpGekhnMNIB3AFBVV95cUxOMEVWcDA3YWJvUG9SQm1HU3l4a0twckk0OFZNNS01YVI4SnlQSjJCeUdBMWFnMW1COGpyRE1xbl9YbnVrQUk4ZmdLMW16Wk1QVnpBb29lOWhvSXhEUXZjcHRnaUJDNkVjUmdkMkVhaHVYZ1p0X1hhbUk2QTJpcThpNXYwLWJqT3pJOGhMRWFTTV9MVlZtd3JUdFV5VDhCLVhQRjBCai1WT2gyMnhUQzctM21xOGJndzF5Z3JIVWdZRmRIQndjLVJISE5pYjlnRTNPN1Q4MGtQa0RacHFy?oc=5",
+     "source": "AajTak"
+    },
+    {
+     "title": "सतपुली झील परियोजना का सीएम धामी ने किया उद्घाटन, बोटिंग और वाटर स्पोर्ट्स से बढ़ेगी पर्यटन गतिविधियां",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVW4yRkVOSkdwU0VxelZIQmhQMXFyUXMwMTJOLUU0WktjeFVCMDlneVliRl9DaDRxOHBUeFV3U2wyblFYdlhBanNseEpudXZoX3p0czhBMm8xSWJCMkdwa19fbm1SSnUxZkZKdm9aSkFlMFJxbkNsV3FoOC1ON1ZjdlR5RFZxT0x6M3RlRnVMRjgxOFEzQ01YRE9yOW9wNGk0bEhwVGNOS2FtSmhqS3RMLVFiVjh5RXlLRHQ0UF8xTEwxMzZWMm1zTC16MVlFUi12aHpIV28yNXRHLTh6aElIbE1ibHNJMWhzZV9r0gHwAUFVX3lxTE9rS2EwU0JPbUJrUXFSXzFCRk8zSjc0cFRfczA5Z3hNTHlkRjk5VHZYbHdvNHlxLVJZeW0waVk2QUpMd3NKUS1mTE83S29KVV8zN1ZXam53RFQ0NjRKOFdtdEJmNE44N2lnQ0plQTFJaXFabnNPbzQyYmNZY3EwMDkyMmVxWDZZTUxPVXFYS29VcjlKUnVRR0V6RFJWZXJjUndJdGE5ZzFna3FHYUU0Y2R2aDRzOW54ZXNmYXNGOXlJMjZaWGQwNF9aYjBaR2Z2QmlpNUZMWnR2d0NoTmhrWjU1SjVfdDljMTBOUTlvaVhHRA?oc=5",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "CM धामी ने कलाकारों को किया सम्मानित, नरेंद्र सिंह नेगी, हेमंत पांडे को मिला सम्मान",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZucEZsdVlyWGZ0d2MzQkRKYUxIcDJvLTJYajdXQVByTGV4ZkRhWDJCa0xmYjlyeDN4Q244UzFsb0FqbXJMMHFXUVgxWTFQU05US1pNLU9BUlhfbEx0aHAxdTZ0VDhnQTQwX1czTkFMZHAtMHQwVG53RkF5Qm1tbldrTVljUzluWHYtSjR0cDBmQkMzQWJBRy1FX3ctS09LNlNQUEZ3cw?oc=5",
+     "source": "Khabar Fast"
+    },
+    {
+     "title": "Uttarakhand CM Dhami inaugurates, lays foundation stones for 17 projects worth Rs 984.16 crore in Paui Garhwal",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeXhqVnZXRzJBMUFWcWxuNjlVN2o4ZWNRWmdaZTJ3RDdEY2xieGJHZ28xQjFPMmJxT3VLV2g4MnJmZVVZTEVGdldGMTQ4ZEJaWHNpYlhjYlllaHpfVkQwV1d3LWJWUTd6bE5FSUp5YUlRTjJaU21FTjdtTDN3UHRpcUdjY1RKOGhuQlQzbW9Gc2JKN3YzRlZqY1JVeGVudW1YRF9NbEl4ejM1ODA2NkNwTXItaTZNZ19NZUdQUHE3d0JjZ1Z2SWlkbDg2VUtwMWZReG9ZdWpVRFRLelcydTRGN0lPWTRlbFY5UG5yb1dvVzZ6U1hvVXZkMzJBczUyY2RLclQw?oc=5",
+     "source": "ANI News"
+    },
+    {
+     "title": "उत्तराखंड के मुख्यमंत्री पुष्कर सिंह धामी ने पौड़ी गढ़वाल में 984.16 करोड़ रुपये की 17 विकास परियोजनाओं का ...",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY1JCTDNTamxsVFEwTU92MVJJQ2Q0aExyOTZtamhBellFVDhia3RXdjRLbGhTd2FyTU1qY0RGc3FEcjZBamRlTUM4ZHJWZnNMX2lVdjcwZDB2LTlLMjFSR0djMTlkT09MV1dVRGo4X3VHX19NaFBJa1ZGOXc1VlY1dUZjU2l1aEZza2FTLUkxampnSENEalgxWGE3Qm9kQ2VnZkpqdEQwUUxYV3NPSWd1VFYzWTlIRndJUXpVcGI2Z1V6anNMY0xFRFJJX0YxMUJYaFVpbERYVS1Rbzc5eVYxY0pvMWF5N3M4bVFB0gHwAUFVX3lxTE5jVS1mbXk0SkZCbDVUTlF5TVgyT2ExcWFpOUlxdG5PaWludGhYdEFDckRJZm53SGtyeFdTb2hnUndnQlo2TTlEQ1h5VlZJMTR6WWlaRTRGSDZFOTFCaU9yWXhrSnppSjB4cDlZakxuSjhPUTZiRk1UcmNmczlRcDRFR09DZ012V1B1UUZaSU00Ti0zTWpfbTYzdm93OGxHbThWdENHc1dBOFRtM3hOb0xmTnVSZDNrRElkTEItVmNJM3FNX0VjbmJrbWFSSld3TjZZR19OaEp1TmdneGlDWE5jdW8ycGJQZ0RBWERtS0NYWg?oc=5",
+     "source": "Lokmat News Hindi"
+    }
+   ],
+   "added": "2026-12-24T18:48:01.712Z",
+   "details": [
+    {
+     "k": "अनुमानित लागत",
+     "v": "4,225.53 करोड़ रुपये"
+    },
+    {
+     "k": "कुल लंबाई",
+     "v": "2,776.81 किलोमीटर"
+    },
+    {
+     "k": "जुड़ने वाले गांव",
+     "v": "944 ग्रामीण बस्तियों को पहली बार बारहमासी सड़क से जोड़ा जाएगा"
+    },
+    {
+     "k": "केंद्रीय मंत्री",
+     "v": "शिवराज सिंह चौहान ने स्वीकृति की सूचना दी"
+    },
+    {
+     "k": "कुल स्वीकृत सड़क कार्य",
+     "v": "अब तक उत्तराखंड में 2,808 सड़क कार्य स्वीकृत हैं, कुल 23,801 किलोमीटर"
+    },
+    {
+     "k": "स्वीकृत पुलों की संख्या",
+     "v": "375 पुलों को मंजूरी मिली है"
+    },
+    {
+     "k": "पूरा किए गए कार्य",
+     "v": "2,502 सड़क कार्य, 21,929 किलोमीटर और 332 पुल पहले ही पूर्ण हो चुके हैं"
+    },
+    {
+     "k": "योजना की शुरुआत",
+     "v": "प्रधानमंत्री ग्राम सड़क योजना वर्ष 2000 में शुरू हुई",
+     "t": "g"
+    },
+    {
+     "k": "कार्यक्रम का प्रबंधन",
+     "v": "केंद्रीय ग्रामीण विकास मंत्रालय योजना का कार्यान्वयन करता है",
+     "t": "g"
+    }
+   ],
+   "sum": "प्रधानमंत्री ग्राम सड़क योजना के चौथे चरण में उत्तराखंड को 4,225.53 करोड़ रुपये की लागत से 491 सड़क कार्यों की स्वीकृति मिली, जिससे 944 गांव पहली बार बारहमासी सड़क से जुड़ेंगे।",
+   "quiz": {
+    "q": "प्रधानमंत्री ग्राम सड़क योजना के तहत उत्तराखंड को कितनी सड़क कार्यों की स्वीकृति मिली?",
+    "a": "491"
+   },
+   "depth": "article"
+  },
   {
    "id": "bainibhuli23dec26",
    "date": "2026-12-23",
@@ -18793,5 +18928,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-24T03:29:31.313Z"
+ "updated": "2026-12-24T18:48:25.143Z"
 }
