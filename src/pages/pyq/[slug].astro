@@ -9,6 +9,8 @@ export function getStaticPaths() {
 }
 const { p } = Astro.props as { p: PyqPaper };
 const topics = [...new Set(p.questions.map((q) => q.t))];
+// papers added after the first batch (21 Nov 2026) carry their own date
+const ADDED: Record<string, string> = { 'patwari-lekhpal-2022': '2026-12-14', 'uksssc-kanishth-sahayak-2026': '2026-12-20', 'uttarakhand-constable-2025': '2026-12-24', 'uttarakhand-constable-2022': '2026-12-24', 'uttarakhand-si-2025': '2026-12-24' };
 const deleted = p.questions.filter((q) => q.a === null).length;
 const others = PAPERS.filter((x) => x.slug !== p.slug);
 const by = p.by ?? 'UKPSC', official = p.official !== false;
@@ -22,7 +24,7 @@ const faq = [
   title={p.short.length > 36 ? `${p.short}: प्रश्न-उत्तर` : `${p.short}: उत्तराखंड प्रश्न`}
   description={`${p.short.startsWith(by) ? '' : by + ' '}${p.short} (${p.examDate}) के उत्तराखंड से जुड़े ${p.questions.length} प्रश्न, ${official ? 'आधिकारिक उत्तर-कुंजी से' : 'स्रोत से पुष्ट'} उत्तर और व्याख्या के साथ।`}
   breadcrumbs={[{ name: 'पिछले वर्षों के प्रश्न', href: '/pyq/' }]}
-  published="2026-11-21"
+  published={ADDED[p.slug] ?? '2026-11-21'}
   hideHero={true}
   faq={faq}
 >
