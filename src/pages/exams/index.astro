@@ -44,6 +44,12 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
       <p>{siTotal} पद · <b>{statusLine('85')}</b> · लिखित परीक्षा 18 अप्रैल 2027 (संभावित) · 200 अंक।</p>
       <span>पूरी जानकारी देखें →</span>
     </a>
+    <a class="xc ro" href="/exams/ukpsc-ro-aro-2026/">
+      <small>UKPSC · विज्ञापन का इंतज़ार</small>
+      <strong>समीक्षा अधिकारी (RO/ARO) 2026</strong>
+      <p>प्रारंभिक परीक्षा <b>30 मई 2027</b> (संभावित) · पिछला पैटर्न, कट-ऑफ़ और RO/ARO के 8 असली पेपर।</p>
+      <span>तैयारी अभी शुरू करें →</span>
+    </a>
   </div>
 
   <h2 id="aur">उत्तर कुंजी, टेस्ट और तिथियाँ</h2>
@@ -60,7 +66,7 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
   <p>आयोग का अद्यतन कैलेंडर (पत्रांक 128/2026-27, हरिद्वार, 23 नवंबर 2026)। सभी तिथियाँ <b>संभावित</b> हैं; आयोग इनमें बदलाव कर सकता है। <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">मूल PDF देखें</a>।</p>
   <div class="table-wrap"><table class="cal keep">
     <thead><tr><th>संभावित तिथि</th><th>परीक्षा</th><th class="dep">विभाग</th></tr></thead>
-    <tbody>{UKPSC_CAL.map(([iso, d, e, dep]) => <tr class={iso < todayISO ? 'past' : iso === todayISO ? 'today' : undefined}><td><b>{d}</b>{iso === todayISO && <span class="tg">आज</span>}</td><td>{e.includes('लोअर PCS') ? <a href="/exams/lower-pcs-2026/">{e}</a> : e}</td><td class="dep">{dep}</td></tr>)}</tbody>
+    <tbody>{UKPSC_CAL.map(([iso, d, e, dep]) => <tr class={iso < todayISO ? 'past' : iso === todayISO ? 'today' : undefined}><td><b>{d}</b>{iso === todayISO && <span class="tg">आज</span>}</td><td>{e.includes('लोअर PCS') ? <a href="/exams/lower-pcs-2026/">{e}</a> : e.includes('(RO/ARO) 2026') ? <a href="/exams/ukpsc-ro-aro-2026/">{e}</a> : e}</td><td class="dep">{dep}</td></tr>)}</tbody>
   </table></div>
 
   <h2 id="aayog">कौन-सी परीक्षा किस आयोग की है</h2>
@@ -101,6 +107,7 @@ const psc = ['सम्मिलित राज्य (सिविल) प्�
   .xc:hover { transform: translateY(-3px); }
   .xc.lpcs { background: radial-gradient(120% 140% at 0% 0%, #4338ca, #1e3a8a 50%, #0f3d22); }
   .xc.grad { background: radial-gradient(120% 140% at 100% 0%, #0f766e, #134e4a 55%, #0b1f1c); }
+  .xc.ro { background: radial-gradient(120% 140% at 100% 0%, #7e22ce, #3b0764 55%, #14051f); }
   .xc.con { background: radial-gradient(120% 140% at 100% 0%, #b45309, #7c2d12 55%, #1c0f08); }
   .xc.si { background: radial-gradient(120% 140% at 100% 0%, #1d4ed8, #172554 55%, #0b1020); }
   .xc small { font-weight: 700; font-size: .78rem; color: #c7d2fe; }

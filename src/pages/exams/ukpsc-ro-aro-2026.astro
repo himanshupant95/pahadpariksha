@@ -1,0 +1,127 @@
+---
+import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
+import { UKPSC_CAL_URL } from '../../data/exams';
+import { PAPERS } from '../../data/pyq';
+
+// Date: UKPSC calendar, letter 128/2026-27. The 2026 advertisement was not on psc.uk.gov.in on 24 Dec 2026.
+// Pattern, 2023 posts, cut-off: Careers360 news, 1 Mar 2024, and the 2023 paper already in src/data/pyq.
+// When the 2026 advertisement comes: replace the 2023 pattern, add posts, eligibility, pay, fee and dates.
+const URL_ = 'https://pahadpariksha.in/exams/ukpsc-ro-aro-2026/', UPDATED = '2026-12-24';
+const NEWS = 'https://news.careers360.com/ukpsc-ro-aro-2023-prelims-result-out-at-pscukgovin-2285-qualify-for-mains';
+const RO = ['ro-aro-2023-pre', 'ag-ro-aro-2024', 'hc-aro-2025', 'sec-ro-2024-pre', 'sec-ro-2024-main', 'ro-aro-accounts-2024', 'ag-ro-aro-2021', 'ro-aro-accounts-2021'];
+const papers = RO.map((s) => { const p = PAPERS.find((x) => x.slug === s); if (!p) throw new Error('RO/ARO paper missing: ' + s); return p; });
+const total = papers.reduce((n, p) => n + p.questions.length, 0);
+const LINK: Record<string, string> = { इतिहास: '/history/', भूगोल: '/geography/', राजव्यवस्था: '/polity/', संस्कृति: '/gk/uttarakhand-sanskriti-janjatiyan/', 'करेंट अफेयर्स': '/current-affairs/', कृषि: '/geography/agriculture-land-use/', अर्थव्यवस्था: '/gk/uttarakhand-arthvyavastha/', पर्यावरण: '/geography/disasters-environment/', जनजाति: '/gk/uttarakhand-sanskriti-janjatiyan/', जनगणना: '/geography/population-settlement/', साहित्य: '/gk/uttarakhand-veshbhusha-vadya-sahitya/', वन: '/gk/uttarakhand-van-report/' };
+const count = new Map<string, number>();
+papers.forEach((p) => p.questions.forEach((q) => count.set(q.t, (count.get(q.t) ?? 0) + 1)));
+const topics = [...count].filter(([t]) => LINK[t]).sort((a, b) => b[1] - a[1]).slice(0, 8);
+const max = topics[0][1];
+const cutoff = [['अनारक्षित', '107.94'], ['अनारक्षित महिला', '104.39'], ['OBC', '107.94'], ['OBC महिला', '104.14'], ['SC', '102.11']];
+const faq = [
+  { q: 'UKPSC RO/ARO 2026 की परीक्षा कब है?', a: 'आयोग के कैलेंडर में प्रारंभिक परीक्षा की संभावित तिथि 30 मई 2027 (रविवार) है। समीक्षा अधिकारी (लेखा) और सहायक समीक्षा अधिकारी (लेखा) की प्रारंभिक परीक्षा 6 जून 2027 को प्रस्तावित है।' },
+  { q: 'RO/ARO 2026 का फ़ॉर्म कब आएगा?', a: 'आयोग ने आवेदन की तिथि अभी घोषित नहीं की है। 24 दिसंबर 2026 को आयोग की वेबसाइट के मुख्य पेज पर इसका विज्ञापन नहीं था। पद, योग्यता, आयु और शुल्क विज्ञापन से ही तय होंगे।' },
+  { q: 'RO/ARO की प्रारंभिक परीक्षा में क्या आता है?', a: '2023 की परीक्षा में एक ही पेपर था: सामान्य ज्ञान और सामान्य बुद्धि परीक्षण, कुल 150 प्रश्न, 2 घंटे। 2026 का पैटर्न विज्ञापन आने पर पक्का होगा।' },
+  { q: 'पिछली RO/ARO प्रारंभिक परीक्षा का कट-ऑफ़ कितना था?', a: '2023 की प्रारंभिक परीक्षा में अनारक्षित और OBC का कट-ऑफ़ 107.94, अनारक्षित महिला का 104.39 और SC का 102.11 अंक था, कुल 150 में से।' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'UKPSC RO/ARO 2026', item: URL_ } ] },
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: 'UKPSC RO/ARO 2026', url: URL_, inLanguage: 'hi', datePublished: UPDATED, dateModified: UPDATED },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="UKPSC RO/ARO 2026: परीक्षा तिथि, पैटर्न, कट-ऑफ़ और पेपर" description="उत्तराखंड समीक्षा अधिकारी (RO/ARO) 2026: प्रारंभिक परीक्षा 30 मई 2027 (संभावित)। विज्ञापन की स्थिति, 2023 का पैटर्न और कट-ऑफ़, 8 असली पेपर।" schema={schema}>
+  <nav class="crumbs"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKPSC RO/ARO 2026</nav>
+
+  <header class="ph">
+    <p class="pk">UKPSC · जाँच: 24 दिसंबर 2026</p>
+    <h1>UKPSC RO/ARO 2026 <span>समीक्षा अधिकारी और सहायक समीक्षा अधिकारी, उत्तराखंड</span></h1>
+    <div class="pstat">
+      <div><b>30 मई 2027</b><small>प्रारंभिक परीक्षा (संभावित)</small></div>
+      <div><b>6 जून 2027</b><small>RO/ARO लेखा, प्रारंभिक (संभावित)</small></div>
+      <div><b>जारी नहीं</b><small>2026 का विज्ञापन</small></div>
+    </div>
+  </header>
+
+  <div class="box"><b>अभी की स्थिति:</b> परीक्षा की तिथि <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">आयोग के कैलेंडर</a> में है, पर विज्ञापन नहीं आया है। इसलिए पदों की संख्या, योग्यता, आयु, वेतन और शुल्क अभी यहाँ नहीं लिखे हैं। नीचे का पैटर्न <b>2023 की परीक्षा</b> का है और बदल सकता है।</div>
+
+  <TgExamCta extra="RO/ARO 2026: विज्ञापन और फ़ॉर्म की तिथि आते ही चैनल पर सूचना।" />
+
+  <h2 id="pattern">परीक्षा पैटर्न (2023 के अनुसार)</h2>
+  <div class="co-wrap"><table class="co keep">
+    <thead><tr><th>चरण</th><th>पेपर</th><th>अंक</th><th>समय</th></tr></thead>
+    <tbody>
+      <tr><td><b>प्रारंभिक</b></td><td>सामान्य ज्ञान और सामान्य बुद्धि परीक्षण</td><td>150</td><td>2 घंटे</td></tr>
+      <tr><td rowspan="3"><b>मुख्य</b></td><td>सामान्य अध्ययन (वस्तुनिष्ठ)</td><td>200</td><td>3 घंटे</td></tr>
+      <tr><td>हिंदी रचना (लिखित)</td><td>100</td><td>3 घंटे</td></tr>
+      <tr><td>निबंध (लिखित)</td><td>100</td><td>3 घंटे</td></tr>
+      <tr><td><b>कौशल</b></td><td colspan="3">टंकण और कंप्यूटर ज्ञान की परीक्षा</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="cutoff">पिछला कट-ऑफ़ (प्रारंभिक 2023)</h2>
+  <p>यह परीक्षा 17 दिसंबर 2023 को हुई थी। 137 पदों के लिए 2,285 अभ्यर्थी मुख्य परीक्षा तक पहुँचे।</p>
+  <div class="co-wrap"><table class="co keep">
+    <thead><tr><th>श्रेणी</th><th>कट-ऑफ़ (150 में से)</th></tr></thead>
+    <tbody>{cutoff.map(([c, m]) => <tr><td>{c}</td><td>{m}</td></tr>)}</tbody>
+  </table></div>
+  <p class="small">अंक दो दशमलव तक। पैटर्न और कट-ऑफ़ का स्रोत: <a href={NEWS} rel="nofollow noopener" target="_blank">Careers360, 1 मार्च 2024</a>। ST और EWS के अंक उस रिपोर्ट में नहीं हैं।</p>
+
+  <h2 id="paper">RO/ARO के असली पेपर: उत्तराखंड के {total} प्रश्न</h2>
+  <p>आयोग की इन {papers.length} परीक्षाओं से उत्तराखंड के प्रश्न, उत्तर कुंजी और व्याख्या के साथ।</p>
+  <div class="gk">
+    {papers.map((p) => <a href={`/pyq/${p.slug}/`}><strong>{p.short}</strong><small>उत्तराखंड के {p.questions.length} प्रश्न</small><span>हल करें →</span></a>)}
+  </div>
+
+  <h2 id="topic">उत्तराखंड से क्या ज़्यादा पूछा गया</h2>
+  <p>ऊपर के {total} प्रश्नों की हमारी गिनती। विषय पर टैप करके उसका अध्याय खोलें।</p>
+  <ul class="bars">
+    {topics.map(([t, n]) => <li><a href={LINK[t]}>{t}</a><i style={`width:${Math.round((n / max) * 100)}%`}></i><b>{n}</b></li>)}
+  </ul>
+
+  <h2 id="taiyari">तैयारी कहाँ से शुरू करें</h2>
+  <div class="gk">
+    <a href="/gk/"><strong>उत्तराखंड सामान्य ज्ञान</strong><small>इतिहास, भूगोल, राजव्यवस्था, संस्कृति</small><span>पढ़ें →</span></a>
+    <a href="/hindi/"><strong>सामान्य हिंदी</strong><small>मुख्य परीक्षा की हिंदी रचना की नींव</small><span>पढ़ें →</span></a>
+    <a href="/hindi/patra-lekhan/"><strong>पत्र-लेखन</strong><small>सरकारी पत्र, टिप्पण और प्रारूप</small><span>पढ़ें →</span></a>
+    <a href="/computer/"><strong>कंप्यूटर</strong><small>मूल बातें, Office और इंटरनेट</small><span>पढ़ें →</span></a>
+    <a href="/current-affairs/"><strong>करेंट अफेयर्स</strong><small>उत्तराखंड रोज़, राष्ट्रीय हर सप्ताह</small><span>पढ़ें →</span></a>
+    <a href="/mock-test/"><strong>मॉक टेस्ट</strong><small>घड़ी और व्याख्या के साथ</small><span>टेस्ट दें →</span></a>
+  </div>
+
+  <BuyPdf items={['kit', 'pyq', 'combo']} head="RO/ARO 2027: उत्तराखंड GK और असली प्रश्नों की PDF" />
+
+  <h2 id="faq">सवाल-जवाब</h2>
+  {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+  <div class="note">अंतिम जानकारी के लिए <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> देखें। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>।</div>
+</Base>
+
+<style>
+  .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
+  .ph { padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #7e22ce 0%, #3b0764 50%, #14051f 100%); }
+  .pk { margin: 0; font-size: .8rem; font-weight: 700; color: #e9d5ff; }
+  .ph h1 { color: #fff; margin: 6px 0 14px; line-height: 1.25; }
+  .ph h1 span { display: block; font-size: 1.02rem; color: #fcd34d; font-weight: 600; }
+  .pstat { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .pstat div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 14px; padding: 10px 12px; }
+  .pstat b { display: block; font-size: 1.25rem; color: #fcd34d; }
+  .pstat small { color: #f3e8ff; font-size: .8rem; }
+  .box { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: #fffbeb; border-left: 5px solid #f59e0b; }
+  .co-wrap { overflow-x: auto; margin: 10px 0; }
+  .co { width: 100%; border-collapse: collapse; font-size: .93rem; }
+  .co th, .co td { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+  .co th { background: #3b0764; color: #fff; }
+  .gk { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 10px 0 22px; }
+  .gk a { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .gk a:hover { border-color: #7e22ce; }
+  .gk strong { color: #581c87; } .gk small { color: var(--muted); font-size: .86rem; } .gk span { margin-top: auto; font-size: .84rem; font-weight: 700; color: #7e22ce; }
+  .bars { list-style: none; padding: 0; } .bars li { display: grid; grid-template-columns: 120px 1fr 36px; align-items: center; gap: 8px; margin: 6px 0; }
+  .bars i { display: block; height: 14px; border-radius: 7px; background: #7e22ce; }
+  h2[id] { scroll-margin-top: 130px; }
+  .fq { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 6px; background: var(--card); } .fq summary { cursor: pointer; font-weight: 600; } .fq p { margin: 6px 0 0; }
+</style>

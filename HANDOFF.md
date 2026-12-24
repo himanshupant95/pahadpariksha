@@ -652,3 +652,10 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 - /mock-test/ groups tests by the exam page set in `mock-sets.ts` (`page`). The build stops if a new test has no group. Lower PCS moves below the other exams by itself once the exam is over. /pyq/ lists papers by year (`ISO` dates in pyq-series.ts). /exams/ uses compact link lists.
 - Spelling follows the Central Hindi Directorate standard (2024 edition, chd.education.gov.in): absorbed Urdu words have no dot (जिला, फसल, खर्च, कानून). `astro.config.mjs` (`standardSpelling`) strips the dot from क ख ग ज फ in the built files, so source files may use either form. The Hindi chapters, Hindi PYQ and the dialect page keep it. Also: महत्त्व, तत्त्व, शृंखला, चिह्न; Ramsay = रैमज़े in the source.
 - Checked 24 Dec against the GNU/LibreOffice Hindi dictionary and a word-frequency list. Verbatim papers and news headlines keep their published spelling.
+
+## 2026-12-24 (evening): content gaps from GSC (checked against the whole site first)
+- SI page: new `#physical` (height, chest, events) and `#dastavez`, read from Adv 85 (scanned PDF: p1, p5, p12, annexures 1(क) and 1(ख) on p17-18). PET is qualifying only. **Corrected:** Sub Excise Inspector needs 12th, not graduation; ex-servicemen need 12th for the police posts.
+- Constable page: `#dastavez` from Adv 84 p1. Salary was already there.
+- New `/exams/ukpsc-ro-aro-2026/`: date from the UKPSC calendar, 2023 pattern and cut-off from Careers360 (UKPSC's syllabus page returned a 500 error). When the 2026 advertisement comes, replace the 2023 pattern and add posts, eligibility, pay, fee and dates.
+- Samas list 124 → 135 words, taken from GSC searches. Left out because the answer is disputed or unverified: सपरिवार, कुपुत्र, योगदान, सरासर, मुक्कनयवा.
+- Not built: Tax and Revenue Inspector (25 Apr 2027), no searches in GSC yet.

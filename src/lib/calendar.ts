@@ -79,7 +79,7 @@ export function calendarEvents(): CalEvent[] {
     if (range) { const [y, m] = iso.split('-'); end = `${y}-${m}-${String(Number(range[2])).padStart(2, '0')}`; }
     const span = disp.match(/^\d+\s+\S+\s*[:–-]\s*(\d+)\s+(\S+)\s+(\d{4})/); // "26 जून: 1 जुलाई 2027"
     if (!range && span) { const mi = HI_MONTHS.indexOf(span[2]); if (mi >= 0) end = `${span[3]}-${String(mi + 1).padStart(2, '0')}-${span[1].padStart(2, '0')}`; }
-    add({ id: `ukpsc-${iso}-${t.slice(0, 12)}`, date: iso, end, title: `UKPSC: ${t}`, kind: 'exam', source: 'UKPSC', href: t.startsWith('लोअर PCS') ? '/exams/lower-pcs-2026/' : '/exams/#ukpsc-calendar', tentative: !(iso === '2026-12-27' && t.startsWith('लोअर PCS')) });
+    add({ id: `ukpsc-${iso}-${t.slice(0, 12)}`, date: iso, end, title: `UKPSC: ${t}`, kind: 'exam', source: 'UKPSC', href: t.startsWith('लोअर PCS') ? '/exams/lower-pcs-2026/' : t.includes('(RO/ARO) 2026') ? '/exams/ukpsc-ro-aro-2026/' : '/exams/#ukpsc-calendar', tentative: !(iso === '2026-12-27' && t.startsWith('लोअर PCS')) });
   }
   return out.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
 }
