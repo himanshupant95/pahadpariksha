@@ -35,7 +35,7 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
     <thead><tr><th>आँकड़ा (2011)</th><th>सबसे ज़्यादा</th><th>सबसे कम</th></tr></thead>
     <tbody>{rec.map(([t, k, g]) => { const s = top(k); return <tr><td><strong>{t}</strong></td><td><a href={`/gk/districts/${s[0].slug}/`}>{s[0].hi}</a> ({g(s[0][k])})</td><td><a href={`/gk/districts/${s[12].slug}/`}>{s[12].hi}</a> ({g(s[12][k])})</td></tr>; })}</tbody>
   </table></div>
-  <p>सभी 13 ज़िलों का क्रम: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>। काग़ज़ पर अभ्यास: <a href="/gk/uttarakhand-blank-map/">रिक्त मानचित्र PDF</a>।</p>
+  <p>सभी 13 ज़िलों का क्रम: <a href="/gk/uttarakhand-tulnatmak-talikayen/">ज़िलों की तुलना और रैंक</a>। कागज़ पर अभ्यास: <a href="/gk/uttarakhand-blank-map/">रिक्त मानचित्र PDF</a>।</p>
 
   <h2 id="embed">अपनी वेबसाइट पर लगाइए</h2>
   <p>स्कूल, कोचिंग, ब्लॉग और समाचार वेबसाइट इसे मुफ़्त लगा सकते हैं।</p>

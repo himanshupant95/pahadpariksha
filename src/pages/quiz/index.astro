@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { QUIZ_URL, QUIZ_GROUPS } from '../../data/quiz-index';
+import PracticeTabs from '../../components/PracticeTabs.astro';
 import { COUNTS } from '../../data/counts';
 const PYQ_TOTAL = COUNTS.pyq;
 const files = import.meta.glob('../../data/quizzes/*.json', { eager: true }) as Record<string, { default: any[] }>;
@@ -10,10 +11,10 @@ const groups = QUIZ_GROUPS.map((g) => ({ ...g, items: g.items.filter(([s]) => QU
 const totalQ = Object.values(count).reduce((a, b) => a + b, 0);
 const totalQuiz = groups.reduce((a, g) => a + g.items.length, 0);
 ---
-<Base title="उत्तराखंड GK क्विज़ — सभी टॉपिक की मुफ्त MCQ प्रैक्टिस" description={`उत्तराखंड इतिहास, भूगोल, राजव्यवस्था, सभी 13 जिलों और करेंट पर ${totalQuiz} मुफ्त क्विज़ (${totalQ} प्रश्न), तुरंत उत्तर और व्याख्या के साथ।`}>
+<Base title="उत्तराखंड GK क्विज़ — सभी टॉपिक की मुफ़्त MCQ प्रैक्टिस" description={`उत्तराखंड इतिहास, भूगोल, राजव्यवस्था, सभी 13 ज़िलों और करेंट पर ${totalQuiz} मुफ़्त क्विज़ (${totalQ} प्रश्न), तुरंत उत्तर और व्याख्या के साथ।`}>
   <nav class="crumbs" aria-label="breadcrumb"><a href="/">होम</a> › <span>क्विज़</span></nav>
   <h1>उत्तराखंड GK क्विज़</h1>
-  <p class="qmock"><a href="/mock-test/"><b>मॉक टेस्ट दें:</b> UKSSSC स्नातक, कांस्टेबल, SI और GK के 13 फ़्री टेस्ट, UKPSC पटवारी/लेखपाल 2022 का असली पेपर, घड़ी और ¼ ऋणात्मक अंक के साथ →</a></p>
+  <PracticeTabs on="quiz" />
   <p class="lead">हर अध्याय के अंत में एक क्विज़ है। यहाँ सारे क्विज़ एक जगह हैं। उत्तर चुनते ही सही जवाब और छोटी व्याख्या दिखती है।</p>
   <div class="qstats">
     <div><b>{totalQuiz}</b><span>क्विज़</span></div>
@@ -55,4 +56,5 @@ const totalQuiz = groups.reduce((a, g) => a + g.items.length, 0);
   .qgrid a { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; text-decoration: none; color: var(--ink); height: 100%; box-sizing: border-box; }
   .qgrid a:hover { border-color: var(--accent, #0f766e); }
   .qgrid small { white-space: nowrap; color: var(--muted, #666); font-size: .8rem; }
+  @media (max-width: 560px) { .qgrid { gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; } .qgrid li { margin: 0; } .qgrid a { border: 0; border-radius: 0; border-bottom: 1px solid var(--line); padding: 9px 14px; } }
 </style>

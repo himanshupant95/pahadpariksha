@@ -3,7 +3,13 @@ import { PYQ_BOOK } from '../../data/store';
 import Article from '../../layouts/Article.astro';
 import BuyPdf from '../../components/BuyPdf.astro';
 import { PAPERS, TOTAL } from '../../data/pyq';
-import { STATS } from '../../data/pyq-series';
+import { STATS, SOURCES } from '../../data/pyq-series';
+import PracticeTabs from '../../components/PracticeTabs.astro';
+
+// newest first, grouped by exam year
+const isoOf = (slug: string) => SOURCES.find((x) => x.slug === slug)!.iso;
+const sorted = [...PAPERS].sort((a, b) => isoOf(b.slug).localeCompare(isoOf(a.slug)));
+const years = [...new Set(sorted.map((p) => isoOf(p.slug).slice(0, 4)))].map((y) => ({ y, items: sorted.filter((p) => isoOf(p.slug).startsWith(y)) }));
 
 const byTopic: Record<string, number> = {};
 PAPERS.forEach((p) => p.questions.forEach((q) => { byTopic[q.t] = (byTopic[q.t] ?? 0) + 1; }));
@@ -13,30 +19,33 @@ const topics = Object.entries(byTopic).sort((a, b) => b[1] - a[1]);
   title="UKPSC, UKSSSC पिछले प्रश्नपत्र: उत्तराखंड GK, कुंजी सहित"
   description={`UKPSC और UKSSSC की परीक्षाओं (2021–26) के उत्तराखंड से जुड़े ${TOTAL} प्रश्न, आयोग की आधिकारिक/संशोधित उत्तर कुंजी से उत्तर और सरल हिंदी व्याख्या के साथ।`}
   published="2026-11-21"
-  updated="2026-12-23"
+  updated="2026-12-24"
   hideHero={true}
 >
+  <PracticeTabs on="pyq" />
+  <div class="sgrid">
+    <a class="series" href="/pyq/series/"><b>विषयवार अभ्यास</b><span>सभी {STATS.total} प्रश्न 6 विषयों में, टैप करके हल करें</span></a>
+    <a class="series hi" href="/pyq/hindi/"><b>सामान्य हिंदी</b><span>असली प्रश्न, अध्याय के अनुसार</span></a>
+    <a class="series co" href="/computer/#pyq-list"><b>कंप्यूटर</b><span>UKSSSC कनिष्ठ सहायक 2026 के प्रश्न</span></a>
+  </div>
+
+  <h2 id="prashnapatra">प्रश्नपत्र ({PAPERS.length}, कुल {TOTAL} प्रश्न)</h2>
+  {years.map((g, i) => (
+    <details class="yr" open={i < 2}>
+      <summary><b>{g.y}</b><span>{g.items.length} प्रश्नपत्र</span></summary>
+      <ul>{g.items.map((p) => <li><a href={`/pyq/${p.slug}/`}><strong>{p.short}</strong><small>{p.examDate}{p.official === false ? ' · कुंजी बाकी' : p.keyType.includes('औपबंधिक') ? ' · औपबंधिक कुंजी' : ''}</small><span>{p.questions.length} प्रश्न</span></a></li>)}</ul>
+    </details>
+  ))}
+  <a class="tgpyq" href="https://t.me/pahadpariksha" rel="noopener" target="_blank"><b>✈ Telegram पर रोज़ 10 PYQ का टेस्ट</b><span>हर दोपहर लगभग 12:30 बजे इन्हीं प्रश्नपत्रों से 10 असली प्रश्न, क्विज़ पोल में। उत्तर चुनते ही सही उत्तर और व्याख्या। चैनल से जुड़ें →</span></a>
+
   <div class="keypoints">
-    <h2>यह प्रश्न-बैंक कैसे बना</h2>
+    <h2 id="kaise">यह प्रश्न-बैंक कैसे बना</h2>
     <ul>
       <li>UKPSC और UKSSSC की हाल की परीक्षाओं के प्रश्नपत्रों से <b>केवल उत्तराखंड से जुड़े प्रश्न</b> चुने गए हैं: इतिहास, भूगोल, राजव्यवस्था, अर्थव्यवस्था, संस्कृति और राज्य के करेंट अफेयर्स।</li>
       <li>हर उत्तर आयोग (UKPSC या UKSSSC) की <b>आधिकारिक उत्तर कुंजी</b> से है। UKSSSC कनिष्ठ सहायक 2026 की कुंजी अभी औपबंधिक है (22 दिसंबर 2026)। जहाँ संशोधित (Amended) कुंजी आ चुकी है, वहाँ वही ली गई है; हर पेज पर कुंजी की PDF या आयोग के परिणाम पेज का लिंक है, जहाँ वह कुंजी मिलती है।</li>
       <li>व्याख्या हमारी है और साथ में हमारे विस्तृत अध्याय का लिंक है, ताकि एक प्रश्न से पूरा विषय पक्का हो जाए।</li>
     </ul>
   </div>
-
-  <a class="series" href="/pyq/series/"><b>🗂️ PYQ सीरीज़: विषयवार अभ्यास</b><span>सभी {STATS.total} प्रश्न (Upper PCS 2026 के {STATS.fresh} नए सहित) 6 विषयों में, टैप करके हल करें →</span></a>
-  <a class="series" href="/pyq/hindi/" style="background:linear-gradient(135deg,#92400e,#b45309)"><b>✍️ सामान्य हिंदी PYQ</b><span>पटवारी/लेखपाल और दूसरी परीक्षाओं के सामान्य हिंदी भाग के असली प्रश्न, अध्याय के अनुसार →</span></a>
-  <a class="series" href="/computer/#pyq-list" style="background:linear-gradient(135deg,#0f766e,#1e3a8a)"><b>💻 कंप्यूटर PYQ</b><span>UKSSSC कनिष्ठ सहायक 2026 के कंप्यूटर के 9 असली प्रश्न, आयोग की कुंजी और व्याख्या के साथ, अध्याय के अनुसार →</span></a>
-  <a class="tgpyq" href="https://t.me/pahadpariksha" rel="noopener" target="_blank"><b>✈ Telegram पर रोज़ 10 PYQ का टेस्ट</b><span>हर दोपहर लगभग 12:30 बजे इन्हीं प्रश्नपत्रों से 10 असली प्रश्न, क्विज़ पोल में। उत्तर चुनते ही सही उत्तर और व्याख्या। चैनल से जुड़ें →</span></a>
-
-  <h2 id="prashnapatra">प्रश्नपत्र ({PAPERS.length}, कुल {TOTAL} प्रश्न)</h2>
-  <table>
-    <thead><tr><th>परीक्षा</th><th>तिथि</th><th>उत्तराखंड प्रश्न</th><th>उत्तर कुंजी</th></tr></thead>
-    <tbody>
-      {PAPERS.map((p) => <tr><td><a href={`/pyq/${p.slug}/`}>{p.short}</a></td><td>{p.examDate}</td><td>{p.questions.length}</td><td>{p.official === false ? 'स्रोत-आधारित (आयोग की कुंजी बाकी)' : p.keyType.split(' (')[0]}, {p.keyDate}</td></tr>)}
-    </tbody>
-  </table>
 
   <h2 id="vishay">किस विषय से कितने प्रश्न</h2>
   <p class="chips">{topics.map(([t, n]) => <span>{t} ({n})</span>)}</p>
@@ -45,10 +54,17 @@ const topics = Object.entries(byTopic).sort((a, b) => b[1] - a[1]);
 </Article>
 
 <style>
-  .series { display: block; background: linear-gradient(135deg, #312e81, #0f766e); color: #fff; border-radius: 14px; padding: 14px 18px; margin: 16px 0; text-decoration: none; }
-  .series b { display: block; font-size: 1.1rem; }
-  .series span { font-size: .92rem; color: #e0e7ff; }
-  .tgpyq { display: block; background: #e0f2fe; border: 1px solid #7dd3fc; color: #0c4a6e; border-radius: 14px; padding: 14px 18px; margin: 0 0 16px; text-decoration: none; }
+  .sgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 18px; }
+  .series { display: block; background: linear-gradient(135deg, #312e81, #0f766e); color: #fff; border-radius: 12px; padding: 12px 14px; text-decoration: none; }
+  .series:first-child { grid-column: 1 / -1; } .series.hi { background: #92400e; } .series.co { background: #1e3a8a; }
+  .series b { display: block; font-size: 1.05rem; } .series span { font-size: .88rem; line-height: 1.45; color: #e0e7ff; }
+  .yr { border: 1px solid var(--line); border-radius: 12px; background: var(--card); margin: 0 0 8px; overflow: hidden; }
+  .yr summary { display: flex; justify-content: space-between; align-items: center; min-height: 46px; padding: 6px 14px; cursor: pointer; background: #f0fdf4; } .yr summary::after { content: '▾'; margin-left: 10px; color: var(--green); } .yr[open] summary::after { content: '▴'; }
+  .yr summary b { font-size: 1.12rem; color: var(--green); flex: 1; } .yr summary span { font-size: .88rem; color: var(--muted); }
+  .yr ul { list-style: none; margin: 0; padding: 0; } .yr li { margin: 0; border-top: 1px solid var(--line); }
+  .yr li a { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; padding: 9px 14px; color: var(--ink); text-decoration: none; } .yr li a:hover { background: #f8fafc; }
+  .yr li strong { color: var(--green); line-height: 1.4; } .yr li small { grid-column: 1; color: var(--muted); font-size: .84rem; } .yr li span { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: .86rem; font-weight: 700; white-space: nowrap; }
+  .tgpyq { display: block; background: #e0f2fe; border: 1px solid #7dd3fc; color: #0c4a6e; border-radius: 14px; padding: 14px 18px; margin: 16px 0; text-decoration: none; }
   .tgpyq b { display: block; font-size: 1.05rem; } .tgpyq span { font-size: .92rem; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chips span { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 999px; padding: 2px 10px; font-size: .9rem; }

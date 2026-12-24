@@ -102,7 +102,7 @@ const inKit = !Astro.url.pathname.includes('jansanchar-computer');
       <section id="srot" class="h-src">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण ग़लत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण गलत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
       </section>
     </article>
   </div>

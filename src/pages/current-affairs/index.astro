@@ -166,7 +166,7 @@ const stories = new Set(storyDays().map(([d]) => d));
               {i === 0 && todayQuiz.length > 0 && (
                 <div class="dquiz">
                   <h3 class="dsp">आज का क्विज़</h3>
-                  <p class="dq-sub">{fmtDay(d)} के {todayQuiz.length} प्रश्न। पहले खुद उत्तर सोचें, फिर उत्तर खोलें।</p>
+                  <p class="dq-sub">{fmtDay(d)} के {todayQuiz.length} प्रश्न। पहले ख़ुद उत्तर सोचें, फिर उत्तर खोलें।</p>
                   <ol>{todayQuiz.map((p) => <li><p class="q">{p.quiz!.q}</p><details><summary>उत्तर देखें</summary><p class="a">{p.quiz!.a}</p></details></li>)}</ol>
                 </div>
               )}

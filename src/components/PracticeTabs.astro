@@ -1,0 +1,22 @@
+---
+// Same three-way switch on the mock test, past paper and quiz pages, so a student can see which one to use.
+interface Props { on: 'mock' | 'pyq' | 'quiz' }
+const { on } = Astro.props;
+const T = [
+  { k: 'mock', href: '/mock-test/', t: 'मॉक टेस्ट', d: 'घड़ी के साथ पूरी परीक्षा का अभ्यास' },
+  { k: 'pyq', href: '/pyq/', t: 'पिछले प्रश्नपत्र', d: 'आयोग के असली प्रश्न, उत्तर कुंजी से' },
+  { k: 'quiz', href: '/quiz/', t: 'क्विज़', d: 'अध्याय पढ़कर तुरंत जाँचने के लिए' },
+];
+---
+<nav class="ptabs" aria-label="अभ्यास के तरीके">
+  {T.map((x) => <a href={x.href} aria-current={x.k === on ? 'page' : undefined}><b>{x.t}</b><small>{x.d}</small></a>)}
+</nav>
+<style>
+  .ptabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0 18px; }
+  .ptabs a { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; }
+  .ptabs a:hover { border-color: var(--green-2); }
+  .ptabs a[aria-current] { background: #14532d; border-color: #14532d; color: #fff; }
+  .ptabs b { font-size: 1rem; line-height: 1.35; } .ptabs small { font-size: .82rem; line-height: 1.45; color: var(--muted); }
+  .ptabs a[aria-current] small { color: #dcfce7; }
+  @media (max-width: 560px) { .ptabs a { padding: 9px 9px; } .ptabs b { font-size: .92rem; } .ptabs small { font-size: .76rem; } }
+</style>

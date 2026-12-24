@@ -25,7 +25,7 @@ const MOCKS = Object.keys(import.meta.glob('../pages/exams/lower-pcs-2026/mock-t
 const payload = JSON.stringify({ n, minutes: MINUTES, units: UNITS, q: questions.map((q) => ({ u: q.u, a: q.answer, e: q.explain, h: q.href })) });
 
 const faq = [
-  { q: 'इस मॉक टेस्ट की अंक योजना क्या है?', a: 'लोअर PCS 2026 प्रारंभिक परीक्षा जैसी: हर सही उत्तर पर 1 अंक, हर ग़लत उत्तर पर एक-चौथाई (0.25) अंक कटता है, और छोड़े गए प्रश्न पर कोई अंक नहीं कटता।' },
+  { q: 'इस मॉक टेस्ट की अंक योजना क्या है?', a: 'लोअर PCS 2026 प्रारंभिक परीक्षा जैसी: हर सही उत्तर पर 1 अंक, हर गलत उत्तर पर एक-चौथाई (0.25) अंक कटता है, और छोड़े गए प्रश्न पर कोई अंक नहीं कटता।' },
   { q: 'इसमें 60 प्रश्न और 48 मिनट क्यों हैं?', a: 'असली पेपर में 150 प्रश्न 120 मिनट में करने होते हैं, यानी एक प्रश्न पर लगभग 48 सेकंड। यह टेस्ट उत्तराखंड खंड (इकाई 5 से 10) का है, इसलिए 60 प्रश्नों के लिए उसी रफ़्तार से 48 मिनट रखे गए हैं।' },
   { q: 'क्या ये पिछले वर्षों के प्रश्न हैं?', a: 'नहीं। ये पहाड़ परीक्षा के अध्यायों पर आधारित अभ्यास प्रश्न हैं, जो परीक्षा के पैटर्न पर बनाए गए हैं। पिछले वर्षों के प्रश्नों के लिए PYQ बैंक देखें।' },
   { q: 'क्या यह टेस्ट मुफ़्त है?', a: 'हाँ, पूरी तरह मुफ़्त। न लॉगिन चाहिए, न पंजीकरण। आपके उत्तर केवल आपके फ़ोन या कंप्यूटर में रहते हैं।' },
@@ -45,14 +45,14 @@ const faq = [
       <div><b>{total}</b><span>प्रश्न</span></div>
       <div><b>{MINUTES}</b><span>मिनट</span></div>
       <div><b>+1</b><span>सही उत्तर</span></div>
-      <div><b>−0.25</b><span>ग़लत उत्तर</span></div>
+      <div><b>−0.25</b><span>गलत उत्तर</span></div>
       <div><b>0</b><span>छोड़ा गया</span></div>
     </div>
     <div class="table-wrap"><table>
       <thead><tr><th>इकाई और विषय</th><th>प्रश्न</th></tr></thead>
       <tbody>{byUnit.map((b) => <tr><td>इकाई {b.u}: {b.name}</td><td>{b.n}</td></tr>)}</tbody>
     </table></div>
-    <div class="box-exam"><strong><span class="tag exam">अंक योजना का गणित</span></strong>चार ग़लत उत्तर एक सही उत्तर के बराबर अंक काट देते हैं। इसलिए जिस प्रश्न में दो विकल्प हटा सकें, वहाँ अनुमान लगाना फ़ायदेमंद है, पर बिल्कुल अंदाज़े वाले प्रश्न छोड़ देना बेहतर है।</div>
+    <div class="box-exam"><strong><span class="tag exam">अंक योजना का गणित</span></strong>चार गलत उत्तर एक सही उत्तर के बराबर अंक काट देते हैं। इसलिए जिस प्रश्न में दो विकल्प हटा सकें, वहाँ अनुमान लगाना फ़ायदेमंद है, पर बिल्कुल अंदाज़े वाले प्रश्न छोड़ देना बेहतर है।</div>
     <ul class="mt-rules">
       <li>शुरू करते ही 48 मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
       <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
@@ -353,12 +353,12 @@ const faq = [
     const score = right - wrong * 0.25;
     const pct = Math.max(0, (score / N) * 100);
     const used = Math.max(0, Math.min(D.minutes * 60, Math.round((D.minutes * 60000 - (st.end - (st.fin ?? Math.min(Date.now(), st.end)))) / 1000)));
-    const msg = pct >= 70 ? 'बहुत बढ़िया! उत्तराखंड खंड पर आपकी पकड़ मज़बूत है। अब ग़लत उत्तरों की व्याख्या पढ़कर बची हुई कमियाँ दूर कीजिए।'
+    const msg = pct >= 70 ? 'बहुत बढ़िया! उत्तराखंड खंड पर आपकी पकड़ मज़बूत है। अब गलत उत्तरों की व्याख्या पढ़कर बची हुई कमियाँ दूर कीजिए।'
       : pct >= 50 ? 'अच्छा प्रयास। नीचे जिस इकाई में अंक कम हैं, उसके अध्याय दोबारा पढ़िए और कुछ दिन बाद यह टेस्ट फिर दीजिए।'
-      : 'अभी और तैयारी चाहिए। घबराइए नहीं, हर ग़लत उत्तर के नीचे अध्याय का लिंक है। एक-एक इकाई पक्की कीजिए।';
+      : 'अभी और तैयारी चाहिए। घबराइए नहीं, हर गलत उत्तर के नीचे अध्याय का लिंक है। एक-एक इकाई पक्की कीजिए।';
     const rows = Object.keys(per).sort((a, b) => Number(a) - Number(b)).map((u) => {
       const p = per[u]; const s = p.r - p.w * 0.25;
-      return `<div class="mt-urow"><span class="mt-uname">इकाई ${u}: ${D.units[u]}</span><span class="mt-unum">सही ${p.r}, ग़लत ${p.w}, छोड़े ${p.n - p.r - p.w}</span><b>${fmt(s)} <small>(${p.n} में से)</small></b></div>`;
+      return `<div class="mt-urow"><span class="mt-uname">इकाई ${u}: ${D.units[u]}</span><span class="mt-unum">सही ${p.r}, गलत ${p.w}, छोड़े ${p.n - p.r - p.w}</span><b>${fmt(s)} <small>(${p.n} में से)</small></b></div>`;
     }).join('');
     result.innerHTML = `
       <h2 style="margin-top:0">आपका परिणाम</h2>
@@ -366,17 +366,17 @@ const faq = [
       <div class="mt-score"><b>${fmt(score)}</b><span>${N} में से अंक</span></div>
       <div class="mt-stats">
         <div class="ok"><b>${right}</b><span>सही (+${right})</span></div>
-        <div class="no"><b>${wrong}</b><span>ग़लत (−${fmt(wrong * 0.25)})</span></div>
+        <div class="no"><b>${wrong}</b><span>गलत (−${fmt(wrong * 0.25)})</span></div>
         <div><b>${blank}</b><span>छोड़े</span></div>
         <div><b>${Math.floor(used / 60)}:${String(used % 60).padStart(2, '0')}</b><span>समय लगा</span></div>
       </div>
       <p class="mt-msg">${msg}</p>
       <h3>इकाई-वार प्रदर्शन</h3>
       <div class="mt-units">${rows}</div>
-      <p class="muted">अंक ऐसे निकले: हर सही उत्तर का 1 अंक जोड़ा गया और हर ग़लत उत्तर का 0.25 अंक घटाया गया। असली परीक्षा में भी यही नियम है।</p>
+      <p class="muted">अंक ऐसे निकले: हर सही उत्तर का 1 अंक जोड़ा गया और हर गलत उत्तर का 0.25 अंक घटाया गया। असली परीक्षा में भी यही नियम है।</p>
       <div class="mt-filter" role="group" aria-label="व्याख्या छाँटें">
         <button type="button" class="mt-mini" data-f="all" aria-pressed="true">सभी प्रश्न</button>
-        <button type="button" class="mt-mini" data-f="no" aria-pressed="false">केवल ग़लत (${wrong})</button>
+        <button type="button" class="mt-mini" data-f="no" aria-pressed="false">केवल गलत (${wrong})</button>
         <button type="button" class="mt-mini" data-f="sk" aria-pressed="false">केवल छोड़े (${blank})</button>
         <button type="button" class="mt-mini" id="mt-again">दोबारा दें</button>
       </div>`;
@@ -397,7 +397,7 @@ const faq = [
       const r = a === null ? 'sk' : a === q.a ? 'ok' : 'no';
       li.dataset.r = r;
       li.querySelectorAll<HTMLInputElement>('input').forEach((inp) => { inp.disabled = true; const k = Number(inp.value); const lab = inp.closest('.mt-opt')!; lab.classList.toggle('right', k === q.a); lab.classList.toggle('wrong', a !== null && k === a && a !== q.a); });
-      const v = r === 'ok' ? '<span class="v ok">आपका उत्तर सही (+1)।</span>' : r === 'no' ? '<span class="v no">आपका उत्तर ग़लत (−0.25)।</span>' : '<span class="v sk">आपने यह प्रश्न छोड़ा (0)।</span>';
+      const v = r === 'ok' ? '<span class="v ok">आपका उत्तर सही (+1)।</span>' : r === 'no' ? '<span class="v no">आपका उत्तर गलत (−0.25)।</span>' : '<span class="v sk">आपने यह प्रश्न छोड़ा (0)।</span>';
       const sol = li.querySelector<HTMLElement>('.mt-sol')!;
       sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e} <a href="${q.h}">अध्याय पढ़ें</a>`;
       sol.hidden = false;

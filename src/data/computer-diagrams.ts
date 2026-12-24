@@ -12,7 +12,7 @@ export const CDIAGRAMS: CDiagram[] = [
   { name: 'url-anatomy-dns', alt: 'URL के हिस्से और DNS कैसे काम करता है', caption: 'वेब पते के छह हिस्से, और नाम लिखने पर DNS चार कदमों में पेज कैसे खुलवाता है।', page: '/computer/internet-web/#url', w: 1000, h: 540 },
   { name: 'cloud-service-models', alt: 'क्लाउड कंप्यूटिंग के सेवा मॉडल: IaaS, PaaS, SaaS', caption: 'हर मॉडल में कौन-सी परत आप सँभालते हैं और कौन-सी क्लाउड कंपनी।', page: '/computer/generative-ai/#cloud', w: 960, h: 620 },
   { name: 'ai-ml-deep-learning', alt: 'AI, मशीन लर्निंग, डीप लर्निंग और जनरेटिव AI का संबंध', caption: 'चारों घेरे एक-दूसरे के अंदर: जनरेटिव AI, डीप लर्निंग का; डीप लर्निंग, ML का; और ML, AI का हिस्सा है।', page: '/computer/generative-ai/#ai', w: 900, h: 670 },
-  { name: 'llm-next-word', alt: 'LLM (जैसे ChatGPT) अगला शब्द कैसे चुनता है', caption: 'प्रॉम्प्ट से उत्तर तक: मॉडल हर संभावित शब्द की संभावना निकालकर सबसे संभावित शब्द चुनता है। इसीलिए कभी-कभी आत्मविश्वास से ग़लत उत्तर (हैलुसिनेशन) भी देता है।', page: '/computer/generative-ai/#genai', w: 900, h: 650 },
+  { name: 'llm-next-word', alt: 'LLM (जैसे ChatGPT) अगला शब्द कैसे चुनता है', caption: 'प्रॉम्प्ट से उत्तर तक: मॉडल हर संभावित शब्द की संभावना निकालकर सबसे संभावित शब्द चुनता है। इसीलिए कभी-कभी आत्मविश्वास से गलत उत्तर (हैलुसिनेशन) भी देता है।', page: '/computer/generative-ai/#genai', w: 900, h: 650 },
   { name: 'indiaai-mission-pillars', alt: 'IndiaAI मिशन के 7 स्तंभ', caption: 'मार्च 2024 में स्वीकृत ₹10,371.92 करोड़ का IndiaAI मिशन और उसके सात स्तंभ।', page: '/computer/generative-ai/#bharat', w: 900, h: 580 },
 ];
 export const cd = (name: string) => CDIAGRAMS.find((d) => d.name === name)!;

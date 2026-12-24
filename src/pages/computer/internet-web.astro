@@ -11,7 +11,7 @@ const toc = [
   { id: 'internet', label: 'इंटरनेट: इतिहास' }, { id: 'www', label: 'WWW, वेबसाइट, वेब पेज' }, { id: 'ip', label: 'IP पता' },
   { id: 'url', label: 'URL और डोमेन नाम, DNS' }, { id: 'protocol', label: 'इंटरनेट प्रोटोकॉल' }, { id: 'email', label: 'ईमेल' },
   { id: 'browser', label: 'वेब ब्राउज़र और सर्च इंजन' }, { id: 'html', label: 'HTML की मूल बातें' },
-  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'खुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
   { k: 'इंटरनेट', v: 'ARPANET (1969, अमेरिका) से शुरू। भारत में आम लोगों के लिए 15 अगस्त 1995, VSNL' },
@@ -43,7 +43,7 @@ const urlParts: [string, string][] = [
   ['.in', 'TLD (Top-Level Domain)'], ['/computer/', 'पाथ (सर्वर पर फ़ोल्डर या पेज)'], ['#quiz', 'फ़्रैगमेंट (पेज के अंदर का स्थान)'],
 ];
 const tld: [string, string][] = [
-  ['.com', 'व्यावसायिक'], ['.org', 'संगठन (प्रायः ग़ैर-लाभकारी)'], ['.net', 'नेटवर्क सेवाएँ'], ['.edu', 'शैक्षिक संस्थान (मुख्यतः अमेरिका)'],
+  ['.com', 'व्यावसायिक'], ['.org', 'संगठन (प्रायः गैर-लाभकारी)'], ['.net', 'नेटवर्क सेवाएँ'], ['.edu', 'शैक्षिक संस्थान (मुख्यतः अमेरिका)'],
   ['.gov', 'अमेरिकी सरकार'], ['.gov.in', 'भारत सरकार (जैसे uk.gov.in उत्तराखंड सरकार)'], ['.nic.in', 'NIC की सरकारी साइटें'], ['.ac.in', 'भारत के शैक्षिक संस्थान'],
   ['.mil', 'अमेरिकी सेना'], ['.in, .uk, .jp', 'देश के कोड (ccTLD: country code Top-Level Domain): भारत, ब्रिटेन, जापान'], ['.भारत', 'देवनागरी में भारत का डोमेन'],
 ];
@@ -209,7 +209,7 @@ const sources = [
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>WWW</b></td><td lang="en">World Wide Web</td><td>विश्वव्यापी वेब</td></tr><tr><td><b>URL</b></td><td lang="en">Uniform Resource Locator</td><td>वेब पता</td></tr><tr><td><b>HTTP</b></td><td lang="en">HyperText Transfer Protocol</td><td>वेब पेज भेजने का नियम</td></tr><tr><td><b>HTTPS</b></td><td lang="en">HyperText Transfer Protocol Secure</td><td>सुरक्षित HTTP</td></tr><tr><td><b>FTP</b></td><td lang="en">File Transfer Protocol</td><td>फ़ाइल भेजने का नियम</td></tr><tr><td><b>SMTP</b></td><td lang="en">Simple Mail Transfer Protocol</td><td>ईमेल भेजने का नियम</td></tr><tr><td><b>POP3</b></td><td lang="en">Post Office Protocol version 3</td><td>ईमेल डाउनलोड करने का नियम</td></tr><tr><td><b>IMAP</b></td><td lang="en">Internet Message Access Protocol</td><td>ईमेल सर्वर पर पढ़ने का नियम</td></tr><tr><td><b>DNS</b></td><td lang="en">Domain Name System</td><td>नाम को IP पते में बदलने वाली व्यवस्था</td></tr><tr><td><b>DHCP</b></td><td lang="en">Dynamic Host Configuration Protocol</td><td>अपने-आप IP पता देने का नियम</td></tr><tr><td><b>IP / IPv4 / IPv6</b></td><td lang="en">Internet Protocol (version 4 / 6)</td><td>इंटरनेट पता</td></tr><tr><td><b>ISP</b></td><td lang="en">Internet Service Provider</td><td>इंटरनेट सेवा देने वाली कंपनी</td></tr><tr><td><b>HTML</b></td><td lang="en">HyperText Markup Language</td><td>वेब पेज की मार्कअप भाषा</td></tr><tr><td><b>CSS</b></td><td lang="en">Cascading Style Sheets</td><td>वेब पेज की सजावट</td></tr><tr><td><b>TLD</b></td><td lang="en">Top-Level Domain</td><td>.com, .in जैसा अंतिम हिस्सा</td></tr><tr><td><b>SSL / TLS</b></td><td lang="en">Secure Sockets Layer / Transport Layer Security</td><td>एन्क्रिप्शन की परत</td></tr><tr><td><b>SSH</b></td><td lang="en">Secure Shell</td><td>सुरक्षित दूरस्थ लॉगिन</td></tr><tr><td><b>W3C</b></td><td lang="en">World Wide Web Consortium</td><td>वेब के मानक तय करने वाली संस्था</td></tr><tr><td><b>CERN</b></td><td lang="en">Conseil Européen pour la Recherche Nucléaire</td><td>यूरोपीय नाभिकीय अनुसंधान संगठन (फ़्रेंच नाम)</td></tr><tr><td><b>ARPANET</b></td><td lang="en">Advanced Research Projects Agency Network</td><td>इंटरनेट का पहला रूप (1969)</td></tr><tr><td><b>VSNL</b></td><td lang="en">Videsh Sanchar Nigam Limited</td><td>भारत में इंटरनेट शुरू करने वाली कंपनी</td></tr><tr><td><b>ERNET</b></td><td lang="en">Education and Research Network</td><td>भारत का शैक्षिक नेटवर्क (1986)</td></tr><tr><td><b>CC / BCC</b></td><td lang="en">Carbon Copy / Blind Carbon Copy</td><td>प्रति / गुप्त प्रति</td></tr><tr><td><b>E-mail</b></td><td lang="en">Electronic Mail</td><td>इलेक्ट्रॉनिक डाक</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">10</span>खुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचें: टैप करें</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
   <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>

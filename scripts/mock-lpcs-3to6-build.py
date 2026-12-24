@@ -50,7 +50,7 @@ for f in sorted(glob.glob('src/data/ca-practice/*.json')):
         pool.append(dict(u=5, q=q['q'], options=q['options'], answer=q['answer'], explain=q['explain'],
                          href=f"/current-affairs/month/{d['month']}/", src='ca-' + d['month']))
 
-STOP = set('का की के है हैं में से कौन किस किसे किसने क्या कितना कितनी कितने कब कहाँ को ने और या पर एक यह वह था थी थे हुआ हुई गया गई सही कथन निम्न निम्नलिखित इनमें उत्तराखंड राज्य ज़िले जिले लिए तक भी नहीं किया कीजिए विचार चुनिए अनुसार बारे लगभग'.split())
+STOP = set('का की के है हैं में से कौन किस किसे किसने क्या कितना कितनी कितने कब कहाँ को ने और या पर एक यह वह था थी थे हुआ हुई गया गई सही कथन निम्न निम्नलिखित इनमें उत्तराखंड राज्य ज़िले ज़िले लिए तक भी नहीं किया कीजिए विचार चुनिए अनुसार बारे लगभग'.split())
 def toks(s): return {t for t in re.findall(r'[ऀ-ॿ\w.,₹]+', s) if t not in STOP and len(t) > 1}
 def key(x): return toks(x['q'] + ' ' + x['options'][x['answer']])
 def clash(a, b, same_mock, strict=True):

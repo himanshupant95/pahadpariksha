@@ -23,7 +23,7 @@ export const CHAPTERS: Chapter[] = [
     img: thumb('e/e1/Chandpur_Garhi_Ruins.jpg') },
   { part: 6, slug: 'gorkha-rule', title: 'उत्तराखंड में गोरखा शासन', period: '1790 से 1815 ई.', hook: 'गोरख्याणी, सुब्बा व दिव्य-न्याय, खुड़बुड़ा, खलंगा युद्ध, अल्मोड़ा का पतन और सुगौली संधि', live: true,
     img: thumb('a/a0/Kalinga_War_memorial%2C_Dehradun.jpg') },
-  { part: 7, slug: 'british-rule', title: 'ब्रिटिश कुमाऊँ-गढ़वाल व टिहरी रियासत', period: '1815 से 1949 ई.', hook: 'गार्डनर-ट्रेल-रैमजे, अस्सी साला बंदोबस्त, पटवारी, वन नीति, गढ़वाल राइफल्स, टिहरी के राजा', live: true,
+  { part: 7, slug: 'british-rule', title: 'ब्रिटिश कुमाऊँ-गढ़वाल व टिहरी रियासत', period: '1815 से 1949 ई.', hook: 'गार्डनर-ट्रेल-रैमज़े, अस्सी साला बंदोबस्त, पटवारी, वन नीति, गढ़वाल राइफ़ल्स, टिहरी के राजा', live: true,
     img: thumb('e/e3/Royal_Palace_of_Narendra_Nagar%2C_Uttarakhand_WTK20150913-DSC00029.jpg') },
   { part: 8, slug: 'freedom-struggle', title: 'स्वतंत्रता संग्राम व जन आंदोलन', period: '1857 से 1949 ई.', hook: 'कालू महरा, कुली बेगार, पेशावर कांड, तिलाड़ी, सल्ट-सालम, श्रीदेव सुमन, टिहरी का विलय', live: true,
     img: thumb('e/eb/Kausani%2C_Uttarakhand_263639%2C_India_-_panoramio.jpg') },

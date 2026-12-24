@@ -22,7 +22,7 @@ const schema = [
     { '@type': 'ListItem', position: 4, name: 'उत्तर कुंजी और कटऑफ', item: `${SITE.url}/answer-key/${e.slug}/` } ] },
   { '@context': 'https://schema.org', '@type': 'WebApplication', name: `${short} स्कोर कैलकुलेटर`, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', inLanguage: 'hi-IN', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE.url}/answer-key/${e.slug}/` },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: `${short} में अंक कैसे गिने जाते हैं?`, acceptedAnswer: { '@type': 'Answer', text: `हर सही उत्तर पर ${e.right} अंक, हर ग़लत उत्तर पर ${Math.abs(e.wrong)} अंक कटता है और छोड़े गए प्रश्न पर कुछ नहीं। कुल ${e.questions} प्रश्न, ${e.maxMarks} अंक।` } },
+    { '@type': 'Question', name: `${short} में अंक कैसे गिने जाते हैं?`, acceptedAnswer: { '@type': 'Answer', text: `हर सही उत्तर पर ${e.right} अंक, हर गलत उत्तर पर ${Math.abs(e.wrong)} अंक कटता है और छोड़े गए प्रश्न पर कुछ नहीं। कुल ${e.questions} प्रश्न, ${e.maxMarks} अंक।` } },
     { '@type': 'Question', name: `${short} की उत्तर कुंजी कब आएगी?`, acceptedAnswer: { '@type': 'Answer', text: `आयोग आमतौर पर परीक्षा के कुछ दिन बाद अनंतिम उत्तर कुंजी जारी करता है और आपत्तियों के बाद अंतिम कुंजी। जारी होते ही यह पेज अपडेट होगा, तब आप अपने उत्तर चुनकर सटीक अंक देख सकेंगे।` } },
     { '@type': 'Question', name: 'संभावित कटऑफ कैसे निकाला जाता है?', acceptedAnswer: { '@type': 'Answer', text: 'यहाँ अभ्यर्थी अपना स्कोर गुमनाम रूप से जोड़ते हैं। पर्याप्त स्कोर आने पर स्कोर-वितरण, पदों की संख्या और पिछले वर्षों के रुझान से श्रेणीवार अनुमान दिया जाता है। यह अनुमान है; अंतिम कटऑफ आयोग के परिणाम से ही तय होता है।' } },
   ] },
@@ -45,21 +45,21 @@ const schema = [
     {e.key ? (
       <div class="ak-tabs" role="tablist">
         <button type="button" class="on" data-mode="key">उत्तर चुनकर (सटीक)</button>
-        <button type="button" data-mode="count">सही-ग़लत गिनकर</button>
+        <button type="button" data-mode="count">सही-गलत गिनकर</button>
       </div>
-    ) : <p class="muted">आधिकारिक उत्तर कुंजी आने तक: किसी भी कुंजी से अपने <b>सही</b> और <b>ग़लत</b> उत्तर गिनें और नीचे भरें।</p>}
+    ) : <p class="muted">आधिकारिक उत्तर कुंजी आने तक: किसी भी कुंजी से अपने <b>सही</b> और <b>गलत</b> उत्तर गिनें और नीचे भरें।</p>}
 
     <div data-pane="count" hidden={!!e.key}>
       <div class="ak-in">
         <label>सही उत्तर <input id="ak-r" type="number" inputmode="numeric" min="0" max={e.questions} /></label>
-        <label>ग़लत उत्तर <input id="ak-w" type="number" inputmode="numeric" min="0" max={e.questions} /></label>
+        <label>गलत उत्तर <input id="ak-w" type="number" inputmode="numeric" min="0" max={e.questions} /></label>
       </div>
     </div>
 
     {e.key && (
       <div data-pane="key">
         <label class="ak-set">बुकलेट सीरीज़ <select id="ak-set">{series.map((s) => <option value={s}>{s}</option>)}</select></label>
-        <p class="muted">हर प्रश्न के आगे अपना चुना विकल्प दबाएँ; छोड़ा हो तो खाली रहने दें। अंक साथ-साथ बनते हैं।</p>
+        <p class="muted">हर प्रश्न के आगे अपना चुना विकल्प दबाएँ; छोड़ा हो तो ख़ाली रहने दें। अंक साथ-साथ बनते हैं।</p>
         <ol class="ak-grid" id="ak-grid">
           {Array.from({ length: e.questions }, (_, i) => (
             <li data-i={i}><span>{i + 1}</span>{['A', 'B', 'C', 'D'].map((o) => <button type="button" data-o={o}>{o}</button>)}</li>
@@ -75,7 +75,7 @@ const schema = [
   </section>
 
   <section class="ak-box" id="ak-live">
-    <h2>2. दूसरों के मुक़ाबले आप कहाँ हैं</h2>
+    <h2>2. दूसरों के मुकाबले आप कहाँ हैं</h2>
     <p class="muted" id="ak-live-note">अपना स्कोर गुमनाम रूप से जोड़ें। नाम, फ़ोन या ईमेल नहीं लिया जाता; एक डिवाइस से एक ही स्कोर गिना जाता है (दोबारा भेजने पर पुराना बदल जाता है)।</p>
     <div class="ak-send">
       <label>श्रेणी <select id="ak-cat">{Object.entries(CAT_HI).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
@@ -123,14 +123,14 @@ const schema = [
   const status = $('ak-status');
   if (!open) {
     const days = Math.round((Date.parse(D.open) - Date.parse(todayIST)) / 864e5);
-    status.innerHTML = `⏳ परीक्षा में <b>${days} दिन</b> बाक़ी। स्कोर जोड़ना परीक्षा के दिन से खुलेगा; तब तक ऊपर का कैलकुलेटर अभ्यास के लिए आज़मा सकते हैं।`;
-  } else status.innerHTML = D.key ? (D.ks === 'expected' ? '🟡 हमारी संभावित उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर अनुमानित अंक देखें।' : '✅ आयोग की उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखें।') : '📝 परीक्षा हो चुकी है। अपने सही-ग़लत गिनकर स्कोर निकालें और नीचे जोड़ें।';
+    status.innerHTML = `⏳ परीक्षा में <b>${days} दिन</b> बाकी। स्कोर जोड़ना परीक्षा के दिन से खुलेगा; तब तक ऊपर का कैलकुलेटर अभ्यास के लिए आज़मा सकते हैं।`;
+  } else status.innerHTML = D.key ? (D.ks === 'expected' ? '🟡 हमारी संभावित उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर अनुमानित अंक देखें।' : '✅ आयोग की उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखें।') : '📝 परीक्षा हो चुकी है। अपने सही-गलत गिनकर स्कोर निकालें और नीचे जोड़ें।';
 
   const show = (r: number, w: number, extra = '') => {
-    if (r + w > D.q) { $('ak-break').textContent = `सही + ग़लत मिलाकर ${D.q} से ज़्यादा नहीं हो सकते।`; $('ak-result').hidden = false; score = null; ($('ak-submit') as HTMLButtonElement).disabled = true; return; }
+    if (r + w > D.q) { $('ak-break').textContent = `सही + गलत मिलाकर ${D.q} से ज़्यादा नहीं हो सकते।`; $('ak-result').hidden = false; score = null; ($('ak-submit') as HTMLButtonElement).disabled = true; return; }
     score = r * D.r + w * D.w;
     $('ak-score').textContent = fmt(score);
-    $('ak-break').textContent = `सही ${r} (+${fmt(r * D.r)}), ग़लत ${w} (${fmt(w * D.w)}), छोड़े ${D.q - r - w}${extra}`;
+    $('ak-break').textContent = `सही ${r} (+${fmt(r * D.r)}), गलत ${w} (${fmt(w * D.w)}), छोड़े ${D.q - r - w}${extra}`;
     $('ak-result').hidden = false;
     ($('ak-submit') as HTMLButtonElement).disabled = !open || !D.worker;
   };

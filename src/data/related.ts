@@ -5,11 +5,11 @@ const L: Record<string, string> = {
   '/geography/agriculture-land-use/': 'कृषि, बागवानी और पशुपालन',
   '/geography/resources-industries/': 'संसाधन, उद्योग और परिवहन',
   '/geography/disasters-environment/': 'आपदाएँ, पर्यावरण और जन-आंदोलन',
-  '/gk/districts/dehradun/': 'देहरादून जिला', '/gk/districts/haridwar/': 'हरिद्वार जिला', '/gk/districts/nainital/': 'नैनीताल जिला',
-  '/gk/districts/almora/': 'अल्मोड़ा जिला', '/gk/districts/pauri-garhwal/': 'पौड़ी गढ़वाल जिला', '/gk/districts/tehri-garhwal/': 'टिहरी गढ़वाल जिला',
-  '/gk/districts/udham-singh-nagar/': 'ऊधम सिंह नगर जिला', '/gk/districts/chamoli/': 'चमोली जिला', '/gk/districts/pithoragarh/': 'पिथौरागढ़ जिला',
-  '/gk/districts/uttarkashi/': 'उत्तरकाशी जिला', '/gk/districts/rudraprayag/': 'रुद्रप्रयाग जिला', '/gk/districts/bageshwar/': 'बागेश्वर जिला',
-  '/gk/districts/champawat/': 'चंपावत जिला', '/gk/districts/': 'सभी 13 जिले (देवभूमि दर्पण)',
+  '/gk/districts/dehradun/': 'देहरादून ज़िला', '/gk/districts/haridwar/': 'हरिद्वार ज़िला', '/gk/districts/nainital/': 'नैनीताल ज़िला',
+  '/gk/districts/almora/': 'अल्मोड़ा ज़िला', '/gk/districts/pauri-garhwal/': 'पौड़ी गढ़वाल ज़िला', '/gk/districts/tehri-garhwal/': 'टिहरी गढ़वाल ज़िला',
+  '/gk/districts/udham-singh-nagar/': 'ऊधम सिंह नगर ज़िला', '/gk/districts/chamoli/': 'चमोली ज़िला', '/gk/districts/pithoragarh/': 'पिथौरागढ़ ज़िला',
+  '/gk/districts/uttarkashi/': 'उत्तरकाशी ज़िला', '/gk/districts/rudraprayag/': 'रुद्रप्रयाग ज़िला', '/gk/districts/bageshwar/': 'बागेश्वर ज़िला',
+  '/gk/districts/champawat/': 'चंपावत ज़िला', '/gk/districts/': 'सभी 13 ज़िले (देवभूमि दर्पण)',
   '/history/prehistoric-uttarakhand/': 'प्रागैतिहासिक उत्तराखंड', '/history/ancient-uttarakhand/': 'प्राचीन उत्तराखंड',
   '/history/kartikeyapur-katyuri/': 'कत्यूरी राजवंश', '/history/chand-dynasty/': 'चंद राजवंश', '/history/parmar-dynasty/': 'परमार राजवंश',
   '/history/gorkha-rule/': 'गोरखा शासन', '/history/british-rule/': 'ब्रिटिश शासन', '/history/freedom-struggle/': 'स्वतंत्रता संग्राम',
@@ -22,8 +22,8 @@ const L: Record<string, string> = {
   '/polity/political-evolution/': 'राजनीतिक विकास', '/polity/governor/': 'राज्यपाल', '/polity/chief-minister-council-of-ministers/': 'मुख्यमंत्री और मंत्रिपरिषद', '/polity/legislative-process-budget/': 'कानून, बजट और सदन की प्रक्रिया', '/polity/panchayati-raj/': 'पंचायती राज', '/polity/urban-local-bodies/': 'नगर निकाय', '/polity/elections-parties/': 'चुनाव और राजनीतिक दल', '/polity/constitutional-statutory-bodies/': 'संवैधानिक और कानूनी आयोग', '/polity/contemporary-governance/': 'आज के शासन के मुद्दे', '/polity/administrative-structure/': 'सचिवालय से गाँव तक प्रशासन', '/polity/centre-state-relations/': 'केंद्र-राज्य संबंध',
   '/polity/legislative-assembly/': 'उत्तराखंड विधानसभा', '/polity/judiciary/': 'उच्च न्यायालय और निचली अदालतें',
   '/polity/land-revenue-system/': 'भूमि व्यवस्था और राजस्व प्रशासन', '/polity/special-laws/': 'उत्तराखंड के ख़ास कानून',
-  '/gk/uttarakhand-tulnatmak-talikayen/': 'तुलनात्मक तालिकाएँ (जिलों की रैंक)', '/gk/uttarakhand-sanskriti-janjatiyan/': 'संस्कृति और जनजातियाँ', '/gk/uttarakhand-veshbhusha-vadya-sahitya/': 'संस्कृति भाग 2: वेशभूषा, वाद्य, साहित्य, खेल',
-  '/gk/uttarakhand-varsh-2025-26/': 'वर्ष 2025–26 की समीक्षा', '/gk/uttarakhand-budget-2026-27/': 'उत्तराखंड बजट 2026–27', '/gk/uttarakhand-arthik-sarvekshan-2025-26/': 'आर्थिक सर्वेक्षण 2025–26', '/gk/uttarakhand-van-report/': 'उत्तराखंड वन रिपोर्ट (ISFR 2023)', '/gk/uttarakhand-boliyan/': 'उत्तराखंड की भाषाएँ और बोलियाँ', '/gk/uttarakhand-pariksha-tathya/': 'परीक्षा के लिए जरूरी तथ्य', '/gk/uttarakhand-pariyojanayen/': 'परियोजनाएँ: जलविद्युत, बाँध, परिवहन', '/gk/uttarakhand-pratham-sansthan-niti/': 'पहली बार, दिवस और संस्थान',
+  '/gk/uttarakhand-tulnatmak-talikayen/': 'तुलनात्मक तालिकाएँ (ज़िलों की रैंक)', '/gk/uttarakhand-sanskriti-janjatiyan/': 'संस्कृति और जनजातियाँ', '/gk/uttarakhand-veshbhusha-vadya-sahitya/': 'संस्कृति भाग 2: वेशभूषा, वाद्य, साहित्य, खेल',
+  '/gk/uttarakhand-varsh-2025-26/': 'वर्ष 2025–26 की समीक्षा', '/gk/uttarakhand-budget-2026-27/': 'उत्तराखंड बजट 2026–27', '/gk/uttarakhand-arthik-sarvekshan-2025-26/': 'आर्थिक सर्वेक्षण 2025–26', '/gk/uttarakhand-van-report/': 'उत्तराखंड वन रिपोर्ट (ISFR 2023)', '/gk/uttarakhand-boliyan/': 'उत्तराखंड की भाषाएँ और बोलियाँ', '/gk/uttarakhand-pariksha-tathya/': 'परीक्षा के लिए ज़रूरी तथ्य', '/gk/uttarakhand-pariyojanayen/': 'परियोजनाएँ: जलविद्युत, बाँध, परिवहन', '/gk/uttarakhand-pratham-sansthan-niti/': 'पहली बार, दिवस और संस्थान',
   '/exams/uksssc-snatak-star-2026/': 'UKSSSC स्नातक स्तरीय भर्ती 2026', '/exams/uksssc-snatak-star-2026/aavedan-kaise-karen/': 'UKSSSC स्नातक स्तर 2026: आवेदन कैसे करें', '/gk/uttarakhand-shiksha/': 'उत्तराखंड में शिक्षा: संस्थान और पहलें', '/gk/uttarakhand-vibhutiyan/': 'उत्तराखंड की प्रमुख विभूतियाँ', '/hindi/': 'सामान्य हिंदी: सभी अध्याय', '/hindi/sandhi/': 'संधि और संधि-विच्छेद', '/hindi/samas/': 'समास और समास-विग्रह', '/hindi/vartani-vakya-shuddhi/': 'वर्तनी और वाक्य-शुद्धि', '/hindi/muhavare-lokoktiyan/': 'मुहावरे और लोकोक्तियाँ', '/hindi/shabd-bhandar/': 'शब्द-भंडार: तत्सम, तद्भव, पर्याय, विलोम', '/hindi/shabd-sanrachna/': 'संज्ञा से क्रिया तक, उपसर्ग और प्रत्यय', '/hindi/varn-vichar/': 'हिंदी भाषा, देवनागरी और वर्ण-विचार', '/hindi/vakya-parichay/': 'वाक्य परिचय', '/hindi/patra-lekhan/': 'पत्र-लेखन और कार्यालयी हिंदी', '/hindi/jansanchar-computer/': 'जनसंचार और हिंदी में कंप्यूटर',
   '/gk/uttarakhand-yojanayen/': 'उत्तराखंड की योजनाएँ', '/gk/uttarakhand-arthvyavastha/': 'अर्थव्यवस्था और GI टैग', '/gk/uttarakhand-maps/': 'उत्तराखंड के नक्शे', '/gk/uttarakhand-blank-map/': 'रिक्त मानचित्र PDF: ज़िले और नदियाँ', '/gk/uttarakhand-interactive-map/': 'इंटरैक्टिव मानचित्र और ज़िला पहचानो खेल', '/gk/uttarakhand-river-map/': 'नदी मानचित्र (A3 पोस्टर)', '/gk/uttarakhand-history-timeline/': 'इतिहास की समयरेखा (A3 पोस्टर)', '/gk/uttarakhand-district-data/': '13 ज़िलों का डेटा (CSV)', '/resources/': 'मुफ़्त मानचित्र, पोस्टर और डेटा',
   '/pyq/': 'पिछले प्रश्नपत्र (आधिकारिक कुंजी)', '/quiz/': 'सभी क्विज़', '/current-affairs/': 'रोज़ का करेंट अफेयर्स', '/current-affairs/national/': 'साप्ताहिक राष्ट्रीय-अंतरराष्ट्रीय करेंट अफेयर्स',
@@ -51,7 +51,7 @@ const M: Record<string, string[]> = {
   '/geography/agriculture-land-use/': ['/geography/soils-vegetation/', '/geography/resources-industries/', '/gk/uttarakhand-arthvyavastha/', '/polity/land-revenue-system/', '/geography/population-settlement/'],
   '/geography/disasters-environment/': ['/polity/contemporary-governance/', '/polity/administrative-structure/', '/geography/climate/', '/geography/glaciers/', '/geography/himalaya-formation-geology/', '/gk/uttarakhand-vibhutiyan/'],
   '/geography/resources-industries/': ['/gk/uttarakhand-pariyojanayen/', '/geography/agriculture-land-use/', '/gk/uttarakhand-arthvyavastha/', '/geography/rivers-drainage/', '/gk/uttarakhand-yojanayen/', '/geography/disasters-environment/'],
-  // जिले → इतिहास/भूगोल/विशेष
+  // ज़िले → इतिहास/भूगोल/विशेष
   '/gk/districts/dehradun/': ['/history/ancient-uttarakhand/', '/history/gorkha-rule/', '/geography/physiographic-divisions/', '/gk/uttarakhand-sanskriti-janjatiyan/', '/polity/state-formation-constitutional-process/'],
   '/gk/districts/haridwar/': ['/geography/rivers-drainage/', '/history/british-rule/', '/gk/uttarakhand-varsh-2025-26/', '/history/ancient-uttarakhand/', '/geography/resources-industries/'],
   '/gk/districts/nainital/': ['/geography/physiographic-divisions/', '/geography/biodiversity-protected-areas/', '/history/british-rule/', '/geography/climate/'],
@@ -65,7 +65,7 @@ const M: Record<string, string[]> = {
   '/gk/districts/rudraprayag/': ['/geography/rivers-drainage/', '/geography/glaciers/', '/gk/uttarakhand-varsh-2025-26/', '/gk/uttarakhand-sanskriti-janjatiyan/', '/gk/uttarakhand-veshbhusha-vadya-sahitya/'],
   '/gk/districts/bageshwar/': ['/history/british-rule/', '/history/freedom-struggle/', '/history/kartikeyapur-katyuri/', '/geography/glaciers/'],
   '/gk/districts/champawat/': ['/history/chand-dynasty/', '/gk/uttarakhand-sanskriti-janjatiyan/', '/geography/location-extent-boundaries/', '/history/gorkha-rule/'],
-  // इतिहास → जिले
+  // इतिहास → ज़िले
   '/history/prehistoric-uttarakhand/': ['/gk/districts/almora/', '/gk/districts/chamoli/', '/geography/physiographic-divisions/', '/gk/uttarakhand-sanskriti-janjatiyan/'],
   '/history/ancient-uttarakhand/': ['/gk/districts/dehradun/', '/gk/districts/udham-singh-nagar/', '/gk/districts/haridwar/', '/gk/districts/pauri-garhwal/'],
   '/history/kartikeyapur-katyuri/': ['/gk/districts/bageshwar/', '/gk/districts/almora/', '/gk/districts/chamoli/'],
@@ -76,7 +76,7 @@ const M: Record<string, string[]> = {
   '/history/freedom-struggle/': ['/gk/districts/tehri-garhwal/', '/gk/districts/bageshwar/', '/gk/districts/almora/', '/gk/uttarakhand-vibhutiyan/'],
   '/history/uttarakhand-since-2000/': ['/history/statehood-movement/', '/polity/chief-minister-council-of-ministers/', '/polity/governor/', '/polity/elections-parties/', '/polity/special-laws/', '/geography/disasters-environment/'],
   '/history/statehood-movement/': ['/history/uttarakhand-since-2000/', '/polity/state-formation-constitutional-process/', '/polity/chief-minister-council-of-ministers/', '/polity/political-evolution/', '/gk/districts/udham-singh-nagar/', '/gk/districts/dehradun/', '/gk/uttarakhand-vibhutiyan/'],
-  // भूगोल → जिले
+  // भूगोल → ज़िले
   '/geography/location-extent-boundaries/': ['/gk/districts/pithoragarh/', '/gk/districts/champawat/', '/gk/districts/uttarkashi/', '/gk/uttarakhand-tulnatmak-talikayen/', '/gk/uttarakhand-maps/', '/polity/centre-state-relations/'],
   '/geography/himalaya-formation-geology/': ['/gk/districts/chamoli/', '/gk/districts/pithoragarh/', '/gk/districts/uttarkashi/'],
   '/geography/physiographic-divisions/': ['/gk/districts/nainital/', '/gk/districts/udham-singh-nagar/', '/gk/districts/dehradun/', '/gk/uttarakhand-maps/'],

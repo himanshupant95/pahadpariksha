@@ -1,11 +1,27 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { MOCK_SETS } from '../../data/mock-sets';
-const exam = MOCK_SETS.filter((m) => m.group === 'exam');
-const gk = MOCK_SETS.filter((m) => m.group === 'gk');
+import PracticeTabs from '../../components/PracticeTabs.astro';
+import { phase } from '../../lib/phase';
+interface Row { href: string; t: string; s: string; d: string; real: boolean }
+const row = (m: (typeof MOCK_SETS)[number]): Row => ({ href: `/mock-test/${m.slug}/`, t: m.name.replace(/^असली पेपर: /, ''), s: `${m.n} प्रश्न · ${m.minutes} मिनट`, d: m.line, real: !!m.real });
+// a test belongs to the exam page set in mock-sets.ts; practice tests first, then real papers
+const of = (page: string) => MOCK_SETS.filter((m) => m.group === 'exam' && m.page?.[0] === page).map(row).sort((a, b) => +a.real - +b.real);
+const lpcs: Row[] = [1, 2, 3, 4, 5, 6].map((k) => ({ href: `/exams/lower-pcs-2026/mock-test-${k}/`, t: `लोअर PCS मॉक टेस्ट ${k}`, s: '60 प्रश्न · 48 मिनट', d: 'उत्तराखंड खंड की इकाई 5 से 10', real: false }));
+const P = { snatak: '/exams/uksssc-snatak-star-2026/', con: '/exams/uttarakhand-police-constable/', si: '/exams/uttarakhand-police-si/', lpcs: '/exams/lower-pcs-2026/' };
+const L = { id: 'lower-pcs', h: 'लोअर PCS 2026', note: 'हर टेस्ट 60 प्रश्न, 48 मिनट: उत्तराखंड खंड की इकाई 5 से 10 · प्रारंभिक परीक्षा 27 दिसंबर 2026', page: P.lpcs, rows: lpcs };
+const rest = [
+  { id: 'snatak', h: 'UKSSSC स्नातक स्तर', note: 'पटवारी, लेखपाल, ग्राम पंचायत विकास अधिकारी · परीक्षा 23 मई 2027 (संभावित)', page: P.snatak, rows: of(P.snatak) },
+  { id: 'constable', h: 'पुलिस कांस्टेबल', note: 'लिखित परीक्षा 4 अप्रैल 2027 (अनंतिम)', page: P.con, rows: of(P.con) },
+  { id: 'si', h: 'पुलिस SI', note: 'लिखित परीक्षा 18 अप्रैल 2027 (संभावित)', page: P.si, rows: of(P.si) },
+];
+const gkG = { id: 'gk', h: 'उत्तराखंड सामान्य ज्ञान', note: 'हर परीक्षा के काम का', page: '/gk/', rows: MOCK_SETS.filter((m) => m.group === 'gk').map(row) };
+const groups = phase('LPCS') === 'over' ? [...rest, L, gkG] : [L, ...rest, gkG];
+const total = groups.reduce((a, g) => a + g.rows.length, 0);
+if (total !== MOCK_SETS.length + 6) throw new Error('mock-test hub: a test in mock-sets.ts has no exam group');
 const faq = [
   { q: 'उत्तराखंड GK का फ़्री मॉक टेस्ट कहाँ दें?', a: 'इसी पेज पर। उत्तराखंड GK के 3 टेस्ट, UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के एक-एक टेस्ट, UKSSSC के 100-100 प्रश्नों वाले 3 पूरे टेस्ट, पुलिस SI 2025, पुलिस कांस्टेबल 2025 और 2022 तथा पटवारी/लेखपाल 2022 के असली पेपर और लोअर PCS 2026 के 6 टेस्ट उपलब्ध हैं। किसी में लॉगिन नहीं चाहिए।' },
-  { q: 'क्या टेस्ट में ऋणात्मक अंकन है?', a: 'हाँ। हर सही उत्तर पर 1 अंक और हर ग़लत उत्तर पर ¼ अंक की कटौती, जैसा UKSSSC और UKPSC की परीक्षाओं में होता है।' },
+  { q: 'क्या टेस्ट में ऋणात्मक अंकन है?', a: 'हाँ। हर सही उत्तर पर 1 अंक और हर गलत उत्तर पर ¼ अंक की कटौती, जैसा UKSSSC और UKPSC की परीक्षाओं में होता है।' },
   { q: 'क्या उत्तर की व्याख्या मिलती है?', a: 'हाँ। टेस्ट जमा करते ही कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या अध्याय के लिंक के साथ मिलती है।' },
 ];
 const schema = [
@@ -18,22 +34,24 @@ const schema = [
 <Base title="उत्तराखंड GK मॉक टेस्ट फ़्री (हिंदी): UKSSSC, UKPSC, पुलिस" description="Uttarakhand GK Mock Test Free in Hindi: UKSSSC स्नातक स्तर, पुलिस कांस्टेबल, SI और लोअर PCS के मॉक टेस्ट, टाइमर, ¼ ऋणात्मक अंक और पूरी व्याख्या के साथ।" schema={schema}>
   <nav class="crumbs"><a href="/">होम</a> › मॉक टेस्ट</nav>
   <header class="mh">
-    <h1>उत्तराखंड GK मॉक टेस्ट</h1>
-    <p>{MOCK_SETS.length + 6} फ़्री टेस्ट, हिंदी में। घड़ी चलती है, ग़लत उत्तर पर ¼ अंक कटता है और अंत में हर प्रश्न की व्याख्या मिलती है।</p>
-    <a class="mb" href="/mock-test/uttarakhand-gk-1/">GK टेस्ट 1 शुरू करें</a>
+    <h1>उत्तराखंड मॉक टेस्ट: GK, UKSSSC, UKPSC और पुलिस</h1>
+    <p>{total} फ़्री टेस्ट, हिंदी में। घड़ी चलती है, गलत उत्तर पर ¼ अंक कटता है और अंत में हर प्रश्न की व्याख्या मिलती है।</p>
+    <nav class="mj" aria-label="परीक्षा चुनें">{groups.map((g) => <a href={`#${g.id}`}>{g.h} <small>{g.rows.length}</small></a>)}</nav>
   </header>
-  <h2 id="gk">उत्तराखंड सामान्य ज्ञान</h2>
-  <div class="mg">{gk.map((m) => <a class="mc" href={`/mock-test/${m.slug}/`}><strong>{m.name}</strong><span>{m.n} प्रश्न · {m.minutes} मिनट</span><small>{m.line}</small></a>)}</div>
-  <h2 id="pariksha">परीक्षा के अनुसार</h2>
-  <div class="mg">
-    {exam.map((m) => <a class="mc ex" href={`/mock-test/${m.slug}/`}><strong>{m.name}</strong><span>{m.n} प्रश्न · {m.minutes} मिनट</span><small>{m.line}</small></a>)}
-    <a class="mc ex" href="/exams/lower-pcs-2026/mock-test-1/"><strong>लोअर PCS 2026: मॉक टेस्ट 1 से 6</strong><span>हर टेस्ट 60 प्रश्न · 48 मिनट</span><small>उत्तराखंड खंड की इकाई 5 से 10। परीक्षा 27 दिसंबर 2026</small></a>
-  </div>
+  <PracticeTabs on="mock" />
+  {groups.map((g) => (
+    <section class="mgp" aria-labelledby={g.id}>
+      <h2 id={g.id}>{g.h}</h2>
+      <p class="mn">{g.note} · <a href={g.page}>{g.id === 'gk' ? 'सभी अध्याय' : 'परीक्षा की पूरी जानकारी'}</a></p>
+      {g.id === 'lower-pcs' ? <div class="m6">{g.rows.map((r, i) => <a href={r.href}>टेस्ट {i + 1}</a>)}</div> : <ul class="ml">
+        {g.rows.map((r) => <li><a href={r.href}><span class="mt1"><strong>{r.t}</strong>{r.real && <em>असली पेपर</em>}</span><span class="ms">{r.s}</span><small>{r.d}</small></a></li>)}
+      </ul>}
+    </section>
+  ))}
   <h2 id="aur">और अभ्यास</h2>
   <ul>
     <li><a href="/current-affairs/abhyas/">मासिक करेंट अफेयर्स टेस्ट</a>: हर महीने की घटनाओं पर प्रश्न और PDF।</li>
     <li><a href="/pyq/series/">विषयवार पिछले प्रश्न</a>: UKPSC और UKSSSC के असली प्रश्न, आधिकारिक कुंजी के साथ।</li>
-    <li><a href="/quiz/">अध्याय के क्विज़</a>: एक अध्याय पढ़कर तुरंत जाँचने के लिए।</li>
     <li><a href="/gk/uttarakhand-gk-pdf/">उत्तराखंड GK PDF</a>: छपवाकर दोहराने के लिए प्रश्न और उत्तर।</li>
   </ul>
   <h2 id="faq">सवाल-जवाब</h2>
@@ -43,10 +61,17 @@ const schema = [
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
   .mh { padding: 24px; border-radius: 18px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #15803d 0%, #14532d 55%, #0b1f14 100%); }
   .mh h1 { color: #fff; margin: 0 0 8px; } .mh p { margin: 0 0 16px; color: #dcfce7; }
-  .mb { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border-radius: 10px; background: #fde68a; color: #713f12; font-weight: 700; text-decoration: none; }
-  .mg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 8px; }
-  .mc { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; }
-  .mc:hover { border-color: var(--green-2); } .mc strong { color: var(--green); font-size: 1.08rem; line-height: 1.4; }
-  .mc.ex strong { color: #1e3a8a; } .mc span { font-weight: 700; font-size: .92rem; } .mc small { color: var(--muted); line-height: 1.5; }
+  .mj { display: flex; flex-wrap: wrap; gap: 8px; }
+  .mj a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 5px 14px; border-radius: 999px; background: #fde68a; color: #713f12; font-weight: 700; font-size: .93rem; text-decoration: none; }
+  .mj small { background: #713f12; color: #fde68a; border-radius: 999px; padding: 0 7px; font-size: .78rem; }
+  .mgp h2 { scroll-margin-top: 120px; margin-bottom: 2px; } .mn { margin: 0 0 8px; color: var(--muted); font-size: .92rem; }
+  .m6 { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; margin: 0 0 22px; } .m6 a { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--green); font-weight: 700; text-decoration: none; } .m6 a:hover { border-color: var(--green-2); }
+  .ml { list-style: none; padding: 0; margin: 0 0 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+  .ml li { margin: 0; } .ml li + li { border-top: 1px solid var(--line); }
+  .ml a { display: grid; grid-template-columns: 1fr auto; gap: 1px 12px; align-items: baseline; padding: 11px 14px; color: var(--ink); text-decoration: none; } .ml a:hover { background: #f0fdf4; }
+  .ml strong { color: var(--green); font-size: 1.02rem; line-height: 1.4; }
+  .ml em { display: inline-block; margin-left: 8px; font-style: normal; font-size: .72rem; font-weight: 700; color: #7c2d12; background: #ffedd5; border-radius: 6px; padding: 1px 7px; vertical-align: 2px; }
+  .ms { font-size: .85rem; font-weight: 700; white-space: nowrap; } .ml small { grid-column: 1 / -1; color: var(--muted); line-height: 1.5; }
+  @media (max-width: 560px) { .ml a { grid-template-columns: 1fr; } }
   .fq { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; background: var(--card); } .fq summary { font-weight: 700; cursor: pointer; } .fq p { margin: 8px 0 0; }
 </style>

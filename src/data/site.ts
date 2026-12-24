@@ -6,7 +6,7 @@ export const SITE = {
   homeTitle: 'UKSSSC, UKPSC तैयारी: उत्तराखंड GK, PYQ, मॉक टेस्ट | पहाड़ परीक्षा',
   tagline: 'उत्तराखंड प्रतियोगी परीक्षाओं की संपूर्ण तैयारी',
   description:
-    'UKSSSC और UKPSC परीक्षाओं के लिए उत्तराखंड सामान्य ज्ञान, सिलेबस, पिछले वर्षों के प्रश्न पत्र, करेंट अफेयर्स और मुफ्त प्रैक्टिस क्विज़, हिंदी में।',
+    'UKSSSC और UKPSC परीक्षाओं के लिए उत्तराखंड सामान्य ज्ञान, सिलेबस, पिछले वर्षों के प्रश्न पत्र, करेंट अफेयर्स और मुफ़्त प्रैक्टिस क्विज़, हिंदी में।',
   lang: 'hi',
   locale: 'hi_IN',
   author: {
@@ -32,11 +32,12 @@ export const SITE = {
 
 export const NAV = [
   { href: '/', label: 'Home', hi: 'होम' },
-  { href: '/notices/', label: 'Notices', hi: 'सूचनाएँ' },
-  { href: '/current-affairs/', label: 'Current Affairs', hi: 'करेंट अफेयर्स' },
   { href: '/exams/', label: 'Exams', hi: 'परीक्षाएँ' },
+  { href: '/mock-test/', label: 'Mock Tests', hi: 'मॉक टेस्ट' },
+  { href: '/pyq/', label: 'Past Papers', hi: 'पिछले पेपर' },
   { href: '/gk/', label: 'Uttarakhand GK', hi: 'उत्तराखंड GK' },
-  { href: '/quiz/', label: 'Quiz', hi: 'क्विज़' },
+  { href: '/current-affairs/', label: 'Current Affairs', hi: 'करेंट अफेयर्स' },
+  { href: '/notices/', label: 'Notices', hi: 'सूचनाएँ' },
   { href: '/store/', label: 'PDF Store', hi: 'PDF स्टोर' },
   { href: '/search/', label: 'Search', hi: 'खोजें' },
 ];

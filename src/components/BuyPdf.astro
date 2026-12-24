@@ -6,7 +6,7 @@ interface Props { items?: StoreItem['key'][]; head?: string; note?: string }
 const { items = ['kit', 'pyq', 'combo'], head = 'पूरी तैयारी एक PDF में', note } = Astro.props;
 const list = items.map((k) => STORE[k]);
 ---
-<aside class="bpdf notranslate" translate="no" aria-label="PDF खरीदें">
+<aside class="bpdf notranslate" translate="no" aria-label="PDF ख़रीदें">
   <p class="bpdf-h">{head}</p>
   {note && <p class="bpdf-n">{note}</p>}
   <div class="bpdf-g">
@@ -17,7 +17,7 @@ const list = items.map((k) => STORE[k]);
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
         <span class="bpdf-f">
           <span class="bpdf-p">{p.was && <s>₹{p.was}</s>}₹{p.price}</span>
-          <span class="bpdf-b">PDF खरीदें</span>
+          <span class="bpdf-b">PDF ख़रीदें</span>
         </span>
       </a>
     ))}

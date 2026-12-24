@@ -1,5 +1,5 @@
 ---
-// Uttarakhand Budget 2026-27. Every fiscal number comes from the official "Budget at a Glance" (बजट एक नजर में),
+// Uttarakhand Budget 2026-27. Every fiscal number comes from the official "Budget at a Glance" (बजट एक नज़र में),
 // Budget Directorate, Govt of Uttarakhand (₹ crore; receipt details in ₹ thousand, converted here).
 // Scheme allocations come from the government's budget-day statement (9 Mar 2026). Shares are computed below, never typed.
 import Article from '../../layouts/Article.astro';
@@ -17,7 +17,7 @@ const SVG_ASSET = '/images/budget/uttarakhand-budget-2026-27.svg';
 const inr = (n: number, d = 2) => n.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
 const pct = (a: number, b: number) => ((a / b) * 100).toFixed(1);
 
-// बजट एक नजर में (₹ करोड़): [वास्तविक 2024-25, बजट अनुमान 2025-26, संशोधित अनुमान 2025-26, बजट अनुमान 2026-27]
+// बजट एक नज़र में (₹ करोड़): [वास्तविक 2024-25, बजट अनुमान 2025-26, संशोधित अनुमान 2025-26, बजट अनुमान 2026-27]
 const glance: [string, number[], boolean?][] = [
   ['राजस्व प्राप्तियाँ', [51473.34, 62540.54, 62639.45, 67525.77], true],
   ['पूँजीगत प्राप्तियाँ', [39745.20, 38494.21, 39576.36, 42617.35]],
@@ -44,7 +44,7 @@ const receipts = [
   { k: 'ऋणों की वसूली', v: 27.35, c: '#e11d48', note: 'सरकार के दिए ऋणों की वापसी।' },
 ];
 
-// कुल व्यय ₹1,11,703.21 करोड़ का ढाँचा (बजट एक नजर में की पंक्तियाँ 9, 12, 13, 15)
+// कुल व्यय ₹1,11,703.21 करोड़ का ढाँचा (बजट एक नज़र में की पंक्तियाँ 9, 12, 13, 15)
 const TOTAL_E = 111703.21;
 const spend = [
   { k: 'राजस्व व्यय', v: 64989.44, c: '#0f766e' },
@@ -90,14 +90,14 @@ const sectors: [string, number][] = [
 const secMax = Math.max(...sectors.map((s) => s[1]));
 
 const toc: [string, string][] = [
-  ['ek-nazar', 'एक नज़र में'], ['aankde', 'बजट एक नजर में (4 साल)'], ['aay', 'पैसा कहाँ से आता है'], ['vyay', 'पैसा कहाँ जाता है'],
+  ['ek-nazar', 'एक नज़र में'], ['aankde', 'बजट एक नज़र में (4 साल)'], ['aay', 'पैसा कहाँ से आता है'], ['vyay', 'पैसा कहाँ जाता है'],
   ['santulan', 'SANTULAN के 8 सिद्धांत'], ['kshetra', 'क्षेत्रवार प्रावधान'], ['anupurak', 'अनुपूरक बजट'], ['shabd', 'शब्दावली'],
   ['jaal', 'परीक्षा के जाल'], ['quiz', 'क्विज़'], ['srot', 'स्रोत'],
 ];
 
 const faq = [
   { q: 'उत्तराखंड का बजट 2026-27 कितने का है?', a: 'मूल बजट ₹1,11,703.21 करोड़ का है, जो 9 मार्च 2026 को भराड़ीसैंण (गैरसैंण) में मुख्यमंत्री पुष्कर सिंह धामी ने पेश किया। यह 2025-26 के ₹1,01,175.33 करोड़ से 10.41% अधिक है। 27 अक्टूबर 2026 के ₹7,844.18 करोड़ के अनुपूरक बजट के बाद कुल ₹1,19,547.39 करोड़।' },
-  { q: 'बजट 2026-27 में राजस्व अधिशेष और राजकोषीय घाटा कितना है?', a: 'बजट एक नजर में के अनुसार राजस्व अधिशेष ₹2,536.33 करोड़, राजकोषीय घाटा (SASCI ऋण छोड़कर) ₹12,579.70 करोड़ और प्राथमिक घाटा ₹4,650.30 करोड़ है।' },
+  { q: 'बजट 2026-27 में राजस्व अधिशेष और राजकोषीय घाटा कितना है?', a: 'बजट एक नज़र में के अनुसार राजस्व अधिशेष ₹2,536.33 करोड़, राजकोषीय घाटा (SASCI ऋण छोड़कर) ₹12,579.70 करोड़ और प्राथमिक घाटा ₹4,650.30 करोड़ है।' },
   { q: 'बजट 2026-27 का SANTULAN ढाँचा क्या है?', a: 'आठ अक्षरों से आठ सिद्धांत: समावेशी विकास, आत्मनिर्भर उत्तराखंड, नई सोच, तीव्र विकास, उन्नत शहर एवं गाँव, लोक सहभागिता, आर्थिक शक्ति और न्यायपूर्ण व्यवस्था।' },
   { q: 'बजट 2026-27 में पूँजीगत परिव्यय कितना है?', a: `₹18,152.73 करोड़, जो 2025-26 के बजट अनुमान ₹14,763.13 करोड़ से ${capGrowth}% अधिक है। कुल पूँजीगत व्यय ₹46,713.77 करोड़ में ₹28,160.63 करोड़ की ऋण वापसी भी शामिल है।` },
 ];
@@ -119,7 +119,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
     <h2>यह पेज क्यों</h2>
     <ul>
       <li>UKPSC, UKSSSC और लोअर PCS में राज्य का बजट लगभग हर साल पूछा जाता है: आकार, घाटा, थीम और बड़ी योजनाएँ।</li>
-      <li>सारे वित्तीय आँकड़े बजट निदेशालय, उत्तराखंड सरकार के आधिकारिक दस्तावेज़ <b>"बजट एक नजर में" (बजट ऐट अ ग्लांस) 2026-27</b> से हैं। योजनाओं के प्रावधान सरकार के बजट-दिवस वक्तव्य (9 मार्च 2026) से हैं। प्रतिशत इन्हीं आँकड़ों से गणना करके दिए गए हैं।</li>
+      <li>सारे वित्तीय आँकड़े बजट निदेशालय, उत्तराखंड सरकार के आधिकारिक दस्तावेज़ <b>"बजट एक नज़र में" (बजट ऐट अ ग्लांस) 2026-27</b> से हैं। योजनाओं के प्रावधान सरकार के बजट-दिवस वक्तव्य (9 मार्च 2026) से हैं। प्रतिशत इन्हीं आँकड़ों से गणना करके दिए गए हैं।</li>
       <li>जाँच: {CHECKED}। बजट 2027-28 आने पर यह पेज अपडेट होगा।</li>
     </ul>
   </div>
@@ -146,7 +146,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
     <figcaption>इन्फ़ोग्राफ़िक: बजट 2026-27 एक नज़र में। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। अपने नोट्स, ब्लॉग या चैनल पर स्रोत pahadpariksha.in लिखकर इस्तेमाल करें।</figcaption>
   </figure>
 
-  <h2 id="aankde">2. बजट एक नजर में: चार साल की तुलना</h2>
+  <h2 id="aankde">2. बजट एक नज़र में: चार साल की तुलना</h2>
   <p>आँकड़े ₹ करोड़ में। "वास्तविक" यानी साल ख़त्म होने के बाद का असली हिसाब, "बजट अनुमान" यानी साल शुरू होने से पहले का अनुमान, "संशोधित" यानी साल के बीच सुधारा गया अनुमान।</p>
   <div class="table-wrap"><table class="num">
     <thead><tr><th>मद</th><th>2024-25<br /><small>वास्तविक</small></th><th>2025-26<br /><small>बजट अनुमान</small></th><th>2025-26<br /><small>संशोधित</small></th><th>2026-27<br /><small>बजट अनुमान</small></th></tr></thead>
@@ -284,7 +284,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
   <h2 id="srot">स्रोत</h2>
   <ol class="sources">
     <li>बजट निदेशालय, उत्तराखंड सरकार: बजट 2026-27 के सभी दस्तावेज़: <a href={BAG_PAGE} rel="nofollow noopener" target="_blank">budget.uk.gov.in</a></li>
-    <li>बजट निदेशालय: "बजट एक नजर में" (Budget at a Glance) 2026-27, विधानसभा में रखा गया रूप: <a href={BAG_PDF} rel="nofollow noopener" target="_blank">PDF</a>। सभी आय-व्यय, घाटा, प्राप्तियों का ब्योरा और मानक मद-वार व्यय।</li>
+    <li>बजट निदेशालय: "बजट एक नज़र में" (Budget at a Glance) 2026-27, विधानसभा में रखा गया रूप: <a href={BAG_PDF} rel="nofollow noopener" target="_blank">PDF</a>। सभी आय-व्यय, घाटा, प्राप्तियों का ब्योरा और मानक मद-वार व्यय।</li>
     <li>सरकार का बजट-दिवस वक्तव्य (9 मार्च 2026), SANTULAN के प्रावधान और क्षेत्रवार आँकड़े, जैसा प्रकाशित: <a href="https://www.satyawani.com/2026/03/Bharadisen-Budget-2026-presented-by-CM-Dhami.html" rel="nofollow noopener" target="_blank">सत्यवाणी</a></li>
     <li>Garhwal Post (9 मार्च 2026): बजट ₹1,11,703.21 करोड़, भराड़ीसैंण: <a href="https://garhwalpost.in/?p=101507" rel="nofollow noopener" target="_blank">garhwalpost.in</a>। Asianet/ANI: पहली बार सत्र के पहले दिन बजट: <a href="https://newsable.asianetnews.com/india/uttarakhand-budget-202627-cm-dhami-unveils-rs-111-lakh-crore-plan-articleshow-x23dfzo" rel="nofollow noopener" target="_blank">asianetnews.com</a>। SANTULAN ढाँचा: <a href="https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles" rel="nofollow noopener" target="_blank">ANI</a></li>
     <li>Devdiscourse/ANI (27 अक्टूबर 2026): अनुपूरक बजट ₹7,844.18 करोड़, कुल ₹1,19,547.39 करोड़: <a href="https://www.devdiscourse.com/article/headlines/3998049-uttarakhand-state-budget-expands-to-rs-119-lakh-crore-major-boost-for-farmers-infrastructurelocal-bodies" rel="nofollow noopener" target="_blank">devdiscourse.com</a></li>

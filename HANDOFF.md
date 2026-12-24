@@ -646,3 +646,9 @@ If tiers disagree, the higher tier wins and the conflict is noted on the page. N
 
 ## 2026-12-24: UKSSSC full mocks 2 and 3
 - `scripts/full-mocks-build.py` + `full_mock_2.py` / `full_mock_3.py` write `/mock-test/uksssc-full-mock-2/` and `-3/`: 100 new questions each, 20 Hindi / 28 GS + 12 reasoning / 40 Uttarakhand, 6-7 with matching or statements. The build stops on an exact repeat and prints near-repeats from quizzes, mocks, PYQ and ca-practice.
+
+## 2026-12-24: Site organisation + one Hindi spelling
+- Menu order (`NAV` in site.ts): Home, Exams, Mock Tests, Past Papers, GK, Current Affairs, Notices, PDF Store, Search. Quiz left the menu; it is in the footer and in the three-way switch `PracticeTabs.astro` on /mock-test/, /pyq/ and /quiz/. Home is hidden from the phone menu (the logo links home).
+- /mock-test/ groups tests by the exam page set in `mock-sets.ts` (`page`). The build stops if a new test has no group. Lower PCS moves below the other exams by itself once the exam is over. /pyq/ lists papers by year (`ISO` dates in pyq-series.ts). /exams/ uses compact link lists.
+- Spelling rule for our own text: ज़, फ़, ख़ keep the dot; क and ग go without it (ज़िला, फ़सल, ख़र्च, but कानून, गलत, मुगल); Ramsay = रैमज़े. Run `python3 scripts/hindi-spelling.py` after adding pages. It skips news, notices, digests and the Hindi chapters. Site search maps the common undotted forms.
+

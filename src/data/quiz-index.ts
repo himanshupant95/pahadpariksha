@@ -19,11 +19,11 @@ export const QUIZ_GROUPS: { title: string; id: string; items: [string, string][]
     ['polity-hub', 'उत्तराखंड राजव्यवस्था — मूल बातें'], ['polity-state-formation', 'राज्य गठन की संवैधानिक प्रक्रिया'], ['polity-political-evolution', 'राजनीतिक विकास'], ['polity-governor', 'राज्यपाल'], ['polity-cm-council', 'मुख्यमंत्री और मंत्रिपरिषद'],
     ['polity-legislative-assembly', 'उत्तराखंड विधानसभा'], ['polity-legislative-process', 'कानून, बजट और सदन की प्रक्रिया'], ['polity-judiciary', 'उच्च न्यायालय और निचली अदालतें'], ['polity-panchayati-raj', 'पंचायती राज'], ['polity-urban-local-bodies', 'नगर निकाय'], ['polity-elections-parties', 'चुनाव और राजनीतिक दल'], ['polity-constitutional-bodies', 'संवैधानिक और कानूनी आयोग'], ['polity-contemporary-governance', 'आज के शासन के मुद्दे'], ['polity-administrative-structure', 'सचिवालय से गाँव तक प्रशासन'], ['polity-centre-state-relations', 'केंद्र-राज्य संबंध'],
     ['polity-land-revenue', 'भूमि व्यवस्था और राजस्व प्रशासन'], ['polity-special-laws', 'उत्तराखंड के ख़ास कानून'] ] },
-  { title: 'जिले', id: 'jile', items: [
+  { title: 'ज़िले', id: 'jile', items: [
     ['dehradun', 'देहरादून'], ['haridwar', 'हरिद्वार'], ['tehri-garhwal', 'टिहरी गढ़वाल'], ['pauri-garhwal', 'पौड़ी गढ़वाल'],
     ['uttarkashi', 'उत्तरकाशी'], ['chamoli', 'चमोली'], ['rudraprayag', 'रुद्रप्रयाग'], ['nainital', 'नैनीताल'],
     ['almora', 'अल्मोड़ा'], ['pithoragarh', 'पिथौरागढ़'], ['bageshwar', 'बागेश्वर'], ['champawat', 'चंपावत'],
-    ['udham-singh-nagar', 'ऊधम सिंह नगर'], ['districts-rivers', 'सभी जिले और नदियाँ (मिश्रित)'] ] },
+    ['udham-singh-nagar', 'ऊधम सिंह नगर'], ['districts-rivers', 'सभी ज़िले और नदियाँ (मिश्रित)'] ] },
   { title: 'विशेष विषय और करेंट', id: 'vishesh', items: [
     ['sanskriti-janjatiyan', 'संस्कृति और जनजातियाँ'], ['sanskriti-bhag-2', 'संस्कृति भाग 2: वेशभूषा, वाद्य, साहित्य'], ['uttarakhand-boliyan', 'भाषाएँ और बोलियाँ'], ['uttarakhand-vibhutiyan', 'उत्तराखंड की प्रमुख विभूतियाँ'], ['uttarakhand-shiksha', 'उत्तराखंड में शिक्षा: संस्थान और पहलें'], ['tulnatmak-talikayen', 'तुलनात्मक तालिकाएँ (रैंक)'], ['pratham-sansthan-niti', 'पहली बार, दिवस और संस्थान'], ['pariyojanayen', 'परियोजनाएँ: जलविद्युत और बाँध'],
     ['arthvyavastha', 'अर्थव्यवस्था और GI टैग'], ['uttarakhand-yojanayen', 'उत्तराखंड की योजनाएँ'], ['varsh-2025-26', 'वर्ष 2025–26 की समीक्षा'], ['budget-2026-27', 'उत्तराखंड बजट 2026–27'], ['arthik-sarvekshan-2025-26', 'आर्थिक सर्वेक्षण 2025–26'], ['van-report-2023', 'वन रिपोर्ट (ISFR 2023)'] ] },

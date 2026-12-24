@@ -34,13 +34,13 @@ const schema: Record<string, unknown>[] = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, inLanguage: 'hi-IN',
     datePublished: p.published, dateModified: updated, mainEntityOfPage: url,
     ...(p.image ? { image: new URL(p.image, SITE.url).href } : {}),
-    about: { '@type': 'AdministrativeArea', name: `${p.nameEn} district`, alternateName: `${p.name} जिला`, containedInPlace: { '@type': 'State', name: 'Uttarakhand' } },
+    about: { '@type': 'AdministrativeArea', name: `${p.nameEn} district`, alternateName: `${p.name} ज़िला`, containedInPlace: { '@type': 'State', name: 'Uttarakhand' } },
     author: { '@type': 'Person', name: SITE.author.nameEn, url: SITE.url + SITE.author.url },
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png' } } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
     { '@type': 'ListItem', position: 2, name: 'उत्तराखंड GK', item: SITE.url + '/gk/' },
-    { '@type': 'ListItem', position: 3, name: 'जिले', item: SITE.url + '/gk/districts/' },
+    { '@type': 'ListItem', position: 3, name: 'ज़िले', item: SITE.url + '/gk/districts/' },
     { '@type': 'ListItem', position: 4, name: p.name, item: url } ] },
 ];
 if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
@@ -50,9 +50,9 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
   <header class="lh">
     <div class="lw lh-grid">
       <div class="lh-main">
-        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <a href="/gk/">उत्तराखंड GK</a> <span aria-hidden="true">/</span> <a href="/gk/districts/">जिले</a> <span aria-hidden="true">/</span> <span>{p.name}</span></nav>
-        <p class="d-kicker">{me ? <a class="series-pill" href={SERIES.href}>{SERIES.name}, भाग {me.part}/13</a> : null} {p.division} मंडल, उत्तराखंड का जिला</p>
-        <h1 class="dsp">{p.name} <span>जिला</span></h1>
+        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <a href="/gk/">उत्तराखंड GK</a> <span aria-hidden="true">/</span> <a href="/gk/districts/">ज़िले</a> <span aria-hidden="true">/</span> <span>{p.name}</span></nav>
+        <p class="d-kicker">{me ? <a class="series-pill" href={SERIES.href}>{SERIES.name}, भाग {me.part}/13</a> : null} {p.division} मंडल, उत्तराखंड का ज़िला</p>
+        <h1 class="dsp">{p.name} <span>ज़िला</span></h1>
         <p class="d-sub">{p.nameEn} District: इतिहास, भूगोल, समाज, मेले, संस्थान और परीक्षा बिंदु</p>
         <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
         <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">Read this page in English</span><span class="lbl-hi">हिंदी में पढ़ें</span></a>
@@ -112,7 +112,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <section id="sources" class="d-sources">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} जिला: https://pahadpariksha.in/gk/districts/${p.slug}/`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} ज़िला: https://pahadpariksha.in/gk/districts/${p.slug}/`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
       </section>
     </article>
   </div>
