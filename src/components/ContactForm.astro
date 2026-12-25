@@ -15,7 +15,7 @@ const topics = ['तथ्य में त्रुटि', 'सुझाव �
     <select name={F.topic}>{topics.map((t) => <option>{t}</option>)}</select>
   </label>
   <label><span>किस पेज के बारे में? <small>(वैकल्पिक)</small></span><input name={F.page} id="cf-page" maxlength="300" placeholder="पेज का लिंक या नाम" /></label>
-  <label><span>संदेश</span><textarea name={F.message} id="cf-msg" rows="6" maxlength="4000" required placeholder="त्रुटि हो तो सही जानकारी और उसका स्रोत भी लिखें।"></textarea></label>
+  <label><span>संदेश</span><textarea name={F.message} id="cf-msg" rows="6" maxlength="4000" required placeholder="त्रुटि हो तो सही जानकारी और उसका स्रोत भी लिखिए।"></textarea></label>
   <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
   <button type="submit" class="btn cta">संदेश भेजें</button>
   <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
@@ -31,7 +31,7 @@ const topics = ['तथ्य में त्रुटि', 'सुझाव �
   f.addEventListener('submit', async (e) => {
     e.preventDefault();
     const msg = (document.getElementById('cf-msg') as HTMLTextAreaElement).value.trim();
-    if (msg.length < 10) { status.textContent = 'कृपया संदेश थोड़ा विस्तार से लिखें (कम से कम 10 अक्षर)।'; status.className = 'cf-status err'; return; }
+    if (msg.length < 10) { status.textContent = 'कृपया संदेश थोड़ा विस्तार से लिखिए (कम से कम 10 अक्षर)।'; status.className = 'cf-status err'; return; }
     const btn = f.querySelector('button')!; btn.disabled = true; btn.textContent = 'भेजा जा रहा है…';
     const data = new FormData(f);
     const bot = (data.get('website') as string) !== '';

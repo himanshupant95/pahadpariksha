@@ -25,11 +25,21 @@ function lastmodOf(url) {
 // Left alone: the Hindi chapters and Hindi PYQ (they teach the dot) and the dialect page (it transcribes sounds).
 const KEEP_DOT = /^(hindi\/|pyq\/hindi\/|gk\/uttarakhand-boliyan\/)/;
 const plain = (t) => t.replace(/([कखगजफ])\u093c/g, '$1').replace(/[\u0958-\u095b\u095e]/g, (c) => ({ '\u0958': 'क', '\u0959': 'ख', '\u095a': 'ग', '\u095b': 'ज', '\u095e': 'फ' })[c]);
+// House style: no semicolons and no long dashes inside Hindi sentences. Done here so daily news text follows it too.
+// A match needs Devanagari on the correct side, so code, CSS and HTML entities are never touched.
+// Exam questions keep the commission's own dashes. The Hindi chapter's punctuation table keeps its example.
+const KEEP_DASH = /^(pyq|answer-key|mock-test|exams|hindi)\//;
+const stops = (t, f) => {
+  t = t.replace(/(?<=[\u0900-\u097f]|[\u0900-\u097f][)"”’']) ?; (?=["“‘(₹]?[\u0900-\u097f0-9A-Z])(?!अँधेरा भाग)/g, '। ')
+    .replace(/(?<!&#?\w*)(?<=[0-9A-Za-z%)]) ?; (?=[“‘(₹]?[\u0900-\u097f])/g, '। ');
+  t = t.replace(/(?<=[\u0900-\u097f)]<\/(?:b|strong|a|em)>) ?; (?=[\u0900-\u097f])/g, '। ').replace(/याद रखें:/g, 'याद रखिए:').replace(/ध्यान दें:/g, 'ध्यान दीजिए:').replace(/आवेदन करें या विज्ञापन देखें/g, 'आवेदन कीजिए या विज्ञापन देखिए');
+  return KEEP_DASH.test(f) ? t : t.replace(/(?<=[\u0900-\u097f0-9)%"”।]) [—–] (?=["“‘(₹]?[\u0900-\u097f0-9])/g, ', ');
+};
 const standardSpelling = { name: 'standard-hindi-spelling', hooks: { 'astro:build:done': ({ dir }) => {
   const root = fileURLToPath(dir);
   for (const f of readdirSync(root, { recursive: true })) {
-    if (!/\.(html|js|xml)$/.test(f) || KEEP_DOT.test(f)) continue;
-    const s = readFileSync(root + f, 'utf8'), t = plain(s);
+    if (!/\.(html|js|xml)$/.test(f)) continue;
+    const s = readFileSync(root + f, 'utf8'), t = stops(KEEP_DOT.test(f) ? s : plain(s), f);
     if (t !== s) writeFileSync(root + f, t);
   }
 } } };

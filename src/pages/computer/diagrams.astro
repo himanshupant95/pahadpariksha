@@ -32,7 +32,7 @@ const schema = [
       <ol>
         <li><b>पढ़ने के लिए:</b> चित्र पर टैप करें, बड़ा खुल जाएगा।</li>
         <li><b>प्रिंट या नोट्स के लिए:</b> "डाउनलोड" खोलें और PNG या SVG लें। SVG कितना भी बड़ा प्रिंट करें, धुंधला नहीं होता।</li>
-        <li><b>अपनी वेबसाइट या ब्लॉग पर:</b> "कोड कॉपी करें" दबाकर कोड अपने पेज में चिपकाएँ। उसमें स्रोत का लिंक पहले से है।</li>
+        <li><b>अपनी वेबसाइट या ब्लॉग पर:</b> "कोड कॉपी करें" दबाकर कोड अपने पेज में चिपकाइए। उसमें स्रोत का लिंक पहले से है।</li>
         <li><b>शर्त सिर्फ़ एक (CC BY 4.0):</b> जहाँ भी लगाएँ, "स्रोत: पहाड़ परीक्षा (pahadpariksha.in)" लिखें या लिंक दें। व्यावसायिक प्रयोग भी मान्य है।</li>
       </ol>
     </div>
@@ -43,7 +43,7 @@ const schema = [
       <section class="dg-item">
         <h2>{d.alt}</h2>
         <Diagram {...d} />
-        <p class="dg-more">पूरा विषय पढ़ें: <a href={d.page}>{d.page.split('#')[0] === '/computer/computer-fundamentals/' ? 'कंप्यूटर की मूल बातें' : d.page.includes('operating') ? 'ऑपरेटिंग सिस्टम' : d.page.includes('office') ? 'ऑफ़िस ऑटोमेशन' : d.page.includes('networks') ? 'कंप्यूटर नेटवर्क' : d.page.includes('internet') ? 'इंटरनेट और वेब' : 'साइबर सुरक्षा और उभरती तकनीकें'} →</a></p>
+        <p class="dg-more">पूरा विषय पढ़िए: <a href={d.page}>{d.page.split('#')[0] === '/computer/computer-fundamentals/' ? 'कंप्यूटर की मूल बातें' : d.page.includes('operating') ? 'ऑपरेटिंग सिस्टम' : d.page.includes('office') ? 'ऑफ़िस ऑटोमेशन' : d.page.includes('networks') ? 'कंप्यूटर नेटवर्क' : d.page.includes('internet') ? 'इंटरनेट और वेब' : 'साइबर सुरक्षा और उभरती तकनीकें'} →</a></p>
       </section>
     ))}
     <p class="dg-back"><a href="/computer/">← कंप्यूटर के सभी अध्याय</a></p>

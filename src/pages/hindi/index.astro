@@ -16,7 +16,7 @@ const schema = [
     { '@type': 'ListItem', position: 2, name: HSERIES.name, item: url } ] },
 ];
 const plan: [string, string, string][] = [
-  ['सप्ताह 1', 'संधि और समास', 'दोनों आपस में जुड़े हैं: संधि में ध्वनि मिलती है, समास में शब्द। साथ पढ़ें।'],
+  ['सप्ताह 1', 'संधि और समास', 'दोनों आपस में जुड़े हैं: संधि में ध्वनि मिलती है, समास में शब्द। साथ पढ़िए।'],
   ['सप्ताह 2', 'वर्तनी और वाक्य-शुद्धि', 'संधि का ज्ञान यहाँ सीधे काम आता है: उपर्युक्त, अत्यधिक।'],
   ['सप्ताह 3', 'मुहावरे और लोकोक्तियाँ', 'रोज़ 10 मुहावरे, वाक्य बनाकर। रटने से नहीं, प्रयोग से याद होते हैं।'],
 ];
@@ -37,7 +37,7 @@ const plan: [string, string, string][] = [
     <h2 class="hub-h">अध्याय</h2>
     <div class="hub-g">
       {HCHAPTERS.map((c) => c.live
-        ? <a class="hub-c on" href={hHref(c)}><span class="hub-i notranslate" translate="no">{c.icon}</span><small>अध्याय {c.part}, उपलब्ध</small><strong class="notranslate" translate="no">{c.title}</strong><small class="en-only notranslate" translate="no" lang="en">{c.en}</small><p>{c.hook}</p><em>पाठ्यक्रम: <span class="notranslate" translate="no">{c.syl}</span></em><span class="hub-go">पढ़ें</span></a>
+        ? <a class="hub-c on" href={hHref(c)}><span class="hub-i notranslate" translate="no">{c.icon}</span><small>अध्याय {c.part}, उपलब्ध</small><strong class="notranslate" translate="no">{c.title}</strong><small class="en-only notranslate" translate="no" lang="en">{c.en}</small><p>{c.hook}</p><em>पाठ्यक्रम: <span class="notranslate" translate="no">{c.syl}</span></em><span class="hub-go">पढ़िए</span></a>
         : <div class="hub-c"><span class="hub-i notranslate" translate="no">{c.icon}</span><small>अध्याय {c.part}, जल्द</small><strong class="notranslate" translate="no">{c.title}</strong><small class="en-only notranslate" translate="no" lang="en">{c.en}</small><p>{c.hook}</p><em>पाठ्यक्रम: <span class="notranslate" translate="no">{c.syl}</span></em></div>)}
     </div>
 
@@ -48,7 +48,7 @@ const plan: [string, string, string][] = [
       <span class="ic">✦</span><p><strong>हर अध्याय में क्या मिलेगा</strong>नियम रंगीन कार्डों में, सैकड़ों उदाहरण, परीक्षा के जाल, टैप करके खुद जाँचने वाले कार्ड, 12 कार्डों की दोहराव शृंखला और 15 प्रश्नों का क्विज़। भर्ती की पूरी जानकारी: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तरीय भर्ती 2026</a>।</p>
     </div>
     <div class="key">
-      <span class="ic">✍️</span><p><strong>पिछली परीक्षाओं के प्रश्न</strong>पटवारी/लेखपाल और दूसरी उत्तराखंड परीक्षाओं के सामान्य हिंदी के असली प्रश्न, आधिकारिक उत्तर कुंजी के साथ। हर अध्याय के अंत में उसके PYQ भी हैं। <a href="/pyq/hindi/">सामान्य हिंदी PYQ देखें →</a></p>
+      <span class="ic">✍️</span><p><strong>पिछली परीक्षाओं के प्रश्न</strong>पटवारी/लेखपाल और दूसरी उत्तराखंड परीक्षाओं के सामान्य हिंदी के असली प्रश्न, आधिकारिक उत्तर कुंजी के साथ। हर अध्याय के अंत में उसके PYQ भी हैं। <a href="/pyq/hindi/">सामान्य हिंदी PYQ देखिए →</a></p>
     </div>
   </div>
 </Base>

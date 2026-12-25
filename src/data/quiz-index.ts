@@ -8,7 +8,7 @@ export const QUIZ_GROUPS: { title: string; id: string; items: [string, string][]
   { title: 'कंप्यूटर', id: 'computer', items: [
     ['computer-fundamentals', 'कंप्यूटर की मूल बातें'], ['computer-operating-system', 'ऑपरेटिंग सिस्टम, विंडोज़, लिनक्स'], ['computer-office-automation', 'Word, Excel, PowerPoint'], ['computer-computer-networks', 'कंप्यूटर नेटवर्क, OSI'], ['computer-internet-web', 'इंटरनेट, ईमेल, HTML'], ['computer-cyber-security', 'साइबर सुरक्षा, IT अधिनियम'], ['computer-generative-ai', 'जनरेटिव AI, उभरती तकनीकें'] ] },
   { title: 'इतिहास', id: 'itihas', items: [
-    ['history-prehistoric', 'प्रागैतिहासिक उत्तराखंड'], ['history-ancient', 'प्राचीन उत्तराखंड'], ['history-katyuri', 'कार्तिकेयपुर / कत्यूरी राजवंश'],
+    ['history-prehistoric', 'प्रागैतिहासिक उत्तराखंड'], ['history-ancient', 'प्राचीन उत्तराखंड'], ['history-katyuri', 'कार्तिकेयपुर या कत्यूरी राजवंश'],
     ['history-chand', 'चंद राजवंश'], ['history-parmar', 'परमार (पंवार) राजवंश'], ['history-gorkha', 'गोरखा शासन'],
     ['history-british', 'ब्रिटिश शासन'], ['history-freedom', 'स्वतंत्रता संग्राम'], ['history-statehood', 'राज्य आंदोलन'], ['history-since-2000', 'राज्य 2000-2026'] ] },
   { title: 'भूगोल', id: 'bhugol', items: [

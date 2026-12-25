@@ -50,7 +50,7 @@ const L = ['a', 'b', 'c', 'd'];
       <p class="hh-chips">
         <a href={HSERIES.href} class="hh-chip">कंप्यूटर, अध्याय {me.part}</a>
         <span class="hh-chip soft">UKSSSC स्नातक स्तरीय, सामान्य अध्ययन</span>
-        <span class="hh-chip soft">{p.minutes} मिनट में पढ़ें</span>
+        <span class="hh-chip soft">{p.minutes} मिनट में पढ़िए</span>
       </p>
       <h1 class="notranslate" translate="no">{me.title}</h1>
       <p class="hh-en en-only notranslate" translate="no" lang="en">Fundamentals of Computers, chapter {me.part}: {me.en}</p>
@@ -99,13 +99,13 @@ const L = ['a', 'b', 'c', 'd'];
       {pyq.length > 0 && (
         <section id="pyq" class="hpyq">
           <h2>UKSSSC परीक्षा में पूछे गए प्रश्न ({pyq.length})</h2>
-          <p class="hpyq-n">ये प्रश्न इसी अध्याय के विषय से UKSSSC की <b>कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</b> में पूछे गए थे। उत्तर आयोग की उत्तर कुंजी के अनुसार हैं। इनसे पता चलता है कि आयोग इस विषय से किस तरह के प्रश्न पूछता है। पहले ख़ुद सोचें, फिर उत्तर खोलें।</p>
+          <p class="hpyq-n">ये प्रश्न इसी अध्याय के विषय से UKSSSC की <b>कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</b> में पूछे गए थे। उत्तर आयोग की उत्तर कुंजी के अनुसार हैं। इनसे पता चलता है कि आयोग इस विषय से किस तरह के प्रश्न पूछता है। पहले ख़ुद सोचिए, फिर उत्तर खोलिए।</p>
           <ol>
             {pyq.map((q) => (
               <li>
                 <p class="hq">{q.q} <small>(<a href={CPYQ_SRC[q.src].href}>{CPYQ_SRC[q.src].by} {CPYQ_SRC[q.src].short}</a>, प्र. {q.n})</small></p>
                 <ol class="ho" type="a">{q.o.map((o) => <li>{o}</li>)}</ol>
-                <details><summary>उत्तर देखें</summary><p><b>({L[q.a]}) {q.o[q.a]}</b>: {q.e}</p></details>
+                <details><summary>उत्तर देखिए</summary><p><b>({L[q.a]}) {q.o[q.a]}</b>: {q.e}</p></details>
               </li>
             ))}
           </ol>
@@ -132,7 +132,7 @@ const L = ['a', 'b', 'c', 'd'];
       <section id="srot" class="h-src">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य या उदाहरण गलत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य या उदाहरण गलत लगे तो बताइए। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
       </section>
     </article>
   </div>

@@ -52,7 +52,7 @@ const inKit = !Astro.url.pathname.includes('jansanchar-computer');
       <p class="hh-chips">
         <a href={HSERIES.href} class="hh-chip">सामान्य हिंदी, अध्याय {me.part}</a>
         <span class="hh-chip soft">UKSSSC समूह ग, 20 अंक</span>
-        <span class="hh-chip soft">{p.minutes} मिनट में पढ़ें</span>
+        <span class="hh-chip soft">{p.minutes} मिनट में पढ़िए</span>
       </p>
       <h1 class="notranslate" translate="no">{me.title}</h1>
       <p class="hh-en en-only notranslate" translate="no" lang="en">General Hindi, chapter {me.part}: {me.en}</p>
@@ -80,7 +80,7 @@ const inKit = !Astro.url.pathname.includes('jansanchar-computer');
 
       <slot />
       <HindiPyq ch={p.slug} />
-      <BuyPdf items={['kit', 'combo']} head="सामान्य हिंदी के 9 अध्याय, एक PDF में" note={inKit ? 'पुलिस SI-कांस्टेबल 2027 किट में यह अध्याय और हिंदी के 8 दूसरे अध्याय, 200 अभ्यास प्रश्नों के साथ।' : 'पुलिस SI-कांस्टेबल 2027 किट में व्याकरण और पत्र-लेखन के 9 अध्याय हैं, 200 अभ्यास प्रश्नों के साथ। जनसंचार और कंप्यूटर वाला यह अध्याय किट में नहीं है; इसे यहीं मुफ़्त पढ़ें।'} />
+      <BuyPdf items={['kit', 'combo']} head="सामान्य हिंदी के 9 अध्याय, एक PDF में" note={inKit ? 'पुलिस SI-कांस्टेबल 2027 किट में यह अध्याय और हिंदी के 8 दूसरे अध्याय, 200 अभ्यास प्रश्नों के साथ।' : 'पुलिस SI-कांस्टेबल 2027 किट में व्याकरण और पत्र-लेखन के 9 अध्याय हैं, 200 अभ्यास प्रश्नों के साथ। जनसंचार और कंप्यूटर वाला यह अध्याय किट में नहीं है; इसे यहीं मुफ़्त पढ़िए।'} />
       </div>
 
       {p.faq && p.faq.length > 0 && (
@@ -102,7 +102,7 @@ const inKit = !Astro.url.pathname.includes('jansanchar-computer');
       <section id="srot" class="h-src">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण गलत लगे तो बताएँ। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${me.title}: ${url}`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई नियम या उदाहरण गलत लगे तो बताइए। हम हर सूचना जाँचकर पेज ठीक करते हैं।</span></p>
       </section>
     </article>
   </div>

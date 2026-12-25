@@ -11,7 +11,7 @@ const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अ
 const hiDate = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
 const short = e.exam.replace(/^UKPSC |^UKSSSC /, '');
 const title = `${short}: उत्तर कुंजी, स्कोर कैलकुलेटर और संभावित कटऑफ`;
-const description = `${e.exam} (${hiDate(e.examDate)}) की उत्तर कुंजी से अपना स्कोर निकालें (${e.right > 0 ? '+' + e.right : e.right}, ${e.wrong}), दूसरों से तुलना करें और श्रेणीवार संभावित कटऑफ देखें।`;
+const description = `${e.exam} (${hiDate(e.examDate)}) की उत्तर कुंजी से अपना स्कोर निकालें (${e.right > 0 ? '+' + e.right : e.right}, ${e.wrong}), दूसरों से तुलना करें और श्रेणीवार संभावित कटऑफ देखिए।`;
 const series = e.key ? Object.keys(e.key) : [];
 const payload = JSON.stringify({ slug: e.slug, q: e.questions, r: e.right, w: e.wrong, max: e.maxMarks, open: e.examDate, key: e.key || null, ks: e.keyStatus || '', worker: (contestCfg as any).worker || '', label: short });
 const schema = [
@@ -35,7 +35,7 @@ const schema = [
 
   <div class="ak-status" id="ak-status"></div>
   {e.analysis && <a class="ak-an" href={e.analysis}><b>📝 प्रश्नपत्र का विश्लेषण:</b> उत्तराखंड खंड के सभी प्रश्न, हमारे उत्तर और व्याख्या →</a>}
-  {e.key && e.keyStatus === 'expected' && <p class="ak-warn"><b>ध्यान दें:</b> यह आयोग की नहीं, हमारी शोध-आधारित संभावित उत्तर कुंजी है। आयोग की अनंतिम कुंजी आते ही यहाँ वही लगेगी, तब अंक बदल सकते हैं।</p>}
+  {e.key && e.keyStatus === 'expected' && <p class="ak-warn"><b>ध्यान दीजिए:</b> यह आयोग की नहीं, हमारी शोध-आधारित संभावित उत्तर कुंजी है। आयोग की अनंतिम कुंजी आते ही यहाँ वही लगेगी, तब अंक बदल सकते हैं।</p>}
   {e.keyUrl && e.keyStatus !== 'expected' && <p class="muted">आयोग की {e.keyStatus === 'final' ? 'अंतिम' : 'अनंतिम'} उत्तर कुंजी: <a href={e.keyUrl} rel="noopener" target="_blank">आधिकारिक PDF</a></p>}
 
   {e.slug === 'lower-pcs-2026' && <TgExamCta />}
@@ -124,7 +124,7 @@ const schema = [
   if (!open) {
     const days = Math.round((Date.parse(D.open) - Date.parse(todayIST)) / 864e5);
     status.innerHTML = `⏳ परीक्षा में <b>${days} दिन</b> बाकी। स्कोर जोड़ना परीक्षा के दिन से खुलेगा; तब तक ऊपर का कैलकुलेटर अभ्यास के लिए आज़मा सकते हैं।`;
-  } else status.innerHTML = D.key ? (D.ks === 'expected' ? '🟡 हमारी संभावित उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर अनुमानित अंक देखें।' : '✅ आयोग की उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखें।') : '📝 परीक्षा हो चुकी है। अपने सही-गलत गिनकर स्कोर निकालें और नीचे जोड़ें।';
+  } else status.innerHTML = D.key ? (D.ks === 'expected' ? '🟡 हमारी संभावित उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर अनुमानित अंक देखिए।' : '✅ आयोग की उत्तर कुंजी जुड़ चुकी है: अपने उत्तर चुनकर सटीक अंक देखिए।') : '📝 परीक्षा हो चुकी है। अपने सही-गलत गिनकर स्कोर निकालें और नीचे जोड़ें।';
 
   const show = (r: number, w: number, extra = '') => {
     if (r + w > D.q) { $('ak-break').textContent = `सही + गलत मिलाकर ${D.q} से ज़्यादा नहीं हो सकते।`; $('ak-result').hidden = false; score = null; ($('ak-submit') as HTMLButtonElement).disabled = true; return; }
@@ -183,7 +183,7 @@ const schema = [
     if (!W) { $('ak-live').hidden = true; return; }
     try {
       const j = await fetch(`${W}/scores?exam=${D.slug}`).then((r) => r.json());
-      if (!j.ok) { if (!open) return; $('ak-live-note').textContent = 'लाइव स्कोर अभी उपलब्ध नहीं। थोड़ी देर बाद देखें।'; return; }
+      if (!j.ok) { if (!open) return; $('ak-live-note').textContent = 'लाइव स्कोर अभी उपलब्ध नहीं। थोड़ी देर बाद देखिए।'; return; }
       all = j.scores || [];
       if (!j.n) { $('ak-stats').hidden = true; return; }
       $('ak-stats').hidden = false;

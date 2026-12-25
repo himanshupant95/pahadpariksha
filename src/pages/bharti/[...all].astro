@@ -11,7 +11,7 @@ const hi = (iso?: string | null) => { if (!iso) return ''; const [y, m, d] = iso
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › भर्तियाँ</nav>
   <h1>उत्तराखंड की नई सरकारी भर्तियाँ</h1>
   <p>UKSSSC और UKPSC के हर नए विज्ञापन का सार: पद, योग्यता, आयु, शुल्क और तिथियाँ, आधिकारिक PDF के लिंक के साथ। तैयारी पेज: <a href="/exams/">परीक्षाएँ</a> · तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · ताज़ा सूचनाएँ: <a href="/notices/">सूचनाएँ</a></p>
-  {list.length === 0 ? <p class="note">नई भर्तियों के पेज जल्द यहाँ दिखेंगे। तब तक <a href="/notices/">सूचनाएँ</a> देखें।</p> : (
+  {list.length === 0 ? <p class="note">नई भर्तियों के पेज जल्द यहाँ दिखेंगे। तब तक <a href="/notices/">सूचनाएँ</a> देखिए।</p> : (
     <ul class="bl">{list.map((a) => (
       <li><a href={`/bharti/${a.slug}/`}><small>{a.commission}{a.advt_no ? ` · विज्ञापन ${a.advt_no}` : ''}</small><b>{a.short || a.title}</b>
         <span>{a.total_vacancies ? `${a.total_vacancies} पद` : ''}{a.dates?.apply_end ? ` · अंतिम तिथि ${hi(a.dates.apply_end)}` : ''}</span></a></li>

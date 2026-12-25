@@ -45,13 +45,13 @@ const faq = [
     <div class="box-exam"><strong><span class="tag exam">पैटर्न</span></strong>{S.pattern}</div>
     <ul class="mt-rules">
       <li>शुरू करते ही {MINUTES} मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
-      <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखें" दबाकर चिह्नित कर दीजिए।</li>
+      <li>नीचे की पट्टी में बचा हुआ समय, हल किए प्रश्नों की गिनती और प्रश्न-सूची दिखेगी। जिस प्रश्न पर बाद में लौटना हो, उसे "बाद में देखिए" दबाकर चिह्नित कर दीजिए।</li>
       <li>बीच में उठना पड़े तो पट्टी का रोकें बटन दबाइए। घड़ी रुक जाएगी और प्रश्न छिप जाएँगे। असली परीक्षा में रुकने की सुविधा नहीं होती, इसलिए कम से कम एक बार बिना रोके टेस्ट दीजिए।</li>
       <li>जमा करने के बाद आपको कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या, अध्याय के लिंक के साथ मिलेगी।</li>
       {S.real ? <li>ये आयोग के असली प्रश्न हैं और उत्तर आयोग की उत्तर कुंजी से हैं।</li> : S.origin ? <li>{S.origin}</li> : <li>ये अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</li>}
     </ul>
     <div id="mt-resume-wrap" class="mt-resume" hidden><p id="mt-resume-text">आपका पिछला टेस्ट अधूरा है।</p><button type="button" class="mt-btn" id="mt-resume">पिछला टेस्ट जारी रखें</button></div>
-    <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू करें</button>
+    <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू कीजिए</button>
   </section>
 
   <section id="mt-result" class="mt-result" hidden aria-live="polite"></section>
@@ -70,7 +70,7 @@ const faq = [
         </div>
         <div class="mt-tools">
           <button type="button" class="mt-mini" data-act="clear">उत्तर हटाएँ</button>
-          <button type="button" class="mt-mini" data-act="mark">बाद में देखें</button>
+          <button type="button" class="mt-mini" data-act="mark">बाद में देखिए</button>
         </div>
         <div class="mt-sol" hidden></div>
       </li>
@@ -97,7 +97,7 @@ const faq = [
     <button type="button" class="mt-mini" id="mt-no">वापस जाएँ</button>
   </div>
   <div class="mt-pal" id="mt-pal" hidden>
-    <p class="mt-legend"><i class="d"></i> हल किया <i class="m"></i> बाद में देखें <i></i> बाकी</p>
+    <p class="mt-legend"><i class="d"></i> हल किया <i class="m"></i> बाद में देखिए <i></i> बाकी</p>
     <div class="mt-grid">{questions.map((_, i) => <button type="button" data-go={i}>{i + 1}</button>)}</div>
   </div>
 
@@ -365,7 +365,7 @@ const faq = [
       <h3>विषयवार प्रदर्शन</h3>
       <div class="mt-units">${rows}</div>
       <p class="muted">अंक ऐसे निकले: हर सही उत्तर का 1 अंक जोड़ा गया और हर गलत उत्तर का 0.25 अंक घटाया गया।</p>
-      <div class="mt-filter" role="group" aria-label="व्याख्या छाँटें">
+      <div class="mt-filter" role="group" aria-label="व्याख्या छाँटिए">
         <button type="button" class="mt-mini" data-f="all" aria-pressed="true">सभी प्रश्न</button>
         <button type="button" class="mt-mini" data-f="no" aria-pressed="false">केवल गलत (${wrong})</button>
         <button type="button" class="mt-mini" data-f="sk" aria-pressed="false">केवल छोड़े (${blank})</button>
@@ -390,7 +390,7 @@ const faq = [
       li.querySelectorAll<HTMLInputElement>('input').forEach((inp) => { inp.disabled = true; const k = Number(inp.value); const lab = inp.closest('.mt-opt')!; lab.classList.toggle('right', k === q.a); lab.classList.toggle('wrong', a !== null && k === a && a !== q.a); });
       const v = r === 'ok' ? '<span class="v ok">आपका उत्तर सही (+1)।</span>' : r === 'no' ? '<span class="v no">आपका उत्तर गलत (−0.25)।</span>' : '<span class="v sk">आपने यह प्रश्न छोड़ा (0)।</span>';
       const sol = li.querySelector<HTMLElement>('.mt-sol')!;
-      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e}${q.h ? ` <a href="${q.h}">अध्याय पढ़ें</a>` : ''}`;
+      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e}${q.h ? ` <a href="${q.h}">अध्याय पढ़िए</a>` : ''}`;
       sol.hidden = false;
       palBtns[i].classList.remove('d', 'm'); palBtns[i].classList.add(r === 'ok' ? 'ok' : r === 'no' ? 'no' : 'sk');
     });
@@ -404,7 +404,7 @@ const faq = [
     const done = old.ans.filter((a) => a !== null).length;
     const mins = Math.max(1, Math.round((old.left ?? old.end - Date.now()) / 60000));
     $('mt-resume-text').textContent = `आपका पिछला टेस्ट अधूरा है। आपने ${done} प्रश्न हल किए थे और लगभग ${mins} मिनट बाकी हैं। ${old.left ? 'आपने टेस्ट रोका था, इसलिए घड़ी वहीं से चलेगी।' : 'घड़ी आपके जाने के बाद भी चलती रही, जैसे परीक्षा भवन में चलती है।'}`;
-    $('mt-start').textContent = 'नया टेस्ट शुरू करें (पिछले उत्तर मिट जाएँगे)'; $('mt-start').classList.add('mt-alt');
+    $('mt-start').textContent = 'नया टेस्ट शुरू कीजिए (पिछले उत्तर मिट जाएँगे)'; $('mt-start').classList.add('mt-alt');
     $('mt-resume-wrap').hidden = false;
     $('mt-resume').addEventListener('click', () => { st = old; begin(true); });
   }

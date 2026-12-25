@@ -12,7 +12,7 @@ import { caSets, caPdf } from '../../../lib/ca-practice';
         <p class="r">{s.range}</p>
         <h2>{s.label}</h2>
         <p><b>{s.questions.length}</b> प्रश्न · {Math.round(s.questions.length * 0.8)} मिनट · +1 / −¼</p>
-        <div class="a"><a class="go" href={`/current-affairs/abhyas/${s.month}/`}>टेस्ट शुरू करें →</a><a href={caPdf(s.month)} download>⬇ PDF</a></div>
+        <div class="a"><a class="go" href={`/current-affairs/abhyas/${s.month}/`}>टेस्ट शुरू कीजिए →</a><a href={caPdf(s.month)} download>⬇ PDF</a></div>
       </article>
     ))}
   </div>

@@ -12,7 +12,7 @@ const facts = [
   { k: 'मौजूदा पदाधिकारी', v: '<a href="/polity/#dashboard">राजव्यवस्था के मुख्य पेज</a> पर, जाँच की तारीख़ के साथ' },
 ];
 const faq = [
-  { q: 'उत्तराखंड राजव्यवस्था का दोहराव कैसे करें?', a: 'पहले इस पन्ने के फ़्लैशकार्ड से ख़ुद को जाँचें। जो तथ्य याद न हों, उनका अध्याय दोबारा पढ़ें। फिर आयोग के 50 असली प्रश्नों का टेस्ट 40 मिनट में दें।' },
+  { q: 'उत्तराखंड राजव्यवस्था का दोहराव कैसे करें?', a: 'पहले इस पन्ने के फ़्लैशकार्ड से ख़ुद को जाँचिए। जो तथ्य याद न हों, उनका अध्याय दोबारा पढ़िए। फिर आयोग के 50 असली प्रश्नों का टेस्ट 40 मिनट में दें।' },
   { q: 'क्या राज्यपाल और मुख्यमंत्री जैसे मौजूदा नाम यहाँ हैं?', a: 'ये नाम बदलते रहते हैं, इसलिए वे राजव्यवस्था के मुख्य पेज पर जाँच की तारीख़ के साथ रखे हैं।' },
 ];
 const cards = JSON.stringify(ch.flatMap((c) => c.facts.map((f) => ({ k: f.k, v: f.v, c: c.title, h: pHref(c) }))));
@@ -21,12 +21,12 @@ const cards = JSON.stringify(ch.flatMap((c) => c.facts.map((f) => ({ k: f.k, v: 
   title="उत्तराखंड राजव्यवस्था दोहराव: मुख्य तथ्य और फ़्लैशकार्ड" description={`Uttarakhand Polity Revision in Hindi: राज्यपाल, विधानसभा, पंचायत, नगर निकाय, न्यायपालिका और ख़ास कानून के ${n} मुख्य तथ्य एक पन्ने पर, फ़्लैशकार्ड के साथ।`}
   published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: 'सभी तथ्य पहाड़ परीक्षा के राजव्यवस्था अध्यायों से। हर तथ्य का स्रोत उसके अध्याय में नीचे दिया है।', url: 'https://pahadpariksha.in/polity/' }]}>
   <h2 id="card">फ़्लैशकार्ड</h2>
-  <p>पहले ख़ुद उत्तर सोचें, फिर कार्ड पर टैप करें। जो न आए उसे "फिर से" में डालें, वह दोबारा आएगा।</p>
+  <p>पहले ख़ुद उत्तर सोचिए, फिर कार्ड पर टैप करें। जो न आए उसे "फिर से" में डालें, वह दोबारा आएगा।</p>
   <div class="fc" id="fc">
     <p class="fc-n" id="fc-n" aria-live="polite"></p>
     <button type="button" class="fc-card" id="fc-card"><small id="fc-c"></small><strong id="fc-k"></strong><span id="fc-v" hidden></span><em id="fc-t">उत्तर देखने के लिए टैप करें</em></button>
     <div class="fc-b" id="fc-b" hidden><button type="button" id="fc-no">फिर से</button><button type="button" id="fc-yes">याद है</button></div>
-    <p class="fc-end" id="fc-end" hidden><b>सब दोहरा लिए।</b> <button type="button" id="fc-re">दोबारा शुरू करें</button></p>
+    <p class="fc-end" id="fc-end" hidden><b>सब दोहरा लिए।</b> <button type="button" id="fc-re">दोबारा शुरू कीजिए</button></p>
   </div>
   {units.map((u) => (
     <section>
@@ -42,7 +42,7 @@ const cards = JSON.stringify(ch.flatMap((c) => c.facts.map((f) => ({ k: f.k, v: 
   <h2 id="aage">अब टेस्ट दें</h2>
   <ul>
     <li><a href="/mock-test/uttarakhand-rajvyavastha-1/">राजव्यवस्था के 50 असली प्रश्न</a>: 40 मिनट, व्याख्या सहित।</li>
-    <li><a href="/pyq/series/rajvyavastha/">राजव्यवस्था के सभी पिछले प्रश्न</a>: परीक्षा के अनुसार छाँटकर पढ़ें।</li>
+    <li><a href="/pyq/series/rajvyavastha/">राजव्यवस्था के सभी पिछले प्रश्न</a>: परीक्षा के अनुसार छाँटकर पढ़िए।</li>
     <li><a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>: पाठ्यक्रम और मॉक टेस्ट।</li>
   </ul>
 </PolityChapter>

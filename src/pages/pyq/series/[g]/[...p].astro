@@ -38,7 +38,7 @@ const schema = [
     <div>
       <h1>{g.t}: पिछले वर्षों के प्रश्न</h1>
       <p>{g.d}। UKPSC और UKSSSC की परीक्षाओं से कुल <b>{allQs.length} प्रश्न</b>, सबसे नए पेपर से शुरू। {pages > 1 && <>यह भाग {page} है (प्रश्न {startNo + 1} से {startNo + qs.length}), ताकि पेज फ़ोन पर जल्दी खुले।</>}</p>
-      <p class="read">पहले पढ़ें: {g.read.map(([h, l], k) => <>{k > 0 && ' · '}<a href={h}>{l}</a></>)}</p>
+      <p class="read">पहले पढ़िए: {g.read.map(([h, l], k) => <>{k > 0 && ' · '}<a href={h}>{l}</a></>)}</p>
     </div>
   </header>
 
@@ -91,7 +91,7 @@ const schema = [
           {q.now && <p class="ex"><b>स्थिति अब (दिसंबर 2026):</b> {q.now}</p>}
           <p class="foot">
             {q.id.includes('-x') ? q.src.short : <>मूल प्रश्नपत्र में क्र. {q.n} · {q.src.date}</>}
-            {q.link && <> · <a href={q.link}>{q.lbl ?? 'विस्तार से पढ़ें'} →</a></>}
+            {q.link && <> · <a href={q.link}>{q.lbl ?? 'विस्तार से पढ़िए'} →</a></>}
           </p>
         </details>
       </li>

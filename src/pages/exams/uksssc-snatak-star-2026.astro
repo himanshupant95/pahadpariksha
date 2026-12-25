@@ -109,7 +109,7 @@ const schema = [
   <p class="lead">विज्ञापन 87 में पटवारी, लेखपाल और सहायक समीक्षा अधिकारी के पद भी हैं। नीचे ऐसे ही पदों के असली पेपर हैं, जो उत्तराखंड लोक सेवा आयोग ने कराए थे। पटवारी/लेखपाल 2022 के पेपर का बँटवारा बिल्कुल इस परीक्षा जैसा था: हिंदी 20, सामान्य अध्ययन 40, उत्तराखंड 40।</p>
   <div class="more pyqs">
     <a href="/mock-test/patwari-lekhpal-2022-paper/"><b>पटवारी/लेखपाल 2022: असली पेपर दें</b><small>94 प्रश्न, 113 मिनट, अंतिम उत्तर कुंजी से उत्तर</small></a>
-    <a href="/pyq/patwari-lekhpal-2022/"><b>पटवारी/लेखपाल 2022: पढ़कर दोहराएँ</b><small>उत्तराखंड के प्रश्न, व्याख्या सहित</small></a>
+    <a href="/pyq/patwari-lekhpal-2022/"><b>पटवारी/लेखपाल 2022: पढ़कर दोहराइए</b><small>उत्तराखंड के प्रश्न, व्याख्या सहित</small></a>
     <a href="/pyq/hindi/"><b>सामान्य हिंदी के असली प्रश्न</b><small>उसी पेपर के 20 प्रश्न</small></a>
     <a href="/pyq/ag-ro-aro-2024/"><b>समीक्षा/सहायक समीक्षा अधिकारी 2024</b><small>महाधिवक्ता कार्यालय, उत्तराखंड के 44 प्रश्न</small></a>
     <a href="/pyq/hc-aro-2025/"><b>सहायक समीक्षा अधिकारी 2025</b><small>उच्च न्यायालय, उत्तराखंड के 32 प्रश्न</small></a>
@@ -127,7 +127,7 @@ const schema = [
     </div>
     <div class="cg">
       {HCHAPTERS.map((c) => c.live
-        ? <a class="cd on" href={hHref(c)}><small>अध्याय {c.part} · उपलब्ध</small><strong>{c.title}</strong><p>{c.hook}</p><span>पढ़ें →</span></a>
+        ? <a class="cd on" href={hHref(c)}><small>अध्याय {c.part} · उपलब्ध</small><strong>{c.title}</strong><p>{c.hook}</p><span>पढ़िए →</span></a>
         : <div class="cd soon"><small>अध्याय {c.part} · जल्द उपलब्ध</small><strong>{c.title}</strong><p>{c.hook}</p></div>)}
     </div>
   </section>
@@ -145,7 +145,7 @@ const schema = [
       </div>
       <div class="cg">
         {u.cards.map((c) => c.href
-          ? <a class="cd on" href={c.href}><small>{c.tag} · उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़ें →</span></a>
+          ? <a class="cd on" href={c.href}><small>{c.tag} · उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़िए →</span></a>
           : <div class="cd soon"><small>{c.tag} · जल्द उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p></div>)}
       </div>
     </section>

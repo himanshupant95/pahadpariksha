@@ -33,7 +33,7 @@ const schema = [
     <div class="pv"><img src="/images/uk2026-cover.webp" width="420" height="630" alt="उत्तराखंड 2026 PDF का कवर: पहाड़ी गाँव में अख़बार पढ़ते दो विद्यार्थी" fetchpriority="high" /><img src="/images/uk2026-p2.webp" width="420" height="630" alt="PDF का एक पेज: वसुंधरा ताल की ख़बर, नक़्शा और प्रश्न" /></div>
   </header>
   <TgExamCta />
-  <h2 id="khabar">2026 की 20 ख़बरें, यहीं पढ़ें</h2>
+  <h2 id="khabar">2026 की 20 ख़बरें, यहीं पढ़िए</h2>
   <p>किसी भी ख़बर पर टैप करें। PDF में हर ख़बर के साथ ज़िले का नक़्शा भी है।</p>
   {topics.map((t, i) => (
     <details class="nw" id={`k${i + 1}`} open={i === 0}>
@@ -44,7 +44,7 @@ const schema = [
       <ul>{t.angles.map((a: string) => <li set:html={a} />)}</ul>
       <p class="tr"><b>यहाँ लोग फँसते हैं:</b> <Fragment set:html={t.trap} /></p>
       {t.pyq && <p class="pq"><b>पहले पूछा जा चुका है:</b> {t.pyq[0]} उत्तर: <b>{t.pyq[1]}</b> ({t.pyq[2]})</p>}
-      <div class="mq"><p><b>प्रश्न:</b> <Fragment set:html={t.mcq[0]} /></p><ol>{t.mcq[1].map((o: string, k: number) => <li>{L[k]}. {o}</li>)}</ol><details><summary>उत्तर देखें</summary><p><b>{L[t.mcq[2]]}. {t.mcq[1][t.mcq[2]]}।</b> {t.mcq[3]}</p></details></div>
+      <div class="mq"><p><b>प्रश्न:</b> <Fragment set:html={t.mcq[0]} /></p><ol>{t.mcq[1].map((o: string, k: number) => <li>{L[k]}. {o}</li>)}</ol><details><summary>उत्तर देखिए</summary><p><b>{L[t.mcq[2]]}. {t.mcq[1][t.mcq[2]]}।</b> {t.mcq[3]}</p></details></div>
     </details>
   ))}
   <h2 id="fact">आख़िरी दिन: 2026 के 50 फ़ैक्ट</h2>

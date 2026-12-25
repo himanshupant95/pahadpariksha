@@ -13,22 +13,22 @@ const facts = [
 ];
 const faq = [
   { q: 'उत्तराखंड के किन ज़िलों का मुख्यालय ज़िले के नाम से अलग है?', a: 'चार ज़िलों का: टिहरी गढ़वाल (नई टिहरी), चमोली (गोपेश्वर), पौड़ी गढ़वाल (पौड़ी) और ऊधम सिंह नगर (रुद्रपुर)।' },
-  { q: 'छपवाने के लिए उत्तराखंड का ख़ाली नक्शा कहाँ मिलेगा?', a: 'रिक्त मानचित्र पेज पर मुफ़्त PDF है। उसे छपवाकर ज़िलों के नाम ख़ुद लिखें।' },
+  { q: 'छपवाने के लिए उत्तराखंड का ख़ाली नक्शा कहाँ मिलेगा?', a: 'रिक्त मानचित्र पेज पर मुफ़्त PDF है। उसे छपवाकर ज़िलों के नाम ख़ुद लिखिए।' },
 ];
 ---
-<GeographyChapter name="मानचित्र अभ्यास: ज़िले और मुख्यालय" nameEn="Uttarakhand Map Practice" slug="map-practice" sub="नाम पढ़ें, नक्शे पर सही ज़िला छुएँ। 13 प्रश्न, अंत में अंक"
+<GeographyChapter name="मानचित्र अभ्यास: ज़िले और मुख्यालय" nameEn="Uttarakhand Map Practice" slug="map-practice" sub="नाम पढ़िए, नक्शे पर सही ज़िला छुएँ। 13 प्रश्न, अंत में अंक"
   title="उत्तराखंड मानचित्र अभ्यास: 13 ज़िले नक्शे पर पहचानें" description="Uttarakhand Map Quiz in Hindi: नक्शे पर टैप करके उत्तराखंड के 13 ज़िले और उनके मुख्यालय पहचानें। मुफ़्त अभ्यास, तुरंत सही-गलत और ज़िलों की पूरी तालिका।"
   published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: 'ज़िलों का मुख्यालय और मंडल: उत्तराखंड सरकार', url: 'https://uk.gov.in/', tier: 1 }, { label: 'सीमा-रेखाएँ: पहाड़ परीक्षा का ज़िला डेटा और उसका स्रोत', url: 'https://pahadpariksha.in/gk/uttarakhand-district-data/' }]}>
   <h2 id="naksha">नक्शे पर पहचानें</h2>
   <div class="mp" id="mp">
-    <div class="mp-m" role="group" aria-label="अभ्यास चुनें"><button type="button" data-m="n" aria-pressed="true">ज़िला पहचानें</button><button type="button" data-m="h" aria-pressed="false">मुख्यालय से पहचानें</button></div>
+    <div class="mp-m" role="group" aria-label="अभ्यास चुनिए"><button type="button" data-m="n" aria-pressed="true">ज़िला पहचानें</button><button type="button" data-m="h" aria-pressed="false">मुख्यालय से पहचानें</button></div>
     <p class="mp-q" id="mp-q" aria-live="polite">नीचे के नक्शे पर ज़िला छुएँ</p>
     <svg viewBox={`0 0 ${map.w} ${map.h}`} role="group" aria-label="उत्तराखंड का ज़िला नक्शा">
       {ds.map((d, i) => <path d={d.p} data-s={d.s} tabindex="0" role="button" aria-label={`नक्शे का भाग ${i + 1}`}></path>)}
       <g id="mp-l" aria-hidden="true"></g>
     </svg>
     <p class="mp-f" id="mp-f" aria-live="polite"></p>
-    <button type="button" class="mp-r" id="mp-r">फिर से शुरू करें</button>
+    <button type="button" class="mp-r" id="mp-r">फिर से शुरू कीजिए</button>
   </div>
   <h2 id="talika">ज़िले और मुख्यालय</h2>
   <div class="table-wrap"><table>

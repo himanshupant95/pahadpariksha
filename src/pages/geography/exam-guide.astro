@@ -13,9 +13,9 @@ const top3 = rows.slice(0, 3), top6 = rows.slice(0, 6), share = Math.round((top6
 const facts = [
   { k: 'गिने गए प्रश्न', v: `<b>${total}</b> असली प्रश्न, <b>${PAPERS.length}</b> प्रश्नपत्रों में से` },
   { k: 'सबसे ज़्यादा पूछे गए', v: top3.map((r) => `<b>${r.title}</b> (${r.n})`).join(', ') },
-  { k: 'पहले पढ़ें', v: `ऊपर के 6 अध्यायों से <b>${share}%</b> प्रश्न आए` },
+  { k: 'पहले पढ़िए', v: `ऊपर के 6 अध्यायों से <b>${share}%</b> प्रश्न आए` },
 ];
-const toc = [{ id: 'ginti', label: 'किस अध्याय से कितने प्रश्न' }, { id: 'kram', label: 'किस क्रम में पढ़ें' }, { id: 'saar', label: 'हर अध्याय का सार' }, { id: 'aage', label: 'अभ्यास' }, { id: 'faq', label: 'FAQ' }];
+const toc = [{ id: 'ginti', label: 'किस अध्याय से कितने प्रश्न' }, { id: 'kram', label: 'किस क्रम में पढ़िए' }, { id: 'saar', label: 'हर अध्याय का सार' }, { id: 'aage', label: 'अभ्यास' }, { id: 'faq', label: 'FAQ' }];
 const faq = [
   { q: 'उत्तराखंड भूगोल में सबसे ज़्यादा प्रश्न किस अध्याय से आते हैं?', a: `हमारी गिनती में सबसे ज़्यादा प्रश्न ${rows[0].title} से हैं (${rows[0].n}), फिर ${rows[1].title} (${rows[1].n}) और ${rows[2].title} (${rows[2].n})।` },
   { q: 'यह गिनती कैसे की गई है?', a: `साइट पर मौजूद ${PAPERS.length} प्रश्नपत्रों के उत्तराखंड वाले प्रश्नों को उस अध्याय से जोड़ा गया है जिससे उनका उत्तर मिलता है। ज़िलों, वन रिपोर्ट और परियोजनाओं के अलग पेजों से जुड़े प्रश्न इस गिनती में नहीं हैं।` },
@@ -29,7 +29,7 @@ const faq = [
   <ol class="gb">
     {rows.map((r) => <li><a href={gHref(r)}>{r.title}</a><span class="gb-b"><i style={`width:${Math.max(3, Math.round((r.n / max) * 100))}%`}></i></span><b>{r.n}</b><small>{r.papers} प्रश्नपत्रों में</small></li>)}
   </ol>
-  <h2 id="kram">किस क्रम में पढ़ें</h2>
+  <h2 id="kram">किस क्रम में पढ़िए</h2>
   <ol>
     <li><b>पहले नींव:</b> <a href="/geography/location-extent-boundaries/">स्थिति और सीमाएँ</a>, <a href="/geography/physiographic-divisions/">भौतिक विभाजन</a> और <a href="/geography/map-practice/">मानचित्र अभ्यास</a>। बाकी सब इसी पर टिका है।</li>
     <li><b>फिर ज़्यादा अंक वाले अध्याय:</b> {top6.map((r, i) => <>{i > 0 && ', '}<a href={gHref(r)}>{r.title}</a></>)}।</li>
@@ -47,7 +47,7 @@ const faq = [
   <ul>
     <li><a href="/mock-test/uttarakhand-bhugol-1/">भूगोल के 50 असली प्रश्न</a>: 40 मिनट, व्याख्या सहित।</li>
     <li><a href="/geography/map-practice/">मानचित्र अभ्यास</a>: 13 ज़िले और मुख्यालय नक्शे पर पहचानें।</li>
-    <li><a href="/pyq/series/bhugol/">भूगोल के सभी पिछले प्रश्न</a>: परीक्षा के अनुसार छाँटकर पढ़ें।</li>
+    <li><a href="/pyq/series/bhugol/">भूगोल के सभी पिछले प्रश्न</a>: परीक्षा के अनुसार छाँटकर पढ़िए।</li>
     <li><a href="/gk/districts/">13 ज़िलों के पेज</a> और <a href="/gk/uttarakhand-pariyojanayen/">प्रमुख परियोजनाएँ</a>।</li>
   </ul>
 </GeographyChapter>

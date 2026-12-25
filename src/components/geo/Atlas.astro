@@ -10,14 +10,14 @@ const systems = [['yam', 'यमुना-टोंस', '#7c3aed'], ['bha', '�
 ---
 <div class="atlas" id={id} data-preset={preset.join(',')}>
   <div class="atlas-ctl" role="group" aria-label="मानचित्र की परतें">
-    <p class="atlas-h">परतें चुनें:</p>
+    <p class="atlas-h">परतें चुनिए:</p>
     {layers.map(([k, l]) => (<label><input type="checkbox" data-layer={k} checked={preset.includes(k)} /> {l}</label>))}
     <p class="atlas-h">नदी तंत्र (हाइलाइट):</p>
     {systems.map(([k, l, c]) => (<button type="button" class="sysbtn" data-sys={k} style={`--c:${c}`}>{l}</button>))}
     <button type="button" class="sysbtn all" data-sys="">सभी</button>
   </div>
   <div class="atlas-map" aria-live="polite"><p class="muted">मानचित्र लोड हो रहा है…</p></div>
-  <p class="atlas-cr">मानचित्र: पहाड़ परीक्षा, सीमाएँ: जनगणना 2011 और भारतीय सर्वेक्षण विभाग (DataMeet, CC BY 4.0), © OpenStreetMap contributors (ODbL), ऊँचाई: NASA SRTM, <a href="/maps/geo/atlas-layers.svg" target="_blank" rel="noopener">SVG खोलें</a></p>
+  <p class="atlas-cr">मानचित्र: पहाड़ परीक्षा, सीमाएँ: जनगणना 2011 और भारतीय सर्वेक्षण विभाग (DataMeet, CC BY 4.0), © OpenStreetMap contributors (ODbL), ऊँचाई: NASA SRTM, <a href="/maps/geo/atlas-layers.svg" target="_blank" rel="noopener">SVG खोलिए</a></p>
 </div>
 
 <script>
@@ -42,7 +42,7 @@ const systems = [['yam', 'यमुना-टोंस', '#7c3aed'], ['bha', '�
           });
           box.querySelectorAll('.sysbtn').forEach((x) => x.classList.toggle('on', x === b && !!s));
         }));
-      } catch { holder.innerHTML = '<p class="muted">मानचित्र लोड नहीं हो सका — <a href="/maps/geo/atlas-layers.svg">यहाँ खोलें</a>.</p>'; }
+      } catch { holder.innerHTML = '<p class="muted">मानचित्र लोड नहीं हो सका — <a href="/maps/geo/atlas-layers.svg">यहाँ खोलिए</a>.</p>'; }
     };
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '400px' });

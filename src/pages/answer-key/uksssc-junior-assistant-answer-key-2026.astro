@@ -27,7 +27,7 @@ const hiPre = pre.filter((q) => q.ar === 'hindi').length, hiAll = scope.filter((
 
 const faq = [
   { q: 'UKSSSC Junior Assistant Answer Key 2026 kab aayegi?', a: `आयोग ने औपबंधिक (provisional) उत्तर कुंजी ${K.date} को sssc.uk.gov.in पर जारी कर दी है। आपत्ति: ${K.obj}। आपत्तियों के बाद अंतिम कुंजी आएगी।` },
-  { q: 'Kanishth Sahayak answer key A, C, D series ke liye kaise dekhein?', a: 'हर प्रश्न पूरे पाठ और विकल्पों के साथ नीचे दिया है। अपनी पुस्तिका का प्रश्न यहाँ के खोज बॉक्स में ढूँढें और उत्तर का पाठ मिलाएँ। सीरीज़ बदलने पर क्रम और विकल्प बदल सकते हैं, उत्तर का पाठ नहीं।' },
+  { q: 'Kanishth Sahayak answer key A, C, D series ke liye kaise dekhein?', a: 'हर प्रश्न पूरे पाठ और विकल्पों के साथ नीचे दिया है। अपनी पुस्तिका का प्रश्न यहाँ के खोज बॉक्स में ढूँढें और उत्तर का पाठ मिलाइए। सीरीज़ बदलने पर क्रम और विकल्प बदल सकते हैं, उत्तर का पाठ नहीं।' },
   { q: 'क्या यह आधिकारिक उत्तर कुंजी है?', a: `यहाँ Series B के उत्तर आयोग की ${K.date} की औपबंधिक कुंजी के अनुसार हैं; व्याख्या हमारी है। अंतिम कुंजी में बदलाव हो सकता है, और वही मान्य होगी।` },
   { q: 'UKSSSC कनिष्ठ सहायक 2026 के पेपर में उत्तराखंड से कितने प्रश्न आए?', a: `140 में से ${ukAll} प्रश्न उत्तराखंड सामान्य ज्ञान से, ${hiAll} सामान्य हिंदी से, 9 कंप्यूटर से और 8 तर्कशक्ति से थे। बाकी राष्ट्रीय सामान्य अध्ययन और करेंट अफेयर्स से थे।` },
 ];
@@ -53,7 +53,7 @@ const patterns = [
   <header class="ah">
     <p class="ak">UKSSSC · विज्ञापन 78/2026 · कनिष्ठ सहायक, आशुलिपिक ग्रेड-1, वैयक्तिक सहायक · 20 दिसंबर 2026 · पुस्तिका कोड 50/26</p>
     <h1>UKSSSC Junior Assistant Answer Key 2026 <span>कनिष्ठ सहायक आंसर की, सभी 140 प्रश्न</span></h1>
-    <p>आयोग की {K.date} की औपबंधिक कुंजी के अनुसार Series B के सभी उत्तर, हर प्रश्न पूरे पाठ और विकल्पों के साथ। दूसरी सीरीज़ (A, C, D) वाले प्रश्न खोजकर उत्तर का पाठ मिलाएँ।</p>
+    <p>आयोग की {K.date} की औपबंधिक कुंजी के अनुसार Series B के सभी उत्तर, हर प्रश्न पूरे पाठ और विकल्पों के साथ। दूसरी सीरीज़ (A, C, D) वाले प्रश्न खोजकर उत्तर का पाठ मिलाइए।</p>
     <div class="ast">
       <div><b>140</b><span>उत्तर आयोग की औपबंधिक कुंजी से</span></div>
       <div><b>{same}/140</b><span>हमारे 20 दिसंबर के उत्तर कुंजी से मेल खाए</span></div>
@@ -69,11 +69,11 @@ const patterns = [
   <div class="grid">{QS.map((q) => <a href={`#q${q.n}`} class={q.c === 'd' ? 'm' : 'h'}><i>{q.n}</i>{'ABCD'[q.a]}</a>)}</div>
   <p class="lg"><span class="h">हरा</span> हमारा उत्तर और आयोग की कुंजी एक · <span class="m">पीला</span> आयोग की कुंजी के अनुसार बदला</p>
 
-  <h2 id="score">अपना स्कोर मिलाएँ (Series B)</h2>
-  <p>अपने 140 उत्तर क्रम से लिखें: A, B, C, D, और छोड़े गए प्रश्न के लिए - (डैश)। स्पेस या कॉमा चलेंगे। उदाहरण: <code>BADDB-…</code></p>
+  <h2 id="score">अपना स्कोर मिलाइए (Series B)</h2>
+  <p>अपने 140 उत्तर क्रम से लिखिए: A, B, C, D, और छोड़े गए प्रश्न के लिए - (डैश)। स्पेस या कॉमा चलेंगे। उदाहरण: <code>BADDB-…</code></p>
   <div class="calc" data-key={KEY_B}>
     <textarea id="mine" rows="3" placeholder="BADDBB-BCB…" aria-label="आपके उत्तर"></textarea>
-    <button type="button" id="go">स्कोर देखें</button>
+    <button type="button" id="go">स्कोर देखिए</button>
     <p id="out" aria-live="polite"></p>
   </div>
   <p class="note">ऋणात्मक अंकन के नियम की पुष्टि होने तक केवल सही, गलत और छोड़े गए प्रश्न गिने जाते हैं।</p>
@@ -130,7 +130,7 @@ const patterns = [
         )}
         <ol class="op">{q.o.map((o, i) => <li class={i === q.a ? 'ok' : ''}><b>({L[i].toUpperCase()})</b> {o}</li>)}</ol>
         <p class="an"><b class="ab">उत्तर: ({'ABCD'[q.a]}) {q.o[q.a]}</b> <span class={`cf${q.c === 'd' ? ' m' : ''}`}>{q.c === 'd' ? 'आयोग की कुंजी, हमारा उत्तर अलग था' : 'आयोग की कुंजी'}</span></p>
-        <p class="why">{q.why}{q.href && <> <a href={q.href}>पढ़ें: {q.lbl}</a></>}</p>
+        <p class="why">{q.why}{q.href && <> <a href={q.href}>पढ़िए: {q.lbl}</a></>}</p>
       </article>
     );
   })}

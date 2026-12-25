@@ -36,7 +36,7 @@ const today = { ...pool[((buildDay % pool.length) + pool.length) % pool.length],
       box.querySelectorAll('button').forEach((x, j) => { (x as HTMLButtonElement).disabled = true; if (j === item.a) x.classList.add('right'); });
       if (i !== item.a) b.classList.add('wrong');
       exp.hidden = false;
-      exp.innerHTML = `<strong>${i === item.a ? 'सही उत्तर! ✓' : 'गलत।'}</strong> ${item.e} <a href="${item.u}">पूरा क्विज़ हल करें →</a>`;
+      exp.innerHTML = `<strong>${i === item.a ? 'सही उत्तर! ✓' : 'गलत।'}</strong> ${item.e} <a href="${item.u}">पूरा क्विज़ हल कीजिए →</a>`;
     };
     box.appendChild(b);
   });

@@ -21,7 +21,7 @@ const { learned, remember, beginner, analytical, related } = Astro.props;
 
 <section id="vishleshan">
   <h2>दो विश्लेषणात्मक प्रश्न <small class="muted">(मुख्य परीक्षा शैली)</small></h2>
-  {analytical.map((x, i) => (<div class="anq"><p class="anq-q"><b>प्रश्न {i + 1}.</b> {x.q}</p><details><summary>उत्तर की रूपरेखा देखें</summary><div set:html={x.a} /></details></div>))}
+  {analytical.map((x, i) => (<div class="anq"><p class="anq-q"><b>प्रश्न {i + 1}.</b> {x.q}</p><details><summary>उत्तर की रूपरेखा देखिए</summary><div set:html={x.a} /></details></div>))}
 </section>
 
 <nav class="related" aria-label="संबंधित पेज">

@@ -111,13 +111,25 @@ async function worker() {
 }
 await Promise.all([worker(), worker(), worker()]);
 
-let changed = 0;
+// The build-time size lookup (src/lib/wmdims.ts) sometimes times out. Fill missing width/height from the
+// downloaded file itself, so the page never jumps while images load.
+const sizes = new Map();
+async function sizeOf(url) {
+  const name = decodeURIComponent(url.split('/').pop());
+  if (!sizes.has(name)) sizes.set(name, await sharp(path.join(OUT, name)).metadata().then((m) => (m.width && m.height ? [m.width, m.height] : null)).catch(() => null));
+  return sizes.get(name);
+}
+let changed = 0, sized = 0;
 for (const [f, t] of html) {
   let n = t.replace(/<(?:img|source)\b[^>]*>|<link\b[^>]*rel="preload"[^>]*as="image"[^>]*>/gi, (tag) => tag.replace(RE, (u) => webp.get(u) ?? u));
   for (const [u, local] of map) n = n.split(u).join(local);
+  for (const tag of new Set(n.match(/<img\b(?![^>]*\bwidth=)[^>]*\/img\/wm\/[^>]*>/gi) ?? [])) {
+    const d = await sizeOf(tag.match(/\bsrc="([^"]+)"/)?.[1] ?? '');
+    if (d) { n = n.split(tag).join(tag.replace(/^<img\b/i, `<img width="${d[0]}" height="${d[1]}"`)); sized++; }
+  }
   // our own pages are never nofollow: drop nofollow (and the new tab) on internal links, but keep it on report/contact links
   n = n.replace(/<a\b[^>]*\bhref="\/(?!\/)[^"]*"[^>]*>/gi, (tag) => /href="\/contact\//.test(tag) ? tag : tag.replace(/\srel="noopener nofollow"/, '').replace(/\starget="_blank"/, ''));
   if (n !== t) { await writeFile(f, n); changed++; }
 }
-console.log(`[localize-images] ${urls.size} Wikimedia images: ${cached} from cache, ${fetched} downloaded, ${failed.length} left as hotlinks; ${webp.size} served as WebP; ${changed} HTML files rewritten`);
+console.log(`[localize-images] ${urls.size} Wikimedia images: ${cached} from cache, ${fetched} downloaded, ${failed.length} left as hotlinks; ${webp.size} served as WebP; ${changed} HTML files rewritten, ${sized} sizes filled in`);
 if (failed.length) console.log(failed.slice(0, 30).map((x) => '  ' + x).join('\n'));

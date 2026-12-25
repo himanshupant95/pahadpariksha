@@ -11,7 +11,7 @@ const toc = [
   { id: 'office', label: 'ऑफ़िस ऑटोमेशन क्या है' }, { id: 'word', label: 'वर्ड प्रोसेसर (MS Word)' }, { id: 'excel', label: 'स्प्रेडशीट (MS Excel)' },
   { id: 'formula', label: 'एक्सेल के फ़ॉर्मूले और फ़ंक्शन' }, { id: 'chart', label: 'चार्ट, सॉर्ट, फ़िल्टर' }, { id: 'ppt', label: 'प्रेज़ेंटेशन (PowerPoint)' },
   { id: 'shortcut', label: 'ऑफ़िस के शॉर्टकट' }, { id: 'ext', label: 'फ़ाइल एक्सटेंशन' },
-  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचिए' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
   { k: 'तीन टूल', v: 'वर्ड प्रोसेसर (Word, Writer), स्प्रेडशीट (Excel, Calc), प्रेज़ेंटेशन (PowerPoint, Impress)' },
@@ -52,12 +52,12 @@ const excelTerm: [string, string][] = [
 
 const fn: [string, string, string][] = [
   ['SUM', 'जोड़', '=SUM(A1:A10)'], ['AVERAGE', 'औसत', '=AVERAGE(B2:B20)'], ['COUNT', 'संख्या वाले सेल गिनना', '=COUNT(A1:A50)'],
-  ['COUNTA', 'ख़ाली न होने वाले सभी सेल गिनना', '=COUNTA(A1:A50)'], ['MAX / MIN', 'सबसे बड़ा / सबसे छोटा', '=MAX(C1:C30)'],
-  ['IF', 'शर्त के अनुसार परिणाम', '=IF(B2>=33,"पास","फ़ेल")'], ['COUNTIF / SUMIF', 'शर्त वाले सेल गिनना / जोड़ना', '=COUNTIF(D2:D40,"पास")'],
+  ['COUNTA', 'ख़ाली न होने वाले सभी सेल गिनना', '=COUNTA(A1:A50)'], ['MAX / MIN', 'सबसे बड़ा या सबसे छोटा', '=MAX(C1:C30)'],
+  ['IF', 'शर्त के अनुसार परिणाम', '=IF(B2>=33,"पास","फ़ेल")'], ['COUNTIF / SUMIF', 'शर्त वाले सेल गिनना या जोड़ना', '=COUNTIF(D2:D40,"पास")'],
   ['VLOOKUP', 'तालिका के पहले स्तंभ में खोजकर उसी पंक्ति का मान लाना (खड़ी खोज)', '=VLOOKUP(101,A2:D50,3,FALSE)'],
   ['HLOOKUP', 'पहली पंक्ति में खोजकर नीचे का मान (आड़ी खोज)', '=HLOOKUP("मार्च",A1:M5,2,FALSE)'],
   ['ROUND', 'दशमलव घटाना', '=ROUND(3.14159,2) → 3.14'], ['CONCAT (पहले CONCATENATE)', 'पाठ जोड़ना', '=CONCAT(A2," ",B2)'],
-  ['TODAY / NOW', 'आज की तारीख़ / तारीख़ और समय', '=TODAY()'], ['LEN, UPPER, LOWER', 'अक्षर गिनना, बड़े/छोटे अक्षर (अंग्रेज़ी)', '=LEN(A2)'],
+  ['TODAY / NOW', 'आज की तारीख़ या तारीख़ और समय', '=TODAY()'], ['LEN, UPPER, LOWER', 'अक्षर गिनना, बड़े/छोटे अक्षर (अंग्रेज़ी)', '=LEN(A2)'],
 ];
 
 const err: [string, string][] = [
@@ -66,7 +66,7 @@ const err: [string, string][] = [
 ];
 
 const chartType: [string, string][] = [
-  ['कॉलम / बार चार्ट', 'अलग-अलग चीज़ों की तुलना (खड़े स्तंभ = कॉलम, आड़े = बार)'],
+  ['कॉलम या बार चार्ट', 'अलग-अलग चीज़ों की तुलना (खड़े स्तंभ = कॉलम, आड़े = बार)'],
   ['लाइन चार्ट', 'समय के साथ बदलाव का रुझान (ट्रेंड)'],
   ['पाई चार्ट', 'पूरे का प्रतिशत हिस्सा, केवल एक डेटा शृंखला'],
   ['स्कैटर (XY)', 'दो संख्यात्मक चरों का संबंध'],
@@ -85,14 +85,14 @@ const ppt: [string, string][] = [
 ];
 
 const sc: [string, string, string][] = [
-  ['Ctrl + B / I / U', 'Word', 'बोल्ड / इटैलिक / अंडरलाइन'], ['Ctrl + E / L / R / J', 'Word', 'बीच / बाएँ / दाएँ / जस्टिफ़ाई'],
+  ['Ctrl + B / I / U', 'Word', 'बोल्ड, इटैलिक या अंडरलाइन'], ['Ctrl + E / L / R / J', 'Word', 'बीच, बाएँ या दाएँ या जस्टिफ़ाई'],
   ['Ctrl + H', 'Word, Excel', 'ढूँढें और बदलें'], ['Ctrl + K', 'सभी', 'हाइपरलिंक'], ['Ctrl + Enter', 'Word', 'पेज ब्रेक (नया पेज)'],
-  ['Ctrl + ] / [', 'Word', 'फ़ॉन्ट का आकार एक-एक बढ़ाना / घटाना'], ['Shift + F3', 'Word', 'अक्षरों का केस बदलना (बड़े/छोटे)'], ['F7', 'Word', 'स्पेलिंग और ग्रामर'], ['F12', 'सभी', 'सेव ऐज़'],
-  ['Ctrl + Home / End', 'सभी', 'दस्तावेज़ या शीट की शुरुआत / अंत'],
+  ['Ctrl + ] / [', 'Word', 'फ़ॉन्ट का आकार एक-एक बढ़ाना या घटाना'], ['Shift + F3', 'Word', 'अक्षरों का केस बदलना (बड़े/छोटे)'], ['F7', 'Word', 'स्पेलिंग और ग्रामर'], ['F12', 'सभी', 'सेव ऐज़'],
+  ['Ctrl + Home / End', 'सभी', 'दस्तावेज़ या शीट की शुरुआत या अंत'],
   ['F2', 'Excel', 'सक्रिय सेल को एडिट करना'], ['F4', 'Excel', 'संदर्भ को $ वाला (निरपेक्ष) बनाना'], ['Alt + =', 'Excel', 'ऑटोसम'],
   ['Ctrl + ;', 'Excel', 'आज की तारीख़ डालना'], ['Ctrl + Shift + L', 'Excel', 'फ़िल्टर चालू/बंद'], ['Shift + F11', 'Excel', 'नई वर्कशीट'],
-  ['F11 / Alt + F1', 'Excel', 'चुने डेटा से चार्ट (नई शीट / उसी शीट पर)'], ['Ctrl + Space / Shift + Space', 'Excel', 'पूरा स्तंभ / पूरी पंक्ति चुनना'],
-  ['Ctrl + M', 'PowerPoint', 'नई स्लाइड'], ['F5 / Shift + F5', 'PowerPoint', 'स्लाइड शो शुरू से / वर्तमान स्लाइड से'], ['Ctrl + D', 'PowerPoint', 'चुनी स्लाइड या वस्तु की प्रतिलिपि'],
+  ['F11 / Alt + F1', 'Excel', 'चुने डेटा से चार्ट (नई शीट या उसी शीट पर)'], ['Ctrl + Space / Shift + Space', 'Excel', 'पूरा स्तंभ या पूरी पंक्ति चुनना'],
+  ['Ctrl + M', 'PowerPoint', 'नई स्लाइड'], ['F5 / Shift + F5', 'PowerPoint', 'स्लाइड शो शुरू से या वर्तमान स्लाइड से'], ['Ctrl + D', 'PowerPoint', 'चुनी स्लाइड या वस्तु की प्रतिलिपि'],
 ];
 
 const ext: [string, string][] = [
@@ -150,7 +150,7 @@ const sources = [
 
   <h2 id="office"><span class="n">1</span>ऑफ़िस ऑटोमेशन क्या है</h2>
   <p>दफ़्तर में रोज़ पत्र लिखे जाते हैं, हिसाब रखा जाता है, प्रस्तुति दी जाती है और डेटा सँभाला जाता है। ये काम कंप्यूटर से करने वाले सॉफ़्टवेयर <b>ऑफ़िस ऑटोमेशन टूल</b> या <b>ऑफ़िस सूट</b> कहलाते हैं। सबसे प्रसिद्ध <b>माइक्रोसॉफ़्ट ऑफ़िस</b> (अब Microsoft 365) है। मुफ़्त ओपन-सोर्स विकल्प <b>लिब्रेऑफ़िस</b> है और ऑनलाइन विकल्प <b>गूगल वर्कस्पेस</b>।</p>
-  <div class="easy"><h3>आसान भाषा में: तीनों टूल किस काम के</h3><ul><li><b>वर्ड</b> = कॉपी और पेन: पत्र, आवेदन, नोट्स लिखने के लिए</li><li><b>एक्सेल</b> = हिसाब का रजिस्टर, जो जोड़-घटाव ख़ुद कर देता है</li><li><b>पावरपॉइंट</b> = ब्लैकबोर्ड पर लगने वाले चार्ट, एक-एक करके दिखाने के लिए</li><li><b>वर्कबुक / वर्कशीट</b> = पूरा रजिस्टर / उसका एक पन्ना</li><li><b>सेल</b> = रजिस्टर का एक ख़ाना, जिसका पता B3 जैसा होता है</li><li><b>फ़ॉर्मूला</b> = ख़ाने में बैठा कैलकुलेटर: = से शुरू</li></ul></div>
+  <div class="easy"><h3>आसान भाषा में: तीनों टूल किस काम के</h3><ul><li><b>वर्ड</b> = कॉपी और पेन: पत्र, आवेदन, नोट्स लिखने के लिए</li><li><b>एक्सेल</b> = हिसाब का रजिस्टर, जो जोड़-घटाव ख़ुद कर देता है</li><li><b>पावरपॉइंट</b> = ब्लैकबोर्ड पर लगने वाले चार्ट, एक-एक करके दिखाने के लिए</li><li><b>वर्कबुक या वर्कशीट</b> = पूरा रजिस्टर या उसका एक पन्ना</li><li><b>सेल</b> = रजिस्टर का एक ख़ाना, जिसका पता B3 जैसा होता है</li><li><b>फ़ॉर्मूला</b> = ख़ाने में बैठा कैलकुलेटर: = से शुरू</li></ul></div>
   <table><thead><tr><th>काम</th><th>माइक्रोसॉफ़्ट</th><th>लिब्रेऑफ़िस</th><th>गूगल</th></tr></thead><tbody>{suite.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td><td>{s[2]}</td><td>{s[3]}</td></tr>)}</tbody></table>
   <p>Office 2007 से मेनू की जगह <b>रिबन</b> आया। इसमें होम, इन्सर्ट, लेआउट, रेफ़रेंसेज़, मेलिंग्स, रिव्यू और व्यू जैसे टैब होते हैं। सबसे ऊपर <b>क्विक एक्सेस टूलबार</b> (सेव, अंडू) होता है और नीचे <b>स्टेटस बार</b> (पेज नंबर, शब्द-गिनती, ज़ूम)।</p>
 
@@ -206,7 +206,7 @@ const sources = [
   <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
   <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
-  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>MS</b></td><td lang="en">Microsoft</td><td>माइक्रोसॉफ़्ट</td></tr><tr><td><b>PDF</b></td><td lang="en">Portable Document Format</td><td>हर जगह एक जैसा दिखने वाला दस्तावेज़</td></tr><tr><td><b>CSV</b></td><td lang="en">Comma-Separated Values</td><td>कॉमा से अलग किया तालिका-डेटा</td></tr><tr><td><b>RTF</b></td><td lang="en">Rich Text Format</td><td>फ़ॉर्मेटिंग वाला सरल दस्तावेज़</td></tr><tr><td><b>ODF</b></td><td lang="en">Open Document Format</td><td>लिब्रेऑफ़िस का खुला फ़ॉर्मेट</td></tr><tr><td><b>XML</b></td><td lang="en">Extensible Markup Language</td><td>.docx, .xlsx के "x" का अर्थ</td></tr><tr><td><b>WYSIWYG</b></td><td lang="en">What You See Is What You Get</td><td>जैसा स्क्रीन पर, वैसा ही छपेगा</td></tr><tr><td><b>VLOOKUP / HLOOKUP</b></td><td lang="en">Vertical Lookup / Horizontal Lookup</td><td>खड़ी / आड़ी खोज</td></tr><tr><td><b>SUM, AVG, MAX, MIN</b></td><td lang="en">Sum, Average, Maximum, Minimum</td><td>जोड़, औसत, अधिकतम, न्यूनतम</td></tr></tbody></table></div>
+  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>MS</b></td><td lang="en">Microsoft</td><td>माइक्रोसॉफ़्ट</td></tr><tr><td><b>PDF</b></td><td lang="en">Portable Document Format</td><td>हर जगह एक जैसा दिखने वाला दस्तावेज़</td></tr><tr><td><b>CSV</b></td><td lang="en">Comma-Separated Values</td><td>कॉमा से अलग किया तालिका-डेटा</td></tr><tr><td><b>RTF</b></td><td lang="en">Rich Text Format</td><td>फ़ॉर्मेटिंग वाला सरल दस्तावेज़</td></tr><tr><td><b>ODF</b></td><td lang="en">Open Document Format</td><td>लिब्रेऑफ़िस का खुला फ़ॉर्मेट</td></tr><tr><td><b>XML</b></td><td lang="en">Extensible Markup Language</td><td>.docx, .xlsx के "x" का अर्थ</td></tr><tr><td><b>WYSIWYG</b></td><td lang="en">What You See Is What You Get</td><td>जैसा स्क्रीन पर, वैसा ही छपेगा</td></tr><tr><td><b>VLOOKUP / HLOOKUP</b></td><td lang="en">Vertical Lookup / Horizontal Lookup</td><td>खड़ी या आड़ी खोज</td></tr><tr><td><b>SUM, AVG, MAX, MIN</b></td><td lang="en">Sum, Average, Maximum, Minimum</td><td>जोड़, औसत, अधिकतम, न्यूनतम</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
   <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचिए: टैप कीजिए</h2>

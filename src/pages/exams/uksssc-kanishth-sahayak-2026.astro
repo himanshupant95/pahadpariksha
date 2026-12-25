@@ -48,7 +48,7 @@ const schema = [
       <div><b>398</b><small>पद, विज्ञापन 78</small></div>
       <div><b>553</b><small>पद, विज्ञापन 80</small></div>
     </div>
-    <a class="kl" href={KEY}><b>20 दिसंबर के पेपर की Answer Key (Series B) और सभी 140 प्रश्न</b><small>आयोग की औपबंधिक कुंजी 22 दिसंबर को जारी · आपत्ति 27 दिसंबर शाम 5 बजे तक · स्कोर मिलाएँ</small></a>
+    <a class="kl" href={KEY}><b>20 दिसंबर के पेपर की Answer Key (Series B) और सभी 140 प्रश्न</b><small>आयोग की औपबंधिक कुंजी 22 दिसंबर को जारी · आपत्ति 27 दिसंबर शाम 5 बजे तक · स्कोर मिलाइए</small></a>
   </header>
 
   <section class="apply" id="pravesh-patra" aria-label="प्रवेश पत्र और सूचनाएँ">
@@ -88,13 +88,13 @@ const schema = [
   <p>टंकण परीक्षा केवल अर्हकारी है।</p>
 
   <h2 id="taiyari">तैयारी यहाँ से करें</h2>
-  <div class="gk">{gk.map((g) => <a href={g.href}><strong>{g.t}</strong><small>{g.d}</small><span>खोलें →</span></a>)}</div>
+  <div class="gk">{gk.map((g) => <a href={g.href}><strong>{g.t}</strong><small>{g.d}</small><span>खोलिए →</span></a>)}</div>
 
   <BuyPdf items={['pyq']} head="कनिष्ठ सहायक और समूह ग: उत्तराखंड GK के असली PYQ" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
   <h2 id="faq">सवाल-जवाब</h2>
   {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
 
-  <div class="note">परीक्षा का समय, केंद्र और निर्देश हमेशा अपने प्रवेश पत्र और <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a> से मिलाएँ। नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>। दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/uttarakhand-police-constable/">पुलिस कांस्टेबल 2026</a>। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a>।</div>
+  <div class="note">परीक्षा का समय, केंद्र और निर्देश हमेशा अपने प्रवेश पत्र और <a href="https://sssc.uk.gov.in/" rel="noopener" target="_blank">sssc.uk.gov.in</a> से मिलाइए। नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>। दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/uttarakhand-police-constable/">पुलिस कांस्टेबल 2026</a>। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a>।</div>
 </Base>
 
 <style>

@@ -133,7 +133,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
           <input id="q" name="q" type="search" placeholder="चिपको आंदोलन, संधि, पटवारी सिलेबस…" autocomplete="off" enterkeyhint="search" />
           <button type="submit">खोजें</button>
         </form>
-        <p class="paths-l" id="paths-l"><span class="hi-only">अपनी परीक्षा चुनें</span><span class="en-only notranslate" translate="no" lang="en">Pick your exam</span></p>
+        <p class="paths-l" id="paths-l"><span class="hi-only">अपनी परीक्षा चुनिए</span><span class="en-only notranslate" translate="no" lang="en">Pick your exam</span></p>
         <ul class="paths" aria-labelledby="paths-l">
           {paths.map((p) => <li><a href={p.href}><b><span class="hi-only">{p.t}</span><span class="en-only notranslate" translate="no" lang="en">{p.te}</span></b><small><span class="hi-only">{p.s}</span><span class="en-only notranslate" translate="no" lang="en">{p.se}</span></small></a></li>)}
         </ul>
@@ -177,7 +177,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
       <div class="col">
         <div class="col-h"><h3>नई सूचनाएँ</h3><a href="/notices/">सभी सूचनाएँ</a></div>
         <NoticeList items={notices} compact />
-        {open.length > 0 && <p class="open-note"><b>{open.length} {open.length > 1 ? 'भर्तियों' : 'भर्ती'} में आवेदन चालू।</b> <a href="/notices/#open">अंतिम तिथियाँ देखें</a></p>}
+        {open.length > 0 && <p class="open-note"><b>{open.length} {open.length > 1 ? 'भर्तियों' : 'भर्ती'} में आवेदन चालू।</b> <a href="/notices/#open">अंतिम तिथियाँ देखिए</a></p>}
       </div>
       <div class="col">
         <div class="col-h"><h3>उत्तराखंड करेंट अफेयर्स</h3><a href={caDay ? `/current-affairs/#${dayAnchor(caDay)}` : '/current-affairs/'}>{caDay ? `${fmtDay(caDay).replace(/ \d{4}$/, '')} की सभी` : 'सभी'}</a></div>
@@ -193,7 +193,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
     <div class="chowki">
       <div class="chowki-side">
         <p class="dsp chowki-big">रोज़ एक प्रश्न</p>
-        <p>{fmtN(quizTotal)} प्रश्नों में से हर दिन एक नया। हल करें, व्याख्या पढ़ें, फिर पूरा क्विज़।</p>
+        <p>{fmtN(quizTotal)} प्रश्नों में से हर दिन एक नया। हल कीजिए, व्याख्या पढ़िए, फिर पूरा क्विज़।</p>
         <a href="/quiz/">सभी क्विज़</a>
       </div>
       <div class="chowki-q"><DailyQuestion /></div>
@@ -201,7 +201,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
   </div>
 
   <section class="hw syl" aria-labelledby="syl-h">
-    <h2 id="syl-h" class="dsp sec-h">पाठ्यक्रम के हिसाब से पढ़ें</h2>
+    <h2 id="syl-h" class="dsp sec-h">पाठ्यक्रम के हिसाब से पढ़िए</h2>
     <p class="syl-lead">UKSSSC स्नातक स्तर के 100 प्रश्न: उत्तराखंड का सामान्य ज्ञान 40, सामान्य अध्ययन 40 (कंप्यूटर सहित), सामान्य हिंदी 20। हर हिस्से का पूरा माल यहाँ।</p>
     <div class="syl-grid">
       <article class="pane gk">

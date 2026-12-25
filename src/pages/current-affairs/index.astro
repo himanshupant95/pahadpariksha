@@ -99,7 +99,7 @@ const stories = new Set(storyDays().map(([d]) => d));
         <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <span aria-current="page">करेंट अफेयर्स</span></nav>
         <h1 id="cah-h" class="dsp">उत्तराखंड करेंट अफेयर्स</h1>
         {latest && <p class="ed"><b>{fmtDay(latest)}</b> का संस्करण, {weekdayHi(latest)}</p>}
-        {latest && <p class="ed-sum">आज {latestItems.length} बिंदु{starN > 0 && <>, जिनमें {starN} ज़रूर पढ़ें</>}{todayQuiz.length > 0 && <>, और {todayQuiz.length} अभ्यास प्रश्न</>}। रोज़ की ख़बरों में से केवल वही, जिन पर UKSSSC और UKPSC में प्रश्न बन सकता है।</p>}
+        {latest && <p class="ed-sum">आज {latestItems.length} बिंदु{starN > 0 && <>, जिनमें {starN} ज़रूर पढ़िए</>}{todayQuiz.length > 0 && <>, और {todayQuiz.length} अभ्यास प्रश्न</>}। रोज़ की ख़बरों में से केवल वही, जिन पर UKSSSC और UKPSC में प्रश्न बन सकता है।</p>}
         <div class="share">
           <a class="sh wa" href={wa} target="_blank" rel="noopener">WhatsApp पर भेजें</a>
           <a class="sh tg" href={tg} target="_blank" rel="noopener">Telegram पर भेजें</a>
@@ -129,13 +129,13 @@ const stories = new Set(storyDays().map(([d]) => d));
   {days.length === 0 ? <p class="cw muted">बिंदु जल्द यहाँ दिखेंगे।</p> : (<>
     <div class="tools">
       <div class="cw">
-        <nav class="datebar" aria-label="तिथि चुनें">
+        <nav class="datebar" aria-label="तिथि चुनिए">
           {days.map(([d, l], i) => <a href={`#${dayAnchor(d)}`} class={i === 0 ? 'on' : undefined}>{i === 0 ? 'नवीनतम, ' : ''}{short(d)} <small>{l.length}</small></a>)}
         </nav>
-        <div class="filters" role="group" aria-label="विषय चुनें">
+        <div class="filters" role="group" aria-label="विषय चुनिए">
           <button type="button" class="on" data-c="" aria-pressed="true">सभी विषय</button>
           {cats.map((c) => <button type="button" data-c={c} class={`h-${HUE[c] ?? 'slate'}`} aria-pressed="false"><i aria-hidden="true"></i>{c} <small>{catCount(c)}</small></button>)}
-          <button type="button" class="toggle-all" aria-pressed="false">सभी खोलें</button>
+          <button type="button" class="toggle-all" aria-pressed="false">सभी खोलिए</button>
         </div>
       </div>
     </div>
@@ -166,12 +166,12 @@ const stories = new Set(storyDays().map(([d]) => d));
               {i === 0 && todayQuiz.length > 0 && (
                 <div class="dquiz">
                   <h3 class="dsp">आज का क्विज़</h3>
-                  <p class="dq-sub">{fmtDay(d)} के {todayQuiz.length} प्रश्न। पहले ख़ुद उत्तर सोचें, फिर उत्तर खोलें।</p>
-                  <ol>{todayQuiz.map((p) => <li><p class="q">{p.quiz!.q}</p><details><summary>उत्तर देखें</summary><p class="a">{p.quiz!.a}</p></details></li>)}</ol>
+                  <p class="dq-sub">{fmtDay(d)} के {todayQuiz.length} प्रश्न। पहले ख़ुद उत्तर सोचिए, फिर उत्तर खोलिए।</p>
+                  <ol>{todayQuiz.map((p) => <li><p class="q">{p.quiz!.q}</p><details><summary>उत्तर देखिए</summary><p class="a">{p.quiz!.a}</p></details></li>)}</ol>
                 </div>
               )}
               {i === 0 && (
-                <p class="wk"><a href={`/current-affairs/week/${weekOf(d).key}/`}>इस सप्ताह ({wl(weekOf(d).start, weekOf(d).end)}) के सभी बिंदु एक साथ पढ़ें</a></p>
+                <p class="wk"><a href={`/current-affairs/week/${weekOf(d).key}/`}>इस सप्ताह ({wl(weekOf(d).start, weekOf(d).end)}) के सभी बिंदु एक साथ पढ़िए</a></p>
               )}
             </div>
           </section>
@@ -204,7 +204,7 @@ const stories = new Set(storyDays().map(([d]) => d));
   <section class="cw faq-wrap" aria-labelledby="faq">
     <h2 id="faq" class="dsp sec">अक्सर पूछे जाने वाले प्रश्न</h2>
     <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
-    <p class="disc">बिंदु देशभर के समाचार स्रोतों से चुनकर संक्षेप में लिखे जाते हैं, और हर बिंदु के साथ मूल ख़बर का लिंक है। परीक्षा से पहले आधिकारिक स्रोत (सरकारी विज्ञप्ति, PIB) से पुष्टि कर लें। कोई गलती दिखे तो <a href="/contact/?topic=करेंट अफेयर्स में त्रुटि&page=/current-affairs/">हमें बताएँ</a>।</p>
+    <p class="disc">बिंदु देशभर के समाचार स्रोतों से चुनकर संक्षेप में लिखे जाते हैं, और हर बिंदु के साथ मूल ख़बर का लिंक है। परीक्षा से पहले आधिकारिक स्रोत (सरकारी विज्ञप्ति, PIB) से पुष्टि कर लें। कोई गलती दिखे तो <a href="/contact/?topic=करेंट अफेयर्स में त्रुटि&page=/current-affairs/">हमें बताइए</a>।</p>
   </section>
 </Base>
 
@@ -219,7 +219,7 @@ const stories = new Set(storyDays().map(([d]) => d));
     const open = tog.getAttribute('aria-pressed') !== 'true';
     document.querySelectorAll<HTMLDetailsElement>('.cc > details').forEach((d) => { d.open = open; });
     tog.setAttribute('aria-pressed', String(open));
-    tog.textContent = open ? 'सभी बंद करें' : 'सभी खोलें';
+    tog.textContent = open ? 'सभी बंद करें' : 'सभी खोलिए';
   });
   btns.forEach((b) => b.addEventListener('click', () => {
     btns.forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });

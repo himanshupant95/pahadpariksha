@@ -90,10 +90,10 @@ const schema = [
           {q.tail && <p class="tl">{q.tail}</p>}
           <ol class="op">{q.o.map((o, i) => <li><b>({L[i]})</b> {o}</li>)}</ol>
           <details class="ans">
-            <summary>उत्तर देखें</summary>
+            <summary>उत्तर देखिए</summary>
             <p><b class="ab">उत्तर: ({q.ans}) {q.o[L.indexOf(q.ans!)]}</b> <span class={q.c === 'm' ? 'cf m' : 'cf'}>{q.c === 'm' ? 'संभावित' : 'स्रोत से पुष्ट'}</span></p>
             <p>{q.why}</p>
-            {q.href && <p class="rd">पढ़ें: <a href={q.href}>{q.lbl}</a></p>}
+            {q.href && <p class="rd">पढ़िए: <a href={q.href}>{q.lbl}</a></p>}
           </details>
         </article>
       ))}

@@ -76,22 +76,22 @@ const schema = [
   <h2 id="paper">RO/ARO के असली पेपर: उत्तराखंड के {total} प्रश्न</h2>
   <p>आयोग की इन {papers.length} परीक्षाओं से उत्तराखंड के प्रश्न, उत्तर कुंजी और व्याख्या के साथ।</p>
   <div class="gk">
-    {papers.map((p) => <a href={`/pyq/${p.slug}/`}><strong>{p.short}</strong><small>उत्तराखंड के {p.questions.length} प्रश्न</small><span>हल करें →</span></a>)}
+    {papers.map((p) => <a href={`/pyq/${p.slug}/`}><strong>{p.short}</strong><small>उत्तराखंड के {p.questions.length} प्रश्न</small><span>हल कीजिए →</span></a>)}
   </div>
 
   <h2 id="topic">उत्तराखंड से क्या ज़्यादा पूछा गया</h2>
-  <p>ऊपर के {total} प्रश्नों की हमारी गिनती। विषय पर टैप करके उसका अध्याय खोलें।</p>
+  <p>ऊपर के {total} प्रश्नों की हमारी गिनती। विषय पर टैप करके उसका अध्याय खोलिए।</p>
   <ul class="bars">
     {topics.map(([t, n]) => <li><a href={LINK[t]}>{t}</a><i style={`width:${Math.round((n / max) * 100)}%`}></i><b>{n}</b></li>)}
   </ul>
 
   <h2 id="taiyari">तैयारी कहाँ से शुरू करें</h2>
   <div class="gk">
-    <a href="/gk/"><strong>उत्तराखंड सामान्य ज्ञान</strong><small>इतिहास, भूगोल, राजव्यवस्था, संस्कृति</small><span>पढ़ें →</span></a>
-    <a href="/hindi/"><strong>सामान्य हिंदी</strong><small>मुख्य परीक्षा की हिंदी रचना की नींव</small><span>पढ़ें →</span></a>
-    <a href="/hindi/patra-lekhan/"><strong>पत्र-लेखन</strong><small>सरकारी पत्र, टिप्पण और प्रारूप</small><span>पढ़ें →</span></a>
-    <a href="/computer/"><strong>कंप्यूटर</strong><small>मूल बातें, Office और इंटरनेट</small><span>पढ़ें →</span></a>
-    <a href="/current-affairs/"><strong>करेंट अफेयर्स</strong><small>उत्तराखंड रोज़, राष्ट्रीय हर सप्ताह</small><span>पढ़ें →</span></a>
+    <a href="/gk/"><strong>उत्तराखंड सामान्य ज्ञान</strong><small>इतिहास, भूगोल, राजव्यवस्था, संस्कृति</small><span>पढ़िए →</span></a>
+    <a href="/hindi/"><strong>सामान्य हिंदी</strong><small>मुख्य परीक्षा की हिंदी रचना की नींव</small><span>पढ़िए →</span></a>
+    <a href="/hindi/patra-lekhan/"><strong>पत्र-लेखन</strong><small>सरकारी पत्र, टिप्पण और प्रारूप</small><span>पढ़िए →</span></a>
+    <a href="/computer/"><strong>कंप्यूटर</strong><small>मूल बातें, Office और इंटरनेट</small><span>पढ़िए →</span></a>
+    <a href="/current-affairs/"><strong>करेंट अफेयर्स</strong><small>उत्तराखंड रोज़, राष्ट्रीय हर सप्ताह</small><span>पढ़िए →</span></a>
     <a href="/mock-test/"><strong>मॉक टेस्ट</strong><small>घड़ी और व्याख्या के साथ</small><span>टेस्ट दें →</span></a>
   </div>
 
@@ -100,7 +100,7 @@ const schema = [
   <h2 id="faq">सवाल-जवाब</h2>
   {faq.map((f) => <details class="fq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
 
-  <div class="note">अंतिम जानकारी के लिए <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> देखें। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>।</div>
+  <div class="note">अंतिम जानकारी के लिए <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> देखिए। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>।</div>
 </Base>
 
 <style>

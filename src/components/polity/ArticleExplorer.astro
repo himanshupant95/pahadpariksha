@@ -13,7 +13,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
 <div class="explorer" id="explorer-app" data-total={ARTICLES.length}>
   <div class="ex-ctl" role="search">
     <label for="ex-q" class="sr">अनुच्छेद खोजें</label>
-    <input id="ex-q" type="search" placeholder="अनुच्छेद का नंबर या कोई शब्द लिखें, जैसे 164, राज्यपाल, कोरम, UCC" autocomplete="off" />
+    <input id="ex-q" type="search" placeholder="अनुच्छेद का नंबर या कोई शब्द लिखिए, जैसे 164, राज्यपाल, कोरम, UCC" autocomplete="off" />
     <div class="chips" role="group" aria-label="विषय-समूह">
       <button type="button" class="chip" data-f="g" data-v="" aria-pressed="true">सभी विषय</button>
       {Object.entries(GROUPS).map(([k, v]) => <button type="button" class="chip" data-f="g" data-v={k} aria-pressed="false">{v}</button>)}
@@ -31,7 +31,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
       <span class="ex-opts">
         <label><input type="checkbox" id="ex-beg" /> सिर्फ़ बुनियादी बातें दिखाएँ</label>
         <label><input type="checkbox" id="ex-unread" /> केवल अपठित</label>
-        <button type="button" class="chip" id="ex-open">सब खोलें</button>
+        <button type="button" class="chip" id="ex-open">सब खोलिए</button>
       </span>
     </div>
   </div>
@@ -51,7 +51,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
           {a.uk && (<><h3 class="exh">उत्तराखंड में उदाहरण</h3><p class="ukb" set:html={a.uk} /></>)}
           {a.amd && (<div class="adv-only"><h3 class="exh">संशोधन</h3><p set:html={a.amd} /></div>)}
           {a.jud && (<div class="adv-only"><h3 class="exh">अदालत के फ़ैसले</h3><p set:html={a.jud} /></div>)}
-          {a.trap && (<><h3 class="exh">परीक्षा में ध्यान दें</h3><p class="trp" set:html={a.trap} /></>)}
+          {a.trap && (<><h3 class="exh">परीक्षा में ध्यान दीजिए</h3><p class="trp" set:html={a.trap} /></>)}
           <div class="ex-foot">
             <span class="exams">{a.ex.map((x) => <span>{x}</span>)}</span>
             <span class="muted">समूह: {GROUPS[a.g]}</span>
@@ -121,7 +121,7 @@ const counts = Object.fromEntries(Object.keys(LEVELS).map((k) => [k, ARTICLES.fi
       const open = openBtn.dataset.open !== '1';
       cards.forEach((c) => { if (!c.hidden) c.open = open; });
       openBtn.dataset.open = open ? '1' : '';
-      openBtn.textContent = open ? 'सब बंद करें' : 'सब खोलें';
+      openBtn.textContent = open ? 'सब बंद करें' : 'सब खोलिए';
     });
     app.addEventListener('change', (e) => {
       const m = e.target as HTMLInputElement;

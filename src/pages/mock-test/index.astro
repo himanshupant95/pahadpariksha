@@ -36,7 +36,7 @@ const schema = [
   <header class="mh">
     <h1>उत्तराखंड मॉक टेस्ट: GK, UKSSSC, UKPSC और पुलिस</h1>
     <p>{total} फ़्री टेस्ट, हिंदी में। घड़ी चलती है, गलत उत्तर पर ¼ अंक कटता है और अंत में हर प्रश्न की व्याख्या मिलती है।</p>
-    <nav class="mj" aria-label="परीक्षा चुनें">{groups.map((g) => <a href={`#${g.id}`}>{g.h} <small>{g.rows.length}</small></a>)}</nav>
+    <nav class="mj" aria-label="परीक्षा चुनिए">{groups.map((g) => <a href={`#${g.id}`}>{g.h} <small>{g.rows.length}</small></a>)}</nav>
   </header>
   <PracticeTabs on="mock" />
   {groups.map((g) => (

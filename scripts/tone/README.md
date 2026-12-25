@@ -22,6 +22,8 @@ All other chapters: `python3 scripts/tone/page.py view <page>` shows numbered bl
 
 Pages without `<section id>` (gk, computer, hindi): `python3 scripts/tone/leaf.py view <page>`, then `leaf.py apply`.
 
+Whole-site check after any change: `npx astro build && python3 scripts/tone/site_audit.py`. Semicolons and long dashes in Hindi sentences are cleaned at build time in `astro.config.mjs`.
+
 ## Progress
 
 ### History

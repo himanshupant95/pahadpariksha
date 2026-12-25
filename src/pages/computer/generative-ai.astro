@@ -12,7 +12,7 @@ const toc = [
   { id: 'genai', label: 'जनरेटिव AI कैसे काम करता है' }, { id: 'tools', label: 'प्रमुख AI टूल और कंपनियाँ' }, { id: 'khatre', label: 'ख़तरे: डीपफ़ेक, हैलुसिनेशन' },
   { id: 'data', label: 'डेटा साइंस और बिग डेटा' }, { id: 'iot', label: 'IoT और ब्लॉकचेन' }, { id: 'cloud', label: 'क्लाउड, एज और फ़ॉग' },
   { id: 'xr', label: 'AR, VR, क्वांटम, ग्रीन कंप्यूटिंग' }, { id: 'bharat', label: 'भारत में AI' }, { id: 'uk', label: 'उत्तराखंड और AI' },
-  { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचें' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचिए' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
 ];
 const facts = [
   { k: 'AI के जनक', v: 'जॉन मैकार्थी: "Artificial Intelligence" शब्द, डार्टमाउथ सम्मेलन 1956। ट्यूरिंग टेस्ट: एलन ट्यूरिंग, 1950' },
@@ -23,7 +23,7 @@ const facts = [
 ];
 
 const types: [string, string, string][] = [
-  ['ANI (Artificial Narrow Intelligence)', 'संकीर्ण / कमज़ोर AI', 'केवल एक काम में माहिर: शतरंज, चेहरा पहचानना, ChatGPT। आज की सारी AI यही है'],
+  ['ANI (Artificial Narrow Intelligence)', 'संकीर्ण या कमज़ोर AI', 'केवल एक काम में माहिर: शतरंज, चेहरा पहचानना, ChatGPT। आज की सारी AI यही है'],
   ['AGI (Artificial General Intelligence)', 'सामान्य AI', 'इंसान की तरह हर तरह का काम सीख और कर सके। अभी केवल लक्ष्य, बनी नहीं'],
   ['ASI (Artificial Super Intelligence)', 'अति-बुद्धिमान AI', 'हर काम में इंसान से आगे। केवल कल्पना और बहस का विषय'],
 ];
@@ -73,7 +73,7 @@ const genTerms: [string, string][] = [
   ['हैलुसिनेशन', 'मॉडल का आत्मविश्वास से गलत या मनगढ़ंत उत्तर देना'],
   ['मल्टीमोडल', 'एक ही मॉडल पाठ, चित्र, आवाज़ और वीडियो सब समझे और बनाए'],
   ['MoE (Mixture of Experts)', 'बड़ा मॉडल, पर हर टोकन पर उसका छोटा हिस्सा ही काम करता है; Sarvam और BharatGen Param2 इसी पर बने'],
-  ['ओपन-सोर्स / ओपन-वेट मॉडल', 'जिसका मॉडल कोई भी डाउनलोड करके चला सके: Llama (Meta), DeepSeek, Sarvam के मॉडल'],
+  ['ओपन-सोर्स या ओपन-वेट मॉडल', 'जिसका मॉडल कोई भी डाउनलोड करके चला सके: Llama (Meta), DeepSeek, Sarvam के मॉडल'],
 ];
 const genKinds: [string, string][] = [
   ['पाठ (टेक्स्ट)', 'ChatGPT, Gemini, Claude, Copilot'],
@@ -96,7 +96,7 @@ const tools: [string, string, string][] = [
 
 const khatre: [string, string][] = [
   ['डीपफ़ेक', 'AI (प्रायः GAN) से किसी का नकली वीडियो या आवाज़। भारत में भेस बदलकर धोखा IT अधिनियम की धारा 66D और निजता का उल्लंघन 66E में आता है'],
-  ['हैलुसिनेशन', 'मॉडल आत्मविश्वास से गलत तथ्य गढ़ देता है; इसलिए AI के उत्तर को स्रोत से जाँचें'],
+  ['हैलुसिनेशन', 'मॉडल आत्मविश्वास से गलत तथ्य गढ़ देता है; इसलिए AI के उत्तर को स्रोत से जाँचिए'],
   ['पक्षपात (बायस)', 'प्रशिक्षण-डेटा में जो भेदभाव है, मॉडल वही सीख लेता है'],
   ['निजता', 'AI को दी गई निजी जानकारी का दुरुपयोग; भारत में DPDP अधिनियम 2023 लागू'],
   ['गलत सूचना', 'नकली ख़बरें, चित्र और वीडियो तेज़ी से फैलाना'],
@@ -170,13 +170,13 @@ const ukAi: [string, string][] = [
 ];
 
 const ff: [string, string, string][] = [
-  ['AI', 'Artificial Intelligence', 'कृत्रिम बुद्धि'], ['ANI / AGI / ASI', 'Artificial Narrow / General / Super Intelligence', 'संकीर्ण / सामान्य / अति-बुद्धिमान AI'],
+  ['AI', 'Artificial Intelligence', 'कृत्रिम बुद्धि'], ['ANI / AGI / ASI', 'Artificial Narrow / General / Super Intelligence', 'संकीर्ण, सामान्य या अति-बुद्धिमान AI'],
   ['ML', 'Machine Learning', 'मशीन द्वारा सीखना'], ['DL', 'Deep Learning', 'गहन अधिगम (कई परतों वाला ML)'], ['ANN', 'Artificial Neural Network', 'कृत्रिम तंत्रिका नेटवर्क'],
   ['NLP', 'Natural Language Processing', 'प्राकृतिक भाषा प्रसंस्करण'], ['LLM', 'Large Language Model', 'बड़ा भाषा मॉडल'], ['GPT', 'Generative Pre-trained Transformer', 'ChatGPT का "GPT"'],
   ['GAN', 'Generative Adversarial Network', 'डीपफ़ेक बनाने वाली तकनीक'], ['MoE', 'Mixture of Experts', 'विशेषज्ञों का मिश्रण (मॉडल बनावट)'],
   ['GPU / TPU / NPU', 'Graphics / Tensor / Neural Processing Unit', 'AI प्रशिक्षण के तेज़ प्रोसेसर'], ['IoT', 'Internet of Things', 'चीज़ों का इंटरनेट'],
-  ['RFID', 'Radio Frequency Identification', 'रेडियो तरंगों से पहचान (FASTag)'], ['AR / VR', 'Augmented / Virtual Reality', 'संवर्धित / आभासी वास्तविकता'],
-  ['MR / XR', 'Mixed / Extended Reality', 'मिश्रित / विस्तारित वास्तविकता'], ['NFT', 'Non-Fungible Token', 'अद्वितीय डिजिटल टोकन (ब्लॉकचेन पर)'],
+  ['RFID', 'Radio Frequency Identification', 'रेडियो तरंगों से पहचान (FASTag)'], ['AR / VR', 'Augmented / Virtual Reality', 'संवर्धित या आभासी वास्तविकता'],
+  ['MR / XR', 'Mixed / Extended Reality', 'मिश्रित या विस्तारित वास्तविकता'], ['NFT', 'Non-Fungible Token', 'अद्वितीय डिजिटल टोकन (ब्लॉकचेन पर)'],
   ['PoW / PoS', 'Proof of Work / Proof of Stake', 'ब्लॉकचेन में सहमति के तरीके'], ['IaaS / PaaS / SaaS', 'Infrastructure / Platform / Software as a Service', 'क्लाउड के सेवा मॉडल'],
   ['BHASHINI', 'BHASHa INterface for India', 'भारतीय भाषाओं का AI अनुवाद मंच'], ['MeitY', 'Ministry of Electronics and Information Technology', 'इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय'],
   ['PUE', 'Power Usage Effectiveness', 'डेटा सेंटर की बिजली दक्षता (ग्रीन कंप्यूटिंग)'], ['5G', 'Fifth Generation (mobile network)', 'पाँचवीं पीढ़ी का मोबाइल नेटवर्क'],
@@ -270,7 +270,7 @@ const sources = [
   <table><thead><tr><th>सामग्री</th><th>उदाहरण</th></tr></thead><tbody>{genKinds.map((r) => <tr><td><b>{r[0]}</b></td><td>{r[1]}</td></tr>)}</tbody></table>
 
   <h2 id="tools"><span class="n">5</span>प्रमुख AI टूल और कंपनियाँ</h2>
-  <table><thead><tr><th>टूल / मॉडल</th><th>कंपनी (देश)</th><th>परीक्षा वाली बात</th></tr></thead><tbody>{tools.map((r) => <tr><td><b>{r[0]}</b></td><td>{r[1]}</td><td>{r[2]}</td></tr>)}</tbody></table>
+  <table><thead><tr><th>टूल या मॉडल</th><th>कंपनी (देश)</th><th>परीक्षा वाली बात</th></tr></thead><tbody>{tools.map((r) => <tr><td><b>{r[0]}</b></td><td>{r[1]}</td><td>{r[2]}</td></tr>)}</tbody></table>
   <p class="note">AI की दुनिया हर महीने बदलती है; टूल के नए संस्करण परीक्षा में कम, कंपनी और वर्ष ज़्यादा पूछे जाते हैं।</p>
 
   <h2 id="khatre"><span class="n">6</span>ख़तरे: डीपफ़ेक, हैलुसिनेशन और पक्षपात</h2>

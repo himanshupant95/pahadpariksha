@@ -28,11 +28,11 @@ const href = (r: Point['refs'][number]) => r.read || r.link;
           <summary>
             <span class="cc-top">
               <span class="cc-cat">{p.cat}</span>
-              {p.imp >= 3 && <span class="cc-star">ज़रूर पढ़ें</span>}
+              {p.imp >= 3 && <span class="cc-star">ज़रूर पढ़िए</span>}
               {p.tag && <span class="cc-tag">#{p.tag}</span>}
             </span>
             <span class="cc-fact">{p.fact}</span>
-            <span class="cc-hint" aria-hidden="true"><span class="o">विवरण देखें</span><span class="c">बंद करें</span></span>
+            <span class="cc-hint" aria-hidden="true"><span class="o">विवरण देखिए</span><span class="c">बंद करें</span></span>
           </summary>
           <div class="cc-body">
             {p.sum && <section class="blk"><h3>क्या हुआ</h3><p>{p.sum}</p></section>}
@@ -49,7 +49,7 @@ const href = (r: Point['refs'][number]) => r.read || r.link;
             {p.quiz && (
               <section class="blk qz"><h3>अभ्यास प्रश्न</h3>
                 <p class="q">{p.quiz.q}</p>
-                <details class="ans"><summary>उत्तर देखें</summary><p>{p.quiz.a}</p></details>
+                <details class="ans"><summary>उत्तर देखिए</summary><p>{p.quiz.a}</p></details>
               </section>
             )}
             {srcs.length > 0 && (

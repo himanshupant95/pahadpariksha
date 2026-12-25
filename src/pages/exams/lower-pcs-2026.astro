@@ -48,7 +48,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
     <span class="mc-tag">परीक्षा के बाद</span>
     <b id="after-h">उत्तर कुंजी और स्कोर कैलकुलेटर</b>
     <span>अपने उत्तर मिलाइए, अंक निकालिए और आयोग की उत्तर कुंजी की स्थिति देखिए।</span>
-    <div class="mc-list"><a href="/answer-key/lower-pcs-2026/">उत्तर कुंजी पेज खोलें</a></div>
+    <div class="mc-list"><a href="/answer-key/lower-pcs-2026/">उत्तर कुंजी पेज खोलिए</a></div>
   </section>}
 
   {!over && <section class="admit" aria-labelledby="admit-h">
@@ -80,7 +80,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
       </div>
       <div class="cg">
         {u.cards.map((c) => c.href
-          ? <a class="cd on" href={c.href}><small>{c.tag}, उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़ें →</span></a>
+          ? <a class="cd on" href={c.href}><small>{c.tag}, उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p><span>पढ़िए →</span></a>
           : <div class="cd soon"><small>{c.tag}, जल्द उपलब्ध</small><strong>{c.t}</strong><p>{c.d}</p></div>)}
       </div>
     </section>
@@ -110,11 +110,11 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
   </section>
 
 
-  <h2 id="kaise">ऐसे पढ़ें</h2>
+  <h2 id="kaise">ऐसे पढ़िए</h2>
   <div class="how">
-    <div><b>1. अध्याय पढ़ें</b><p>हर अध्याय में "एक नज़र में" बॉक्स, ट्रिक प्रश्न और "सावधान" बॉक्स हैं: इन्हें दो बार पढ़ें।</p></div>
-    <div><b>2. तुरंत क्विज़</b><p>अध्याय के अंत का क्विज़ बिना देखे हल करें। गलत उत्तर की व्याख्या नोट करें।</p></div>
-    <div><b>3. पिछले प्रश्नपत्र</b><p>UKPSC के <a href="/pyq/">{PAPERS.length} प्रश्नपत्र</a> उत्तर-कुंजी के साथ, प्रश्न पूछने का ढंग यहीं से समझें।</p></div>
+    <div><b>1. अध्याय पढ़िए</b><p>हर अध्याय में "एक नज़र में" बॉक्स, ट्रिक प्रश्न और "सावधान" बॉक्स हैं: इन्हें दो बार पढ़िए।</p></div>
+    <div><b>2. तुरंत क्विज़</b><p>अध्याय के अंत का क्विज़ बिना देखे हल कीजिए। गलत उत्तर की व्याख्या नोट करें।</p></div>
+    <div><b>3. पिछले प्रश्नपत्र</b><p>UKPSC के <a href="/pyq/">{PAPERS.length} प्रश्नपत्र</a> उत्तर-कुंजी के साथ, प्रश्न पूछने का ढंग यहीं से समझिए।</p></div>
     <div><b>4. रोज़ करेंट</b><p><a href="/current-affairs/">उत्तराखंड करेंट अफेयर्स</a> रोज़ 10 मिनट। इकाई 5 पूरी तरह इसी से आती है।</p></div>
   </div>
 
@@ -123,7 +123,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
   <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
   {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
 
-  <div class="note">यह पेज तैयारी की सुविधा के लिए है। तिथि, पद और पाठ्यक्रम के लिए आयोग की <strong>आधिकारिक विज्ञप्ति</strong> ही अंतिम है। दूसरी भर्तियों के लिए देखें: <a href="/exams/">सभी परीक्षाएँ</a>, <a href="/exams/uttarakhand-police-si/">उत्तराखंड पुलिस SI 2026</a>, <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>।</div>
+  <div class="note">यह पेज तैयारी की सुविधा के लिए है। तिथि, पद और पाठ्यक्रम के लिए आयोग की <strong>आधिकारिक विज्ञप्ति</strong> ही अंतिम है। दूसरी भर्तियों के लिए देखिए: <a href="/exams/">सभी परीक्षाएँ</a>, <a href="/exams/uttarakhand-police-si/">उत्तराखंड पुलिस SI 2026</a>, <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a>।</div>
 </Base>
 
 <style>

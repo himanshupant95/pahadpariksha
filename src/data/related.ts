@@ -1,4 +1,4 @@
-// Curated "आगे पढ़ें" links shown at the end of a page (rendered by RelatedLinks in Base.astro).
+// Curated "आगे पढ़िए" links shown at the end of a page (rendered by RelatedLinks in Base.astro).
 // Keys are page paths. Only add a link when the two pages genuinely share exam facts.
 const L: Record<string, string> = {
   '/geography/population-settlement/': 'जनसंख्या और बस्तियाँ',

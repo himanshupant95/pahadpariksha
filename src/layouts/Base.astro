@@ -146,7 +146,7 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
             {NAV.map((n) => (
               <li><a href={n.href} aria-current={(n.href === '/' ? path === '/' : path.startsWith(n.href)) ? 'page' : undefined}><span class="en">{n.label}</span><span class="hi">{n.hi}</span></a></li>
             ))}
-            <li><a class="nav-en notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en" title="Read this page in English / हिंदी में पढ़ें"><span class="lbl-en"><span class="en">English</span><span class="hi">अंग्रेज़ी में पढ़ें</span></span><span class="lbl-hi"><span class="en">हिंदी</span><span class="hi">Back to Hindi</span></span></a></li>
+            <li><a class="nav-en notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en" title="Read this page in English / हिंदी में पढ़िए"><span class="lbl-en"><span class="en">English</span><span class="hi">अंग्रेज़ी में पढ़िए</span></span><span class="lbl-hi"><span class="en">हिंदी</span><span class="hi">Back to Hindi</span></span></a></li>
           </ul>
         </nav>
       </div>
@@ -171,7 +171,7 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
           <p class="f-social" aria-label="Pahad Pariksha on social media">{SITE.social.map((s) => <a href={s.href} rel="noopener me" target="_blank" title={`${s.label}: @pahadpariksha`} aria-label={`${s.label} पर पहाड़ परीक्षा`} style={`--b:${s.color}`}><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d={s.icon} /></svg></a>)}</p>
         </div>
         <div>
-          <strong>Explore <span>· देखें</span></strong>
+          <strong>Explore <span>· देखिए</span></strong>
           <ul>
             <li><a href="/current-affairs/">Current Affairs <span>· करेंट अफेयर्स</span></a></li>
             <li><a href="/current-affairs/national/">National &amp; International CA <span>· राष्ट्रीय-अंतरराष्ट्रीय</span></a></li>

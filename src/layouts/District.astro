@@ -55,7 +55,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
         <h1 class="dsp">{p.name} <span>ज़िला</span></h1>
         <p class="d-sub">{p.nameEn} District: इतिहास, भूगोल, समाज, मेले, संस्थान और परीक्षा बिंदु</p>
         <p class="d-meta">लेखक: <a href={SITE.author.url}>{SITE.author.name}</a>, अपडेट: <time datetime={updated}>{fmt(updated)}</time></p>
-        <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">Read this page in English</span><span class="lbl-hi">हिंदी में पढ़ें</span></a>
+        <a class="en-btn notranslate" translate="no" data-en href={enUrl} rel="nofollow noopener" lang="en"><span class="lbl-en">Read this page in English</span><span class="lbl-hi">हिंदी में पढ़िए</span></a>
       </div>
       {p.image && (
         <figure class={`lh-photo${(p as any).heroContain ? ' contain' : ''}`}>
@@ -112,7 +112,7 @@ if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <section id="sources" class="d-sources">
         <h2>स्रोत</h2>
         <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a> : s.label}</li>)}</ul>
-        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} ज़िला: https://pahadpariksha.in/gk/districts/${p.slug}/`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताएँ, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
+        <p class="report"><a class="report-btn" rel="nofollow" href={`/contact/?topic=${encodeURIComponent('तथ्य में त्रुटि')}&page=${encodeURIComponent(`${p.name} ज़िला: https://pahadpariksha.in/gk/districts/${p.slug}/`)}`}>त्रुटि की सूचना दें</a> <span class="muted">कोई तथ्य गलत लगे तो स्रोत सहित बताइए, हम हर सूचना जाँचकर पेज अपडेट करते हैं।</span></p>
       </section>
     </article>
   </div>

@@ -43,14 +43,14 @@ const faq = [
   {groups.map((g) => (
     <section id={g.ch}>
       <h2>{g.t} <small>({g.qs.length})</small></h2>
-      {g.href && <p class="small"><a href={g.href}>पूरा अध्याय पढ़ें →</a></p>}
+      {g.href && <p class="small"><a href={g.href}>पूरा अध्याय पढ़िए →</a></p>}
       <ol class="pyq">
         {g.qs.map((q) => (
           <li>
             <p class="qn"><span class="tag">{q.t}</span> <span class="orig">{S[q.src].by} {S[q.src].short}, प्र. {q.n}</span></p>
             <p class="qq">{q.q}</p>
             <ol class="opts" type="a">{q.o.map((o) => <li>{o}</li>)}</ol>
-            <details><summary>उत्तर देखें</summary><p class="ans">उत्तर: ({L[q.a]}) {q.o[q.a]}</p><p>{q.e} {q.link && <a href={q.link}>विस्तार से पढ़ें</a>}</p></details>
+            <details><summary>उत्तर देखिए</summary><p class="ans">उत्तर: ({L[q.a]}) {q.o[q.a]}</p><p>{q.e} {q.link && <a href={q.link}>विस्तार से पढ़िए</a>}</p></details>
           </li>
         ))}
       </ol>
