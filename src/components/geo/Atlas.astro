@@ -42,7 +42,7 @@ const systems = [['yam', 'यमुना-टोंस', '#7c3aed'], ['bha', '�
           });
           box.querySelectorAll('.sysbtn').forEach((x) => x.classList.toggle('on', x === b && !!s));
         }));
-      } catch { holder.innerHTML = '<p class="muted">मानचित्र लोड नहीं हो सका — <a href="/maps/geo/atlas-layers.svg">यहाँ खोलिए</a>.</p>'; }
+      } catch { holder.innerHTML = '<p class="muted">मानचित्र लोड नहीं हो सका, <a href="/maps/geo/atlas-layers.svg">यहाँ खोलिए</a>.</p>'; }
     };
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '400px' });

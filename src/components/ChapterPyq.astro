@@ -31,7 +31,7 @@ const SHOW = 8;
     </ol>
     {items.length > SHOW && (
       <details>
-        <summary>बाकी {items.length - SHOW} प्रश्न देखें</summary>
+        <summary>बाकी {items.length - SHOW} प्रश्न देखिए</summary>
         <ol start={SHOW + 1}>
           {items.slice(SHOW).map(({ p, q, i }) => (
             <li>

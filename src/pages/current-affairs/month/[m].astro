@@ -12,7 +12,7 @@ const label = monthLabel(m.key);
 const set = caSet(m.key);
 const link = (x: any) => x && { href: `/current-affairs/month/${x.key}/`, label: monthLabel(x.key) };
 ---
-<Base title={`उत्तराखंड करेंट अफेयर्स ${label}: मासिक संकलन`} description={`${label} के उत्तराखंड करेंट अफेयर्स — ${m.items.length} परीक्षा-उपयोगी बिंदु, विषयवार। UKSSSC/UKPSC के लिए।`} noindex={isThinMonth(m.items)}>
+<Base title={`उत्तराखंड करेंट अफेयर्स ${label}: मासिक संकलन`} description={`${label} के उत्तराखंड करेंट अफेयर्स: ${m.items.length} परीक्षा-उपयोगी बिंदु, विषयवार। UKSSSC/UKPSC के लिए।`} noindex={isThinMonth(m.items)}>
   {set && (
     <aside class="ca-pr">
       <div><b>{label}: मासिक PDF पत्रिका और UKPSC स्तर का टेस्ट</b><span>{set.questions.length} प्रश्न, कथन-आधारित और सुमेलन, +1 / −¼ अंक-पद्धति</span></div>

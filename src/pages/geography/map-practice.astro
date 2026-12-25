@@ -16,8 +16,8 @@ const faq = [
   { q: 'छपवाने के लिए उत्तराखंड का ख़ाली नक्शा कहाँ मिलेगा?', a: 'रिक्त मानचित्र पेज पर मुफ़्त PDF है। उसे छपवाकर ज़िलों के नाम ख़ुद लिखिए।' },
 ];
 ---
-<GeographyChapter name="मानचित्र अभ्यास: ज़िले और मुख्यालय" nameEn="Uttarakhand Map Practice" slug="map-practice" sub="नाम पढ़िए, नक्शे पर सही ज़िला छुएँ। 13 प्रश्न, अंत में अंक"
-  title="उत्तराखंड मानचित्र अभ्यास: 13 ज़िले नक्शे पर पहचानें" description="Uttarakhand Map Quiz in Hindi: नक्शे पर टैप करके उत्तराखंड के 13 ज़िले और उनके मुख्यालय पहचानें। मुफ़्त अभ्यास, तुरंत सही-गलत और ज़िलों की पूरी तालिका।"
+<GeographyChapter name="मानचित्र अभ्यास: ज़िले और मुख्यालय" nameEn="Uttarakhand Map Practice" slug="map-practice" sub="नाम पढ़िए, नक्शे पर सही ज़िला छुइए। 13 प्रश्न, अंत में अंक"
+  title="उत्तराखंड मानचित्र अभ्यास: 13 ज़िले नक्शे पर पहचानें" description="Uttarakhand Map Quiz in Hindi: नक्शे पर टैप करके उत्तराखंड के 13 ज़िले और उनके मुख्यालय पहचानिए। मुफ़्त अभ्यास, तुरंत सही-गलत और ज़िलों की पूरी तालिका।"
   published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: 'ज़िलों का मुख्यालय और मंडल: उत्तराखंड सरकार', url: 'https://uk.gov.in/', tier: 1 }, { label: 'सीमा-रेखाएँ: पहाड़ परीक्षा का ज़िला डेटा और उसका स्रोत', url: 'https://pahadpariksha.in/gk/uttarakhand-district-data/' }]}>
   <h2 id="naksha">नक्शे पर पहचानें</h2>
   <div class="mp" id="mp">
@@ -57,7 +57,7 @@ const faq = [
   const paths = [...document.querySelectorAll<SVGPathElement>('#mp path')];
   let mode = 'n', q: typeof D = [], right = 0, asked = 0, wait = false;
   const ask = () => {
-    if (!q.length) { $('mp-q').textContent = `पूरा हुआ: ${D.length} में से ${right} सही`; $('mp-f').textContent = right === D.length ? 'बहुत बढ़िया! अब मुख्यालय वाला अभ्यास दें।' : 'लाल रंग वाले ज़िले फिर देखें और दोबारा कोशिश करें।'; return; }
+    if (!q.length) { $('mp-q').textContent = `पूरा हुआ: ${D.length} में से ${right} सही`; $('mp-f').textContent = right === D.length ? 'बहुत बढ़िया! अब मुख्यालय वाला अभ्यास दीजिए।' : 'लाल रंग वाले ज़िले फिर देखिए और दोबारा कोशिश कीजिए।'; return; }
     asked++; $('mp-q').textContent = `${asked}/${D.length}: ${mode === 'n' ? q[0].name + ' कहाँ है?' : q[0].hq + ' किस ज़िले का मुख्यालय है?'}`;
   };
   const start = () => {

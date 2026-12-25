@@ -135,3 +135,5 @@ Whole-site check after any change: `npx astro build && python3 scripts/tone/site
 - [x] vakya-parichay
 - [x] varn-vichar
 - [x] vartani-vakya-shuddhi
+
+- `phrasing.py` (after a build): scans `dist` for spacing, punctuation and mixed verb forms in one sentence. `--all` shows everything. Instructions to the reader use -इए, but "ताकि/जो/अगर ... तो" clauses keep -एँ, and lists after a full clause take a colon.

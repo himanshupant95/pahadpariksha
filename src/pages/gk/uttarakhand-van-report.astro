@@ -76,7 +76,7 @@ const faq = [
   </div>
   <figure class="asset" id="infographic">
     <img src={SVG_ASSET} width="1200" height="675" loading="lazy" alt="उत्तराखंड वन रिपोर्ट ISFR 2023 इन्फ़ोग्राफ़िक: वन आवरण, घनत्व-वार वन, बदलाव और ज़िले" />
-    <figcaption>इन्फ़ोग्राफ़िक: उत्तराखंड के वन, ISFR 2023। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। स्रोत pahadpariksha.in लिखकर कहीं भी इस्तेमाल करें।</figcaption>
+    <figcaption>इन्फ़ोग्राफ़िक: उत्तराखंड के वन, ISFR 2023। <a href={SVG_ASSET} download>डाउनलोड करें (SVG)</a> · <a href="#infographic">इस चित्र का लिंक</a>। स्रोत pahadpariksha.in लिखकर कहीं भी इस्तेमाल कीजिए।</figcaption>
   </figure>
 
   <Figure file="4/4e/Forest_Research_Institute_campus%2C_Dehradun%2C_India.jpg" alt="देहरादून में वन अनुसंधान संस्थान का परिसर" caption="देहरादून का वन अनुसंधान संस्थान (FRI) परिसर। रिपोर्ट जारी करने वाले भारतीय वन सर्वेक्षण (FSI) का मुख्यालय भी देहरादून में है।" author="Torarne" license="CC BY-SA 4.0" w={500} narrow />
@@ -107,7 +107,7 @@ const faq = [
       <polyline points={trend.map(([, v], i) => `${tx(i)},${ty(v)}`).join(' ')} fill="none" stroke="var(--a5)" stroke-width="3" />
       {trend.map(([y, v], i) => <g><circle cx={tx(i)} cy={ty(v)} r="5" fill="var(--a5)"><title>ISFR {y}: {v.toLocaleString('en-IN')} वर्ग किमी</title></circle><text x={tx(i)} y={ty(v) - 10} class="vl" text-anchor="middle">{v.toLocaleString('en-IN')}</text><text x={tx(i)} y={H - P + 16} class="ax" text-anchor="middle">{y}</text></g>)}
     </svg>
-    <figcaption>उत्तराखंड का वन आवरण (वर्ग किमी), ISFR 2011 से 2023। 2013, 2021 और 2023 के आँकड़े ISFR 2023 के अनुसार बिना सामान्यीकरण कारक के हैं, इसलिए वर्षों की तुलना सावधानी से करें। <a href="#rujhan-chart">इस चार्ट का लिंक</a></figcaption>
+    <figcaption>उत्तराखंड का वन आवरण (वर्ग किमी), ISFR 2011 से 2023। 2013, 2021 और 2023 के आँकड़े ISFR 2023 के अनुसार बिना सामान्यीकरण कारक के हैं, इसलिए वर्षों की तुलना सावधानी से कीजिए। <a href="#rujhan-chart">इस चार्ट का लिंक</a></figcaption>
   </figure>
 
   <h2 id="zile">5. ज़िलेवार वन आवरण</h2>

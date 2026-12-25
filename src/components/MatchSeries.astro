@@ -86,7 +86,7 @@ const { id, title, items } = Astro.props;
       end.querySelector<HTMLElement>('small')!.textContent = `/ ${order.length}`;
       end.querySelector<HTMLElement>('[data-ring]')!.style.setProperty('--p', String(pct));
       end.querySelector<HTMLElement>('[data-msg]')!.textContent =
-        pct === 100 ? 'शानदार! पूरी तालिका याद है।' : pct >= 75 ? 'बहुत अच्छा। गलत वालों को एक बार और दोहरा लें।' : pct >= 50 ? 'ठीक है। ऊपर के अध्याय दोबारा पढ़कर फिर कोशिश करें।' : 'इस विषय को एक बार फिर पढ़िए, फिर शृंखला दोहराइए।';
+        pct === 100 ? 'शानदार! पूरी तालिका याद है।' : pct >= 75 ? 'बहुत अच्छा। गलत वालों को एक बार और दोहरा लीजिए।' : pct >= 50 ? 'ठीक है। ऊपर के अध्याय दोबारा पढ़कर फिर कोशिश कीजिए।' : 'इस विषय को एक बार फिर पढ़िए, फिर शृंखला दोहराइए।';
       end.querySelector<HTMLButtonElement>('[data-retry-wrong]')!.hidden = wrong.length === 0;
       end.hidden = false;
       const h = root.querySelector('h2, h3, .ms-title')?.textContent?.trim();

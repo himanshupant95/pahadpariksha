@@ -42,7 +42,7 @@ const topics = ['तथ्य में त्रुटि', 'सुझाव �
       status.textContent = '✅ धन्यवाद! आपका संदेश हमें मिल गया है। ज़रूरत होने पर हम 2–3 दिन में जवाब देंगे।'; status.className = 'cf-status ok';
     } catch {
       btn.disabled = false; btn.textContent = 'संदेश भेजें';
-      status.textContent = 'संदेश नहीं भेजा जा सका — इंटरनेट कनेक्शन जाँचकर दोबारा कोशिश करें।'; status.className = 'cf-status err';
+      status.textContent = 'संदेश नहीं भेजा जा सका। इंटरनेट कनेक्शन जाँचकर दोबारा कोशिश कीजिए।'; status.className = 'cf-status err';
     }
   });
 </script>

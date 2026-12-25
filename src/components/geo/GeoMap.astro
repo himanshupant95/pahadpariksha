@@ -8,5 +8,5 @@ const big = `/maps/geo/${name}.webp`;
   <a href={big} target="_blank" rel="noopener" aria-label={`${alt}: बड़ा देखिए`}>
     <img src={big} srcset={`/maps/geo/${name}-800.webp 800w, ${big} ${w}w`} sizes="(max-width: 860px) 100vw, 760px" width={w} height={h} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
   </a>
-  <figcaption>{caption} <span class="zoom">🔍 बड़ा देखने के लिए टैप करें</span><span class="cr">{source}</span></figcaption>
+  <figcaption>{caption} <span class="zoom">🔍 बड़ा देखने के लिए टैप कीजिए</span><span class="cr">{source}</span></figcaption>
 </figure>
