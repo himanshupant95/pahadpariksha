@@ -119,7 +119,7 @@ export function toICS(events: CalEvent[], site: string): string {
       e.tentative ? 'तिथि संभावित है; आयोग बदलाव कर सकता है।' : '',
       e.href ? `पूरी जानकारी: ${site}${e.href}` : '',
       e.official ? `आधिकारिक: ${e.official}` : '',
-      'हमेशा आयोग की आधिकारिक सूचना को अंतिम मानें।',
+      'हमेशा आयोग की आधिकारिक सूचना को अंतिम मानिए।',
     ].filter(Boolean).join('\n');
     L.push('BEGIN:VEVENT', `UID:${e.id.replace(/[^\w.-]+/g, '-')}@pahadpariksha.in`, `DTSTAMP:${stamp}`,
       `DTSTART;VALUE=DATE:${d8(e.date)}`, `DTEND;VALUE=DATE:${d8(next(e.end || e.date))}`,
@@ -139,7 +139,7 @@ export function gcalLink(e: CalEvent, site: string): string {
   const q = new URLSearchParams({
     action: 'TEMPLATE', text: e.title + (e.tentative ? ' (संभावित)' : ''),
     dates: `${d8(e.date)}/${d8(t.toISOString().slice(0, 10))}`,
-    details: `${e.href ? site + e.href : site + '/exams/calendar/'}\nहमेशा आयोग की आधिकारिक सूचना को अंतिम मानें।`,
+    details: `${e.href ? site + e.href : site + '/exams/calendar/'}\nहमेशा आयोग की आधिकारिक सूचना को अंतिम मानिए।`,
   });
   return `https://calendar.google.com/calendar/render?${q}`;
 }
