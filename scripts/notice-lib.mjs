@@ -25,7 +25,8 @@ export const SOURCES = [
   },
 ];
 
-export const SKIP = /tender|quotation|निविदा|कोटेशन|photo gallery|फोटो/i;
+// "फोटो" alone also matched the post name फोटोग्राफर and silently dropped a UKSSSC notice (Dec 2026): only skip photo galleries
+export const SKIP = /\btenders?\b|quotation|निविदा|कोटेशन|photo ?gallery|फोटो ?(?:गैलरी|दीर्घा)/i;
 
 export function categorize(t) {
   const s = t.toLowerCase();

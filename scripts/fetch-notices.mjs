@@ -17,7 +17,8 @@ async function scrape(src) {
   $(src.selector).each((_, el) => {
     const title = clean($(el).text());
     let href = ($(el).attr('href') || '').trim();
-    if (!title || title.length < 15 || !href || href === '#' || SKIP.test(title)) return;
+    if (!title || title.length < 15 || !href || href === '#') return;
+    if (SKIP.test(title)) { console.log(`  skipped by filter: ${title.slice(0, 120)}`); return; } // keep skips visible in the run log
     try { href = new URL(href, src.url).href; } catch { return; }
     if (src.keep && !src.keep(title, href)) return;
     const id = idOf(src.name, title, href);
