@@ -2,7 +2,7 @@
  "daily": "2026-12-24",
  "weekly": "2026-w51",
  "monthly": "2026-11",
- "quiz": "2026-12-24",
+ "quiz": "2026-12-25",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -34,7 +34,8 @@
   "dehradun#18",
   "uttarakhand-yojanayen#13",
   "computer-generative-ai#0",
-  "history-ancient#14"
+  "history-ancient#14",
+  "computer-operating-system#10"
  ],
  "pyq": {
   "start": "2026-12-06",
