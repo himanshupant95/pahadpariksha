@@ -3,6 +3,24 @@
 **Read this first whenever Himanshu says "post on social media", "make a reel" or "do it as we did".**
 Channel status and the posting log are in `README.md` in this folder. Site notes are in `/HANDOFF.md`.
 
+## Content calendar: check this first
+
+**Run this at the start of any social media, current affairs or "what should we post" work:**
+
+```
+python3 social/tools/whats_due.py
+```
+
+It says whether today is an important Uttarakhand day, what to start preparing, and what is coming. Himanshu's rule (25 Dec 2026): if it is an important day, we make a post about it for **all platforms** (Instagram, YouTube, Facebook, Pinterest).
+
+- Tell him about the day even if he asked for something else that day. Show the video, pin and captions, and post only after his yes.
+- Stars: 3 = reel plus pin on every platform. 2 = fact card or pin. 1 = quiz card, only if nothing bigger that day.
+- Prepare 5 days early for 3 stars, 2 days for 2 stars, 1 day for 1 star. A reel saved in `stories/` is **not** scheduled: it is out only when the log in `README.md` has its link.
+- Check the date and facts again before each post: government sources first, then ANI, PTI or national press, never competitor sites. Dates marked "घोषणा बाकी" or "पंचांग गणना" must be confirmed close to the day.
+- Disaster and martyr days: plain tribute, no drama, no selling. Political leaders: exam facts only, and extra care around the 2027 assembly election.
+- Same person twice in a year (birth and death days): use a new angle, check the log.
+- Data: `calendar.json`, built from `tools/build_calendar.py` (edit there, run it again). Covers 26 Dec 2026 to 31 Dec 2027. Himanshu's copy with tick boxes: https://claude.ai/artifact/7tbHsxjUMRK16CwkDJL6q8. If a date changes, change both.
+
 ## The plan (agreed 16 Dec 2026)
 
 | | Simple (रोज़ का GK) | Creative (पहाड़ की अनसुनी) |

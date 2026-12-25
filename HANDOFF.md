@@ -4,6 +4,10 @@ Paste this file into a new chat to continue. Owner: Himanshu (GitHub `himanshupa
 
 > **Social posts, reels, Quora:** read `social/PLAYBOOK.md` first, then `social/README.md` for what is live and what is pending.
 
+
+## Content calendar 2027 (added 25 Dec 2026)
+- Run `python3 social/tools/whats_due.py` first in every session. Important day = post on all platforms, after Himanshu's yes. Details in `social/PLAYBOOK.md`. Sheet: https://claude.ai/artifact/7tbHsxjUMRK16CwkDJL6q8
+
 ## 1. What the project is
 - **pahadpariksha.in**: Hindi-first prep site for Uttarakhand government exams (UKSSSC/UKPSC: Lower PCS, PCS, Patwari/Lekhpal, VDO, JA etc.).
 - **Stack:** Astro static site (trailingSlash `'always'`), Pagefind search, `@astrojs/sitemap` (rebuilt on every deploy; excludes /404 and /search/), GitHub Pages.
