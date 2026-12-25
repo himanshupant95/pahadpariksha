@@ -25,7 +25,7 @@ const faq = [
   title="उत्तराखंड भूगोल: किस अध्याय से कितने प्रश्न आते हैं" description={`उत्तराखंड भूगोल की तैयारी: ${total} असली प्रश्नों की अध्यायवार गिनती, पढ़ने का सही क्रम, हर अध्याय के मुख्य तथ्य और 50 प्रश्नों का फ़्री टेस्ट।`}
   published="2026-12-24" toc={toc} facts={facts} faq={faq} sources={[{ label: `UKPSC और UKSSSC के ${PAPERS.length} प्रश्नपत्र, उत्तर कुंजी के लिंक सहित`, url: 'https://pahadpariksha.in/pyq/', tier: 1 }]}>
   <h2 id="ginti">किस अध्याय से कितने प्रश्न</h2>
-  <p>अध्याय के नाम पर टैप करके उसे खोलें।</p>
+  <p>अध्याय के नाम पर टैप करके उसे खोलिए।</p>
   <ol class="gb">
     {rows.map((r) => <li><a href={gHref(r)}>{r.title}</a><span class="gb-b"><i style={`width:${Math.max(3, Math.round((r.n / max) * 100))}%`}></i></span><b>{r.n}</b><small>{r.papers} प्रश्नपत्रों में</small></li>)}
   </ol>

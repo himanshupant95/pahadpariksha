@@ -18,6 +18,8 @@ Write the new body with placeholders, then `python3 scripts/tone/apply.py <page>
 
 District-style pages (naam to pariksha): write the compact text format explained at the top of `scripts/tone/district.py` and run that instead of `apply.py`.
 
+All other chapters: `python3 scripts/tone/page.py view <page>` shows numbered blocks, then write only the prose that needs it and `page.py apply`. After a build run `verify.py`.
+
 ## Progress
 
 ### History
@@ -48,20 +50,20 @@ District-style pages (naam to pariksha): write the compact text format explained
 - [x] uttarkashi
 
 ### Geography
-- [ ] agriculture-land-use
-- [ ] biodiversity-protected-areas
-- [ ] climate
-- [ ] disasters-environment
-- [ ] exam-guide
-- [ ] glaciers
-- [ ] himalaya-formation-geology
-- [ ] location-extent-boundaries
-- [ ] map-practice
-- [ ] physiographic-divisions
-- [ ] population-settlement
-- [ ] resources-industries
-- [ ] rivers-drainage
-- [ ] soils-vegetation
+- [x] agriculture-land-use
+- [x] biodiversity-protected-areas
+- [x] climate
+- [x] disasters-environment
+- [x] exam-guide
+- [x] glaciers
+- [x] himalaya-formation-geology
+- [x] location-extent-boundaries
+- [x] map-practice
+- [x] physiographic-divisions
+- [x] population-settlement
+- [x] resources-industries
+- [x] rivers-drainage
+- [x] soils-vegetation
 
 ### Polity (light polish)
 - [ ] administrative-structure
