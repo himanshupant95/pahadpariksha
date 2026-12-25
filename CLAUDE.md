@@ -5,3 +5,4 @@
 - Sources: government first, then ANI, PTI or national press. Never competitor exam sites.
 - This repository is public. Paid books and PDFs (`store-out/`) are never committed.
 - Site notes and history: `HANDOFF.md`.
+- Writing style for every page, and the rewrite progress list: `scripts/tone/README.md`. The whole-site rewrite is approved, so finished chapters can go live after the checks.
