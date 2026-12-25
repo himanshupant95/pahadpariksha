@@ -154,6 +154,9 @@ a.sn:hover { background: #f4b400; }
 .talk { display: flex; gap: 12px; align-items: flex-start; background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 16px; padding: 12px 16px; margin: 14px 0; line-height: 1.85; }
 .talk::before { content: '🧑‍🏫'; font-size: 1.6rem; line-height: 1; flex: 0 0 auto; margin-top: 2px; }
 .talk p { margin: 0 0 .4em; } .talk p:last-child { margin-bottom: 0; }
+.box-soch, .box-shabd { border-radius: 14px; padding: 12px 18px; margin: 16px 0; line-height: 1.8; }
+.box-soch { background: #fff8e1; border: 2px dashed #d99a00; } .box-shabd { background: #fdeef3; border: 1px solid #f3bfd0; }
+.box-soch > strong:first-child, .box-shabd > strong:first-child { display: block; margin-bottom: 2px; } .box-soch > strong:first-child { color: #8a5a00; } .box-shabd > strong:first-child { color: #9d174d; }
 .trick { background: #fdf4ff; border: 1px dashed #d946ef; border-radius: 14px; padding: 10px 16px; margin: 14px 0; line-height: 1.8; }
 .trick strong:first-child { color: #a21caf; display: block; margin-bottom: 2px; }
 .story { font-size: 1.05rem; line-height: 1.95; }
