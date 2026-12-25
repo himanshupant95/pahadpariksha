@@ -70,6 +70,10 @@ Hook line, one surprising fact, a question to answer in comments, "उस दो
 Instagram: "pahadpariksha.in (लिंक प्रोफ़ाइल में)". YouTube and Facebook: full chapter URL.
 YouTube title: `<hook> | <English keyword> #shorts`.
 
+## Ad tone (agreed 25 Dec 2026)
+
+Himanshu wants ads in natural spoken Hindi, not notice language. One idea, a little wink, words students use (फ्री, पेपर, चेक). Example he approved: "गलती अभी कर लो, पेपर में नहीं।" Pictures: `ads/`. Always say they are our practice papers, not the commission's.
+
 ## Posting notes per channel
 
 - **File size:** browser upload allows about 3.8 MB. Two-pass encode at about 740k video for a 34 s reel. Keep the HD file for phone upload.
