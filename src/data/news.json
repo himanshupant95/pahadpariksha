@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T14:17:05.938Z",
+ "updated": "2026-12-25T18:35:59.616Z",
  "items": [
+  {
+   "id": "90001c0ee406",
+   "title": "हरिद्वार कुंभ में वन्यजीवों की घुसपैठ रोकने के लिए वन विभाग का प्लान, AI, थर्मल ड्रोन और 150 'गज मित्र' रखेंगे नजर",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZV9xaUtTMDEtX3VKQmpVenI3Zk5uWXh1SWsxbXdFellKdkpEN2ZzQmQyTVdMT3ZXOUE1a2dsdzgtRlZXN1RZVTA1MC1EQzJYaVAyVFVRZG01NkpTY0lBOW9Nb3MyT3NXWGNrNFJpdkRha1pkaXp5c211czRaNXlUanlyb3o5NEpmcW9HMU5zdTllN0dJWExsUEx1X3VCOXhJbC1ZckJ4cVQ4cnpQNGViaWdzaEtJU0xpU0lkTWhZejRRSG1SZHlQR9IBzgFBVV95cUxOOHFrMjhfSWJGNkJtUXBCYlR4WlFoeXFyQjJUWHI0eXF2WTdIalUyenk1b2p0X1hVMkRIR25uR2JhM2ZXRkR2ZnZSX3pwTUdadUNrZUwwdlczTU5obElfSkRRSXdKT3VsLXMyakpxaHZ1RF9IU3o3VlQ0aWVlM1pxWU9zXy1RaUN5YThncFJKcWszMFFEOXJpRjBydFptM2Q4NXR5TUVNbWJWeHFTQWV2S2VtUVRJNWZjckdxNnphbjZYWjBEMnBOMEFoT29zUQ?oc=5",
+   "source": "ETV Bharat",
+   "published": "2026-12-25T14:28:34.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2026-12-25T18:35:56.275Z"
+  },
   {
    "id": "9059539cef66",
    "title": "Office-Bearers of Uttarakhand Child Welfare Council pay courtesy visit to Governor",
@@ -12,6 +24,18 @@
    "cat": "नियुक्ति",
    "sources": [],
    "firstSeen": "2026-12-25T14:17:04.532Z"
+  },
+  {
+   "id": "f5f5b8db6035",
+   "title": "Rahu Temple development will boost local economy: Dhami",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjdfSmdrQ3pIYmRzYlhOZFdPa3ZCQVI0Snd5a3VnOE9LeGxXbWgxb0w2ZGZTTFdDWEZNTWpPZkE2bEN3cDJ2S2FwZXc4cEkwdVVVNHNJU0xWa1NDRlY4TnBYaUZXblRxME1VUWNUUHFmMVhrdDhrZ3RNYmhtNmhabE5kb0k?oc=5",
+   "source": "Garhwal Post",
+   "published": "2026-12-25T12:47:50.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "अर्थव्यवस्था",
+   "sources": [],
+   "firstSeen": "2026-12-25T18:35:58.569Z"
   },
   {
    "id": "bc9c7d33a49b",
@@ -83,7 +107,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Khabar Pahad"
+   ],
    "firstSeen": "2026-12-25T14:17:02.432Z"
   },
   {
@@ -98,6 +124,18 @@
    "cat": "परियोजना",
    "sources": [],
    "firstSeen": "2026-12-25T06:42:01.761Z"
+  },
+  {
+   "id": "3437eaf7b064",
+   "title": "उत्तराखंड के पिथौरागढ़ में कभी लहराता था समुद्र, अब बनेगा देश का पहला यूनेस्को जियो पार्क",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1JKd29KbE1UZ2VkMVhGWjVYdklrbVFJbkhIcGtUc0lzNmozNHZIaURrLXYwRkZ1YnEyM3ZsTGlOcnpJVC1BWDZ3T25GbnJhVHl0ZEFqajRGSW5nQkNIaEExTzhkUTlzUW1ZZnBzZF8tTnhKVXNITjJ1RUpoMWhJdklkNG40dzBXTWFyNWItSFptOFFObmFQNUdJeFNJTmotM1JOSEhCVmF2QU0xblpPNUZzZTRoaHM?oc=5",
+   "source": "Jagran",
+   "published": "2026-12-25T07:25:00.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "रिपोर्ट/रैंकिंग",
+   "sources": [],
+   "firstSeen": "2026-12-25T18:35:56.251Z"
   },
   {
    "id": "ca6b97e814de",
@@ -150,6 +188,31 @@
    "firstSeen": "2026-12-25T06:42:04.179Z"
   },
   {
+   "id": "57973cb6012a",
+   "title": "Pithoragarh News: युवाओं को भर्ती की तैयारी कराएंगे कुमाऊं स्काउट के पूर्व सैनिक",
+   "link": "https://www.amarujala.com/uttarakhand/pithoragarh/former-soldiers-of-the-kumaon-scouts-will-train-youth-for-recruitment-pithoragarh-news-c-230-1-alm1001-150216-2026-12-25",
+   "source": "Amar Ujala",
+   "published": "2026-12-25T06:22:04.000Z",
+   "lang": "hi",
+   "summary": "युवाओं को भर्ती की तैयारी कराएंगे कुमाऊं स्काउट के पूर्व सैनिक",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2026-12-25T18:35:53.952Z"
+  },
+  {
+   "id": "6d6dd593380a",
+   "title": "सर्विसेज चमोली ने जीता उद्घाटन मैच, भैरव नाथ इलेवन की टीम को 52 रन से हराया",
+   "link": "https://www.amarujala.com/video/uttarakhand/chamoli/video-services-chamoli-won-the-opening-match-defeating-the-bhairav-nath-xi-team-by-52-runs-2026-12-25",
+   "source": "Amar Ujala",
+   "published": "2026-12-25T05:04:08.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-25T18:35:53.865Z"
+  },
+  {
    "id": "2ca8e95f18ba",
    "title": "स्वच्छता रैंकिंग: उत्तराखंड के शहर फिसड्डी, उज्जैन से 2322 अंक पीछे देहरादून; नैनीताल 1085 पायदान लुढ़का",
    "link": "https://www.livehindustan.com/uttarakhand/swachh-survekshan-ranking-dehradun-trails-ujjain-by-2322-points-nainital-slips-1085-ranks-201798173848342.html",
@@ -171,7 +234,9 @@
    "lang": "en",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "TaxCorp AI"
+   ],
    "firstSeen": "2026-12-25T06:42:06.931Z"
   },
   {
@@ -403,6 +468,18 @@
    "cat": "संस्कृति",
    "sources": [],
    "firstSeen": "2026-12-24T18:36:06.784Z"
+  },
+  {
+   "id": "e3163ac30430",
+   "title": "Nuclear Defence Expert Committee-Head उत्तराखंड के लिए गौरवपूर्ण समाचार : परमाणु रक्षा विशेषज्ञ समिति के अध्यक्ष बने उत्तराखंड के 'गुदड़ी के लाल' रियर एडमिरल ओमप्रकाश सिंह राणा | Navin Samachar | 1 Ne",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wQ19neXN4V2pheDVXek1rMjZ6Y0FXbjVfTm96SVNFWVVWTnNDZHRjYzBGczVfQktBenNWOVpCSGRjU3RSWEd5aXQwRkFSc2xHZ1V5c1hGdUtBMFhILVRYZFdfWGZtRHhpdjRHZTcxSGVSS1ljcDVIODh3SDFDZw?oc=5",
+   "source": "Navin Samachar",
+   "published": "2026-12-24T17:03:41.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-12-25T18:35:56.723Z"
   },
   {
    "id": "5a9794ac64ad",
@@ -2292,7 +2369,8 @@
    "sources": [
     "Indian Masterminds",
     "ThePrint",
-    "The Times of India"
+    "The Times of India",
+    "DD India"
    ],
    "firstSeen": "2026-12-22T06:41:58.893Z"
   },
