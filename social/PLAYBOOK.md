@@ -55,7 +55,7 @@ YouTube title: `<hook> | <English keyword> #shorts`.
 ## Posting notes per channel
 
 - **File size:** browser upload allows about 3.8 MB. Two-pass encode at about 740k video for a 34 s reel. Keep the HD file for phone upload.
-- **Instagram web:** Create > Post, set crop to **9:16** (it opens on 1:1), check the preview shows the subtitles, drag the cover to a frame with text. No scheduling on the website.
+- **Instagram web:** Create > Post, set crop to **9:16** (it opens on 1:1), check the preview shows the subtitles, upload a cover frame with "Select From Computer". No scheduling on the website. The dialog moves when the window resizes, so take a screenshot right before clicking Share.
 - **YouTube Studio:** do not press Escape in the upload dialog (it closes it and saves a draft); click the description box directly, the title box keeps focus otherwise.
 - **YouTube Studio (cont.):** switch to **Pahad Pariksha** first (Chrome may be on NeuralTunes, youtube.com/channel_switcher). Not made for kids. Schedule: pick the time from the drop-down list, typing it does not register. Links in descriptions are not clickable until the channel completes one-time verification.
 - **Facebook:** switch into the Page from the account menu. If it offers to make an event, choose "Publish Original Post". Boost stays off.
@@ -72,7 +72,7 @@ Keep it, but slow: 2 answers a week, never more than 2–3 in a day. Real questi
 2. Rani Karnavati, नाक-कटी रानी (Manucci's account)
 3. Jaswant Singh Rawat, Nuranang 1962, honoured as if still on duty
 4. Madho Singh Bhandari, the palanquin and the Malatha canal
-5. Chandra Singh Garhwali, Peshawar 1930: **post on 25 December, his birthday**
+5. ~~Chandra Singh Garhwali, Peshawar 1930~~ posted 25 Dec 2026 on Instagram and YouTube
 6. Darwan Singh Negi, Victoria Cross, Festubert 1914
 7. ~~Indramani Badoni~~ used 24 Dec 2026 as a simple list card (`lists/badoni-7.json`); a comic version is still possible later
 
