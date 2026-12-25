@@ -19,16 +19,16 @@ Write the new body with placeholders, then `python3 scripts/tone/apply.py <page>
 ## Progress
 
 ### History
-- [ ] ancient-uttarakhand
+- [x] ancient-uttarakhand
 - [x] british-rule
-- [ ] chand-dynasty
+- [x] chand-dynasty
 - [x] freedom-struggle
 - [x] gorkha-rule
-- [ ] kartikeyapur-katyuri
-- [ ] parmar-dynasty
-- [ ] prehistoric-uttarakhand
-- [ ] statehood-movement
-- [ ] uttarakhand-since-2000
+- [x] kartikeyapur-katyuri
+- [x] parmar-dynasty
+- [x] prehistoric-uttarakhand
+- [x] statehood-movement
+- [x] uttarakhand-since-2000
 
 ### Districts
 - [ ] almora
