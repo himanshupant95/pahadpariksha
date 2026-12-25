@@ -9,10 +9,10 @@ const list = items.map((k) => STORE[k]);
 <aside class="bpdf notranslate" translate="no" aria-label="PDF ख़रीदें">
   <p class="bpdf-h">{head}</p>
   {note && <p class="bpdf-n">{note}</p>}
-  <div class:list={["bpdf-g", list.length === 1 && "one"]}>
+  <div class:list={["bpdf-g", list.length === 1 ? "one" : "many"]}>
     {list.map((p) => (
       <a class="bpdf-c" href={p.url} rel="noopener" target="_blank" style={`background:${p.tone}`} data-store={p.key}>
-        <img class="bpdf-i" src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 520px) calc(100vw - 94px), 260px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर, ₹${p.price}`} />
+        <img class="bpdf-i" src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes={list.length === 1 ? "(max-width: 520px) calc(100vw - 94px), 260px" : "(max-width: 520px) 112px, 260px"} width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर, ₹${p.price}`} />
         <span class="bpdf-t">{p.title}</span>
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
         <span class="bpdf-f">
@@ -32,6 +32,7 @@ const list = items.map((k) => STORE[k]);
   .bpdf-c { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 14px; color: #e0f2fe; text-decoration: none; box-shadow: 0 6px 16px rgba(15, 23, 42, .18); }
   .bpdf-c:hover { filter: brightness(1.08); }
   .bpdf-i { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 10px; object-fit: cover; background: rgba(255,255,255,.08); }
+  @media (max-width: 520px) { .many .bpdf-c { display: grid; grid-template-columns: 112px 1fr; column-gap: 12px; row-gap: 6px; padding: 12px; align-items: start; } .many .bpdf-i { grid-row: 1 / span 2; } .many .bpdf-t { font-size: .95rem; } .many .bpdf-c ul { font-size: .8rem; line-height: 1.45; padding-left: 15px; } .many .bpdf-f { grid-column: 1 / -1; } }
   @media (min-width: 640px) { .one .bpdf-c { display: grid; grid-template-columns: 230px 1fr; grid-template-rows: auto auto 1fr; column-gap: 18px; } .one .bpdf-i { grid-row: 1 / span 3; } .one .bpdf-t { font-size: 1.15rem; } .one .bpdf-c ul { font-size: .95rem; } }
   .bpdf-t { color: #fff; font-weight: 800; font-size: 1rem; line-height: 1.35; }
   .bpdf-c ul { margin: 0; padding-left: 18px; font-size: .84rem; line-height: 1.5; }
