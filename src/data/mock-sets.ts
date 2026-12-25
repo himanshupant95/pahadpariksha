@@ -1,5 +1,5 @@
 // Settings for the mocks at /mock-test/<slug>/. Questions: src/data/mock/<slug>.json (scripts/exam-mocks-build.py).
-export interface MockSet { slug: string; short: string; name: string; title: string; desc: string; n: number; minutes: number; group: 'exam' | 'gk'; line: string; intro: string; pattern: string; page?: [string, string]; real?: string; origin?: string; date?: string; faq: { q: string; a: string }[] }
+export interface MockSet { slug: string; short: string; name: string; title: string; desc: string; n: number; minutes: number; group: 'exam' | 'gk'; line: string; intro: string; pattern: string; page?: [string, string]; real?: string; origin?: string; date?: string; label?: string; levels?: [string, number][]; parts?: boolean; pdf?: string; isNew?: boolean; faq: { q: string; a: string }[] }
 const gk = (k: number, focus: string): MockSet => ({
   slug: `uttarakhand-gk-${k}`, short: `GK टेस्ट ${k}`, name: `उत्तराखंड GK मॉक टेस्ट ${k}`, n: 50, minutes: 40, group: 'gk',
   title: `उत्तराखंड GK मॉक टेस्ट ${k}: 50 प्रश्न, फ़्री (हिंदी में)`,
@@ -60,6 +60,17 @@ export const MOCK_SETS: MockSet[] = [
     page: ['/exams/uttarakhand-police-constable/', 'उत्तराखंड पुलिस कांस्टेबल भर्ती 2026'],
     real: 'हाँ। ये UKPSC की पुलिस आरक्षी, PAC, IRB और फ़ायरमैन परीक्षा (18 दिसंबर 2022, सीरीज़ A) के असली प्रश्न हैं। उत्तर आयोग की अंतिम उत्तर कुंजी से हैं। प्रश्नों की भाषा सरल की गई है और व्याख्या हमारी है।',
     faq: [{ q: '2022 की कांस्टेबल परीक्षा किस आयोग ने कराई थी?', a: 'लिखित परीक्षा UKPSC ने कराई थी। 2025 की परीक्षा UKSSSC ने कराई और 2027 की परीक्षा भी UKSSSC कराएगा।' }] },
+  { slug: 'uksssc-group-c-mock-2027', short: 'समूह-ग मॉक 2027', name: 'UKSSSC समूह-ग स्नातक मॉक टेस्ट 2027', n: 100, minutes: 120, group: 'exam', date: '2026-12-25', isNew: true, parts: true,
+    title: 'UKSSSC समूह-ग स्नातक मॉक टेस्ट 2027: 100 प्रश्न, PDF',
+    desc: 'UKSSSC Group C Graduate Level Mock Test 2027 in Hindi: नए आधिकारिक पाठ्यक्रम पर 100 प्रश्न, 2 घंटे, ¼ ऋणात्मक अंक, व्याख्या, स्रोत और फ़्री PDF।',
+    line: 'विज्ञापन 87 के पाठ्यक्रम पर पूरा प्रश्नपत्र, PDF के साथ। हिंदी 20, सामान्य अध्ययन 40, उत्तराखंड 40',
+    intro: 'यह पूरा प्रश्नपत्र विज्ञापन 87/2026 के आधिकारिक स्नातक स्तर पाठ्यक्रम पर बना है। इसमें 80 नए प्रश्न हैं और 20 प्रश्न आयोग की पिछली परीक्षाओं के हैं। कुछ प्रश्न हाल की ख़बरों को पाठ्यक्रम के तथ्यों से जोड़ते हैं।',
+    label: 'पहाड़ परीक्षा द्वारा तैयार अभ्यास प्रश्नपत्र। यह आयोग का प्रश्नपत्र नहीं है।',
+    levels: [['आसान', 50], ['मध्यम', 34], ['कठिन', 16]], pdf: '/pdf/uksssc-group-c-mock-2027.pdf',
+    pattern: 'पेपर 100 प्रश्न, 100 अंक और 2 घंटे का है। हर गलत उत्तर पर ¼ अंक कटता है। असली परीक्षा में सामान्य, EWS और OBC के लिए 45% और SC, ST के लिए 35% न्यूनतम अंक ज़रूरी हैं।',
+    page: ['/exams/uksssc-snatak-star-2026/', 'UKSSSC स्नातक स्तरीय भर्ती 2026'],
+    origin: '80 प्रश्न पहाड़ परीक्षा के बनाए हुए हैं और 20 आयोग की पिछली परीक्षाओं से हैं। कौन-सा प्रश्न किस परीक्षा का है, यह जमा करने के बाद व्याख्या में दिखेगा।',
+    faq: [{ q: 'यह मॉक टेस्ट किस परीक्षा के लिए है?', a: 'UKSSSC की समूह-ग स्नातक स्तरीय परीक्षा (विज्ञापन 87) के लिए, जो 23 मई 2027 को संभावित है। पटवारी, लेखपाल, ग्राम पंचायत विकास अधिकारी, सहायक समीक्षा अधिकारी जैसे पद इसी में हैं।' }, { q: 'क्या इसका PDF मिलेगा?', a: 'हाँ, मुफ़्त। PDF में पहले सभी 100 प्रश्न हैं और उसके बाद उत्तर कुंजी, व्याख्या और स्रोत।' }] },
   { slug: 'uksssc-full-mock-1', short: 'UKSSSC पूरा टेस्ट 1', name: 'UKSSSC पूरा मॉक टेस्ट 1: 100 प्रश्न', n: 100, minutes: 120, group: 'exam', date: '2026-12-24',
     title: 'UKSSSC पूरा मॉक टेस्ट 1: 100 प्रश्न, 2 घंटे, फ़्री',
     desc: 'UKSSSC Full Mock Test Free in Hindi: सामान्य हिंदी 20, सामान्य अध्ययन और तर्कशक्ति 40, उत्तराखंड GK 40। 100 नए प्रश्न, 2 घंटे, ¼ ऋणात्मक अंक।',

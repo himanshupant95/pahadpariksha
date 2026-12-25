@@ -3,8 +3,8 @@ import Base from '../../layouts/Base.astro';
 import { MOCK_SETS } from '../../data/mock-sets';
 import PracticeTabs from '../../components/PracticeTabs.astro';
 import { phase } from '../../lib/phase';
-interface Row { href: string; t: string; s: string; d: string; real: boolean }
-const row = (m: (typeof MOCK_SETS)[number]): Row => ({ href: `/mock-test/${m.slug}/`, t: m.name.replace(/^असली पेपर: /, ''), s: `${m.n} प्रश्न · ${m.minutes} मिनट`, d: m.line, real: !!m.real });
+interface Row { href: string; t: string; s: string; d: string; real: boolean; isNew?: boolean }
+const row = (m: (typeof MOCK_SETS)[number]): Row => ({ href: `/mock-test/${m.slug}/`, t: m.name.replace(/^असली पेपर: /, ''), s: `${m.n} प्रश्न · ${m.minutes} मिनट`, d: m.line, real: !!m.real, isNew: m.isNew });
 // a test belongs to the exam page set in mock-sets.ts; practice tests first, then real papers
 const of = (page: string) => MOCK_SETS.filter((m) => m.group === 'exam' && m.page?.[0] === page).map(row).sort((a, b) => +a.real - +b.real);
 const lpcs: Row[] = [1, 2, 3, 4, 5, 6].map((k) => ({ href: `/exams/lower-pcs-2026/mock-test-${k}/`, t: `लोअर PCS मॉक टेस्ट ${k}`, s: '60 प्रश्न · 48 मिनट', d: 'उत्तराखंड खंड की इकाई 5 से 10', real: false }));
@@ -20,7 +20,7 @@ const groups = phase('LPCS') === 'over' ? [...rest, L, gkG] : [L, ...rest, gkG];
 const total = groups.reduce((a, g) => a + g.rows.length, 0);
 if (total !== MOCK_SETS.length + 6) throw new Error('mock-test hub: a test in mock-sets.ts has no exam group');
 const faq = [
-  { q: 'उत्तराखंड GK का फ़्री मॉक टेस्ट कहाँ दें?', a: 'इसी पेज पर। उत्तराखंड GK के 3 टेस्ट, इतिहास, भूगोल और राजव्यवस्था के 50-50 असली प्रश्नों के टेस्ट, UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के एक-एक टेस्ट, UKSSSC के 100-100 प्रश्नों वाले 3 पूरे टेस्ट, पुलिस SI 2025, पुलिस कांस्टेबल 2025 और 2022 तथा पटवारी/लेखपाल 2022 के असली पेपर और लोअर PCS 2026 के 6 टेस्ट उपलब्ध हैं। किसी में लॉगिन नहीं चाहिए।' },
+  { q: 'उत्तराखंड GK का फ़्री मॉक टेस्ट कहाँ दें?', a: 'इसी पेज पर। उत्तराखंड GK के 3 टेस्ट, इतिहास, भूगोल और राजव्यवस्था के 50-50 असली प्रश्नों के टेस्ट, UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के एक-एक टेस्ट, UKSSSC के 100-100 प्रश्नों वाले 4 पूरे टेस्ट, पुलिस SI 2025, पुलिस कांस्टेबल 2025 और 2022 तथा पटवारी/लेखपाल 2022 के असली पेपर और लोअर PCS 2026 के 6 टेस्ट उपलब्ध हैं। किसी में लॉगिन नहीं चाहिए।' },
   { q: 'क्या टेस्ट में ऋणात्मक अंकन है?', a: 'हाँ। हर सही उत्तर पर 1 अंक और हर गलत उत्तर पर ¼ अंक की कटौती, जैसा UKSSSC और UKPSC की परीक्षाओं में होता है।' },
   { q: 'क्या उत्तर की व्याख्या मिलती है?', a: 'हाँ। टेस्ट जमा करते ही कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या अध्याय के लिंक के साथ मिलती है।' },
 ];
@@ -44,7 +44,7 @@ const schema = [
       <h2 id={g.id}>{g.h}</h2>
       <p class="mn">{g.note} · <a href={g.page}>{g.id === 'gk' ? 'सभी अध्याय' : 'परीक्षा की पूरी जानकारी'}</a></p>
       {g.id === 'lower-pcs' ? <div class="m6">{g.rows.map((r, i) => <a href={r.href}>टेस्ट {i + 1}</a>)}</div> : <ul class="ml">
-        {g.rows.map((r) => <li><a href={r.href}><span class="mt1"><strong>{r.t}</strong>{r.real && <em>असली पेपर</em>}</span><span class="ms">{r.s}</span><small>{r.d}</small></a></li>)}
+        {g.rows.map((r) => <li><a href={r.href}><span class="mt1"><strong>{r.t}</strong>{r.real && <em>असली पेपर</em>}{r.isNew && <em class="nw">नया</em>}</span><span class="ms">{r.s}</span><small>{r.d}</small></a></li>)}
       </ul>}
     </section>
   ))}
@@ -71,6 +71,7 @@ const schema = [
   .ml a { display: grid; grid-template-columns: 1fr auto; gap: 1px 12px; align-items: baseline; padding: 11px 14px; color: var(--ink); text-decoration: none; } .ml a:hover { background: #f0fdf4; }
   .ml strong { color: var(--green); font-size: 1.02rem; line-height: 1.4; }
   .ml em { display: inline-block; margin-left: 8px; font-style: normal; font-size: .72rem; font-weight: 700; color: #7c2d12; background: #ffedd5; border-radius: 6px; padding: 1px 7px; vertical-align: 2px; }
+  .ml em.nw { color: #14532d; background: #bbf7d0; }
   .ms { font-size: .85rem; font-weight: 700; white-space: nowrap; } .ml small { grid-column: 1 / -1; color: var(--muted); line-height: 1.5; }
   @media (max-width: 560px) { .ml a { grid-template-columns: 1fr; } }
   .fq { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; background: var(--card); } .fq summary { font-weight: 700; cursor: pointer; } .fq p { margin: 8px 0 0; }

@@ -4,17 +4,17 @@ import { MOCK_SETS } from '../data/mock-sets';
 
 // Timed mock for UKSSSC exams and general Uttarakhand GK. Same engine as LpcsMock.astro.
 // Pages: src/pages/mock-test/[slug].astro, settings: src/data/mock-sets.ts, questions: scripts/exam-mocks-build.py.
-interface MQ { u: string; q: string; st: string[]; options: string[]; answer: number; explain: string; href: string }
+interface MQ { u: string; q: string; st: string[]; options: string[]; answer: number; explain: string; href: string; ask?: string; m?: [string[], string[]]; plain?: boolean; src?: string; pyq?: string }
 interface Props { slug: string; questions: MQ[] }
 const { slug, questions } = Astro.props;
 const S = MOCK_SETS.find((x) => x.slug === slug)!;
-const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन', ganit: 'गणित', tark: 'तर्कशक्ति और गणित' };
+const UNITS: Record<string, string> = { itihas: 'इतिहास', bhugol: 'भूगोल', jile: 'ज़िले', sanskriti: 'संस्कृति और व्यक्तित्व', rajvyavastha: 'राजव्यवस्था और प्रशासन', arth: 'अर्थव्यवस्था और योजनाएँ', hindi: 'सामान्य हिंदी', gs: 'सामान्य ज्ञान और सामान्य अध्ययन', ukgk: 'उत्तराखंड का सामान्य ज्ञान', ganit: 'गणित', tark: 'तर्कशक्ति और गणित' };
 const MINUTES = S.minutes;
 const total = questions.length;
 if (questions.some((q) => q.u === 'ganit')) UNITS.tark = 'तर्कशक्ति';
 const byUnit = Object.keys(UNITS).map((u) => ({ u, name: UNITS[u], n: questions.filter((q) => q.u === u).length })).filter((b) => b.n);
 const letters = ['A', 'B', 'C', 'D'];
-const payload = JSON.stringify({ n: slug, minutes: MINUTES, units: UNITS, q: questions.map((q) => ({ u: q.u, a: q.answer, e: q.explain, h: q.href })) });
+const payload = JSON.stringify({ n: slug, minutes: MINUTES, units: UNITS, q: questions.map((q) => ({ u: q.u, a: q.answer, e: q.explain, h: q.href, ...(q.pyq ? { p: q.pyq } : {}), ...(q.src ? { s: q.src } : {}) })) });
 const faq = [
   { q: 'क्या यह मॉक टेस्ट मुफ़्त है?', a: 'हाँ, पूरी तरह मुफ़्त। न लॉगिन चाहिए, न पंजीकरण। आपके उत्तर केवल आपके फ़ोन या कंप्यूटर में रहते हैं।' },
   { q: 'गलत उत्तर पर कितने अंक कटते हैं?', a: 'हर सही उत्तर पर 1 अंक मिलता है और हर गलत उत्तर पर ¼ अंक कटता है। छोड़े गए प्रश्न पर कुछ नहीं कटता।' },
@@ -31,6 +31,7 @@ const faq = [
 >
   <section id="mt-intro" class="mt-intro">
     <p>{S.intro}</p>
+    {S.label && <p class="mt-label">{S.label}</p>}
     <div class="mt-pattern">
       <div><b>{total}</b><span>प्रश्न</span></div>
       <div><b>{MINUTES}</b><span>मिनट</span></div>
@@ -42,6 +43,10 @@ const faq = [
       <thead><tr><th>विषय</th><th>प्रश्न</th></tr></thead>
       <tbody>{byUnit.map((b) => <tr><td>{b.name}</td><td>{b.n}</td></tr>)}</tbody>
     </table></div>
+    {S.levels && <div class="mt-level">
+      <p>प्रश्नों का स्तर</p>
+      <div class="mt-lbar" role="img" aria-label={S.levels.map(([n, c]) => `${n} ${c}`).join(', ')}>{S.levels.map(([n, c], i) => <span class={`l${i}`} style={`flex:${c}`}><b>{c}</b> {n}</span>)}</div>
+    </div>}
     <div class="box-exam"><strong><span class="tag exam">पैटर्न</span></strong>{S.pattern}</div>
     <ul class="mt-rules">
       <li>शुरू करते ही {MINUTES} मिनट की घड़ी चलेगी और समय ख़त्म होने पर टेस्ट अपने आप जमा हो जाएगा।</li>
@@ -52,17 +57,21 @@ const faq = [
     </ul>
     <div id="mt-resume-wrap" class="mt-resume" hidden><p id="mt-resume-text">आपका पिछला टेस्ट अधूरा है।</p><button type="button" class="mt-btn" id="mt-resume">पिछला टेस्ट जारी रखें</button></div>
     <button type="button" class="mt-btn mt-start" id="mt-start">टेस्ट शुरू कीजिए</button>
+    {S.pdf && <a class="mt-pdf" href={S.pdf} download><b>PDF डाउनलोड कीजिए</b><span>पहले प्रश्न, आख़िर के पन्नों में उत्तर और व्याख्या। छपवाकर भी हल कर सकते हैं।</span></a>}
   </section>
 
   <section id="mt-result" class="mt-result" hidden aria-live="polite"></section>
 
   <ol class="mt-list mt-hide" id="mt-list">
-    {questions.map((q, i) => (
+    {questions.map((q, i) => (<>
+      {S.parts && (i === 0 || questions[i - 1].u !== q.u) && <li class="mt-part"><b>भाग {byUnit.findIndex((b) => b.u === q.u) + 1}: {UNITS[q.u]}</b><span>प्रश्न {i + 1} से {i + byUnit.find((b) => b.u === q.u)!.n}</span></li>}
       <li class="mt-q" id={`q${i + 1}`} data-i={i}>
         <p class="mt-qh"><span class="mt-no">प्रश्न {i + 1}</span><span class="mt-unit">{UNITS[q.u]}</span></p>
         <p class="mt-text">{q.q}</p>
-        {q.st.length > 0 && <ol class:list={['mt-st', q.q.includes('सुमेलित कीजिए') && 'match']}>{q.st.map((s) => <li>{s}</li>)}</ol>}
-        {q.st.length > 0 && <p class="mt-ask">{q.q.includes('सुमेलित') ? 'नीचे दिए कूट से सही मिलान चुनिए:' : q.q.includes('कालक्रम') ? 'नीचे दिए कूट से सही क्रम चुनिए:' : 'ऊपर दिए कथनों के आधार पर सही विकल्प चुनिए:'}</p>}
+        {q.st.length > 0 && <ol class:list={['mt-st', (q.plain || q.q.includes('सुमेलित कीजिए')) && 'match']}>{q.st.map((s) => <li>{s}</li>)}</ol>}
+        {q.m && <table class="mt-m"><thead><tr><th>सूची-I</th><th>सूची-II</th></tr></thead><tbody>{q.m[0].map((a, k) => <tr><td>{a}</td><td>{q.m![1][k]}</td></tr>)}</tbody></table>}
+        {q.ask && <p class="mt-ask">{q.ask}</p>}
+        {q.ask === undefined && q.st.length > 0 && <p class="mt-ask">{q.q.includes('सुमेलित') ? 'नीचे दिए कूट से सही मिलान चुनिए:' : q.q.includes('कालक्रम') ? 'नीचे दिए कूट से सही क्रम चुनिए:' : 'ऊपर दिए कथनों के आधार पर सही विकल्प चुनिए:'}</p>}
         <div class="mt-opts" role="radiogroup" aria-label={`प्रश्न ${i + 1} के विकल्प`}>
           {q.options.map((o, k) => (
             <label class="mt-opt"><input type="radio" name={`q${i}`} value={String(k)} /><span class="mt-l">{letters[k]}</span><span class="mt-o">{o}</span></label>
@@ -74,7 +83,7 @@ const faq = [
         </div>
         <div class="mt-sol" hidden></div>
       </li>
-    ))}
+    </>))}
   </ol>
 
   <div class="mt-bar" id="mt-bar" hidden>
@@ -107,7 +116,7 @@ const faq = [
   </nav>
 
   <h2 id="aage">आगे क्या करें</h2>
-  <p>जिस विषय में सबसे कम अंक आएँ, उसी के अध्याय दोबारा पढ़िए। {S.real ? 'हिंदी और उत्तराखंड के प्रश्नों की व्याख्या के साथ अध्याय का लिंक है।' : 'हर प्रश्न की व्याख्या के साथ अध्याय का लिंक है।'} {S.page && <>इस परीक्षा के पद, तिथियाँ और पूरी जानकारी: <a href={S.page[0]}>{S.page[1]}</a>। </>}सभी टेस्ट एक जगह: <a href="/mock-test/">मॉक टेस्ट</a>। असली पिछले प्रश्न: <a href="/pyq/series/">विषयवार पिछले प्रश्न</a>।</p>
+  <p>जिस विषय में सबसे कम अंक आएँ, उसी के अध्याय दोबारा पढ़िए। {S.real ? 'हिंदी और उत्तराखंड के प्रश्नों की व्याख्या के साथ अध्याय का लिंक है।' : S.parts ? 'हिंदी और उत्तराखंड के प्रश्नों की व्याख्या के साथ अध्याय का लिंक है।' : 'हर प्रश्न की व्याख्या के साथ अध्याय का लिंक है।'} {S.page && <>इस परीक्षा के पद, तिथियाँ और पूरी जानकारी: <a href={S.page[0]}>{S.page[1]}</a>। </>}सभी टेस्ट एक जगह: <a href="/mock-test/">मॉक टेस्ट</a>। असली पिछले प्रश्न: <a href="/pyq/series/">विषयवार पिछले प्रश्न</a>।</p>
 
   <script type="application/json" id="mt-data" set:html={payload} />
 </Article>
@@ -199,6 +208,18 @@ const faq = [
   .mt-sol .v { font-weight: 700; }
   .mt-sol .v.ok { color: #166534; } .mt-sol .v.no { color: #b91c1c; } .mt-sol .v.sk { color: #92400e; }
   .mt-q.f-hide { display: none; }
+  .mt-src { display: block; margin-top: 6px; color: var(--muted); }
+  .mt-label { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 10px 14px; font-weight: 700; color: #713f12; }
+  .mt-level { margin: 14px 0; } .mt-level p { margin: 0 0 6px; font-weight: 700; }
+  .mt-lbar { display: flex; border-radius: 10px; overflow: hidden; }
+  .mt-lbar span { min-width: 74px; padding: 8px 4px; text-align: center; font-size: .88rem; white-space: nowrap; }
+  .mt-lbar .l0 { background: #dcfce7; color: #14532d; } .mt-lbar .l1 { background: #fde68a; color: #713f12; } .mt-lbar .l2 { background: #fecaca; color: #7f1d1d; }
+  .mt-pdf { display: block; border: 1px solid #bbf7d0; border-radius: 10px; padding: 10px 16px; margin: 0 0 8px; text-align: center; text-decoration: none; background: var(--card); color: var(--green); } .mt-pdf:hover { border-color: var(--green-2); }
+  .mt-pdf b, .mt-pdf span { display: block; } .mt-pdf span { color: var(--muted); font-size: .88rem; }
+  .mt-part { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 12px; background: #14532d; color: #fff; border-radius: 14px; padding: 12px 16px; margin: 22px 0 14px; }
+  .mt-part b { font-size: 1.08rem; } .mt-part span { color: #dcfce7; font-size: .88rem; }
+  .mt-q table.mt-m, .mt-intro table { display: table; width: 100%; }
+  .mt-m { border-collapse: collapse; margin: 0 0 10px; font-size: .97rem; } .mt-m th, .mt-m td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; vertical-align: top; } .mt-m th { background: var(--green-soft); }
   .mt-units { display: grid; gap: 8px; }
   .mt-urow { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
   .mt-uname { font-weight: 700; color: var(--ink); }
@@ -208,7 +229,7 @@ const faq = [
 </style>
 
 <script>
-  type Item = { u: string; a: number; e: string; h: string };
+  type Item = { u: string; a: number; e: string; h: string; p?: string; s?: string };
   const D = JSON.parse(document.getElementById('mt-data')!.textContent!) as { n: string; minutes: number; units: Record<string, string>; q: Item[] };
   const N = D.q.length;
   const KEY = `pp-mock-${D.n}`;
@@ -390,7 +411,7 @@ const faq = [
       li.querySelectorAll<HTMLInputElement>('input').forEach((inp) => { inp.disabled = true; const k = Number(inp.value); const lab = inp.closest('.mt-opt')!; lab.classList.toggle('right', k === q.a); lab.classList.toggle('wrong', a !== null && k === a && a !== q.a); });
       const v = r === 'ok' ? '<span class="v ok">आपका उत्तर सही (+1)।</span>' : r === 'no' ? '<span class="v no">आपका उत्तर गलत (−0.25)।</span>' : '<span class="v sk">आपने यह प्रश्न छोड़ा (0)।</span>';
       const sol = li.querySelector<HTMLElement>('.mt-sol')!;
-      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e}${q.h ? ` <a href="${q.h}">अध्याय पढ़िए</a>` : ''}`;
+      sol.innerHTML = `${v} सही विकल्प <b>${'ABCD'[q.a]}</b> है। ${q.e}${q.h ? ` <a href="${q.h}">अध्याय पढ़िए</a>` : ''}${q.p ? `<small class="mt-src">पिछला प्रश्न: ${q.p}</small>` : q.s ? `<small class="mt-src">स्रोत: ${q.s}</small>` : ''}`;
       sol.hidden = false;
       palBtns[i].classList.remove('d', 'm'); palBtns[i].classList.add(r === 'ok' ? 'ok' : r === 'no' ? 'no' : 'sk');
     });
