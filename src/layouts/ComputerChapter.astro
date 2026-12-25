@@ -1,6 +1,7 @@
 ---
 // "कंप्यूटर का आधारभूत ज्ञान" chapter template (hub /computer/). Reuses the Hindi series visual system (src/styles/hindi.css)
 // with a teal accent (.cs). Past questions come from CPYQ in src/data/computer.ts.
+import BuyPdf from '../components/BuyPdf.astro';
 import Base from './Base.astro';
 import '../styles/boxes.css';
 import '../styles/hindi.css';
@@ -112,6 +113,8 @@ const L = ['a', 'b', 'c', 'd'];
         </section>
       )}
       </div>
+
+      <BuyPdf items={['mock']} head="गलती अभी कर लो, पेपर में नहीं" note="स्नातक स्तर के पूरे 10 मॉक पेपर, कंप्यूटर के सवाल भी साथ में। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" />
 
       {p.faq && p.faq.length > 0 && (
         <section id="faq">

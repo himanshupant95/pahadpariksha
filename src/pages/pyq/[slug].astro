@@ -78,6 +78,7 @@ const faq = [
   <h2 id="aur">दूसरे प्रश्नपत्र</h2>
   <ul>{others.map((x) => <li><a href={`/pyq/${x.slug}/`}>{x.short}</a> ({x.questions.length} प्रश्न)</li>)}</ul>
   <p><a href="/pyq/">सभी प्रश्नपत्र एक जगह →</a></p>
+  {['patwari-lekhpal-2022', 'uksssc-kanishth-sahayak-2026', 'junior-assistant-2022'].includes(p.slug) && <BuyPdf items={['mock']} head="गलती अभी कर लो, पेपर में नहीं" note="UKSSSC स्नातक स्तर 2027 के लिए 10 पूरे मॉक पेपर। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" />}
   <BuyPdf items={['pyq', 'combo']} head="सभी PYQ एक PDF में, विषयवार" note={`इस प्रश्नपत्र समेत ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
 </Article>
 

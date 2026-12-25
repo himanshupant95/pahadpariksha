@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
 import '../../styles/hindi.css';
 import { SITE } from '../../data/site';
 import { CSERIES, CCHAPTERS, cHref, CPYQ, CPYQ_SRC } from '../../data/computer';
@@ -48,6 +49,7 @@ const plan: [string, string, string][] = [
     <h2 class="hub-h" id="pyq-list">UKSSSC परीक्षा में पूछे गए कंप्यूटर के प्रश्न ({CPYQ.length})</h2>
     <p class="pyq-n">ये प्रश्न UKSSSC की कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026) में आए थे। हर प्रश्न का उत्तर, आयोग की कुंजी के अनुसार, और आसान व्याख्या उसके अध्याय में है।</p>
     <ol class="pyq-l">{CPYQ.map((q) => { const c = CCHAPTERS.find((x) => x.slug === q.ch)!; return <li><span>{q.q}</span> <a href={`${cHref(c)}#pyq`}>उत्तर: {c.title} →</a><small>{CPYQ_SRC[q.src].by} {CPYQ_SRC[q.src].short}, प्र. {q.n}</small></li>; })}</ol>
+    <BuyPdf items={['mock']} head="गलती अभी कर लो, पेपर में नहीं" note="UKSSSC स्नातक स्तर 2027 के लिए 10 पूरे मॉक पेपर। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" />
     <h2 class="hub-h">छह दिन की योजना</h2>
     <div class="hub-plan">{plan.map((p) => <div><small>{p[0]}</small><b>{p[1]}</b><p>{p[2]}</p></div>)}</div>
 

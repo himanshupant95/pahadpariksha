@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
 import '../../styles/hindi.css';
 import { SITE } from '../../data/site';
 import { HSERIES, HCHAPTERS, hHref } from '../../data/hindi';
@@ -41,6 +42,7 @@ const plan: [string, string, string][] = [
         : <div class="hub-c"><span class="hub-i notranslate" translate="no">{c.icon}</span><small>अध्याय {c.part}, जल्द</small><strong class="notranslate" translate="no">{c.title}</strong><small class="en-only notranslate" translate="no" lang="en">{c.en}</small><p>{c.hook}</p><em>पाठ्यक्रम: <span class="notranslate" translate="no">{c.syl}</span></em></div>)}
     </div>
 
+    <BuyPdf items={['mock']} head="गलती अभी कर लो, पेपर में नहीं" note="UKSSSC स्नातक स्तर 2027 के लिए 10 पूरे मॉक पेपर। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" />
     <h2 class="hub-h">तीन सप्ताह की योजना</h2>
     <div class="hub-plan">{plan.map((p) => <div><small>{p[0]}</small><b>{p[1]}</b><p>{p[2]}</p></div>)}</div>
 

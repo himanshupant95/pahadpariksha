@@ -4,6 +4,7 @@
 // condition, fee table, five form steps, upload sizes, correction and cancel rules, reservation.
 import { phase, examDates, statusLine, hiDate, hiRange, today } from '../../../lib/phase';
 import Base from '../../../layouts/Base.astro';
+import BuyPdf from '../../../components/BuyPdf.astro';
 import { GRAD_POSTS } from '../../../data/exams';
 import { SITE } from '../../../data/site';
 
@@ -190,6 +191,7 @@ const schema = [
       <p class="small">EWS का लाभ केवल उन्हें, जिन्हें SC, ST या OBC का आरक्षण नहीं मिलता। जिस श्रेणी में आवेदन करेंगे, परिणाम उसी में घोषित होगा, जब तक अनारक्षित मेरिट में जगह न बने।</p>
     </section>
 
+    <BuyPdf items={['mock']} head="गलती अभी कर लो, पेपर में नहीं" note="फ़ॉर्म भर दिया? अब 10 पूरे मॉक पेपर से तैयारी जाँच लो। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" />
     <section aria-labelledby="faq">
       <h2 id="faq" class="dsp sec">अक्सर पूछे जाने वाले प्रश्न</h2>
       <div class="faq-l">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>

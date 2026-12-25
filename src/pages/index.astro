@@ -8,6 +8,7 @@
 import { phase, examDates, hiDate, today } from '../lib/phase';
 import { calendarEvents } from '../lib/calendar';
 import Base from '../layouts/Base.astro';
+import BuyPdf from '../components/BuyPdf.astro';
 import DailyQuestion from '../components/DailyQuestion.astro';
 import NoticeList from '../components/NoticeList.astro';
 import { UKPSC_CAL, CONSTABLE_POSTS } from '../data/exams';
@@ -239,6 +240,8 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
       </article>
     </div>
   </section>
+
+  <div class="hw"><BuyPdf items={['mock']} head="गलती अभी कर लो, पेपर में नहीं" note="UKSSSC स्नातक स्तर 2027 के लिए 10 पूरे मॉक पेपर। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" /></div>
 
   <section class="hw dist" aria-labelledby="dist-h">
     <div class="dist-head">
