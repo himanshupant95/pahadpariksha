@@ -72,7 +72,7 @@ Keep it, but slow: 2 answers a week, never more than 2–3 in a day. Real questi
 2. Rani Karnavati, नाक-कटी रानी (Manucci's account)
 3. Jaswant Singh Rawat, Nuranang 1962, honoured as if still on duty
 4. Madho Singh Bhandari, the palanquin and the Malatha canal
-5. ~~Chandra Singh Garhwali, Peshawar 1930~~ posted 25 Dec 2026 on Instagram and YouTube
+5. ~~Chandra Singh Garhwali, Peshawar 1930~~ posted 25 Dec 2026 on Instagram, YouTube, Facebook and Pinterest
 6. Darwan Singh Negi, Victoria Cross, Festubert 1914
 7. ~~Indramani Badoni~~ used 24 Dec 2026 as a simple list card (`lists/badoni-7.json`); a comic version is still possible later
 
