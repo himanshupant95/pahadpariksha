@@ -88,14 +88,14 @@ const terms = [
   image={img(1280)} heroSrcset={`${img(960)} 960w, ${img(1280)} 1280w`}
   imageAlt="नरेंद्रनगर का राजमहल, टिहरी रियासत की अंतिम राजधानी"
   heroCredit={{ text: 'नरेंद्रनगर का राजमहल (टिहरी रियासत की अंतिम राजधानी): Dibendu Nandi, CC BY-SA 4.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Royal_Palace_of_Narendra_Nagar,_Uttarakhand_WTK20150913-DSC00029.jpg' }}
-  published="2026-11-20" updated="2026-12-23"
+  published="2026-11-20" updated="2026-12-25"
   toc={toc} facts={facts} faq={faq} sources={sources}
 >
   <section id="shuruaat">
     <h2>एक गाँव, कई शासक</h2>
     <p>अल्मोड़ा के पास किसी गाँव की कल्पना कीजिए। हज़ार साल पहले वहाँ के लोग कत्यूरी राजा को कर देते थे। फिर चंद राजा आए, उनके बाद गोरखा, फिर अंग्रेज़। 1950 में भारत का संविधान आया, और आज उसी गाँव के लोग अपना ग्राम प्रधान ख़ुद चुनते हैं।</p>
     <p>इस पूरे सफ़र में <b>सबसे बड़ा बदलाव</b> यह है कि शासन की ताकत कहाँ से आती है। पहले ताकत वंश, तलवार या विदेशी सरकार से आती थी। आज संविधान कहता है कि ताकत <b>जनता</b> से आती है। यह अध्याय इसी बदलाव को समझाता है, ताकि आगे के अध्यायों (राज्यपाल, विधानसभा, पंचायत) को आप इतिहास से जोड़कर पढ़ सकें।</p>
-    <div class="box-myth"><strong><span class="tag myth">ध्यान रखें</span></strong>पुराने पदों की आज के पदों से तुलना सिर्फ़ <b>काम के हिसाब से मोटी तुलना</b> है। पुराना "पधान" आज के ग्राम प्रधान जैसा काम करता था, पर वह चुना नहीं जाता था। दोनों को एक मत समझिए।</div>
+    <div class="box-myth"><strong><span class="tag myth">ध्यान रखिए</span></strong>पुराने पदों की आज के पदों से तुलना सिर्फ़ <b>काम के हिसाब से मोटी तुलना</b> है। पुराना "पधान" आज के ग्राम प्रधान जैसा काम करता था, पर वह चुना नहीं जाता था। दोनों को एक मत समझिए।</div>
   </section>
 
   <section id="yatra">
@@ -108,7 +108,7 @@ const terms = [
       {eras.map((e, i) => (
         <div class={`tt-panel ${e.k}`} data-k={e.k} hidden={i !== 0}>
           <dl>{rows.map(([key, label]) => <div><dt>{label}</dt><dd>{(e as Record<string, string>)[key]}</dd></div>)}</dl>
-          <p class="tt-more"><a href={e.link}>{e.k === 'aaj' ? 'आज की पूरी व्यवस्था: राजव्यवस्था हब, ' : `${e.name} काल का पूरा अध्याय पढ़ें, `}</a></p>
+          <p class="tt-more"><a href={e.link}>{e.k === 'aaj' ? 'आज की पूरी व्यवस्था: राजव्यवस्था हब, ' : `${e.name} काल का पूरा अध्याय पढ़िए, `}</a></p>
         </div>
       ))}
     </div>

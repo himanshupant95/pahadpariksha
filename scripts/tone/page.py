@@ -91,12 +91,13 @@ def conv(o,x,secs):
     for S in reversed(secs):
         if S['id'] in new:o=o[:S['start']]+new[S['id']]+o[S['end']:]
     return o
-FIX=[(r'ध्यान दें',r'ध्यान दीजिए'),(r'याद रखें','याद रखिए'),(r'लिखें','लिखिए'),(r'चुनें','चुनिए'),(r'न मिलाएँ','न मिलाइए'),(r'उत्तर दें','उत्तर दीजिए'),(r'ध्यान रखें','ध्यान रखिए'),(r'न समझें','न समझिए'),(r'(?<=[ (])देखें(?=[।:)] |[।)]|\s*<a)','देखिए'),(r'न जोड़ें','न जोड़िए')]
+FIX=[(r'समझ लें','समझ लीजिए'),(r'अध्याय पढ़ें','अध्याय पढ़िए'),(r'ज़रूर देखें','ज़रूर देखिए'),(r'से समझें','से समझिए'),(r'ही मानें','ही मानिए'),(r'ध्यान दें',r'ध्यान दीजिए'),(r'याद रखें','याद रखिए'),(r'लिखें','लिखिए'),(r'चुनें','चुनिए'),(r'न मिलाएँ','न मिलाइए'),(r'उत्तर दें','उत्तर दीजिए'),(r'ध्यान रखें','ध्यान रखिए'),(r'न समझें','न समझिए'),(r'(?<=[ (])देखें(?=[।:)] |[।)]|\s*<a)','देखिए'),(r'न जोड़ें','न जोड़िए')]
 if __name__=='__main__':
     P=sys.argv[2];o=open(P).read()
     if sys.argv[1]=='view':view(P)
     else:
-        n=conv(o,open(sys.argv[3]).read(),parse(o));a=n.index('<section id=')
+        # with no text file only the wording fixes are applied
+        n=conv(o,open(sys.argv[3]).read(),parse(o)) if len(sys.argv)>3 else o;a=n.index('<section id=')
         h,b=n[:a],n[a:]
         for x,y in FIX:b=re.sub(x,y,b)
         h=re.sub(r'updated="[\d-]+"',f'updated="{datetime.date.today()}"',h,count=1)

@@ -66,23 +66,23 @@ All other chapters: `python3 scripts/tone/page.py view <page>` shows numbered bl
 - [x] soils-vegetation
 
 ### Polity (light polish)
-- [ ] administrative-structure
-- [ ] centre-state-relations
-- [ ] chief-minister-council-of-ministers
-- [ ] constitutional-statutory-bodies
-- [ ] contemporary-governance
-- [ ] elections-parties
-- [ ] governor
-- [ ] judiciary
-- [ ] land-revenue-system
-- [ ] legislative-assembly
-- [ ] legislative-process-budget
-- [ ] panchayati-raj
-- [ ] political-evolution
-- [ ] revision
-- [ ] special-laws
-- [ ] state-formation-constitutional-process
-- [ ] urban-local-bodies
+- [x] administrative-structure
+- [x] centre-state-relations
+- [x] chief-minister-council-of-ministers
+- [x] constitutional-statutory-bodies
+- [x] contemporary-governance
+- [x] elections-parties
+- [x] governor
+- [x] judiciary
+- [x] land-revenue-system
+- [x] legislative-assembly
+- [x] legislative-process-budget
+- [x] panchayati-raj
+- [x] political-evolution
+- [x] revision
+- [x] special-laws
+- [x] state-formation-constitutional-process
+- [x] urban-local-bodies
 
 ### GK
 - [ ] uttarakhand-arthik-sarvekshan-2025-26
