@@ -16,6 +16,8 @@ Himanshu approved this on 25 Dec 2026 (model: NCERT Class 12 history, but simple
 ## How
 Write the new body with placeholders, then `python3 scripts/tone/apply.py <page> <new.html> <first id> <id after>`, build, and `python3 scripts/tone/check.py <page>`. Read the lost words for names. Push in small batches.
 
+District-style pages (naam to pariksha): write the compact text format explained at the top of `scripts/tone/district.py` and run that instead of `apply.py`.
+
 ## Progress
 
 ### History
@@ -31,19 +33,19 @@ Write the new body with placeholders, then `python3 scripts/tone/apply.py <page>
 - [x] uttarakhand-since-2000
 
 ### Districts
-- [ ] almora
-- [ ] bageshwar
-- [ ] chamoli
-- [ ] champawat
-- [ ] dehradun
-- [ ] haridwar
-- [ ] nainital
-- [ ] pauri-garhwal
-- [ ] pithoragarh
-- [ ] rudraprayag
-- [ ] tehri-garhwal
-- [ ] udham-singh-nagar
-- [ ] uttarkashi
+- [x] almora
+- [x] bageshwar
+- [x] chamoli
+- [x] champawat
+- [x] dehradun
+- [x] haridwar
+- [x] nainital
+- [x] pauri-garhwal
+- [x] pithoragarh
+- [x] rudraprayag
+- [x] tehri-garhwal
+- [x] udham-singh-nagar
+- [x] uttarkashi
 
 ### Geography
 - [ ] agriculture-land-use
