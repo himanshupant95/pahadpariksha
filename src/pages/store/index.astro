@@ -4,20 +4,25 @@ import Base from '../../layouts/Base.astro';
 import { STORE, STORE_URL, PYQ_BOOK } from '../../data/store';
 import { SITE } from '../../data/site';
 
-const { kit, pyq, combo } = STORE;
+const { kit, pyq, combo, mock } = STORE;
 const abs = (p: string) => new URL(p, SITE.url).href;
-const title = 'Uttarakhand GK PDF: PYQ बैंक और पुलिस SI-कांस्टेबल किट';
-const description = `उत्तराखंड GK के ${PYQ_BOOK.qs} हल PYQ (₹${pyq.price}), पुलिस SI-कांस्टेबल 2027 रिवीजन किट (₹${kit.price}) और कॉम्बो (₹${combo.price})। UKPSC, UKSSSC, VDO, पटवारी, PCS के लिए हिंदी PDF।`;
+const title = 'Uttarakhand GK PDF: मॉक टेस्ट, PYQ बैंक और पुलिस किट';
+const description = `UKSSSC स्नातक स्तर के 10 मॉक टेस्ट (₹${mock.price}), उत्तराखंड GK के ${PYQ_BOOK.qs} हल PYQ (₹${pyq.price}), पुलिस SI-कांस्टेबल 2027 रिवीजन किट (₹${kit.price}) और कॉम्बो (₹${combo.price})। हिंदी PDF।`;
 
 const exams = [
+  { e: 'पटवारी · लेखपाल · VPDO · स्नातक स्तर 2027', s: 'UKSSSC', pick: mock, why: 'विज्ञापन 87 के पूरे पाठ्यक्रम पर 10 टेस्ट' },
   { e: 'पुलिस SI / कांस्टेबल 2027', s: 'UKSSSC', pick: combo, alt: kit, why: 'उत्तराखंड GK + सामान्य हिंदी + GK का PYQ अभ्यास' },
   { e: 'Upper PCS · Lower PCS', s: 'UKPSC', pick: pyq, why: 'ज़्यादातर प्रश्न इन्हीं परीक्षाओं के प्रश्नपत्रों से' },
   { e: 'RO/ARO · APS', s: 'UKPSC', pick: pyq, why: 'RO/ARO और अपर निजी सचिव के प्रश्नपत्र शामिल' },
-  { e: 'VDO/VPDO · कनिष्ठ सहायक · स्नातक स्तर', s: 'UKSSSC', pick: pyq, why: 'उत्तराखंड GK खंड के लिए, विषय बार-बार दोहराए जाते हैं' },
-  { e: 'पटवारी / लेखपाल', s: 'UKPSC', pick: pyq, why: 'पटवारी/लेखपाल 2022 के प्रश्न भी शामिल' },
 ];
 
 const detail = [
+  { p: mock, tag: 'UKSSSC समूह-ग स्नातक स्तर, विज्ञापन 87', pages: 149, inside: [
+      '100-100 प्रश्नों के 10 टेस्ट, हर टेस्ट में सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड 40',
+      'कुल 1,000 प्रश्न: 800 नए और 200 पिछले वर्षों के, जिन पर परीक्षा का नाम लिखा है',
+      'सुमेलन, कथन और कालक्रम वाले प्रश्न, साथ में 2026 के समसामयिक प्रश्न',
+      'हर टेस्ट के अंत में उत्तर कुंजी और हर प्रश्न की व्याख्या। 10 PDF एक ZIP फ़ाइल में',
+    ], not: 'ये पहाड़ परीक्षा के अभ्यास प्रश्नपत्र हैं, आयोग के प्रश्नपत्र नहीं। पुलिस SI और कांस्टेबल का पाठ्यक्रम अलग है।' },
   { p: pyq, tag: 'सभी UKPSC / UKSSSC परीक्षाओं के लिए', pages: PYQ_BOOK.pages, inside: [
       `UKPSC के ${PYQ_BOOK.papers} असली प्रश्नपत्र (2002 से 2026) के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न`,
       'सात अध्याय: इतिहास 136, भूगोल 153, जनगणना 22, संस्कृति 81, राजव्यवस्था 75, अर्थव्यवस्था 52, सामान्य हिंदी 34',
@@ -45,7 +50,7 @@ const seller = { '@type': 'Organization', name: SITE.name, url: SITE.url };
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'ItemList', name: 'पहाड़ परीक्षा PDF',
-    itemListElement: [pyq, kit, combo].map((p, i) => ({
+    itemListElement: [mock, pyq, kit, combo].map((p, i) => ({
       '@type': 'ListItem', position: i + 1,
       item: {
         '@type': 'Product', name: p.title, sku: `pp-${p.key}`, image: abs(`${p.img}-960.webp`),
@@ -60,7 +65,7 @@ const schema = [
 <Base title={title} description={description} schema={schema} image={`${pyq.img}-960.webp`}>
   <section class="st-hero">
     <p class="st-eye">पहाड़ परीक्षा PDF स्टोर</p>
-    <h1>उत्तराखंड GK PDF: <span>असली PYQ</span> और पुलिस परीक्षा किट</h1>
+    <h1>उत्तराखंड परीक्षा PDF: <span>मॉक टेस्ट</span>, असली PYQ और पुलिस किट</h1>
     <p class="st-lead">UKPSC और UKSSSC की हर परीक्षा में उत्तराखंड GK आता है। परीक्षा-वार सजी, हिंदी में, प्रिंट करने लायक PDF, ₹{pyq.price} से।</p>
     <div class="st-cta">
       <a class="st-btn" href="#kaun-si">अपनी परीक्षा चुनिए</a>
@@ -89,7 +94,7 @@ const schema = [
 
   <h2 id="pdf">सभी PDF</h2>
   <div class="st-grid">
-    {[pyq, kit, combo].map((p) => (
+    {[mock, pyq, kit, combo].map((p) => (
       <article class={`st-card${p.key === 'combo' ? ' st-best' : ''}`}>
         {p.key === 'combo' && <span class="st-badge">सबसे फ़ायदेमंद · ₹{(p.was ?? p.price) - p.price} की बचत</span>}
         <a href={p.url} rel="noopener" target="_blank" data-store={p.key}>
@@ -107,15 +112,15 @@ const schema = [
 
   <h2 id="tulna">तुलना एक नज़र में</h2>
   <div class="st-tbl"><table>
-    <thead><tr><th></th><th>PYQ बैंक</th><th>पुलिस किट</th><th>कॉम्बो</th></tr></thead>
+    <thead><tr><th></th><th>10 मॉक टेस्ट</th><th>PYQ बैंक</th><th>पुलिस किट</th><th>कॉम्बो</th></tr></thead>
     <tbody>
-      <tr><th>कीमत</th><td>₹{pyq.price}</td><td>₹{kit.price}</td><td>₹{combo.price} <small>(₹{combo.was})</small></td></tr>
-      <tr><th>पेज</th><td>{PYQ_BOOK.pages}</td><td>122</td><td>{122 + PYQ_BOOK.pages}</td></tr>
-      <tr><th>उत्तराखंड GK के असली PYQ</th><td>✅ {PYQ_BOOK.qs}</td><td>—</td><td>✅ {PYQ_BOOK.qs}</td></tr>
-      <tr><th>उत्तराखंड GK नोट्स</th><td>—</td><td>✅ 5 अध्याय</td><td>✅ 5 अध्याय</td></tr>
-      <tr><th>सामान्य हिंदी</th><td>✅ {34} PYQ</td><td>✅ 9 अध्याय</td><td>✅ दोनों</td></tr>
-      <tr><th>अभ्यास सेट</th><td>—</td><td>✅ 2 × 100</td><td>✅ 2 × 100</td></tr>
-      <tr><th>किसके लिए</th><td>सभी UKPSC/UKSSSC</td><td>पुलिस SI/कांस्टेबल</td><td>पुलिस + सभी परीक्षाएँ</td></tr>
+      <tr><th>कीमत</th><td>₹{mock.price}</td><td>₹{pyq.price}</td><td>₹{kit.price}</td><td>₹{combo.price} <small>(₹{combo.was})</small></td></tr>
+      <tr><th>पेज</th><td>149</td><td>{PYQ_BOOK.pages}</td><td>122</td><td>{122 + PYQ_BOOK.pages}</td></tr>
+      <tr><th>उत्तराखंड GK के असली PYQ</th><td>कुछ प्रश्न</td><td>✅ {PYQ_BOOK.qs}</td><td>—</td><td>✅ {PYQ_BOOK.qs}</td></tr>
+      <tr><th>उत्तराखंड GK नोट्स</th><td>—</td><td>—</td><td>✅ 5 अध्याय</td><td>✅ 5 अध्याय</td></tr>
+      <tr><th>सामान्य हिंदी</th><td>✅ 200 प्रश्न</td><td>✅ {34} PYQ</td><td>✅ 9 अध्याय</td><td>✅ दोनों</td></tr>
+      <tr><th>अभ्यास सेट</th><td>✅ 10 × 100</td><td>—</td><td>✅ 2 × 100</td><td>✅ 2 × 100</td></tr>
+      <tr><th>किसके लिए</th><td>UKSSSC स्नातक स्तर</td><td>सभी UKPSC/UKSSSC</td><td>पुलिस SI/कांस्टेबल</td><td>पुलिस + सभी परीक्षाएँ</td></tr>
     </tbody>
   </table></div>
 

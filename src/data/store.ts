@@ -8,7 +8,7 @@ export const PYQ_BOOK = { qs: 553, papers: 28, pages: 73, official: 8 };
 export const STORE_URL = 'https://pahadpariksha.myinstamojo.com/';
 
 export interface StoreItem {
-  key: 'kit' | 'pyq' | 'combo';
+  key: 'kit' | 'pyq' | 'combo' | 'mock';
   title: string;
   short: string;
   price: number;
@@ -20,6 +20,16 @@ export interface StoreItem {
 }
 
 export const STORE: Record<StoreItem['key'], StoreItem> = {
+  mock: {
+    key: 'mock',
+    img: '/images/store/mock',
+    title: 'UKSSSC समूह-ग स्नातक स्तर 2027: 10 मॉक टेस्ट (PDF)',
+    short: '10 मॉक टेस्ट, स्नातक स्तर',
+    price: 99,
+    url: 'https://pahadpariksha.myinstamojo.com/product/uksssc-group-c-10-mock-tests-2027',
+    points: ['100-100 प्रश्नों के 10 पूरे टेस्ट, विज्ञापन 87 के पाठ्यक्रम पर', '1,000 प्रश्न: 800 नए और 200 पिछले वर्षों के', 'उत्तर कुंजी और हर प्रश्न की व्याख्या', '149 पेज, प्रिंट करने लायक'],
+    tone: 'linear-gradient(135deg,#064e3b,#0f766e)',
+  },
   kit: {
     key: 'kit',
     img: '/images/store/kit',

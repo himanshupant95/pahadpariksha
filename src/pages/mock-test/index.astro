@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { MOCK_SETS } from '../../data/mock-sets';
+import BuyPdf from '../../components/BuyPdf.astro';
 import PracticeTabs from '../../components/PracticeTabs.astro';
 import { phase } from '../../lib/phase';
 interface Row { href: string; t: string; s: string; d: string; real: boolean; isNew?: boolean }
@@ -46,6 +47,7 @@ const schema = [
       {g.id === 'lower-pcs' ? <div class="m6">{g.rows.map((r, i) => <a href={r.href}>टेस्ट {i + 1}</a>)}</div> : <ul class="ml">
         {g.rows.map((r) => <li><a href={r.href}><span class="mt1"><strong>{r.t}</strong>{r.real && <em>असली पेपर</em>}{r.isNew && <em class="nw">नया</em>}</span><span class="ms">{r.s}</span><small>{r.d}</small></a></li>)}
       </ul>}
+      {g.id === 'snatak' && <BuyPdf items={['mock']} head="स्नातक स्तर के 10 और मॉक टेस्ट, PDF में" note="पहले ऊपर का फ़्री मॉक टेस्ट 2027 दीजिए। स्तर ठीक लगे, तभी ख़रीदिए।" />}
     </section>
   ))}
   <h2 id="aur">और अभ्यास</h2>

@@ -158,7 +158,7 @@ const schema = [
   </div>
 
   <div class="note">पद, तिथियाँ, आयु, योग्यता और शुल्क उत्तराखंड अधीनस्थ सेवा चयन आयोग के आधिकारिक विज्ञापन (1 दिसंबर 2026) से। आवेदन केवल आयोग के पोर्टल <a href="https://ukssscrecruitment.in/" rel="noopener" target="_blank">ukssscrecruitment.in</a> पर। दूसरी भर्तियाँ: <a href="/exams/uttarakhand-police-constable/">पुलिस कांस्टेबल 2026</a> · <a href="/exams/uttarakhand-police-si/">पुलिस SI 2026</a> · <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a> · सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · नई सूचनाएँ: <a href="/notices/">सूचनाएँ</a></div>
-  <BuyPdf items={['pyq']} head="स्नातक स्तर (VDO/VPDO आदि): उत्तराखंड GK के असली PYQ" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
+  <BuyPdf items={['mock', 'pyq']} head="स्नातक स्तर 2027: 10 मॉक टेस्ट और उत्तराखंड GK के असली PYQ" note={`मॉक टेस्ट विज्ञापन 87 के पूरे पाठ्यक्रम पर हैं। PYQ बैंक में UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
   <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
   {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
 </Base>
