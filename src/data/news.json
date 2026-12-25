@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T00:48:52.224Z",
+ "updated": "2026-12-25T03:14:07.509Z",
  "items": [
+  {
+   "id": "73f590fd4f5b",
+   "title": "उत्तराखंड: हेमंत पांडेय को लाइफ टाइम अचीवमेंट अवार्ड, बोले- अपने घर में सम्मान सबसे बड़ी उपलब्धि",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS0w0eExFM2hDNWJGclM2VnZaeTJLN1VmSnQ1Rlh1YmE4UUQxWTBMdEx0WGI1Q1ZZMXJnX1pVckl1bnktTG1RLURGb2hPVXVyRjB6SGk1alBFUUJNQkkyanBOOGlIb2V5VUZHMklXOThEZF9Bd3hLNm1ET0Q1T05OMHhKLVJ2aHFLQTdFems1d2wtazZqNnV3Sk1B?oc=5",
+   "source": "Khabar Pahad",
+   "published": "2026-12-25T03:01:55.000Z",
+   "lang": "hi",
+   "score": 5,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-25T03:14:04.662Z"
+  },
+  {
+   "id": "cb9c79eb3d38",
+   "title": "गैरसैंण में भव्य झांकियों के साथ लोक विरासत महोत्सव का आगाज, सांसद निधि से दो लाख और इंडोर स्टेडियम की घोषणा",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZqS2xsU3JHVHhQaTQxLWVseGtCekVJS0lYTFlyRmlZc19nWlZqM3RKT3U2RWRsenVzbUtCdXF4Q0xyazJwa1A2aV9DNGI2UHJTV0NIRlV4NGxSOVZnbExia1Z6aEFVSXdJSzBkMWplS2tkVWVBeXZVOFlZN3RKMnVzZjI5WDUzUUlaRGNqQW9Zb1k1bDBDNnZKeE5NRFNxMUJHM3R3Yk8wYzRJaTJLONIBtgFBVV95cUxNaFpfR2pxTUVIaUJRUmc4X01JR0xQQTNDdDVQenpLcDlSWlJpQXVvUFh6X1NGWF9rU0JXQkF1X3B2SDNZQnhqS202b1VhZkNSRXFnQ0JEQU5BUFpESXV0aEFEXzlEQnQteGdWU3F5SFBid3BHNFhZcTdXMWp6QzJQUGhjRHo3cXd1cERoNUdBWjhnc2NwX1lBRkhQQ0xjcXlncnZldVpFLUJxNE9pbDN5bGNiNmN2UQ?oc=5",
+   "source": "ETV Bharat",
+   "published": "2026-12-25T02:37:05.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-25T03:14:03.179Z"
+  },
   {
    "id": "a762c7e3cabc",
    "title": "Nityanand Swami: The First Chief Minister of Uttarakhand",
@@ -150,7 +174,10 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Dainik Bhaskar",
+    "Head Topics"
+   ],
    "firstSeen": "2026-12-25T00:48:50.306Z"
   },
   {
@@ -200,6 +227,18 @@
    "cat": "पुरस्कार/खेल",
    "sources": [],
    "firstSeen": "2026-12-24T18:36:07.383Z"
+  },
+  {
+   "id": "18104c6982d9",
+   "title": "केंद्र ने उत्तराखंड के गढ़वाल क्षेत्र में 169 सड़क परियोजनाओं को मंजूरी दी",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFpVNlpGLWRHa2RjbGMwWmc0dmlKZXdwQXBtS0I3bWxqbGlCaVl5dXZZSDZqVUFoUjV1MjhuUE5UdVNVUWRNLUplSV9nYnhVVzgzQ2JoT1VQU0NHa0hOYlNROE1SSk1ZWnF2b1UzeTN1Q0QtV242NXZDSU85M0xoRnIzdVFNS2xLMWJqS2U1eU5sVGtVb253UURhOWt3VUZtMGk1dDdSTTUzelk0QnQ2SdIBsAFBVV95cUxNaFpVNlpGLWRHa2RjbGMwWmc0dmlKZXdwQXBtS0I3bWxqbGlCaVl5dXZZSDZqVUFoUjV1MjhuUE5UdVNVUWRNLUplSV9nYnhVVzgzQ2JoT1VQU0NHa0hOYlNROE1SSk1ZWnF2b1UzeTN1Q0QtV242NXZDSU85M0xoRnIzdVFNS2xLMWJqS2U1eU5sVGtVb253UURhOWt3VUZtMGk1dDdSTTUzelk0QnQ2SQ?oc=5",
+   "source": "ThePrint Hindi",
+   "published": "2026-12-24T15:03:21.000Z",
+   "lang": "hi",
+   "score": 4,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-25T03:14:03.195Z"
   },
   {
    "id": "96aad95626e1",
@@ -309,7 +348,8 @@
    "score": 2,
    "cat": "योजना/नीति",
    "sources": [
-    "Khabar Fast"
+    "Khabar Fast",
+    "Jagran"
    ],
    "firstSeen": "2026-12-24T14:20:21.405Z"
   },
