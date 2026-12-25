@@ -167,13 +167,20 @@ const sources = [
   published="2026-12-23" minutes={24} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="cyber"><span class="n">1</span>साइबर सुरक्षा क्या है</h2>
-  <p>कंप्यूटर, नेटवर्क, प्रोग्राम और डेटा को अनधिकृत पहुँच, चोरी और नुकसान से बचाने की तकनीकों और तरीकों को <b>साइबर सुरक्षा</b> कहते हैं। इसके तीन मूल लक्ष्य <b>CIA त्रय</b> कहलाते हैं:</p>
-  <div class="easy"><h3>आसान भाषा में: साइबर सुरक्षा को घर की हिफ़ाज़त से समझें</h3><ul><li><b>फ़ायरवॉल</b> = गेट का चौकीदार: जाने-पहचाने को अंदर, अनजान को बाहर</li><li><b>एंटीवायरस</b> = डॉक्टर: अंदर घुस आई बीमारी (मालवेयर) पकड़कर हटाता है</li><li><b>एन्क्रिप्शन</b> = ताला-चाबी: चाबी के बिना संदेश कोई नहीं पढ़ सकता</li><li><b>फ़िशिंग</b> = नकली बैंक वाला, जो मीठी बातों से आपका PIN माँगता है</li><li><b>2FA</b> = दरवाज़े पर दो ताले: पासवर्ड भी, OTP भी</li><li><b>कुकी</b> = दुकान का टोकन, जिससे दुकानदार अगली बार आपको पहचान लेता है</li></ul></div>
+  <p>कंप्यूटर, नेटवर्क, प्रोग्राम और डेटा को अनधिकृत पहुँच, चोरी और नुकसान से बचाने के तरीकों को <b>साइबर सुरक्षा</b> कहते हैं। इसके तीन मूल लक्ष्य हैं, जिन्हें <b>CIA त्रय</b> कहा जाता है:</p>
+  <div class="easy"><h3>आसान भाषा में: साइबर सुरक्षा को घर की हिफ़ाज़त से समझिए</h3><ul>
+  <li><b>फ़ायरवॉल</b> गेट का चौकीदार है, जो जाने-पहचाने को अंदर आने देता है और अनजान को बाहर रोकता है।</li>
+  <li><b>एंटीवायरस</b> डॉक्टर है, जो अंदर घुस आई बीमारी (मालवेयर) पकड़कर हटाता है।</li>
+  <li><b>एन्क्रिप्शन</b> ताला-चाबी है। चाबी के बिना संदेश कोई नहीं पढ़ सकता।</li>
+  <li><b>फ़िशिंग</b> नकली बैंक वाला है, जो मीठी बातों से आपका PIN माँगता है।</li>
+  <li><b>2FA</b> दरवाज़े पर दो ताले हैं, पासवर्ड भी और OTP भी।</li>
+  <li><b>कुकी</b> दुकान का टोकन है, जिससे दुकानदार अगली बार आपको पहचान लेता है।</li>
+</ul></div>
   <table><thead><tr><th>लक्ष्य</th><th>अर्थ</th></tr></thead><tbody>{cia.map((c) => <tr><td><b>{c[0]}</b></td><td>{c[1]}</td></tr>)}</tbody></table>
-  <p>भारत की <b>राष्ट्रीय साइबर सुरक्षा नीति 2013</b> में आई। 30 नवंबर को <b>कंप्यूटर सुरक्षा दिवस</b> और अक्टूबर में <b>साइबर सुरक्षा जागरूकता माह</b> मनाया जाता है।</p>
+  <p>भारत की <b>राष्ट्रीय साइबर सुरक्षा नीति 2013</b> में आई। लोगों को जागरूक करने के लिए 30 नवंबर को <b>कंप्यूटर सुरक्षा दिवस</b> और अक्टूबर में <b>साइबर सुरक्षा जागरूकता माह</b> मनाया जाता है।</p>
 
   <h2 id="malware"><span class="n">2</span>मालवेयर के प्रकार</h2>
-  <p><b>मालवेयर</b> (मैलिशियस सॉफ़्टवेयर) हर प्रकार के हानिकारक प्रोग्राम का सामूहिक नाम है।</p>
+  <p>लोग हर ख़राब प्रोग्राम को "वायरस" कह देते हैं, पर सही शब्द <b>मालवेयर</b> (मैलिशियस सॉफ़्टवेयर) है। यह हर प्रकार के हानिकारक प्रोग्राम का सामूहिक नाम है, और वायरस उसका केवल एक प्रकार है।</p>
   <table><thead><tr><th>मालवेयर</th><th>पहचान</th></tr></thead><tbody>{malware.map((m) => <tr><td><b>{m[0]}</b></td><td>{m[1]}</td></tr>)}</tbody></table>
 
   <h2 id="threat"><span class="n">3</span>साइबर ख़तरे और धोखे</h2>
@@ -189,7 +196,7 @@ const sources = [
   <div class="box-exam"><strong>कुकी वायरस नहीं है</strong>कुकी केवल एक छोटी टेक्स्ट फ़ाइल है, जो प्रोग्राम की तरह चलती नहीं; पर थर्ड-पार्टी कुकीज़ आपको कई साइटों पर ट्रैक करती हैं, इसलिए उनसे निजता का ख़तरा होता है। <i>परीक्षा में: कुकीज़ और डिजिटल हस्ताक्षर, दोनों पर प्रश्न <a href="#pyq">UKSSSC कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</a> में पूछे जा चुके हैं।</i></div>
 
   <h2 id="itact"><span class="n">5</span>भारतीय IT अधिनियम 2000</h2>
-  <p><b>सूचना प्रौद्योगिकी अधिनियम, 2000</b> (Information Technology Act, 2000) भारत का मुख्य साइबर कानून है। ई-कॉमर्स को कानूनी आधार देने वाला यह भारत का पहला कानून था।</p>
+  <p>भारत का मुख्य साइबर कानून <b>सूचना प्रौद्योगिकी अधिनियम, 2000</b> (Information Technology Act, 2000) है। ई-कॉमर्स को कानूनी आधार देने वाला यह भारत का पहला कानून था।</p>
   <div class="table-wrap"><table><thead><tr><th>प्रावधान</th><th>विवरण</th></tr></thead><tbody>{itact.map((i) => <tr><td><b>{i[0]}</b></td><td>{i[1]}</td></tr>)}</tbody></table></div>
   <div class="box-trap"><strong>धारा 66A अब नहीं</strong>"आपत्तिजनक संदेश" वाली धारा 66A को सर्वोच्च न्यायालय ने <b>24 मार्च 2015</b> को <b>श्रेया सिंघल बनाम भारत संघ</b> मामले में अनुच्छेद 19(1)(a) का उल्लंघन मानकर रद्द कर दिया।</div>
 
@@ -202,7 +209,7 @@ const sources = [
   </div>
   <div class="rule">
     <div class="rule-h"><h3>DPDP (Digital Personal Data Protection) अधिनियम 2023</h3><span class="tagline">व्यक्तिगत डेटा की सुरक्षा का कानून</span></div>
-    <div class="rule-b"><p>राष्ट्रपति की स्वीकृति <b>11 अगस्त 2023</b>। इसके नियम नवंबर 2025 में अधिसूचित हुए। डेटा देने वाला व्यक्ति <b>डेटा प्रिंसिपल</b> और डेटा इकट्ठा करने वाली संस्था <b>डेटा फ़िड्यूशरी</b> कहलाती है; डेटा लेने से पहले <b>सहमति</b> ज़रूरी है। शिकायतें <b>डेटा संरक्षण बोर्ड</b> सुनता है। इस कानून की पृष्ठभूमि में 2017 का पुट्टस्वामी फ़ैसला है, जिसमें निजता को मौलिक अधिकार माना गया।</p></div>
+    <div class="rule-b"><p>आप किसी ऐप को अपना नाम और नंबर देते हैं, तो वह उसका क्या कर सकता है? यही यह कानून तय करता है। इसे राष्ट्रपति की स्वीकृति <b>11 अगस्त 2023</b> को मिली, और इसके नियम नवंबर 2025 में अधिसूचित हुए। डेटा देने वाला व्यक्ति <b>डेटा प्रिंसिपल</b> कहलाता है और डेटा इकट्ठा करने वाली संस्था <b>डेटा फ़िड्यूशरी</b>। डेटा लेने से पहले <b>सहमति</b> ज़रूरी है, और शिकायतें <b>डेटा संरक्षण बोर्ड</b> सुनता है। इस कानून की पृष्ठभूमि में 2017 का पुट्टस्वामी फ़ैसला है, जिसमें निजता को मौलिक अधिकार माना गया।</p></div>
   </div>
 
   <h2 id="ai"><span class="n">7</span>उभरती तकनीकें: एक नज़र में</h2>
@@ -221,12 +228,12 @@ const sources = [
   </tbody></table>
 
   <h2 id="fullform"><span class="n">8</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
-  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>IT Act</b></td><td lang="en">Information Technology Act, 2000</td><td>सूचना प्रौद्योगिकी अधिनियम</td></tr><tr><td><b>CERT-In</b></td><td lang="en">Indian Computer Emergency Response Team</td><td>भारतीय कंप्यूटर आपात प्रतिक्रिया दल</td></tr><tr><td><b>I4C</b></td><td lang="en">Indian Cyber Crime Coordination Centre</td><td>भारतीय साइबर अपराध समन्वय केंद्र</td></tr><tr><td><b>NCIIPC</b></td><td lang="en">National Critical Information Infrastructure Protection Centre</td><td>राष्ट्रीय महत्त्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र</td></tr><tr><td><b>DPDP</b></td><td lang="en">Digital Personal Data Protection</td><td>डिजिटल व्यक्तिगत डेटा संरक्षण</td></tr><tr><td><b>DoS / DDoS</b></td><td lang="en">Denial of Service / Distributed Denial of Service</td><td>सेवा ठप करने वाला हमला</td></tr><tr><td><b>VPN</b></td><td lang="en">Virtual Private Network</td><td>आभासी निजी नेटवर्क</td></tr><tr><td><b>2FA / MFA</b></td><td lang="en">Two-Factor / Multi-Factor Authentication</td><td>दो या अधिक चरणों में पहचान</td></tr><tr><td><b>OTP</b></td><td lang="en">One Time Password</td><td>एक बार काम आने वाला पासवर्ड</td></tr><tr><td><b>CAPTCHA</b></td><td lang="en">Completely Automated Public Turing test to tell Computers and Humans Apart</td><td>इंसान और बॉट में अंतर की जाँच</td></tr><tr><td><b>CA / CCA</b></td><td lang="en">Certifying Authority / Controller of Certifying Authorities</td><td>डिजिटल प्रमाणपत्र देने वाले / उनका नियंत्रक</td></tr><tr><td><b>AI</b></td><td lang="en">Artificial Intelligence</td><td>कृत्रिम बुद्धि</td></tr><tr><td><b>ML</b></td><td lang="en">Machine Learning</td><td>मशीन द्वारा सीखना</td></tr><tr><td><b>LLM</b></td><td lang="en">Large Language Model</td><td>बड़ा भाषा मॉडल</td></tr><tr><td><b>GPT</b></td><td lang="en">Generative Pre-trained Transformer</td><td>ChatGPT में "GPT"</td></tr><tr><td><b>IoT</b></td><td lang="en">Internet of Things</td><td>चीज़ों का इंटरनेट</td></tr><tr><td><b>AR</b></td><td lang="en">Augmented Reality</td><td>संवर्धित वास्तविकता</td></tr><tr><td><b>VR</b></td><td lang="en">Virtual Reality</td><td>आभासी वास्तविकता</td></tr><tr><td><b>MR</b></td><td lang="en">Mixed Reality</td><td>मिश्रित वास्तविकता</td></tr><tr><td><b>IaaS</b></td><td lang="en">Infrastructure as a Service</td><td>ढाँचा सेवा के रूप में</td></tr><tr><td><b>PaaS</b></td><td lang="en">Platform as a Service</td><td>प्लेटफ़ॉर्म सेवा के रूप में</td></tr><tr><td><b>SaaS</b></td><td lang="en">Software as a Service</td><td>सॉफ़्टवेयर सेवा के रूप में</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">9</span>ख़ुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">9</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
   <h2 id="milan"><span class="n">10</span>दोहराव शृंखला</h2>

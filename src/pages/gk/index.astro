@@ -342,7 +342,7 @@ const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि �
 
     <section aria-labelledby="raasta">
       <h2 id="raasta" class="dsp sec">आपकी परीक्षा, आपका रास्ता</h2>
-      <p class="lead">अपनी परीक्षा चुनें और इसी क्रम में पढ़ें।</p>
+      <p class="lead">अपनी परीक्षा चुनिए और इसी क्रम में पढ़ें।</p>
       <div class="paths">
         {paths.map((p) => (
           <article class="path" style={`--c:${p.c}`}>
@@ -395,7 +395,7 @@ const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि �
           <a class="cta" href="/pyq/series/">पूरी PYQ सीरीज़ खोलें</a>
         </div>
         <div class="chowki" id="daily">
-          <p class="dsp ch-h">अभी 3 प्रश्न हल करें</p>
+          <p class="dsp ch-h">अभी 3 प्रश्न हल कीजिए</p>
           <p class="ch-sub">UKPSC के असली प्रश्न, आधिकारिक उत्तर कुंजी से। हर बार नए।</p>
           <div id="dq"></div>
           <p class="dfoot"><button type="button" id="dnext">नए प्रश्न</button> <a href="/pyq/series/">और अभ्यास करें</a></p>
@@ -430,7 +430,7 @@ const jumpPlain: [string, string][] = [['#tathya', 'एक दृष्टि �
       <div class="upd-grid">
         {ca.length > 0 && (
           <div class="feed-box">
-            <div class="fb-h"><h3>उत्तराखंड करेंट अफेयर्स</h3><a href="/current-affairs/">सभी देखें</a></div>
+            <div class="fb-h"><h3>उत्तराखंड करेंट अफेयर्स</h3><a href="/current-affairs/">सभी देखिए</a></div>
             <ul>{ca.map((p) => <li><a href={`/current-affairs/#p-${p.id}`}><small>{fmtShort(p.date)}</small>{p.fact}</a></li>)}</ul>
           </div>
         )}

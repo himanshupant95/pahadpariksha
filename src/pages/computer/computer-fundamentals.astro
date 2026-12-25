@@ -171,13 +171,20 @@ const sources = [
   published="2026-12-23" minutes={22} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="parichay"><span class="n">1</span>कंप्यूटर क्या है</h2>
-  <p>कंप्यूटर एक इलेक्ट्रॉनिक मशीन है जो <b>इनपुट</b> (डेटा और निर्देश) लेती है, उसे <b>प्रोसेस</b> करती है, परिणाम (<b>आउटपुट</b>) देती है और ज़रूरत हो तो उसे <b>संग्रहीत</b> करती है। "कंप्यूटर" शब्द लैटिन के <i>computare</i> (गणना करना) से बना है।</p>
-  <p><b>चार्ल्स बैबेज</b> को कंप्यूटर का जनक कहा जाता है। उन्होंने डिफ़रेंस इंजन और फिर <b>एनालिटिकल इंजन</b> (1837) की रूपरेखा बनाई, जिसमें आज के कंप्यूटर जैसे इनपुट, स्टोर (मेमोरी) और मिल (प्रोसेसर) थे। <b>एडा लवलेस</b> ने इसके लिए निर्देश लिखे, इसलिए उन्हें पहली प्रोग्रामर माना जाता है।</p>
+  <p>कंप्यूटर एक इलेक्ट्रॉनिक मशीन है, जो चार काम करती है। वह <b>इनपुट</b> (डेटा और निर्देश) लेती है, उसे <b>प्रोसेस</b> करती है और परिणाम (<b>आउटपुट</b>) देती है। ज़रूरत हो, तो उसे <b>संग्रहीत</b> भी करती है। "कंप्यूटर" शब्द लैटिन के computare से बना है, जिसका अर्थ है गणना करना।</p>
+  <p><b>चार्ल्स बैबेज</b> को कंप्यूटर का जनक कहा जाता है। उन्होंने पहले डिफ़रेंस इंजन और फिर <b>एनालिटिकल इंजन</b> (1837) की रूपरेखा बनाई। एनालिटिकल इंजन में आज के कंप्यूटर जैसे इनपुट, स्टोर (मेमोरी) और मिल (प्रोसेसर) थे। <b>एडा लवलेस</b> ने इसके लिए निर्देश लिखे, इसलिए उन्हें पहली प्रोग्रामर माना जाता है।</p>
   <h3>विशेषताएँ</h3>
   <table><thead><tr><th>विशेषता</th><th>अर्थ</th></tr></thead><tbody>{visheshta.map((v) => <tr><td><b>{v[0]}</b></td><td>{v[1]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>कंप्यूटर की सीमा</strong>कंप्यूटर में अपनी बुद्धि (IQ) या भावना नहीं होती। वह वही करता है जो प्रोग्राम कहता है। "कंप्यूटर कभी गलती नहीं करता" का अर्थ है: गलत इनपुट देंगे तो गलत आउटपुट मिलेगा (GIGO)।</div>
 
-  <div class="easy"><h3>आसान भाषा में: कंप्यूटर को इंसान से समझें</h3><ul><li><b>CPU</b> = दिमाग, जो सोचता और फ़ैसला करता है</li><li><b>RAM</b> = पढ़ाई की मेज़: अभी जो काम चल रहा है वह यहीं खुला रहता है</li><li><b>हार्ड डिस्क / SSD</b> = अलमारी: सब कुछ हमेशा के लिए सँभालकर रखी जगह</li><li><b>इनपुट डिवाइस</b> = आँख और कान, जिनसे कंप्यूटर जानकारी लेता है</li><li><b>आउटपुट डिवाइस</b> = मुँह और हाथ, जिनसे वह जवाब देता है</li><li><b>सॉफ़्टवेयर</b> = रेसिपी, जिसके निर्देशों पर हार्डवेयर (रसोई) काम करती है</li></ul></div>
+  <div class="easy"><h3>आसान भाषा में: कंप्यूटर को इंसान से समझिए</h3><ul>
+  <li><b>CPU</b> दिमाग है, जो सोचता और फ़ैसला करता है।</li>
+  <li><b>RAM</b> पढ़ाई की मेज़ है। अभी जो काम चल रहा है, वह यहीं खुला रहता है।</li>
+  <li><b>हार्ड डिस्क या SSD</b> अलमारी है, जहाँ सब कुछ हमेशा के लिए सँभालकर रखा जाता है।</li>
+  <li><b>इनपुट डिवाइस</b> आँख और कान हैं, जिनसे कंप्यूटर जानकारी लेता है।</li>
+  <li><b>आउटपुट डिवाइस</b> मुँह और हाथ हैं, जिनसे वह जवाब देता है।</li>
+  <li><b>सॉफ़्टवेयर</b> रेसिपी है, जिसके निर्देशों पर हार्डवेयर (रसोई) काम करता है।</li>
+</ul></div>
   <Figure file="4/45/Difference_engine.JPG" alt="चार्ल्स बैबेज के डिज़ाइन पर बना डिफ़रेंस इंजन" caption="चार्ल्स बैबेज के डिज़ाइन पर बना डिफ़रेंस इंजन: गियर और लीवर से गणना करने वाली मशीन, आज के कंप्यूटर की पूर्वज।" author="Allan J. Cronin" license="CC BY-SA 3.0" w={960} />
   <h2 id="pidhi"><span class="n">2</span>कंप्यूटर की पीढ़ियाँ</h2>
   <table><thead><tr><th>पीढ़ी</th><th>समय</th><th>मुख्य तकनीक</th><th>उदाहरण और पहचान</th></tr></thead>
@@ -202,7 +209,7 @@ const sources = [
     <div class="idc lk"><b>मदरबोर्ड</b><span class="u">मुख्य सर्किट बोर्ड, जिस पर CPU, RAM और पोर्ट लगे होते हैं।</span></div>
   </div>
   <Diagram {...cd('block-diagram')} />
-  <p><b>CPU (Central Processing Unit)</b>, यानी केंद्रीय प्रसंस्करण इकाई, को कंप्यूटर का <b>मस्तिष्क</b> कहते हैं। आज यह एक चिप (<b>माइक्रोप्रोसेसर</b>) पर होता है। इसकी गति (क्लॉक स्पीड) <b>गीगाहर्ट्ज़ (GHz)</b> में मापी जाती है। पहला माइक्रोप्रोसेसर <b>Intel 4004</b> (1971) 4-बिट का था। IBM PC (1981) और PC/XT (1983) में <b>Intel 8088</b> था, जो अंदर से 16-बिट था।</p>
+  <p><b>CPU (Central Processing Unit)</b>, यानी केंद्रीय प्रसंस्करण इकाई, को कंप्यूटर का <b>मस्तिष्क</b> कहते हैं। आज यह एक चिप (<b>माइक्रोप्रोसेसर</b>) पर होता है, और इसकी गति (क्लॉक स्पीड) <b>गीगाहर्ट्ज़ (GHz)</b> में मापी जाती है। पहला माइक्रोप्रोसेसर <b>Intel 4004</b> (1971) 4-बिट का था। IBM PC (1981) और PC/XT (1983) में <b>Intel 8088</b> लगा था, जो अंदर से 16-बिट था।</p>
 
   <Figure file="6/68/Computer_motherboard.jpg" alt="कंप्यूटर का मदरबोर्ड" caption="मदरबोर्ड: इसी बोर्ड पर CPU, RAM और सारे पोर्ट लगते हैं। इसे कंप्यूटर की "रीढ़" समझिए।" author="Kurt Kaiser" license="CC0" w={500} narrow />
   <h2 id="io"><span class="n">5</span>इनपुट और आउटपुट डिवाइस</h2>
@@ -219,18 +226,18 @@ const sources = [
   <div class="pr">{ikai.map((k) => <div><span>{k[0]}</span><b>{k[1]}</b></div>)}</div>
 
   <h2 id="port"><span class="n">7</span>पोर्ट</h2>
-  <p>पोर्ट कंप्यूटर के वे सॉकेट हैं जिनसे बाहरी डिवाइस जुड़ते हैं।</p>
+  <p>कंप्यूटर के पीछे और किनारे पर जो सॉकेट दिखते हैं, वही पोर्ट हैं। बाहरी डिवाइस इन्हीं से जुड़ते हैं।</p>
   <table><thead><tr><th>पोर्ट</th><th>किसके लिए</th></tr></thead><tbody>{port.map((p) => <tr><td><b>{p[0]}</b></td><td>{p[1]}</td></tr>)}</tbody></table>
 
   <Figure file="d/d6/Usb_connectors.JPG" alt="अलग-अलग प्रकार के USB कनेक्टर" caption="USB के अलग-अलग कनेक्टर। आज के फ़ोन और लैपटॉप में USB टाइप-C सबसे आम है।" author="Viljo Viitanen" license="सार्वजनिक डोमेन" w={960} />
   <h2 id="software"><span class="n">8</span>हार्डवेयर, सॉफ़्टवेयर और फ़र्मवेयर</h2>
-  <p>कंप्यूटर के जिन हिस्सों को छू सकते हैं (कीबोर्ड, CPU, मॉनिटर) वे <b>हार्डवेयर</b> हैं। प्रोग्राम और निर्देशों का समूह <b>सॉफ़्टवेयर</b> है, जिसे छुआ नहीं जा सकता। ROM जैसी चिप में स्थायी रूप से रखा सॉफ़्टवेयर <b>फ़र्मवेयर</b> कहलाता है, जैसे कंप्यूटर चालू करने वाला <b>BIOS (Basic Input Output System)</b>, जिसकी जगह अब UEFI (Unified Extensible Firmware Interface) आ रहा है। सॉफ़्टवेयर बिना हार्डवेयर के नहीं चलता और हार्डवेयर बिना सॉफ़्टवेयर के कुछ नहीं करता।</p>
+  <p>कंप्यूटर के जिन हिस्सों को आप छू सकते हैं, जैसे कीबोर्ड, CPU और मॉनिटर, वे <b>हार्डवेयर</b> हैं। प्रोग्राम और निर्देशों का समूह <b>सॉफ़्टवेयर</b> है, जिसे छुआ नहीं जा सकता। दोनों को एक-दूसरे की ज़रूरत है, सॉफ़्टवेयर बिना हार्डवेयर के नहीं चलता और हार्डवेयर बिना सॉफ़्टवेयर के कुछ नहीं करता। इनके बीच की चीज़ <b>फ़र्मवेयर</b> है, यानी ROM जैसी चिप में स्थायी रूप से रखा सॉफ़्टवेयर। कंप्यूटर चालू करने वाला <b>BIOS (Basic Input Output System)</b> इसका उदाहरण है, जिसकी जगह अब UEFI (Unified Extensible Firmware Interface) आ रहा है।</p>
   <table><thead><tr><th>प्रकार</th><th>काम</th><th>उदाहरण</th></tr></thead><tbody>{soft.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td><td>{s[2]}</td></tr>)}</tbody></table>
   <h3>लाइसेंस के आधार पर</h3>
   <table><thead><tr><th>प्रकार</th><th>पहचान</th></tr></thead><tbody>{license.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td></tr>)}</tbody></table>
 
   <h2 id="algo"><span class="n">9</span>एल्गोरिदम और फ़्लोचार्ट</h2>
-  <p>किसी समस्या को हल करने के <b>क्रमबद्ध, सीमित और स्पष्ट चरणों</b> को <b>एल्गोरिदम</b> कहते हैं। अच्छे एल्गोरिदम के गुण: इनपुट, आउटपुट, सीमितता (कुछ चरणों में ख़त्म हो), स्पष्टता (हर चरण का एक ही अर्थ) और प्रभावशीलता। एल्गोरिदम को चित्रों से दिखाना <b>फ़्लोचार्ट</b> है, और साधारण भाषा में प्रोग्राम जैसा लिखना <b>स्यूडोकोड</b>।</p>
+  <p>चाय बनाने का तरीका कदम-कदम लिख दीजिए, तो वह एक एल्गोरिदम है। किसी समस्या को हल करने के <b>क्रमबद्ध, सीमित और स्पष्ट चरणों</b> को <b>एल्गोरिदम</b> कहते हैं। अच्छे एल्गोरिदम के पाँच गुण हैं: इनपुट, आउटपुट, सीमितता (कुछ चरणों में ख़त्म हो), स्पष्टता (हर चरण का एक ही अर्थ) और प्रभावशीलता। एल्गोरिदम को चित्रों से दिखाएँ, तो वह <b>फ़्लोचार्ट</b> है। साधारण भाषा में प्रोग्राम जैसा लिखें, तो <b>स्यूडोकोड</b>।</p>
   <table><thead><tr><th>फ़्लोचार्ट चिह्न</th><th>अर्थ</th></tr></thead><tbody>{flowSym.map((f) => <tr><td><b>{f[0]}</b></td><td>{f[1]}</td></tr>)}</tbody></table>
   <Diagram {...cd('flowchart-symbols')} />
   <div class="rule">
@@ -260,12 +267,12 @@ const sources = [
   <div class="box-trap"><strong>HTML प्रोग्रामिंग भाषा नहीं है</strong>HTML एक <b>मार्कअप भाषा</b> है जो वेब पेज की बनावट बताती है; इसमें शर्त या लूप नहीं होते। इसका विस्तार <a href="/computer/internet-web/#html">अध्याय 5</a> में। Java और JavaScript भी अलग-अलग भाषाएँ हैं।</div>
 
   <h2 id="fullform"><span class="n">11</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
-  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>CPU</b></td><td lang="en">Central Processing Unit</td><td>केंद्रीय प्रसंस्करण इकाई, कंप्यूटर का मस्तिष्क</td></tr><tr><td><b>ALU</b></td><td lang="en">Arithmetic Logic Unit</td><td>अंकगणितीय तर्क इकाई: गणना और तुलना</td></tr><tr><td><b>CU</b></td><td lang="en">Control Unit</td><td>नियंत्रण इकाई</td></tr><tr><td><b>RAM</b></td><td lang="en">Random Access Memory</td><td>अस्थायी मुख्य मेमोरी</td></tr><tr><td><b>ROM</b></td><td lang="en">Read Only Memory</td><td>केवल पढ़ने वाली स्थायी मेमोरी</td></tr><tr><td><b>PROM</b></td><td lang="en">Programmable Read Only Memory</td><td>एक बार लिखी जा सकने वाली ROM</td></tr><tr><td><b>EPROM</b></td><td lang="en">Erasable Programmable Read Only Memory</td><td>UV किरणों से मिटने वाली ROM</td></tr><tr><td><b>EEPROM</b></td><td lang="en">Electrically Erasable Programmable Read Only Memory</td><td>बिजली से मिटने वाली ROM</td></tr><tr><td><b>SRAM / DRAM</b></td><td lang="en">Static RAM / Dynamic RAM</td><td>तेज़ (कैश) / सस्ती (मुख्य) RAM</td></tr><tr><td><b>HDD</b></td><td lang="en">Hard Disk Drive</td><td>चुंबकीय हार्ड डिस्क</td></tr><tr><td><b>SSD</b></td><td lang="en">Solid State Drive</td><td>फ़्लैश चिप वाली डिस्क</td></tr><tr><td><b>USB</b></td><td lang="en">Universal Serial Bus</td><td>सार्वभौमिक सीरियल पोर्ट</td></tr><tr><td><b>HDMI</b></td><td lang="en">High-Definition Multimedia Interface</td><td>वीडियो और ऑडियो का डिजिटल पोर्ट</td></tr><tr><td><b>VGA</b></td><td lang="en">Video Graphics Array</td><td>पुराना एनालॉग वीडियो पोर्ट</td></tr><tr><td><b>BIOS</b></td><td lang="en">Basic Input Output System</td><td>कंप्यूटर चालू करने वाला फ़र्मवेयर</td></tr><tr><td><b>UEFI</b></td><td lang="en">Unified Extensible Firmware Interface</td><td>BIOS का नया रूप</td></tr><tr><td><b>MICR</b></td><td lang="en">Magnetic Ink Character Recognition</td><td>चुंबकीय स्याही पहचान (चेक)</td></tr><tr><td><b>OMR</b></td><td lang="en">Optical Mark Recognition</td><td>प्रकाशीय चिह्न पहचान (उत्तर-पत्रक)</td></tr><tr><td><b>OCR</b></td><td lang="en">Optical Character Recognition</td><td>प्रकाशीय अक्षर पहचान</td></tr><tr><td><b>IC</b></td><td lang="en">Integrated Circuit</td><td>एकीकृत परिपथ (चिप)</td></tr><tr><td><b>VLSI</b></td><td lang="en">Very Large Scale Integration</td><td>एक चिप पर लाखों ट्रांज़िस्टर</td></tr><tr><td><b>ULSI</b></td><td lang="en">Ultra Large Scale Integration</td><td>एक चिप पर करोड़ों ट्रांज़िस्टर</td></tr><tr><td><b>FLOPS</b></td><td lang="en">Floating Point Operations Per Second</td><td>प्रति सेकंड दशमलव गणनाएँ</td></tr><tr><td><b>MIPS</b></td><td lang="en">Million Instructions Per Second</td><td>प्रति सेकंड लाखों निर्देश</td></tr><tr><td><b>GIGO</b></td><td lang="en">Garbage In, Garbage Out</td><td>गलत इनपुट, गलत आउटपुट</td></tr><tr><td><b>ENIAC</b></td><td lang="en">Electronic Numerical Integrator and Computer</td><td>पहली पीढ़ी का प्रसिद्ध कंप्यूटर (1946)</td></tr><tr><td><b>UNIVAC</b></td><td lang="en">Universal Automatic Computer</td><td>पहला व्यावसायिक कंप्यूटर</td></tr><tr><td><b>C-DAC</b></td><td lang="en">Centre for Development of Advanced Computing</td><td>सी-डैक, पुणे (PARAM बनाने वाला)</td></tr><tr><td><b>LCD / LED</b></td><td lang="en">Liquid Crystal Display / Light Emitting Diode</td><td>स्क्रीन की तकनीकें</td></tr><tr><td><b>CRT</b></td><td lang="en">Cathode Ray Tube</td><td>पुराने मोटे मॉनिटर</td></tr><tr><td><b>COBOL</b></td><td lang="en">Common Business-Oriented Language</td><td>व्यापार की प्रोग्रामिंग भाषा</td></tr><tr><td><b>FORTRAN</b></td><td lang="en">Formula Translation</td><td>वैज्ञानिक गणना की भाषा</td></tr><tr><td><b>BASIC</b></td><td lang="en">Beginner's All-purpose Symbolic Instruction Code</td><td>शुरुआती लोगों की भाषा</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">12</span>ख़ुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">12</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
   <h2 id="milan"><span class="n">13</span>दोहराव शृंखला</h2>

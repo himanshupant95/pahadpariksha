@@ -149,18 +149,18 @@ const sources = [
   published="2026-12-23" minutes={20} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="office"><span class="n">1</span>ऑफ़िस ऑटोमेशन क्या है</h2>
-  <p>दफ़्तर के काम (पत्र लिखना, हिसाब रखना, प्रस्तुति देना, डेटा सँभालना) कंप्यूटर से करने के सॉफ़्टवेयर <b>ऑफ़िस ऑटोमेशन टूल</b> या <b>ऑफ़िस सूट</b> कहलाते हैं। सबसे प्रसिद्ध <b>माइक्रोसॉफ़्ट ऑफ़िस</b> (अब Microsoft 365) है; मुफ़्त ओपन-सोर्स विकल्प <b>लिब्रेऑफ़िस</b> है और ऑनलाइन विकल्प <b>गूगल वर्कस्पेस</b>।</p>
+  <p>दफ़्तर में रोज़ पत्र लिखे जाते हैं, हिसाब रखा जाता है, प्रस्तुति दी जाती है और डेटा सँभाला जाता है। ये काम कंप्यूटर से करने वाले सॉफ़्टवेयर <b>ऑफ़िस ऑटोमेशन टूल</b> या <b>ऑफ़िस सूट</b> कहलाते हैं। सबसे प्रसिद्ध <b>माइक्रोसॉफ़्ट ऑफ़िस</b> (अब Microsoft 365) है। मुफ़्त ओपन-सोर्स विकल्प <b>लिब्रेऑफ़िस</b> है और ऑनलाइन विकल्प <b>गूगल वर्कस्पेस</b>।</p>
   <div class="easy"><h3>आसान भाषा में: तीनों टूल किस काम के</h3><ul><li><b>वर्ड</b> = कॉपी और पेन: पत्र, आवेदन, नोट्स लिखने के लिए</li><li><b>एक्सेल</b> = हिसाब का रजिस्टर, जो जोड़-घटाव ख़ुद कर देता है</li><li><b>पावरपॉइंट</b> = ब्लैकबोर्ड पर लगने वाले चार्ट, एक-एक करके दिखाने के लिए</li><li><b>वर्कबुक / वर्कशीट</b> = पूरा रजिस्टर / उसका एक पन्ना</li><li><b>सेल</b> = रजिस्टर का एक ख़ाना, जिसका पता B3 जैसा होता है</li><li><b>फ़ॉर्मूला</b> = ख़ाने में बैठा कैलकुलेटर: = से शुरू</li></ul></div>
   <table><thead><tr><th>काम</th><th>माइक्रोसॉफ़्ट</th><th>लिब्रेऑफ़िस</th><th>गूगल</th></tr></thead><tbody>{suite.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td><td>{s[2]}</td><td>{s[3]}</td></tr>)}</tbody></table>
-  <p>Office 2007 से मेनू की जगह <b>रिबन</b> आया, जिसमें टैब (होम, इन्सर्ट, लेआउट, रेफ़रेंसेज़, मेलिंग्स, रिव्यू, व्यू) होते हैं। सबसे ऊपर <b>क्विक एक्सेस टूलबार</b> (सेव, अंडू) और नीचे <b>स्टेटस बार</b> (पेज नंबर, शब्द-गिनती, ज़ूम) होता है।</p>
+  <p>Office 2007 से मेनू की जगह <b>रिबन</b> आया। इसमें होम, इन्सर्ट, लेआउट, रेफ़रेंसेज़, मेलिंग्स, रिव्यू और व्यू जैसे टैब होते हैं। सबसे ऊपर <b>क्विक एक्सेस टूलबार</b> (सेव, अंडू) होता है और नीचे <b>स्टेटस बार</b> (पेज नंबर, शब्द-गिनती, ज़ूम)।</p>
 
   <h2 id="word"><span class="n">2</span>वर्ड प्रोसेसर (MS Word)</h2>
-  <p>पाठ लिखने, सुधारने, सजाने और छापने का सॉफ़्टवेयर। नई Word फ़ाइल का डिफ़ॉल्ट नाम <b>Document1</b> होता है।</p>
+  <p>MS Word पाठ लिखने, सुधारने, सजाने और छापने का सॉफ़्टवेयर है। नई Word फ़ाइल का डिफ़ॉल्ट नाम <b>Document1</b> होता है।</p>
   <table><thead><tr><th>फ़ीचर</th><th>क्या करता है</th></tr></thead><tbody>{wordFeat.map((w) => <tr><td><b>{w[0]}</b></td><td>{w[1]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>तीन मिलते-जुलते शब्द</strong><b>कट</b> (Ctrl+X) पाठ हटाकर क्लिपबोर्ड पर रखता है; <b>कॉपी</b> (Ctrl+C) पाठ वहीं छोड़कर प्रति बनाता है; <b>फ़ॉर्मेट पेंटर</b> केवल फ़ॉर्मेटिंग (पाठ नहीं) कॉपी करता है। <b>Enter</b> नया अनुच्छेद, <b>Shift+Enter</b> उसी अनुच्छेद में नई पंक्ति, <b>Ctrl+Enter</b> नया पेज।</div>
 
   <h2 id="excel"><span class="n">3</span>स्प्रेडशीट (MS Excel)</h2>
-  <p>पंक्तियों (rows, संख्याएँ 1, 2, 3) और स्तंभों (columns, अक्षर A, B, C) की तालिका में गणना करने का सॉफ़्टवेयर। नई फ़ाइल का डिफ़ॉल्ट नाम <b>Book1</b>।</p>
+  <p>MS Excel तालिका में गणना करने का सॉफ़्टवेयर है। इसकी पंक्तियों (rows) पर संख्याएँ 1, 2, 3 होती हैं और स्तंभों (columns) पर अक्षर A, B, C। नई फ़ाइल का डिफ़ॉल्ट नाम <b>Book1</b> होता है।</p>
   <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{excelTerm.map((e) => <tr><td><b>{e[0]}</b></td><td>{e[1]}</td></tr>)}</tbody></table>
   <Diagram {...cd('excel-cell-reference')} />
   <div class="key"><span class="ic">📊</span><p><strong>आकार (एक्सेल 2007 से)</strong><b>1,048,576 पंक्तियाँ</b> (2²⁰) × <b>16,384 स्तंभ</b> (2¹⁴), अंतिम सेल <b>XFD1048576</b>। एक्सेल 2003 तक: 65,536 पंक्तियाँ × 256 स्तंभ (अंतिम IV)।</p></div>
@@ -178,7 +178,7 @@ const sources = [
   <table><thead><tr><th>त्रुटि</th><th>कारण</th></tr></thead><tbody>{err.map((e) => <tr><td><b><code>{e[0]}</code></b></td><td>{e[1]}</td></tr>)}</tbody></table>
 
   <h2 id="chart"><span class="n">5</span>चार्ट, सॉर्ट और फ़िल्टर</h2>
-  <p>संख्याओं को चित्र रूप में दिखाना <b>चार्ट</b> (ग्राफ़) है, जो इन्सर्ट टैब से बनता है। <i>चार्ट पर प्रश्न <a href="#pyq">UKSSSC कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</a> में पूछा जा चुका है।</i></p>
+  <p>सौ संख्याएँ पढ़ने से अच्छा है एक चित्र देख लेना। संख्याओं को चित्र रूप में दिखाना <b>चार्ट</b> (ग्राफ़) है, जो इन्सर्ट टैब से बनता है। चार्ट पर प्रश्न <a href="#pyq">UKSSSC कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</a> में पूछा जा चुका है।</p>
   <table><thead><tr><th>चार्ट</th><th>कब प्रयोग करें</th></tr></thead><tbody>{chartType.map((c) => <tr><td><b>{c[0]}</b></td><td>{c[1]}</td></tr>)}</tbody></table>
   <div class="idg">
     <div class="idc"><b>सॉर्ट</b><span class="u">डेटा को क्रम में लगाना: आरोही (A से Z, छोटे से बड़ा) या अवरोही (Z से A)।</span></div>
@@ -190,12 +190,12 @@ const sources = [
   </div>
 
   <h2 id="ppt"><span class="n">6</span>प्रेज़ेंटेशन (PowerPoint)</h2>
-  <p>स्लाइडों के रूप में जानकारी प्रस्तुत करने का सॉफ़्टवेयर। नई फ़ाइल का डिफ़ॉल्ट नाम <b>Presentation1</b>।</p>
+  <p>PowerPoint स्लाइडों के रूप में जानकारी प्रस्तुत करने का सॉफ़्टवेयर है। नई फ़ाइल का डिफ़ॉल्ट नाम <b>Presentation1</b> होता है।</p>
   <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{ppt.map((p) => <tr><td><b>{p[0]}</b></td><td>{p[1]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>ट्रांज़िशन बनाम एनिमेशन</strong>स्लाइड <b>बदलते</b> समय का प्रभाव = ट्रांज़िशन; स्लाइड के <b>अंदर</b> किसी वस्तु का प्रभाव = एनिमेशन।</div>
 
   <h2 id="shortcut"><span class="n">7</span>ऑफ़िस के शॉर्टकट</h2>
-  <p>Ctrl+C, X, V, Z, S, P जैसे सामान्य शॉर्टकट <a href="/computer/operating-system/#shortcut">अध्याय 2</a> में हैं। यहाँ केवल ऑफ़िस के ख़ास शॉर्टकट:</p>
+  <p>Ctrl+C, X, V, Z, S, P जैसे सामान्य शॉर्टकट <a href="/computer/operating-system/#shortcut">अध्याय 2</a> में हैं। यहाँ केवल ऑफ़िस के ख़ास शॉर्टकट पढ़िए:</p>
   <input class="sq" type="search" data-filter="osc-table" placeholder="शॉर्टकट या काम खोजें, जैसे Excel या स्लाइड" aria-label="ऑफ़िस शॉर्टकट खोजें" />
   <div class="table-wrap"><table id="osc-table"><thead><tr><th>शॉर्टकट</th><th>प्रोग्राम</th><th>काम</th></tr></thead><tbody>{sc.map((s) => <tr><td><b><code>{s[0]}</code></b></td><td>{s[1]}</td><td>{s[2]}</td></tr>)}</tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
@@ -204,12 +204,12 @@ const sources = [
   <table><thead><tr><th>एक्सटेंशन</th><th>फ़ाइल</th></tr></thead><tbody>{ext.map((e) => <tr><td><b><code>{e[0]}</code></b></td><td>{e[1]}</td></tr>)}</tbody></table>
 
   <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
-  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>MS</b></td><td lang="en">Microsoft</td><td>माइक्रोसॉफ़्ट</td></tr><tr><td><b>PDF</b></td><td lang="en">Portable Document Format</td><td>हर जगह एक जैसा दिखने वाला दस्तावेज़</td></tr><tr><td><b>CSV</b></td><td lang="en">Comma-Separated Values</td><td>कॉमा से अलग किया तालिका-डेटा</td></tr><tr><td><b>RTF</b></td><td lang="en">Rich Text Format</td><td>फ़ॉर्मेटिंग वाला सरल दस्तावेज़</td></tr><tr><td><b>ODF</b></td><td lang="en">Open Document Format</td><td>लिब्रेऑफ़िस का खुला फ़ॉर्मेट</td></tr><tr><td><b>XML</b></td><td lang="en">Extensible Markup Language</td><td>.docx, .xlsx के "x" का अर्थ</td></tr><tr><td><b>WYSIWYG</b></td><td lang="en">What You See Is What You Get</td><td>जैसा स्क्रीन पर, वैसा ही छपेगा</td></tr><tr><td><b>VLOOKUP / HLOOKUP</b></td><td lang="en">Vertical Lookup / Horizontal Lookup</td><td>खड़ी / आड़ी खोज</td></tr><tr><td><b>SUM, AVG, MAX, MIN</b></td><td lang="en">Sum, Average, Maximum, Minimum</td><td>जोड़, औसत, अधिकतम, न्यूनतम</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
   <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>

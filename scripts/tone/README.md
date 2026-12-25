@@ -20,6 +20,8 @@ District-style pages (naam to pariksha): write the compact text format explained
 
 All other chapters: `python3 scripts/tone/page.py view <page>` shows numbered blocks, then write only the prose that needs it and `page.py apply`. After a build run `verify.py`.
 
+Pages without `<section id>` (gk, computer, hindi): `python3 scripts/tone/leaf.py view <page>`, then `leaf.py apply`.
+
 ## Progress
 
 ### History
@@ -85,49 +87,49 @@ All other chapters: `python3 scripts/tone/page.py view <page>` shows numbered bl
 - [x] urban-local-bodies
 
 ### GK
-- [ ] uttarakhand-arthik-sarvekshan-2025-26
-- [ ] uttarakhand-arthvyavastha
-- [ ] uttarakhand-blank-map
-- [ ] uttarakhand-boliyan
-- [ ] uttarakhand-budget-2026-27
-- [ ] uttarakhand-district-data
-- [ ] uttarakhand-districts
-- [ ] uttarakhand-gk-pdf
-- [ ] uttarakhand-history-timeline
-- [ ] uttarakhand-interactive-map
-- [ ] uttarakhand-maps
-- [ ] uttarakhand-pariksha-tathya
-- [ ] uttarakhand-pariyojanayen
-- [ ] uttarakhand-pratham-sansthan-niti
-- [ ] uttarakhand-river-map
-- [ ] uttarakhand-rivers
-- [ ] uttarakhand-sanskriti-janjatiyan
-- [ ] uttarakhand-shiksha
-- [ ] uttarakhand-tulnatmak-talikayen
-- [ ] uttarakhand-van-report
-- [ ] uttarakhand-varsh-2025-26
-- [ ] uttarakhand-veshbhusha-vadya-sahitya
-- [ ] uttarakhand-vibhutiyan
-- [ ] uttarakhand-yojanayen
+- [x] uttarakhand-arthik-sarvekshan-2025-26
+- [x] uttarakhand-arthvyavastha
+- [x] uttarakhand-blank-map
+- [x] uttarakhand-boliyan
+- [x] uttarakhand-budget-2026-27
+- [x] uttarakhand-district-data
+- [x] uttarakhand-districts
+- [x] uttarakhand-gk-pdf
+- [x] uttarakhand-history-timeline
+- [x] uttarakhand-interactive-map
+- [x] uttarakhand-maps
+- [x] uttarakhand-pariksha-tathya
+- [x] uttarakhand-pariyojanayen
+- [x] uttarakhand-pratham-sansthan-niti
+- [x] uttarakhand-river-map
+- [x] uttarakhand-rivers
+- [x] uttarakhand-sanskriti-janjatiyan
+- [x] uttarakhand-shiksha
+- [x] uttarakhand-tulnatmak-talikayen
+- [x] uttarakhand-van-report
+- [x] uttarakhand-varsh-2025-26
+- [x] uttarakhand-veshbhusha-vadya-sahitya
+- [x] uttarakhand-vibhutiyan
+- [x] uttarakhand-yojanayen
 
 ### Computer
-- [ ] computer-fundamentals
-- [ ] computer-networks
-- [ ] cyber-security
-- [ ] diagrams
-- [ ] generative-ai
-- [ ] internet-web
-- [ ] office-automation
-- [ ] operating-system
+- [x] computer-fundamentals
+- [x] computer-networks
+- [x] cyber-security
+- [x] diagrams
+- [x] generative-ai
+- [x] internet-web
+- [x] office-automation
+- [x] operating-system
 
 ### Hindi
-- [ ] jansanchar-computer
-- [ ] muhavare-lokoktiyan
-- [ ] patra-lekhan
-- [ ] samas
-- [ ] sandhi
-- [ ] shabd-bhandar
-- [ ] shabd-sanrachna
-- [ ] vakya-parichay
-- [ ] varn-vichar
-- [ ] vartani-vakya-shuddhi
+- [x] jansanchar-computer
+- [x] muhavare-lokoktiyan
+- [x] patra-lekhan
+- [x] samas
+- [x] sandhi
+- [x] shabd-bhandar
+- [x] shabd-sanrachna
+- [x] vakya-parichay
+- [x] varn-vichar
+- [x] vartani-vakya-shuddhi

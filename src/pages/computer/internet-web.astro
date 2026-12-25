@@ -138,13 +138,20 @@ const sources = [
   published="2026-12-23" minutes={20} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="internet"><span class="n">1</span>इंटरनेट: इतिहास</h2>
-  <p><b>इंटरनेट</b> दुनिया भर के कंप्यूटर नेटवर्कों का नेटवर्क है, जो <b>TCP/IP</b> प्रोटोकॉल से आपस में बात करते हैं। इसका कोई एक मालिक नहीं है। उपयोगकर्ताओं को इंटरनेट से जोड़ने वाली कंपनी <b>ISP</b> (Internet Service Provider) कहलाती है, जैसे BSNL, जियो, एयरटेल।</p>
-  <div class="easy"><h3>आसान भाषा में: इंटरनेट को शहर से समझें</h3><ul><li><b>इंटरनेट</b> = सड़कों का जाल, जो दुनिया के कंप्यूटरों को जोड़ता है</li><li><b>WWW</b> = उन सड़कों के किनारे की दुकानें (वेबसाइटें)</li><li><b>ब्राउज़र</b> = गाड़ी, जिसमें बैठकर आप दुकान तक जाते हैं</li><li><b>URL</b> = दुकान का पूरा पता</li><li><b>DNS</b> = फ़ोन बुक: नाम दीजिए, नंबर (IP पता) ढूँढ देगा</li><li><b>HTTPS</b> = सीलबंद लिफ़ाफ़ा: रास्ते में कोई पढ़ नहीं सकता</li></ul></div>
+  <p><b>इंटरनेट</b> दुनिया भर के कंप्यूटर नेटवर्कों का नेटवर्क है। ये नेटवर्क <b>TCP/IP</b> प्रोटोकॉल से आपस में बात करते हैं। इसका कोई एक मालिक नहीं है। आपको इंटरनेट से जोड़ने वाली कंपनी <b>ISP</b> (Internet Service Provider) कहलाती है, जैसे BSNL, जियो और एयरटेल।</p>
+  <div class="easy"><h3>आसान भाषा में: इंटरनेट को शहर से समझिए</h3><ul>
+  <li><b>इंटरनेट</b> सड़कों का जाल है, जो दुनिया के कंप्यूटरों को जोड़ता है।</li>
+  <li><b>WWW</b> उन सड़कों के किनारे की दुकानें (वेबसाइटें) हैं।</li>
+  <li><b>ब्राउज़र</b> गाड़ी है, जिसमें बैठकर आप दुकान तक जाते हैं।</li>
+  <li><b>URL</b> दुकान का पूरा पता है।</li>
+  <li><b>DNS</b> फ़ोन बुक है। नाम दीजिए, वह नंबर (IP पता) ढूँढ देगा।</li>
+  <li><b>HTTPS</b> सीलबंद लिफ़ाफ़ा है, जिसे रास्ते में कोई पढ़ नहीं सकता।</li>
+</ul></div>
   <table><thead><tr><th>वर्ष</th><th>घटना</th></tr></thead><tbody>{itihas.map((i) => <tr><td><b>{i[0]}</b></td><td>{i[1]}</td></tr>)}</tbody></table>
   <p><b>विंटन सर्फ़</b> और <b>रॉबर्ट कान</b> को TCP/IP बनाने के कारण "इंटरनेट के जनक" कहा जाता है।</p>
 
   <h2 id="www"><span class="n">2</span>WWW, वेबसाइट और वेब पेज</h2>
-  <p><b>WWW (World Wide Web)</b> इंटरनेट पर रखे, <b>हाइपरलिंक</b> से जुड़े दस्तावेज़ों (वेब पेजों) की व्यवस्था है। इसके तीन आधार टिम बर्नर्स-ली ने बनाए: <b>HTML</b> (पेज की भाषा), <b>URL</b> (पता) और <b>HTTP</b> (भेजने का नियम)। WWW के मानक <b>W3C</b> (World Wide Web Consortium, 1994 में स्थापित) तय करता है।</p>
+  <p>बहुत से लोग इंटरनेट और WWW को एक समझते हैं, पर इंटरनेट रास्ता है और WWW उस पर रखी सामग्री। <b>WWW (World Wide Web)</b> इंटरनेट पर रखे, <b>हाइपरलिंक</b> से जुड़े दस्तावेज़ों (वेब पेजों) की व्यवस्था है। इसके तीन आधार टिम बर्नर्स-ली ने बनाए: <b>HTML</b> (पेज की भाषा), <b>URL</b> (पता) और <b>HTTP</b> (भेजने का नियम)। WWW के मानक <b>W3C</b> (World Wide Web Consortium, 1994 में स्थापित) तय करता है।</p>
   <Figure file="d/d1/First_Web_Server.jpg" alt="CERN में रखा दुनिया का पहला वेब सर्वर" caption="दुनिया का पहला वेब सर्वर: CERN का यह NeXT कंप्यूटर, जिस पर पहली वेबसाइट info.cern.ch चली।" author="Coolcaesar" license="CC BY-SA 3.0" w={960} />
   <div class="idg">
     <div class="idc"><b>वेब पेज</b><span class="u">HTML में लिखा एक दस्तावेज़, जो ब्राउज़र में खुलता है।</span></div>
@@ -171,14 +178,14 @@ const sources = [
   <div class="key"><span class="ic">🔒</span><p><strong>HTTPS में S</strong>S = सिक्योर। ब्राउज़र और सर्वर के बीच का डेटा <b>SSL/TLS</b> (Secure Sockets Layer / Transport Layer Security) से एन्क्रिप्ट होता है, इसलिए बैंक और लॉगिन वाले पेज हमेशा HTTPS पर होने चाहिए।</p></div>
 
   <h2 id="email"><span class="n">6</span>ईमेल</h2>
-  <p><b>ईमेल (इलेक्ट्रॉनिक मेल)</b> इंटरनेट से संदेश और फ़ाइलें भेजने की सेवा है। भेजने के लिए <b>SMTP</b>, प्राप्त करने के लिए <b>POP3</b> या <b>IMAP</b>। भारतीय मूल के <b>सबीर भाटिया</b> ने जैक स्मिथ के साथ 1996 में हॉटमेल शुरू की।</p>
+  <p><b>ईमेल (इलेक्ट्रॉनिक मेल)</b> इंटरनेट से संदेश और फ़ाइलें भेजने की सेवा है। संदेश भेजने के लिए <b>SMTP</b> काम करता है, और पाने के लिए <b>POP3</b> या <b>IMAP</b>। भारतीय मूल के <b>सबीर भाटिया</b> ने जैक स्मिथ के साथ 1996 में हॉटमेल शुरू की।</p>
   <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{email.map((e) => <tr><td><b>{e[0]}</b></td><td>{e[1]}</td></tr>)}</tbody></table>
 
   <h2 id="browser"><span class="n">7</span>वेब ब्राउज़र और सर्च इंजन</h2>
-  <p><b>वेब ब्राउज़र</b> वह एप्लिकेशन सॉफ़्टवेयर है जो HTML पेजों को पढ़कर दिखाता है।</p>
+  <p>आप जिस एप्लिकेशन सॉफ़्टवेयर में कोई वेबसाइट खोलते हैं, वह <b>वेब ब्राउज़र</b> है। यह HTML पेजों को पढ़कर दिखाता है।</p>
   <table><thead><tr><th>ब्राउज़र</th><th>पहचान</th></tr></thead><tbody>{browser.map((b) => <tr><td><b>{b[0]}</b></td><td>{b[1]}</td></tr>)}</tbody></table>
   <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{bterm.map((b) => <tr><td><b>{b[0]}</b></td><td>{b[1]}</td></tr>)}</tbody></table>
-  <p><b>सर्च इंजन</b> वेब पर जानकारी खोजने वाली वेबसाइट है। यह <b>क्रॉलर (स्पाइडर)</b> से पेज पढ़ता है, उन्हें <b>इंडेक्स</b> में रखता है और खोज पर क्रम (रैंकिंग) से दिखाता है।</p>
+  <p><b>सर्च इंजन</b> वेब पर जानकारी खोजने वाली वेबसाइट है। यह तीन कदमों में काम करता है। पहले <b>क्रॉलर (स्पाइडर)</b> से पेज पढ़ता है, फिर उन्हें <b>इंडेक्स</b> में रखता है, और आपके खोजने पर क्रम (रैंकिंग) से दिखाता है।</p>
   <table><thead><tr><th>सर्च इंजन</th><th>पहचान</th></tr></thead><tbody>{search.map((s) => <tr><td><b>{s[0]}</b></td><td>{s[1]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>ब्राउज़र ≠ सर्च इंजन</strong>क्रोम एक <b>ब्राउज़र</b> है (सॉफ़्टवेयर), गूगल एक <b>सर्च इंजन</b> है (वेबसाइट)। क्रोम में बिंग से भी खोज सकते हैं।</div>
 
@@ -204,12 +211,12 @@ const sources = [
   <div class="table-wrap"><table><thead><tr><th>टैग</th><th>काम</th></tr></thead><tbody>{tags.map((t) => <tr><td><b><code>{t[0]}</code></b></td><td>{t[1]}</td></tr>)}</tbody></table></div>
 
   <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
-  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>WWW</b></td><td lang="en">World Wide Web</td><td>विश्वव्यापी वेब</td></tr><tr><td><b>URL</b></td><td lang="en">Uniform Resource Locator</td><td>वेब पता</td></tr><tr><td><b>HTTP</b></td><td lang="en">HyperText Transfer Protocol</td><td>वेब पेज भेजने का नियम</td></tr><tr><td><b>HTTPS</b></td><td lang="en">HyperText Transfer Protocol Secure</td><td>सुरक्षित HTTP</td></tr><tr><td><b>FTP</b></td><td lang="en">File Transfer Protocol</td><td>फ़ाइल भेजने का नियम</td></tr><tr><td><b>SMTP</b></td><td lang="en">Simple Mail Transfer Protocol</td><td>ईमेल भेजने का नियम</td></tr><tr><td><b>POP3</b></td><td lang="en">Post Office Protocol version 3</td><td>ईमेल डाउनलोड करने का नियम</td></tr><tr><td><b>IMAP</b></td><td lang="en">Internet Message Access Protocol</td><td>ईमेल सर्वर पर पढ़ने का नियम</td></tr><tr><td><b>DNS</b></td><td lang="en">Domain Name System</td><td>नाम को IP पते में बदलने वाली व्यवस्था</td></tr><tr><td><b>DHCP</b></td><td lang="en">Dynamic Host Configuration Protocol</td><td>अपने-आप IP पता देने का नियम</td></tr><tr><td><b>IP / IPv4 / IPv6</b></td><td lang="en">Internet Protocol (version 4 / 6)</td><td>इंटरनेट पता</td></tr><tr><td><b>ISP</b></td><td lang="en">Internet Service Provider</td><td>इंटरनेट सेवा देने वाली कंपनी</td></tr><tr><td><b>HTML</b></td><td lang="en">HyperText Markup Language</td><td>वेब पेज की मार्कअप भाषा</td></tr><tr><td><b>CSS</b></td><td lang="en">Cascading Style Sheets</td><td>वेब पेज की सजावट</td></tr><tr><td><b>TLD</b></td><td lang="en">Top-Level Domain</td><td>.com, .in जैसा अंतिम हिस्सा</td></tr><tr><td><b>SSL / TLS</b></td><td lang="en">Secure Sockets Layer / Transport Layer Security</td><td>एन्क्रिप्शन की परत</td></tr><tr><td><b>SSH</b></td><td lang="en">Secure Shell</td><td>सुरक्षित दूरस्थ लॉगिन</td></tr><tr><td><b>W3C</b></td><td lang="en">World Wide Web Consortium</td><td>वेब के मानक तय करने वाली संस्था</td></tr><tr><td><b>CERN</b></td><td lang="en">Conseil Européen pour la Recherche Nucléaire</td><td>यूरोपीय नाभिकीय अनुसंधान संगठन (फ़्रेंच नाम)</td></tr><tr><td><b>ARPANET</b></td><td lang="en">Advanced Research Projects Agency Network</td><td>इंटरनेट का पहला रूप (1969)</td></tr><tr><td><b>VSNL</b></td><td lang="en">Videsh Sanchar Nigam Limited</td><td>भारत में इंटरनेट शुरू करने वाली कंपनी</td></tr><tr><td><b>ERNET</b></td><td lang="en">Education and Research Network</td><td>भारत का शैक्षिक नेटवर्क (1986)</td></tr><tr><td><b>CC / BCC</b></td><td lang="en">Carbon Copy / Blind Carbon Copy</td><td>प्रति / गुप्त प्रति</td></tr><tr><td><b>E-mail</b></td><td lang="en">Electronic Mail</td><td>इलेक्ट्रॉनिक डाक</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
   <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>

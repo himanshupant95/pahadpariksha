@@ -136,14 +136,21 @@ const sources = [
   published="2026-12-23" minutes={18} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="network"><span class="n">1</span>नेटवर्क क्या है, विशेषताएँ</h2>
-  <p>दो या अधिक कंप्यूटर (या डिवाइस) जब तार या बिना तार के माध्यम से आपस में जुड़कर डेटा और संसाधन साझा करें, तो उसे <b>कंप्यूटर नेटवर्क</b> कहते हैं। नेटवर्क से जुड़ा हर डिवाइस <b>नोड</b> कहलाता है। संचार के नियमों के समूह को <b>प्रोटोकॉल</b> कहते हैं।</p>
-  <div class="easy"><h3>आसान भाषा में: नेटवर्क को डाक व्यवस्था से समझें</h3><ul><li><b>IP पता</b> = घर का पता, जिस पर चिट्ठी (डेटा) पहुँचती है</li><li><b>MAC पता</b> = आपका आधार नंबर: मशीन के साथ हमेशा वही रहता है</li><li><b>राउटर</b> = डाकघर: शहर-शहर (नेटवर्क-नेटवर्क) के बीच सही रास्ता चुनता है</li><li><b>स्विच</b> = मोहल्ले का डाकिया: चिट्ठी सही घर में ही देता है</li><li><b>हब</b> = लाउडस्पीकर: बात सबको सुना देता है, चाहे किसी एक के लिए हो</li><li><b>प्रोटोकॉल</b> = चिट्ठी लिखने के तय नियम, ताकि सब समझ सकें</li></ul></div>
+  <p>दो या अधिक कंप्यूटर (या डिवाइस) तार से या बिना तार के जुड़कर डेटा और संसाधन साझा करें, तो उसे <b>कंप्यूटर नेटवर्क</b> कहते हैं। नेटवर्क से जुड़ा हर डिवाइस <b>नोड</b> कहलाता है। ये आपस में जिन नियमों से बात करते हैं, उनके समूह को <b>प्रोटोकॉल</b> कहते हैं।</p>
+  <div class="easy"><h3>आसान भाषा में: नेटवर्क को डाक व्यवस्था से समझिए</h3><ul>
+  <li><b>IP पता</b> घर का पता है, जिस पर चिट्ठी (डेटा) पहुँचती है।</li>
+  <li><b>MAC पता</b> आपके आधार नंबर जैसा है, जो मशीन के साथ हमेशा वही रहता है।</li>
+  <li><b>राउटर</b> डाकघर है, जो शहर-शहर (नेटवर्क-नेटवर्क) के बीच सही रास्ता चुनता है।</li>
+  <li><b>स्विच</b> मोहल्ले का डाकिया है, जो चिट्ठी सही घर में ही देता है।</li>
+  <li><b>हब</b> लाउडस्पीकर है। बात किसी एक के लिए हो, तब भी सबको सुना देता है।</li>
+  <li><b>प्रोटोकॉल</b> चिट्ठी लिखने के तय नियम हैं, ताकि सब समझ सकें।</li>
+</ul></div>
   <table><thead><tr><th>विशेषता (लाभ)</th><th>अर्थ</th></tr></thead><tbody>{visheshta.map((v) => <tr><td><b>{v[0]}</b></td><td>{v[1]}</td></tr>)}</tbody></table>
   <div class="idg">
     <div class="idc"><b>क्लाइंट-सर्वर</b><span class="u">एक शक्तिशाली कंप्यूटर (सर्वर) सेवा देता है, बाकी (क्लाइंट) माँगते हैं। वेबसाइट, बैंक।</span></div>
     <div class="idc lk"><b>पीयर-टू-पीयर (P2P)</b><span class="u">सभी कंप्यूटर बराबर, सीधे एक-दूसरे से साझा करते हैं। टोरेंट।</span></div>
   </div>
-  <p>डेटा गति <b>bps</b> (बिट प्रति सेकंड) में मापी जाती है: Kbps, Mbps, Gbps। एक चैनल की आवृत्ति-सीमा <b>बैंडविड्थ</b> कहलाती है।</p>
+  <p>नेटवर्क कितना तेज़ है, यह <b>bps</b> (बिट प्रति सेकंड) में मापा जाता है। इससे बड़ी इकाइयाँ Kbps, Mbps और Gbps हैं। एक चैनल की आवृत्ति-सीमा <b>बैंडविड्थ</b> कहलाती है।</p>
 
   <h2 id="prakar"><span class="n">2</span>नेटवर्क के प्रकार (भौगोलिक दायरे से)</h2>
   <table><thead><tr><th>प्रकार</th><th>दायरा</th><th>उदाहरण</th></tr></thead><tbody>{prakar.map((p) => <tr><td><b>{p[0]}</b></td><td>{p[1]}</td><td>{p[2]}</td></tr>)}</tbody></table>
@@ -163,19 +170,19 @@ const sources = [
   <table><thead><tr><th>मोड</th><th>दिशा</th><th>उदाहरण</th></tr></thead><tbody>{mode.map((m) => <tr><td><b>{m[0]}</b></td><td>{m[1]}</td><td>{m[2]}</td></tr>)}</tbody></table>
 
   <h2 id="topology"><span class="n">6</span>नेटवर्क टोपोलॉजी</h2>
-  <p>नेटवर्क में कंप्यूटर किस ज्यामितीय ढंग से जुड़े हैं, उस बनावट को <b>टोपोलॉजी</b> कहते हैं।</p>
+  <p>नेटवर्क के कंप्यूटर आपस में किस आकार में जुड़े हैं, गोल घेरे में, तारे जैसे या एक सीधी लाइन पर? इसी ज्यामितीय बनावट को <b>टोपोलॉजी</b> कहते हैं।</p>
   <div class="table-wrap"><table><thead><tr><th>टोपोलॉजी</th><th>बनावट</th><th>लाभ</th><th>कमी</th></tr></thead><tbody>{topo.map((t) => <tr><td><b>{t[0]}</b></td><td>{t[1]}</td><td>{t[2]}</td><td>{t[3]}</td></tr>)}</tbody></table></div>
   <Diagram {...cd('network-topologies')} />
   <div class="box-exam"><strong>गणना वाला प्रश्न</strong>पूर्ण मेश में <b>n(n−1)/2</b> केबल और हर कंप्यूटर पर <b>n−1</b> पोर्ट। 5 कंप्यूटर: 5×4/2 = <b>10 केबल</b>, हर कंप्यूटर पर 4 पोर्ट। स्टार में n कंप्यूटर के लिए n केबल।</div>
 
   <h2 id="osi"><span class="n">7</span>OSI मॉडल</h2>
-  <p><b>OSI (Open Systems Interconnection)</b> मॉडल को <b>ISO</b> (International Organization for Standardization, अंतरराष्ट्रीय मानकीकरण संगठन) ने 1984 में मानक के रूप में अपनाया। यह नेटवर्क संचार को <b>7 परतों</b> में बाँटकर समझाने वाला वैचारिक ढाँचा है; हर परत अपने ऊपर वाली परत को सेवा देती है।</p>
+  <p>एक कंप्यूटर से दूसरे तक संदेश पहुँचने में बहुत से काम होते हैं। <b>OSI (Open Systems Interconnection)</b> मॉडल इन कामों को <b>7 परतों</b> में बाँटकर समझाता है। यह एक वैचारिक ढाँचा है, जिसमें हर परत अपने ऊपर वाली परत को सेवा देती है। इसे <b>ISO</b> (International Organization for Standardization, अंतरराष्ट्रीय मानकीकरण संगठन) ने 1984 में मानक के रूप में अपनाया।</p>
   <div class="table-wrap"><table><thead><tr><th>परत</th><th>नाम</th><th>काम</th><th>उदाहरण</th></tr></thead><tbody>{osi.map((o) => <tr><td><b>{o[0]}</b></td><td><b>{o[1]}</b></td><td>{o[2]}</td><td>{o[3]}</td></tr>)}</tbody></table></div>
   <Diagram {...cd('osi-tcpip-model')} />
-  <div class="key"><span class="ic">🧠</span><p><strong>क्रम याद करें</strong>नीचे से ऊपर: <b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way = फ़िज़िकल, डेटा लिंक, नेटवर्क, ट्रांसपोर्ट, सेशन, प्रेज़ेंटेशन, एप्लिकेशन।</p></div>
+  <div class="key"><span class="ic">🧠</span><p><strong>क्रम याद कीजिए</strong>नीचे से ऊपर: <b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way = फ़िज़िकल, डेटा लिंक, नेटवर्क, ट्रांसपोर्ट, सेशन, प्रेज़ेंटेशन, एप्लिकेशन।</p></div>
 
   <h2 id="tcpip"><span class="n">8</span>TCP/IP मॉडल</h2>
-  <p>इंटरनेट असल में <b>TCP/IP</b> (Transmission Control Protocol / Internet Protocol) मॉडल पर चलता है, जिसे विंटन सर्फ़ और रॉबर्ट कान ने विकसित किया; ARPANET ने 1 जनवरी 1983 को इसे अपनाया। इसमें <b>4 परतें</b> हैं:</p>
+  <p>OSI समझाने का ढाँचा है, पर इंटरनेट असल में <b>TCP/IP</b> (Transmission Control Protocol / Internet Protocol) मॉडल पर चलता है। इसे विंटन सर्फ़ और रॉबर्ट कान ने विकसित किया, और ARPANET ने 1 जनवरी 1983 को इसे अपनाया। इसमें <b>4 परतें</b> हैं:</p>
   <div class="pr">
     <div><span>एप्लिकेशन</span><b>OSI की 5, 6, 7 (HTTP, DNS, SMTP)</b></div>
     <div><span>ट्रांसपोर्ट</span><b>OSI की 4 (TCP, UDP)</b></div>
@@ -189,12 +196,12 @@ const sources = [
   <p>IP पते, DNS और इंटरनेट के प्रोटोकॉल <a href="/computer/internet-web/">अध्याय 5</a> में।</p>
 
   <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
-  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी पूरा नाम याद करें, फिर हिंदी अर्थ से समझें।</p>
+  <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>LAN</b></td><td lang="en">Local Area Network</td><td>स्थानीय नेटवर्क (भवन)</td></tr><tr><td><b>WLAN</b></td><td lang="en">Wireless Local Area Network</td><td>बिना तार का LAN (वाई-फ़ाई)</td></tr><tr><td><b>MAN</b></td><td lang="en">Metropolitan Area Network</td><td>शहर स्तर का नेटवर्क</td></tr><tr><td><b>WAN</b></td><td lang="en">Wide Area Network</td><td>विस्तृत क्षेत्र नेटवर्क</td></tr><tr><td><b>PAN</b></td><td lang="en">Personal Area Network</td><td>व्यक्तिगत नेटवर्क</td></tr><tr><td><b>CAN</b></td><td lang="en">Campus Area Network</td><td>परिसर नेटवर्क</td></tr><tr><td><b>NIC</b></td><td lang="en">Network Interface Card</td><td>नेटवर्क कार्ड</td></tr><tr><td><b>MAC</b></td><td lang="en">Media Access Control</td><td>हार्डवेयर का स्थायी पता</td></tr><tr><td><b>OSI</b></td><td lang="en">Open Systems Interconnection</td><td>7 परतों वाला मॉडल</td></tr><tr><td><b>ISO</b></td><td lang="en">International Organization for Standardization</td><td>अंतरराष्ट्रीय मानकीकरण संगठन</td></tr><tr><td><b>TCP</b></td><td lang="en">Transmission Control Protocol</td><td>भरोसेमंद डेटा भेजने का नियम</td></tr><tr><td><b>UDP</b></td><td lang="en">User Datagram Protocol</td><td>तेज़, बिना पुष्टि वाला नियम</td></tr><tr><td><b>IP</b></td><td lang="en">Internet Protocol</td><td>पते और रास्ते का नियम</td></tr><tr><td><b>UTP / STP</b></td><td lang="en">Unshielded / Shielded Twisted Pair</td><td>बिना कवच / कवच वाली केबल</td></tr><tr><td><b>Wi-Fi</b></td><td lang="en">Wireless Fidelity</td><td>बिना तार का इंटरनेट</td></tr><tr><td><b>Li-Fi</b></td><td lang="en">Light Fidelity</td><td>प्रकाश से डेटा</td></tr><tr><td><b>NFC</b></td><td lang="en">Near Field Communication</td><td>बहुत पास का संचार</td></tr><tr><td><b>Modem</b></td><td lang="en">Modulator-Demodulator</td><td>डिजिटल को एनालॉग और वापस बदलने वाला</td></tr><tr><td><b>IEEE</b></td><td lang="en">Institute of Electrical and Electronics Engineers</td><td>मानक बनाने वाली संस्था (802.11)</td></tr><tr><td><b>RJ-45</b></td><td lang="en">Registered Jack 45</td><td>LAN केबल का कनेक्टर</td></tr><tr><td><b>bps</b></td><td lang="en">bits per second</td><td>डेटा गति की इकाई</td></tr><tr><td><b>P2P</b></td><td lang="en">Peer-to-Peer</td><td>बराबरी वाला नेटवर्क</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचें: टैप करें</h2>
+  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
   <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>

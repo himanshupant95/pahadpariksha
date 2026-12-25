@@ -85,15 +85,15 @@ const faq = [
     </ul>
   </div>
 
-  <p>किसी भी राज्य की पहचान उसके लोगों से बनती है। उत्तराखंड ने देश को पहले CDS, एवरेस्ट पर पहुँचने वाली पहली भारतीय महिला, हिंदी को पहला ज्ञानपीठ दिलाने वाले कवि और चिपको जैसा आंदोलन दिया। परीक्षा में इनसे जुड़े प्रश्न तीन तरह से आते हैं: <b>उपाधि</b> (कुमाऊँ केसरी कौन), <b>घटना</b> (पेशावर कांड का नायक) और <b>किसके नाम पर</b> (भरसार विश्वविद्यालय किसके नाम पर)। इस पेज को इन्हीं तीनों के हिसाब से बनाया गया है।</p>
+  <p>किसी भी राज्य की पहचान उसके लोगों से बनती है। उत्तराखंड ने देश को पहले CDS दिए और एवरेस्ट पर पहुँचने वाली पहली भारतीय महिला। यहीं के कवि ने हिंदी को पहला ज्ञानपीठ दिलाया, और यहीं से चिपको जैसा आंदोलन निकला। परीक्षा में इनसे जुड़े प्रश्न तीन तरह से आते हैं: <b>उपाधि</b> (कुमाऊँ केसरी कौन), <b>घटना</b> (पेशावर कांड का नायक) और <b>किसके नाम पर</b> (भरसार विश्वविद्यालय किसके नाम पर)। यह पेज इन्हीं तीनों के हिसाब से बना है।</p>
 
   <div class="vb-tools" id="vb-tools">
     <label class="vb-search"><span>🔍</span><input type="search" id="vb-q" placeholder="नाम, गाँव या उपाधि खोजें (जैसे केसरी, पौड़ी, चिपको)" aria-label="विभूति खोजें" /></label>
-    <div class="vb-chips" role="group" aria-label="श्रेणी चुनें">
+    <div class="vb-chips" role="group" aria-label="श्रेणी चुनिए">
       <button type="button" class="vb-chip on" data-cat="all">सभी <small>{total}</small></button>
       {CATS.map((c) => <button type="button" class="vb-chip" data-cat={c.id}>{c.i} {c.t} <small>{PEOPLE.filter((p) => p.cat === c.id).length}</small></button>)}
     </div>
-    <p class="vb-none" id="vb-none" hidden>कोई व्यक्तित्व नहीं मिला। दूसरा शब्द आज़माएँ।</p>
+    <p class="vb-none" id="vb-none" hidden>कोई व्यक्तित्व नहीं मिला। दूसरा शब्द आज़माइए।</p>
   </div>
 
   {CATS.map((c) => (
@@ -120,7 +120,7 @@ const faq = [
             <p class="vb-k" set:html={p.k} />
             <p class="vb-e"><b>परीक्षा बिंदु:</b> {p.e}</p>
             <div class="vb-foot">
-              {p.more && <a href={p.more.h}>आगे पढ़ें: {p.more.t} →</a>}
+              {p.more && <a href={p.more.h}>आगे पढ़िए: {p.more.t} →</a>}
               {p.img && <span class="vb-cr">चित्र{p.img.note ? ` (${p.img.note})` : ''}: <a href={filePage(p.img)} target="_blank" rel="noopener nofollow">{p.img.a}, {p.img.l}, Wikimedia Commons</a></span>}
             </div>
           </article>
@@ -148,7 +148,7 @@ const faq = [
   <p class="small">विश्वविद्यालयों की पूरी जानकारी: <a href="/gk/uttarakhand-shiksha/">उत्तराखंड में शिक्षा</a>। राज्य के सम्मान (उत्तराखंड गौरव, तीलू रौतेली पुरस्कार) और लोक कलाकार, साहित्यकार, खिलाड़ियों की लंबी सूचियाँ: <a href="/gk/uttarakhand-veshbhusha-vadya-sahitya/">संस्कृति भाग 2</a>।</p>
 
   <h2 id="milan">दोहराने के लिए मिलान शृंखला</h2>
-  <p>22 कार्ड, एक बार में एक। सही विकल्प चुनें, साथ में छोटा नोट मिलेगा। अंत में गलत वाले दोबारा कर सकते हैं।</p>
+  <p>22 कार्ड, एक बार में एक। सही विकल्प चुनिए, साथ में छोटा नोट मिलेगा। अंत में गलत वाले दोबारा कर सकते हैं।</p>
   <MatchSeries id="milan-series" title="उत्तराखंड की विभूतियाँ: झटपट दोहराव" items={milan} />
 
   <h2 id="quiz">अभ्यास क्विज़ (20 प्रश्न)</h2>
@@ -156,7 +156,7 @@ const faq = [
   <Quiz id="uttarakhand-vibhutiyan" title="उत्तराखंड की विभूतियाँ क्विज़" questions={questions} />
 
   <h2 id="srot">स्रोत</h2>
-  <p class="small">ज़्यादातर तथ्य हमारे इतिहास, भूगोल, ज़िला और संस्कृति अध्यायों से लिए गए हैं, जहाँ हर तथ्य का अलग स्रोत दिया है। हर कार्ड के आगे पढ़ें लिंक से वह अध्याय खुलता है।</p>
+  <p class="small">ज़्यादातर तथ्य हमारे इतिहास, भूगोल, ज़िला और संस्कृति अध्यायों से लिए गए हैं, जहाँ हर तथ्य का अलग स्रोत दिया है। हर कार्ड के आगे पढ़िए लिंक से वह अध्याय खुलता है।</p>
   {TIERS.map((tier) => (
     <>
       <h3 class="tier-h">{TIER_NAME[tier]}</h3>
