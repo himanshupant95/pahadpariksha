@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:36:33.927Z",
+ "updated": "2026-12-26T03:09:08.481Z",
  "items": [
   {
    "id": "2d9a069178ab",
@@ -706,7 +706,9 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Mukhyadhara"
+   ],
    "firstSeen": "2026-12-24T14:20:20.838Z"
   },
   {
@@ -28486,19 +28488,6 @@
    "cat": "पुरस्कार/खेल",
    "sources": [],
    "firstSeen": "2026-11-18T15:57:37.844Z"
-  },
-  {
-   "id": "375510aaeda6",
-   "title": "केदारनाथ के कपाट बंद, अब ओंकारेश्वर मंदिर में होंगे बाबा के दर्शन",
-   "link": "https://www.livehindustan.com/uttarakhand/kedarnath-kapat-closed-for-winter-now-can-see-in-onkareshwar-201794360467677.html",
-   "source": "Live Hindustan",
-   "published": "2026-11-11T01:34:01.000Z",
-   "lang": "hi",
-   "summary": "केदारनाथ के कपाट आज बुधवार को भैयादूज पर सुबह साढ़े छह बजे शीतकाल के लिए बंद कर दिए गए। इसके बाद बाबा केदार की पंचमुखी चल विग्रह डोली ओंकारेश्वर मंदिर ऊखीमठ के लिए प्रस्थान करेगी।",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:38.596Z"
   }
  ]
 }
