@@ -2194,7 +2194,8 @@
   "381e070fa25f",
   "a2ea5dca2f33",
   "0a8573dcf1d2",
-  "cd7f0a29d4e8"
+  "cd7f0a29d4e8",
+  "e9c502c71131"
  ],
  "points": [
   {
@@ -2238,42 +2239,6 @@
    "added": "2026-12-26T20:30:00.000Z"
   },
   {
-   "id": "wint26dec26",
-   "date": "2026-12-26",
-   "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "मसूरी विंटर लाइन कार्निवाल",
-   "fact": "मसूरी (देहरादून) में चार दिन का विंटर लाइन कार्निवाल 26 दिसंबर 2026 को शुरू हुआ। कैबिनेट मंत्री सुबोध उनियाल और गणेश जोशी ने इसका उद्घाटन किया।",
-   "details": [
-    {
-     "k": "कब तक",
-     "v": "26 से 29 दिसंबर 2026"
-    },
-    {
-     "k": "उद्घाटन स्थल",
-     "v": "लाइब्रेरी चौक, मसूरी"
-    },
-    {
-     "k": "विंटर लाइन क्या है",
-     "v": "सर्दियों में सूर्यास्त के समय क्षितिज पर दिखने वाली रंगीन रेखा"
-    }
-   ],
-   "refs": [
-    {
-     "title": "मसूरी: लोक संस्कृति और पर्यटन का संगम बनेगा विंटर लाइन कार्निवाल : सुबोध उनियाल",
-     "link": "https://www.amarujala.com/video/dehradun/video-mussoorie-winter-line-carnival-will-be-a-confluence-of-folk-culture-and-tourism-subodh-uniyal-2026-12-26",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "26-29 दिसंबर तक आयोजित होगा मसूरी विंटरलाइन कार्निवाल",
-     "link": "https://www.etvbharat.com/hi/state/mussoorie-winterline-carnival-controversy-meera-saklani-sdm-clash-uts26122400744",
-     "source": "ETV Bharat"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-26T20:30:00.000Z"
-  },
-  {
    "id": "cens26dec26",
    "date": "2026-12-26",
    "cat": "प्रशासन",
@@ -2308,6 +2273,42 @@
      "title": "Census enumeration advanced in four poll-bound states (महारजिस्ट्रार की अधिसूचना)",
      "link": "https://dailypioneer.com/news/census-enumeration-advanced-four-poll-bound-states",
      "source": "The Pioneer"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-26T20:30:00.000Z"
+  },
+  {
+   "id": "wint26dec26",
+   "date": "2026-12-26",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "मसूरी विंटर लाइन कार्निवाल",
+   "fact": "मसूरी (देहरादून) में चार दिन का विंटर लाइन कार्निवाल 26 दिसंबर 2026 को शुरू हुआ। कैबिनेट मंत्री सुबोध उनियाल और गणेश जोशी ने इसका उद्घाटन किया।",
+   "details": [
+    {
+     "k": "कब तक",
+     "v": "26 से 29 दिसंबर 2026"
+    },
+    {
+     "k": "उद्घाटन स्थल",
+     "v": "लाइब्रेरी चौक, मसूरी"
+    },
+    {
+     "k": "विंटर लाइन क्या है",
+     "v": "सर्दियों में सूर्यास्त के समय क्षितिज पर दिखने वाली रंगीन रेखा"
+    }
+   ],
+   "refs": [
+    {
+     "title": "मसूरी: लोक संस्कृति और पर्यटन का संगम बनेगा विंटर लाइन कार्निवाल : सुबोध उनियाल",
+     "link": "https://www.amarujala.com/video/dehradun/video-mussoorie-winter-line-carnival-will-be-a-confluence-of-folk-culture-and-tourism-subodh-uniyal-2026-12-26",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "26-29 दिसंबर तक आयोजित होगा मसूरी विंटरलाइन कार्निवाल",
+     "link": "https://www.etvbharat.com/hi/state/mussoorie-winterline-carnival-controversy-meera-saklani-sdm-clash-uts26122400744",
+     "source": "ETV Bharat"
     }
    ],
    "model": "manual-review",
@@ -2357,55 +2358,6 @@
      "title": "दिल्ली टू हरिद्वार सिर्फ 2.5 घंटे में; 50 KM का नया एक्सप्रेसवे खुला, अभी टोल नहीं देना होगा",
      "link": "https://www.livehindustan.com/ncr/delhi-haridwar-expressway-just-150-minutes-50-km-expressway-opens-no-toll-for-now-201798189083232.html",
      "source": "Live Hindustan"
-    }
-   ],
-   "model": "manual-review",
-   "added": "2026-12-25T18:36:51.828Z"
-  },
-  {
-   "id": "0bb5abba41",
-   "date": "2026-12-23",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 3,
-   "tag": "UeWSP, पेयजल, विश्व बैंक",
-   "fact": "लगभग ₹1,600 करोड़ के प्रस्तावित उत्तराखंड एफिशिएंट वाटर सप्लाई प्रोग्राम (UeWSP) के लिए 23 दिसंबर 2026 को नई दिल्ली में विश्व बैंक के साथ ऋण वार्ता पूरी हुई।",
-   "details": [
-    {
-     "k": "विश्व बैंक का हिस्सा",
-     "v": "80 प्रतिशत, यानी लगभग ₹1,280 करोड़ का ऋण"
-    },
-    {
-     "k": "वार्ता में शामिल",
-     "v": "विश्व बैंक, भारत सरकार का आर्थिक कार्य विभाग (DEA) और उत्तराखंड सरकार"
-    },
-    {
-     "k": "उद्देश्य",
-     "v": "शहरी और ग्रामीण पेयजल सेवा सुधारना, पानी की बर्बादी घटाना और ऊर्जा की बचत"
-    },
-    {
-     "k": "ध्यान रखें",
-     "v": "अभी वार्ता पूरी हुई है, ऋण की अंतिम मंज़ूरी बाकी है"
-    },
-    {
-     "k": "याद रखें",
-     "v": "विश्व बैंक का मुख्यालय वॉशिंगटन डी.सी. में है"
-    }
-   ],
-   "refs": [
-    {
-     "title": "Uttarakhand Concludes Loan Negotiations With World Bank For Rs 1.6k Cr Drinking Water Programme",
-     "link": "https://www.etvbharat.com/en/state/uttarakhand-concludes-loan-negotiations-with-world-bank-for-drinking-water-programme-enn26122503601",
-     "source": "ETV Bharat"
-    },
-    {
-     "title": "उत्तराखंड में पेयजल व्यवस्था होगी मजबूत, विश्व बैंक ने 1600 करोड़ के प्रोग्राम पर जताई सहमति",
-     "link": "https://panchjanya.com/2026/12/25/504151/bharat/uttarakhand/uttarakhand-world-bank-1600-crore-water-supply-program/",
-     "source": "Panchjanya"
-    },
-    {
-     "title": "Uttarakhand Water Supply Project:1600 करोड़ के पेयजल कार्यक्रम के लिए विश्व बैंक से ऋण वार्ता सफल",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcF9DM09xWlRBVmZQb01nT25meDFJVnIwc1pOSmlmdVROMXhXMHQtR2lodlAtTV8wZkxpbDVNVzVSblRYOTdiaTU5WUNuVUxNa3oxbFIyRFlwZjJFY1I5OFVIcmMxVU9nM29SSUpCSk82dExKYUFSRzE0U051Nm1iUGdBMmFsVlczMHE3c01kT1dTcnF4NF9MaS1fX0xRWkk?oc=5",
-     "source": "The Bharat Now"
     }
    ],
    "model": "manual-review",
@@ -2768,6 +2720,55 @@
     "a": "परमाणु रक्षा विशेषज्ञ समिति"
    },
    "depth": "headlines"
+  },
+  {
+   "id": "0bb5abba41",
+   "date": "2026-12-23",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "UeWSP, पेयजल, विश्व बैंक",
+   "fact": "लगभग ₹1,600 करोड़ के प्रस्तावित उत्तराखंड एफिशिएंट वाटर सप्लाई प्रोग्राम (UeWSP) के लिए 23 दिसंबर 2026 को नई दिल्ली में विश्व बैंक के साथ ऋण वार्ता पूरी हुई।",
+   "details": [
+    {
+     "k": "विश्व बैंक का हिस्सा",
+     "v": "80 प्रतिशत, यानी लगभग ₹1,280 करोड़ का ऋण"
+    },
+    {
+     "k": "वार्ता में शामिल",
+     "v": "विश्व बैंक, भारत सरकार का आर्थिक कार्य विभाग (DEA) और उत्तराखंड सरकार"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "शहरी और ग्रामीण पेयजल सेवा सुधारना, पानी की बर्बादी घटाना और ऊर्जा की बचत"
+    },
+    {
+     "k": "ध्यान रखें",
+     "v": "अभी वार्ता पूरी हुई है, ऋण की अंतिम मंज़ूरी बाकी है"
+    },
+    {
+     "k": "याद रखें",
+     "v": "विश्व बैंक का मुख्यालय वॉशिंगटन डी.सी. में है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Uttarakhand Concludes Loan Negotiations With World Bank For Rs 1.6k Cr Drinking Water Programme",
+     "link": "https://www.etvbharat.com/en/state/uttarakhand-concludes-loan-negotiations-with-world-bank-for-drinking-water-programme-enn26122503601",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "उत्तराखंड में पेयजल व्यवस्था होगी मजबूत, विश्व बैंक ने 1600 करोड़ के प्रोग्राम पर जताई सहमति",
+     "link": "https://panchjanya.com/2026/12/25/504151/bharat/uttarakhand/uttarakhand-world-bank-1600-crore-water-supply-program/",
+     "source": "Panchjanya"
+    },
+    {
+     "title": "Uttarakhand Water Supply Project:1600 करोड़ के पेयजल कार्यक्रम के लिए विश्व बैंक से ऋण वार्ता सफल",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcF9DM09xWlRBVmZQb01nT25meDFJVnIwc1pOSmlmdVROMXhXMHQtR2lodlAtTV8wZkxpbDVNVzVSblRYOTdiaTU5WUNuVUxNa3oxbFIyRFlwZjJFY1I5OFVIcmMxVU9nM29SSUpCSk82dExKYUFSRzE0U051Nm1iUGdBMmFsVlczMHE3c01kT1dTcnF4NF9MaS1fX0xRWkk?oc=5",
+     "source": "The Bharat Now"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-25T18:36:51.828Z"
   },
   {
    "id": "bainibhuli23dec26",
@@ -19526,5 +19527,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-26T18:38:11.192Z"
+ "updated": "2026-12-26T22:17:18.717Z"
 }
