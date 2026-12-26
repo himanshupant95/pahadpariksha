@@ -689,3 +689,10 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - UKPSC: all six candidate-corner sections, homepage ticker and exam calendar read in the browser. Nothing newer than 24 Dec (Assistant Professor interview), all already on the site. Calendar PDF unchanged (1795763678.pdf).
 - UKSSSC bot bug: `SKIP` in `scripts/notice-lib.mjs` had a bare "फोटो", which also matched फोटोग्राफर and silently dropped the 17 Dec notice (Advt 74 document verification on 23 Dec). Now only photo galleries are skipped, and `fetch-notices.mjs` logs every skipped title. The missed notice was added by hand with the bot's own id, so the bot does not post it again.
 - Inner UKSSSC pages (recruitment, results, admit card, answer keys) hold nothing that the homepage lists miss. UKSSSC portal: adverts 84 to 87, dates unchanged.
+
+## 2026-12-26: UKPSC and UKSSSC crawl
+- Both sites, the UKSSSC portal and all candidate sections read in the browser. No new notice since 24 Dec; adverts 84 to 87, the UKPSC calendar and exam dates match the site.
+- Notices page cleaned through `notice-overrides.json`: finished interviews, verifications and typing tests hidden, dates added from the PDFs (Lecturer Hindi verification 29-30 Dec, Assistant Professor interview is only for two Chemistry petitioners). The PA High Court admit card now stays till its exam on 6 Jan (it would have dropped off on 2 Jan).
+- `src/lib/notices.ts`: a "(dd/mm/yyyy – dd/mm/yyyy)" window in a title now ends every notice, not only admit cards.
+- Rechecked as still not issued: syllabus for 84 and 85, SI physical date, RO/ARO 2026 advertisement.
+- When adding a notice by hand, open the PDF and set `until` or `examDate` at the same time.

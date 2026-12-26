@@ -26,6 +26,7 @@ export function withExpiry(raw: Notice): Notice | null {
   const win = n.title.match(/\(\d{2}\/\d{2}\/\d{4}\s*[–-]\s*(\d{2})\/(\d{2})\/(\d{4})\)/);
   if (n.category === 'प्रवेश पत्र') expires = o?.examDate ? endOfDayIST(o.examDate) : win ? endOfDayIST(`${win[3]}-${win[2]}-${win[1]}`) : new Date(Date.parse(n.firstSeen) + ADMIT_DEFAULT_DAYS * DAY).toISOString();
   else expires = new Date(Date.parse(n.firstSeen) + OTHER_DAYS * DAY).toISOString();
+  if (win && n.category !== 'प्रवेश पत्र') expires = earlier(expires, endOfDayIST(`${win[3]}-${win[2]}-${win[1]}`));
   if (o?.until) expires = earlier(expires, endOfDayIST(o.until));
   const last = lastDateIn(n.title);
   if (last && n.category !== 'प्रवेश पत्र') expires = earlier(expires, endOfDayIST(last));
