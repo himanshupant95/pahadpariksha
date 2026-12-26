@@ -1,0 +1,41 @@
+name: Scheduled channel message
+
+# One-off Telegram channel message at an exact time. Pushing a file in src/data/channel-scheduled/ starts it at once;
+# the jobs wait until its "at" time (GitHub cron runs hours late). To stop a message: cancel the run in the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ['src/data/channel-scheduled/*.json']
+
+permissions:
+  contents: read
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      file: ${{ steps.f.outputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        run: echo "file=$(ls src/data/channel-scheduled/*.json | sort | tail -1)" >> "$GITHUB_OUTPUT"
+  wait1:
+    needs: pick
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/channel-scheduled.mjs wait "${{ needs.pick.outputs.file }}"
+  post:
+    needs: [pick, wait1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@pahadpariksha' }}
+        run: node scripts/channel-scheduled.mjs post "${{ needs.pick.outputs.file }}"
