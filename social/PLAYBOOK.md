@@ -48,7 +48,8 @@ Avoid party politics and religious comparisons. Judge by shares and 3-second hol
 ```
 python3 social/tools/make_list_card.py social/lists/<slug>.json out
 ```
-Gives `out-reel.mp4` and `out-pin.png`. Copy `lists/upnaam-7.json`: exactly 7 rows of `[label, answer, small detail for the pin]`, plus title and one exam note.
+Gives `out-reel.mp4` and `out-pin.png`. Copy `lists/upnaam-7.json`: exactly 7 rows of `[label, answer, small detail for the pin]`, plus title and one exam note. Optional keys: `start` (0.4 = first question at once, use this), `reel_kicker`, `cta`.
+From the 26 Dec 2026 audit: open with a question as the title (78.5% swiped away in the first second), prefer jayanti/punyatithi and exam-week topics, and on Facebook post reels only.
 
 ## Creative format
 
