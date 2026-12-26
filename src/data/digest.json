@@ -2198,240 +2198,232 @@
  ],
  "points": [
   {
-   "id": "bd2b00ae5f",
+   "id": "purn26dec26",
    "date": "2026-12-26",
-   "fact": "माणा और बामणी गांव को देश का पहला सीवर नेटवर्क जोड़ा जाएगा",
-   "cat": "परियोजना/अवसंरचना",
+   "cat": "संस्कृति/धर्म",
    "imp": 3,
-   "tag": "सीवर नेटवर्क प्रथम गांव",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Chamoli News: सीवर नेटवर्क से जुड़ेंगे देश के प्रथम गांव माणा और बामणी",
-     "link": "https://www.amarujala.com/uttarakhand/chamoli/mana-and-bamni-the-country-first-villages-will-be-connected-to-the-sewer-network-chamoli-news-c-47-1-sdrn1002-122644-2026-12-26",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-26T18:37:27.818Z",
+   "tag": "पूर्णागिरि यात्रा अब सालभर",
+   "fact": "मुख्यमंत्री धामी ने 26 दिसंबर 2026 को टनकपुर (चंपावत) में माँ पूर्णागिरि शरदोत्सव-2026 के समापन पर कहा कि पूर्णागिरि यात्रा अब तीन महीने के मेले तक सीमित न रहकर सालभर चलेगी।",
    "details": [
     {
-     "k": "निर्देश देने वाला",
-     "v": "सीडीओ दीपक रामचंद्र शेट"
+     "k": "शरदोत्सव",
+     "v": "22 से 26 दिसंबर 2026, टनकपुर"
     },
     {
-     "k": "सीवर नेटवर्क लंबाई",
-     "v": "ज्योतिर्मठ में 83.11 किमी निर्माणाधीन"
+     "k": "मेले में श्रद्धालु",
+     "v": "तीन महीने में 30 लाख से ज़्यादा (मुख्यमंत्री के अनुसार)"
     },
     {
-     "k": "एसटीपी क्षमता",
-     "v": "ज्योतिर्मठ में 2.95 एमएलडी क्षमता वाला"
+     "k": "याद रखें",
+     "v": "पूर्णागिरि मंदिर चंपावत ज़िले में शारदा (काली) नदी के पास अन्नपूर्णा चोटी पर है"
     },
     {
-     "k": "संचालित एसटीपी संख्या",
-     "v": "जिले में वर्तमान में 17 एसटीपी"
-    },
-    {
-     "k": "कुल एसटीपी क्षमता",
-     "v": "जिला कुल 7.46 एमएलडी क्षमता वाला"
-    },
-    {
-     "k": "टैप किए नालों की संख्या",
-     "v": "28 नालों को टेप किया गया"
-    },
-    {
-     "k": "अपशिष्ट निस्तारण",
-     "v": "16,652 किग्रा अपशिष्ट निपटाया, आय 70,000 रुपये"
-    },
-    {
-     "k": "जिला",
-     "v": "चमोली, उत्तराखंड में स्थित",
-     "t": "g"
+     "k": "टनकपुर का महत्व",
+     "v": "कैलाश मानसरोवर यात्रा पिछले दो साल से टनकपुर होकर जा रही है"
     }
    ],
-   "sum": "मुख्य विकास अधिकारी दीपक रामचंद्र शेट ने चारधाम यात्रा से पहले माणा और बामणी गांवों को देश का पहला सीवर नेटवर्क जोड़ने के लिए सर्वेक्षण पूरा करने का निर्देश दिया।",
-   "quiz": {
-    "q": "देश का पहला सीवर नेटवर्क किस दो गांव को जोड़ा जाएगा?",
-    "a": "माणा और बामणी"
-   },
-   "depth": "article"
+   "refs": [
+    {
+     "title": "CM धामी माँ पूर्णागिरि शरदोत्सव के समापन समारोह में हुये शामिल",
+     "link": "https://www.24ghanteonline.com/story/CM-Dhami-attended-the-closing-ceremony-of-Maa-Purnagiri-Sharadotsav",
+     "source": "24 Ghante Online"
+    },
+    {
+     "title": "मां पूर्णागिरि शरदोत्सव का भव्य समापन, अब सालभर चलेगी पूर्णागिरि यात्रा",
+     "link": "https://newstrack.com/uttarakhand/pushkar-singh-dhami-announced-maa-purnagiri-yatra-continue-throughout-year-658122",
+     "source": "Newstrack"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-26T20:30:00.000Z"
   },
   {
-   "id": "e9e63e1bbc",
+   "id": "wint26dec26",
    "date": "2026-12-26",
-   "fact": "उत्तराखंड ने मंदिर नवीनीकरण, स्कूल और सौर परियोजनाओं के लिए 113.28 करोड़ रुपये मंजूर किए",
-   "cat": "अर्थव्यवस्था",
+   "cat": "संस्कृति/धर्म",
    "imp": 2,
-   "tag": "मंदिर नवीनीकरण 113.28 करोड़",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand Clears ₹113.28 Crore for Temple Upgrades, Schools and Solar Projects",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG1kbnQ0MjRDNzlmcjBqTW1OX203UjUyVjBNdGhPZWFDT3BaRkRtT2Y2TmEySVQ3bGhkNmQxY2UyVGFZN2FCRm9aWDRvbGxpVVRCVWJwUUwwamhKTXpsbFJ1aVpJUGtHb0llN08ycWFEd1NCbWcwWnpLS21OM0VISGY3RVhTbjYtSGFfT2ZVR2pseG95UGVVUnFjOGM4WlY3ekdVd3lrQXU?oc=5",
-     "source": "Indian Masterminds"
-    }
-   ],
-   "added": "2026-12-26T18:37:27.818Z",
+   "tag": "मसूरी विंटर लाइन कार्निवाल",
+   "fact": "मसूरी (देहरादून) में चार दिन का विंटर लाइन कार्निवाल 26 दिसंबर 2026 को शुरू हुआ। कैबिनेट मंत्री सुबोध उनियाल और गणेश जोशी ने इसका उद्घाटन किया।",
    "details": [
     {
-     "k": "स्वीकृति देने वाला",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+     "k": "कब तक",
+     "v": "26 से 29 दिसंबर 2026"
     },
     {
-     "k": "स्कूल योजना",
-     "v": "ड्रोन लैब और सैनिक कॉम्प्लेक्स की व्यवस्था"
+     "k": "उद्घाटन स्थल",
+     "v": "लाइब्रेरी चौक, मसूरी"
     },
     {
-     "k": "धामी सरकार",
-     "v": "पुष्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री",
-     "t": "g"
+     "k": "विंटर लाइन क्या है",
+     "v": "सर्दियों में सूर्यास्त के समय क्षितिज पर दिखने वाली रंगीन रेखा"
     }
    ],
-   "sum": "उत्तराखंड सरकार ने मंदिर नवीनीकरण, स्कूल विकास और सौर ऊर्जा परियोजनाओं के लिए कुल 113.28 करोड़ रुपये की मंजूरी दी।",
-   "quiz": {
-    "q": "उत्ताखंड ने किन क्षेत्रों के लिए 113.28 करोड़ रुपये मंजूर किए?",
-    "a": "मंदिर नवीनीकरण, स्कूल और सौर परियोजनाएं"
-   },
-   "depth": "headlines"
+   "refs": [
+    {
+     "title": "मसूरी: लोक संस्कृति और पर्यटन का संगम बनेगा विंटर लाइन कार्निवाल : सुबोध उनियाल",
+     "link": "https://www.amarujala.com/video/dehradun/video-mussoorie-winter-line-carnival-will-be-a-confluence-of-folk-culture-and-tourism-subodh-uniyal-2026-12-26",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "26-29 दिसंबर तक आयोजित होगा मसूरी विंटरलाइन कार्निवाल",
+     "link": "https://www.etvbharat.com/hi/state/mussoorie-winterline-carnival-controversy-meera-saklani-sdm-clash-uts26122400744",
+     "source": "ETV Bharat"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-26T20:30:00.000Z"
+  },
+  {
+   "id": "cens26dec26",
+   "date": "2026-12-26",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "जनगणना 2027, गणना की तारीखें",
+   "fact": "भारत के महारजिस्ट्रार एवं जनगणना आयुक्त मृत्युंजय कुमार नारायण ने 26 दिसंबर 2026 को देहरादून में उत्तराखंड के जनगणना 2027 के काम की समीक्षा की और ऋषिकेश के गणना ब्लॉकों का निरीक्षण किया।",
+   "details": [
+    {
+     "k": "जनसंख्या गणना",
+     "v": "1 दिसंबर 2026 से 4 जनवरी 2027 (हिमाच्छादित क्षेत्रों को छोड़कर)"
+    },
+    {
+     "k": "पुनरीक्षण दौर",
+     "v": "5 से 9 जनवरी 2027"
+    },
+    {
+     "k": "संदर्भ तिथि",
+     "v": "5 जनवरी 2027, रात 12 बजे। हिमाच्छादित क्षेत्रों के लिए 1 अक्टूबर 2026"
+    },
+    {
+     "k": "याद रखें",
+     "v": "जनगणना 2027 भारत की 16वीं जनगणना है"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Census commissioner reviews preparations for Census 2027 in Uttarakhand",
+     "link": "https://pioneeredge.in/census-commissioner-reviews-preparations-for-census-2027-in-uttarakhand/",
+     "source": "Pioneer Edge"
+    },
+    {
+     "title": "Census enumeration advanced in four poll-bound states (महारजिस्ट्रार की अधिसूचना)",
+     "link": "https://dailypioneer.com/news/census-enumeration-advanced-four-poll-bound-states",
+     "source": "The Pioneer"
+    }
+   ],
+   "model": "manual-review",
+   "added": "2026-12-26T20:30:00.000Z"
   },
   {
    "id": "4ec6352ba6",
    "date": "2026-12-25",
-   "fact": "दिल्ली-हरिद्वार एक्सप्रेसवे का 50 किमी नया भाग खुला, अभी टोल नहीं।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 3,
-   "tag": "दिल्ली-हरिद्वार एक्सप्रेसवे",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "हरिद्वार स्पर, दिल्ली-देहरादून कॉरिडोर",
+   "fact": "दिल्ली-देहरादून आर्थिक कॉरिडोर को हरिद्वार से जोड़ने वाले 50.70 किमी लंबे छह-लेन हरिद्वार स्पर पर 25 दिसंबर 2026 से ट्रायल के तौर पर वाहन चलने शुरू हुए।",
+   "details": [
+    {
+     "k": "कहाँ से कहाँ",
+     "v": "हलगोया (सहारनपुर, उत्तर प्रदेश) से भदेड़ी राजपूताना (उत्तराखंड), जहाँ यह पुराने NH-58 से मिलता है"
+    },
+    {
+     "k": "लागत",
+     "v": "लगभग ₹1,500 करोड़"
+    },
+    {
+     "k": "दूरी का बँटवारा",
+     "v": "लगभग 31 किमी उत्तराखंड में और 19 किमी उत्तर प्रदेश में"
+    },
+    {
+     "k": "असर",
+     "v": "दिल्ली से हरिद्वार लगभग ढाई घंटे में"
+    },
+    {
+     "k": "ध्यान रखें",
+     "v": "अभी ट्रायल है, औपचारिक उद्घाटन बाकी है। ट्रायल में टोल नहीं लिया जा रहा"
+    }
+   ],
    "refs": [
+    {
+     "title": "Delhi to Haridwar in just 2.5 hours, new 50.7-km expressway link opens for trials tomorrow (PIB देहरादून के हवाले से)",
+     "link": "https://www.indiatvnews.com/business/news/delhi-to-haridwar-in-just-2-5-hours-new-50-7-km-expressway-link-opens-for-trials-tomorrow-2026-12-24-1062738",
+     "source": "India TV"
+    },
+    {
+     "title": "Delhi To Haridwar In 2.5 Hrs As New Six-Lane Spur Begins Trials",
+     "link": "https://www.thedailyjagran.com/india/news/delhi-to-haridwar-in-2-5-hrs-as-new-six-lane-spur-begins-trials-ahead-of-ardh-kumbh-2027-check-route-connectivity-10341286",
+     "source": "The Daily Jagran"
+    },
     {
      "title": "दिल्ली टू हरिद्वार सिर्फ 2.5 घंटे में; 50 KM का नया एक्सप्रेसवे खुला, अभी टोल नहीं देना होगा",
      "link": "https://www.livehindustan.com/ncr/delhi-haridwar-expressway-just-150-minutes-50-km-expressway-opens-no-toll-for-now-201798189083232.html",
      "source": "Live Hindustan"
     }
    ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "हाईवे लंबाई",
-     "v": "हरिद्वार स्पर की कुल लंबाई 50.70 किलोमीटर है"
-    },
-    {
-     "k": "राज्य विभाजन",
-     "v": "हाईवे का 19 किलोमीटर उत्तर प्रदेश में और 31 किलोमीटर उत्तराखंड में स्थित है"
-    },
-    {
-     "k": "जुड़ाव बिंदु",
-     "v": "यह हलगोया (उ.प्र.) से कट कर भदेरि राजपूताना (उ.ख.) पर राष्ट्रीय हाईवे‑58 से जुड़ता है"
-    },
-    {
-     "k": "टोल स्थिति",
-     "v": "वर्तमान में इस पर टोल नहीं लिया जा रहा है, जनवरी में पीएम मोदी के उद्घाटन के बाद टोल शुरू होगा"
-    },
-    {
-     "k": "यात्रा समय",
-     "v": "दिल्ली‑हरिद्वार की दूरी अब लगभग 150 मिनट यानी ढाई घंटे में तय होगी"
-    },
-    {
-     "k": "ट्रायल रन तिथि",
-     "v": "25 दिसंबर से इस रूट पर ट्रायल रन शुरू हो गया है"
-    }
-   ],
-   "sum": "दिल्ली‑हरिद्वार को जोड़ने वाला 50 किमी लंबा छह‑लेन हरिद्वार स्पर आज से खुला, अभी टोल नहीं है, जिससे यात्रा समय चार‑पाँच घंटे से घटकर ढाई घंटे हो जाएगा।",
-   "quiz": {
-    "q": "हरिद्वार स्पर की कुल लंबाई कितनी है?",
-    "a": "50.70 किलोमीटर"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "0aed2a48ff",
-   "date": "2026-12-25",
-   "fact": "पीएम पोषण योजना के तहत उत्तराखंड में भोजनमाताओं का मासिक मानदेय ₹1,000 बढ़ाया गया।",
-   "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "पीएम पोषण मानदेय वृद्धि",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "PM Poshan Scheme: उत्तराखंड की भोजनमाताओं को धामी सरकार की सौगात, ₹1,000 बढ़ाया मासिक मानदेय",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWEpGNHhVbkVZNHZobDh3WDkyZVRNX0JlNndjOVBXZnRxN1hvTUZDTTRJUWlUVmlaSFJ4bDhJajFnbEZhOXJzVTR4anVNLXdyYTNVUExRMkdlRkZ5X3VaMFRoUWZZUVpmcGxVcC1YTXN4NTBqcThndjhIelBaMTk5ZUtBTlI2ZVp0d2xzaXpBdDhNdUhxZFRndWlLbGZSaVJRcDFBbTBvSDlGeXJ0UVV1ckF1djZHZ29PMGxaS1haeVJhSS1WSUZwSFpCTC1CNVJaaUQ5SHBTVXlPN1lldGFiVUlKX0p6SFp2U0ZfQUNySUMzMlMwaGN1Zms3NVRLWGZvTFFrTXd2M1ZDYnds0gGSAkFVX3lxTE9oclRMTTB0bTQwYXFyRm8weWxud0tfYkZwM2lIMlRqYTBsVXYybEZFTGVRYXhIa3lkOElrVlNJMXhHZURRcTRIN1NGSXRVYURWZm9oZjFhV2VIMDdwd1YtZE1odWFXNFJqeVlyYWxfVmIxbGFtR0p1N051WjVFd1hqcU9rRTFLdm1vcF8tOFQzUlVqalNfSmp4YzdLTmF4bWEwLUVoWXY2UzRPQUl5SFZTNi05Z1pvRkhrUW1tRmNUVENJN0E3Y2twOGdDcC10WHZIaG5td3JTUGVQTk0yTkEzdi1MbzNqNWFKS3pzQXpvZ2E2MzR1STF5bTFtOFNVMldlMHBkS0xzUWw1QWxwOHVMYlE?oc=5",
-     "source": "Asianet News Hindi"
-    },
-    {
-     "title": "Uttarakhand News: मेहनत और समर्पण का मिला सम्मान, मानदेय वृद्धि पर आंगनबाड़ी बहनों ने जताया आभार | News...",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcm5kczZrQ2VfZzZ4VWdFVUxHczdkeUxoMm5NTUxMNWo2a1NQbml1VHEwcXU3b2FZWlBkNFp1b1lRXzMwcnZld3R1eW1BQUZ0WV95TkJPUXFDNGZzUlNhNW1XMldjU25WdnhjeG8welphSW85cUFTdC1SNDNLNThuaEk3blBNN3Y4Tkh2RVM4TzdESVFxV2VaZGoyT0RMRDJ50gGmAUFVX3lxTE5fUWxDRkdBazFoUXBmN3NfTUZ0M3BKVHR1NWoteTFzUmRGaW91ZHoyZW9Ud01GcmozNHhqb3hLTjh5c3BlMW1zUXh1RkNjLUFocjNHSGQ3eUdDMVQ0ejhmUUxtaWdrZXBaVTlFUER5d1VKSFBFN0pWdXpMQnpPT3FOdlF1eUFyZi1UZ0J2Yk0xa0tvMkVGVEw0NVFPd2xqMEUxU0dYQ0E?oc=5",
-     "source": "Newstrack"
-    }
-   ],
-   "added": "2026-12-26T18:36:18.737Z",
-   "details": [
-    {
-     "k": "पहला मानदेय",
-     "v": "₹3,000 प्रति माह"
-    },
-    {
-     "k": "घोषणा",
-     "v": "मुख्यमंत्री धामी ने घोषणा की"
-    },
-    {
-     "k": "स्थापना वर्ष",
-     "v": "2018 में शुरू हुई",
-     "t": "g"
-    },
-    {
-     "k": "प्रमुख उद्देश्य",
-     "v": "बच्चों व माताओं के पोषण में सुधार",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड में पीएम पोषण योजना के तहत भोजनमाताओं का मासिक मानदेय एक हजार रुपये बढ़ाकर चार हजार किया गया, जिससे उनका आर्थिक सम्मान बढ़ेगा।",
-   "depth": "headlines"
+   "model": "manual-review",
+   "added": "2026-12-25T18:36:51.828Z"
   },
   {
    "id": "0bb5abba41",
-   "date": "2026-12-25",
-   "fact": "1600 करोड़ के पेयजल कार्यक्रम के लिए विश्व बैंक से ऋण वार्ता सफल हुई।",
+   "date": "2026-12-23",
    "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "पेयजल विश्व बैंक",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "imp": 3,
+   "tag": "UeWSP, पेयजल, विश्व बैंक",
+   "fact": "लगभग ₹1,600 करोड़ के प्रस्तावित उत्तराखंड एफिशिएंट वाटर सप्लाई प्रोग्राम (UeWSP) के लिए 23 दिसंबर 2026 को नई दिल्ली में विश्व बैंक के साथ ऋण वार्ता पूरी हुई।",
+   "details": [
+    {
+     "k": "विश्व बैंक का हिस्सा",
+     "v": "80 प्रतिशत, यानी लगभग ₹1,280 करोड़ का ऋण"
+    },
+    {
+     "k": "वार्ता में शामिल",
+     "v": "विश्व बैंक, भारत सरकार का आर्थिक कार्य विभाग (DEA) और उत्तराखंड सरकार"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "शहरी और ग्रामीण पेयजल सेवा सुधारना, पानी की बर्बादी घटाना और ऊर्जा की बचत"
+    },
+    {
+     "k": "ध्यान रखें",
+     "v": "अभी वार्ता पूरी हुई है, ऋण की अंतिम मंज़ूरी बाकी है"
+    },
+    {
+     "k": "याद रखें",
+     "v": "विश्व बैंक का मुख्यालय वॉशिंगटन डी.सी. में है"
+    }
+   ],
    "refs": [
+    {
+     "title": "Uttarakhand Concludes Loan Negotiations With World Bank For Rs 1.6k Cr Drinking Water Programme",
+     "link": "https://www.etvbharat.com/en/state/uttarakhand-concludes-loan-negotiations-with-world-bank-for-drinking-water-programme-enn26122503601",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "उत्तराखंड में पेयजल व्यवस्था होगी मजबूत, विश्व बैंक ने 1600 करोड़ के प्रोग्राम पर जताई सहमति",
+     "link": "https://panchjanya.com/2026/12/25/504151/bharat/uttarakhand/uttarakhand-world-bank-1600-crore-water-supply-program/",
+     "source": "Panchjanya"
+    },
     {
      "title": "Uttarakhand Water Supply Project:1600 करोड़ के पेयजल कार्यक्रम के लिए विश्व बैंक से ऋण वार्ता सफल",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcF9DM09xWlRBVmZQb01nT25meDFJVnIwc1pOSmlmdVROMXhXMHQtR2lodlAtTV8wZkxpbDVNVzVSblRYOTdiaTU5WUNuVUxNa3oxbFIyRFlwZjJFY1I5OFVIcmMxVU9nM29SSUpCSk82dExKYUFSRzE0U051Nm1iUGdBMmFsVlczMHE3c01kT1dTcnF4NF9MaS1fX0xRWkk?oc=5",
      "source": "The Bharat Now"
     }
    ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "ऋण राशि",
-     "v": "1,600 करोड़ रुपये"
-    },
-    {
-     "k": "World Bank स्थापना",
-     "v": "World Bank 1944 में स्थापित हुआ",
-     "t": "g"
-    },
-    {
-     "k": "मुख्यालय",
-     "v": "World Bank का मुख्यालय वाशिंगटन डी.सी. में है",
-     "t": "g"
-    }
-   ],
-   "quiz": {
-    "q": "उत्तराखंड के पेयजल कार्यक्रम के लिए विश्व बैंक ने कितना ऋण प्रदान करने पर सहमति जताई?",
-    "a": "1,600 करोड़ रुपये"
-   },
-   "depth": "headlines"
+   "model": "manual-review",
+   "added": "2026-12-25T18:36:51.828Z"
   },
   {
    "id": "617fc3a150",
    "date": "2026-12-25",
-   "fact": "रुद्रपुर की निशानेबाज प्रगति ने भोपाल में दो पदक जीते।",
    "cat": "खेल",
    "imp": 2,
-   "tag": "रुद्रपुर पदक",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "प्रगति डांगी, निशानेबाज़ी",
+   "fact": "रुद्रपुर (ऊधम सिंह नगर) की निशानेबाज़ प्रगति डांगी ने भोपाल में हुई 69वीं राष्ट्रीय शूटिंग चैंपियनशिप में 50 मीटर पिस्टल के जूनियर वर्ग में दो पदक जीते।",
+   "details": [
+    {
+     "k": "पदक",
+     "v": "टीम स्पर्धा में रजत और व्यक्तिगत स्पर्धा में कांस्य"
+    }
+   ],
    "refs": [
     {
      "title": "Udham Singh Nagar News: रुद्रपुर की निशानेबाज प्रगति ने भोपाल में जीते दो पदक",
@@ -2439,202 +2431,43 @@
      "source": "Amar Ujala"
     }
    ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "प्रतियोगिता",
-     "v": "प्रगति ने भोपाल में 69वीं राष्ट्रीय शूटिंग चैंपियनशिप में भाग लिया"
-    },
-    {
-     "k": "जिते पदक",
-     "v": "उसने 50 मीटर पिस्टल जूनियर टीम में रजत और व्यक्तिगत में कांस्य पदक जीते"
-    },
-    {
-     "k": "शिक्षा",
-     "v": "वह मानव रचना यूनिवर्सिटी, फरीदाबाद में बीबीए द्वितीय वर्ष की छात्रा है"
-    },
-    {
-     "k": "पिता का पद",
-     "v": "उसके पिता भरत सिंह डांगी रुद्रपुर सिंचाई विभाग के अधिशासी अभियंता हैं"
-    },
-    {
-     "k": "स्थान",
-     "v": "रुद्रपुर उत्तराखंड के उदयमान नगर जिले में स्थित है",
-     "t": "g"
-    }
-   ],
-   "sum": "रुद्रपुर की निशानेबाज प्रगति डांगी ने भोपाल में आयोजित 69वीं राष्ट्रीय शूटिंग चैंपियनशिप में 50 मीटर पिस्टल जूनियर टीम स्पर्धा में रजत और व्यक्तिगत स्पर्धा में कांस्य पदक जीते।",
-   "quiz": {
-    "q": "प्रगति डांगी ने 69वीं राष्ट्रीय शूटिंग चैंपियनशिप में कौन‑से दो पदक जीते?",
-    "a": "रजत और कांस्य"
-   },
-   "depth": "article"
+   "model": "manual-review",
+   "added": "2026-12-25T18:36:51.828Z"
   },
   {
    "id": "8be212d32f",
    "date": "2026-12-25",
-   "fact": "हरिद्वार कुंभ में वन्यजीव घुसपैठ रोकने के लिए AI, थर्मल ड्रोन और 150 गज मित्र तैनात किए जाएंगे।",
    "cat": "पर्यावरण",
    "imp": 2,
-   "tag": "कुंभ वन्यजीव रोकथाम",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "हरिद्वार कुंभ 2027, गज मित्र",
+   "fact": "हरिद्वार कुंभ 2027 में हाथी, गुलदार और दूसरे वन्यजीवों को मेला क्षेत्र से दूर रखने के लिए वन विभाग AI आधारित निगरानी, 3 थर्मल ड्रोन टीमें और 150 गज मित्र लगाएगा।",
+   "details": [
+    {
+     "k": "निगरानी का ढाँचा",
+     "v": "5 ज़ोन, 9 सब-ज़ोन और 32 सेक्टर"
+    },
+    {
+     "k": "कर्मी",
+     "v": "वन विभाग के 94 अधिकारी-कर्मचारी और 150 गज मित्र"
+    },
+    {
+     "k": "हाथी रोकने के उपाय",
+     "v": "देवपुरा में 7.5 किमी और श्यामपुर रेंज में 4 किमी लटकती सोलर बाड़, साथ में हाथी रोधी खाई"
+    },
+    {
+     "k": "याद रखें",
+     "v": "राजाजी टाइगर रिज़र्व देहरादून, हरिद्वार और पौड़ी गढ़वाल ज़िलों में है"
+    }
+   ],
    "refs": [
     {
-     "title": "हरिद्वार कुंभ में वन्यजीवों की घुसपैठ रोकने के लिए वन विभाग का प्लान, AI, थर्मल ड्रोन और 150 'गज मित्र' रखेंगे नजर",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZV9xaUtTMDEtX3VKQmpVenI3Zk5uWXh1SWsxbXdFellKdkpEN2ZzQmQyTVdMT3ZXOUE1a2dsdzgtRlZXN1RZVTA1MC1EQzJYaVAyVFVRZG01NkpTY0lBOW9Nb3MyT3NXWGNrNFJpdkRha1pkaXp5c211czRaNXlUanlyb3o5NEpmcW9HMU5zdTllN0dJWExsUEx1X3VCOXhJbC1ZckJ4cVQ4cnpQNGViaWdzaEtJU0xpU0lkTWhZejRRSG1SZHlQR9IBzgFBVV95cUxOOHFrMjhfSWJGNkJtUXBCYlR4WlFoeXFyQjJUWHI0eXF2WTdIalUyenk1b2p0X1hVMkRIR25uR2JhM2ZXRkR2ZnZSX3pwTUdadUNrZUwwdlczTU5obElfSkRRSXdKT3VsLXMyakpxaHZ1RF9IU3o3VlQ0aWVlM1pxWU9zXy1RaUN5YThncFJKcWszMFFEOXJpRjBydFptM2Q4NXR5TUVNbWJWeHFTQWV2S2VtUVRJNWZjckdxNnphbjZYWjBEMnBOMEFoT29zUQ?oc=5",
+     "title": "हरिद्वार कुंभ में वन्यजीवों की घुसपैठ रोकने के लिए वन विभाग का प्लान",
+     "link": "https://www.etvbharat.com/hi/state/forest-department-plan-to-prevent-wildlife-intrusion-during-haridwar-kumbh-2027-uts26122505559",
      "source": "ETV Bharat"
     }
    ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "सोलर फेंसिंग",
-     "v": "6 किमी लंबी"
-    },
-    {
-     "k": "कैद पशु",
-     "v": "राजाजी रिज़र्व में हाथी और गुलदार"
-    },
-    {
-     "k": "कुंभ अंतराल",
-     "v": "हरिद्वार कुंभ हर 12 साल में आयोजित होता है",
-     "t": "g"
-    },
-    {
-     "k": "राजाजी स्थान",
-     "v": "पिथौरागढ़ जिले में स्थित राजाजी टाइगर रिज़र्व",
-     "t": "g"
-    }
-   ],
-   "sum": "हरिद्वार कुंभ में वन्यजीव घुसपैठ रोकने के लिये वन विभाग ने AI, थर्मल ड्रोन और 150 गज मित्र तथा 6 किमी सोलर फेंसिंग का उपयोग करने का योजना बनाया।",
-   "quiz": {
-    "q": "हरिद्वार कुंभ में वन्यजीव रोकथाम के लिये कितने गज मित्र तैनात किए जाएंगे?",
-    "a": "150"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "e865ff31f2",
-   "date": "2026-12-25",
-   "fact": "कुंभ मेले में तीसरा थाना बैरागी का उद्घाटन हुआ।",
-   "cat": "प्रशासन",
-   "imp": 2,
-   "tag": "बैरागी थाना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Haridwar News: कुंभ मेले के तीसरे थाने बैरागी का उद्घाटन",
-     "link": "https://www.amarujala.com/uttarakhand/haridwar/inauguration-of-the-third-police-station-bairagi-at-the-kumbh-mela-haridwar-news-c-35-1-sdrn1005-158306-2026-12-25",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "उद्घाटनकर्ता",
-     "v": "एएसपी कुंभ राजेश भट्ट ने रिबन काटा"
-    },
-    {
-     "k": "मुख्य जिम्मेदारी",
-     "v": "अखाड़ों, पार्किंग, होल्डिंग एरिया की सुरक्षा"
-    },
-    {
-     "k": "उपस्थित अधिकारी",
-     "v": "सीओ प्रदीप पंत, सीओ वेदप्रकाश भट्ट, सीएफओ वंश बहादुर यादव, सीओ शिशुपाल सिंह नेगी, थाना प्रभारी निरीक्षक देवेंद्र सिंह रावत"
-    },
-    {
-     "k": "बैरागी घाट",
-     "v": "बैरागी कुंभ मेले का मुख्य घाट है जहाँ कई श्रद्धालु स्नान करते हैं",
-     "t": "g"
-    },
-    {
-     "k": "कुंभ मेला चक्र",
-     "v": "कुंभ मेला हर 12 वर्ष में चार बार गंगा, यमुना, सरस्वती, गोदावरी नदियों पर आयोजित होता है",
-     "t": "g"
-    }
-   ],
-   "sum": "कुंभ मेले के बैरागी क्षेत्र में तीसरा पुलिस थाना एएसपी राजेश भट्ट ने रिबन काट कर आधिकारिक तौर पर खोला, जिससे अखाड़ों, पार्किंग और होल्डिंग एरिया की सुरक्षा सुनिश्चित होगी।",
-   "quiz": {
-    "q": "कुंभ मेले में बैरागी थाने का उद्घाटन किस अधिकारी ने किया?",
-    "a": "एएसपी कुंभ राजेश भट्ट"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "3b594843c7",
-   "date": "2026-12-25",
-   "fact": "बागेश्वर में 1.07 करोड़ लागत वाला प्राथमिक विद्यालय कपकोट भवन का लोकार्पण हुआ।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "कपकोट विद्यालय",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Bageshwar News: 1.07 करोड़ से बने प्राथमिक विद्यालय कपकोट के भवन का हुआ लोकार्पण",
-     "link": "https://www.amarujala.com/uttarakhand/bageshwar/building-of-the-primary-school-in-kapkot-constructed-at-a-cost-of-107-crore-inaugurated-bageshwar-news-c-231-1-bgs1001-130240-2026-12-25",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "लोकार्पणकर्ता",
-     "v": "विधायक सुरेश गढ़िया ने प्रमुख रूप से लोकार्पण किया"
-    },
-    {
-     "k": "उपस्थित अधिकारी",
-     "v": "बलवंत सिंह भौर्याल, भावना शाही, गीता ऐठानी, प्रधानाध्यापक मंजू गढ़िया, केडी शर्मा, प्रबंधक तारा कपकोटी, सभासद गजेंद्र कपकोटी"
-    },
-    {
-     "k": "सरयू नदी",
-     "v": "बागेश्वर जिले से सरयू नदी बहती है",
-     "t": "g"
-    }
-   ],
-   "sum": "बागेश्वर के कपकोट में 1.07 करोड़ रुपये की लागत वाला नया प्राथमिक विद्यालय भवन विधायक सुरेश गढ़िया ने लोकार्पण किया, जिससे अधिक बच्चों को आधुनिक शिक्षा मिल सकेगी।",
-   "quiz": {
-    "q": "कपकोट प्राथमिक विद्यालय के नए भवन की लागत कितनी थी?",
-    "a": "1.07 करोड़ रुपये"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "1bae23dcbd",
-   "date": "2026-12-25",
-   "fact": "डाक विभाग की फ्रैंचाइजी योजना 2.0 के तहत नैनीताल मंडल में 8 जनवरी तक आवेदन खुलेगा।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "डाक फ्रैंचाइजी 2.0",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Postal Departments Franchise Scheme-2 डाक विभाग की फ्रैंचाइजी योजना 2.0 से देशभर में स्वरोजगार का अवसर, नैनीताल मंडल में 8 जनवरी तक आवेदन | Navin Samachar | 1 New Positive | Postal Department’s Franchise Scheme 2.0",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ILTdWR1YzdjltZmR3NENsZTlzbzV2cWFPdjNYQzRGZlJrdDFrZzRTcE9MX3F5bXJYWGlUNEROSWJPX1FHaXhtdV9JOC1jb1pOZXhEV3ZpMmlWb1oyamtEYnNGcE9QekU1RkRaQzM0UEs5Y1AwTW1KUm5jSGE?oc=5",
-     "source": "Navin Samachar"
-    }
-   ],
-   "added": "2026-12-25T18:36:51.828Z",
-   "details": [
-    {
-     "k": "लागत सीमा",
-     "v": "फ्रैंचाइजी खोलने की लागत 5 हजार से 15 हजार रुपये के बीच है"
-    },
-    {
-     "k": "योजना का उद्देश्य",
-     "v": "योजना स्वरोजगार का अवसर प्रदान करती है"
-    },
-    {
-     "k": "विभाग का नियंत्रण",
-     "v": "डाक विभाग भारत सरकार के संचार मंत्रालय के अधीन कार्य करता है",
-     "t": "g"
-    }
-   ],
-   "sum": "डाक विभाग की फ्रैंचाइजी योजना 2.0 के तहत नैनीताल मंडल में पोस्ट ऑफिस फ्रैंचाइजी के लिए आवेदन 8 जनवरी तक खुलेगा जिससे स्वरोजगार का अवसर मिलेगा।",
-   "quiz": {
-    "q": "डाक विभाग की फ्रैंचाइजी योजना 2.0 में नैनीताल मंडल में आवेदन की अंतिम तिथि कब है?",
-    "a": "8 जनवरी"
-   },
-   "depth": "headlines"
+   "model": "manual-review",
+   "added": "2026-12-25T18:36:51.828Z"
   },
   {
    "id": "18da249331",
@@ -4807,6 +4640,11 @@
      "title": "धामी कैबिनेट बैठक में लिए गए कई अहम फैसले, पढें एक नजर में",
      "link": "https://mukhyadhara.in/many-important-decisions-taken-in-dhami-cabinet-meeting/",
      "source": "Mukhyadhara"
+    },
+    {
+     "title": "उत्तराखंड में सरकारी स्कूलों की भोजनमाताओं के लिए खुशखबरी, दिसंबर से मिलेगा बढ़ा हुआ मानदेय",
+     "link": "https://devbhoomidarshan17.com/uttarakhand-news-today-bhojan-mata-salary-receive-increased-honorarium-december-2026/",
+     "source": "Devbhoomi Darshan 17"
     }
    ],
    "added": "2026-12-15T21:00:00.000Z",
@@ -4834,6 +4672,10 @@
     {
      "k": "मंगल दल",
      "v": "हर युवक मंगल दल और महिला मंगल दल को एकमुश्त ₹10,000"
+    },
+    {
+     "k": "भोजनमाताओं का शासनादेश",
+     "v": "21 दिसंबर 2026 को जारी, बढ़ा मानदेय 1 दिसंबर 2026 से लागू"
     }
    ],
    "sum": "15 दिसंबर की कैबिनेट बैठक में शिक्षा, पुलिस, शहरी निकाय और सैनिक कल्याण से जुड़े कर्मियों का मानदेय बढ़ाया गया।",
