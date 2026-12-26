@@ -210,7 +210,6 @@
   "b3986d714807",
   "a929273cb904",
   "0a92f828ddac",
-  "6f1b44f10221",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -2159,9 +2158,141 @@
   "f5f5b8db6035",
   "9059539cef66",
   "90001c0ee406",
-  "3ca3653656bf"
+  "3ca3653656bf",
+  "737e88f23255",
+  "7ce5b163b671",
+  "67f9287aaeda",
+  "dfc9aa6c4b6a",
+  "eab045a57507",
+  "7650bb2ffa1c",
+  "e99bfb5a5c02",
+  "2d9a069178ab",
+  "2f6ce53fedbc",
+  "8bd1e0b43107",
+  "809dfa5c2e2c",
+  "094dda7f07bb",
+  "aaca1675c160",
+  "1f2c1eaa9ce6",
+  "13d6d6d42963",
+  "e58e96c57185",
+  "c95fe2de13b9",
+  "ddfd60302e9b",
+  "06aebedff34e",
+  "d62897b4e2f2",
+  "d96a8454d240",
+  "4211e3ee6f69",
+  "d8d81452ce16",
+  "a7f34bad8e81",
+  "2a67d74126f7",
+  "1615601c5199",
+  "7b1c7ac481a4",
+  "c97eb939f7b0",
+  "181cfa6aa4b3",
+  "d2b0f01c82f9",
+  "d68f04e0ee26",
+  "0c048917a6a4",
+  "381e070fa25f",
+  "a2ea5dca2f33",
+  "0a8573dcf1d2",
+  "cd7f0a29d4e8"
  ],
  "points": [
+  {
+   "id": "bd2b00ae5f",
+   "date": "2026-12-26",
+   "fact": "माणा और बामणी गांव को देश का पहला सीवर नेटवर्क जोड़ा जाएगा",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "सीवर नेटवर्क प्रथम गांव",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Chamoli News: सीवर नेटवर्क से जुड़ेंगे देश के प्रथम गांव माणा और बामणी",
+     "link": "https://www.amarujala.com/uttarakhand/chamoli/mana-and-bamni-the-country-first-villages-will-be-connected-to-the-sewer-network-chamoli-news-c-47-1-sdrn1002-122644-2026-12-26",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-26T18:37:27.818Z",
+   "details": [
+    {
+     "k": "निर्देश देने वाला",
+     "v": "सीडीओ दीपक रामचंद्र शेट"
+    },
+    {
+     "k": "सीवर नेटवर्क लंबाई",
+     "v": "ज्योतिर्मठ में 83.11 किमी निर्माणाधीन"
+    },
+    {
+     "k": "एसटीपी क्षमता",
+     "v": "ज्योतिर्मठ में 2.95 एमएलडी क्षमता वाला"
+    },
+    {
+     "k": "संचालित एसटीपी संख्या",
+     "v": "जिले में वर्तमान में 17 एसटीपी"
+    },
+    {
+     "k": "कुल एसटीपी क्षमता",
+     "v": "जिला कुल 7.46 एमएलडी क्षमता वाला"
+    },
+    {
+     "k": "टैप किए नालों की संख्या",
+     "v": "28 नालों को टेप किया गया"
+    },
+    {
+     "k": "अपशिष्ट निस्तारण",
+     "v": "16,652 किग्रा अपशिष्ट निपटाया, आय 70,000 रुपये"
+    },
+    {
+     "k": "जिला",
+     "v": "चमोली, उत्तराखंड में स्थित",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्य विकास अधिकारी दीपक रामचंद्र शेट ने चारधाम यात्रा से पहले माणा और बामणी गांवों को देश का पहला सीवर नेटवर्क जोड़ने के लिए सर्वेक्षण पूरा करने का निर्देश दिया।",
+   "quiz": {
+    "q": "देश का पहला सीवर नेटवर्क किस दो गांव को जोड़ा जाएगा?",
+    "a": "माणा और बामणी"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "e9e63e1bbc",
+   "date": "2026-12-26",
+   "fact": "उत्तराखंड ने मंदिर नवीनीकरण, स्कूल और सौर परियोजनाओं के लिए 113.28 करोड़ रुपये मंजूर किए",
+   "cat": "अर्थव्यवस्था",
+   "imp": 2,
+   "tag": "मंदिर नवीनीकरण 113.28 करोड़",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Clears ₹113.28 Crore for Temple Upgrades, Schools and Solar Projects",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG1kbnQ0MjRDNzlmcjBqTW1OX203UjUyVjBNdGhPZWFDT3BaRkRtT2Y2TmEySVQ3bGhkNmQxY2UyVGFZN2FCRm9aWDRvbGxpVVRCVWJwUUwwamhKTXpsbFJ1aVpJUGtHb0llN08ycWFEd1NCbWcwWnpLS21OM0VISGY3RVhTbjYtSGFfT2ZVR2pseG95UGVVUnFjOGM4WlY3ekdVd3lrQXU?oc=5",
+     "source": "Indian Masterminds"
+    }
+   ],
+   "added": "2026-12-26T18:37:27.818Z",
+   "details": [
+    {
+     "k": "स्वीकृति देने वाला",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "स्कूल योजना",
+     "v": "ड्रोन लैब और सैनिक कॉम्प्लेक्स की व्यवस्था"
+    },
+    {
+     "k": "धामी सरकार",
+     "v": "पुष्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड सरकार ने मंदिर नवीनीकरण, स्कूल विकास और सौर ऊर्जा परियोजनाओं के लिए कुल 113.28 करोड़ रुपये की मंजूरी दी।",
+   "quiz": {
+    "q": "उत्ताखंड ने किन क्षेत्रों के लिए 113.28 करोड़ रुपये मंजूर किए?",
+    "a": "मंदिर नवीनीकरण, स्कूल और सौर परियोजनाएं"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "4ec6352ba6",
    "date": "2026-12-25",
@@ -2210,6 +2341,50 @@
     "a": "50.70 किलोमीटर"
    },
    "depth": "article"
+  },
+  {
+   "id": "0aed2a48ff",
+   "date": "2026-12-25",
+   "fact": "पीएम पोषण योजना के तहत उत्तराखंड में भोजनमाताओं का मासिक मानदेय ₹1,000 बढ़ाया गया।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "पीएम पोषण मानदेय वृद्धि",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "PM Poshan Scheme: उत्तराखंड की भोजनमाताओं को धामी सरकार की सौगात, ₹1,000 बढ़ाया मासिक मानदेय",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWEpGNHhVbkVZNHZobDh3WDkyZVRNX0JlNndjOVBXZnRxN1hvTUZDTTRJUWlUVmlaSFJ4bDhJajFnbEZhOXJzVTR4anVNLXdyYTNVUExRMkdlRkZ5X3VaMFRoUWZZUVpmcGxVcC1YTXN4NTBqcThndjhIelBaMTk5ZUtBTlI2ZVp0d2xzaXpBdDhNdUhxZFRndWlLbGZSaVJRcDFBbTBvSDlGeXJ0UVV1ckF1djZHZ29PMGxaS1haeVJhSS1WSUZwSFpCTC1CNVJaaUQ5SHBTVXlPN1lldGFiVUlKX0p6SFp2U0ZfQUNySUMzMlMwaGN1Zms3NVRLWGZvTFFrTXd2M1ZDYnds0gGSAkFVX3lxTE9oclRMTTB0bTQwYXFyRm8weWxud0tfYkZwM2lIMlRqYTBsVXYybEZFTGVRYXhIa3lkOElrVlNJMXhHZURRcTRIN1NGSXRVYURWZm9oZjFhV2VIMDdwd1YtZE1odWFXNFJqeVlyYWxfVmIxbGFtR0p1N051WjVFd1hqcU9rRTFLdm1vcF8tOFQzUlVqalNfSmp4YzdLTmF4bWEwLUVoWXY2UzRPQUl5SFZTNi05Z1pvRkhrUW1tRmNUVENJN0E3Y2twOGdDcC10WHZIaG5td3JTUGVQTk0yTkEzdi1MbzNqNWFKS3pzQXpvZ2E2MzR1STF5bTFtOFNVMldlMHBkS0xzUWw1QWxwOHVMYlE?oc=5",
+     "source": "Asianet News Hindi"
+    },
+    {
+     "title": "Uttarakhand News: मेहनत और समर्पण का मिला सम्मान, मानदेय वृद्धि पर आंगनबाड़ी बहनों ने जताया आभार | News...",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcm5kczZrQ2VfZzZ4VWdFVUxHczdkeUxoMm5NTUxMNWo2a1NQbml1VHEwcXU3b2FZWlBkNFp1b1lRXzMwcnZld3R1eW1BQUZ0WV95TkJPUXFDNGZzUlNhNW1XMldjU25WdnhjeG8welphSW85cUFTdC1SNDNLNThuaEk3blBNN3Y4Tkh2RVM4TzdESVFxV2VaZGoyT0RMRDJ50gGmAUFVX3lxTE5fUWxDRkdBazFoUXBmN3NfTUZ0M3BKVHR1NWoteTFzUmRGaW91ZHoyZW9Ud01GcmozNHhqb3hLTjh5c3BlMW1zUXh1RkNjLUFocjNHSGQ3eUdDMVQ0ejhmUUxtaWdrZXBaVTlFUER5d1VKSFBFN0pWdXpMQnpPT3FOdlF1eUFyZi1UZ0J2Yk0xa0tvMkVGVEw0NVFPd2xqMEUxU0dYQ0E?oc=5",
+     "source": "Newstrack"
+    }
+   ],
+   "added": "2026-12-26T18:36:18.737Z",
+   "details": [
+    {
+     "k": "पहला मानदेय",
+     "v": "₹3,000 प्रति माह"
+    },
+    {
+     "k": "घोषणा",
+     "v": "मुख्यमंत्री धामी ने घोषणा की"
+    },
+    {
+     "k": "स्थापना वर्ष",
+     "v": "2018 में शुरू हुई",
+     "t": "g"
+    },
+    {
+     "k": "प्रमुख उद्देश्य",
+     "v": "बच्चों व माताओं के पोषण में सुधार",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड में पीएम पोषण योजना के तहत भोजनमाताओं का मासिक मानदेय एक हजार रुपये बढ़ाकर चार हजार किया गया, जिससे उनका आर्थिक सम्मान बढ़ेगा।",
+   "depth": "headlines"
   },
   {
    "id": "0bb5abba41",
@@ -19509,5 +19684,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-26T03:09:08.763Z"
+ "updated": "2026-12-26T18:38:11.192Z"
 }
