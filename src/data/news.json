@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T22:17:15.286Z",
+ "updated": "2026-12-27T00:06:51.249Z",
  "items": [
+  {
+   "id": "50b5ec29a8d0",
+   "title": "India revises travel permit rules for Kashmir, Ladakh and Uttarakhand",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0R1Q0FZaXF3eGlGdVpZdkhDMTR1dW52NFQzcm5RZmdXZlVMQlh0V2lBbDdsVGFfajFodlVWSjJFWGFENm1xc0IyWEd4a0pFTDU3ZnRvOG4zc2JDd0hkLTcwZjVXLVhBYUZWQlRJWDkwYUxfdlFNY3ZZSE5GamVNT1R5UThlYWMyOEFPemtkVS1wN0x6QnRmajF0WUJvRXUyZ0lHMmpsREo0NHNjcHpORjVB?oc=5",
+   "source": "The Indian Sun",
+   "published": "2026-12-27T00:00:42.000Z",
+   "lang": "en",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-27T00:06:50.048Z"
+  },
   {
    "id": "176986f71cea",
    "title": "Nainital News: राज्यपाल ने मां नयना देवी मंदिर में किए दर्शन",
@@ -85,7 +97,9 @@
    "lang": "hi",
    "score": 4,
    "cat": "संस्कृति",
-   "sources": [],
+   "sources": [
+    "Head Topics"
+   ],
    "firstSeen": "2026-12-26T18:36:03.299Z"
   },
   {
@@ -2165,7 +2179,8 @@
    "score": 2,
    "cat": "योजना/नीति",
    "sources": [
-    "ThePrint Hindi"
+    "ThePrint Hindi",
+    "Shikhar Himalaya"
    ],
    "firstSeen": "2026-12-23T06:42:18.903Z"
   },
