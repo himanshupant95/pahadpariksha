@@ -46,7 +46,7 @@ const MILESTONES: [string, string, string?][] = [
   ...calendarEvents().filter((e) => /^uksssc-(79|86)-exam$/.test(e.id)).map((e): [string, string, string?] => [e.date, e.title.replace(/ \(विज्ञापन[^)]*\)/, ''), e.href]),
   ...UKPSC_CAL.map(([iso, , e]): [string, string, string?] => [iso, e.replace(/^सम्मिलित राज्य सिविल या अवर अधीनस्थ सेवा \(लोअर PCS\)/, 'लोअर PCS').replace(/^सम्मिलित राज्य सिविल या प्रवर अधीनस्थ सेवा \(अपर PCS\)/, 'अपर PCS'), e.includes('लोअर PCS') ? '/exams/lower-pcs-2026/' : undefined]),
 ];
-const ahead = MILESTONES.filter(([iso]) => iso >= todayISO).sort((a, b) => a[0].localeCompare(b[0])).slice(0, 7);
+const ahead = MILESTONES.filter(([iso, e]) => iso >= todayISO && !(phase('LPCS') === 'over' && e.startsWith('लोअर PCS'))).sort((a, b) => a[0].localeCompare(b[0])).slice(0, 7);
 const daysTo = (iso: string) => Math.round((Date.parse(iso) - Date.parse(todayISO)) / 864e5);
 
 const open = openRecruitments();
@@ -58,11 +58,11 @@ const until = (a: string) => (phase(a) === 'open' ? { s: `आवेदन ${hiDa
 const lpcsOver = phase('LPCS') === 'over';
 const conTotal = CONSTABLE_POSTS.reduce((a, p) => a + p[2], 0);
 const paths = [
-  { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: `293 पद, ${until('87').s}`, te: 'UKSSSC Graduate Level', se: `293 posts, ${until('87').e}` },
-  { href: '/answer-key/lower-pcs-2026/', t: 'लोअर PCS आंसर की', s: 'Set C के सभी 150 प्रश्न हल, स्कोर निकालिए', te: 'Lower PCS Answer Key', se: 'Set C, all 150 solved' },
-  { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: lpcsOver ? 'उत्तर कुंजी, मुख्य परीक्षा' : 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: lpcsOver ? 'Answer key, mains' : 'Prelims on 27 Dec' },
-  { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: `${conTotal} पद, ${until('84').s}`, te: 'Police Constable', se: `${conTotal} posts, ${until('84').e}` },
+  { href: '/answer-key/lower-pcs-2026/', t: 'लोअर PCS आंसर की', s: 'Set C के 149 उत्तर, स्कोर निकालिए', te: 'Lower PCS Answer Key', se: 'Set C, 149 of 150 answered' },
   { href: '/answer-key/uksssc-junior-assistant-answer-key-2026/', t: 'कनिष्ठ सहायक आंसर की', s: 'आयोग की कुंजी जारी, 140 प्रश्न', te: 'Junior Assistant Answer Key', se: 'Official key out, 140 questions' },
+  { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: `293 पद, ${until('87').s}`, te: 'UKSSSC Graduate Level', se: `293 posts, ${until('87').e}` },
+  { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: lpcsOver ? 'पेपर विश्लेषण, मुख्य परीक्षा' : 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: lpcsOver ? 'Paper analysis, mains' : 'Prelims on 27 Dec' },
+  { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: `${conTotal} पद, ${until('84').s}`, te: 'Police Constable', se: `${conTotal} posts, ${until('84').e}` },
   { href: '/exams/uttarakhand-police-si/', t: 'पुलिस SI', s: `200 पद, ${until('85').s}`, te: 'Police SI', se: `200 posts, ${until('85').e}` },
   { href: '/exams/ukpsc-ro-aro-2026/', t: 'RO/ARO 2026', s: 'प्रारंभिक 30 मई 2027 (संभावित)', te: 'RO/ARO 2026', se: 'Prelims 30 May 2027 (tentative)' },
   { href: '/hindi/', t: 'सामान्य हिंदी', s: `${hindiLive.length} अध्याय, नया`, te: 'General Hindi', se: `${hindiLive.length} chapters, new` },
@@ -86,6 +86,7 @@ const garhwal = DISTRICTS.filter((d) => d.division === 'गढ़वाल');
 const kumaon = DISTRICTS.filter((d) => d.division === 'कुमाऊँ');
 
 const latest = [
+  { href: '/exams/lower-pcs-2026-prelims-analysis/', tag: 'पेपर विश्लेषण · नया', t: 'लोअर PCS 2026: पेपर कितना कठिन था और आगे क्या पूछा जा सकता है', img: '/images/uttarakhand-hills-thumb.webp' },
   { href: '/computer/', tag: 'कंप्यूटर · नया', t: `कंप्यूटर का आधारभूत ज्ञान: ${compLive.length} अध्याय, फ़ुल फ़ॉर्म, असली प्रश्न और क्विज़`, img: '/diagrams/computer/block-diagram.png' },
   { href: '/computer/diagrams/', tag: 'मुफ़्त डायग्राम', t: 'कंप्यूटर के 13 हिंदी डायग्राम: LLM, OSI मॉडल, टोपोलॉजी, मेमोरी पिरामिड', img: '/diagrams/computer/network-topologies.png' },
   { href: '/mock-test/', tag: 'मॉक टेस्ट', t: 'उत्तराखंड GK, UKSSSC स्नातक, कांस्टेबल और SI के फ़्री मॉक टेस्ट', img: '/images/mountain-study-thumb.webp' },

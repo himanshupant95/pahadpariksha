@@ -3,7 +3,9 @@ import BuyPdf from '../../components/BuyPdf.astro';
 import { PYQ_BOOK } from '../../data/store';
 import Base from '../../layouts/Base.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
-import { phase } from '../../lib/phase';
+import { phase, today } from '../../lib/phase';
+import { KEY_INFO as K } from '../../data/kanishth-sahayak-2026';
+const objOpen = today <= K.objTo;
 const over = phase('78') === 'over';
 // Two separate recruitments share the name "कनिष्ठ सहायक". Sources: UKSSSC notices (Advt 78 admit-card notice 11 Dec 2026,
 // Advt 80 postponement notice 4 Nov 2026). Post counts and Advt 80 paper split cross-checked in news reports. Checked 17 Dec 2026.
@@ -12,8 +14,9 @@ const NOTICE78 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e17
 const KEY = '/answer-key/uksssc-junior-assistant-answer-key-2026/';
 const NOTICE80 = 'https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611041544129192.pdf';
 const faq = [
+  { q: 'कनिष्ठ सहायक 2026 की आंसर की कहाँ मिलेगी?', a: `20 दिसंबर के पेपर (विज्ञापन 78) की आयोग की औपबंधिक कुंजी ${K.date} को आई। उसी के अनुसार Series B के सभी 140 प्रश्न, उत्तर और स्कोर मिलाने की सुविधा pahadpariksha.in/answer-key/uksssc-junior-assistant-answer-key-2026/ पर है।` },
   { q: 'उत्तराखंड कनिष्ठ सहायक का पेपर कब है?', a: (over ? 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा की तिथि 20 दिसंबर 2026 थी।' : 'न्यायालयों वाली भर्ती (विज्ञापन 78) की लिखित परीक्षा 20 दिसंबर 2026 को सुबह 11 बजे से दोपहर 1:30 बजे तक है।') + ' अलग-अलग विभागों वाली भर्ती (विज्ञापन 80, 553 पद) की 15 नवंबर 2026 वाली परीक्षा स्थगित है और नई तिथि अभी घोषित नहीं हुई है।' },
-  { q: 'कनिष्ठ सहायक विज्ञापन 78 का प्रवेश पत्र कहाँ से डाउनलोड करें?', a: 'आयोग के प्रवेश पत्र पोर्टल admitcard.ukssscrecruitment.in से। प्रवेश पत्र 14 दिसंबर 2026 से उपलब्ध हैं।' },
+  ...(over ? [] : [{ q: 'कनिष्ठ सहायक विज्ञापन 78 का प्रवेश पत्र कहाँ से डाउनलोड करें?', a: 'आयोग के प्रवेश पत्र पोर्टल admitcard.ukssscrecruitment.in से। प्रवेश पत्र 14 दिसंबर 2026 से उपलब्ध हैं।' }]),
   { q: 'विज्ञापन 78 और विज्ञापन 80 में क्या अंतर है?', a: 'विज्ञापन 78 उत्तराखंड उच्च न्यायालय के अधीन सिविल और कुटुंब न्यायालयों के पदों के लिए है। विज्ञापन 80 राज्य के अलग-अलग विभागों के इंटरमीडिएट स्तर के 553 समूह ग पदों के लिए है। दोनों की परीक्षा अलग है।' },
   { q: 'कनिष्ठ सहायक विज्ञापन 80 की परीक्षा का पैटर्न क्या है?', a: '100 वस्तुनिष्ठ प्रश्न, 100 अंक और 2 घंटे। सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड का सामान्य ज्ञान 40 अंक। टंकण परीक्षा केवल अर्हकारी है।' },
 ];
@@ -36,25 +39,28 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title="UKSSSC कनिष्ठ सहायक 2026: परीक्षा तिथि, प्रवेश पत्र, पैटर्न" description="उत्तराखंड कनिष्ठ सहायक का पेपर कब है: विज्ञापन 78 (न्यायालय) 20 दिसंबर 2026, विज्ञापन 80 (553 पद) स्थगित। प्रवेश पत्र, पैटर्न और तैयारी।" schema={schema}>
+<Base title="UKSSSC कनिष्ठ सहायक 2026: आंसर की, परीक्षा तिथि और पैटर्न" description="उत्तराखंड कनिष्ठ सहायक 2026: 20 दिसंबर के पेपर (विज्ञापन 78) की आंसर की और 140 प्रश्न। विज्ञापन 80 (553 पद) की परीक्षा स्थगित, पैटर्न और तैयारी।" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › UKSSSC कनिष्ठ सहायक 2026</nav>
 
   <header class="ph">
     <p class="pk">UKSSSC · विज्ञापन 78 और 80 · जाँच: 24 दिसंबर 2026</p>
-    <h1>UKSSSC कनिष्ठ सहायक 2026 <span>दो अलग भर्तियाँ, दो अलग परीक्षाएँ</span></h1>
+    <h1>UKSSSC कनिष्ठ सहायक 2026 <span>विज्ञापन 78 की आंसर की और विज्ञापन 80 की तैयारी</span></h1>
     <div class="pstat">
       <div><b>20 दिसंबर 2026</b><small>विज्ञापन 78 की परीक्षा, 11:00 से 1:30</small></div>
       <div><b>स्थगित</b><small>विज्ञापन 80 की परीक्षा, नई तिथि बाकी</small></div>
       <div><b>398</b><small>पद, विज्ञापन 78</small></div>
       <div><b>553</b><small>पद, विज्ञापन 80</small></div>
     </div>
-    <a class="kl" href={KEY}><b>20 दिसंबर के पेपर की Answer Key (Series B) और सभी 140 प्रश्न</b><small>आयोग की औपबंधिक कुंजी 22 दिसंबर को जारी · आपत्ति 27 दिसंबर शाम 5 बजे तक · स्कोर मिलाइए</small></a>
   </header>
+
+  <section class="hub" aria-label="आंसर की">
+    <a class="h1c" href={KEY}><small>आंसर की आ गई, विज्ञापन 78</small><b>20 दिसंबर के पेपर के सभी 140 उत्तर</b><span>आयोग की {K.date} की औपबंधिक कुंजी के अनुसार, Series B। हर उत्तर की व्याख्या भी है।</span><em>उत्तर मिलाइए →</em></a>
+    <a href={K.url} rel="noopener" target="_blank"><small>आधिकारिक PDF</small><b>आयोग की औपबंधिक कुंजी</b><span>{objOpen ? 'आपत्ति की अंतिम तिथि 27 दिसंबर, शाम 5 बजे है।' : 'आपत्ति दर्ज करने का समय 27 दिसंबर को पूरा हो गया। अब अंतिम कुंजी का इंतज़ार है।'}</span><em>PDF खोलिए →</em></a>
+  </section>
 
   <section class="apply" id="pravesh-patra" aria-label="प्रवेश पत्र और सूचनाएँ">
     <p class="ah">{over ? 'आधिकारिक सूचनाएँ' : 'प्रवेश पत्र और आधिकारिक सूचनाएँ'}</p>
     <div class="ab">
-      <a class="btn pri" href={KEY}>विज्ञापन 78: उत्तर कुंजी 2026<small>सीरीज़ B, सभी 140 प्रश्न उत्तर सहित</small></a>
       {!over && <a class="btn" href={ADMIT78} rel="noopener" target="_blank">विज्ञापन 78 का प्रवेश पत्र<small>admitcard.ukssscrecruitment.in</small></a>}
       <a class="btn" href={NOTICE78} rel="noopener" target="_blank">विज्ञापन 78 की सूचना<small>आयोग की PDF, 11 दिसंबर 2026</small></a>
       <a class="btn" href={NOTICE80} rel="noopener" target="_blank">विज्ञापन 80 स्थगन सूचना<small>आयोग की PDF, 4 नवंबर 2026</small></a>
@@ -71,7 +77,7 @@ const schema = [
       <tr><td><b>पद</b></td><td>कनिष्ठ सहायक, आशुलिपिक ग्रेड-1, वैयक्तिक सहायक: कुल 398, इनमें कनिष्ठ सहायक 259</td><td>कनिष्ठ सहायक, कंप्यूटर सहायक, निबंधन लिपिक, सर्वे लेखपाल और अन्य: कुल 553</td></tr>
       <tr><td><b>आवेदन</b></td><td>पूरे हो चुके</td><td>8 सितंबर से 7 अक्टूबर 2026, पूरे हो चुके</td></tr>
       <tr><td><b>लिखित परीक्षा</b></td><td><b>20 दिसंबर 2026</b>, सुबह 11:00 से दोपहर 1:30</td><td>15 नवंबर 2026 वाली परीक्षा <b>स्थगित</b>, नई तिथि घोषित नहीं</td></tr>
-      <tr><td><b>प्रवेश पत्र</b></td><td>14 दिसंबर 2026 से उपलब्ध</td><td>नई तिथि के साथ</td></tr>
+      <tr><td><b>प्रवेश पत्र</b></td><td>{over ? 'परीक्षा हो चुकी' : '14 दिसंबर 2026 से उपलब्ध'}</td><td>नई तिथि के साथ</td></tr>
     </tbody>
   </table></div>
 
@@ -100,8 +106,12 @@ const schema = [
 <style>
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
   .ph { padding: 26px 24px; border-radius: 20px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #1d4ed8 0%, #172554 50%, #0b1020 100%); box-shadow: 0 10px 30px rgba(23, 37, 84, .3); }
-  .kl { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; padding: 12px 16px; border-radius: 14px; background: #fcd34d; color: #172554; text-decoration: none; }
-  .kl b { font-size: 1.05rem; } .kl small { font-size: .82rem; color: #1e3a8a; }
+  .hub { display: grid; grid-template-columns: 3fr 2fr; gap: 12px; margin: 16px 0; }
+  .hub a { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: var(--ink); }
+  .hub a:hover { border-color: #14532d; } .hub small { font-weight: 700; color: #b45309; font-size: .8rem; } .hub b { font-size: 1.2rem; color: #14532d; line-height: 1.35; }
+  .hub span { font-size: .9rem; line-height: 1.55; } .hub em { font-style: normal; font-weight: 700; color: #15803d; margin-top: auto; padding-top: 6px; }
+  .hub .h1c { background: #ffd24d; border-color: #f4b400; } .hub .h1c small { color: #7f1d1d; } .hub .h1c b, .hub .h1c em { color: #10261e; }
+  @media (max-width: 760px) { .hub { grid-template-columns: 1fr; } }
   .pk { margin: 0; font-size: .8rem; font-weight: 700; color: #bfdbfe; }
   .ph h1 { color: #fff; margin: 6px 0 14px; line-height: 1.25; }
   .ph h1 span { display: block; font-size: 1.02rem; color: #fcd34d; font-weight: 600; }

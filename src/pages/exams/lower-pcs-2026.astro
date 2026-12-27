@@ -9,6 +9,9 @@ const daysLeft = Math.ceil((EXAM - Date.now()) / 86400e3);
 import { phase } from '../../lib/phase';
 const over = phase('LPCS') === 'over';
 import { PAPERS } from '../../data/pyq';
+import { QS } from '../../data/lower-pcs-2026-key';
+import { KEY_INFO as UPKEY } from '../../data/upper-pcs-2026';
+const answered = QS.filter((q) => q.a >= 0).length;
 
 const { live, total } = lssCounts();
 const pct = Math.round((live / total) * 100);
@@ -20,22 +23,25 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'ItemList', name: 'लोअर PCS 2026: उत्तराखंड खंड के अध्याय',
     itemListElement: LSS_UNITS.flatMap((u) => u.cards).filter((c, i, all) => c.href && !c.href.includes('#') && all.findIndex((x) => x.href === c.href) === i).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.t, url: `https://pahadpariksha.in${c.href}` })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'लोअर PCS 2026 की आंसर की कहाँ मिलेगी?', acceptedAnswer: { '@type': 'Answer', text: `Set C के 150 में से ${answered} प्रश्नों के हमारे संभावित उत्तर pahadpariksha.in/answer-key/lower-pcs-2026/ पर हैं। वहीं अपने उत्तर चुनकर अंक भी निकाल सकते हैं। आयोग की कुंजी psc.uk.gov.in पर आएगी।` } },
+    { '@type': 'Question', name: 'UKPSC लोअर PCS 2026 की आधिकारिक उत्तर कुंजी कब आएगी?', acceptedAnswer: { '@type': 'Answer', text: `आयोग ने अभी तिथि नहीं बताई है। इसी साल अपर PCS प्रारंभिक परीक्षा 29 नवंबर को हुई थी और उसकी औपबंधिक कुंजी ${UPKEY.date} को आई थी, यानी लगभग तीन हफ़्ते बाद।` } },
+    { '@type': 'Question', name: 'लोअर PCS 2026 की मुख्य परीक्षा कब होगी?', acceptedAnswer: { '@type': 'Answer', text: 'आयोग के जुलाई 2027 तक के कैलेंडर में इसकी तिथि नहीं है। मुख्य परीक्षा 600 अंकों की होगी: सामान्य हिंदी 100, निबंध 100 और सामान्य अध्ययन के दो पेपर 200-200 अंक के।' } },
     { '@type': 'Question', name: 'लोअर PCS 2026 प्रारंभिक परीक्षा का पैटर्न क्या है?', acceptedAnswer: { '@type': 'Answer', text: 'एक प्रश्नपत्र: 150 प्रश्न, 150 अंक, 2 घंटे। भाग 1 सामान्य अध्ययन (100 प्रश्न), भाग 2 सामान्य बुद्धि परीक्षण (50 प्रश्न)। हर गलत उत्तर पर एक-चौथाई अंक कटता है।' } },
     { '@type': 'Question', name: 'लोअर PCS प्रारंभिक में उत्तराखंड से कौन-सी इकाइयाँ हैं?', acceptedAnswer: { '@type': 'Answer', text: 'सामान्य अध्ययन की इकाई 5 से 10: सामयिक घटनाएँ, उत्तराखंड का इतिहास, संस्कृति, भूगोल व जनांकिकी, आर्थिक-राजनीतिक-प्रशासनिक परिवेश, और आर्थिक व प्राकृतिक संसाधन।' } },
   ] },
 ];
 const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')).map((p) => Number(p.match(/mock-test-(\d+)/)![1])).sort((a, b) => a - b);
 ---
-<Base title="लोअर PCS 2026: उत्तराखंड खंड की तैयारी और पाठ्यक्रम" description="UKPSC लोअर PCS 2026: परीक्षा पैटर्न, तिथियाँ, उत्तराखंड की इकाइयाँ 5 से 10, और हर विषय का अध्याय, आधिकारिक स्रोतों और क्विज़ के साथ।" schema={schema}>
+<Base title="लोअर PCS 2026: आंसर की, पेपर विश्लेषण और मुख्य परीक्षा" description="UKPSC लोअर PCS 2026: 27 दिसंबर के पेपर (Set C) की संभावित आंसर की, स्कोर, पेपर का स्तर, आधिकारिक कुंजी की स्थिति और मुख्य परीक्षा का पैटर्न।" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › लोअर PCS 2026</nav>
 
   <header class="xh">
     <div class="xh-in">
       <p class="xk">UKPSC, विज्ञापन A-1/E-2/DR/LSS/2026-27</p>
-      <h1>लोअर PCS 2026 <span>उत्तराखंड खंड की पूरी तैयारी</span></h1>
-      <p>सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा परीक्षा के प्रारंभिक पाठ्यक्रम में उत्तराखंड से जुड़ी इकाइयाँ (5 से 10), हर विषय सरल हिंदी में, सरकारी स्रोतों और अभ्यास क्विज़ के साथ।</p>
+      <h1>लोअर PCS 2026 <span>आंसर की, पेपर विश्लेषण और मुख्य परीक्षा की तैयारी</span></h1>
+      <p>27 दिसंबर की प्रारंभिक परीक्षा हो चुकी है। पहले अपने उत्तर मिलाइए, फिर देखिए कि आगे क्या होना है। उत्तराखंड की इकाइयाँ 5 से 10 भी नीचे हैं, क्योंकि यही विषय मुख्य परीक्षा और RO/ARO में काम आएँगे।</p>
       <div class="chips">
-        <span>प्रारंभिक <b>27 दिसंबर 2026</b>{daysLeft > 0 ? `, ${daysLeft} दिन बाकी` : ''}</span>
+        <span>प्रारंभिक <b>27 दिसंबर 2026</b>{over ? ' को हुई' : daysLeft > 0 ? `, ${daysLeft} दिन बाकी` : ''}</span>
         <span><b>54</b> पद</span><span><b>150</b> प्रश्न, 2 घंटे</span><span><b>¼</b> ऋणात्मक अंक</span><span>आयु <b>21-42</b></span>
       </div>
     </div>
@@ -44,11 +50,23 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
     </div>
   </header>
 
-  {over && <section class="mock-cta" aria-labelledby="after-h">
-    <span class="mc-tag">परीक्षा के बाद</span>
-    <b id="after-h">उत्तर कुंजी और स्कोर कैलकुलेटर</b>
-    <span>Set C के सभी 150 प्रश्न हल हैं। अपने उत्तर मिलाइए और अंक निकालिए। यह हमारी संभावित कुंजी है, आयोग की नहीं।</span>
-    <div class="mc-list"><a href="/answer-key/lower-pcs-2026/">उत्तर कुंजी पेज खोलिए</a></div>
+  {over && <section class="hub" aria-label="परीक्षा के बाद">
+    <a class="h1c" href="/answer-key/lower-pcs-2026/"><small>संभावित आंसर की</small><b>Set C के {answered} उत्तर</b><span>150 प्रश्न, व्याख्या और स्रोत के साथ। दूसरे सेट वाले प्रश्न का कोई शब्द खोजकर मिलाएँ।</span><em>उत्तर मिलाइए →</em></a>
+    <a href="/answer-key/lower-pcs-2026/#ak-calc"><small>स्कोर कैलकुलेटर</small><b>आपके कितने बने?</b><span>अपने विकल्प चुनिए। ¼ अंक की कटौती के साथ अंक तुरंत बनते हैं।</span><em>अंक निकालिए →</em></a>
+    <a href="/exams/lower-pcs-2026-prelims-analysis/"><small>पेपर विश्लेषण</small><b>पेपर कितना कठिन था?</b><span>2021 से अब तक क्या बदला और अगले UKPSC पेपरों में क्या पूछा जा सकता है।</span><em>विश्लेषण पढ़िए →</em></a>
+  </section>}
+  {over && <p class="muted">यह कुंजी हमारी है, आयोग की नहीं। आयोग की कुंजी आने पर कुछ उत्तर बदल सकते हैं।</p>}
+
+  {over && <section aria-labelledby="aage">
+    <h2 id="aage">अब आगे क्या होगा</h2>
+    <ol class="nx">
+      <li class="ok"><b>प्रारंभिक परीक्षा</b><span>27 दिसंबर 2026 को हो चुकी।</span></li>
+      <li class="now"><b>आयोग की औपबंधिक उत्तर कुंजी</b><span>तिथि अभी घोषित नहीं है। इस साल अपर PCS की परीक्षा 29 नवंबर को हुई थी और उसकी <a href={UPKEY.url} rel="nofollow noopener" target="_blank">कुंजी</a> {UPKEY.date} को आई, यानी 23 दिन बाद।</span></li>
+      <li><b>आपत्ति का मौका</b><span>कुंजी के साथ कुछ दिन मिलते हैं। अपर PCS में आपत्ति {UPKEY.obj} ली जा रही है। लोअर PCS के नियम उसकी अपनी सूचना में आएँगे।</span></li>
+      <li><b>प्रारंभिक का परिणाम</b><span>इसके अंक सिर्फ़ मुख्य परीक्षा तक पहुँचाते हैं, अंतिम मेरिट में नहीं जुड़ते।</span></li>
+      <li><b>मुख्य परीक्षा और साक्षात्कार</b><span>मुख्य परीक्षा 600 अंकों की और साक्षात्कार 75 अंकों का है। मुख्य परीक्षा की तिथि आयोग के जुलाई 2027 तक के कैलेंडर में नहीं है।</span></li>
+    </ol>
+    <p>स्कोर अच्छा बन रहा है, तो परिणाम का इंतज़ार मत कीजिए। मुख्य परीक्षा में लिखना पड़ता है, इसलिए <a href="/hindi/">सामान्य हिंदी</a> और निबंध का अभ्यास अभी से शुरू कीजिए। दूसरी तैयारी के लिए <a href="/exams/ukpsc-ro-aro-2026/">RO/ARO 2026</a> देखिए, जिसका प्रारंभिक पेपर 30 मई 2027 को प्रस्तावित है।</p>
   </section>}
 
   {!over && <section class="admit" aria-labelledby="admit-h">
@@ -58,15 +76,16 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
   </section>}
 
   <TgExamCta />
-  <p><b>आख़िरी दिन के लिए फ़्री PDF:</b> <a href="/current-affairs/uttarakhand-2026/">उत्तराखंड 2026 की 20 बड़ी ख़बरें और 50 फ़ैक्ट</a></p>
+  <p><b>दोहराने के लिए फ़्री PDF:</b> <a href="/current-affairs/uttarakhand-2026/">उत्तराखंड 2026 की 20 बड़ी ख़बरें और 50 फ़ैक्ट</a></p>
 
   <section class="mock-cta" aria-labelledby="mock-h">
     <span class="mc-tag">मुफ़्त मॉक टेस्ट शृंखला</span>
-    <b id="mock-h">उत्तराखंड खंड के मॉक टेस्ट</b>
+    <b id="mock-h">{over ? 'उत्तराखंड खंड के मॉक टेस्ट, RO/ARO के लिए भी' : 'उत्तराखंड खंड के मॉक टेस्ट'}</b>
     <span>हर टेस्ट में 60 नए प्रश्न, 48 मिनट, असली अंक योजना (+1, −0.25), टाइमर, इकाई-वार स्कोर और हर उत्तर की व्याख्या</span>
     <div class="mc-list">{MOCKS.map((m) => <a href={`/exams/lower-pcs-2026/mock-test-${m}/`}>मॉक टेस्ट {m}</a>)}</div>
   </section>
 
+  <h2 id="ikaiyan">उत्तराखंड खंड: इकाई 5 से 10</h2>
   <nav class="ujump" aria-label="इकाइयाँ">
     {LSS_UNITS.map((u) => { const l = u.cards.filter((c) => c.href).length; return <a href={`#${u.id}`}><b>इकाई {u.n}</b><span>{u.name}</span><small>{l}/{u.cards.length} तैयार</small></a>; })}
   </nav>
@@ -92,15 +111,17 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
       <tbody>
         <tr><th>विज्ञापन संख्या</th><td>A-1/E-2/DR/LSS/2026-27</td></tr>
         <tr><th>कुल पद</th><td><b>54</b> (संख्या घट-बढ़ सकती है)</td></tr>
-        <tr><th>ऑनलाइन आवेदन</th><td>6 नवंबर से <b>26 नवंबर 2026</b> (बंद)</td></tr>
-        <tr><th>आवेदन में सुधार</th><td><b>3 से 12 दिसंबर 2026</b> (सिर्फ़ एक बार)</td></tr>
         <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
         <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (वस्तुनिष्ठ): आयोग की <a href="https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 264/03/E-2/DR/LSS/2026-27, 11 दिसंबर 2026। पूरा UKPSC कैलेंडर: <a href="/exams/#ukpsc-calendar">यहाँ</a></td></tr>
-        <tr><th>प्रवेश पत्र</th><td><b>19 दिसंबर 2026</b> से जारी: <a href="https://pscuk.net.in/" rel="noopener" target="_blank">pscuk.net.in</a> से डाउनलोड करें (लिंक psc.uk.gov.in पर भी है)</td></tr>
-        <tr><th>श्रुतलेखक (स्क्राइब)</th><td>जिन अभ्यर्थियों ने ऑनलाइन आवेदन में श्रुतलेखक माँगा है, वे विस्तृत विज्ञप्ति देखकर वांछित विवरण <b>18 दिसंबर 2026</b> तक डाक या ई-मेल (soexamtwo2@gmail.com) से आयोग को भेजें</td></tr>
-        <tr><th>दिव्यांग (SD/SI) अभ्यर्थी</th><td>शासन के 10 दिसंबर 2026 के पत्र के बाद नायब तहसीलदार, पूर्ति निरीक्षक, विपणन निरीक्षक, श्रम प्रवर्तन अधिकारी, कर अधिकारी (ज़िला पंचायत) और गन्ना विकास निरीक्षक के पदों पर स्पाइनल डिफ़ॉर्मिटी/स्पाइनल इंजरी (SD/SI) उपश्रेणी भी चिह्नित हुई। ऐसे अभ्यर्थियों के लिए ऑनलाइन आवेदन लिंक <b>13 से 18 दिसंबर 2026</b> तक खुला है (आबकारी निरीक्षक पद पर कोई दिव्यांग श्रेणी चिह्नित नहीं)। आयोग की <a href="https://psc.uk.gov.in/public/uploads/recruitment/1694144536.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 266, 11 दिसंबर 2026</td></tr>
       </tbody>
     </table></div>
+    <details class="old"><summary>आवेदन और प्रवेश पत्र की पुरानी सूचनाएँ</summary><div class="table-wrap"><table class="kv"><tbody>
+        <tr><th>ऑनलाइन आवेदन</th><td>6 नवंबर से <b>26 नवंबर 2026</b> (बंद)</td></tr>
+        <tr><th>आवेदन में सुधार</th><td><b>3 से 12 दिसंबर 2026</b> (सिर्फ़ एक बार)</td></tr>
+        <tr><th>प्रवेश पत्र</th><td><b>19 दिसंबर 2026</b> से जारी: <a href="https://pscuk.net.in/" rel="noopener" target="_blank">pscuk.net.in</a> पर उपलब्ध था। आगे की प्रक्रिया के लिए इसे सँभालकर रखिए</td></tr>
+        <tr><th>श्रुतलेखक (स्क्राइब)</th><td>जिन अभ्यर्थियों ने ऑनलाइन आवेदन में श्रुतलेखक माँगा है, वे विस्तृत विज्ञप्ति देखकर वांछित विवरण <b>18 दिसंबर 2026</b> तक डाक या ई-मेल (soexamtwo2@gmail.com) से आयोग को भेजें</td></tr>
+        <tr><th>दिव्यांग (SD/SI) अभ्यर्थी</th><td>शासन के 10 दिसंबर 2026 के पत्र के बाद नायब तहसीलदार, पूर्ति निरीक्षक, विपणन निरीक्षक, श्रम प्रवर्तन अधिकारी, कर अधिकारी (ज़िला पंचायत) और गन्ना विकास निरीक्षक के पदों पर स्पाइनल डिफ़ॉर्मिटी/स्पाइनल इंजरी (SD/SI) उपश्रेणी भी चिह्नित हुई। ऐसे अभ्यर्थियों के लिए ऑनलाइन आवेदन लिंक <b>13 से 18 दिसंबर 2026</b> तक खुला था (आबकारी निरीक्षक पद पर कोई दिव्यांग श्रेणी चिह्नित नहीं)। आयोग की <a href="https://psc.uk.gov.in/public/uploads/recruitment/1694144536.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 266, 11 दिसंबर 2026</td></tr>
+      </tbody></table></div></details>
     <div class="st3">
       <div><span>1</span><b>प्रारंभिक (वस्तुनिष्ठ)</b><p>एक प्रश्नपत्र, <b>150 प्रश्न, 150 अंक, 2 घंटे</b>: सामान्य अध्ययन 100 + सामान्य बुद्धि परीक्षण 50। हर गलत उत्तर पर <b>¼ अंक</b> कटेगा, ख़ाली छोड़ने पर नहीं। प्रारंभिक के अंक मेरिट में नहीं जुड़ते।</p></div>
       <div><span>2</span><b>मुख्य (वर्णनात्मक)</b><p>सामान्य हिंदी 100, निबंध 100, सामान्य अध्ययन I 200, सामान्य अध्ययन II 200 = <b>600 अंक</b>। सामान्य हिंदी में कम से कम <b>35%</b> ज़रूरी।</p></div>
@@ -118,8 +139,6 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
     <div><b>4. रोज़ करेंट</b><p><a href="/current-affairs/">उत्तराखंड करेंट अफेयर्स</a> रोज़ 10 मिनट। इकाई 5 पूरी तरह इसी से आती है।</p></div>
   </div>
 
-  <a class="ak-link" href="/answer-key/lower-pcs-2026/"><b>📊 उत्तर कुंजी आ गई:</b> Set C के सभी 150 प्रश्न हल, स्कोर कैलकुलेटर और संभावित कटऑफ, दूसरे अभ्यर्थियों के स्कोर के साथ →</a>
-  <a class="ak-link" href="/exams/lower-pcs-2026-prelims-analysis/"><b>📝 पेपर विश्लेषण:</b> पेपर कितना कठिन था, क्या बदला और अगले UKPSC पेपरों में क्या पूछा जा सकता है →</a>
   <BuyPdf items={['pyq']} head="लोअर PCS: उत्तराखंड GK के असली PYQ एक PDF में" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
   <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
   {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
@@ -128,6 +147,17 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
 </Base>
 
 <style>
+  .hub { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 6px; }
+  .hub a { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: var(--ink); }
+  .hub a:hover { border-color: #14532d; } .hub small { font-weight: 700; color: #b45309; font-size: .8rem; } .hub b { font-size: 1.2rem; color: #14532d; line-height: 1.35; }
+  .hub span { font-size: .9rem; line-height: 1.55; } .hub em { font-style: normal; font-weight: 700; color: #15803d; margin-top: auto; padding-top: 6px; }
+  .hub .h1c { background: #ffd24d; border-color: #f4b400; } .hub .h1c small { color: #7f1d1d; } .hub .h1c b, .hub .h1c em { color: #10261e; }
+  .nx { list-style: none; padding: 0; margin: 10px 0; } .nx li { position: relative; padding: 0 0 16px 34px; }
+  .nx li::before { content: ''; position: absolute; left: 4px; top: 6px; width: 14px; height: 14px; border-radius: 50%; border: 3px solid #94a3b8; background: #fff; }
+  .nx li:not(:last-child)::after { content: ''; position: absolute; left: 13px; top: 28px; bottom: -4px; width: 2px; background: #d6d3d1; }
+  .nx b { display: block; } .nx span { font-size: .94rem; } .nx .ok::before { background: #16a34a; border-color: #16a34a; } .nx .now::before { border-color: #c2410c; background: #ffedd5; } .nx .now b { color: #c2410c; }
+  .old { margin: 10px 0; } .old summary { cursor: pointer; font-weight: 700; }
+  @media (max-width: 760px) { .hub { grid-template-columns: 1fr; } }
   .admit { display: grid; gap: 6px; margin: 16px 0; padding: 14px 16px; border-radius: 16px; background: #f0fdf4; border: 2px solid #16a34a; }
   .admit b { color: #14532d; font-size: 1.08rem; } .admit > span { font-size: .92rem; }
   .admit div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }

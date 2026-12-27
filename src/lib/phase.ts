@@ -6,7 +6,7 @@
 import dates from '../data/exam-dates.json';
 import recruitments from '../data/recruitments.json';
 
-export interface ExamDates { advt: string; name: string; page: string; apply_start?: string; apply_end?: string; corr_start?: string; corr_end?: string; exam?: string; tentative?: boolean }
+export interface ExamDates { advt: string; name: string; page: string; apply_start?: string; apply_end?: string; corr_start?: string; corr_end?: string; exam?: string; tentative?: boolean; /** set true once the exam is held, to switch pages the same day */ done?: boolean }
 export type Phase = 'open' | 'correction' | 'closed' | 'over';
 const env = (globalThis as any).process?.env?.PP_TODAY as string | undefined;
 export const today = env || new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
@@ -23,7 +23,7 @@ export function examDates(advt: string): ExamDates {
 }
 export function phase(advt: string): Phase {
   const d = examDates(advt);
-  if (d.exam && today > d.exam) return 'over';
+  if (d.done || (d.exam && today > d.exam)) return 'over';
   if (d.apply_end && today <= d.apply_end) return 'open';
   if (d.corr_start && d.corr_end && today >= d.corr_start && today <= d.corr_end) return 'correction';
   return 'closed';

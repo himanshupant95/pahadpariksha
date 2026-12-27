@@ -1,0 +1,37 @@
+---
+// Site-wide announcement strip. Content and dates: src/data/site-notice.ts
+import { SITE_NOTICE as N } from '../data/site-notice';
+import { today } from '../lib/phase';
+interface Props { path: string }
+const { path } = Astro.props;
+const links = N.links.filter((l) => !l.own.test(path));
+const show = links.length > 0 && today >= N.from && today <= N.to && !N.hideOn.some((r) => r.test(path));
+---
+{show && (
+  <aside class="snote" id="snote" data-id={N.id} aria-label="नई सूचना">
+    <div class="snote-in">
+      <b class="snote-h">{N.head}</b>
+      <span class="snote-l">{links.map((l) => <a href={l.href}><b>{l.t}</b> <small>{l.s}</small></a>)}</span>
+      <button type="button" class="snote-x" aria-label="सूचना बंद कीजिए">×</button>
+    </div>
+  </aside>
+  <script is:inline>
+    (function () {
+      var n = document.getElementById('snote'), k = 'pp_note_' + n.dataset.id;
+      try { if (localStorage.getItem(k)) n.hidden = true; } catch (e) {}
+      n.querySelector('.snote-x').addEventListener('click', function () { n.hidden = true; try { localStorage.setItem(k, '1'); } catch (e) {} });
+      n.addEventListener('click', function (e) { var a = e.target.closest('a'); if (a && window.gtag) gtag('event', 'site_notice', { link_url: a.getAttribute('href'), page: location.pathname }); });
+    })();
+  </script>
+)}
+<style>
+  .snote { background: #ffd24d; color: #10261e; font-size: .95rem; line-height: 1.4; }
+  .snote[hidden] { display: none; }
+  .snote-in { max-width: 1160px; margin: 0 auto; padding: 8px 18px; display: flex; align-items: center; gap: 8px 14px; }
+  .snote-h { flex: none; } .snote-l { flex: 1; display: flex; flex-wrap: wrap; gap: 8px; }
+  .snote-l a { background: #0f3b2c; color: #fff; text-decoration: none; border-radius: 99px; padding: 5px 14px; } .snote-l a:hover { background: #14532d; color: #fff; }
+  .snote-l small { color: #ffe08a; font-size: .8rem; }
+  .snote-x { flex: none; width: 34px; height: 34px; border: 0; background: none; color: #10261e; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+  @media (max-width: 640px) { .snote-in { position: relative; flex-direction: column; align-items: flex-start; padding: 8px 12px 10px; gap: 5px; } .snote-l { flex: none; width: 100%; flex-wrap: nowrap; } .snote-l a { flex: 1; border-radius: 12px; padding: 5px 10px; font-size: .88rem; line-height: 1.3; } .snote-l small { display: block; } .snote-x { position: absolute; right: 4px; top: 3px; } }
+  @media print { .snote { display: none; } }
+</style>

@@ -1,6 +1,7 @@
 ---
 import { SITE, NAV } from '../data/site';
 import RelatedLinks from '../components/RelatedLinks.astro';
+import SiteNotice from '../components/SiteNotice.astro';
 import ShareScore from '../components/ShareScore.astro';
 import digest from '../data/digest.json';
 const latestMonth = (digest as any).points.map((p: any) => p.date).sort().at(-1)?.slice(0, 7);
@@ -135,6 +136,7 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <SiteNotice path={path} />
     <header class={bleed ? 'site-header blend' : 'site-header'}>
       <div class="wrap header-inner">
         <a href="/" class="brand">
