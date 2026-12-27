@@ -1,0 +1,128 @@
+---
+// Lower PCS 2026 prelims, Series C: answer grid ("top") and all questions with answers and sources ("full").
+// Used by answer-key/[slug].astro for the lower-pcs-2026 page. Data: src/data/lower-pcs-2026-key.ts.
+import { QS, AREAS, TOTAL } from '../data/lower-pcs-2026-key';
+interface Props { part: 'top' | 'full' }
+const { part } = Astro.props;
+const by = (c: string) => QS.filter((q) => q.c === c);
+const groups = AREAS.map((a) => ({ ...a, k: QS.filter((q) => q.ar === a.id).length }));
+const maxN = Math.max(...groups.map((g) => g.k));
+const TIER = { 1: 'सरकारी', 2: 'मानक पुस्तक', 3: 'राष्ट्रीय प्रेस', 4: 'अन्य' } as const;
+const CF = { h: 'पुष्ट', m: 'संभावित', u: 'समीक्षा में' } as const;
+const ur = by('u');
+const patterns = [
+  ['उत्तराखंड: 45 प्रश्न', 'प्रश्न 6 से 50 तक पूरा हिस्सा राज्य का था। गोरखा काल के कर, सुधार सभाएँ, अख़बारों के वर्ष, दर्रे और हिमनद के ज़िले पूछे गए।'],
+  ['घनत्व दो बार', 'ज़िलेवार जनघनत्व (जनगणना 2011) पर दो मिलान प्रश्न आए। ज़िलों की यह तालिका याद हो तो दोनों अंक पक्के हैं।'],
+  ['साल बदलकर गलत कथन', 'सिडकुल 2002 की जगह 2005, गढ़वाल समाचार 1902 की जगह 1905, लोक संवर्धन पर्व देहरादून की जगह औली। तथ्य के साथ उसका साल और जगह भी पढ़िए।'],
+  ['अनुच्छेदों की बारीकी', 'वित्त आयोग 280 है, 281 नहीं। बजट 112 है, 115 नहीं। पास-पास के अनुच्छेद साथ में दोहराइए।'],
+  ['2026 की ख़बरें', 'ग्लासगो खेल, ब्रिक्स का विषय, जी7, केंद्रीय बजट 2026-27, दिव्य कला मेला और विकसित जीवंत ग्राम कार्यक्रम।'],
+];
+---
+{part === 'top' ? (
+  <section class="lp">
+    <div class="ast">
+      <div><b>{TOTAL}</b><span>प्रश्न, Set C के क्रम में</span></div>
+      <div><b>{by('h').length}</b><span>हमारी जाँच में पक्के उत्तर</span></div>
+      <div><b>{by('m').length}</b><span>उत्तर संभावित</span></div>
+      <div><b>{ur.length}</b><span>समीक्षा में, आयोग की कुंजी तक</span></div>
+    </div>
+    <h2 id="kunji">Lower PCS Answer Key 27 December 2026: Set C उत्तर एक नज़र में</h2>
+    <div class="grid">{QS.map((q) => <a href={`#q${q.n}`} class={q.c}><i>{q.n}</i>{q.a < 0 ? '?' : 'ABCD'[q.a]}</a>)}</div>
+    <p class="lg"><span class="h">हरा</span> पुष्ट · <span class="m">पीला</span> संभावित, स्रोत कम या शब्द अस्पष्ट · <span class="u">स्लेटी</span> समीक्षा में: {ur.map((q, i) => <>{i > 0 && ', '}<a href={`#q${q.n}`}>प्र. {q.n}</a></>)}</p>
+    <p class="note">Set A, B या D है तो नीचे <a href="#prashn">पूरे प्रश्नों</a> में खोजकर उत्तर का पाठ मिलाइए।</p>
+  </section>
+) : (
+  <section class="lp">
+    <h2 id="vitaran">विषयवार वितरण</h2>
+    <figure class="diagram">
+      <svg viewBox={`0 0 900 ${groups.length * 46 + 20}`} role="img" aria-labelledby="lp-d"><title id="lp-d">लोअर PCS 2026 प्रारंभिक का विषयवार वितरण</title>
+        <rect width="900" height={groups.length * 46 + 20} fill="#f8fafc" />
+        {groups.map((g, i) => (<g>
+          <text x="392" y={38 + i * 46} font-size="15" text-anchor="end" fill="#1f2937">{g.name}</text>
+          <rect x="404" y={20 + i * 46} width={(430 * g.k) / maxN} height="26" rx="4" fill={g.color} />
+          <text x={412 + (430 * g.k) / maxN} y={38 + i * 46} font-size="15" font-weight="800" fill="#1f2937">{g.k}</text>
+        </g>))}
+      </svg>
+      <figcaption>सामान्य अध्ययन के 100 प्रश्नों में 45 उत्तराखंड से थे।<span class="cr">चित्र: पहाड़ परीक्षा · आधार: प्रश्नपत्र Set C</span></figcaption>
+    </figure>
+    <h2 id="pattern">पेपर से 5 सीख</h2>
+    <div class="pat">{patterns.map(([h, p], i) => <div><b><span>{i + 1}</span>{h}</b><p>{p}</p></div>)}</div>
+
+    <h2 id="prashn">Lower PCS Question Paper 2026 with Answers: पूरे प्रश्न और उत्तर (सभी सेट)</h2>
+    <p>स्रोत इस क्रम में देखे गए: सरकारी दस्तावेज़, मानक पुस्तकें, राष्ट्रीय प्रेस और अंत में अन्य। तर्कशक्ति की आकृतियाँ प्रश्नपत्र देखकर दोबारा बनाई गई हैं।</p>
+    <input id="find" type="search" placeholder="प्रश्न का कोई शब्द लिखें, जैसे: सिडकुल, नवरत्न, ब्रिक्स" aria-label="प्रश्न खोजें" />
+    <p id="cnt" class="note"></p>
+    {QS.map((q) => { const g = AREAS.find((a) => a.id === q.ar)!; return (
+      <article class="qc" id={`q${q.n}`} style={`--c:${g.color}`}>
+        <p class="qh"><span class="qn">{q.n}</span><span class="qt">{q.q}</span></p>
+        {q.r && <div class="ar"><p><b>अभिकथन (A):</b> {q.r[0]}</p><p><b>कारण (R):</b> {q.r[1]}</p></div>}
+        {q.st && <ol class="st">{q.st.map((s) => <li>{s}</li>)}</ol>}
+        {q.m && <div class="table-wrap"><table class="mt">
+          <thead><tr><th>सूची-I ({q.m.h[0]})</th><th>सूची-II ({q.m.h[1]})</th></tr></thead>
+          <tbody>{q.m.a.map((x, i) => <tr><td><b>{'ABCD'[i]}.</b> {x}</td><td><b>{i + 1}.</b> {q.m!.b[i]}</td></tr>)}</tbody>
+        </table></div>}
+        {q.fig && <div class="fig" set:html={q.fig} />}
+        <ol class="op">{q.o.map((o, i) => <li class={i === q.a ? 'ok' : ''}><b>({'ABCD'[i]})</b> {o}</li>)}</ol>
+        <p class="an"><b class={q.a < 0 ? 'ab x' : 'ab'}>{q.a < 0 ? 'उत्तर: समीक्षा में' : `उत्तर: (${'ABCD'[q.a]}) ${q.o[q.a]}`}</b> {q.a >= 0 && <span class={`cf ${q.c}`}>{CF[q.c]}</span>}</p>
+        <p class="why">{q.why}{q.href && <> <a href={q.href}>पढ़िए: {q.lbl}</a></>}</p>
+        {q.s && <p class="src">स्रोत: {q.s.map(([t, l, u], i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener" target="_blank">{l}</a> ({TIER[t]})</>)}</p>}
+      </article>); })}
+  </section>
+)}
+
+<script>
+  const find = document.getElementById('find') as HTMLInputElement | null;
+  const cards = [...document.querySelectorAll<HTMLElement>('.lp .qc')];
+  find?.addEventListener('input', () => {
+    const t = find.value.trim(); let n = 0;
+    cards.forEach((c) => { const show = !t || (c.textContent ?? '').includes(t); c.hidden = !show; if (show) n++; });
+    document.getElementById('cnt')!.textContent = t ? `${n} प्रश्न मिले` : '';
+  });
+</script>
+
+<style>
+  .ast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .ast div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .ast b { display: block; font-size: 1.45rem; color: #0f766e; }
+  .ast span { font-size: .8rem; }
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
+  .grid a { display: flex; justify-content: space-between; border-radius: 6px; padding: 4px 6px; text-decoration: none; font-weight: 800; color: #14532d; background: #dcfce7; font-size: .9rem; }
+  .grid a i { font-style: normal; font-weight: 400; color: #475569; font-size: .75rem; }
+  .grid a.m { background: #fef3c7; color: #92400e; }
+  .grid a.u { background: #e5e7eb; color: #374151; }
+  .lg span { padding: 1px 8px; border-radius: 6px; } .lg .h { background: #dcfce7; } .lg .m { background: #fef3c7; } .lg .u { background: #e5e7eb; }
+  #find { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 10px; }
+  .note { font-size: .88rem; color: var(--muted); }
+  .pat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .pat div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .pat b { display: flex; gap: 8px; align-items: center; color: #134e4a; }
+  .pat b span { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #0f766e; color: #fff; font-size: .8rem; display: grid; place-items: center; }
+  .pat p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; }
+  .qc { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 12px 14px; margin: 10px 0; scroll-margin-top: 130px; }
+  .qh { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 6px; }
+  .qh .qn { flex: none; min-width: 34px; height: 30px; border-radius: 8px; background: var(--c); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  .qh .qt { flex: 1; font-weight: 600; line-height: 1.55; }
+  .qh .pp { flex: none; font-size: .72rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .ast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 12px 0; }
+  .ar { margin: 4px 0 6px 44px; } .ar p { margin: 0 0 4px; }
+  .fig { margin: 6px 0 8px 44px; } .fig :global(svg) { width: 100%; height: auto; display: block; }
+  .src { margin: 4px 0 0 44px; font-size: .8rem; color: var(--muted); }
+  .ab.x { color: #374151; }
+  .st { margin: 4px 0 6px; padding-left: 2.6em; }
+  .mt { margin: 4px 0 6px; font-size: .95rem; }
+  .op { list-style: none; margin: 4px 0 6px 44px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+  .op li.ok { color: #15803d; font-weight: 700; }
+  .an, .why { margin: 4px 0 0 44px; line-height: 1.55; }
+  .why { font-size: .92rem; }
+  .ab { color: #15803d; }
+  .cf { font-size: .74rem; color: #15803d; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .cf.m { color: #b45309; border-color: #fde68a; background: #fffbeb; }
+  .cf.u { color: #374151; border-color: #d1d5db; background: #f3f4f6; }
+  @media (max-width: 760px) {
+    .ast { grid-template-columns: repeat(2, 1fr); }
+    .grid { grid-template-columns: repeat(5, 1fr); }
+    .op { grid-template-columns: 1fr; }
+    .st, .op, .an, .why, .ar, .fig, .src { margin-left: 6px; }
+    .qh { flex-wrap: wrap; }
+  }
+</style>

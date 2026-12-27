@@ -697,3 +697,10 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - `src/lib/notices.ts`: a "(dd/mm/yyyy – dd/mm/yyyy)" window in a title now ends every notice, not only admit cards.
 - Rechecked as still not issued: syllabus for 84 and 85, SI physical date, RO/ARO 2026 advertisement.
 - When adding a notice by hand, open the PDF and set `until` or `examDate` at the same time.
+
+## 2026-12-27: Lower PCS 2026 prelims answer key, Set C (exam day)
+- `/answer-key/lower-pcs-2026/` now has all 150 Set C questions, answers, explanations and tiered sources. Data: `src/data/lower-pcs-2026-key.ts`; UI: `src/components/LpcsPaper.astro` (rendered by `answer-key/[slug].astro`). `KEY_C` feeds the tap-your-answers calculator with `keyStatus: 'expected'`. '?' in a key = no answer yet, never counted.
+- Under review: Q17 (Ibbotson incident names) and Q37 (ONORC rank 2025-26) have no answer; Q62 (Anasagar lake) is C, disputed. Probable only: Q10, 12, 35, 46, 50, 71, 143.
+- Reasoning figures are redrawn as SVG. Never publish the photos: the pages carry the booklet serial number.
+- When UKPSC's key comes: fix `a`/`c`, set `keyStatus: 'provisional'` and `keyUrl` in answer-keys.ts, add keys for sets A, B, D, and change the "unofficial" wording on the page, homepage card, /exams/ and the Lower PCS page.
+- Not done yet: "how much came from our site" box (needs a per-question check), PYQ JSON for the 45 Uttarakhand questions, adding missing facts to chapters. `src/data/lower-pcs-2026.ts` (separate analysis page) stays empty; the answer-key page covers it.

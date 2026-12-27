@@ -59,6 +59,7 @@ const lpcsOver = phase('LPCS') === 'over';
 const conTotal = CONSTABLE_POSTS.reduce((a, p) => a + p[2], 0);
 const paths = [
   { href: '/exams/uksssc-snatak-star-2026/', t: 'UKSSSC स्नातक स्तर', s: `293 पद, ${until('87').s}`, te: 'UKSSSC Graduate Level', se: `293 posts, ${until('87').e}` },
+  { href: '/answer-key/lower-pcs-2026/', t: 'लोअर PCS आंसर की', s: 'Set C के सभी 150 प्रश्न हल, स्कोर निकालिए', te: 'Lower PCS Answer Key', se: 'Set C, all 150 solved' },
   { href: '/exams/lower-pcs-2026/', t: 'लोअर PCS 2026', s: lpcsOver ? 'उत्तर कुंजी, मुख्य परीक्षा' : 'प्रारंभिक 27 दिसंबर', te: 'Lower PCS 2026', se: lpcsOver ? 'Answer key, mains' : 'Prelims on 27 Dec' },
   { href: '/exams/uttarakhand-police-constable/', t: 'पुलिस कांस्टेबल', s: `${conTotal} पद, ${until('84').s}`, te: 'Police Constable', se: `${conTotal} posts, ${until('84').e}` },
   { href: '/answer-key/uksssc-junior-assistant-answer-key-2026/', t: 'कनिष्ठ सहायक आंसर की', s: 'आयोग की कुंजी जारी, 140 प्रश्न', te: 'Junior Assistant Answer Key', se: 'Official key out, 140 questions' },
