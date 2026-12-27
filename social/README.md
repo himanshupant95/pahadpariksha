@@ -13,6 +13,8 @@
 
 **27 Dec 2026, Lower PCS Set C answer key** (picture `ads/lpcs-key-4x5.jpg`, pin `ads/lpcs-key-2x3.jpg`, text approved by Himanshu): Instagram instagram.com/pahadpariksha/p/DhchpheMdRR/, Facebook Page photo post, Pinterest pin/889038782750502003 (GK board, link /answer-key/lower-pcs-2026/), YouTube community post Ugkxxm8Zxa2Me6cOU0KWP1kwlabdxWqw1pM4. Telegram was posted earlier the same day. Note: on YouTube Posts, type the text before adding the image, and click Post by element, because the page shifts.
 
+**27 Dec 2026, 2:40 pm, Lower PCS paper analysis** (picture `ads/lpcs-analysis-4x5.jpg`): Telegram channel only, t.me/pahadpariksha/426, link /exams/lower-pcs-2026-prelims-analysis/. Not posted on the other platforms.
+
 ## Rules agreed
 - Post as Himanshu / Pahad Pariksha openly; disclose the site is ours; no fake accounts.
 - Value first, one link per post, pointing to the page that answers the question.
