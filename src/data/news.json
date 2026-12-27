@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-27T02:40:43.229Z",
+ "updated": "2026-12-27T06:42:04.333Z",
  "items": [
+  {
+   "id": "4d84ef28da49",
+   "title": "Dehradun News: गौरव सम्मान यात्रा की शुरुआत, गणेश जोशी ने वाहनों को दिखाई हरी झंडी",
+   "link": "https://www.amarujala.com/dehradun/gaurav-samman-yatra-begins-ganesh-joshi-flags-off-the-vehicles-dehradun-news-c-5-hld1006-1140875-2026-12-27",
+   "source": "Amar Ujala",
+   "published": "2026-12-27T06:38:09.000Z",
+   "lang": "hi",
+   "summary": "उन्होंने प्रचार रथों का फ्लैग ऑफ कर यात्रा का शुभारंभ किया।",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-27T06:41:55.333Z"
+  },
   {
    "id": "50b5ec29a8d0",
    "title": "India revises travel permit rules for Kashmir, Ladakh and Uttarakhand",
@@ -77,6 +90,18 @@
    "firstSeen": "2026-12-26T22:17:09.973Z"
   },
   {
+   "id": "2992da6c8d10",
+   "title": "CM Dhami launches projects worth over Rs 26 cr in Uttarakhand’s Pauri Garhwal",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemFLOS1TdWJmb1NPTFhFUmJkZ3pOcVp6TWhtLV9yVWpWdUZpRUFHUGY5dDBSYXlRSnoyUlhzQ0xXTjNqVXpFd2J6Snpxa1M2SGNNdDl5cjlYajE5VDhxdGNFbzZfSnNOb2xMSlNiTXpDc3UxeDZPU2ZvZEpKZl8tWGVvUUdEaDZDZ2pHSm9GcGZ1bGs3dzIzMHlRYmhwQnJBeTVERg?oc=5",
+   "source": "DD News",
+   "published": "2026-12-26T19:11:55.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2026-12-27T06:42:03.130Z"
+  },
+  {
    "id": "cd7f0a29d4e8",
    "title": "Delhi-Haridwar Expressway opens for traffic for trial run",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjU3VU8xVTNNY1pnZ2FlTy1Vbl80NmdNS2p6Rk82N3FqZXVHRnZTeWtWOXZwcnhISjFUUHRxd0xEdTNMNUhETE9mTGYzeS12OU1BREQyclllcDNKZEloQWVMM29BNG5fcE9FMFZBZGg2cU54LW90ejctdFNUS1dTOHNzcjJKRUpa?oc=5",
@@ -111,7 +136,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "संस्कृति",
-   "sources": [],
+   "sources": [
+    "हिन्दुस्थान समाचार"
+   ],
    "firstSeen": "2026-12-26T22:17:12.851Z"
   },
   {
@@ -504,6 +531,18 @@
    "cat": "पर्यावरण",
    "sources": [],
    "firstSeen": "2026-12-25T23:08:51.593Z"
+  },
+  {
+   "id": "35126c43fb1c",
+   "title": "उत्तराखंड: पाँच वर्षों में मात्र 45 दिन विधानसभा सत्र संचालित होना लोकतंत्र के लिए चिंताजनक : सुमित हृदयेश",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkV1R3ViMmcxbjduVEVlNDVCSHNLMUZFV1BxZ2FtdUdnRVBtcmkwRTVuVmtLVGdOenA3LVNnRk5jY1J4UjRUREZ4TmlKbUVZaE9oYV9FOXZqZV9ocll3aTAwcFpvcDFhRmtTdWFqdVdRcnQ1cUhJcGVOeFFhWHJTOEMzLWFnXzM5QXhMMUxEVi1Oc2g5Y1NLS2FuUlRkYlg3RWZwZjFlb3hwRnVHUU1FeHFZUVRMWG0wcjFyWFdvNWhrZXlKOHBpX0hLcS14d2tHT0Fj?oc=5",
+   "source": "Khabar Pahad",
+   "published": "2026-12-25T14:42:10.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-27T06:42:01.128Z"
   },
   {
    "id": "90001c0ee406",
