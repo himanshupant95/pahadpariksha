@@ -43,7 +43,7 @@ const schema = [
   <p class="lead">परीक्षा: <b>{hiDate(e.examDate)}</b> · {e.pattern}{e.posts ? ` · ${e.posts} पद` : ''}</p>
 
   <div class="ak-status" id="ak-status"></div>
-  {e.analysis && <a class="ak-an" href={e.analysis}><b>📝 प्रश्नपत्र का विश्लेषण:</b> उत्तराखंड खंड के सभी प्रश्न, हमारे उत्तर और व्याख्या →</a>}
+  {e.analysis && <a class="ak-an" href={e.analysis}><b>📝 प्रश्नपत्र का विश्लेषण:</b>{lp ? ' पेपर का स्तर कैसा था और अगले UKPSC पेपरों में क्या पूछा जा सकता है →' : ' उत्तराखंड खंड के सभी प्रश्न, हमारे उत्तर और व्याख्या →'}</a>}
   {e.key && e.keyStatus === 'expected' && <p class="ak-warn"><b>ध्यान दीजिए:</b> यह आयोग की नहीं, हमारी शोध-आधारित संभावित उत्तर कुंजी है। आयोग की अनंतिम कुंजी आते ही यहाँ वही लगेगी, तब अंक बदल सकते हैं।</p>}
   {e.keyUrl && e.keyStatus !== 'expected' && <p class="muted">आयोग की {e.keyStatus === 'final' ? 'अंतिम' : 'अनंतिम'} उत्तर कुंजी: <a href={e.keyUrl} rel="noopener" target="_blank">आधिकारिक PDF</a></p>}
 

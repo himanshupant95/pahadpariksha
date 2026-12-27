@@ -1,0 +1,172 @@
+---
+// Difficulty, question style and what to expect next, after the Lower PCS 2026 prelims (Set C).
+// All counts are computed from the question data. The difficulty label is our own reading, and the page says so.
+import Base from '../../layouts/Base.astro';
+import TgExamCta from '../../components/TgExamCta.astro';
+import '../../styles/boxes.css';
+import { QS, AREAS } from '../../data/lower-pcs-2026-key';
+import { QS as UP26 } from '../../data/upper-pcs-2026';
+import { UKPSC_CAL, UKPSC_CAL_URL } from '../../data/exams';
+import lp21 from '../../data/pyq/lower-pcs-2021-pre.json';
+import lp24 from '../../data/pyq/lower-pcs-2024-pre.json';
+
+// "Indirect" = statements, matching, assertion-reason, pairs or ordering. Everything else is a direct one-line question.
+const WORDS = /सूची-I|युग्म|कथन|कालक्रम|आरोही|घटते क्रम/;
+const ind = (q: any) => !!(q.st?.length || q.m || q.r || q.ar?.length === 2 && Array.isArray(q.ar) || WORDS.test(q.q));
+const uk = QS.filter((q) => q.ar === 'uk');
+const ga = QS.filter((q) => q.ar !== 'tark');
+const L21 = ((lp21 as any).questions ?? lp21) as any[], L24 = ((lp24 as any).questions ?? lp24) as any[];
+const rows = [
+  { n: 'लोअर PCS 2021', t: L21.length, i: L21.filter(ind).length },
+  { n: 'लोअर PCS 2024', t: L24.length, i: L24.filter(ind).length },
+  { n: 'अपर PCS 2026', t: UP26.length, i: UP26.filter(ind).length },
+  { n: 'लोअर PCS 2026', t: uk.length, i: uk.filter((q) => ind({ ...q, ar: undefined })).length },
+];
+const pct = (a: number, b: number) => Math.round((a / b) * 100);
+const gaInd = ga.filter((q) => ind({ ...q, ar: undefined })).length;
+const AR = uk.filter((q) => q.r).length, MT = uk.filter((q) => q.m).length;
+const isInd = (q: any) => ind({ ...q, ar: undefined });
+const easy = uk.filter((q) => q.pre === 1 && !isInd(q)), hard = uk.filter((q) => !q.pre), mid = uk.filter((q) => !easy.includes(q) && !hard.includes(q));
+const figs = QS.filter((q) => q.fig).length;
+const cnt = (id: string) => QS.filter((q) => q.ar === id).length;
+const parts: [string, number, string, string][] = [
+  ['उत्तराखंड', cnt('uk'), 'मध्यम से कठिन', 'विषय जाने-पहचाने थे, पर पूछने का ढंग घुमावदार था। सुधार सभाएँ, सुभाष रेजिमेंट और इबटसन कांड जैसे प्रश्न सामान्य नोट्स से आगे के थे।'],
+  ['भारत का सामान्य अध्ययन', cnt('gs'), 'मध्यम', 'संविधान के अनुच्छेद, बजट 2026-27 और भूगोल के मिलान ज़्यादा थे। जिसने अनुच्छेद संख्या सहित पढ़े थे, उसे यहाँ बढ़त मिली।'],
+  ['विज्ञान और कंप्यूटर', cnt('sci'), 'आसान से मध्यम', 'स्कूल स्तर का विज्ञान और कंप्यूटर की बुनियादी बातें। यह हिस्सा जल्दी अंक देता है।'],
+  ['राष्ट्रीय सामयिकी', cnt('ca'), 'मध्यम', 'खेल, जी7 और ब्रिक्स जैसी 2026 की बड़ी ख़बरें।'],
+  ['सामान्य बुद्धि परीक्षण', cnt('tark'), 'आसान से मध्यम, पर समय लेने वाला', `${figs} प्रश्न आकृति वाले थे। गणित दसवीं स्तर का था, पर हर प्रश्न में लिखकर हल करना पड़ता है।`],
+];
+const expect: [string, string, string][] = [
+  ['सीधे प्रश्न कम, कथन और मिलान ज़्यादा', `उत्तराखंड के ${uk.length} प्रश्नों में ${rows[3].i} घुमाकर पूछे गए। नवंबर के अपर PCS में भी यही ढंग दिखा। अब तथ्य के साथ उसका कारण और साल भी याद रखिए।`, 'मज़बूत संकेत'],
+  ['अभिकथन और कारण', `इस बार उत्तराखंड खंड में ${AR} प्रश्न इसी तरह के थे। हमारे 2021 और 2024 के लोअर PCS संकलन में ऐसा एक भी प्रश्न नहीं है। इनमें दोनों वाक्य सही होकर भी जोड़ गलत हो सकता है।`, 'नया रुझान'],
+  ['जनगणना 2011 की ज़िलेवार तालिका', 'इस पेपर में ज़िलों के घनत्व पर दो मिलान प्रश्न आए। 2021 और 2024 में भी जनगणना से प्रश्न थे। घनत्व, लिंगानुपात और साक्षरता का पूरा क्रम देखिए।', 'मज़बूत संकेत'],
+  ['ज़िला किसका है', 'हिमनद, बुग्याल, दर्रे और जलविद्युत परियोजनाएँ ज़िले से जोड़कर पूछी गईं। नक्शे के साथ पढ़ेंगे तो ये प्रश्न कुछ सेकंड में हो जाते हैं।', 'मज़बूत संकेत'],
+  ['परीक्षा से पहले के 12 महीने', 'राज्य की 2026 की घटनाओं पर लगातार पाँच प्रश्न आए (46 से 50)। दिव्य कला मेला और नाबार्ड दिवस जैसी छोटी ख़बर भी पूछी गई।', 'मज़बूत संकेत'],
+  ['राज्य के कानून, धारा तक', 'पंचायती राज अधिनियम 2016 से अपर और लोअर, दोनों पेपरों में प्रश्न आए। संस्था के साथ उसका सचिव, बैठक और समितियाँ भी पढ़िए।', 'संभावना है'],
+  ['गोरखा काल के कर और पद', 'इस पेपर में गोरखा शासन पर तीन प्रश्न थे। करों की तालिका छोटी है और बार-बार काम आती है।', 'संभावना है'],
+  ['एक शब्द बदलकर गलत कथन', 'सिडकुल 2002 में बना, कथन में 2005 लिखा था। वित्त आयोग अनुच्छेद 280 में है, कथन में 281 था। साल और संख्या पर नज़र रखिए।', 'मज़बूत संकेत'],
+];
+const NEXT = ['2027-04-25', '2027-05-30', '2027-06-06'];
+const cal = UKPSC_CAL.filter((c) => NEXT.includes(c[0]));
+const links: [string, string, string][] = [
+  ['जनगणना और ज़िलों का घनत्व', '/geography/population-settlement/#ghanatva', 'सभी 13 ज़िले क्रम से'],
+  ['ज़िलों की तुलना', '/gk/uttarakhand-tulnatmak-talikayen/', 'क्षेत्रफल से साक्षरता तक एक तालिका'],
+  ['गोरखा शासन', '/history/gorkha-rule/', 'कर, पद और तिथियाँ'],
+  ['पंचायती राज', '/polity/panchayati-raj/', 'अधिनियम 2016 की ज़रूरी धाराएँ'],
+  ['वर्ष 2025-26 की घटनाएँ', '/gk/uttarakhand-varsh-2025-26/', 'तिथि क्रम से'],
+  ['UKPSC के पिछले प्रश्न', '/pyq/series/', 'विषयवार, व्याख्या सहित'],
+];
+const URL_ = 'https://pahadpariksha.in/exams/lower-pcs-2026-prelims-analysis/';
+const faq = [
+  { q: 'UKPSC लोअर PCS 2026 प्रारंभिक का स्तर कैसा था?', a: `हमारे आकलन में पेपर मध्यम से थोड़ा कठिन था। सामान्य अध्ययन के ${ga.length} प्रश्नों में ${gaInd} कथन, मिलान, युग्म या अभिकथन-कारण वाले थे। इसलिए समय ज़्यादा लगा।` },
+  { q: 'लोअर PCS 2026 में उत्तराखंड से कितने प्रश्न आए?', a: `150 में से ${uk.length} प्रश्न, यानी ${pct(uk.length, 150)}%। ये प्रश्न संख्या 6 से 50 तक थे (Set C)।` },
+  { q: 'लोअर PCS 2026 की संभावित कटऑफ कितनी होगी?', a: 'अभी कोई भरोसेमंद संख्या नहीं दी जा सकती। कटऑफ अभ्यर्थियों के अंकों और पदों की संख्या से बनती है। अपना स्कोर उत्तर कुंजी वाले पेज पर जोड़िए।' },
+  { q: 'UKPSC की अगली बड़ी प्रारंभिक परीक्षा कौन-सी है?', a: 'आयोग के कैलेंडर में RO/ARO 2026 की प्रारंभिक परीक्षा 30 मई 2027 को प्रस्तावित है। तिथियाँ बदल सकती हैं।' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
+    { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
+    { '@type': 'ListItem', position: 3, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' },
+    { '@type': 'ListItem', position: 4, name: 'पेपर विश्लेषण', item: URL_ } ] },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'UKPSC Lower PCS 2026 पेपर विश्लेषण: स्तर, प्रश्नों का ढंग और आगे क्या पूछा जा सकता है', datePublished: '2026-12-27', dateModified: '2026-12-27', inLanguage: 'hi', author: { '@type': 'Organization', name: 'पहाड़ परीक्षा' }, mainEntityOfPage: URL_ },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="UKPSC Lower PCS 2026 Paper Analysis: स्तर और आगे की तैयारी" description={`UKPSC लोअर PCS 2026 प्रारंभिक का विश्लेषण: पेपर कितना कठिन था, 2021 और 2024 से क्या बदला, और RO/ARO जैसी अगली परीक्षाओं में क्या पूछा जा सकता है।`} schema={schema}>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a> › पेपर विश्लेषण</nav>
+
+  <header class="ah">
+    <p class="ak">UKPSC · प्रारंभिक परीक्षा · 27 दिसंबर 2026 · Set C</p>
+    <h1>लोअर PCS 2026 पेपर विश्लेषण: <span>स्तर कैसा था, आगे क्या आएगा</span></h1>
+    <p>पेपर <b>मध्यम से थोड़ा कठिन</b> था। विषय पुराने थे, पूछने का ढंग नया था। सीधे एक लाइन वाले प्रश्न घटे और कथन, मिलान और अभिकथन-कारण बढ़े।</p>
+    <div class="ast">
+      <div><b>{gaInd}/{ga.length}</b><span>सामान्य अध्ययन के प्रश्न घुमाकर पूछे गए</span></div>
+      <div><b>{uk.length}/150</b><span>प्रश्न उत्तराखंड के</span></div>
+      <div><b>{AR}</b><span>अभिकथन-कारण, केवल उत्तराखंड खंड में</span></div>
+      <div><b>48 सेकंड</b><span>हर प्रश्न के लिए औसत समय</span></div>
+    </div>
+  </header>
+
+  <a class="cta" href="/answer-key/lower-pcs-2026/">सभी 150 प्रश्न और उत्तर देखिए, अपना स्कोर निकालिए →</a>
+
+  <h2 id="star">पेपर का स्तर, खंड के हिसाब से</h2>
+  <p>स्तर का यह आकलन हमारा है, आयोग का नहीं। हमने तीन बातें देखीं: तथ्य कितना जाना-पहचाना है, प्रश्न सीधा है या घुमाकर पूछा गया है, और हल करने में कितना समय लगता है।</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>खंड</th><th>प्रश्न</th><th>स्तर</th><th>क्यों</th></tr></thead>
+    <tbody>{parts.map(([n, k, l, w]) => <tr><td><b>{n}</b></td><td>{k}</td><td><b>{l}</b></td><td>{w}</td></tr>)}</tbody>
+  </table></div>
+
+  <h3>उत्तराखंड के {uk.length} प्रश्नों में आसान कितने</h3>
+  <div class="lv" role="img" aria-label={`आसान ${easy.length}, मध्यम ${mid.length}, कठिन ${hard.length}`}>
+    <span class="e" style={`flex:${easy.length}`}>आसान <b>{easy.length}</b></span><span class="m" style={`flex:${mid.length}`}>मध्यम <b>{mid.length}</b></span><span class="h" style={`flex:${hard.length}`}>कठिन <b>{hard.length}</b></span>
+  </div>
+  <p class="muted">नियम सीधा रखा है। <b>आसान:</b> सीधा प्रश्न, जिसका उत्तर हमारे अध्यायों में पहले से था। <b>मध्यम:</b> तथ्य मौजूद था, पर प्रश्न घुमाकर पूछा गया। <b>कठिन:</b> ऐसा तथ्य, जो परीक्षा से पहले हमारे अध्यायों में भी नहीं था।</p>
+
+  <h2 id="badlav">2021 से अब तक क्या बदला</h2>
+  <p>नीचे सिर्फ़ उत्तराखंड के प्रश्न हैं। हर पट्टी बताती है कि उनमें से कितने घुमाकर पूछे गए, यानी कथन, मिलान, युग्म, क्रम या अभिकथन-कारण वाले।</p>
+  <div class="bars">
+    {rows.map((r) => <div class={r.n === 'लोअर PCS 2026' ? 'br now' : 'br'}><span class="bn">{r.n}</span><span class="bt"><i style={`width:${pct(r.i, r.t)}%`}></i></span><b>{r.i}/{r.t} <small>({pct(r.i, r.t)}%)</small></b></div>)}
+  </div>
+  <p class="muted">आधार: UKPSC के प्रश्नपत्रों से उत्तराखंड के प्रश्नों का हमारा संकलन।</p>
+  <p>इसका मतलब यह है कि एक लाइन के नोट्स अब काफ़ी नहीं हैं। "सिडकुल 2002" याद हो, तभी 2005 वाला कथन पकड़ में आता है। इसलिए हर तथ्य के साथ उसका साल, जगह और कारण भी पढ़िए।</p>
+
+  <h2 id="aage">अगले UKPSC पेपरों में क्या उम्मीद रखें</h2>
+  <p>ये अनुमान इसी साल के अपर और लोअर PCS और पुराने पेपरों के रुझान से निकले हैं। रुझान बदल भी सकता है, इसलिए इन्हें तैयारी की दिशा मानिए, पक्की सूची नहीं।</p>
+  <div class="pat">{expect.map(([h, p, s], i) => <div><b><span>{i + 1}</span>{h}</b><p>{p}</p><em class={s === 'संभावना है' ? 'w' : ''}>{s}</em></div>)}</div>
+
+  <h2 id="pariksha">अब कौन-सी परीक्षाएँ हैं</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>प्रस्तावित तिथि</th><th>परीक्षा</th></tr></thead>
+    <tbody>{cal.map((c) => <tr><td><b>{c[1]}</b></td><td>{c[2]}</td></tr>)}</tbody>
+  </table></div>
+  <p>ये तिथियाँ <a href={UKPSC_CAL_URL} rel="nofollow noopener" target="_blank">आयोग के कैलेंडर</a> से हैं और बदल सकती हैं। लोअर PCS की मुख्य परीक्षा की तिथि इस कैलेंडर में नहीं है। 2023 में RO/ARO का प्रारंभिक पेपर भी 150 अंकों और दो घंटे का था। इसलिए लोअर PCS की यह तैयारी वहाँ सीधे काम आएगी। विस्तार से: <a href="/exams/ukpsc-ro-aro-2026/">RO/ARO 2026</a>।</p>
+
+  <h2 id="taiyari">तैयारी में क्या बदलें</h2>
+  <ol class="steps">
+    <li><b>तथ्य को कथन बनाकर पढ़िए</b>हर अध्याय के बाद ख़ुद से दो सही और एक गलत कथन बनाइए। गलती पकड़ने की आदत यहीं से बनती है।</li>
+    <li><b>ज़िलों की एक तालिका बनाइए</b>हर ज़िले के सामने उसका हिमनद, दर्रा, बुग्याल, परियोजना और घनत्व लिखिए।</li>
+    <li><b>महीने में एक बार राज्य की ख़बरें दोहराइए</b>तिथि, जगह और आयोजक तीनों लिखिए, क्योंकि कथन इन्हीं को बदलकर बनते हैं।</li>
+    <li><b>तर्कशक्ति पर रोज़ 20 मिनट दीजिए</b>50 अंक यहीं हैं और इनमें रटना नहीं पड़ता। घड़ी लगाकर अभ्यास कीजिए।</li>
+    <li><b>पहले पक्के प्रश्न कीजिए</b>गलत उत्तर पर ¼ अंक कटता है। दो विकल्प कट जाएँ, तो अंदाज़ा लगाना फ़ायदे का सौदा है। बिल्कुल अनजान प्रश्न पर समय मत लगाइए।</li>
+  </ol>
+  <h3>यहाँ से शुरू कीजिए</h3>
+  <ul class="lk">{links.map(([n, h, d]) => <li><a href={h}>{n}</a><small>{d}</small></li>)}</ul>
+
+  <TgExamCta />
+
+  <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+  <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+</Base>
+
+<style>
+  .ah { background: linear-gradient(135deg, #1e1b4b, #3730a3 60%, #0f766e); color: #e0e7ff; border-radius: 18px; padding: 24px; margin: 8px 0 14px; }
+  .ak { margin: 0 0 6px; font-size: .82rem; font-weight: 700; color: #c7d2fe; }
+  .ah h1 { color: #fff; margin: 0 0 8px; } .ah h1 span { color: #fdba74; }
+  .ah > p { margin: 0 0 14px; max-width: 780px; } .ah p b { color: #fff; }
+  .ast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .ast div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 12px; padding: 10px 12px; }
+  .ast b { display: block; font-size: 1.4rem; color: #fff; } .ast span { font-size: .8rem; }
+  .cta { display: inline-block; background: var(--green); color: #fff; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  .lv { display: flex; gap: 3px; border-radius: 12px; overflow: hidden; margin: 10px 0; }
+  .lv span { padding: 12px 6px; text-align: center; color: #fff; font-size: .9rem; white-space: nowrap; min-width: 0; } .lv b { font-size: 1.15rem; }
+  .lv .e { background: #15803d; } .lv .m { background: #b45309; } .lv .h { background: #b91c1c; }
+  .bars { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 10px 0; }
+  .br { display: grid; grid-template-columns: 130px 1fr 110px; gap: 12px; align-items: center; margin: 9px 0; }
+  .bn { font-weight: 600; font-size: .92rem; } .br b { font-size: .95rem; } .br small { font-weight: 400; color: var(--muted); }
+  .bt { height: 22px; background: #eef2ff; border-radius: 6px; overflow: hidden; } .bt i { display: block; height: 100%; background: #94a3b8; }
+  .now .bt i { background: #4338ca; } .now .bn { color: #3730a3; font-weight: 800; }
+  .pat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .pat div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .pat b { display: flex; gap: 8px; align-items: center; color: #312e81; }
+  .pat b span { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #4338ca; color: #fff; font-size: .8rem; display: grid; place-items: center; }
+  .pat p { margin: 6px 0 8px; font-size: .92rem; line-height: 1.55; }
+  .pat em { font-style: normal; font-size: .76rem; font-weight: 700; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 99px; padding: 2px 10px; }
+  .pat em.w { color: #b45309; background: #fffbeb; border-color: #fde68a; }
+  .lk { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+  .lk li { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; } .lk a { font-weight: 700; } .lk small { display: block; color: var(--muted); }
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--green); } .faq p { margin: 8px 0 0; }
+  h2[id] { scroll-margin-top: 130px; }
+  @media (max-width: 760px) { .ast { grid-template-columns: repeat(2, 1fr); } .br { grid-template-columns: 1fr auto; gap: 2px 10px; } .bt { grid-column: 1 / -1; grid-row: 2; height: 16px; } .lv span { font-size: .8rem; } }
+</style>
