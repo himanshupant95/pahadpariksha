@@ -1,0 +1,39 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:K;src:url(f/Khand-Bold.ttf)}@font-face{font-family:M;font-weight:700;src:url(f/Mukta-Bold.ttf)}@font-face{font-family:M;font-weight:600;src:url(f/Mukta-SemiBold.ttf)}@font-face{font-family:H;src:url(f/Kalam-Bold.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#0d382b;font-family:M;font-weight:600;color:#1d2622;position:relative}
+#bg{position:absolute;inset:-60px;background:radial-gradient(circle at 50% 38%,#17553f 0,#0d382b 62%,#082219 100%)}
+.brand{position:absolute;left:64px;top:150px;display:flex;gap:18px;align-items:center;color:#fff}.brand img{width:80px;border-radius:17px}.brand b{font:700 38px/1.1 M;display:block}.brand span{font-size:27px;color:#f2c14e}
+.sheet{position:absolute;left:58px;right:58px;top:480px;height:820px;background:#fbf7ec;border-radius:10px;box-shadow:0 34px 70px #0008;padding:50px 30px 0 126px;transform-origin:50% 60%}
+.sheet:before{content:'';position:absolute;left:92px;top:0;bottom:0;width:3px;background:#e3a7a0}.sheet:after{content:'';position:absolute;inset:0;border-radius:10px;background:repeating-linear-gradient(#0000 0 103px,#cfdbe6 103px 105px);background-position:0 150px;opacity:.55;pointer-events:none}
+.qn{font:700 36px M;color:#6b746f;position:relative;z-index:2}.ln{font:700 90px/206px M;position:relative;z-index:2;margin-top:34px;letter-spacing:-.5px}.w{position:relative;display:inline-block;white-space:nowrap}
+.w svg{position:absolute;left:-14px;top:50%;width:calc(100% + 28px);height:70px;margin-top:-35px;overflow:visible}.fx{position:absolute;left:50%;bottom:140px;transform:translateX(-50%) rotate(-3deg);font:96px/1 H;color:#cf2318;white-space:nowrap}
+.hint{position:absolute;left:0;right:0;top:1345px;text-align:center;color:#fff;font:700 54px/1.35 M}.hint b{color:#f2c14e}
+.why{position:absolute;left:80px;right:80px;top:1350px;text-align:center;color:#fff;font:700 58px/1.35 M;text-wrap:balance}
+.omr{position:absolute;left:0;right:0;top:360px;display:flex;justify-content:center;gap:26px}.o{width:58px;height:58px;border-radius:50%;border:4px solid #f2c14e;color:#f2c14e;font:700 30px/50px M;text-align:center;position:relative;overflow:hidden}.o i{position:absolute;inset:0;background:#f2c14e;border-radius:50%}
+#hook,#end{position:absolute;inset:0;color:#fff;text-align:center;padding:0 60px}#hook .k{margin-top:400px;font:700 46px M;color:#f2c14e}#hook h1{font:190px/1.02 K;margin-top:26px}#hook h1 span{position:relative;display:inline-block}#hook svg{position:absolute;left:-20px;right:-20px;bottom:-34px;width:calc(100% + 40px);height:60px;overflow:visible}#hook p{font:700 66px/1.35 M;margin-top:90px}
+#end h2{font:170px/1.05 K;margin-top:420px}#end p{font:700 60px/1.4 M;color:#f2c14e;margin-top:34px}#end .u{display:inline-block;margin-top:70px;background:#fbf7ec;color:#0d382b;font:700 56px/1.3 M;padding:26px 46px;border-radius:20px}#end small{display:block;margin-top:56px;font:600 34px/1.45 M;color:#dfe9e4}
+</style><body><div id=bg></div><div class=brand><img src=logo-238.png><div><b>पहाड़ परीक्षा</b><span>UKPSC लोअर PCS 2026 का पेपर</span></div></div>
+<div id=hook><div class=k>UKPSC लोअर PCS, 27 दिसंबर</div><h1>पेपर में<br><span>5 लाइनें<svg viewBox="0 0 100 10" preserveAspectRatio=none><path id=hu d="M1 6 C20 1 38 9 55 4 S86 8 99 3" fill=none stroke="#ff5a45" stroke-width=9 vector-effect=non-scaling-stroke stroke-linecap=round /></svg></span><br>गलत थीं</h1><p>हर लाइन में एक गलती है<br>पकड़ के दिखाओ</p></div>
+<div id=q><div class=omr id=omr></div><div class=sheet id=sh><div class=qn id=qn></div><div class=ln id=ln></div></div><div class=hint id=hint></div><div class=why id=why></div></div>
+<div id=end><h2>5 में से<br>कितनी पकड़ीं?</h2><p>कमेंट में स्कोर लिखो</p><div class=u>पूरी उत्तर कुंजी<br>pahadpariksha.in</div><small>उत्तर हमारी संभावित कुंजी से हैं।<br>आयोग की कुंजी अभी आनी बाकी है।</small></div>
+<script>
+const Q=[["सिडकुल की स्थापना<br>","2005","में हुई","2002","सिडकुल कंपनी <b>2002</b> में बनी थी"],
+["विष्णुप्रयाग परियोजना<br>","रुद्रप्रयाग","में है","चमोली","अलकनंदा पर, <b>चमोली</b> ज़िले में, 400 मेगावाट"],
+["ज़िला पंचायत की बैठक<br>","6 महीने","में एक बार","3 महीने","पंचायती राज अधिनियम 2016: <b>3 महीने</b> में कम से कम एक बैठक"],
+["राज्यपाल मंत्रिपरिषद्<br>","से स्वतंत्र होकर","<br>काम करते हैं","की सलाह पर","संविधान का <b>अनुच्छेद 163</b> यही कहता है"],
+["पलायन का सबसे<br>बड़ा कारण<br>","जंगली जानवर","हैं","रोज़गार","पलायन आयोग: करीब <b>50%</b> लोग काम के लिए गए"]];
+const HK=2.6,S=4.7,TH=2.35,EN=3.9;window.D=HK+S*5+EN;window.T={HK,S,TH};
+const c=x=>Math.max(0,Math.min(1,x)),e=x=>1-(1-c(x))**3,$=i=>document.getElementById(i);let cur=-1;
+omr.innerHTML=Q.map((_,i)=>`<div class=o>${i+1}<i></i></div>`).join('');
+window.draw=t=>{const k=t<HK?-1:Math.min(5,Math.floor((t-HK)/S)),u=t-HK-k*S;
+ hook.style.display=k<0?'':'none';$('q').style.display=k>=0&&k<5?'':'none';end.style.display=k==5?'':'none';
+ bg.style.transform=`scale(${1+.04*Math.sin(t*.5)})`;
+ if(k<0){hu.parentNode.style.clipPath=`inset(-60% ${100-e((t-.35)/.5)*110}% -60% -10%)`;hook.style.transform=`scale(${1+.03*t/HK})`;return}
+ if(k==5){const v=t-HK-5*S;end.style.opacity=e(v/.3);end.style.transform=`translateY(${40*(1-e(v/.45))}px)`;return}
+ if(k!=cur){cur=k;const q=Q[k];qn.textContent='कथन '+(k+1);ln.innerHTML=`${q[0]}<span class=w>${q[1]}<svg viewBox="0 0 100 20" preserveAspectRatio=none><path id=st d="M0 12 C18 4 30 16 48 9 S80 14 100 6 C84 15 60 10 40 15 S14 12 4 16" fill=none stroke="#cf2318" stroke-width=9 vector-effect=non-scaling-stroke stroke-linecap=round stroke-linejoin=round /></svg><span class=fx id=fx>${q[3]}</span></span> ${q[2]}`;why.innerHTML=q[4].replace(/<b>/g,'<b style="color:#f2c14e">');
+  document.querySelectorAll('.o').forEach((o,i)=>{o.style.color='#f2c14e'})}
+ const inn=e(u/.32);sh.style.transform=`translateY(${(1-inn)*160}px) rotate(${(k%2?.9:-.9)*inn}deg) scale(${1+.035*u/S})`;sh.style.opacity=k?c(u/.12):1;
+ const s=(u-TH)/.42,f=(u-TH-.42)/.4;st.style.opacity=s>0?1:0;fx.style.opacity=f>0?1:0;st.parentNode.style.clipPath=`inset(-60% ${100-110*c(s)}% -60% -10%)`;fx.style.clipPath=`inset(-40% ${100-110*c(f)}% -40% -10%)`;
+ const left=Math.max(1,Math.ceil((TH-u)/ (TH/3)));hint.innerHTML=`गलती कहाँ है?<br><b style="font-size:96px;line-height:1.1">${left}</b>`;hint.style.opacity=u<TH?e((u-.1)/.25):0;why.style.opacity=e((u-TH-.75)/.3);
+ document.querySelectorAll('.o').forEach((o,i)=>{const p=i<k?1:i==k?e((u-TH-.4)/.3):0;o.firstElementChild.style.transform=`scale(${p})`})};
+</script>

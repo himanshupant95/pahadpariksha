@@ -15,6 +15,8 @@
 
 **27 Dec 2026, 2:40 pm, Lower PCS paper analysis** (picture `ads/lpcs-analysis-4x5.jpg`): Telegram channel only, t.me/pahadpariksha/426, link /exams/lower-pcs-2026-prelims-analysis/. Not posted on the other platforms.
 
+**27 Dec 2026, about 10:35 pm, reel "पेपर में 5 लाइनें गलत थीं"** (30 s, 5 wrong statements from the Lower PCS 2026 paper, red-pen corrections; approved by Himanshu): YouTube Short TAgO7XOY8i8, Instagram reel, Facebook Page reel (with /answer-key/lower-pcs-2026/ link). Source: `stories/lpcs-5-galtiyan/` (r.html + mk.py). The format can be reused for any paper: change the `Q` list in r.html. Not yet on Pinterest or Telegram.
+
 ## Rules agreed
 - Post as Himanshu / Pahad Pariksha openly; disclose the site is ours; no fake accounts.
 - Value first, one link per post, pointing to the page that answers the question.
