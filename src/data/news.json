@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:06:51.249Z",
+ "updated": "2026-12-27T02:40:43.229Z",
  "items": [
   {
    "id": "50b5ec29a8d0",
@@ -219,7 +219,9 @@
    "lang": "en",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "The Hans India"
+   ],
    "firstSeen": "2026-12-26T13:42:40.000Z"
   },
   {
