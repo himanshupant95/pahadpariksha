@@ -22,6 +22,7 @@ import { HCHAPTERS, hHref } from '../data/hindi';
 import { CCHAPTERS, cHref } from '../data/computer';
 import { STATS as PS } from '../data/pyq-series';
 import { SITE } from '../data/site';
+import { COUNTS } from '../data/counts';
 
 const quizFiles = import.meta.glob('../data/quizzes/*.json', { eager: true }) as Record<string, { default: unknown[] }>;
 const quizTotal = Object.values(quizFiles).reduce((n, m) => n + m.default.length, 0);
@@ -29,7 +30,7 @@ const nLive = <T extends { live?: boolean }>(a: T[]) => a.filter((c) => c.live).
 const hist = nLive(CHAPTERS), geo = nLive(GCHAPTERS), pol = nLive(PCHAPTERS), done = liveCount();
 const hindiLive = HCHAPTERS.filter((c) => c.live);
 const compLive = CCHAPTERS.filter((c) => c.live);
-const chapters = hist + geo + pol + done + hindiLive.length + compLive.length + 8;
+const chapters = COUNTS.chapters;
 const fmtN = (n: number) => n.toLocaleString('en-IN');
 
 const ist = new Date(Date.now() + 5.5 * 3600e3);
@@ -140,7 +141,8 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
         <ul class="paths" aria-labelledby="paths-l">
           {paths.map((p) => <li><a href={p.href}><b><span class="hi-only">{p.t}</span><span class="en-only notranslate" translate="no" lang="en">{p.te}</span></b><small><span class="hi-only">{p.s}</span><span class="en-only notranslate" translate="no" lang="en">{p.se}</span></small></a></li>)}
         </ul>
-        <p class="hero-count"><span class="hi-only">{fmtN(chapters)}+ अध्याय, {fmtN(quizTotal)} क्विज़ प्रश्न और UKPSC, UKSSSC के {fmtN(PS.total)} पिछले प्रश्न, उत्तर और व्याख्या के साथ।</span><span class="en-only notranslate" translate="no" lang="en">{fmtN(chapters)}+ chapters, {fmtN(quizTotal)} quiz questions and {fmtN(PS.total)} UKPSC and UKSSSC previous questions with answers and explanations.</span></p>
+        <p class="paths-c"><a href="/exams/uksssc/"><span class="hi-only">UKSSSC की सभी परीक्षाएँ</span><span class="en-only notranslate" translate="no" lang="en">All UKSSSC exams</span></a> <a href="/exams/ukpsc/"><span class="hi-only">UKPSC की सभी परीक्षाएँ</span><span class="en-only notranslate" translate="no" lang="en">All UKPSC exams</span></a></p>
+        <p class="hero-count"><span class="hi-only">{fmtN(chapters)} अध्याय, {done} ज़िलों के पेज, {fmtN(quizTotal)} क्विज़ प्रश्न और UKPSC, UKSSSC के {fmtN(PS.total)} पिछले प्रश्न, उत्तर और व्याख्या के साथ।</span><span class="en-only notranslate" translate="no" lang="en">{fmtN(chapters)} chapters, {done} district pages, {fmtN(quizTotal)} quiz questions and {fmtN(PS.total)} UKPSC and UKSSSC previous questions with answers and explanations.</span></p>
       </div>
 
       <aside class="ahead" aria-labelledby="ahead-h">
@@ -324,6 +326,7 @@ const peakTop = (p: (typeof PEAKS)[number]) => H - (30 + p.h + 4);
   .find:focus-within { outline: 3px solid var(--mari); outline-offset: 2px; }
   .find button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 20px; background: var(--deo); color: #fff; cursor: pointer; min-height: 46px; }
   .find button:hover { background: var(--geru); }
+  .paths-c { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 14px 0 0; } .paths-c a { color: #fde68a; font-weight: 600; }
   .paths-l { margin: 26px 0 10px; font-size: .95rem; color: #a7d3c2; }
   .paths { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
   .paths a { display: flex; flex-direction: column; padding: 9px 16px 8px; border-radius: 14px; border: 1.5px solid rgba(220, 239, 234, .35); color: #fff; text-decoration: none; line-height: 1.35; min-height: 48px; transition: background .15s, border-color .15s; }

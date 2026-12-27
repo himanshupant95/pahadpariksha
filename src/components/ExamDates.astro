@@ -1,0 +1,36 @@
+---
+// Upcoming exams of one commission as a dated list. Past exams drop off at the nightly build.
+import { hiDate, hiRange } from '../lib/phase';
+import type { Com } from '../data/commissions';
+import { upcoming, daysTo } from '../data/commissions';
+interface Props { com: Com; max?: number }
+const { com, max = 99 } = Astro.props;
+const M = ['जन', 'फ़र', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुल', 'अग', 'सित', 'अक्टू', 'नव', 'दिस'];
+const rows = upcoming(com).slice(0, max);
+---
+<ol class="xd">
+  {rows.map((e) => (
+    <li data-end={e.end || e.date}>
+      <time datetime={e.date} title={e.end ? hiRange(e.date, e.end) : hiDate(e.date)}><b>{Number(e.date.slice(8))}</b><span>{M[Number(e.date.slice(5, 7)) - 1]} {e.date.slice(0, 4)}</span></time>
+      <div>
+        <p class="xd-t">{e.own ? <a href={e.own}>{e.title}</a> : e.title}</p>
+        <p class="xd-m"><span class={e.tentative ? 'tent' : 'fix'}>{e.tentative ? 'संभावित तिथि' : 'तय तिथि'}</span>{e.end && <span>{hiRange(e.date, e.end)}</span>}<span>{daysTo(e.date) === 0 ? 'आज' : `${daysTo(e.date)} दिन बाकी`}</span>{e.official && <a href={e.official} target="_blank" rel="noopener">आधिकारिक सूचना</a>}</p>
+        {e.note && <p class="xd-n">{e.note}</p>}
+      </div>
+    </li>
+  ))}
+</ol>
+<style>
+  .xd { list-style: none; margin: 0; padding: 0; }
+  .xd li { display: grid; grid-template-columns: 78px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .xd li:first-child { border-top: 0; }
+  time { display: flex; flex-direction: column; line-height: 1.2; }
+  time b { font-size: 1.75rem; color: var(--c, var(--green)); font-variant-numeric: tabular-nums; }
+  time span { font-size: .8rem; color: var(--muted); }
+  .xd p { margin: 0; }
+  .xd-t { font-weight: 600; line-height: 1.5; }
+  .xd-t a { color: var(--c, var(--green)); }
+  .xd-m { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: .86rem; color: var(--muted); }
+  .xd-m .fix { color: #15803d; font-weight: 700; } .xd-m .tent { color: #b45309; font-weight: 700; }
+  .xd-n { font-size: .88rem; color: #44403c; margin-top: 4px !important; }
+</style>

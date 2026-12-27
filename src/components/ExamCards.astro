@@ -1,0 +1,18 @@
+---
+import type { Card } from '../data/commissions';
+interface Props { cards: Card[] }
+const { cards } = Astro.props;
+---
+<ul class="ec">
+  {cards.map((c) => (
+    <li><a href={c.href}><small>{c.kick}</small><b>{c.t}</b><span>{c.d}</span><em class={c.open ? 'on' : undefined}>{c.status}</em></a></li>
+  ))}
+</ul>
+<style>
+  .ec { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+  .ec li { margin: 0; }
+  .ec a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; transition: border-color .15s; }
+  .ec a:hover { border-color: var(--c); } .ec a:focus-visible { outline: 3px solid var(--c); outline-offset: 2px; }
+  small { color: var(--muted); font-size: .82rem; } b { font-size: 1.15rem; line-height: 1.4; color: var(--c); } span { font-size: .93rem; line-height: 1.6; }
+  em { font-style: normal; font-size: .86rem; font-weight: 700; color: var(--muted); margin-top: auto; padding-top: 6px; } em.on { color: #15803d; }
+</style>

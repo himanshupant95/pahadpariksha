@@ -19,7 +19,8 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'होम', item: 'https://pahadpariksha.in/' },
     { '@type': 'ListItem', position: 2, name: 'परीक्षाएँ', item: 'https://pahadpariksha.in/exams/' },
-    { '@type': 'ListItem', position: 3, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' } ] },
+    { '@type': 'ListItem', position: 3, name: 'UKPSC', item: 'https://pahadpariksha.in/exams/ukpsc/' },
+    { '@type': 'ListItem', position: 4, name: 'लोअर PCS 2026', item: 'https://pahadpariksha.in/exams/lower-pcs-2026/' } ] },
   { '@context': 'https://schema.org', '@type': 'ItemList', name: 'लोअर PCS 2026: उत्तराखंड खंड के अध्याय',
     itemListElement: LSS_UNITS.flatMap((u) => u.cards).filter((c, i, all) => c.href && !c.href.includes('#') && all.findIndex((x) => x.href === c.href) === i).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.t, url: `https://pahadpariksha.in${c.href}` })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
@@ -33,7 +34,7 @@ const schema = [
 const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')).map((p) => Number(p.match(/mock-test-(\d+)/)![1])).sort((a, b) => a - b);
 ---
 <Base title="लोअर PCS 2026: आंसर की, पेपर विश्लेषण और मुख्य परीक्षा" description="UKPSC लोअर PCS 2026: 27 दिसंबर के पेपर (Set C) की संभावित आंसर की, स्कोर, पेपर का स्तर, आधिकारिक कुंजी की स्थिति और मुख्य परीक्षा का पैटर्न।" schema={schema}>
-  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › लोअर PCS 2026</nav>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <a href="/exams/ukpsc/">UKPSC</a> › लोअर PCS 2026</nav>
 
   <header class="xh">
     <div class="xh-in">
@@ -112,7 +113,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
         <tr><th>विज्ञापन संख्या</th><td>A-1/E-2/DR/LSS/2026-27</td></tr>
         <tr><th>कुल पद</th><td><b>54</b> (संख्या घट-बढ़ सकती है)</td></tr>
         <tr><th>आयु</th><td>21 से 42 वर्ष, 1 जुलाई 2026 को (आरक्षित वर्गों को छूट)</td></tr>
-        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (वस्तुनिष्ठ): आयोग की <a href="https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 264/03/E-2/DR/LSS/2026-27, 11 दिसंबर 2026। पूरा UKPSC कैलेंडर: <a href="/exams/#ukpsc-calendar">यहाँ</a></td></tr>
+        <tr><th>प्रारंभिक परीक्षा की तिथि</th><td><b>27 दिसंबर 2026, रविवार</b> (वस्तुनिष्ठ): आयोग की <a href="https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf" rel="noopener" target="_blank">विज्ञप्ति</a>, पत्रांक 264/03/E-2/DR/LSS/2026-27, 11 दिसंबर 2026। पूरा UKPSC कैलेंडर: <a href="/exams/ukpsc/#tithiyan">यहाँ</a></td></tr>
       </tbody>
     </table></div>
     <details class="old"><summary>आवेदन और प्रवेश पत्र की पुरानी सूचनाएँ</summary><div class="table-wrap"><table class="kv"><tbody>

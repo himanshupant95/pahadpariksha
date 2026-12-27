@@ -708,3 +708,10 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Site-wide strip: `src/data/site-notice.ts` (text, link, dates 27 Dec to 10 Jan) shown by `SiteNotice.astro` in Base with both keys (Lower PCS, Kanishth Sahayak); each key is left out on its own pages, and the strip is off on mock tests. When the official key comes, change text, tag and id there. `"done": true` in exam-dates.json switches an exam's pages to after-exam mode the same day.
 - `/exams/lower-pcs-2026/` is now an after-exam page: hub (key, score, analysis), what happens next, mains pattern, chapters.
 - Analysis page live: `/exams/lower-pcs-2026-prelims-analysis/` (level by section, 2021/2024/2026 comparison of indirect questions, what to expect, next UKPSC dates). Counts are computed from the data; the level is our own opinion and says so. The old template and `src/data/lower-pcs-2026.ts` were deleted. No cut-off estimate until enough scores are in.
+
+### 27 Dec 2026: UKSSSC and UKPSC sections
+- New hubs `/exams/uksssc/` and `/exams/ukpsc/` (`src/components/CommissionHub.astro`); `/exams/` shows both. No existing URL, title or description changed. All content sits in `src/data/commissions.ts`; dates come from `lib/calendar.ts`, so past exams drop off at the nightly build. `answers` are written by hand: update them when a physical or exam date is announced.
+- Exam pages have the commission in the breadcrumb (visible and schema). The full UKSSSC and UKPSC date tables moved from `/exams/` to the hubs (`#tithiyan`); old anchors on `/exams/` still work.
+- Advt 79 (17 Jan 2027) has no page on purpose: the paper is commerce and accountancy only (Adv_79.pdf, appendix 1), no Uttarakhand GK.
+- One chapter count for the whole site: `COUNTS.chapters`. District pages are counted apart.
+- GSC, 28 Nov to 25 Dec: 1,060 clicks, 85.4K impressions, CTR 1.2%, position 7.

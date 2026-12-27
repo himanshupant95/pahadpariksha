@@ -1,0 +1,113 @@
+---
+// One commission's section: /exams/uksssc/ and /exams/ukpsc/. All content comes from src/data/commissions.ts.
+import Base from '../layouts/Base.astro';
+import ExamDates from './ExamDates.astro';
+import ExamCards from './ExamCards.astro';
+import NoticeList from './NoticeList.astro';
+import { COMMISSIONS, upcoming, daysTo, papersOf, SAME_POSTS, type Com } from '../data/commissions';
+import { liveNotices } from '../lib/notices';
+import { hiDate } from '../lib/phase';
+import { SITE } from '../data/site';
+interface Props { com: Com; title: string; description: string }
+const { com, title, description } = Astro.props;
+const C = COMMISSIONS[com], papers = papersOf(com), next = upcoming(com)[0];
+const news = liveNotices().filter((n) => n.source === com).sort((a, b) => b.firstSeen.localeCompare(a.firstSeen)).slice(0, 5);
+const url = SITE.url + C.slug;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['होम', '/'], ['परीक्षाएँ', '/exams/'], [com, C.slug]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE.url + p })) },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url, inLanguage: 'hi-IN', about: { '@type': 'GovernmentOrganization', name: C.full, alternateName: com, url: C.site },
+    mainEntity: { '@type': 'ItemList', itemListElement: C.cards.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.t, url: SITE.url + c.href })) } },
+];
+---
+<Base title={title} description={description} schema={schema} bleed>
+  <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
+  <div class={`hub ${com.toLowerCase()}`}>
+    <header class="hh">
+      <div class="hw hh-g">
+        <div>
+          <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <span aria-current="page">{com}</span></nav>
+          <h1><span class="ab notranslate" translate="no">{com}</span> <span class="dsp">परीक्षाएँ और तैयारी</span></h1>
+          <p class="hh-f">{C.full}</p>
+          <p class="hh-w">{C.what}</p>
+        </div>
+        {next && (
+          <aside class="nx" aria-label="अगली परीक्षा">
+            <p class="nx-l">अगली परीक्षा</p>
+            <p class="nx-d" data-exam={next.date}><b>{daysTo(next.date)}</b> दिन बाकी</p>
+            <p class="nx-t">{next.own ? <a href={next.own}>{next.title}</a> : next.title}</p>
+            <p class="nx-w">{hiDate(next.date)}{next.tentative && ' (संभावित)'}</p>
+          </aside>
+        )}
+      </div>
+      <svg class="rg" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V62l90-22 70 14 110-36 96 30 84-14 120 24 104-46 118 40 92-18 130 26 96-38 120 32 98-16 112 22v30z" /></svg>
+    </header>
+    <div class="hw">
+      <nav class="sw" aria-label="आयोग चुनिए">{(['UKSSSC', 'UKPSC'] as Com[]).map((k) => <a href={COMMISSIONS[k].slug} aria-current={k === com ? 'page' : undefined}><b class="notranslate" translate="no">{k}</b><small>{k === 'UKSSSC' ? 'समूह ग की भर्तियाँ' : 'राज्य सिविल सेवा और ऊँचे पद'}</small></a>)}</nav>
+
+      <section aria-labelledby="bharti"><h2 id="bharti">{com} की परीक्षाओं के पेज</h2><ExamCards cards={C.cards} /></section>
+
+      <div class="two">
+        <section aria-labelledby="tithiyan">
+          <h2 id="tithiyan">आने वाली परीक्षाओं की तिथियाँ</h2>
+          <ExamDates com={com} />
+          <p class="src">स्रोत: <a href={C.source.href} target="_blank" rel="noopener">{C.source.t}</a>। संभावित तिथि आयोग बदल सकता है। <a href="/exams/calendar/">तिथियाँ फ़ोन के कैलेंडर में जोड़िए</a></p>
+        </section>
+        <section aria-labelledby="jawab">
+          <h2 id="jawab">सबसे ज़्यादा पूछे जाने वाले सवाल</h2>
+          {C.answers.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}</p><a href={f.href}>{f.l}</a></div>)}
+        </section>
+      </div>
+
+      <section aria-labelledby="paper">
+        <h2 id="paper">{com} के असली प्रश्नपत्र</h2>
+        <p>इन {papers.length} प्रश्नपत्रों के उत्तराखंड से जुड़े प्रश्न, आयोग की कुंजी और व्याख्या के साथ।</p>
+        <ul class="pp">{papers.slice(0, 12).map((p) => <li><a href={`/pyq/${p.slug}/`}><b>{p.short}</b><small>{p.questions.length} प्रश्न</small></a></li>)}</ul>
+        {com === 'UKSSSC' && <><p class="more-p">2022 और 2023 में इन्हीं पदों की कुछ परीक्षाएँ UKPSC ने कराई थीं। उनके पेपर भी अभ्यास में काम आएँगे।</p>
+          <ul class="pp">{SAME_POSTS.map((p) => <li><a href={`/pyq/${p.slug}/`}><b>{p.short}</b><small>{p.questions.length} प्रश्न</small></a></li>)}</ul></>}
+        {papers.length > 12 && <p><a href="/pyq/">सभी प्रश्नपत्र देखिए</a></p>}
+      </section>
+
+      <div class="two">
+        <section aria-labelledby="mock"><h2 id="mock">मॉक टेस्ट</h2><ul class="ln">{C.mocks.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul><p><a href="/mock-test/">सभी मॉक टेस्ट</a></p></section>
+        <section aria-labelledby="kunji"><h2 id="kunji">{com === 'UKSSSC' ? 'उत्तर कुंजी और आवेदन' : 'उत्तर कुंजी और विश्लेषण'}</h2><ul class="ln">{C.keys.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul>
+          <h2 id="taiyari">तैयारी कहाँ से शुरू करें</h2><ul class="ln">{C.start.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul></section>
+      </div>
+
+      {news.length > 0 && <section aria-labelledby="suchna"><h2 id="suchna">{com} की ताज़ा सूचनाएँ</h2><NoticeList items={news} compact /><p><a href="/notices/">सभी सूचनाएँ</a></p></section>}
+
+      <section aria-labelledby="aayog"><h2 id="aayog">{com} कौन-सी परीक्षाएँ कराता है</h2><ul>{C.exams.map((e) => <li>{e}</li>)}</ul><p>आधिकारिक वेबसाइट: <a href={C.site} target="_blank" rel="noopener">{C.siteLabel}</a>। पद, योग्यता और तिथि के लिए आयोग की विज्ञप्ति को ही अंतिम मानिए।</p></section>
+    </div>
+  </div>
+</Base>
+<script>
+  // the page is static: keep the day count right between nightly builds
+  const now = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+  document.querySelectorAll<HTMLElement>('[data-exam]').forEach((el) => {
+    const n = Math.round((Date.parse(el.dataset.exam!) - Date.parse(now)) / 864e5);
+    if (n > 0) el.querySelector('b')!.textContent = String(n); else if (n === 0) el.textContent = 'आज है';
+  });
+</script>
+<style>
+  @font-face { font-family: 'Anek Display'; src: url('/fonts/anek-display.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+  .hub { --c: #14532d; --deep: #0d3b23; --hi: #fde68a; }
+  .hub.ukpsc { --c: #312e81; --deep: #211f5c; }
+  .hw { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+  .dsp { font-family: 'Anek Display', 'Noto Sans Devanagari', sans-serif; font-weight: 700; }
+  .hh { background: var(--deep); color: #fff; position: relative; padding: 18px 0 92px; }
+  .hh a { color: #fff; } .hh-g { display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: end; }
+  .crumbs { font-size: .85rem; color: #e7e5e4; margin-bottom: 26px; }
+  h1 { margin: 0; line-height: 1.15; color: #fff; } .ab { display: block; color: #fff; font: 800 clamp(3.2rem, 11vw, 6rem)/.95 system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -.045em; } h1 .dsp { display: block; font-size: clamp(1.7rem, 4.6vw, 2.5rem); color: var(--hi); margin-top: 10px; }
+  .hh-f { margin: 10px 0 0; font-weight: 700; } .hh-w { margin: 4px 0 0; max-width: 34em; color: #f5f5f4; }
+  .nx { border-left: 3px solid var(--hi); padding-left: 18px; } .nx p { margin: 0; } .nx-l, .nx-w { font-size: .9rem; color: #e7e5e4; } .nx-d { font-size: 1.1rem; font-weight: 700; } .nx-d b { font-size: 3.4rem; line-height: 1.1; color: var(--hi); font-variant-numeric: tabular-nums; } .nx-t { font-weight: 600; line-height: 1.5; }
+  .rg { position: absolute; inset: auto 0 -1px; width: 100%; height: 64px; display: block; } .rg path { fill: var(--bg); }
+  .sw { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 6px; margin: -14px 0 0; position: relative; }
+  .sw a { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 9px 8px; border-radius: 11px; text-decoration: none; color: var(--ink); line-height: 1.4; } .sw small { color: var(--muted); font-size: .8rem; } .sw a:hover { background: #f5f5f4; } .sw a[aria-current] { background: var(--c); color: #fff; } .sw a[aria-current] small { color: #f5f5f4; }
+  .hub section { margin: 40px 0 0; } h2 { color: var(--c); font-size: 1.4rem; line-height: 1.4; margin: 0 0 12px; } .hub :global(.hw > section p > a), .src a { color: var(--c); }
+  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 0 48px; align-items: start; }
+  .src { font-size: .86rem; color: var(--muted); }
+  .qa { border-top: 1px solid var(--line); padding: 14px 0; } .qa:first-of-type { border-top: 0; padding-top: 6px; } .qa h3 { font-size: 1.05rem; margin: 0 0 4px; line-height: 1.5; } .qa p { margin: 0 0 4px; } .qa a { font-weight: 600; color: var(--c); font-size: .93rem; }
+  .pp { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 28px; } .pp a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); } .pp b { font-weight: 600; line-height: 1.5; } .pp small { color: var(--muted); white-space: nowrap; } .pp a:hover b { color: var(--c); text-decoration: underline; }
+  .more-p { margin: 20px 0 6px; }
+  .ln { list-style: none; margin: 0 0 12px; padding: 0; } .ln li { padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.5; } .ln a { font-weight: 600; color: var(--c); } .ln small { display: block; color: var(--muted); font-size: .86rem; } #taiyari { margin-top: 30px; }
+  @media (max-width: 760px) { .hh-g, .two { grid-template-columns: minmax(0, 1fr); gap: 0; } .nx { margin-top: 26px; } .hh { padding-bottom: 78px; } .crumbs { margin-bottom: 18px; } .rg { height: 40px; } }
+</style>
