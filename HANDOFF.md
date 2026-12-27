@@ -711,6 +711,7 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 
 ### 27 Dec 2026: UKSSSC and UKPSC sections
 - New hubs `/exams/uksssc/` and `/exams/ukpsc/` (`src/components/CommissionHub.astro`); `/exams/` shows both. No existing URL, title or description changed. All content sits in `src/data/commissions.ts`; dates come from `lib/calendar.ts`, so past exams drop off at the nightly build. `answers` are written by hand: update them when a physical or exam date is announced.
+- Hub headers and exam cards reuse the AI photos of `public/images/exam-hero/`; keep the "चित्र AI से बना है" caption. A card without a photo shows its `tag` in letters.
 - Exam pages have the commission in the breadcrumb (visible and schema). The full UKSSSC and UKPSC date tables moved from `/exams/` to the hubs (`#tithiyan`); old anchors on `/exams/` still work.
 - Advt 79 (17 Jan 2027) has no page on purpose: the paper is commerce and accountancy only (Adv_79.pdf, appendix 1), no Uttarakhand GK.
 - One chapter count for the whole site: `COUNTS.chapters`. District pages are counted apart.

@@ -12,6 +12,8 @@ interface Props { com: Com; title: string; description: string }
 const { com, title, description } = Astro.props;
 const C = COMMISSIONS[com], papers = papersOf(com), next = upcoming(com)[0];
 const news = liveNotices().filter((n) => n.source === com).sort((a, b) => b.firstSeen.localeCompare(a.firstSeen)).slice(0, 5);
+// same AI photos as the exam pages (scripts/exam-hero/build.py), so the caption stays
+const P = com === 'UKSSSC' ? { img: 'group-c', alt: 'पहाड़ी गाँव में लोगों से बात करते युवा सरकारी कर्मचारी' } : { img: 'ro-aro', alt: 'सचिवालय में फ़ाइलों पर काम करती अधिकारी' };
 const url = SITE.url + C.slug;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['होम', '/'], ['परीक्षाएँ', '/exams/'], [com, C.slug]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE.url + p })) },
@@ -23,22 +25,25 @@ const schema = [
   <link slot="head" rel="preload" href="/fonts/anek-display.woff2" as="font" type="font/woff2" crossorigin />
   <div class={`hub ${com.toLowerCase()}`}>
     <header class="hh">
-      <div class="hw hh-g">
-        <div>
-          <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <span aria-current="page">{com}</span></nav>
+      <picture class="hh-p">
+        <source media="(max-width: 760px)" srcset={`/images/exam-hero/${P.img}-m.webp`} width="760" height="737" />
+        <img src={`/images/exam-hero/${P.img}-900.webp`} srcset={`/images/exam-hero/${P.img}-900.webp 900w, /images/exam-hero/${P.img}-1600.webp 1600w`} sizes="100vw" width="1600" height="900" alt={P.alt} fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="hw">
+        <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <span aria-current="page">{com}</span></nav>
+        <div class="hh-t">
           <h1><span class="ab notranslate" translate="no">{com}</span> <span class="dsp">परीक्षाएँ और तैयारी</span></h1>
           <p class="hh-f">{C.full}</p>
           <p class="hh-w">{C.what}</p>
+          {next && (
+            <div class="nx">
+              <p class="nx-d" data-exam={next.date}><b>{daysTo(next.date)}</b> दिन बाकी</p>
+              <div><p class="nx-l">अगली परीक्षा, {hiDate(next.date)}{next.tentative && ' (संभावित)'}</p><p class="nx-t">{next.own ? <a href={next.own}>{next.title}</a> : next.title}</p></div>
+            </div>
+          )}
         </div>
-        {next && (
-          <aside class="nx" aria-label="अगली परीक्षा">
-            <p class="nx-l">अगली परीक्षा</p>
-            <p class="nx-d" data-exam={next.date}><b>{daysTo(next.date)}</b> दिन बाकी</p>
-            <p class="nx-t">{next.own ? <a href={next.own}>{next.title}</a> : next.title}</p>
-            <p class="nx-w">{hiDate(next.date)}{next.tentative && ' (संभावित)'}</p>
-          </aside>
-        )}
       </div>
+      <small class="hh-c">चित्र AI से बना है, लोग काल्पनिक हैं</small>
       <svg class="rg" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V62l90-22 70 14 110-36 96 30 84-14 120 24 104-46 118 40 92-18 130 26 96-38 120 32 98-16 112 22v30z" /></svg>
     </header>
     <div class="hw">
@@ -68,7 +73,7 @@ const schema = [
       </section>
 
       <div class="two">
-        <section aria-labelledby="mock"><h2 id="mock">मॉक टेस्ट</h2><ul class="ln">{C.mocks.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul><p><a href="/mock-test/">सभी मॉक टेस्ट</a></p></section>
+        <section aria-labelledby="mock"><h2 id="mock">मॉक टेस्ट</h2><ul class="ln mk">{C.mocks.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul><p><a href="/mock-test/">सभी मॉक टेस्ट</a></p></section>
         <section aria-labelledby="kunji"><h2 id="kunji">{com === 'UKSSSC' ? 'उत्तर कुंजी और आवेदन' : 'उत्तर कुंजी और विश्लेषण'}</h2><ul class="ln">{C.keys.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul>
           <h2 id="taiyari">तैयारी कहाँ से शुरू करें</h2><ul class="ln">{C.start.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul></section>
       </div>
@@ -89,16 +94,22 @@ const schema = [
 </script>
 <style>
   @font-face { font-family: 'Anek Display'; src: url('/fonts/anek-display.woff2') format('woff2'); font-weight: 700; font-display: swap; }
-  .hub { --c: #14532d; --deep: #0d3b23; --hi: #fde68a; }
-  .hub.ukpsc { --c: #312e81; --deep: #211f5c; }
+  .hub { --c: #14532d; --deep: #112d31; --hi: #fde68a; }
+  .hub.ukpsc { --c: #6d2a70; --deep: #3d1f3e; }
   .hw { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
   .dsp { font-family: 'Anek Display', 'Noto Sans Devanagari', sans-serif; font-weight: 700; }
-  .hh { background: var(--deep); color: #fff; position: relative; padding: 18px 0 92px; }
-  .hh a { color: #fff; } .hh-g { display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: end; }
-  .crumbs { font-size: .85rem; color: #e7e5e4; margin-bottom: 26px; }
-  h1 { margin: 0; line-height: 1.15; color: #fff; } .ab { display: block; color: #fff; font: 800 clamp(3.2rem, 11vw, 6rem)/.95 system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -.045em; } h1 .dsp { display: block; font-size: clamp(1.7rem, 4.6vw, 2.5rem); color: var(--hi); margin-top: 10px; }
-  .hh-f { margin: 10px 0 0; font-weight: 700; } .hh-w { margin: 4px 0 0; max-width: 34em; color: #f5f5f4; }
-  .nx { border-left: 3px solid var(--hi); padding-left: 18px; } .nx p { margin: 0; } .nx-l, .nx-w { font-size: .9rem; color: #e7e5e4; } .nx-d { font-size: 1.1rem; font-weight: 700; } .nx-d b { font-size: 3.4rem; line-height: 1.1; color: var(--hi); font-variant-numeric: tabular-nums; } .nx-t { font-weight: 600; line-height: 1.5; }
+  .hh { background: var(--deep); color: #fff; position: relative; isolation: isolate; overflow: hidden; padding: 18px 0 96px; }
+  .hh a { color: #fff; }
+  .hh-p { position: absolute; inset: 0; z-index: -2; } .hh-p img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 22%; display: block; }
+  .hh::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--deep) 30%, color-mix(in srgb, var(--deep) 70%, transparent) 48%, transparent 66%); }
+  .crumbs { font-size: .85rem; color: #f5f5f4; margin-bottom: 26px; }
+  .hh-t { max-width: 540px; }
+  h1 { margin: 0; line-height: 1.15; color: #fff; } .ab { display: block; font: 800 clamp(3.2rem, 11vw, 6rem)/.95 system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -.045em; } h1 .dsp { display: block; font-size: clamp(1.7rem, 4.6vw, 2.5rem); color: var(--hi); margin-top: 10px; }
+  .hh-f { margin: 10px 0 0; font-weight: 700; } .hh-w { margin: 4px 0 0; color: #f5f5f4; }
+  .nx { display: flex; align-items: center; gap: 18px; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, .28); } .nx p { margin: 0; }
+  .nx-d { flex: none; text-align: center; font-size: .85rem; font-weight: 700; line-height: 1.3; min-width: 74px; } .nx-d b { display: block; font-size: 3rem; line-height: 1; color: var(--hi); font-variant-numeric: tabular-nums; }
+  .nx-l { font-size: .9rem; color: #f5f5f4; } .nx-t { font-weight: 700; line-height: 1.5; }
+  .hh-c { position: absolute; right: 12px; bottom: 70px; font-size: .68rem; background: rgba(0, 0, 0, .6); border-radius: 6px; padding: 1px 7px; }
   .rg { position: absolute; inset: auto 0 -1px; width: 100%; height: 64px; display: block; } .rg path { fill: var(--bg); }
   .sw { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 6px; margin: -14px 0 0; position: relative; }
   .sw a { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 9px 8px; border-radius: 11px; text-decoration: none; color: var(--ink); line-height: 1.4; } .sw small { color: var(--muted); font-size: .8rem; } .sw a:hover { background: #f5f5f4; } .sw a[aria-current] { background: var(--c); color: #fff; } .sw a[aria-current] small { color: #f5f5f4; }
@@ -109,5 +120,11 @@ const schema = [
   .pp { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 28px; } .pp a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); } .pp b { font-weight: 600; line-height: 1.5; } .pp small { color: var(--muted); white-space: nowrap; } .pp a:hover b { color: var(--c); text-decoration: underline; }
   .more-p { margin: 20px 0 6px; }
   .ln { list-style: none; margin: 0 0 12px; padding: 0; } .ln li { padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.5; } .ln a { font-weight: 600; color: var(--c); } .ln small { display: block; color: var(--muted); font-size: .86rem; } #taiyari { margin-top: 30px; }
-  @media (max-width: 760px) { .hh-g, .two { grid-template-columns: minmax(0, 1fr); gap: 0; } .nx { margin-top: 26px; } .hh { padding-bottom: 78px; } .crumbs { margin-bottom: 18px; } .rg { height: 40px; } }
+  .mk { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .mk li { position: relative; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); } .mk li:hover { border-color: var(--c); } .mk a { text-decoration: none; } .mk a::after { content: ''; position: absolute; inset: 0; }
+  @media (max-width: 760px) {
+    .two { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .hh { padding: 14px 0 62px; } .hh-p { inset: 0 0 auto; height: 330px; } .hh-p img { object-position: 50% 12%; }
+    .hh::after { inset: 0 0 auto; height: 331px; background: linear-gradient(0deg, var(--deep) 2%, color-mix(in srgb, var(--deep) 70%, transparent) 30%, transparent 62%, color-mix(in srgb, var(--deep) 55%, transparent)); }
+    .crumbs { margin-bottom: 190px; } .rg { height: 40px; } .hh-c { top: 18px; bottom: auto; }
+  }
 </style>

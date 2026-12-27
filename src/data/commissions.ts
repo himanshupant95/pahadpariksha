@@ -6,11 +6,12 @@ import { PAPERS } from './pyq';
 import { SI_POSTS, GRAD_POSTS, CONSTABLE_POSTS, UKPSC_CAL_URL } from './exams';
 
 export type Com = 'UKSSSC' | 'UKPSC';
-export interface Card { href: string; kick: string; t: string; d: string; status: string; open?: boolean }
+export interface Card { href: string; kick: string; t: string; d: string; status: string; open?: boolean; img?: string; tag?: string }
 export interface Link { href: string; t: string; d: string }
 const sum = (a: (string | number)[][]) => a.reduce((n, p) => n + Number(p[2]), 0);
 const over = (a: string) => phase(a) === 'over';
-const card = (advt: string, href: string, t: string, d: string): Card => ({ href, t, d, kick: `विज्ञापन ${advt}/2026`, status: over(advt) ? 'परीक्षा हो चुकी' : statusLine(advt), open: phase(advt) === 'open' });
+const IMG: Record<string, string> = { '84': 'constable', '85': 'si', '87': 'group-c' };
+const card = (advt: string, href: string, t: string, d: string): Card => ({ href, t, d, kick: `विज्ञापन ${advt}/2026`, status: over(advt) ? 'परीक्षा हो चुकी' : statusLine(advt), open: phase(advt) === 'open', img: IMG[advt] });
 
 export const COMMISSIONS: Record<Com, { slug: string; full: string; site: string; siteLabel: string; what: string; exams: string[]; cards: Card[]; mocks: Link[]; keys: Link[]; start: Link[]; answers: { q: string; a: string; href: string; l: string }[]; source: { t: string; href: string } }> = {
   UKSSSC: {
@@ -21,7 +22,7 @@ export const COMMISSIONS: Record<Com, { slug: string; full: string; site: string
       card('84', '/exams/uttarakhand-police-constable/', 'पुलिस कांस्टेबल 2026', `${sum(CONSTABLE_POSTS)} पद, 12वीं पास। पद, आयु, लंबाई और दौड़ के अंक।`),
       card('85', '/exams/uttarakhand-police-si/', 'पुलिस SI 2026', `${sum(SI_POSTS)} पद, 200 अंकों की लिखित परीक्षा। योग्यता, फ़िज़िकल और असली पेपर।`),
       card('87', '/exams/uksssc-snatak-star-2026/', 'स्नातक स्तरीय भर्ती 2026', `${sum(GRAD_POSTS)} पद: पटवारी, ग्राम पंचायत विकास अधिकारी, सुपरवाइज़र और अन्य।`),
-      { href: '/exams/uksssc-kanishth-sahayak-2026/', kick: 'विज्ञापन 78 और 80', t: 'कनिष्ठ सहायक 2026', d: 'विज्ञापन 78 की परीक्षा 20 दिसंबर को हुई। विज्ञापन 80 के 553 पदों की नई तिथि बाकी है।', status: 'विज्ञापन 80 की परीक्षा स्थगित' },
+      { href: '/exams/uksssc-kanishth-sahayak-2026/', tag: 'JA', kick: 'विज्ञापन 78 और 80', t: 'कनिष्ठ सहायक 2026', d: 'विज्ञापन 78 की परीक्षा 20 दिसंबर को हुई। विज्ञापन 80 के 553 पदों की नई तिथि बाकी है।', status: 'विज्ञापन 80 की परीक्षा स्थगित' },
     ],
     mocks: [
       { href: '/mock-test/uksssc-full-mock-1/', t: 'UKSSSC पूरा टेस्ट 1', d: '100 प्रश्न, 2 घंटे' },
@@ -53,9 +54,9 @@ export const COMMISSIONS: Record<Com, { slug: string; full: string; site: string
     what: 'राज्य सिविल सेवा और ऊँचे पदों की भर्तियाँ: अपर PCS, लोअर PCS, RO/ARO, राजस्व निरीक्षक और प्रवक्ता।',
     exams: ['सम्मिलित राज्य सिविल या प्रवर अधीनस्थ सेवा (अपर PCS)', 'सम्मिलित राज्य सिविल या अवर अधीनस्थ सेवा (लोअर PCS)', 'समीक्षा अधिकारी और सहायक समीक्षा अधिकारी (RO/ARO)', 'कर एवं राजस्व निरीक्षक', 'सहायक वन संरक्षक और वन क्षेत्राधिकारी (ACF/FRO)', 'प्रवक्ता, राजकीय इंटर कॉलेज'],
     cards: [
-      { href: '/exams/ukpsc-ro-aro-2026/', kick: 'विज्ञापन का इंतज़ार', t: 'RO/ARO 2026', d: 'पिछला पैटर्न, कट-ऑफ़ और असली पेपर। तैयारी अभी शुरू की जा सकती है।', status: 'प्रारंभिक परीक्षा 30 मई 2027 (संभावित)' },
-      { href: '/exams/lower-pcs-2026/', kick: '54 पद', t: 'लोअर PCS 2026', d: over('LPCS') ? 'संभावित आंसर की, स्कोर और मुख्य परीक्षा का पैटर्न।' : 'उत्तराखंड की इकाई 5 से 10 की पूरी तैयारी।', status: over('LPCS') ? 'प्रारंभिक परीक्षा हो चुकी' : 'प्रारंभिक परीक्षा 27 दिसंबर 2026' },
-      { href: '/exams/upper-pcs-2026-prelims-analysis/', kick: 'पेपर विश्लेषण', t: 'अपर PCS 2026', d: '29 नवंबर के पेपर में उत्तराखंड के 56 प्रश्न, उत्तर सहित।', status: 'प्रारंभिक परीक्षा हो चुकी' },
+      { href: '/exams/ukpsc-ro-aro-2026/', img: 'ro-aro', kick: 'विज्ञापन का इंतज़ार', t: 'RO/ARO 2026', d: 'पिछला पैटर्न, कट-ऑफ़ और असली पेपर। तैयारी अभी शुरू की जा सकती है।', status: 'प्रारंभिक परीक्षा 30 मई 2027 (संभावित)' },
+      { href: '/exams/lower-pcs-2026/', tag: 'Lower PCS', kick: '54 पद', t: 'लोअर PCS 2026', d: over('LPCS') ? 'संभावित आंसर की, स्कोर और मुख्य परीक्षा का पैटर्न।' : 'उत्तराखंड की इकाई 5 से 10 की पूरी तैयारी।', status: over('LPCS') ? 'प्रारंभिक परीक्षा हो चुकी' : 'प्रारंभिक परीक्षा 27 दिसंबर 2026' },
+      { href: '/exams/upper-pcs-2026-prelims-analysis/', tag: 'Upper PCS', kick: 'पेपर विश्लेषण', t: 'अपर PCS 2026', d: '29 नवंबर के पेपर में उत्तराखंड के 56 प्रश्न, उत्तर सहित।', status: 'प्रारंभिक परीक्षा हो चुकी' },
     ],
     mocks: [1, 2, 3, 4, 5, 6].map((n) => ({ href: `/exams/lower-pcs-2026/mock-test-${n}/`, t: `लोअर PCS मॉक टेस्ट ${n}`, d: 'असली अंक योजना पर' })),
     keys: [
