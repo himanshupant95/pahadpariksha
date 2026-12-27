@@ -2195,9 +2195,377 @@
   "a2ea5dca2f33",
   "0a8573dcf1d2",
   "cd7f0a29d4e8",
-  "e9c502c71131"
+  "e9c502c71131",
+  "35126c43fb1c",
+  "2992da6c8d10",
+  "67d767851e0c",
+  "b4e6e5990abc",
+  "2a4f4d75bad7",
+  "56522a105a2d",
+  "bc4f691491b5",
+  "c20d22f6489b",
+  "bdbb2c8a9c14",
+  "ea09a4c9c153",
+  "176986f71cea",
+  "2508bda130a3",
+  "68f7a89b59f1",
+  "50b5ec29a8d0",
+  "4427304b208f",
+  "775962262d47",
+  "b2c62819f34a",
+  "a0fb230b0f92",
+  "38e213051df2",
+  "c407c46c3804",
+  "aa535b894232",
+  "42664c7bea2d",
+  "a58d6ca16bba",
+  "d79700a6e101",
+  "376af7cf68f4",
+  "82f91082984f",
+  "6da70283b7ed",
+  "ab063217d2bc",
+  "63cba521256c",
+  "eff9045a0480",
+  "073d0c87892f",
+  "4d84ef28da49",
+  "01aba9c72688",
+  "7820334ea50b",
+  "0248831b41fa",
+  "7b2f8cffbc22",
+  "411798818f44",
+  "62c1e0fd450d",
+  "c9a015176380",
+  "747bf71d5444",
+  "bb49506f2f42",
+  "4d5ca1feb61d",
+  "42811b12a2c3",
+  "48ed52d3094f",
+  "56376ae98afc",
+  "c29c2321e00d",
+  "ac7e548753fa",
+  "de08fc65b4b1",
+  "6244c9e50aab",
+  "a0f59d20f295"
  ],
  "points": [
+  {
+   "id": "5be1e37a38",
+   "date": "2026-12-27",
+   "fact": "मुख्यमंत्री धामी ने चम्पावत में 1,600 करोड़ रुपये के विकास परियोजनाओं की घोषणा की।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "चम्पावत 1600 करोड़",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड के सीएम धामी ने चंपावत के लिए 1,600 करोड़ रुपये की विकास परियोजनाओं की घोषणा की, हल्द्वानी-नैनोता...",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamg5SGFFWHFSUVllVWFtQ1BNczZ4QU9SVTFsb0F0Uy1ieUpkU1M4VnBxTzBBWTg0aEcyUFRBMElYUEJOelNrYWR3YU05VGFPc2d0S1BkQnloT3NSSTRXTHdJeWZDZG9wX0c5WlpQRmdCQ3RJd2xLT1g0RW5ndWMwc25Zb0VEWG5QYmlHVnhxVVNWc18ybUxiVXZlUHNTUDMwbkFFaGFkVWduWmM2ZkE3dmVIY3hxdEhhb280OVdaV3RtY3Vydk52VVRwdUFIRC1RQkhvdVBMY0JOam1STjZXU0Y0OWdpX0Mx0gHuAUFVX3lxTE54NkxXUlg3Wm9aSnBtWWVoSXJ6aDFQQ29ROGd4ZjY0LUh1bjZkTGM5TWlLbmNrT2lINk5ZME44Um5EWmJwWktIOVk1cThrTm1PV2VjSHZuV29XQXdpVlBsSDlQSFVWaENCc0pOclRlOU5NZVd0WVk2WnpKdVVXbkE5NF9jT0o3bHdLcElHdHNoT0dTeWZsdDh4VzFjRUdHUjJYM1VmZzdRdjQzSjJadl9iQWdtTXA1dVFxZ3dhUFZSVFFTd0UwNWE5ajV4WjFtXzV3NXJDdGhieGhBbEZCUUVtS3FrRnBQcGx5VzhKMlE?oc=5",
+     "source": "Lokmat News Hindi"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "परियोजनाओं की संख्या",
+     "v": "187 विकास परियोजनाएँ"
+    },
+    {
+     "k": "विशेष योजना",
+     "v": "हॉल्द्वानी‑नैनोता के बीच रोपवे निर्माण"
+    },
+    {
+     "k": "जिला",
+     "v": "चम्पावत उत्तराखंड का उत्तर‑पूर्वी जिला है, मुख्यालय चम्पावत शहर",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने चम्पावत में 1,600 करोड़ रुपये की 187 विकास परियोजनाओं की घोषणा की, जिसमें हॉल्द्वानी‑नैनोता के बीच रोपवे योजना भी शामिल है।",
+   "quiz": {
+    "q": "चम्पावत में घोषित विकास परियोजनाओं की कुल राशि कितनी थी",
+    "a": "1,600 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "630a698b93",
+   "date": "2026-12-27",
+   "fact": "मुख्यमंत्री धामी ने पौड़ी गढ़वाल में 26 करोड़ रुपये के विकास कार्यों का शुभारंभ किया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "पौड़ी गढ़वाल 26 करोड़",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "CM Dhami launches projects worth over Rs 26 cr in Uttarakhand’s Pauri Garhwal",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemFLOS1TdWJmb1NPTFhFUmJkZ3pOcVp6TWhtLV9yVWpWdUZpRUFHUGY5dDBSYXlRSnoyUlhzQ0xXTjNqVXpFd2J6Snpxa1M2SGNNdDl5cjlYajE5VDhxdGNFbzZfSnNOb2xMSlNiTXpDc3UxeDZPU2ZvZEpKZl8tWGVvUUdEaDZDZ2pHSm9GcGZ1bGs3dzIzMHlRYmhwQnJBeTVERg?oc=5",
+     "source": "DD News"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "मुख्य कार्य",
+     "v": "राहु मंदिर का सौंदर्यीकरण"
+    },
+    {
+     "k": "जिला",
+     "v": "पौड़ी गढ़वाल उत्तराखंड का एक जिला है, मुख्यालय पौड़ी में स्थित",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने पौड़ी गढ़वाल में 26 करोड़ रुपये से अधिक के विकास कार्यों का शुभारंभ किया, जिसमें राहु मंदिर का सौंदर्यीकरण प्रमुख है।",
+   "quiz": {
+    "q": "पौड़ी गढ़वाल में मुख्यमंत्री धामी ने किस मंदिर के सौंदर्यीकरण का लोकार्पण किया",
+    "a": "राहु मंदिर"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "a6b3b5a1ba",
+   "date": "2026-12-27",
+   "fact": "नैनीताल में 51 विकास परियोजनाओं के तहत लगभग 116 करोड़ रुपये का निवेश किया गया।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "नैनीताल 116 करोड़",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Nainital Winter Carnival-2026 Begins नैनीताल में विंटर कार्निवाल के मंच से मुख्यमंत्री धामी ने दी 116 करोड़ की विकास योजनाओं की सौगात, महिला समूहों को 20-20 हजार रुपये देने की घोषणा | Navin Samacha",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSMWplZElWTjBwUndUZnY2WnU3bXktM1pQOG4zSU51aURZS3hXTV9HLWpwR0pNYXREMGZGT2JpZkV2amJTeGhsVk1NTTFZc2d6MV82bC1Xb3ZtZVZNRGV4NkozeWlSZVRzTnRoTTJRbEdWQ1J1S1ZqTmhlWQ?oc=5",
+     "source": "Navin Samachar"
+    },
+    {
+     "title": "Uttarakhand CM Dhami launches 51 Nainital development projects worth Rs 116.09 cr",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORG5yQzhza3lORktUUU95OUtjMjBpdHROektOZkNLNngyZm1acmxNbUtsQ1oySmVYQzJGdnlVeGtjaXlscmVQdFR1WnhHVWtfSUZLaEF2VG1sdXJxdGhnYndCTFJsTjBMUEoyYTMya3ljd1diR1VFWE9ad0NkeklqY052WVZjMXBneG1FWmRDdzFGLVZIaFdlTG1oZzhkbDI0VDhpX1JpenNFTmNwZTJ3dVg1OEY0M2lDTUkyVVZvakh4LThoS2xXYmE0VVNGNkV0VndWSjZsVjVnLTdLc205am1CajJyLTF6YmZHem5yU0JtaDkySFNKQnNlRUNRS1JCU1I1amNvOXhDUG9wb1HSAZMCQVVfeXFMTVF4MmhOcnVnb3MwZ2lNdjl2NG11TXQwZVNuYmduS2RWUTVCQWlpZmQ2Y3YzRUZhSTI5bFVZOENmR2s3enozWlhWZGdxdFFiclNSX2dUQnRZZ015eHVteUlRdFc2ZV9xNjlvOHVSVWxxZUZiU1dUNHJiWmFXc3ZXeVh0VEVLYTNhQXpzMHFMMG0zdG14UXJzQUFmaE1rX1htVWt0cU5oV21lbWZMcldhODF5THU2eWpzclRaTWtVQlVsT3FjcU9tbHNSSVFtcG1RU2ZHOU1zaEtjNEZlR1BLVjkteHZVQjJnN013OV9jSHBmbHczUEpraEVLXy1qeWRUb2NmYmd6Y0pTc0gtVGhIUzVBUHc?oc=5",
+     "source": "The Economic Times"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "घोषणा स्थल",
+     "v": "नैनीताल विंटर कार्निवाल‑2026"
+    },
+    {
+     "k": "मुख्यमंत्री",
+     "v": "पुष्कर सिंह धामी"
+    },
+    {
+     "k": "स्थान",
+     "v": "नैनीताल जिला उत्तराखंड के कुमाऊँ क्षेत्र में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री धामी ने नैनीताल विंटर कार्निवाल के मंच से 51 विकास योजनाओं की घोषणा की, कुल निवेश लगभग 116 करोड़ रुपये।",
+   "quiz": {
+    "q": "नैनीताल में मुख्यमंत्री धामी ने कितनी विकास परियोजनाओं की घोषणा की?",
+    "a": "51"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "b33a43c276",
+   "date": "2026-12-27",
+   "fact": "भारत सरकार ने उत्तराखंड के लिए यात्रा परमिट नियमों में संशोधन किया।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "उत्तराखंड यात्रा परमिट",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "India revises travel permit rules for Kashmir, Ladakh and Uttarakhand",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0R1Q0FZaXF3eGlGdVpZdkhDMTR1dW52NFQzcm5RZmdXZlVMQlh0V2lBbDdsVGFfajFodlVWSjJFWGFENm1xc0IyWEd4a0pFTDU3ZnRvOG4zc2JDd0hkLTcwZjVXLVhBYUZWQlRJWDkwYUxfdlFNY3ZZSE5GamVNT1R5UThlYWMyOEFPemtkVS1wN0x6QnRmajF0WUJvRXUyZ0lHMmpsREo0NHNjcHpORjVB?oc=5",
+     "source": "The Indian Sun"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "प्रभावित क्षेत्र",
+     "v": "कश्मीर, लद्दाख और उत्तराखंड"
+    },
+    {
+     "k": "परमिट आवश्यकता",
+     "v": "कश्मीर, लद्दाख और उत्तराखंड में कुछ क्षेत्रों में यात्रा के लिए परमिट आवश्यक है",
+     "t": "g"
+    }
+   ],
+   "sum": "भारत सरकार ने कश्मीर, लद्दाख और उत्तराखंड के लिए यात्रा परमिट नियमों में बदलाव की घोषणा की।",
+   "quiz": {
+    "q": "भारत सरकार ने यात्रा परमिट नियमों में संशोधन किन-किन क्षेत्रों के लिए किया?",
+    "a": "कश्मीर, लद्दाख और उत्तराखंड"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "7fc3484e0e",
+   "date": "2026-12-27",
+   "fact": "हरिद्वार कुंभ 2027 के मेला क्षेत्र की सीमाएँ 1 जनवरी से 30 अप्रैल तक निर्धारित।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "हरिद्वार कुंभ 2027 सीमा",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "हरिद्वार कुंभ 2027: अधिसूचना जारी, 1 जनवरी से 30 अप्रैल तक होगा आयोजन, मेला क्षेत्र की सीमाएं चार जिलों में तय",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/haridwar-kumbh-2027-notification-issued-event-will-run-from-january-1-to-30-april-2026-12-27",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "शामिल जिलें",
+     "v": "हरिद्वार, देहरादून, टिहरी गढ़वाल, पौड़ी गढ़वाल के कुछ हिस्से"
+    },
+    {
+     "k": "जारी करने वाला विभाग",
+     "v": "शहरी विकास विभाग"
+    },
+    {
+     "k": "कानून आधार",
+     "v": "संयुक्त प्रांत मेला अधिनियम"
+    },
+    {
+     "k": "आवृत्ति",
+     "v": "हरिद्वार कुंभ हर 12 साल में आयोजित होता है",
+     "t": "g"
+    }
+   ],
+   "sum": "सरकार ने हरिद्वार कुंभ 2027 के लिये मेला क्षेत्र की सीमाएँ निर्धारित कीं, जो 1 जनवरी से 30 अप्रैल तक चार जिलों के कुछ हिस्सों में लागू रहेंगी।",
+   "quiz": {
+    "q": "हरिद्वार कुंभ 2027 के मेला क्षेत्र की सीमाएँ किस तिथि से कब तक प्रभावी रहेंगी?",
+    "a": "1 जनवरी से 30 अप्रैल 2027"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "754c1ed68e",
+   "date": "2026-12-27",
+   "fact": "ऋषिकेश‑करनाप्रयाग रेल परियोजना का परीक्षण दौरा जून 2028 तक पूरा होगा।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "ऋषिकेश‑करनाप्रयाग रेल ट्रायल",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "‘More Than Just A Rail Line’: Uttarakhand’s Rishikesh-Karnaprayag Rail Project On Track, Trial Run On A Section By June 2028",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbk5pWDBQRnV4bk9kRTJJLU1lZDZuOVR0SmJRRzVjUDAwNjRsUF9aTTNPU3hOQ2p2VnBzTWpZRWRST2VLTU5PV2NSejNheF81aFpTaW9rQ0VGMG9BTk00ZFpBbnI3QzJNQ0tpZEJZYjYzNXZSRnpxR0hrZXVCaGhDTjUzNXFfQ2xCZzFkTnNKbk83TTFOa0t0a0pKYjBqSEVsYndIeXhhT18wS2l4TTc4a3NjOG5ySnpLRl9rU3J4NlVjclJwQVVONmFuNDNjS2VfVnpvNGJjT0Z0dmtvVkhOX19NVzZLT285SmpkbEpCUdIB9AFBVV95cUxNckhMbDdBSUM4RnppZi1Ydl9Ha1dlc3ZfSWFlcHJfVGR0OU5DYWhrR2FDSDBBbTVURHFaU0M1MjYyNGFwUG9wZi1tUGhrbXVWOFlxbGdWNVhkWnJ1UFFsMDEyckhzNmVidFgzYWFmbVVNelB2c2EyY3lwOURoWE4yTUk0eUZ0dDY0Vm9aZzRkNkJFbjBtVTZmQkI1T0twQ3ZjbXdpM25LbUpzdzFJQndjbm9lOTdOU1lXMjRfd1M4aks4UFFPeHhOMmZMVXJBY0ttYk9yeGpIVkRjN2JxMzBFRmFVbzZCeVRtaFlPTXVIdzlCUUxT?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "स्थिति",
+     "v": "परियोजना समय पर चल रही है"
+    },
+    {
+     "k": "रिशिकेश जिला",
+     "v": "रिशिकेश उत्तराखंड के देहरादून जिले में स्थित है",
+     "t": "g"
+    },
+    {
+     "k": "करनाप्रयाग जिला",
+     "v": "करनाप्रयाग चमोली जिले में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "ऋषिकेश‑करनाप्रयाग रेल लाइन का एक खंड का परीक्षण दौरा जून 2028 तक पूरा किया जाएगा, जिससे परियोजना समय पर चल रही है।",
+   "quiz": {
+    "q": "परियोजना का परीक्षण दौरा किस महीने तक पूरा होगा?",
+    "a": "जून 2028"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "84d3691ee5",
+   "date": "2026-12-27",
+   "fact": "हिमाग्नि और अग्रिमा ने बर्फ़ स्केटिंग प्रतियोगिता में क्रमशः रजत व कांस्य पदक जीते।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "हिमाग्नि अग्रिमा पदक",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Dehradun News: आइस स्केटिंग चैंपियनशिप में दूसरे दिन महाराष्ट्र और हरियाणा का दबदबा",
+     "link": "https://www.amarujala.com/dehradun/maharashtra-and-haryana-dominate-on-the-second-day-of-the-ice-skating-championship-dehradun-news-c-5-drn1037-1141636-2026-12-27",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "प्रतियोगिता",
+     "v": "इंडिया ओपन फिगर एंड शॉर्ट ट्रैक आइस स्केटिंग चैंपियनशिप‑2026"
+    },
+    {
+     "k": "स्थान",
+     "v": "रायपुर स्थित आइस स्केटिंग रिंक"
+    },
+    {
+     "k": "हिमाग्नि पदक",
+     "v": "जूनियर एफ बालिका 222 मीटर में रजत पदक"
+    },
+    {
+     "k": "अग्रिमा पदक",
+     "v": "जूनियर ए महिला 500 मीटर में कांस्य पदक"
+    },
+    {
+     "k": "रायपुर",
+     "v": "रायपुर छत्तीसगढ़ की राजधानी है",
+     "t": "g"
+    }
+   ],
+   "sum": "इंडिया ओपन फिगर एंड शॉर्ट ट्रैक आइस स्केटिंग चैंपियनशिप‑2026 में हिमाग्नि शर्मा ने रजत और अग्रिमा भट्ट ने कांस्य पदक जीते।",
+   "quiz": {
+    "q": "हिमाग्नि शर्मा ने किस वर्ग में रजत पदक जीता?",
+    "a": "जूनियर एफ बालिका 222 मीटर"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "198b47e733",
+   "date": "2026-12-27",
+   "fact": "अंतरराष्ट्रीय शतरंज प्रतियोगिता में उत्तराखंड के छह खिलाड़ी टॉप‑10 में रहे।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "उत्तarakंड शतरंज टॉप‑10",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "अंतरराष्ट्रीय शतरंज प्रतियोगिता: अरविंदर बने शतरंज के चैंपियन, टॉप-10 में उत्तराखंड के छह खिलाड़ी",
+     "link": "https://www.amarujala.com/dehradun/dehradun-first-vedic-international-fide-rated-rapid-chess-tournament-15-states-players-participating-2026-12-27",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2026-12-27T18:38:06.468Z",
+   "details": [
+    {
+     "k": "प्रतियोगिता का नाम",
+     "v": "प्रथम वैदिक देहरादून अंतरराष्ट्रीय फिडे‑रेटेड रैपिड शतरंज प्रतियोगिता"
+    },
+    {
+     "k": "स्थान",
+     "v": "रायपुर के महाराणा प्रताप स्पोर्ट्स कॉलेज में आयोजित"
+    },
+    {
+     "k": "विजेता",
+     "v": "पंजाब के अरविंदर प्रीत सिंह ने ओपन वर्ग में प्रथम स्थान प्राप्त किया"
+    },
+    {
+     "k": "उत्ताखंड की उपलब्धि",
+     "v": "दर्शिल सुतेरी (2रा), शेराली पटनायक (4था), विश्नोई ध्रुव (9वाँ), दीपक पाल आर्या (10वाँ) सहित कुल छह खिलाड़ी टॉप‑10 में रहे"
+    },
+    {
+     "k": "अंतरराष्ट्रीय मान्यता",
+     "v": "यह प्रतियोगिता अंतरराष्ट्रीय शतरंज संघ द्वारा मान्य है",
+     "t": "g"
+    }
+   ],
+   "sum": "पहले वैदिक देहरादून अंतरराष्ट्रीय फिडे‑रेटेड रैपिड शतरंज टूर्नामेंट में उत्तराखंड के छह खिलाड़ी टॉप‑10 में रहे, जिससे राज्य की शतरंज क्षमता दिखी।",
+   "depth": "article"
+  },
   {
    "id": "purn26dec26",
    "date": "2026-12-26",
@@ -19527,5 +19895,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-27T02:40:43.558Z"
+ "updated": "2026-12-27T18:43:05.500Z"
 }
