@@ -10,6 +10,29 @@ const maxN = Math.max(...groups.map((g) => g.k));
 const TIER = { 1: 'सरकारी', 2: 'मानक पुस्तक', 3: 'राष्ट्रीय प्रेस', 4: 'अन्य' } as const;
 const CF = { h: 'पुष्ट', m: 'संभावित', u: 'समीक्षा में' } as const;
 const ur = by('u');
+// Coverage: `pre` is set per question after searching the site as it stood before the exam (commit 86e3b1a).
+const direct = QS.filter((q) => q.pre === 1), elim = QS.filter((q) => q.pre === 2);
+const uk = QS.filter((q) => q.ar === 'uk'), ukD = uk.filter((q) => q.pre === 1);
+const pct = (a: number, b: number) => Math.round((a / b) * 100);
+const COMP = [54, 57, 58, 59, 60], compD = QS.filter((q) => COMP.includes(q.n) && q.pre === 1);
+const added: [string, string, string][] = [
+  ['प्र. 8', 'डिबेटिंग क्लब 1870, टम्टा सुधारिणी सभा 1905 और शिल्पकार सभा', '/history/freedom-struggle/#jagran'],
+  ['प्र. 12', 'पितृशरण रतूड़ी और आज़ाद हिंद फ़ौज के अधिकारी', '/history/freedom-struggle/#ina'],
+  ['प्र. 17', 'इबटसन कांड 1930 (नाम समीक्षा में)', '/history/freedom-struggle/#1930'],
+  ['प्र. 29', 'USDMA नोडल संस्था, राज्य योजना की मंज़ूरी', '/polity/constitutional-statutory-bodies/#aapda'],
+  ['प्र. 34', 'GST के बाहर की वस्तुएँ', '/polity/centre-state-relations/#gst'],
+  ['प्र. 35', 'कोविड से पहले और बाद की औसत वृद्धि दर', '/gk/uttarakhand-arthik-sarvekshan-2025-26/#dhancha'],
+  ['प्र. 36', 'FL-2 लाइसेंस और आबकारी', '/gk/uttarakhand-arthvyavastha/#bajat'],
+  ['प्र. 44, 45', 'क्षेत्र पंचायत के सचिव BDO, ज़िला पंचायत की समितियाँ और बैठक', '/polity/panchayati-raj/#teen-star'],
+  ['प्र. 46, 47, 49', 'नाबार्ड स्थापना दिवस, विकसित जीवंत ग्राम, दिव्य कला मेला', '/gk/uttarakhand-varsh-2025-26/#ghatnayen'],
+  ['प्र. 6', 'गंगा-शतक, वीणा और रूपक-रहस्य', '/gk/uttarakhand-veshbhusha-vadya-sahitya/#sahitya'],
+  ['प्र. 21', 'कुँआरी पास और केदार खर्क', '/geography/physiographic-divisions/#bugyal'],
+  ['प्र. 25', 'टिपरा बामक हिमनद', '/geography/glaciers/#pramukh'],
+  ['प्र. 27, 33', 'सभी 13 ज़िलों का घनत्व, अध्याय में भी', '/geography/population-settlement/#ghanatva'],
+  ['प्र. 28', 'अव्वल भूमि', '/geography/agriculture-land-use/'],
+  ['प्र. 32', 'सप्तेश्वर लघु जलविद्युत परियोजना', '/gk/uttarakhand-pariyojanayen/#nirman'],
+  ['प्र. 42', 'VB-G RAM G: 125 दिन की गारंटी', '/gk/uttarakhand-yojanayen/#c-vbgramg'],
+];
 const patterns = [
   ['उत्तराखंड: 45 प्रश्न', 'प्रश्न 6 से 50 तक पूरा हिस्सा राज्य का था। गोरखा काल के कर, सुधार सभाएँ, अख़बारों के वर्ष, दर्रे और हिमनद के ज़िले पूछे गए।'],
   ['घनत्व दो बार', 'ज़िलेवार जनघनत्व (जनगणना 2011) पर दो मिलान प्रश्न आए। ज़िलों की यह तालिका याद हो तो दोनों अंक पक्के हैं।'],
@@ -33,6 +56,19 @@ const patterns = [
   </section>
 ) : (
   <section class="lp">
+    <h2 id="hamari-taiyari">इस पेपर का कितना हिस्सा हमारी सामग्री से पूछा गया</h2>
+    <p>उत्तराखंड के {uk.length} प्रश्नों में से <b>{ukD.length} के उत्तर परीक्षा से पहले ही</b> पहाड़ परीक्षा पर थे। गिनती के लिए हमने परीक्षा से पहले की साइट में एक-एक प्रश्न खोजा।</p>
+    <div class="cov">
+      <div class="big"><b>{ukD.length}/{uk.length}</b><span>उत्तराखंड के प्रश्न ({pct(ukD.length, uk.length)}%)</span></div>
+      <div><b>{compD.length}/{COMP.length}</b><span>कंप्यूटर के प्रश्न</span></div>
+      <div><b>{direct.length}/{TOTAL}</b><span>पूरे पेपर में सीधे उत्तर ({pct(direct.length, TOTAL)}%)</span></div>
+      <div><b>+{elim.length}</b><span>विकल्प काटकर हल होते</span></div>
+    </div>
+    <p class="note">सामान्य विज्ञान, भारत का इतिहास और तर्कशक्ति पर हमारे अलग अध्याय नहीं हैं। इसलिए पूरे पेपर का प्रतिशत कम है।</p>
+    <details class="covl"><summary>पहले से साइट पर मौजूद {direct.length} प्रश्न देखिए</summary><ul>{direct.map((q) => <li><a href={`#q${q.n}`}>प्र. {q.n}</a>{q.href ? <>: <a href={q.href}>{q.lbl}</a></> : ': मॉक टेस्ट'}</li>)}</ul></details>
+    <details class="covl"><summary>विकल्प काटकर हल होने वाले {elim.length} प्रश्न</summary><p>इनमें सूची के कुछ जोड़े साइट पर थे और उनसे सही विकल्प निकल आता था।</p><ul>{elim.map((q) => <li><a href={`#q${q.n}`}>प्र. {q.n}</a>{q.href && <>: <a href={q.href}>{q.lbl}</a></>}</li>)}</ul></details>
+    <details class="covl" open><summary>जो तथ्य कम थे और अब जोड़े गए</summary><ul>{added.map(([n, l, h]) => <li>{n}: <a href={h}>{l}</a></li>)}</ul></details>
+
     <h2 id="vitaran">विषयवार वितरण</h2>
     <figure class="diagram">
       <svg viewBox={`0 0 900 ${groups.length * 46 + 20}`} role="img" aria-labelledby="lp-d"><title id="lp-d">लोअर PCS 2026 प्रारंभिक का विषयवार वितरण</title>
@@ -93,6 +129,13 @@ const patterns = [
   .lg span { padding: 1px 8px; border-radius: 6px; } .lg .h { background: #dcfce7; } .lg .m { background: #fef3c7; } .lg .u { background: #e5e7eb; }
   #find { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 10px; }
   .note { font-size: .88rem; color: var(--muted); }
+  .cov { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 12px 0; }
+  .cov div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .cov b { display: block; font-size: 1.5rem; color: #0f766e; } .cov span { font-size: .85rem; }
+  .cov .big { background: #ecfdf5; border-color: #a7f3d0; }
+  .covl { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; }
+  .covl summary { cursor: pointer; font-weight: 700; }
+  .covl ul { columns: 2; margin: 8px 0 0; padding-left: 1.2em; } .covl li { break-inside: avoid; margin: 3px 0; }
   .pat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
   .pat div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
   .pat b { display: flex; gap: 8px; align-items: center; color: #134e4a; }
@@ -119,6 +162,7 @@ const patterns = [
   .cf.m { color: #b45309; border-color: #fde68a; background: #fffbeb; }
   .cf.u { color: #374151; border-color: #d1d5db; background: #f3f4f6; }
   @media (max-width: 760px) {
+    .cov { grid-template-columns: repeat(2, 1fr); } .covl ul { columns: 1; }
     .ast { grid-template-columns: repeat(2, 1fr); }
     .grid { grid-template-columns: repeat(5, 1fr); }
     .op { grid-template-columns: 1fr; }

@@ -57,6 +57,7 @@ const sources = [
   { label: 'UNESCO World Heritage: Nanda Devi and Valley of Flowers National Parks (1988, विस्तार 2005)', url: 'https://whc.unesco.org/en/list/335/' },
   { label: 'हिमनद मानचित्र: हिमनद-आकृतियाँ © OpenStreetMap contributors (ODbL), सीमाएँ DataMeet/Survey of India (CC BY 4.0)' },
   { label: 'चित्र: Wikimedia Commons: Yann (CC BY-SA 4.0), Pathupawar (CC BY-SA 4.0), NASA Earth Observatory (Public domain)' },
+  { label: 'World Glacier Monitoring Service: Tipra Glacier (6 किमी, 1962-2008 में 14.41 मी प्रति वर्ष पीछे)', url: 'https://wgms.ch/data/glacier-profiles/1049.html' },
 ];
 
 const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Gaumukh_-_gangotri_national_park.jpg/${w}px-Gaumukh_-_gangotri_national_park.jpg`;
@@ -69,7 +70,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   image={img(960)} heroSrcset={`${img(500)} 500w, ${img(960)} 960w, ${img(1280)} 1280w`}
   imageAlt="गंगोत्री हिमनद का मुहाना गोमुख: मलबे से ढकी बर्फ़ की ऊँची दीवार और उसके नीचे से निकलती भागीरथी"
   heroCredit={{ text: 'गोमुख, गंगोत्री हिमनद: Gauravkaintura1234, CC BY-SA 4.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Gaumukh_-_gangotri_national_park.jpg' }}
-  published="2026-11-19" updated="2026-12-25" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-19" updated="2026-12-27" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">गंगा, यमुना, अलकनंदा, काली: उत्तराखंड की हर बड़ी नदी किसी हिमनद की बेटी है। गर्मियों में जब मैदान सूखते हैं, तब यही बर्फ़ पिघलकर नदियों को बहता रखती है।</p>
@@ -139,6 +140,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
       <tr><td><b>चोराबाड़ी</b></td><td>रुद्रप्रयाग</td><td>मंदाकिनी</td><td>-</td><td>केदारनाथ के ऊपर। 2003-14 में लगभग 9-11 मी प्रति वर्ष पीछे। चोराबाड़ी ताल 2013 में टूटा</td></tr>
       <tr><td>यमुनोत्री (चंपासर)</td><td>उत्तरकाशी</td><td>यमुना</td><td>-</td><td>बंदरपूँछ के पश्चिमी ढाल पर</td></tr>
       <tr><td>खतलिंग</td><td>टिहरी</td><td>भिलंगना</td><td>-</td><td>भिलंगना का स्रोत</td></tr>
+      <tr><td><b>टिपरा बामक</b></td><td>चमोली</td><td>भ्यूंडार गंगा (आगे अलकनंदा)</td><td>लगभग 5-6 किमी</td><td>फूलों की घाटी के पास, घांघरिया से आगे। "बामक" का अर्थ ही हिमनद है। 1962-2008 में लगभग 14 मी प्रति वर्ष पीछे</td></tr>
       <tr><td>सुंदरढुंगा, नामिक</td><td>बागेश्वर और पिथौरागढ़</td><td>सुंदरढुंगा (आगे पिंडर), पूर्वी रामगंगा</td><td>-</td><td>नामिक: पूर्वी रामगंगा का स्रोत</td></tr>
     </tbody>
   </table></div>
