@@ -5,7 +5,7 @@ const { cards } = Astro.props;
 ---
 <ul class="ec">
   {cards.map((c) => (
-    <li><a href={c.href}><i aria-hidden="true">{c.img ? <img src={`/images/exam-hero/${c.img}-m.webp`} width="760" height="737" alt="" loading="lazy" decoding="async" /> : c.tag}</i><small>{c.kick}</small><b>{c.t}</b><span>{c.d}</span><em class={c.open ? 'on' : undefined}>{c.status}</em></a></li>
+    <li><a href={c.href}><i aria-hidden="true">{c.img ? <img src={`/images/exam-hero/${c.img}-m.webp`} alt="" loading="lazy" decoding="async" /> : c.tag}</i><small>{c.kick}</small><b>{c.t}</b><span>{c.d}</span><em class={c.open ? 'on' : undefined}>{c.status}</em></a></li>
   ))}
 </ul>
 <p class="ai">कार्ड के फ़ोटो AI से बने हैं, लोग काल्पनिक हैं।</p>
