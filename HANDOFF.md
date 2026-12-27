@@ -700,7 +700,7 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 
 ## 2026-12-27: Lower PCS 2026 prelims answer key, Set C (exam day)
 - `/answer-key/lower-pcs-2026/` now has all 150 Set C questions, answers, explanations and tiered sources. Data: `src/data/lower-pcs-2026-key.ts`; UI: `src/components/LpcsPaper.astro` (rendered by `answer-key/[slug].astro`). `KEY_C` feeds the tap-your-answers calculator with `keyStatus: 'expected'`. '?' in a key = no answer yet, never counted.
-- Under review: Q17 (Ibbotson incident names) and Q37 (ONORC rank 2025-26) have no answer; Q62 (Anasagar lake) is C, disputed. Probable only: Q10, 12, 35, 46, 50, 71, 143.
+- Under review: Q17 (Ibbotson incident names, no source has the four names). Q37 (ONORC rank) is C, probable only: one secondary 2025 compilation says fifth, check the DES Economic Survey 2025-26 PDFs; Q62 (Anasagar lake) is C, disputed. Probable only: Q10, 12, 35, 46, 50, 71, 143.
 - Reasoning figures are redrawn as SVG. Never publish the photos: the pages carry the booklet serial number.
 - When UKPSC's key comes: fix `a`/`c`, set `keyStatus: 'provisional'` and `keyUrl` in answer-keys.ts, add keys for sets A, B, D, and change the "unofficial" wording on the page, homepage card, /exams/ and the Lower PCS page.
 - Coverage box done (`#hamari-taiyari`): `pre: 1` = answer on the site before the exam (checked against commit 86e3b1a), `pre: 2` = solvable by eliminating options. 27/45 Uttarakhand, 5/5 computer, 35/150 overall, 7 by elimination. Never set `pre` for facts added after the exam. The missing facts are now in the chapters (list: `added` in LpcsPaper.astro). Q37 ONORC rank has no source, so nothing was added.
