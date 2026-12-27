@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:36:02.343Z",
+ "updated": "2026-12-27T22:35:21.204Z",
  "items": [
   {
    "id": "a0f59d20f295",
@@ -34,7 +34,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Newsnation"
+   ],
    "firstSeen": "2026-12-27T18:35:58.767Z"
   },
   {
@@ -70,8 +72,12 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-12-27T18:36:00.780Z"
+   "sources": [
+    "Amar Ujala"
+   ],
+   "firstSeen": "2026-12-27T18:36:00.780Z",
+   "summary": "विंटर कार्निवाल के उद्घाटन के लिए नैनीताल पहुंचे मुख्यमंत्री पुष्कर सिंह धामी ने जिले को 116.09 करोड़ रुपये की 51 विकास योजनाओं की सौगात दी। इनमें 39 योजनाओं का शिलान्यास और 12 का लोकार्पण शामिल है।",
+   "read": "https://www.amarujala.com/uttarakhand/pithoragarh/chief-minister-dhami-inaugurated-the-winter-carnival-2026-12-27"
   },
   {
    "id": "48ed52d3094f",
@@ -168,8 +174,13 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-12-27T18:35:59.203Z"
+   "sources": [
+    "Amar Ujala",
+    "Shikhar Himalaya"
+   ],
+   "firstSeen": "2026-12-27T18:35:59.203Z",
+   "summary": "मुख्यमंत्री पुष्कर सिंह धामी ने रविवार को नैनीताल जिले को करीब 116.09 करोड़ रुपये की 51 विकास परियोजनाओं की सौगात दी।",
+   "read": "https://www.amarujala.com/uttarakhand/nainital/cm-gifts-development-projects-worth-116-crore-nainital-news-c-238-1-ntl1003-133575-2026-12-28"
   },
   {
    "id": "7b2f8cffbc22",
@@ -192,8 +203,12 @@
    "lang": "hi",
    "score": 5,
    "cat": "नियुक्ति",
-   "sources": [],
-   "firstSeen": "2026-12-27T13:57:31.093Z"
+   "sources": [
+    "Amar Ujala"
+   ],
+   "firstSeen": "2026-12-27T13:57:31.093Z",
+   "summary": "उत्तराखंड के राज्यपाल डॉ. ढाल सिंह बिसेन परिवार संग कॉर्बेट टाइगर रिजर्व पहुंचे। उन्होंने धनगढ़ी स्थित संग्रहालय देखा और वन शहीदों को नमन किया। इसके बाद ढिकाला पर्यटन जोन रवाना हो गए।",
+   "read": "https://www.amarujala.com/uttarakhand/nainital/governor-arrives-at-corbett-with-family-will-spend-the-night-at-dhikala-ramnagar-news-c-418-1-ntl1004-13016-2026-12-28"
   },
   {
    "id": "7820334ea50b",
@@ -307,6 +322,18 @@
    "cat": "संस्कृति",
    "sources": [],
    "firstSeen": "2026-12-27T18:35:51.746Z"
+  },
+  {
+   "id": "56f0cf3115a4",
+   "title": "उत्तराखंड चुनाव: राजनीतिक हवाओं से अलग, यहां वोटर के व्यक्तिगत रुख से तय होती है जीत - newsdesk",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcVJqbE9BcnNPd09KeDZCUU9ueUZndTdSbHBXazA0TEVFdEdwbU1obVNaVUMyZFF4RHlkRUhmdkVwQ1F0aXlFbVMzRXpTcG5BS1ZhdjlrU01yMmJLWmZ5NWxOVzdDT0VJMUJoTjF2TE9GbnRWMXBrOVl6UTloNGlDZ2RWRkNHT1hObG9SZDBSb2VLZ1VLYVR3Y3ZDbjhZekk2aUpMekk5MUF6VEROYTVRQWtkQVBwaWxoWjkwdkV2SlhrRGN0LVM1eFE5ODZ1dzNXTUxZUGk5VFF6cm0zbFg0LVVBSFQ2Uk5RbEdMVjVpVUNNb3RNUm5BMnJzMWg1c1BUMEx4NXNKWmNWX3RkRFNEcEpJTno2UnlFUGtLa2laMkwtUjYxZmlHRE9BTmlBZG92ekg2d0Z1ZkxhNXhRWmNmUEl2WERvd9IBywJBVV95cUxNRkZfbGJZQVVLbkIyOEt6SEpqLXFqWlNqdjJzRWd3REpYVks2QzBPV0Mya09KdWFBVW5uTklRQnQycjdkOUpmRGE0LWRJemgtM2k1Wk1jTWNjbVpOd3R1VVhWMWgzVEVDdHRBZmhFaWgzcE5GVnFLUi1aMkVxcl9oQm1yZUpDQUhNVFpiUC1kLXBMMFVRN3VnbTF3NG9vcXU2cU9xWkhaZkJOWC0tYnlWcWhGYmRqU0JLMnB4b3hLSkR0LW5NWWc0X2hVVWotOTNYQUg0bGMtbXN0d1IzOVRYeXUtMXZSVHJDdzBOTDZ5MWFiejJPQnY3dFR2bUZZaW83M0FmN1dNeEZoLVpyZW1saVJIZ2xXRW9Qd2JyUXdCLXJFYlFMM1ZheThoTmFkWU9GYzZfbkhEeVdVT3BqZWJDUkhwM3NzcmVXdDNR?oc=5",
+   "source": "Newsdesk",
+   "published": "2026-12-27T05:26:45.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-27T22:35:17.628Z"
   },
   {
    "id": "376af7cf68f4",
@@ -526,19 +553,6 @@
    "firstSeen": "2026-12-26T22:17:09.295Z"
   },
   {
-   "id": "bc4f691491b5",
-   "title": "अंतरराष्ट्रीय शतरंज प्रतियोगिता: अरविंदर बने शतरंज के चैंपियन, टॉप-10 में उत्तराखंड के छह खिलाड़ी",
-   "link": "https://www.amarujala.com/dehradun/dehradun-first-vedic-international-fide-rated-rapid-chess-tournament-15-states-players-participating-2026-12-27",
-   "source": "Amar Ujala",
-   "published": "2026-12-26T20:05:40.000Z",
-   "lang": "hi",
-   "summary": "महाराणा प्रताप स्पोर्ट्स कॉलेज, रायपुर में चल रही प्रथम वैदिक देहरादून अंतरराष्ट्रीय फिडे रेटेड रैपिड शतरंज प्रतियोगिता के दूसरे दिन की कई मुक़ाबले खेले गए।",
-   "score": 2,
-   "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-12-27T18:35:51.762Z"
-  },
-  {
    "id": "c20d22f6489b",
    "title": "देहरादून: प्रथम वैदिक अंतरराष्ट्रीय फिडे रेटेड रैपिड शतरंज प्रतियोगिता, 15 राज्यों से खिलाड़ी ले रहे हिस्सा",
    "link": "https://www.amarujala.com/dehradun/dehradun-first-vedic-international-fide-rated-rapid-chess-tournament-15-states-players-participating-2026-12-27",
@@ -550,6 +564,19 @@
    "cat": "रिपोर्ट/रैंकिंग",
    "sources": [],
    "firstSeen": "2026-12-27T13:57:23.194Z"
+  },
+  {
+   "id": "bc4f691491b5",
+   "title": "अंतरराष्ट्रीय शतरंज प्रतियोगिता: अरविंदर बने शतरंज के चैंपियन, टॉप-10 में उत्तराखंड के छह खिलाड़ी",
+   "link": "https://www.amarujala.com/dehradun/dehradun-first-vedic-international-fide-rated-rapid-chess-tournament-15-states-players-participating-2026-12-27",
+   "source": "Amar Ujala",
+   "published": "2026-12-26T20:05:40.000Z",
+   "lang": "hi",
+   "summary": "महाराणा प्रताप स्पोर्ट्स कॉलेज, रायपुर में चल रही प्रथम वैदिक देहरादून अंतरराष्ट्रीय फिडे रेटेड रैपिड शतरंज प्रतियोगिता के दूसरे दिन की कई मुक़ाबले खेले गए।",
+   "score": 2,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-27T18:35:51.762Z"
   },
   {
    "id": "56522a105a2d",
