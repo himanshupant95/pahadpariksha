@@ -38,6 +38,16 @@ const detail = [
     ], not: 'तर्कशक्ति, गणित और राष्ट्रीय GK शामिल नहीं। आयोग ने अभी विस्तृत पाठ्यक्रम जारी नहीं किया है।' },
 ];
 
+// one short value per cell, so all four PDFs fit side by side on a phone: [row, mock, pyq, kit, combo]
+const compare = [
+  ['किसके लिए', 'स्नातक स्तर', 'सभी परीक्षाएँ', 'पुलिस SI, कांस्टेबल', 'पुलिस और सभी'],
+  ['मॉक टेस्ट', '10', '—', '2', '2'],
+  ['उत्तराखंड GK के PYQ', 'कुछ', `${PYQ_BOOK.qs}`, '—', `${PYQ_BOOK.qs}`],
+  ['उत्तराखंड GK नोट्स', '—', '—', '5 अध्याय', '5 अध्याय'],
+  ['सामान्य हिंदी', '200 प्रश्न', '34 PYQ', '9 अध्याय', 'दोनों'],
+  ['पेज', '149', `${PYQ_BOOK.pages}`, '122', `${122 + PYQ_BOOK.pages}`],
+];
+
 const faq = [
   { q: 'UKSSSC Mock Test PDF में क्या मिलता है?', a: `UKSSSC समूह-ग स्नातक स्तर (विज्ञापन 87) के पाठ्यक्रम पर 100-100 प्रश्नों के 10 मॉक टेस्ट, यानी कुल 1,000 प्रश्न। हर टेस्ट के अंत में उत्तर कुंजी और हर प्रश्न की व्याख्या है। कीमत ₹${mock.price} है।` },
   { q: 'क्या UKSSSC का फ़्री मॉक टेस्ट भी है?', a: 'हाँ। मॉक टेस्ट पेज पर UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के फ़्री टेस्ट बिना लॉगिन के मिलते हैं। समूह-ग मॉक टेस्ट 2027 की PDF भी फ़्री है। पहले उसे देकर स्तर परखिए, फिर ख़रीदिए।' },
@@ -116,16 +126,11 @@ const schema = [
   </div>
 
   <h2 id="tulna">तुलना एक नज़र में</h2>
-  <div class="st-tbl"><table>
-    <thead><tr><th></th><th>10 मॉक टेस्ट</th><th>PYQ बैंक</th><th>पुलिस किट</th><th>कॉम्बो</th></tr></thead>
+  <div class="st-tbl"><table class="keep">
+    <thead><tr><th scope="col"><span class="st-sr">तुलना</span></th><th scope="col">मॉक टेस्ट</th><th scope="col">PYQ बैंक</th><th scope="col">पुलिस किट</th><th scope="col" class="st-top">कॉम्बो</th></tr></thead>
     <tbody>
-      <tr><th>कीमत</th><td>₹{mock.price}</td><td>₹{pyq.price}</td><td>₹{kit.price}</td><td>₹{combo.price} <small>(₹{combo.was})</small></td></tr>
-      <tr><th>पेज</th><td>149</td><td>{PYQ_BOOK.pages}</td><td>122</td><td>{122 + PYQ_BOOK.pages}</td></tr>
-      <tr><th>उत्तराखंड GK के असली PYQ</th><td>कुछ प्रश्न</td><td>✅ {PYQ_BOOK.qs}</td><td>—</td><td>✅ {PYQ_BOOK.qs}</td></tr>
-      <tr><th>उत्तराखंड GK नोट्स</th><td>—</td><td>—</td><td>✅ 5 अध्याय</td><td>✅ 5 अध्याय</td></tr>
-      <tr><th>सामान्य हिंदी</th><td>✅ 200 प्रश्न</td><td>✅ {34} PYQ</td><td>✅ 9 अध्याय</td><td>✅ दोनों</td></tr>
-      <tr><th>अभ्यास सेट</th><td>✅ 10 × 100</td><td>—</td><td>✅ 2 × 100</td><td>✅ 2 × 100</td></tr>
-      <tr><th>किसके लिए</th><td>UKSSSC स्नातक स्तर</td><td>सभी UKPSC/UKSSSC</td><td>पुलिस SI/कांस्टेबल</td><td>पुलिस + सभी परीक्षाएँ</td></tr>
+      {compare.map((r) => <tr><th scope="row">{r[0]}</th>{r.slice(1).map((v, i) => <td class:list={[{ 'st-no': v === '—', 'st-top': i === 3 }]}>{v}</td>)}</tr>)}
+      <tr class="st-pr"><th scope="row">कीमत</th>{[mock, pyq, kit, combo].map((p) => <td class:list={[{ 'st-top': p.key === 'combo' }]}>{p.was && <s>₹{p.was}</s>}<b>₹{p.price}</b><a href={p.url} rel="noopener" target="_blank" data-store={p.key} aria-label={`${p.short}, ₹${p.price} में ख़रीदें`}>ख़रीदें</a></td>)}</tr>
     </tbody>
   </table></div>
 
@@ -191,12 +196,25 @@ const schema = [
   .st-price { font-size: 1.5rem; font-weight: 900; color: #15803d; }
   .st-price s { font-size: .95rem; font-weight: 500; color: #64748b; margin-right: 6px; }
 
-  .st-tbl { overflow-x: auto; margin: 10px 0; }
-  .st-tbl table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 520px; }
-  @media (min-width: 700px) { .st-tbl table { display: table; } }
-  .st-tbl th, .st-tbl td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
-  .st-tbl thead th { background: #14532d; color: #fff; }
-  .st-tbl tbody th { background: var(--card); font-weight: 700; }
+  .st-tbl { margin: 12px 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--card); }
+  .st-tbl table { display: table; table-layout: fixed; width: 100%; margin: 0; border-collapse: collapse; font-size: .95rem; }
+  .st-tbl th, .st-tbl td { border: 0; border-top: 1px solid var(--line); padding: 11px 8px; text-align: center; vertical-align: middle; line-height: 1.4; }
+  .st-tbl tr > :first-child { width: 25%; text-align: left; padding-left: 14px; }
+  .st-tbl thead th { border-top: 0; background: #14532d; color: #fff; font-weight: 700; }
+  .st-tbl tbody th { font-weight: 600; color: var(--muted); }
+  .st-tbl td { font-weight: 600; }
+  .st-tbl td.st-top { background: #fffbeb; } .st-tbl thead th.st-top { background: #b45309; }
+  .st-tbl td.st-no { color: #94a3b8; font-weight: 400; }
+  .st-pr b { display: block; font-size: 1.15rem; color: #15803d; } .st-pr s { display: block; font-size: .78rem; font-weight: 500; color: #64748b; }
+  .st-pr td { vertical-align: bottom; }
+  .st-pr a { display: flex; align-items: center; justify-content: center; min-height: 40px; margin: 6px auto 0; max-width: 130px; border-radius: 10px; background: #facc15; color: #422006; font-weight: 800; font-size: .88rem; text-decoration: none; }
+  .st-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  @media (max-width: 600px) {
+    .st-tbl table { font-size: .8rem; }
+    .st-tbl th, .st-tbl td { padding: 10px 3px; }
+    .st-tbl tr > :first-child { width: 24%; padding-left: 10px; }
+    .st-pr b { font-size: 1.05rem; } .st-pr a { margin: 6px 2px 0; font-size: .8rem; }
+  }
 
   .st-det { margin: 18px 0; padding: 16px 18px; border-radius: 16px; border-left: 5px solid #16a34a; background: var(--card); border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .st-det h2 { margin-top: 0; }
