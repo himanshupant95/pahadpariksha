@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-28T17:14:18.950Z",
+ "updated": "2026-12-28T18:36:06.978Z",
  "items": [
+  {
+   "id": "9d2e67f807db",
+   "title": "50 साल पुराना, फिर भी सबसे सुरक्षित: उत्तराखंड के इस बांध ने जीता राष्ट्रीय जल पुरस्कार",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVc3dnhVTWpGdzhBUF9TY1p0TTZSY3JfbDltWkJ3MHl0aEpzWUppajBFdnBJdmdvZUNWMU1vWHJraHZiaC1jaC1VTTZ1OGVtd0lMZzIyOTVCel9nOWpJUjc5U2o0U2s4d1lVLUpranpXNThkOW5TNjB1YURBSHFNVl9KWHRELUMyeDNmcWRCYWFjMGZMZHkydnFENTNobzVyN1owcU1tbWtiTUhMUXVaS2NOYWpJd1o2Qnc?oc=5",
+   "source": "Jagran",
+   "published": "2026-12-28T17:46:00.000Z",
+   "lang": "hi",
+   "score": 5,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:04.773Z"
+  },
   {
    "id": "e8bc55e5fdbc",
    "title": "Pithoragarh to be developed as horticulture hub: Chouhan",
@@ -204,8 +216,13 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-12-28T17:14:15.752Z"
+   "sources": [
+    "Amar Ujala",
+    "News Watch India"
+   ],
+   "firstSeen": "2026-12-28T17:14:15.752Z",
+   "summary": "विंटर कार्निवाल के उद्घाटन के लिए नैनीताल पहुंचे मुख्यमंत्री पुष्कर सिंह धामी ने जिले को 116.09 करोड़ रुपये की 51 विकास योजनाओं की सौगात दी। इनमें 39 योजनाओं का शिलान्यास और 12 का लोकार्पण शामिल है।",
+   "read": "https://www.amarujala.com/uttarakhand/pithoragarh/chief-minister-dhami-inaugurated-the-winter-carnival-2026-12-27"
   },
   {
    "id": "8d8483ccaed0",
@@ -269,6 +286,84 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-12-28T06:41:57.240Z"
+  },
+  {
+   "id": "7be498d62cef",
+   "title": "Almora News: वीपीकेएएस ने जीते दो स्वर्ण व तीन रजत, क्रिकेट में रही उपविजेता",
+   "link": "https://www.amarujala.com/uttarakhand/almora/vpkas-won-two-gold-and-three-silver-medals-and-finished-as-runner-up-in-cricket-almora-news-c-232-1-shld1002-152844-2026-12-28",
+   "source": "Amar Ujala",
+   "published": "2026-12-28T06:14:08.000Z",
+   "lang": "hi",
+   "summary": "लुधियाना में आयोजित आईसीएआर की उत्तर क्षेत्रीय खेलकूद प्रतियोगिता में विवेकानंद पर्वतीय कृषि अनुसंधान संस्थान (वीपीकेएएस) अल्मोड़ा के खिलाड़ियों ने शानदार प्रदर्शन करते हुए जिले व संस्थान का नाम रोशन किया है।",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:01.554Z"
+  },
+  {
+   "id": "40a40a279d7d",
+   "title": "Almora News: जर्जर पुलों के हाईट गेज टूटे, उत्तरायणी मेले से पहले खतरे की घंटी",
+   "link": "https://www.amarujala.com/uttarakhand/almora/height-gauges-on-dilapidated-bridges-broken-an-alarm-bell-ahead-of-the-uttarayani-mela-almora-news-c-231-1-bgs1006-130321-2026-12-28",
+   "source": "Amar Ujala",
+   "published": "2026-12-28T06:09:47.000Z",
+   "lang": "hi",
+   "summary": "नगर के सरयू और गोमती नदी पर बने पुराने पुलों की सुरक्षा को लेकर गंभीर लापरवाही सामने आई है।",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:01.566Z"
+  },
+  {
+   "id": "9f958f7c5044",
+   "title": "Almora News: शपथ पत्र के फरमान पर भड़के सीएससी संचालक",
+   "link": "https://www.amarujala.com/uttarakhand/almora/csc-operators-outraged-over-mandate-for-affidavits-almora-news-c-232-1-alm1002-152818-2026-12-28",
+   "source": "Amar Ujala",
+   "published": "2026-12-28T06:09:10.000Z",
+   "lang": "hi",
+   "summary": "सरकारी सेवाओं को आम जनता तक पहुंचाने वाले कॉमन सर्विस सेंटर (सीएससी) संचालकों ने प्रशासन के आदेश के खिलाफ विरोध जताते हुए एडीएम युक्ता मिश्रा को ज्ञापन सौंपा।",
+   "score": 3,
+   "cat": "नियुक्ति",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:01.574Z"
+  },
+  {
+   "id": "f2b5eadb571d",
+   "title": "Almora News: एससी विद्यार्थियों के लिए क्विज प्रतियोगिता, 25 हजार पुरस्कार",
+   "link": "https://www.amarujala.com/uttarakhand/almora/quiz-competition-for-sc-students-25000-in-prizes-almora-news-c-231-1-bgs1005-130322-2026-12-28",
+   "source": "Amar Ujala",
+   "published": "2026-12-28T06:06:31.000Z",
+   "lang": "hi",
+   "summary": "राष्ट्रीय अनुसूचित जाति आयोग (एनसीएससी) की ओर से एससी विद्यार्थियों के लिए 800 से अधिक जिलों में राष्ट्रव्यापी संविधान क्विज और वक्तृत्व प्रतियोगिता आयोजित की जा रही है।",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:01.584Z"
+  },
+  {
+   "id": "3fc765378743",
+   "title": "Almora News: बागनाथ परिसर में बाणेश्वर मंदिर की दीवार टूटी, पुरातत्व विभाग ने शुरू की जांच",
+   "link": "https://www.amarujala.com/uttarakhand/almora/wall-of-baneshwar-temple-in-bagnath-complex-collapses-archaeological-department-begins-investigation-almora-news-c-231-1-bgs1001-130330-2026-12-28",
+   "source": "Amar Ujala",
+   "published": "2026-12-28T06:06:23.000Z",
+   "lang": "hi",
+   "summary": "सरयू और गोमती के संगम पर बसे नगर के ऐतिहासिक बागनाथ मंदिर परिसर में बाणेश्वर मंदिर के अहाते की दीवार टूटने से धरोहर की सुरक्षा पर सवाल खड़े हो गए हैं।",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:01.597Z"
+  },
+  {
+   "id": "d4ae7b9ddf1e",
+   "title": "Almora News: एथलेटिक्स प्रतियोगिता में कपकोट की छात्राओं ने जीते तीन कांस्य",
+   "link": "https://www.amarujala.com/uttarakhand/almora/students-from-kapkot-won-three-bronze-medals-in-an-athletics-competition-almora-news-c-231-1-bgs1005-130311-2026-12-28",
+   "source": "Amar Ujala",
+   "published": "2026-12-28T06:04:27.000Z",
+   "lang": "hi",
+   "summary": "एसएसजेयू अल्मोड़ा की अंतरमहाविद्यालयीय एथलेटिक्स प्रतियोगिता में एससीएसएस राजकीय स्नातकोत्तर महाविद्यालय, कपकोट की छात्राओं ने उत्कृष्ट प्रदर्शन करते हुए तीन कांस्य पदक जीते।",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-28T18:36:01.607Z"
   },
   {
    "id": "2d8f53b1e566",

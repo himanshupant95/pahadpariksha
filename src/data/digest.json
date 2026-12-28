@@ -52,14 +52,6 @@
   "d40aed0c4170",
   "6973a179eac4",
   "783ea47bcd15",
-  "4365bf48d02c",
-  "6eefeb88ac8a",
-  "a8dc0fe1be9d",
-  "974928ef97ba",
-  "b5a2b4588a18",
-  "fa429b91e5d6",
-  "3ebfe819125c",
-  "e65cf29b1118",
   "0c63aab59749",
   "4f3902a6fe06",
   "3f598ef7728f",
@@ -73,7 +65,6 @@
   "ecb2acaf94c7",
   "d29a4ecbe602",
   "c0a221f66f08",
-  "4822524ea5a4",
   "981da3555bd3",
   "1ad7922f1e8e",
   "7066d2544859",
@@ -208,8 +199,6 @@
   "72427c389c94",
   "987b858bd891",
   "b3986d714807",
-  "a929273cb904",
-  "0a92f828ddac",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -2247,9 +2236,368 @@
   "6244c9e50aab",
   "a0f59d20f295",
   "56f0cf3115a4",
-  "31f2ff94edd7"
+  "31f2ff94edd7",
+  "998dbddd1724",
+  "1fcc17b6c5ed",
+  "97ec6b30f912",
+  "b32c8f3a575c",
+  "6ddf764aa9cc",
+  "1c0f02e9d87b",
+  "ab2581a98926",
+  "5b3da6940a70",
+  "05c6e2e89e91",
+  "38dfc6afe092",
+  "d96977cf09b7",
+  "f0007c3eddb2",
+  "0ab1d00e8188",
+  "2d8f53b1e566",
+  "d4ae7b9ddf1e",
+  "3fc765378743",
+  "f2b5eadb571d",
+  "9f958f7c5044",
+  "40a40a279d7d",
+  "7be498d62cef",
+  "f15b924285f9",
+  "58a4fa36ffe8",
+  "7987b8fe5e8a",
+  "a4c8e2ae6489",
+  "8d8483ccaed0",
+  "b08ac35a92f0",
+  "f96d94153753",
+  "2638bfe6eed7",
+  "3fc485e4ab95",
+  "39f1c2297b67",
+  "f95bd44f2c86",
+  "4321dc4fc8be",
+  "f4ac0567a051",
+  "cca3f32d9d95",
+  "bb6047bb40c2",
+  "04a699700cca",
+  "f29ed7d5531b",
+  "cb8ed05967ba",
+  "7e5774d8e4d4",
+  "aca98ae3ddde",
+  "4c5dbb73f472",
+  "e8bc55e5fdbc",
+  "9d2e67f807db"
  ],
  "points": [
+  {
+   "id": "cabe0740d0",
+   "date": "2026-12-28",
+   "fact": "हल्द्वानी‑नैनीताल के बीच 15 मिनट का रोपवे परियोजना राज्य सरकार ने प्राथमिकता में शामिल किया",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 3,
+   "tag": "हल्द्वानी‑नैनीताल रोपवे",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: हल्द्वानी से नैनीताल के लिए रोपवे परियोजना पर तेज होगा काम, सीएम ने किया प्राथमिकता में शामिल",
+     "link": "https://www.amarujala.com/uttarakhand/nainital/work-on-the-ropeway-project-from-haldwani-to-nainital-will-be-accelerated-2026-12-28",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Uttarakhand CM Dhami Announces Rs 1,600 Crore Projects, Promises 15-Minute Haldwani-Nainital Ropeway",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1VYVEs2LWxDME93TFVnazV0RGhPd3VHZVk4Zjkwd3dNUkpqN2ZPNnktQjlKVi1iZUw4cVhQSDg0by01ZXZiYU01ZklaSkJxWm53QVBHaTZZeVhFRmlLWVNoRm5mTGRqd2RIZ1FuY0NtUUNxdzI1R2REM2loZlNfTHpnV05PNkJfdU5iUkwtN0c4ZjB6ZG5RYTJxS0JZNUNGYTBUaXdoVzNpZw?oc=5",
+     "source": "Indian Masterminds"
+    },
+    {
+     "title": "धामी का बड़ा ऐलान, हल्द्वानी से नैनीताल का सफर होगा 15 मिनट का; चंपावत को मिलीं 1600 करोड़ की परियोजनाएं",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXpTT3ZwWGxINnpWbTF2b0NFdDJXS3NGaXFHZDlUNFowblZCN0VoZEVvM0dNcE8yWXpOZE9mT0RtT1BLQ1Z6QWJBQ1prdXludUd4RDNkVUZYYlZqWUNnb0tMQjZ5SG94cDJEdjQtRk5ZcGpqd2RzWHh5MVZsRVczWkVSeUhfRHFJc19CMDk0d1pkU01Ba2VOd084b3RQaXN6NFRGQklBVkFMMExmWGhGbGRnM3lUeGR20gG4AUFVX3lxTE1VelNPdnBYbEg2elZtMXZvQ0V0MldLc0ZpcUdkOVQ0WjBuVkI3RWhkRW8zR01wTzJZek5kT2ZPRG1PUEtDVnpBYkFDWmt1eW51R3hEM2RVRlhiVmpZQ2dvS0xCNnlIb3hwMkR2NC1GTllwamp3ZHNYeHkxVmxFVzNaRVJ5SF9EcUlzX0IwOTR3WmRTTUFrZU53TzhvdFBpc3o0VEZCSUFWQUwwTGZYaEZsZGczeVR4ZHY?oc=5",
+     "source": "Uttaranchal Today"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "मुख्यमंत्री",
+     "v": "पुष्कर सिंह धामी ने विंटर कार्निवाल के शुभारम्भ में रोपवे की घोषणा की"
+    },
+    {
+     "k": "सर्वे योजना",
+     "v": "रोपवे का सर्वे सासी (विशेष सहायता योजना) के तहत किया जाएगा"
+    },
+    {
+     "k": "डीएम",
+     "v": "डीएम अंशुल सिंह ने सर्वे एवं त्वरित कार्यवाही की जानकारी दी"
+    },
+    {
+     "k": "बाईपास लक्ष्य",
+     "v": "कैंची धाम बाईपास का काम 15 जून से पहले पूरा किया जाएगा"
+    },
+    {
+     "k": "परियोजना लक्ष्य",
+     "v": "धामी ने इसे अपना ‘ड्रीम प्रोजेक्ट’ कहा और तेज़ी से कार्य करने का निर्देश दिया"
+    },
+    {
+     "k": "जाम समाधान",
+     "v": "रोपवे से नैनीताल‑हल्द्वानी मार्ग पर जाम की समस्या काफी हद तक समाप्त होगी"
+    },
+    {
+     "k": "सासी योजना",
+     "v": "सासी योजना केंद्र‑राज्य सहयोग से पूँजीगत निवेश हेतु विशेष वित्तीय सहायता प्रदान करती है",
+     "t": "g"
+    },
+    {
+     "k": "नैनीताल",
+     "v": "नैनीताल उत्तराखंड का प्रमुख हिल‑स्टेशन और पर्यटन केंद्र है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने हल्द्वानी‑नैनीताल के बीच 15 मिनट का रोपवे योजना को प्राथमिकता में रखा, जिससे जाम‑भरे मार्ग को तेज़ी से सुधारा जाएगा।",
+   "quiz": {
+    "q": "हल्द्वानी‑नैनीताल रोपवे परियोजना में अनुमानित यात्रा समय कितना बताया गया है?",
+    "a": "15 मिनट"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "bfdfe1431f",
+   "date": "2026-12-28",
+   "fact": "उत्ताखंड के 50 साल पुराने बांध ने राष्ट्रीय जल पुरस्कार जीता",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "राष्ट्रीय जल पुरस्कार",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "50 साल पुराना, फिर भी सबसे सुरक्षित: उत्तराखंड के इस बांध ने जीता राष्ट्रीय जल पुरस्कार",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVc3dnhVTWpGdzhBUF9TY1p0TTZSY3JfbDltWkJ3MHl0aEpzWUppajBFdnBJdmdvZUNWMU1vWHJraHZiaC1jaC1VTTZ1OGVtd0lMZzIyOTVCel9nOWpJUjc5U2o0U2s4d1lVLUpranpXNThkOW5TNjB1YURBSHFNVl9KWHRELUMyeDNmcWRCYWFjMGZMZHkydnFENTNobzVyN1owcU1tbWtiTUhMUXVaS2NOYWpJd1o2Qnc?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "विशेषता",
+     "v": "देश का सबसे सुरक्षित बांध माना गया"
+    },
+    {
+     "k": "राज्य",
+     "v": "उत्तराखंड में स्थित है"
+    },
+    {
+     "k": "पुरस्कार की संस्था",
+     "v": "राष्ट्रीय जल पुरस्कार भारत सरकार के जल मंत्रालय द्वारा वार्षिक रूप से दिया जाता है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्ताखंड के पचास साल पुराने बांध को राष्ट्रीय जल पुरस्कार मिला, जिससे इसे देश का सबसे सुरक्षित बांध माना गया।",
+   "quiz": {
+    "q": "उक्त बांध की आयु कितनी है?",
+    "a": "पचास साल"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "247cee7084",
+   "date": "2026-12-28",
+   "fact": "गौला जलागम क्षेत्र का विकास 213 करोड़ रुपये से किया जाएगा, जिससे 150 ग्राम पंचायतों को लाभ मिलेगा",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "गौला जलागम विकास",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में 213 करोड़ से संवरेगा गौला जलागम क्षेत्र, 150 ग्राम पंचायतों को मिलेगा लाभ - uttarakhands gola catchment plan 213 cr for water rural economy",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaDVCSW1jd29OUGRyOElLUVpKSHhIOWd1dnVEdWV4UHZoU0tjTjZvVk0yZ3BTTmZwLXFzU2ZOQkZrMzllb2Q4MkM5X2F4c3NGaGc5aDJ2SWZLNUVKa20xeEhQOUdRT09RbVBYOQ?oc=5",
+     "source": "Head Topics"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "मुख्य अधिकारी",
+     "v": "जलागम मंत्री राम सिंह कैड़ा ने योजना को आगे बढ़ाया"
+    }
+   ],
+   "sum": "उत्ताखंड के गौला जलागम क्षेत्र के समग्र विकास के लिये दो सौ तेरह करोड़ रुपये आवंटित किए गए, जिससे एक सौ पचास ग्राम पंचायतों को लाभ होगा।",
+   "quiz": {
+    "q": "गौला जलागम क्षेत्र के विकास के लिये कितनी राशि निर्धारित की गई है?",
+    "a": "दो सौ तेरह करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "9e9e977ded",
+   "date": "2026-12-28",
+   "fact": "केदारघाटी के फाटा में 1,800 मीटर की ऊँचाई पर यूरोपीय सिसकिन पक्षी पहली बार कैमरे में कैद हुआ",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "यूरोपीय सिसकिन",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड में पहली बार यूरोपीयन सिसकिन दिखा: केदारघाटी के फाटा में 1,800 मीटर की ऊंचाई पर कैमरे में कैद; वि...",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc3pmVXJuS2ZGZnZwSzhPYTBNR3BGM29hRldxNzBPTXhpTnlSWGhrNnJFWGRZck9YV0RHaUlCcDJQYkVIR2xuNWdaZV90MUpsYTJybmhZUTE0THZ1NHc2M19sR0lYNE9qbkJURkc5OGRBcXpkVGc5WUZSSndkdVYtQTdiMGV5ZndpYzZjX1hjcE41N2E0eWEyMXZSaWF5MVpmNDVFWXRQV1U5djdEV0JZVkUxVzlid3FRSzdCVlFuaThJVmFUVjFobkpkY2VIT3NpaDNQVNIB2gFBVV95cUxPeEpuY1VWWlFKXy1zWUZXNkRmc2ZwZ1kzVGN1SEtFdXktX2dXdHpWbWp4U1FLZUdOTFNEaUw3aC0yVDR3TFgzb3Y4MEZQTTVsNUMtR1hJOXJHcFRudkxFRHRIY3FjNzZxM0Q2R2Z3VW5tQktDaS11TWVfZERIQkU1U1ZKcGlmdFdnbDhfd1M0NkhtRzNLZ3R4TjhuaWlMUVNGVE9EdE9UNllpWGVLZ2FYZFFTT1VNRVNUQkhoZFMyYlZzZVBrRnlPeFpvQ3dyZDJUczdUWGxPRnU0dw?oc=5",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "अन्य दर्ज पक्षी",
+     "v": "ग्रेट कॉर्मोरेंट भी देखा गया"
+    },
+    {
+     "k": "केदारघाटी का दर्जा",
+     "v": "केदारघाटी, चमोली जिले में स्थित वन्यजीव अभयारण्य है",
+     "t": "g"
+    }
+   ],
+   "sum": "केदारघाटी के फाटा में 1,800 मीटर की ऊँचाई पर यूरोपीय सिसकिन पक्षी का कैमरे में पहला रिकॉर्डिंग हुआ, जिससे उत्तराखंड में इस दुर्लभ पक्षी की उपस्थिति सिद्ध हुई।",
+   "quiz": {
+    "q": "केदारघाटी के फाटा में किस ऊँचाई पर यूरोपीय सिसकिन पहली बार कैमरे में कैद हुआ?",
+    "a": "1,800 मीटर"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "73bc1b3845",
+   "date": "2026-12-28",
+   "fact": "बैन‑भुली योजना के तहत महिलाओं को 30 दिसंबर को पहली किस्त 10,000 रुपये भेजी जाएगी",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "बैनभुली पहली किस्त",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "बैनी-भूली योजना की पहली किस्त 30 दिसंबर को, मुख्यमंत्री धामी ने चंपावत में फिर दोहराया अपना ऐलान",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzhBclZkVS1RNFBhbGx3azFqZjhEY0ZQRm1ZQ1R3N2RDWXY5Rzd5RElYTGloV2JXRVBWWDVweHg2SWowNGhLTFNJUEZPVlFCaDR1Mm95X21uaXNFemhWei1WMmVQRkNkeFMxeUlLNDROeTVYY1VfZXJyb0pCSUhsVzJqTmZwNkpxQTFkZEZjdWFWekJnbkdnaFFJVFYtWmd2X1JMV0I1VHItdw?oc=5",
+     "source": "UPUKLive"
+    },
+    {
+     "title": "Dhami announces ₹10,000 first instalment for women under Uttarakhand scheme",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazZFM2ZLRVJ5c0pFUGpZOXN6Ujd3UjFGZzE1QXFsbkdhWDRTY3JhakVXT29makhrLVRVcjI1dVpiTGF2NXZKd0VxT3YtTjY1VnFBYlRWZ0RfZ3dmMTRESkEwdmVuTGNNdjc4Y0hXZ09Ga0xNdDJRT0ExZXZfc0ZicFpnRnlNN3FZbHp0U1QwQjBoZV95d0hqRUx5NXNtWXhXSDdzMUNVR2FvSkZ6LTViUDJYZ2VtMjAtblZzMkFOa0JoZHM?oc=5",
+     "source": "Livemint"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "घोषणा स्थल",
+     "v": "चंपावत"
+    },
+    {
+     "k": "योजना का उद्देश्य",
+     "v": "महिलाओं के आर्थिक सशक्तिकरण के लिये वित्तीय सहायता प्रदान करना",
+     "t": "g"
+    }
+   ],
+   "sum": "बैन‑भुली योजना के तहत उत्तराखंड सरकार ने महिलाओं को 30 दिसंबर को पहली किस्त के रूप में 10,000 रुपये भेजने का ऐलान किया, जिसे मुख्यमंत्री धामी ने चंपावत में दोहराया।",
+   "quiz": {
+    "q": "बैन‑भुली योजना के तहत महिलाओं को पहली किस्त में कितनी राशि भेजी जाएगी?",
+    "a": "10,000 रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "a1681b95aa",
+   "date": "2026-12-28",
+   "fact": "हैल्द्वानी में मुख्यमंत्री ने 51 विकास योजनाओं का लोकार्पण किया, कुल लागत 116.08 करोड़ रुपये",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "हैल्द्वानी विकास योजनाएँ",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Haldwani:-मुख्यमंत्री पुष्कर धामी ने किया 116.08 करोड़ योजनाओं का लोकार्पण एवं शिलांयास",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOek9tT0Fadmp1OG02cDFiWWtISlZES25UeVF6ZGROdC1jRDhuMXJOS3RyLXFfVzhfYjcxVU1uQU9Ha211UTB3NHlfekpJdzNQX1YtT0JVZGpVNlFtWjBQZ2dfVzE5Ql9mSHk3QXh5SVFHZV9Qc2U2aE5TRVU2cjRNQkwyd0FOMVZ3SDd3TU5WaTJqSUFjRTlGNEdzbmVCTFRFQ2h0MGFiRWRWajVsQVJ0OXF6NzQ3cG5JRE5SRlZ0UU56dGhCQWVRV3Z5VFlmSDV0YWFqNg?oc=5",
+     "source": "संवाद जान्हवी",
+     "read": "https://www.amarujala.com/uttarakhand/pithoragarh/chief-minister-dhami-inaugurated-the-winter-carnival-2026-12-27"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "शिलान्यास की संख्या",
+     "v": "39 योजनाएँ, लागत 90.04 करोड़ रुपये"
+    },
+    {
+     "k": "मुख्य मोटर मार्ग",
+     "v": "कैंचीधाम बाईपास मोटर मार्ग, लागत 21.73 करोड़ रुपये"
+    },
+    {
+     "k": "हल्द्वानी का महत्व",
+     "v": "हल्द्वानी उत्तराखंड का प्रमुख व्यापारिक शहर है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने विंटर कार्निवाल के अवसर पर नैनीताल में 51 विकास योजनाओं का लोकार्पण व शिलान्यास किया, कुल लागत लगभग 116.08 करोड़ रुपये।",
+   "quiz": {
+    "q": "नैनीताल में मुख्यमंत्री ने कुल कितनी विकास योजनाओं का लोकार्पण व शिलान्यास किया?",
+    "a": "51"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "efbdf8dbb4",
+   "date": "2026-12-28",
+   "fact": "पिथौरागढ़ में कनालीछीना मैदान का विस्तारीकरण योजना घोषित की गई",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "कनालीछीना विस्तारीकरण",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "पिथौरागढ़ में CM धामी का बड़ा ऐलान, कनालीछीना मैदान का होगा विस्तारीकरण, विकास योजनाओं का भी किया जिक्र",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0dNNkprWWpFckt6MG5VRUcwQ0YwM1VjeWpNczR0ZExldW02NnZTaDBpUk9jWXVJZi13NkF0Q3ZmN2M0TVZwZlZrMTd5cTVpSmdxSC0zelU5UnduOFdPanhwSy1JRG4xV3dSV1g3TEVad19kSVVZa3pXS1lxVGhveTBLSWJ5VV9jdEpfRGpoSS1BOU8yTVNRTmVmVFhYcHdFTEROSFIzdDNtZGxGQmhkVUVpa0JvQ0RLZWhoeU9ubWJGMEsxSlFhaUNjal8zSkZwMmpYX2R6MnrSAd4BQVVfeXFMTWRnTEYtZFBvdWRJX2E0a0prbHVZVUxTSUFlX3hvOFJoekdWdHRROWRjYXVoZFNWSWFkdzZiTUpGRExJajJLSDJwOHRpRUF4S2drYWRJSXhxT3F1WTJUeEZOT0pYTWFqcFJuYmp6U01FVlF4RWJuSXprdW5WdFBfNko1d0VCVUxlZGR4a0daZUtlRmJaUFVsVXJoRFF3RjZzTUxmQjQtUzg0M0wxYlUzaENUV3FLRFJBNThQZ091WHJIdmR1MFFTV2lldjUydHYwdHNnS3lzZHFXUHhBX2lB?oc=5",
+     "source": "Navbharat Times"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "घोषणा करने वाला",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "पिथौरागढ़ का परिचय",
+     "v": "पिथौरागढ़ उत्तराखंड का एक प्रमुख पहाड़ी जिला है",
+     "t": "g"
+    }
+   ],
+   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने पिथौरागढ़ में कनालीछीना मैदान के विस्तारीकरण की घोषणा की।",
+   "quiz": {
+    "q": "कनालीछीना मैदान के विस्तारीकरण की घोषणा किसने की?",
+    "a": "मुख्यमंत्री पुष्कर सिंह धामी"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "7ec07e4e7f",
+   "date": "2026-12-28",
+   "fact": "पिथौरागढ़ को हर्टिकल्चर हब के रूप में विकसित करने की योजना राज्य सरकार ने घोषित की",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "पिथौरागढ़ हर्टिकल्चर हब",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pithoragarh to be developed as horticulture hub: Chouhan",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQel84d1VENVlQdmE0QzZtMjgyUko4Y3lJTHJocWpHZy1LZ2hubGExX3VTQU1QSm9qTVpvdXpqYWRTUFQyUS1DRGZlYnZSbDYycVdNQWs2elZtSTg3Vk1OVFBDSGM2eVF6MW4xdkdTd0R1aHkzNE9mRzYtVGRBNEpFN3FNOXBLUllDbUgtVXJOT3dNLTBTanVUUEFreXRFbURtcnFsaV9mT1NVaXBZMGZmVV9CZTdRSURITF9WT1J1bEFSOGVkOXlLOXA5ONIB0AFBVV95cUxNeE92UHUwdThnYURXa3M0S2dDZ1p0aXRJOFF5R05OdllHZTdFU3UwZ0dYaEdmZXphN3FFSTFtR2pPTnhvZE1MdllqYmstM3JOMXVhQUdNTXM4QmZ4ZG5xRTBTS2ZsclNkenlvM0F0WjVlLTBWRW1ZMGV4M29IX3FtaXdfa0JtMHNfYm1vUEcwaHRQSUU0M2w4T243ZjNKT2tyQm1tbktYeVFJQUptbzlaTTJWU0F5Q1NRRmlVenU2bnpYLWNNTUNXVks2M2hOVjBH?oc=5",
+     "source": "The Times of India"
+    }
+   ],
+   "added": "2026-12-28T18:37:03.773Z",
+   "details": [
+    {
+     "k": "घोषणा करने वाला",
+     "v": "शिवराज सिंह चौहान ने पिथौरागढ़ को हॉर्टिकल्चर हब बनाने की घोषणा की"
+    },
+    {
+     "k": "मुख्य फल",
+     "v": "पिथौरागढ़ में सेब की खेती प्रमुख है",
+     "t": "g"
+    }
+   ],
+   "sum": "राज्य सरकार ने पिथौरागढ़ को प्रमुख हॉर्टिकल्चर केंद्र बनाने की योजना की घोषणा की, जिससे स्थानीय कृषि को बढ़ावा मिलेगा।",
+   "quiz": {
+    "q": "पिथौरागढ़ को हॉर्टिकल्चर हब बनाने की घोषणा किसने की?",
+    "a": "शिवराज सिंह चौहान"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "mkb27dec26",
    "date": "2026-12-27",
@@ -11716,61 +12064,6 @@
    "id": "9fdc748dc1"
   },
   {
-   "id": "e375c049b9",
-   "date": "2026-11-11",
-   "fact": "स्वच्छ सर्वेक्षण 2025-26 में रुद्रपुर देश के हिमालयी शहरों की श्रेणी में पहले स्थान पर रहा और काशीपुर को उत्तराखंड का सबसे स्वच्छ शहर चुना गया।",
-   "cat": "रिपोर्ट/रैंकिंग",
-   "imp": 3,
-   "tag": "रुद्रपुर: सबसे स्वच्छ हिमालयी शहर",
-   "model": "manual-review",
-   "refs": [
-    {
-     "title": "Uttarakhand's Kashipur, Rudrapur honoured at Swachh Survekshan 2025-26 awards",
-     "link": "https://www.theweek.in/wire-updates/national/2026/11/11/uttarakhand-s-kashipur-rudrapur-honoured-at-swachh-survekshan-2025-26-awards.amp.html",
-     "source": "PTI"
-    },
-    {
-     "title": "Swachh Survekshan Awards 2025-26",
-     "link": "https://ddnews.gov.in/en/president-droupadi-murmu-honours-indias-cleanest-cities-at-swachh-survekshan-awards-2025-26/",
-     "source": "DD News"
-    }
-   ],
-   "added": "2026-11-16T12:58:45.388Z",
-   "details": [
-    {
-     "k": "हिमालयी शहरों में",
-     "v": "रुद्रपुर पहला। यह श्रेणी इसी साल पहली बार जोड़ी गई"
-    },
-    {
-     "k": "राज्य में",
-     "v": "काशीपुर पहला"
-    },
-    {
-     "k": "ज़िला",
-     "v": "दोनों शहर ऊधम सिंह नगर में हैं"
-    },
-    {
-     "k": "समारोह",
-     "v": "11 नवंबर 2026, विज्ञान भवन, नई दिल्ली। पुरस्कार राष्ट्रपति द्रौपदी मुर्मू ने दिए"
-    },
-    {
-     "k": "ध्यान दें",
-     "v": "आबादी वाली राष्ट्रीय रैंक अलग है: काशीपुर 30वाँ और रुद्रपुर 40वाँ"
-    },
-    {
-     "k": "स्वच्छ सर्वेक्षण",
-     "v": "आवासन और शहरी कार्य मंत्रालय (MoHUA) कराता है, 2016 से",
-     "t": "g"
-    }
-   ],
-   "sum": "रुद्रपुर का पहला स्थान हिमालयी शहरों में है और काशीपुर का उत्तराखंड में।",
-   "quiz": {
-    "q": "स्वच्छ सर्वेक्षण 2025-26 में हिमालयी शहरों की श्रेणी में पहला स्थान किसे मिला?",
-    "a": "रुद्रपुर"
-   },
-   "depth": "article"
-  },
-  {
    "id": "1a9571e32a",
    "date": "2026-11-13",
    "fact": "देहरादून में दून विश्वविद्यालय के डॉ. नित्यानंद सभागार में 13 नवंबर 2026 को तीसरा \"प्रवासी उत्तराखंडी सम्मेलन\" हुआ, जिसमें मुख्यमंत्री धामी और गीतकार प्रसून जोशी शामिल हुए।",
@@ -11909,6 +12202,61 @@
    "added": "2026-12-01T18:00:00.000Z",
    "depth": "article",
    "sum": "1 जनवरी 2027 की अर्हता तिथि के आधार पर उत्तराखंड में 12 नवंबर 2026 से मतदाता सूची का विशेष संक्षिप्त पुनरीक्षण शुरू हुआ और प्रारूप सूची प्रकाशित हुई।"
+  },
+  {
+   "id": "e375c049b9",
+   "date": "2026-11-11",
+   "fact": "स्वच्छ सर्वेक्षण 2025-26 में रुद्रपुर देश के हिमालयी शहरों की श्रेणी में पहले स्थान पर रहा और काशीपुर को उत्तराखंड का सबसे स्वच्छ शहर चुना गया।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 3,
+   "tag": "रुद्रपुर: सबसे स्वच्छ हिमालयी शहर",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "Uttarakhand's Kashipur, Rudrapur honoured at Swachh Survekshan 2025-26 awards",
+     "link": "https://www.theweek.in/wire-updates/national/2026/11/11/uttarakhand-s-kashipur-rudrapur-honoured-at-swachh-survekshan-2025-26-awards.amp.html",
+     "source": "PTI"
+    },
+    {
+     "title": "Swachh Survekshan Awards 2025-26",
+     "link": "https://ddnews.gov.in/en/president-droupadi-murmu-honours-indias-cleanest-cities-at-swachh-survekshan-awards-2025-26/",
+     "source": "DD News"
+    }
+   ],
+   "added": "2026-11-16T12:58:45.388Z",
+   "details": [
+    {
+     "k": "हिमालयी शहरों में",
+     "v": "रुद्रपुर पहला। यह श्रेणी इसी साल पहली बार जोड़ी गई"
+    },
+    {
+     "k": "राज्य में",
+     "v": "काशीपुर पहला"
+    },
+    {
+     "k": "ज़िला",
+     "v": "दोनों शहर ऊधम सिंह नगर में हैं"
+    },
+    {
+     "k": "समारोह",
+     "v": "11 नवंबर 2026, विज्ञान भवन, नई दिल्ली। पुरस्कार राष्ट्रपति द्रौपदी मुर्मू ने दिए"
+    },
+    {
+     "k": "ध्यान दें",
+     "v": "आबादी वाली राष्ट्रीय रैंक अलग है: काशीपुर 30वाँ और रुद्रपुर 40वाँ"
+    },
+    {
+     "k": "स्वच्छ सर्वेक्षण",
+     "v": "आवासन और शहरी कार्य मंत्रालय (MoHUA) कराता है, 2016 से",
+     "t": "g"
+    }
+   ],
+   "sum": "रुद्रपुर का पहला स्थान हिमालयी शहरों में है और काशीपुर का उत्तराखंड में।",
+   "quiz": {
+    "q": "स्वच्छ सर्वेक्षण 2025-26 में हिमालयी शहरों की श्रेणी में पहला स्थान किसे मिला?",
+    "a": "रुद्रपुर"
+   },
+   "depth": "article"
   },
   {
    "date": "2026-11-11",
@@ -19938,5 +20286,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-28T02:58:06.777Z"
+ "updated": "2026-12-28T18:40:01.713Z"
 }
