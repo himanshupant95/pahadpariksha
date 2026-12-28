@@ -2841,35 +2841,44 @@
   {
    "id": "673b792030",
    "date": "2026-12-24",
-   "fact": "उत्तराखंड सरकार ने महिलाओं के आर्थिक स्वावलंबन के लिए 500 करोड़ रुपये की मंजूरी दी।",
+   "fact": "मुख्यमंत्री ने बैणी-भुली आर्थिक स्वावलंबन योजना के लिए ₹500 करोड़ मंजूर किए। ₹10,000 की पहली किस्त 30 दिसंबर 2026 को भेजी जानी है।",
    "cat": "योजना/नीति",
    "imp": 3,
-   "tag": "महिला आर्थिक स्वावलंबन 500 करोड़",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "बैणी-भुली: ₹500 करोड़ मंजूर",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड में महिलाओं के आर्थिक स्वावलंबन के लिए 500 करोड़ मंजूर, CM धामी ने विकास योजनाओं के लिए भी खोला…",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWdLUHlVbktQdEJzODBqRmVRN09xd0tpa3h5WEtiOWcxcVFudHRhbUpzUlhxc2x0VnRTZ0wxZVZES2EtSFl2S2NpZ19xdHNMSGd2TzJmVkdkS2FfMXR3RTJTMVFXQ0J6b0Zlc0x2dGpQMGhIRnVOVlNGbk8xWGVHeGc1TU1qcUpLRXhmdzBVWkpudGc3ZDVUMlJpRkVCWFZzRjZ4dUp6SVVNUVJK?oc=5",
+     "title": "उत्तराखंड में महिलाओं के आर्थिक स्वावलंबन के लिए 500 करोड़ मंजूर",
+     "link": "https://www.mpbreakingnews.in/uttarakhand/uttarakhand-cm-dhami-500-crore-baini-bhuli-scheme-969-crore-950998",
      "source": "MP Breaking News"
+    },
+    {
+     "title": "UP के बाद उत्तराखंड में भी महिलाओं को मिलेंगे 20000 रुपये",
+     "link": "https://www.republicbharat.com/india/after-up-women-in-uttarakhand-will-also-receive-rs-20000-cm-dhami-announced-during-a-bike-rally-2026-12-26-134113",
+     "source": "Republic Bharat"
     }
    ],
    "added": "2026-12-24T23:11:33.025Z",
    "details": [
     {
-     "k": "मुख्यमंत्री",
-     "v": "पुष्कर धामी"
+     "k": "कुल सहायता",
+     "v": "₹20,000, दो किस्तों में ₹10,000"
     },
     {
-     "k": "साथी योजना",
-     "v": "बैणी-भुली योजना"
+     "k": "लाभार्थी",
+     "v": "स्वयं सहायता समूहों से जुड़ी 5 लाख से अधिक महिलाएँ"
+    },
+    {
+     "k": "दो साल का कुल खर्च",
+     "v": "₹1,041.98 करोड़ (कैबिनेट, 15 दिसंबर 2026)"
     }
    ],
-   "sum": "उत्तराखंड सरकार ने महिलाओं के आर्थिक स्वावलंबन के लिये 500 करोड़ रुपये की वित्तीय मंजूरी दी, जिसे मुख्यमंत्री पुष्कर धामी ने बताया।",
+   "sum": "₹500 करोड़ बैणी-भुली योजना के लिए हैं। हर महिला को ₹20,000 दो किस्तों में मिलने हैं।",
    "quiz": {
-    "q": "महिलाओं के आर्थिक स्वावलंबन के लिये उत्तराखंड सरकार ने कितनी राशि मंजूर की?",
-    "a": "500 करोड़ रुपये"
+    "q": "बैणी-भुली आर्थिक स्वावलंबन योजना में हर पात्र महिला को कुल कितनी राशि दो किस्तों में मिलनी है?",
+    "a": "₹20,000"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "juna24dec26",
@@ -2977,34 +2986,6 @@
    ],
    "model": "manual-review",
    "added": "2026-12-24T20:30:00.000Z"
-  },
-  {
-   "id": "a29b8ca2a7",
-   "date": "2026-12-24",
-   "fact": "रियर एडमिरल ओमप्रकाश सिंह राणा को परमाणु रक्षा विशेषज्ञ समिति (Nuclear Defence Expert Committee) के अध्यक्ष नियुक्त किया गया।",
-   "cat": "नियुक्ति",
-   "imp": 2,
-   "tag": "परमाणु रक्षा समिति",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Nuclear Defence Expert Committee-Head उत्तराखंड के लिए गौरवपूर्ण समाचार : परमाणु रक्षा विशेषज्ञ समिति के अध्यक्ष बने उत्तराखंड के 'गुदड़ी के लाल' रियर एडमिरल ओमप्रकाश सिंह राणा | Navin Samachar | 1 Ne",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wQ19neXN4V2pheDVXek1rMjZ6Y0FXbjVfTm96SVNFWVVWTnNDZHRjYzBGczVfQktBenNWOVpCSGRjU3RSWEd5aXQwRkFSc2xHZ1V5c1hGdUtBMFhILVRYZFdfWGZtRHhpdjRHZTcxSGVSS1ljcDVIODh3SDFDZw?oc=5",
-     "source": "Navin Samachar"
-    }
-   ],
-   "added": "2026-12-25T18:36:08.849Z",
-   "details": [
-    {
-     "k": "उपनाम",
-     "v": "गुदड़ी के लाल"
-    }
-   ],
-   "quiz": {
-    "q": "रियर एडमिरल ओमप्रकाश सिंह राणा को किस समिति के अध्यक्ष नियुक्त किया गया?",
-    "a": "परमाणु रक्षा विशेषज्ञ समिति"
-   },
-   "depth": "headlines"
   },
   {
    "id": "0bb5abba41",
@@ -4264,27 +4245,27 @@
   {
    "id": "e0e0b5a5f9",
    "date": "2026-12-17",
-   "fact": "पिथौरागढ़ में पासपोर्ट सेवा केंद्र का उद्घाटन केंद्रीय मंत्री अजय टम्टा ने किया।",
+   "fact": "17 दिसंबर 2026 को केंद्रीय राज्य मंत्री अजय टम्टा ने पिथौरागढ़ में डाकघर पासपोर्ट सेवा केंद्र का लोकार्पण किया।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
    "tag": "पिथौरागढ़ पासपोर्ट केंद्र",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "पिथौरागढ़ में खुला पासपोर्ट सेवा केंद्र, सीमांत जिले को मिली बड़ी सौगात, केंद्रीय मंत्री अजय टम्टा ने किया उद्घाटन - pithoragarh passport seva kendra a historic achievement for border district",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUkRBRExwY2RqZ2JlV2QzNlJpWEU1QTlteGduSFZqOXhXcmw2bmxfaTA2SnVKd0NNT21MMWF4TWdmNVhVTFhydVVNUG1XeXJoei1GSmNraV9lRF9nYm1MTWRDUG9JN3BEalplVVZKYW90cjlWa21qX1prck9SUTVMTDRGRlFDUC04UkJzWnNac2EyWjI4MTBpQURxRktCWkl6R3QyQmZsdFk2RHZiYkpkN3NsOXZCa1VtcE9TRDRHZFhIcDlTa0dZWnZILWc1NmY4clE?oc=5",
-     "source": "Jagran"
+     "title": "पिथौरागढ़ में पासपोर्ट सेवा शुरू, पहले दिन 11 ने किया आवेदन",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/passport-service-launched-in-pithoragarh-11-people-applied-on-the-first-day-pithoragarh-news-c-230-1-pth1005-149970-2026-12-18",
+     "source": "Amar Ujala"
     }
    ],
    "added": "2026-12-18T18:36:37.597Z",
    "details": [
     {
      "k": "स्थान",
-     "v": "पिथौरागढ़, उत्तराखंड का सीमांत जिला"
+     "v": "कलेक्ट्रेट परिसर का डाकघर, पिथौरागढ़"
     },
     {
-     "k": "पहले दिन की भीड़",
-     "v": "उद्घाटन के पहले दिन ही कई नागरिकों ने आवेदन करने के लिए आए"
+     "k": "पहले दिन",
+     "v": "11 लोगों ने आवेदन किया"
     },
     {
      "k": "सीमा",
@@ -4297,46 +4278,54 @@
      "t": "g"
     }
    ],
-   "depth": "headlines"
+   "depth": "article",
+   "sum": "पिथौरागढ़ के लोगों को अब पासपोर्ट के लिए दूसरे शहर नहीं जाना पड़ेगा।",
+   "quiz": {
+    "q": "पिथौरागढ़ के डाकघर पासपोर्ट सेवा केंद्र का लोकार्पण किसने किया?",
+    "a": "केंद्रीय राज्य मंत्री अजय टम्टा"
+   }
   },
   {
    "id": "d3d25d4247",
    "date": "2026-12-17",
-   "fact": "तनकपुर‑बागेश्वर रेल लाइन परियोजना का अनुमानित लागत 45 000 करोड़ रुपये बताया गया।",
+   "fact": "मुख्यमंत्री ने टनकपुर-बागेश्वर रेल लाइन की लागत लगभग ₹45,000 करोड़ बताई। रेल मंत्री ने अगस्त 2025 में लोकसभा में DPR के अनुसार ₹48,692 करोड़ बताई थी।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
-   "tag": "तनकपुर बागेश्वर रेल लाइन",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "टनकपुर-बागेश्वर रेल लाइन",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "रिवर्स पलायन, 45 हजार करोड़ की टनकपुर-बागेश्वर रेललाइन; सीएम धामी ने गिनाईं सरकार की बड़ी उपलब्धियां- cm pushkar singh dhami highlights reverse migration tanakpur bageshwar rail line house of himalayas ucc and land law",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbUY2MHZKeWdMMC02andpY3RTR240S0lER1hlT0t2bjhZYnVMRDFoeDhGRzE3NFJIanRRQkhrU1ZCZk1rcTFNejZhN1RrNjcyc2FHMkNNU0lPVmNEQVZXZW5hNXkxdXNQa202Vlk0Q3lYOU9QdWx4Tkl6bUhTVUxFMW1UNkNCblAwel93RzZrMkJwYXk1Wm5ZMFZFTVBjQk1ibEF5UktxUU1UZWZ3MFJubDdrWEdCalRDQmkxbjVBa2JBcmd6STd4NnpEXzE4NkhlWXlXQjhCTEQ1UXBMUnpBVm1MMlRZT2xUajc3TzRMZVZnYWQyRnFFWmVpemZwREdYZkZCStIBhAJBVV95cUxQbUY2MHZKeWdMMC02andpY3RTR240S0lER1hlT0t2bjhZYnVMRDFoeDhGRzE3NFJIanRRQkhrU1ZCZk1rcTFNejZhN1RrNjcyc2FHMkNNU0lPVmNEQVZXZW5hNXkxdXNQa202Vlk0Q3lYOU9QdWx4Tkl6bUhTVUxFMW1UNkNCblAwel93RzZrMkJwYXk1Wm5ZMFZFTVBjQk1ibEF5UktxUU1UZWZ3MFJubDdrWEdCalRDQmkxbjVBa2JBcmd6STd4NnpEXzE4NkhlWXlXQjhCTEQ1UXBMUnpBVm1MMlRZT2xUajc3TzRMZVZnYWQyRnFFWmVpemZwREdYZkZCSg?oc=5",
-     "source": "Newsnation"
+     "title": "Proposed Tanakpur-Bageshwar rail project in U'khand has low traffic projections: Vaishnaw in Lok Sabha",
+     "link": "https://theprint.in/india/proposed-tanakpur-bageshwar-rail-project-in-ukhand-has-low-traffic-projections-vaishnaw-in-lok-sabha/2725229/",
+     "source": "PTI"
+    },
+    {
+     "title": "45 हजार करोड़ की टनकपुर-बागेश्वर रेललाइन; सीएम धामी ने गिनाईं सरकार की बड़ी उपलब्धियां",
+     "link": "https://www.newsnationtv.com/states/uttarakhand/cm-pushkar-singh-dhami-highlights-reverse-migration-tanakpur-bageshwar-rail-line-house-of-himalayas-ucc-and-land-laws-12919521",
+     "source": "News Nation"
     }
    ],
    "added": "2026-12-18T18:36:37.597Z",
    "details": [
     {
-     "k": "उल्लेखकर्ता",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी ने इसे सरकार की बड़ी उपलब्धि कहा"
+     "k": "लंबाई",
+     "v": "170 किमी"
     },
     {
-     "k": "टनकपुर की सीमा स्थिति",
-     "v": "टनकपुर भारत‑नेपाल सीमा पर स्थित एक प्रमुख सीमा टाउन है",
-     "t": "g"
+     "k": "DPR की लागत",
+     "v": "₹48,692 करोड़ (लोकसभा, 20 अगस्त 2025)"
     },
     {
-     "k": "बागेश्वर का जिला",
-     "v": "बागेश्वर उत्तराखंड का एक पहाड़ी जिला है",
-     "t": "g"
+     "k": "ध्यान दें",
+     "v": "दोनों आँकड़े अलग हैं। परीक्षा के लिए लोकसभा वाला आँकड़ा पक्का मानें"
     }
    ],
-   "sum": "उत्तराखंड सरकार ने टनकपुर‑बागेश्वर रेल लाइन परियोजना की अनुमानित लागत 45 हजार करोड़ रुपये बताई, जिसे मुख्यमंत्री पुष्कर सिंह धामी ने बड़ी उपलब्धि कहा।",
+   "sum": "लोकसभा में दिया गया DPR का आँकड़ा ₹48,692 करोड़ है। लाइन 170 किमी लंबी प्रस्तावित है।",
    "quiz": {
-    "q": "टनकपुर‑बागेश्वर रेल लाइन परियोजना का अनुमानित खर्च कितना बताया गया?",
-    "a": "45,000 करोड़ रुपये"
+    "q": "DPR के अनुसार प्रस्तावित टनकपुर-बागेश्वर रेल लाइन की लंबाई कितनी है?",
+    "a": "170 किमी"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "ptcl16dec26",
@@ -6087,36 +6076,39 @@
   {
    "id": "6bd7c11a2c",
    "date": "2026-12-10",
-   "fact": "मुख्य सचिव के निर्देशानुसार उत्तराखंड में 31 मई तक सभी नई बिजली लाइनों को अंडरग्राउंड किया जाएगा।",
+   "fact": "मुख्य सचिव ने देहरादून में बिजली लाइनों को भूमिगत करने का काम 31 मई 2027 तक पूरा करने के निर्देश दिए। अब तक लगभग 90 किमी काम हो चुका है।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
-   "tag": "अंडरग्राउंड बिजली",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "देहरादून: भूमिगत बिजली लाइनें",
+   "model": "manual-review",
    "refs": [
     {
      "title": "उत्तराखंड में 31 मई तक अंडरग्राउंड होंगी बिजली लाइनें, मुख्य सचिव ने दिये निर्देश",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRllmWDRjZnNfYXBzWFFLUTB2aXBQSzNpT1psR3NOR3VJTWlLcnZRR3ltOFJwMXJtUExEdGxhYzg2N3VfNmtDT1duS2RDUWRGU1VSZmpnaG02bTV2QnNnYUxnb2ZkcW1IMVc3ZlhqeUE1THZzUjdpQlM1TzR1T1dHeGNILVhNc2xDdXdWUkt6T255b2JWM180VzNQdjNYSlE0NEpsbXlwaUJnd9IBrwFBVV95cUxPazExem1KSkk3c3BXdV9rVk8tdXUybFhQY1hqZDgyR1c2WjRJVHFRUzVwbnpLUkJwdGwtU0hIZWNIYUF2R3JORzlSN2V1RnRnb0FXTXFvRFpqRTFaNUpveTBQNDNnbnpHYWpoWDRFdGF5SVBwWDFwQzBrNmZUVHFKTEdUbUVIcXEtNjF3OFhVR2loMFFNcWtzMWVrM3hhaFdtaDFMWWJiMmYxMVVCRnVV?oc=5",
+     "link": "https://www.etvbharat.com/hi/state/power-lines-in-uttarakhand-will-go-underground-by-may-31-uts26121004314",
      "source": "ETV Bharat"
     }
    ],
    "added": "2026-12-11T09:22:22.040Z",
    "details": [
     {
-     "k": "समय सीमा",
-     "v": "31 मई तक पूरा करना है"
+     "k": "बैठक",
+     "v": "10 दिसंबर 2026, मुख्य सचिव आनंद बर्द्धन की अध्यक्षता में"
     },
     {
-     "k": "परिभाषा",
-     "v": "भूमिगत विद्युत लाइनों में केबल को जमीन के नीचे स्थापित किया जाता है",
-     "t": "g"
+     "k": "हो चुका काम",
+     "v": "लगभग 90 किमी"
+    },
+    {
+     "k": "एजेंसी",
+     "v": "उत्तराखंड पावर कॉर्पोरेशन लिमिटेड (UPCL)"
     }
    ],
-   "sum": "मुख्य सचिव के निर्देशानुसार उत्तराखंड में सभी नई बिजली लाइनों को 31 मई तक भूमिगत किया जाएगा।",
+   "sum": "यह देहरादून का काम है, पूरे राज्य की बिजली लाइनों का नहीं। समय सीमा 31 मई 2027 है।",
    "quiz": {
-    "q": "नई बिजली लाइनों के अंडरग्राउंडिंग का अंतिम दिन कौन सा है?",
-    "a": "31 मई"
+    "q": "देहरादून में बिजली लाइनों को भूमिगत करने की समय सीमा क्या तय हुई है?",
+    "a": "31 मई 2027"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "2410e333f6",
@@ -7298,41 +7290,36 @@
   {
    "id": "d7d344078e",
    "date": "2026-12-02",
-   "fact": "बुंखाल कालिंका मंदिर का लोकार्पण कैबिनेट मंत्री डॉ. धन सिंह रावत ने किया",
+   "fact": "पौड़ी गढ़वाल में बूंखाल कालिंका के नए मंदिर का लोकार्पण कैबिनेट मंत्री डॉ. धन सिंह रावत ने किया। वार्षिक बूंखाल मेला 5 दिसंबर 2026 को हुआ।",
    "cat": "संस्कृति/धर्म",
    "imp": 2,
    "tag": "बुंखाल कालिंका मंदिर",
-   "model": "groq/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "पौड़ी गढ़वाल : नवनिर्मित बुंखाल कालिंका मंदिर का कैबिनेट मंत्री डॉ. धन सिंह रावत ने किया लोकार्पण",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaExyeVl1YUdsLVR5RWY5RFZDV2tHWlZ0c1hjeUNTYUdQZzE2elJTOUFwbUF6b2Y2RHVPMGkxNGR5UVdRXzd6cUY0Q21vR1lsOU9RREtkbGszR3hCWEtIQ2lHelRVV3UxWm4wUkUtM1NncFdReW43SS11VWRIMHhBa0RzdlBnamRrTHBkd0FVMmQ2ZGczVi1kckdwc2tadkN3LXhiMlZ0T2d5WUpVNGhyT196N1V4MW5pejF6QVFyY1dKM0h3azg3cTlwdUxLcUVZaloxcF9pYmhMZXdF?oc=5",
+     "title": "नवनिर्मित बुंखाल कालिंका मंदिर का कैबिनेट मंत्री डॉ. धन सिंह रावत ने किया लोकार्पण",
+     "link": "https://liveskgnews.com/uttarakhand/pauri-garhwal-cabinet-minister-dr-dhan-singh-rawat-inaugurates-the-newly-constructed-bunkhal-kalinka-temple/",
      "source": "liveskgnews"
+    },
+    {
+     "title": "बूंखाल मेले में तैयारियों में जुटी पुलिस",
+     "link": "https://www.amarujala.com/uttarakhand/pauri/police-engaged-in-preparations-for-the-bunkhal-fair-pauri-news-c-51-1-pri1002-116452-2026-12-02",
+     "source": "Amar Ujala"
     }
    ],
    "added": "2026-12-03T19:50:57.314Z",
    "details": [
     {
-     "k": "ऐतिहासिक मेला",
-     "v": "5 दिसंबर को बुंखाल कालिंका मंदिर में ऐतिहासिक मेला आयोजित होगा"
-    },
-    {
-     "k": "स्थान",
-     "v": "बुंखाल कालिंका मंदिर पौड़ी, गढ़वाल, उत्तराखंड में स्थित है",
-     "t": "g"
-    },
-    {
-     "k": "देवी",
-     "v": "कालिंका देवी उत्तराखंड की प्रमुख देवी मानी जाती हैं",
-     "t": "g"
+     "k": "क्षेत्र",
+     "v": "राठ क्षेत्र, पौड़ी गढ़वाल"
     }
    ],
    "quiz": {
-    "q": "बुंखाल कालिंका मंदिर का लोकार्पण किसने किया?",
-    "a": "कैबिनेट मंत्री डॉ. धन सिंह रावत"
+    "q": "बूंखाल कालिंका मेला किस ज़िले में लगता है?",
+    "a": "पौड़ी गढ़वाल"
    },
-   "depth": "headlines",
-   "sum": ""
+   "depth": "article",
+   "sum": "बूंखाल कालिंका मंदिर पौड़ी के राठ क्षेत्र में है।"
   },
   {
    "id": "m01tribal1",
@@ -9987,32 +9974,41 @@
   {
    "id": "abb54485df",
    "date": "2026-11-18",
-   "fact": "उत्तर प्रदेश और उत्तराखंड के बीच राज्य गठन से लंबित परिसंपत्ति बंटवारे में ₹20,000 करोड़ से अधिक मूल्य के विवादों का निस्तारण हुआ; शेष मामले आपसी सहमति से सुलझाने पर सहमति बनी।",
+   "fact": "18 नवंबर 2026 को लखनऊ में उत्तर प्रदेश और उत्तराखंड के मुख्यमंत्रियों की परिसंपत्ति बंटवारे पर बैठक हुई। अब तक ₹20,000 करोड़ से अधिक की परिसंपत्तियों के विवाद सुलझ चुके हैं, शेष मामले आपसी सहमति से सुलझाए जाएँगे।",
    "cat": "प्रशासन",
    "imp": 3,
    "tag": "UP-उत्तराखंड परिसंपत्ति बंटवारा",
-   "model": "editor",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "अच्छी खबर: यूपी-उत्तराखंड के बीच 20 हजार करोड़ से अधिक की परिसंपत्तियों का विवाद सुलझा, कई मामलों पर सहमति",
+     "title": "Uttarakhand CM meets UP counterpart; Rs 20,000 Cr worth of asset disputes resolved",
+     "link": "https://www.thehawk.in/news/india/uttarakhand-cm-meets-up-counterpart-rs-20000-cr-worth-of-asset-disputes-resolved",
+     "source": "IANS"
+    },
+    {
+     "title": "UP, U'khand CMs meet; Rs 20,000 Cr worth of asset disputes resolved",
+     "link": "https://garhwalpost.in/up-ukhand-cms-meet-rs-20000-cr-worth-of-asset-disputes-resolved/",
+     "source": "Garhwal Post"
+    },
+    {
+     "title": "यूपी-उत्तराखंड के बीच 20 हजार करोड़ से अधिक की परिसंपत्तियों का विवाद सुलझा",
      "link": "https://www.amarujala.com/dehradun/uttar-pradesh-and-uttarakhand-assets-dispute-worth-over-rs-20000-crore-resolved-2026-11-18",
-     "source": "Amar Ujala",
-     "read": "https://www.amarujala.com/dehradun/uttar-pradesh-and-uttarakhand-assets-dispute-worth-over-rs-20000-crore-resolved-2026-11-18"
+     "source": "Amar Ujala"
     }
    ],
    "added": "2026-11-19T02:30:32.539Z",
    "details": [
     {
-     "k": "बैठक स्थल",
-     "v": "लखनऊ (धामी-योगी मुलाकात, 18 नवंबर 2026)"
+     "k": "बैठक",
+     "v": "लखनऊ, 18 नवंबर 2026, पुष्कर सिंह धामी और योगी आदित्यनाथ"
     },
     {
-     "k": "निस्तारित विवाद",
+     "k": "अब तक सुलझे विवाद",
      "v": "₹20,000 करोड़ से अधिक की परिसंपत्तियाँ"
     },
     {
      "k": "हस्तांतरित होने वाली भूमि",
-     "v": "कुल 659.5 हेक्टेयर, हरिद्वार 615, चंपावत 32, ऊधमसिंह नगर 12.5 हेक्टेयर"
+     "v": "कुल 659.5 हेक्टेयर: हरिद्वार 615, चंपावत 32, ऊधम सिंह नगर 12.5"
     },
     {
      "k": "सरकारी भवन",
@@ -10024,7 +10020,7 @@
      "t": "g"
     }
    ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी और सिंचाई मंत्री सतपाल महाराज ने लखनऊ में उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ से मुलाकात कर परिसंपत्ति बंटवारे के लंबित मामलों पर चर्चा की। अब तक ₹20,000 करोड़ से अधिक के विवाद सुलझ चुके हैं; भूमि और भवनों के अंतिम हस्तांतरण के शासनादेश जारी होने बाकी हैं।",
+   "sum": "₹20,000 करोड़ से अधिक के विवाद अब तक कुल मिलाकर सुलझे हैं, केवल इस बैठक में नहीं। 659.5 हेक्टेयर भूमि का हस्तांतरण बाकी है।",
    "quiz": {
     "q": "UP-उत्तराखंड परिसंपत्ति बंटवारे में हस्तांतरित होने वाली सर्वाधिक भूमि (615 हेक्टेयर) किस ज़िले की है?",
     "a": "हरिद्वार"
@@ -10514,31 +10510,27 @@
   {
    "id": "d30aa7715b",
    "date": "2026-11-17",
-   "fact": "उत्तराखंड में तीन महीने के लिए 'स्टाम्प वाद निस्तारण योजना' लागू की गई।",
+   "fact": "उत्तराखंड सरकार ने लंबित स्टाम्प वादों के लिए एकमुश्त समाधान योजना लागू की। यह 6 नवंबर 2026 से 5 फ़रवरी 2027 तक चलेगी और इसमें जुर्माना केवल ₹100 है।",
    "cat": "योजना/नीति",
    "imp": 2,
    "tag": "स्टाम्प वाद निस्तारण",
-   "model": "groq/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड में तीन महीने के लिए लागू हुई स्टाम्प वाद निस्तारण योजना",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbi1RNTBuY0xpc3lLY1JOTFNGLUVaTHVJRV9MU1FsTTE2N0s0SG9RRmNfYXNQeWpzVHhTYV9LbW5pQlo1MjA4UXN1cXF3T21UZXVnaGdWeWJNY1RQUWx3TnluVGdNVUhQV3RjUUxMUGM4elVfaWFjQU9HZXZrZzdYbWFtN1BUTnBockt3Y1J2NkktR04xcnZrY2R6Q3hsOVYtZ1dGdGFJUzhrWDVyanYtNm9oNXBSTl8xc3k5Z3dNTzQzWkg1bWp2OFpuWHpQM0JfNkHSAdcBQVVfeXFMTkVad3RfNFZJVWFINzJucUR6SWllbmQ2ejFkRnI4VmgwLVlxT1BuOENrRHNPZjlveUpHVEdjQUJwc0VyTzJuY0J2V2x3Q1J1OUx4QlBrSHp3R3ppQzJLdDlwT0laYnNTUmxRVTI2dzJGXy1hYnlSeW5iaWFHdmJheTJ2ZTZqaXdUSGJGb3Z5T2hMTjBENVdrS0dKWVlHRU52elMtMG05N2g1S1dSUWdjSTFuZ2tVRXNUazFuY0J5WWhvZXprV3dMTzRZX2lrQWRqTkp0RmctaUU?oc=5",
-     "source": "Janta Se Rishta"
+     "title": "उत्तराखंड में स्टाम्प के लंबित मामलों के निस्तारण को सरकार की बड़ी पहल, तीन माह की एकमुश्त निपटारा योजना लागू",
+     "link": "https://univarta.com/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AA-%E0%A4%A8%E0%A4%BF%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%B0%E0%A4%BE/247948",
+     "source": "UNI"
     }
    ],
    "added": "2026-11-18T01:54:40.789Z",
    "details": [
     {
-     "k": "योजना का नाम",
-     "v": "स्टाम्प वाद निस्तारण योजना"
-    },
-    {
      "k": "अवधि",
-     "v": "तीन महीने"
+     "v": "तीन महीने, 6 नवंबर 2026 से 5 फ़रवरी 2027"
     },
     {
-     "k": "उद्देश्य",
-     "v": "स्टाम्प शुल्क से जुड़े लंबित मामलों का एकमुश्त समाधान"
+     "k": "जुर्माना",
+     "v": "केवल ₹100"
     },
     {
      "k": "स्टाम्प कानून का आधार",
@@ -10546,21 +10538,21 @@
      "t": "g"
     }
    ],
-   "sum": "राज्य सरकार ने स्टाम्प शुल्क से जुड़े लंबित विवादों के जल्द निपटारे के लिए 'स्टाम्प वाद निस्तारण योजना' लागू की है। यह योजना तीन महीने तक चलेगी।",
+   "sum": "पक्षकार बकाया स्टाम्प शुल्क, ब्याज और ₹100 जुर्माना देकर मामला ख़त्म करा सकते हैं।",
    "quiz": {
-    "q": "उत्तराखंड में लागू 'स्टाम्प वाद निस्तारण योजना' कितनी अवधि के लिए है?",
+    "q": "लंबित स्टाम्प वादों की एकमुश्त समाधान योजना कितने समय के लिए है?",
     "a": "तीन महीने"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "f3e0aaeb93",
    "date": "2026-11-17",
-   "fact": "उत्तराखंड की इंजीनियरिंग निर्यात मूल्य 461 मिलियन डॉलर रहा।",
+   "fact": "उत्तराखंड का इंजीनियरिंग निर्यात 461 मिलियन डॉलर रहा।",
    "cat": "अर्थव्यवस्था",
    "imp": 2,
    "tag": "इंजीनियरिंग निर्यात",
-   "model": "groq/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
      "title": "इंजीनियरिंग एक्सपोर्ट में उत्तराखंड की कितनी हिस्सेदारी? 461 मिलियन डॉलर के निर्यात के बीच पहाड़ों में निवेश की कितनी संभावना, जानें",
