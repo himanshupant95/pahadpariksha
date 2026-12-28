@@ -1,0 +1,70 @@
+---
+// Small card that slides up AFTER a free PDF download has started, showing one matching paid PDF.
+// Usage: <DownloadOffer item="mock" watch="a.mt-pdf" line="..." cta="..." />
+// It never blocks the download, never opens on its own, and stays away for 7 days once closed or clicked.
+// GA4: `offer_view` and `offer_close` from here; the click is the site-wide `store_click` with placement `download_card`.
+import { STORE, type StoreItem } from '../data/store';
+interface Props { item: StoreItem['key']; watch: string; line: string; detail: string; cta: string; hideOn?: string }
+const { item, watch, line, detail, cta, hideOn } = Astro.props;
+const p = STORE[item];
+---
+<aside class="dlo notranslate" translate="no" id="dlo" data-item={item} data-watch={watch} data-hide={hideOn} aria-label={p.short} data-pagefind-ignore hidden>
+  <button type="button" class="dlo-x" data-dlo-close aria-label="बंद करें"><svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" /></svg></button>
+  <p class="dlo-s" role="status"></p>
+  <div class="dlo-m">
+    <img src={`${p.img}-480.webp`} width="480" height="480" loading="lazy" decoding="async" alt="" />
+    <div>
+      <p class="dlo-l">{line}</p>
+      <p class="dlo-d">{detail} <b>₹{p.price}</b></p>
+    </div>
+  </div>
+  <div class="dlo-b">
+    <a href={p.url} target="_blank" rel="noopener" data-store={item} data-place="download_card">{cta}</a>
+    <button type="button" data-dlo-close>अभी नहीं</button>
+  </div>
+</aside>
+<script is:inline>
+  (function () {
+    var c = document.getElementById('dlo'); if (!c) return;
+    var KEY = 'pp_dlo_' + c.dataset.item, WEEK = 7 * 864e5, timer;
+    function ev(n) { if (window.gtag) window.gtag('event', n, { item: c.dataset.item, placement: 'download_card', page: location.pathname }); }
+    function resting() { try { return Date.now() - Number(localStorage.getItem(KEY) || 0) < WEEK; } catch (e) { return false; } }
+    function hide() { clearTimeout(timer); c.classList.remove('on'); c.hidden = true; }
+    function rest() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} hide(); }
+    function show() {
+      c.hidden = false; c.offsetWidth; c.classList.add('on');
+      c.querySelector('.dlo-s').textContent = 'PDF डाउनलोड हो रही है ✅';
+      ev('offer_view');
+    }
+    document.addEventListener('click', function (e) {
+      var t = e.target; if (!t.closest) return;
+      if (t.closest(c.dataset.watch)) { if (c.hidden && !resting()) { clearTimeout(timer); timer = setTimeout(show, 1200); } }
+      else if (t.closest('[data-dlo-close]')) { ev('offer_close'); rest(); }
+      else if (c.contains(t) && t.closest('a')) setTimeout(rest, 0);
+      else if (c.dataset.hide && t.closest(c.dataset.hide)) hide();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !c.hidden) { ev('offer_close'); rest(); } });
+  })();
+</script>
+<style>
+  .dlo { position: fixed; z-index: 40; right: 16px; bottom: 16px; width: min(400px, calc(100vw - 32px)); padding: 14px 16px 16px; border-radius: 18px; background: #fffbeb; border: 1px solid #fde68a; box-shadow: 0 14px 40px rgba(15, 23, 42, .28); color: #422006; opacity: 0; transform: translateY(24px); transition: transform .3s ease-out, opacity .3s ease-out; }
+  .dlo[hidden] { display: none; }
+  .dlo.on { opacity: 1; transform: none; }
+  .dlo p { margin: 0; }
+  .dlo-s { min-height: 1.75em; padding-right: 44px; font-weight: 700; font-size: .92rem; color: #166534; }
+  .dlo-x { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; color: #713f12; cursor: pointer; border-radius: 12px; }
+  .dlo-m { display: grid; grid-template-columns: 84px 1fr; gap: 12px; align-items: center; margin: 8px 0 12px; }
+  .dlo-m img { display: block; width: 84px; height: 84px; border-radius: 10px; }
+  .dlo-l { font-weight: 700; font-size: 1.02rem; line-height: 1.45; }
+  .dlo-d { margin-top: 4px !important; font-size: .88rem; line-height: 1.5; color: #713f12; }
+  .dlo-d b { color: #422006; font-size: 1rem; white-space: nowrap; }
+  .dlo-b { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+  .dlo-b a, .dlo-b button { min-height: 46px; display: grid; place-items: center; padding: 0 16px; border-radius: 12px; font: inherit; font-size: .98rem; cursor: pointer; text-decoration: none; }
+  .dlo-b a { background: #14532d; color: #fff; font-weight: 700; }
+  .dlo-b a:hover { background: #166534; }
+  .dlo-b button { border: 0; background: none; color: #713f12; }
+  .dlo-b button:hover, .dlo-x:hover { background: #fef3c7; }
+  @media (max-width: 520px) { .dlo { right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); width: calc(100vw - 16px); } }
+  @media (prefers-reduced-motion: reduce) { .dlo { transition: none; } }
+  @media print { .dlo { display: none; } }
+</style>

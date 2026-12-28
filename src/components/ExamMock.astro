@@ -2,6 +2,7 @@
 import Article from '../layouts/Article.astro';
 import { MOCK_SETS } from '../data/mock-sets';
 import BuyPdf from './BuyPdf.astro';
+import DownloadOffer from './DownloadOffer.astro';
 
 // Timed mock for UKSSSC exams and general Uttarakhand GK. Same engine as LpcsMock.astro.
 // Pages: src/pages/mock-test/[slug].astro, settings: src/data/mock-sets.ts, questions: scripts/exam-mocks-build.py.
@@ -121,6 +122,7 @@ const faq = [
 
   <script type="application/json" id="mt-data" set:html={payload} />
   {(S.group === 'gk' || S.page?.[0] === '/exams/uksssc-snatak-star-2026/') && <BuyPdf items={['mock']} head="UKSSSC स्नातक स्तर 2027 के 10 और मॉक टेस्ट" note="मज़ा आया? तो 10 पूरे पेपर और हैं। एक पेपर ₹10 से भी कम। ये हमारे बनाए प्रैक्टिस पेपर हैं, आयोग के नहीं।" />}
+  {S.pdf && S.page?.[0] === '/exams/uksssc-snatak-star-2026/' && <DownloadOffer item="mock" watch="a.mt-pdf" hideOn="#mt-start, #mt-resume" line="एक मॉक से तैयारी का पता चलता है, दस से पक्की होती है।" detail="10 मॉक टेस्ट, 1,000 सवाल, हर जवाब समझाकर।" cta="मॉक पैक देखें" />}
 </Article>
 
 <style is:global>

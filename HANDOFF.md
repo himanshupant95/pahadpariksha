@@ -718,3 +718,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Advt 79 (17 Jan 2027) has no page on purpose: the paper is commerce and accountancy only (Adv_79.pdf, appendix 1), no Uttarakhand GK.
 - One chapter count for the whole site: `COUNTS.chapters`. District pages are counted apart.
 - GSC, 28 Nov to 25 Dec: 1,060 clicks, 85.4K impressions, CTR 1.2%, position 7.
+
+## 2026-12-28: card after a free PDF download
+- `src/components/DownloadOffer.astro`: a small card slides up about a second after a free PDF download starts and shows one matching paid PDF. It never blocks the download, and closing or clicking it hides it for 7 days on that device (localStorage `pp_dlo_<item>`). Live only on `/mock-test/uksssc-group-c-mock-2027/` (mock pack); it hides when the online test starts.
+- GA4: `offer_view`, `offer_close`, and `store_click` with `placement: download_card`. `store_click` now also sends the ₹99 value for the mock pack.
+- Review after two weeks (about 11 Jan 2027) before adding it to other downloads.
