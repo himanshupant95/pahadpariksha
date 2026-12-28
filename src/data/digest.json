@@ -6218,36 +6218,44 @@
   {
    "id": "124d6c4496",
    "date": "2026-12-09",
-   "fact": "हरिद्वार में सीवर से प्रतिदिन 1 टन बायो‑CNG बनाकर उत्तराखंड का पहला 'वेस्ट‑टू‑एनर्जी' मॉडल चालू किया गया।",
+   "fact": "हरिद्वार के जगजीतपुर में सीवर की गाद से रोज़ लगभग 1 टन बायो-CNG बन रही है। उत्तराखंड जल संस्थान का यह संयंत्र 2023 से चल रहा है और अधिकारियों के अनुसार राज्य में अपनी तरह का पहला है।",
    "cat": "पर्यावरण",
    "imp": 2,
    "tag": "बायो‑CNG मॉडल",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "सीवर से रोज बन रही 1 टन बायो-CNG, हरिद्वार में दौड़ रही गाड़ियां, उत्तराखंड में 'वेस्ट टू एनर्जी' का पहला मॉडल",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajZjZVNaUFhfNGczNmQ5ZGpRazl3Z3phTU9FSndhZnRKZGFiTGJKYmpQVVpKYnZIcWZkNE1GWjJFZkptOHBNOFk1VXlLOUxmX3JweEpMVDFGLUtzbnFWbTRfTjZRbTRubFFmNkdtdko3aS04M1l5S0NIbXp0UTYyOTVWODVKcnVfQUhsMFctMTRxZ3J4ZzNVUURoeU9Gd1o3MmpNRk9XSVdnNFBpQXFUdnFnZUZoa2labGU0VEZCbHJXQdIBxwFBVV95cUxPYUFkR3JGRWlFS015dDhMNjJJTHZ3RTBuSDZoR2lTSzhWTVFaenZfUzZUUlBzOXdSWnNaekNuYmRXRlJ0d0lTZUZIUXFkZzRnZXlNMjRRMHB1c3gyU3dCVWpjU25HeXJ5eXJmRG5sdmd4RlFoMFhLakRnekpKaXZyd0g1akQ1YWRWa2l4YUhHelRUT0wwWWE4SjNuNENWaHZ2UFZyR3BaTjEyUW5xS0d4MVRia3NmcVJJVy1CZUpRUmNpQWdXdHc4?oc=5",
+     "title": "Uttarakhand Is Really Cooking With Gas, Makes Bio-CNG From Human Waste",
+     "link": "https://www.etvbharat.com/en/state/uttarakhand-is-really-cooking-with-gas-makes-bio-cng-from-human-waste-enn26120902914",
      "source": "ETV Bharat"
     }
    ],
    "added": "2026-12-10T07:50:55.185Z",
    "details": [
     {
-     "k": "वार्षिक राजस्व",
-     "v": "सालाना ढाई से तीन करोड़ रुपये का राजस्व उत्पन्न होता है"
+     "k": "स्थान",
+     "v": "जगजीतपुर सीवेज शोधन संयंत्र, हरिद्वार"
     },
     {
-     "k": "बायो‑सीएनजी",
-     "v": "बायो‑सीएनजी बायोगैस को संपीड़ित करके प्राप्त किया गया गैस है",
+     "k": "शुरुआत",
+     "v": "2023"
+    },
+    {
+     "k": "सालाना आय",
+     "v": "₹2.5 करोड़ से ₹3 करोड़"
+    },
+    {
+     "k": "बायो-CNG",
+     "v": "बायोगैस को साफ़ करके और दबाकर बनाया गया ईंधन",
      "t": "g"
     }
    ],
    "quiz": {
-    "q": "हरिद्वार में वेस्ट‑टू‑एनर्जी मॉडल से प्रतिदिन कितनी बायो‑सीएनजी बनती है",
-    "a": "1 टन बायो‑सीएनजी प्रतिदिन बनती है"
+    "q": "सीवर की गाद से रोज़ लगभग 1 टन बायो-CNG बनाने वाला जगजीतपुर संयंत्र किस शहर में है?",
+    "a": "हरिद्वार"
    },
-   "depth": "headlines",
-   "sum": ""
+   "depth": "article",
+   "sum": "हरिद्वार के जगजीतपुर में सीवर की गाद से रोज़ लगभग 1 टन बायो-CNG बनती है। संयंत्र 2023 से चल रहा है।"
   },
   {
    "id": "7a66d23d50",
@@ -7601,15 +7609,20 @@
   {
    "id": "3618846d2c",
    "date": "2026-12-01",
-   "fact": "दुबई में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों ने कुल 38 पदक जीते। भार्गवी रावत ने 5 पदक (2 स्वर्ण, 3 रजत) जीते।",
+   "fact": "संयुक्त अरब अमीरात के रास अल खैमाह में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों ने लगभग 38 पदक जीते। भार्गवी रावत ने 5 पदक (2 स्वर्ण, 3 रजत) जीते।",
    "cat": "खेल",
    "imp": 2,
    "tag": "एशियन ओपन मॉडर्न पेंटाथलॉन",
    "model": "manual-review",
    "refs": [
     {
-     "title": "Dubai AMPC में उत्तराखंड के खिलाड़ियों ने जीते 38 पदक, भार्गवी को 2 गोल्ड, 3 सिल्वर, आदित्य को 4 गोल्ड संग 2 सिल्वर मेडल",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONHE1MFNEeno3Z0NlTEFrb2txMmNTOXJWOGE2WnFHMnZMWFFRUWtjMVJES05VM00ya0hIdHZIY2F6TEdrWEdhTkRGMGwwdUI4OUZ6YjdJSWNxc3B5TjRLRHVjZVY1TnQ1dk5iZC1yc0hUVzVfa3gwd0NjemZoZWFqdGU1aEhwc2lMbWlmMzBmMmZ1a19kbDUwMi1faHdyeHpEb1B1RTFXYlRnTnZnWGhuZTVBYmk0c0lqU3d0YUlOU0FTV00yY3NSRjR1YmtTVVI1OUE5Z1ZPaXFsSzJ3WTl2WFhqVl9SRzBWRFhuOUJwbHJqY3Bvb0lEOWx3YVZWMjhm0gGGAkFVX3lxTFBTWWsxalRZYWRoQXIyVDJESHg4clI5VU5pNUR4MHpYMjhtVmlESzNsTkFlbEt3bWZ3OEdsVy1lMGZpNGRwSXlkRHBMbTZBY2p2ckxTWHZvODJHZWp6NzgzVFYwZ29hUkY4TVUzQzRINTZKWmpTN19FaThONFdwX2c4TjFNOUNqUVpvLTc3dHpKenlEY3pwVUh1alNPLTZoN0hvUmJWNkk4WGpFZlplM21yVEdwOXp4UXB0dUl4ZUZxUld6UExicGY2b3NCS3V4OEVMdXpab0tacHUxTnJzN1F0X1F3LVRIV0ZsT3lveVZ0VzV5ZHpZMkdEMlloaGtodFNRcW5EY2c?oc=5",
+     "title": "एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों का जलवा, भार्गवी रावत ने जीते 5 मेडल",
+     "link": "https://hindi.ianslive.in/asian-open-modern-pentathlon-championship-mein-uttarakhand-ke-khiladiyon-ka-jalwa-bhargavi-rawat-ne-jeete-5-medal--20261201112250",
+     "source": "IANS"
+    },
+    {
+     "title": "Dubai AMPC में उत्तराखंड के खिलाड़ियों ने जीते 38 पदक",
+     "link": "https://www.etvbharat.com/hi/sports/uttarakhand-bhargavi-rawat-and-aditya-negi-won-several-medals-at-asian-open-modern-pentathlon-championship-2026-in-dubai-uts26120101715",
      "source": "ETV Bharat"
     }
    ],
@@ -7630,10 +7643,10 @@
      "t": "g"
     }
    ],
-   "sum": "दुबई (संयुक्त अरब अमीरात) में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों ने 38 पदक जीते। आदित्य ने 4 स्वर्ण और 2 रजत तथा भार्गवी रावत ने 2 स्वर्ण और 3 रजत पदक जीते।",
+   "sum": "रास अल खैमाह (संयुक्त अरब अमीरात) में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप में उत्तराखंड के खिलाड़ियों ने लगभग 38 पदक जीते। आदित्य ने 4 स्वर्ण और 2 रजत तथा भार्गवी रावत ने 2 स्वर्ण और 3 रजत पदक जीते।",
    "quiz": {
-    "q": "दुबई में हुई एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप (दिसंबर 2026) में उत्तराखंड के खिलाड़ियों ने कुल कितने पदक जीते?",
-    "a": "38"
+    "q": "एशियन ओपन मॉडर्न पेंटाथलॉन चैंपियनशिप 2026 में 2 स्वर्ण और 3 रजत जीतने वाली उत्तराखंड की खिलाड़ी कौन हैं?",
+    "a": "भार्गवी रावत"
    },
    "depth": "article"
   },
@@ -10915,35 +10928,39 @@
   {
    "id": "b6267ce0d3",
    "date": "2026-11-16",
-   "fact": "उत्तराखंड का निर्यात ₹13,000 करोड़ के पार पहुँचने के साथ राज्य ने पर्वतीय राज्यों में पहला स्थान हासिल किया है।",
+   "fact": "उत्तराखंड का निर्यात 2017-18 के ₹10,000 करोड़ से बढ़कर 2025-26 में ₹13,000 करोड़ से अधिक हो गया। नीति आयोग के निर्यात तैयारी सूचकांक 2024 में राज्य पर्वतीय राज्यों में पहले स्थान पर है।",
    "cat": "रिपोर्ट/रैंकिंग",
    "imp": 2,
-   "tag": "निर्यात रैंकिंग",
-   "model": "gemini-3.6-flash",
+   "tag": "निर्यात और तैयारी सूचकांक",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड का निर्यात हुआ 13 हजार करोड़ के पार, पर्वतीय राज्यों में पहला स्थान -",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWJMM0x5VjRRbTZOOHJkQWlQS0I0ZEhhYWwwY1J4SXZGbkNlbzNhRDBfa0NidUhJekJScmNhUlNMT0laNThESmJ3SGdMOFhSVWtRSndBZHc1bWp2cTY1clZ0R3kxOER4WGxySE1TMzJkaUNZQ3dXVnZVeVZtR0RaVlF4anlJLXNsQUZYNWVFRUZRWUNZeXhRbE9vdUhpdXVFeGpqaw?oc=5",
-     "source": "News 127"
+     "title": "Uttarakhand Exports Rise To Rs 13,000 Crore In 2025-26, MSMEs Cross 29,000: CM",
+     "link": "https://knnindia.co.in/news/newsdetails/state/uttarakhand-exports-rise-to-rs-13000-crore-in-2025-26-msmes-cross-29000-cm",
+     "source": "KNN India"
     }
    ],
    "added": "2026-11-17T02:06:27.218Z",
    "details": [
     {
-     "k": "कुल निर्यात",
+     "k": "निर्यात 2025-26",
      "v": "₹13,000 करोड़ से अधिक"
     },
     {
-     "k": "स्थान",
-     "v": "पर्वतीय राज्यों में पहला"
+     "k": "ध्यान दें",
+     "v": "पहला स्थान निर्यात तैयारी सूचकांक 2024 में है, निर्यात की रकम में नहीं"
+    },
+    {
+     "k": "अवसर",
+     "v": "EEPC इंडिया के 56वें उत्तरी क्षेत्र निर्यात पुरस्कार, मसूरी"
     }
    ],
-   "sum": "उत्तराखंड का निर्यात ₹13,000 करोड़ के पार पहुँच गया है। इसके साथ राज्य पर्वतीय राज्यों में पहले स्थान पर है।",
+   "sum": "निर्यात ₹13,000 करोड़ से ऊपर गया। पर्वतीय राज्यों में पहला स्थान निर्यात तैयारी सूचकांक 2024 में है।",
    "quiz": {
-    "q": "उत्तराखंड का निर्यात किस आँकड़े के पार पहुँचा है?",
+    "q": "वर्ष 2025-26 में उत्तराखंड का निर्यात किस आँकड़े के पार पहुँचा?",
     "a": "₹13,000 करोड़"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "da0e603a58",

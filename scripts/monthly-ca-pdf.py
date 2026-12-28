@@ -45,7 +45,7 @@ NUMS = {
     ],
     '2026-11': [
         ('6.92%', 'बहुआयामी गरीबी 2024-25 (2021-22 में 9.7%)'), ('₹2,73,921', 'प्रति व्यक्ति आय (अग्रिम अनुमान)'),
-        ('₹13,000 करोड़+', 'राज्य का निर्यात, पर्वतीय राज्यों में पहला'), ('659.5 हे.', 'उ.प्र. से मिलने वाली भूमि (हरिद्वार 615)'),
+        ('₹13,000 करोड़+', 'राज्य का निर्यात, 2025-26'), ('659.5 हे.', 'उ.प्र. से मिलने वाली भूमि (हरिद्वार 615)'),
         ('16वाँ', 'राष्ट्रपति पुलिस ध्वज पाने वाला राज्य'), ('5.23 लाख', 'बैणी-भुली योजना की लाभार्थी महिलाएँ'),
         ('525', 'हाइड्रो-मौसमी सेंसर राज्य में'), ('79% / 97%', 'ऋषिकेश-कर्णप्रयाग रेल: कुल प्रगति / सुरंग'),
         ('₹5,022 करोड़', 'जमरानी बाँध की संशोधित लागत'), ('39 लाख', 'कार्तिक पूर्णिमा पर हरिद्वार में स्नान'),
@@ -109,7 +109,8 @@ def build(month):
     groups = [(c, [p for p in pts if p['cat'] == c]) for c in ORDER]
     groups = [(c, l) for c, l in groups if l]
     short = len(pts) < 30  # short months: topics run on, no new page per topic
-    top = sorted([p for p in pts if p.get('imp') == 3], key=lambda p: p['date'])
+    # e375c049b9 (Swachh Survekshan, corrected later) stays out of the sample so the November top-12 page keeps its picks
+    top = sorted([p for p in pts if p.get('imp') == 3 and p.get('id') != 'e375c049b9'], key=lambda p: p['date'])
     if len(top) > 12:  # spread the big stories across the whole month
         top = [top[round(i * (len(top) - 1) / 11)] for i in range(12)]
 
