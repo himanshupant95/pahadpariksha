@@ -2283,320 +2283,310 @@
  ],
  "points": [
   {
-   "id": "cabe0740d0",
+   "id": "bfdfe1431f",
    "date": "2026-12-28",
-   "fact": "हल्द्वानी‑नैनीताल के बीच 15 मिनट का रोपवे परियोजना राज्य सरकार ने प्राथमिकता में शामिल किया",
-   "cat": "परियोजना/अवसंरचना",
+   "cat": "पुरस्कार/सम्मान",
    "imp": 3,
-   "tag": "हल्द्वानी‑नैनीताल रोपवे",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "इछाड़ी बांध: राष्ट्रीय जल पुरस्कार",
+   "fact": "देहरादून जिले में टौंस नदी पर बने इछाड़ी बांध को 7वें राष्ट्रीय जल पुरस्कार की बांध सुरक्षा श्रेणी में देश में संयुक्त तीसरा स्थान मिला। पुरस्कार समारोह 28 दिसंबर 2026 को नई दिल्ली में हुआ।",
+   "details": [
+    {
+     "k": "श्रेणी",
+     "v": "जल क्षेत्र की सर्वश्रेष्ठ क्रियान्वित परियोजना: बांध सुरक्षा"
+    },
+    {
+     "k": "पूरा क्रम",
+     "v": "पहला भाखड़ा (हिमाचल प्रदेश), दूसरा हीराकुंड (ओडिशा), संयुक्त तीसरा इछाड़ी (उत्तराखंड) और रंजीत सागर (पंजाब)"
+    },
+    {
+     "k": "संचालन",
+     "v": "यूजेवीएन लिमिटेड"
+    },
+    {
+     "k": "पुरस्कार किसका",
+     "v": "जल शक्ति मंत्रालय। यह वर्ष 2025 का पुरस्कार है, विजेताओं की घोषणा 14 दिसंबर 2026 को हुई"
+    },
+    {
+     "k": "राष्ट्रपति ने कहा",
+     "v": "द्रौपदी मुर्मू ने समारोह में हिमालयी क्षेत्र के नौलों और घराटों को जल संरक्षण की पुरानी परंपरा का उदाहरण बताया"
+    },
+    {
+     "k": "इछाड़ी बांध",
+     "v": "59.25 मीटर ऊँचा कंक्रीट बांध। इसका पानी छिबरो जलविद्युत गृह को जाता है",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Winners for 7th National Water Awards declared today",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455",
+     "source": "PIB (जल शक्ति मंत्रालय)"
+    },
+    {
+     "title": "President of India presents Seventh National Water Awards",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911",
+     "source": "PIB (राष्ट्रपति सचिवालय)"
+    },
+    {
+     "title": "राष्ट्रीय जल पुरस्कारों में उत्तराखण्ड का गौरव बढ़ाया यूजेवीएनएल के इछाड़ी बांध ने",
+     "link": "https://uttarakhandsamachar.com/echari-project-get-third-position/",
+     "source": "Uttarakhand Samachar"
+    }
+   ],
+   "quiz": {
+    "q": "7वें राष्ट्रीय जल पुरस्कार में सम्मानित इछाड़ी बांध किस नदी पर बना है?",
+    "a": "टौंस नदी"
+   },
+   "model": "manual-review",
+   "added": "2026-12-28T19:30:00.000Z"
+  },
+  {
+   "id": "champawatjal28dec26",
+   "date": "2026-12-28",
+   "cat": "पुरस्कार/सम्मान",
+   "imp": 3,
+   "tag": "चंपावत: राष्ट्रीय जल पुरस्कार",
+   "fact": "चंपावत को 7वें राष्ट्रीय जल पुरस्कार में सर्वश्रेष्ठ जिला (जल संसाधन प्रबंधन) श्रेणी में उत्तरी क्षेत्र का तीसरा स्थान मिला। 28 दिसंबर 2026 को नई दिल्ली के विज्ञान भवन में यह पुरस्कार दिया गया।",
+   "details": [
+    {
+     "k": "किसने दिया",
+     "v": "केंद्रीय जल शक्ति मंत्री सी. आर. पाटिल ने जिलाधिकारी मनीष कुमार को"
+    },
+    {
+     "k": "उत्तरी क्षेत्र का क्रम",
+     "v": "पहला ललितपुर, दूसरा मुजफ्फरनगर (दोनों उत्तर प्रदेश), तीसरा चंपावत"
+    },
+    {
+     "k": "सर्वश्रेष्ठ राज्य (जल संसाधन प्रबंधन)",
+     "v": "पहला उत्तर प्रदेश, दूसरा हरियाणा, तीसरा गुजरात"
+    },
+    {
+     "k": "कुल विजेता",
+     "v": "69"
+    },
+    {
+     "k": "उत्तराखंड के नाम",
+     "v": "इस बार दो पुरस्कार: चंपावत जिला और इछाड़ी बांध"
+    },
+    {
+     "k": "शुरुआत",
+     "v": "राष्ट्रीय जल पुरस्कार पहली बार 2018 में दिए गए",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Winners for 7th National Water Awards declared today",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455",
+     "source": "PIB (जल शक्ति मंत्रालय)"
+    },
+    {
+     "title": "President of India presents Seventh National Water Awards",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911",
+     "source": "PIB (राष्ट्रपति सचिवालय)"
+    },
+    {
+     "title": "चम्पावत को राष्ट्रीय जल पुरस्कार, उत्तर भारत में मिला तीसरा स्थान",
+     "link": "https://champawatkhabar.com/champawat-got-third-place-in-national-water-award-in-north-india/",
+     "source": "चम्पावत ख़बर"
+    }
+   ],
+   "quiz": {
+    "q": "7वें राष्ट्रीय जल पुरस्कार में उत्तरी क्षेत्र के सर्वश्रेष्ठ जिलों (जल संसाधन प्रबंधन) में उत्तराखंड का कौन-सा जिला तीसरे स्थान पर रहा?",
+    "a": "चंपावत"
+   },
+   "model": "manual-review",
+   "added": "2026-12-28T19:30:00.000Z"
+  },
+  {
+   "id": "247cee7084",
+   "date": "2026-12-28",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "गौला कैचमेंट प्लान: ₹213 करोड़",
+   "fact": "नैनीताल जिले के गौला नदी जलागम क्षेत्र के लिए ₹213 करोड़ का गौला कैचमेंट प्लान तैयार हुआ है। इससे चार ब्लॉकों की 150 से अधिक ग्राम पंचायतों को लाभ मिलने की उम्मीद है।",
+   "details": [
+    {
+     "k": "ब्लॉक",
+     "v": "ओखलकांडा, धारी, भीमताल और रामगढ़"
+    },
+    {
+     "k": "क्षेत्रफल",
+     "v": "लगभग 61 हजार हेक्टेयर। अभी करीब 17 हजार हेक्टेयर में काम चल रहा है"
+    },
+    {
+     "k": "मंजूरी की स्थिति",
+     "v": "विश्व बैंक की सैद्धांतिक सहमति और मुख्य सचिव की अध्यक्षता वाली हाई पावर कमेटी का अनुमोदन। काम शुरू होना अभी बाकी है"
+    },
+    {
+     "k": "तरीका",
+     "v": "रिज टू वैली मॉडल, यानी चोटी से घाटी तक पानी और मिट्टी का एक साथ प्रबंधन"
+    },
+    {
+     "k": "मुख्य काम",
+     "v": "जलस्रोतों को फिर से जीवित करना, वर्षा जल संचयन, मिट्टी का कटाव रोकना और ग्रामीण आजीविका"
+    },
+    {
+     "k": "गौला नदी",
+     "v": "जमरानी बांध भी इसी नदी पर बन रहा है",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "213 करोड़ से बदलेगी गौला कैचमेंट की तस्वीर: 150 गांवों में पानी, खेती और रोजगार पर फोकस",
+     "link": "https://www.bhaskar.com/local/uttarakhand/dehradun/news/nainital-gaula-catchment-development-plan-agriculture-employment-140116270.html",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "quiz": {
+    "q": "₹213 करोड़ का गौला कैचमेंट प्लान किस जिले के लिए है?",
+    "a": "नैनीताल"
+   },
+   "model": "manual-review",
+   "added": "2026-12-28T19:30:00.000Z"
+  },
+  {
+   "id": "9e9e977ded",
+   "date": "2026-12-28",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "यूरेशियन सिसकिन: राज्य में पहली बार",
+   "fact": "रुद्रप्रयाग जिले की केदारघाटी के फाटा में दुर्लभ प्रवासी पक्षी यूरेशियन सिसकिन दिखा। खबरों के अनुसार उत्तराखंड में इसका यह पहला रिकॉर्ड है।",
+   "details": [
+    {
+     "k": "कब दिखा",
+     "v": "24 दिसंबर 2026 की सुबह। खबर 28 दिसंबर को आई"
+    },
+    {
+     "k": "ऊँचाई",
+     "v": "समुद्र तल से लगभग 1,800 मीटर"
+    },
+    {
+     "k": "किसने तस्वीर ली",
+     "v": "वन्यजीव फोटोग्राफर राजू पशोला और प्रवीण सजवाण"
+    },
+    {
+     "k": "वन प्रभाग",
+     "v": "रुद्रप्रयाग वन प्रभाग"
+    },
+    {
+     "k": "मुख्य रूप से कहाँ मिलता है",
+     "v": "यूरोप, चीन और मंगोलिया"
+    },
+    {
+     "k": "भारत में पहले कहाँ दिखा",
+     "v": "लद्दाख, जम्मू-कश्मीर, अरुणाचल प्रदेश और हिमाचल प्रदेश का किन्नौर"
+    },
+    {
+     "k": "साथ में दर्ज",
+     "v": "ग्रेट कॉर्मोरेंट नाम का प्रवासी पक्षी"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड में पहली बार कैमरे में कैद हुआ दुर्लभ यूरेशियन सिसकिन पक्षी, ग्रेट कॉर्मोरेंट भी दर्ज",
+     "link": "https://www.etvbharat.com/hi/state/eurasian-siskin-bird-seen-in-kedarghati-area-of-rudraprayag-in-uttarakhand-uts26122805856",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "उत्तराखंड में पहली बार यूरोपीयन सिसकिन दिखा",
+     "link": "https://www.bhaskar.com/local/uttarakhand/rudraprayag/news/european-siskin-bird-spotted-phata-kedarghati-uttarakhand-photos-140124847.html",
+     "source": "Dainik Bhaskar"
+    }
+   ],
+   "quiz": {
+    "q": "दिसंबर 2026 में यूरेशियन सिसकिन पक्षी उत्तराखंड के किस जिले में दिखा?",
+    "a": "रुद्रप्रयाग (केदारघाटी का फाटा)"
+   },
+   "model": "manual-review",
+   "added": "2026-12-28T19:30:00.000Z"
+  },
+  {
+   "id": "kcbaba28dec26",
+   "date": "2026-12-28",
+   "cat": "अन्य",
+   "imp": 2,
+   "tag": "के.सी. सिंह बाबा का निधन",
+   "fact": "नैनीताल-ऊधम सिंह नगर क्षेत्र से दो बार सांसद रहे के.सी. सिंह बाबा का 28 दिसंबर 2026 को काशीपुर में निधन हो गया। वे 79 वर्ष के थे।",
+   "details": [
+    {
+     "k": "सांसद",
+     "v": "2004 और 2009 में चुने गए"
+    },
+    {
+     "k": "विधायक",
+     "v": "1989 और 1996 में, अविभाजित उत्तर प्रदेश की विधानसभा में"
+    },
+    {
+     "k": "राजनीति की शुरुआत",
+     "v": "1986 में काशीपुर नगर पालिका परिषद के अध्यक्ष"
+    },
+    {
+     "k": "परिवार",
+     "v": "काशीपुर का राजपरिवार"
+    },
+    {
+     "k": "खेल",
+     "v": "राष्ट्रीय स्तर के पावरलिफ्टर, अंतरराष्ट्रीय प्रतियोगिताओं में भी देश का प्रतिनिधित्व"
+    }
+   ],
+   "refs": [
+    {
+     "title": "पूर्व सांसद एवं कांग्रेस के वरिष्ठ नेता के.सी. सिंह बाबा का 79 वर्ष की आयु में निधन",
+     "link": "https://hindi.theprint.in/india/former-mp-and-senior-congress-leader-kc-singh-baba-passes-away-at-the-age-of-79/1110959/",
+     "source": "PTI भाषा / ThePrint"
+    }
+   ],
+   "quiz": {
+    "q": "पूर्व सांसद के.सी. सिंह बाबा का संबंध उत्तराखंड के किस राजपरिवार से था?",
+    "a": "काशीपुर राजपरिवार"
+   },
+   "model": "manual-review",
+   "added": "2026-12-28T19:30:00.000Z"
+  },
+  {
+   "id": "cabe0740d0",
+   "date": "2026-12-27",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "हल्द्वानी-नैनीताल रोपवे",
+   "fact": "मुख्यमंत्री धामी ने 27 दिसंबर 2026 को नैनीताल में कहा कि हल्द्वानी-नैनीताल रोपवे पर तेजी से काम होगा। इससे यह सफर लगभग 15 मिनट का हो जाएगा।",
+   "details": [
+    {
+     "k": "अभी की स्थिति",
+     "v": "सर्वे होना बाकी है, निर्माण शुरू नहीं हुआ है"
+    },
+    {
+     "k": "मार्ग",
+     "v": "जिलाधिकारी अंशुल सिंह ने इसे रानीबाग से नैनीताल रोपवे प्रोजेक्ट बताया"
+    },
+    {
+     "k": "सर्वे किस योजना से",
+     "v": "सासी (SASCI), यानी पूंजीगत निवेश के लिए राज्यों को विशेष सहायता योजना"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "हल्द्वानी-नैनीताल मार्ग पर जाम कम करना"
+    },
+    {
+     "k": "कैंची धाम",
+     "v": "पार्किंग और बाईपास का काम 15 जून, यानी धाम के स्थापना दिवस से पहले पूरा करने का लक्ष्य"
+    }
+   ],
    "refs": [
     {
      "title": "उत्तराखंड: हल्द्वानी से नैनीताल के लिए रोपवे परियोजना पर तेज होगा काम, सीएम ने किया प्राथमिकता में शामिल",
      "link": "https://www.amarujala.com/uttarakhand/nainital/work-on-the-ropeway-project-from-haldwani-to-nainital-will-be-accelerated-2026-12-28",
      "source": "Amar Ujala"
-    },
-    {
-     "title": "Uttarakhand CM Dhami Announces Rs 1,600 Crore Projects, Promises 15-Minute Haldwani-Nainital Ropeway",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1VYVEs2LWxDME93TFVnazV0RGhPd3VHZVk4Zjkwd3dNUkpqN2ZPNnktQjlKVi1iZUw4cVhQSDg0by01ZXZiYU01ZklaSkJxWm53QVBHaTZZeVhFRmlLWVNoRm5mTGRqd2RIZ1FuY0NtUUNxdzI1R2REM2loZlNfTHpnV05PNkJfdU5iUkwtN0c4ZjB6ZG5RYTJxS0JZNUNGYTBUaXdoVzNpZw?oc=5",
-     "source": "Indian Masterminds"
-    },
-    {
-     "title": "धामी का बड़ा ऐलान, हल्द्वानी से नैनीताल का सफर होगा 15 मिनट का; चंपावत को मिलीं 1600 करोड़ की परियोजनाएं",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXpTT3ZwWGxINnpWbTF2b0NFdDJXS3NGaXFHZDlUNFowblZCN0VoZEVvM0dNcE8yWXpOZE9mT0RtT1BLQ1Z6QWJBQ1prdXludUd4RDNkVUZYYlZqWUNnb0tMQjZ5SG94cDJEdjQtRk5ZcGpqd2RzWHh5MVZsRVczWkVSeUhfRHFJc19CMDk0d1pkU01Ba2VOd084b3RQaXN6NFRGQklBVkFMMExmWGhGbGRnM3lUeGR20gG4AUFVX3lxTE1VelNPdnBYbEg2elZtMXZvQ0V0MldLc0ZpcUdkOVQ0WjBuVkI3RWhkRW8zR01wTzJZek5kT2ZPRG1PUEtDVnpBYkFDWmt1eW51R3hEM2RVRlhiVmpZQ2dvS0xCNnlIb3hwMkR2NC1GTllwamp3ZHNYeHkxVmxFVzNaRVJ5SF9EcUlzX0IwOTR3WmRTTUFrZU53TzhvdFBpc3o0VEZCSUFWQUwwTGZYaEZsZGczeVR4ZHY?oc=5",
-     "source": "Uttaranchal Today"
     }
    ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "मुख्यमंत्री",
-     "v": "पुष्कर सिंह धामी ने विंटर कार्निवाल के शुभारम्भ में रोपवे की घोषणा की"
-    },
-    {
-     "k": "सर्वे योजना",
-     "v": "रोपवे का सर्वे सासी (विशेष सहायता योजना) के तहत किया जाएगा"
-    },
-    {
-     "k": "डीएम",
-     "v": "डीएम अंशुल सिंह ने सर्वे एवं त्वरित कार्यवाही की जानकारी दी"
-    },
-    {
-     "k": "बाईपास लक्ष्य",
-     "v": "कैंची धाम बाईपास का काम 15 जून से पहले पूरा किया जाएगा"
-    },
-    {
-     "k": "परियोजना लक्ष्य",
-     "v": "धामी ने इसे अपना ‘ड्रीम प्रोजेक्ट’ कहा और तेज़ी से कार्य करने का निर्देश दिया"
-    },
-    {
-     "k": "जाम समाधान",
-     "v": "रोपवे से नैनीताल‑हल्द्वानी मार्ग पर जाम की समस्या काफी हद तक समाप्त होगी"
-    },
-    {
-     "k": "सासी योजना",
-     "v": "सासी योजना केंद्र‑राज्य सहयोग से पूँजीगत निवेश हेतु विशेष वित्तीय सहायता प्रदान करती है",
-     "t": "g"
-    },
-    {
-     "k": "नैनीताल",
-     "v": "नैनीताल उत्तराखंड का प्रमुख हिल‑स्टेशन और पर्यटन केंद्र है",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने हल्द्वानी‑नैनीताल के बीच 15 मिनट का रोपवे योजना को प्राथमिकता में रखा, जिससे जाम‑भरे मार्ग को तेज़ी से सुधारा जाएगा।",
    "quiz": {
-    "q": "हल्द्वानी‑नैनीताल रोपवे परियोजना में अनुमानित यात्रा समय कितना बताया गया है?",
-    "a": "15 मिनट"
+    "q": "हल्द्वानी-नैनीताल रोपवे का सर्वे किस योजना के तहत होगा?",
+    "a": "सासी (पूंजीगत निवेश के लिए राज्यों को विशेष सहायता योजना)"
    },
-   "depth": "article"
-  },
-  {
-   "id": "bfdfe1431f",
-   "date": "2026-12-28",
-   "fact": "उत्ताखंड के 50 साल पुराने बांध ने राष्ट्रीय जल पुरस्कार जीता",
-   "cat": "पुरस्कार/सम्मान",
-   "imp": 3,
-   "tag": "राष्ट्रीय जल पुरस्कार",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "50 साल पुराना, फिर भी सबसे सुरक्षित: उत्तराखंड के इस बांध ने जीता राष्ट्रीय जल पुरस्कार",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVc3dnhVTWpGdzhBUF9TY1p0TTZSY3JfbDltWkJ3MHl0aEpzWUppajBFdnBJdmdvZUNWMU1vWHJraHZiaC1jaC1VTTZ1OGVtd0lMZzIyOTVCel9nOWpJUjc5U2o0U2s4d1lVLUpranpXNThkOW5TNjB1YURBSHFNVl9KWHRELUMyeDNmcWRCYWFjMGZMZHkydnFENTNobzVyN1owcU1tbWtiTUhMUXVaS2NOYWpJd1o2Qnc?oc=5",
-     "source": "Jagran"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "विशेषता",
-     "v": "देश का सबसे सुरक्षित बांध माना गया"
-    },
-    {
-     "k": "राज्य",
-     "v": "उत्तराखंड में स्थित है"
-    },
-    {
-     "k": "पुरस्कार की संस्था",
-     "v": "राष्ट्रीय जल पुरस्कार भारत सरकार के जल मंत्रालय द्वारा वार्षिक रूप से दिया जाता है",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्ताखंड के पचास साल पुराने बांध को राष्ट्रीय जल पुरस्कार मिला, जिससे इसे देश का सबसे सुरक्षित बांध माना गया।",
-   "quiz": {
-    "q": "उक्त बांध की आयु कितनी है?",
-    "a": "पचास साल"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "247cee7084",
-   "date": "2026-12-28",
-   "fact": "गौला जलागम क्षेत्र का विकास 213 करोड़ रुपये से किया जाएगा, जिससे 150 ग्राम पंचायतों को लाभ मिलेगा",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "गौला जलागम विकास",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड में 213 करोड़ से संवरेगा गौला जलागम क्षेत्र, 150 ग्राम पंचायतों को मिलेगा लाभ - uttarakhands gola catchment plan 213 cr for water rural economy",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaDVCSW1jd29OUGRyOElLUVpKSHhIOWd1dnVEdWV4UHZoU0tjTjZvVk0yZ3BTTmZwLXFzU2ZOQkZrMzllb2Q4MkM5X2F4c3NGaGc5aDJ2SWZLNUVKa20xeEhQOUdRT09RbVBYOQ?oc=5",
-     "source": "Head Topics"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "मुख्य अधिकारी",
-     "v": "जलागम मंत्री राम सिंह कैड़ा ने योजना को आगे बढ़ाया"
-    }
-   ],
-   "sum": "उत्ताखंड के गौला जलागम क्षेत्र के समग्र विकास के लिये दो सौ तेरह करोड़ रुपये आवंटित किए गए, जिससे एक सौ पचास ग्राम पंचायतों को लाभ होगा।",
-   "quiz": {
-    "q": "गौला जलागम क्षेत्र के विकास के लिये कितनी राशि निर्धारित की गई है?",
-    "a": "दो सौ तेरह करोड़ रुपये"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "9e9e977ded",
-   "date": "2026-12-28",
-   "fact": "केदारघाटी के फाटा में 1,800 मीटर की ऊँचाई पर यूरोपीय सिसकिन पक्षी पहली बार कैमरे में कैद हुआ",
-   "cat": "पर्यावरण",
-   "imp": 2,
-   "tag": "यूरोपीय सिसकिन",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड में पहली बार यूरोपीयन सिसकिन दिखा: केदारघाटी के फाटा में 1,800 मीटर की ऊंचाई पर कैमरे में कैद; वि...",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc3pmVXJuS2ZGZnZwSzhPYTBNR3BGM29hRldxNzBPTXhpTnlSWGhrNnJFWGRZck9YV0RHaUlCcDJQYkVIR2xuNWdaZV90MUpsYTJybmhZUTE0THZ1NHc2M19sR0lYNE9qbkJURkc5OGRBcXpkVGc5WUZSSndkdVYtQTdiMGV5ZndpYzZjX1hjcE41N2E0eWEyMXZSaWF5MVpmNDVFWXRQV1U5djdEV0JZVkUxVzlid3FRSzdCVlFuaThJVmFUVjFobkpkY2VIT3NpaDNQVNIB2gFBVV95cUxPeEpuY1VWWlFKXy1zWUZXNkRmc2ZwZ1kzVGN1SEtFdXktX2dXdHpWbWp4U1FLZUdOTFNEaUw3aC0yVDR3TFgzb3Y4MEZQTTVsNUMtR1hJOXJHcFRudkxFRHRIY3FjNzZxM0Q2R2Z3VW5tQktDaS11TWVfZERIQkU1U1ZKcGlmdFdnbDhfd1M0NkhtRzNLZ3R4TjhuaWlMUVNGVE9EdE9UNllpWGVLZ2FYZFFTT1VNRVNUQkhoZFMyYlZzZVBrRnlPeFpvQ3dyZDJUczdUWGxPRnU0dw?oc=5",
-     "source": "Dainik Bhaskar"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "अन्य दर्ज पक्षी",
-     "v": "ग्रेट कॉर्मोरेंट भी देखा गया"
-    },
-    {
-     "k": "केदारघाटी का दर्जा",
-     "v": "केदारघाटी, चमोली जिले में स्थित वन्यजीव अभयारण्य है",
-     "t": "g"
-    }
-   ],
-   "sum": "केदारघाटी के फाटा में 1,800 मीटर की ऊँचाई पर यूरोपीय सिसकिन पक्षी का कैमरे में पहला रिकॉर्डिंग हुआ, जिससे उत्तराखंड में इस दुर्लभ पक्षी की उपस्थिति सिद्ध हुई।",
-   "quiz": {
-    "q": "केदारघाटी के फाटा में किस ऊँचाई पर यूरोपीय सिसकिन पहली बार कैमरे में कैद हुआ?",
-    "a": "1,800 मीटर"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "73bc1b3845",
-   "date": "2026-12-28",
-   "fact": "बैन‑भुली योजना के तहत महिलाओं को 30 दिसंबर को पहली किस्त 10,000 रुपये भेजी जाएगी",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "बैनभुली पहली किस्त",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "बैनी-भूली योजना की पहली किस्त 30 दिसंबर को, मुख्यमंत्री धामी ने चंपावत में फिर दोहराया अपना ऐलान",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzhBclZkVS1RNFBhbGx3azFqZjhEY0ZQRm1ZQ1R3N2RDWXY5Rzd5RElYTGloV2JXRVBWWDVweHg2SWowNGhLTFNJUEZPVlFCaDR1Mm95X21uaXNFemhWei1WMmVQRkNkeFMxeUlLNDROeTVYY1VfZXJyb0pCSUhsVzJqTmZwNkpxQTFkZEZjdWFWekJnbkdnaFFJVFYtWmd2X1JMV0I1VHItdw?oc=5",
-     "source": "UPUKLive"
-    },
-    {
-     "title": "Dhami announces ₹10,000 first instalment for women under Uttarakhand scheme",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazZFM2ZLRVJ5c0pFUGpZOXN6Ujd3UjFGZzE1QXFsbkdhWDRTY3JhakVXT29makhrLVRVcjI1dVpiTGF2NXZKd0VxT3YtTjY1VnFBYlRWZ0RfZ3dmMTRESkEwdmVuTGNNdjc4Y0hXZ09Ga0xNdDJRT0ExZXZfc0ZicFpnRnlNN3FZbHp0U1QwQjBoZV95d0hqRUx5NXNtWXhXSDdzMUNVR2FvSkZ6LTViUDJYZ2VtMjAtblZzMkFOa0JoZHM?oc=5",
-     "source": "Livemint"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "घोषणा स्थल",
-     "v": "चंपावत"
-    },
-    {
-     "k": "योजना का उद्देश्य",
-     "v": "महिलाओं के आर्थिक सशक्तिकरण के लिये वित्तीय सहायता प्रदान करना",
-     "t": "g"
-    }
-   ],
-   "sum": "बैन‑भुली योजना के तहत उत्तराखंड सरकार ने महिलाओं को 30 दिसंबर को पहली किस्त के रूप में 10,000 रुपये भेजने का ऐलान किया, जिसे मुख्यमंत्री धामी ने चंपावत में दोहराया।",
-   "quiz": {
-    "q": "बैन‑भुली योजना के तहत महिलाओं को पहली किस्त में कितनी राशि भेजी जाएगी?",
-    "a": "10,000 रुपये"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "a1681b95aa",
-   "date": "2026-12-28",
-   "fact": "हैल्द्वानी में मुख्यमंत्री ने 51 विकास योजनाओं का लोकार्पण किया, कुल लागत 116.08 करोड़ रुपये",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "हैल्द्वानी विकास योजनाएँ",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Haldwani:-मुख्यमंत्री पुष्कर धामी ने किया 116.08 करोड़ योजनाओं का लोकार्पण एवं शिलांयास",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOek9tT0Fadmp1OG02cDFiWWtISlZES25UeVF6ZGROdC1jRDhuMXJOS3RyLXFfVzhfYjcxVU1uQU9Ha211UTB3NHlfekpJdzNQX1YtT0JVZGpVNlFtWjBQZ2dfVzE5Ql9mSHk3QXh5SVFHZV9Qc2U2aE5TRVU2cjRNQkwyd0FOMVZ3SDd3TU5WaTJqSUFjRTlGNEdzbmVCTFRFQ2h0MGFiRWRWajVsQVJ0OXF6NzQ3cG5JRE5SRlZ0UU56dGhCQWVRV3Z5VFlmSDV0YWFqNg?oc=5",
-     "source": "संवाद जान्हवी",
-     "read": "https://www.amarujala.com/uttarakhand/pithoragarh/chief-minister-dhami-inaugurated-the-winter-carnival-2026-12-27"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "शिलान्यास की संख्या",
-     "v": "39 योजनाएँ, लागत 90.04 करोड़ रुपये"
-    },
-    {
-     "k": "मुख्य मोटर मार्ग",
-     "v": "कैंचीधाम बाईपास मोटर मार्ग, लागत 21.73 करोड़ रुपये"
-    },
-    {
-     "k": "हल्द्वानी का महत्व",
-     "v": "हल्द्वानी उत्तराखंड का प्रमुख व्यापारिक शहर है",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने विंटर कार्निवाल के अवसर पर नैनीताल में 51 विकास योजनाओं का लोकार्पण व शिलान्यास किया, कुल लागत लगभग 116.08 करोड़ रुपये।",
-   "quiz": {
-    "q": "नैनीताल में मुख्यमंत्री ने कुल कितनी विकास योजनाओं का लोकार्पण व शिलान्यास किया?",
-    "a": "51"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "efbdf8dbb4",
-   "date": "2026-12-28",
-   "fact": "पिथौरागढ़ में कनालीछीना मैदान का विस्तारीकरण योजना घोषित की गई",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "कनालीछीना विस्तारीकरण",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "पिथौरागढ़ में CM धामी का बड़ा ऐलान, कनालीछीना मैदान का होगा विस्तारीकरण, विकास योजनाओं का भी किया जिक्र",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0dNNkprWWpFckt6MG5VRUcwQ0YwM1VjeWpNczR0ZExldW02NnZTaDBpUk9jWXVJZi13NkF0Q3ZmN2M0TVZwZlZrMTd5cTVpSmdxSC0zelU5UnduOFdPanhwSy1JRG4xV3dSV1g3TEVad19kSVVZa3pXS1lxVGhveTBLSWJ5VV9jdEpfRGpoSS1BOU8yTVNRTmVmVFhYcHdFTEROSFIzdDNtZGxGQmhkVUVpa0JvQ0RLZWhoeU9ubWJGMEsxSlFhaUNjal8zSkZwMmpYX2R6MnrSAd4BQVVfeXFMTWRnTEYtZFBvdWRJX2E0a0prbHVZVUxTSUFlX3hvOFJoekdWdHRROWRjYXVoZFNWSWFkdzZiTUpGRExJajJLSDJwOHRpRUF4S2drYWRJSXhxT3F1WTJUeEZOT0pYTWFqcFJuYmp6U01FVlF4RWJuSXprdW5WdFBfNko1d0VCVUxlZGR4a0daZUtlRmJaUFVsVXJoRFF3RjZzTUxmQjQtUzg0M0wxYlUzaENUV3FLRFJBNThQZ091WHJIdmR1MFFTV2lldjUydHYwdHNnS3lzZHFXUHhBX2lB?oc=5",
-     "source": "Navbharat Times"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "घोषणा करने वाला",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
-    },
-    {
-     "k": "पिथौरागढ़ का परिचय",
-     "v": "पिथौरागढ़ उत्तराखंड का एक प्रमुख पहाड़ी जिला है",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने पिथौरागढ़ में कनालीछीना मैदान के विस्तारीकरण की घोषणा की।",
-   "quiz": {
-    "q": "कनालीछीना मैदान के विस्तारीकरण की घोषणा किसने की?",
-    "a": "मुख्यमंत्री पुष्कर सिंह धामी"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "7ec07e4e7f",
-   "date": "2026-12-28",
-   "fact": "पिथौरागढ़ को हर्टिकल्चर हब के रूप में विकसित करने की योजना राज्य सरकार ने घोषित की",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "पिथौरागढ़ हर्टिकल्चर हब",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Pithoragarh to be developed as horticulture hub: Chouhan",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQel84d1VENVlQdmE0QzZtMjgyUko4Y3lJTHJocWpHZy1LZ2hubGExX3VTQU1QSm9qTVpvdXpqYWRTUFQyUS1DRGZlYnZSbDYycVdNQWs2elZtSTg3Vk1OVFBDSGM2eVF6MW4xdkdTd0R1aHkzNE9mRzYtVGRBNEpFN3FNOXBLUllDbUgtVXJOT3dNLTBTanVUUEFreXRFbURtcnFsaV9mT1NVaXBZMGZmVV9CZTdRSURITF9WT1J1bEFSOGVkOXlLOXA5ONIB0AFBVV95cUxNeE92UHUwdThnYURXa3M0S2dDZ1p0aXRJOFF5R05OdllHZTdFU3UwZ0dYaEdmZXphN3FFSTFtR2pPTnhvZE1MdllqYmstM3JOMXVhQUdNTXM4QmZ4ZG5xRTBTS2ZsclNkenlvM0F0WjVlLTBWRW1ZMGV4M29IX3FtaXdfa0JtMHNfYm1vUEcwaHRQSUU0M2w4T243ZjNKT2tyQm1tbktYeVFJQUptbzlaTTJWU0F5Q1NRRmlVenU2bnpYLWNNTUNXVks2M2hOVjBH?oc=5",
-     "source": "The Times of India"
-    }
-   ],
-   "added": "2026-12-28T18:37:03.773Z",
-   "details": [
-    {
-     "k": "घोषणा करने वाला",
-     "v": "शिवराज सिंह चौहान ने पिथौरागढ़ को हॉर्टिकल्चर हब बनाने की घोषणा की"
-    },
-    {
-     "k": "मुख्य फल",
-     "v": "पिथौरागढ़ में सेब की खेती प्रमुख है",
-     "t": "g"
-    }
-   ],
-   "sum": "राज्य सरकार ने पिथौरागढ़ को प्रमुख हॉर्टिकल्चर केंद्र बनाने की योजना की घोषणा की, जिससे स्थानीय कृषि को बढ़ावा मिलेगा।",
-   "quiz": {
-    "q": "पिथौरागढ़ को हॉर्टिकल्चर हब बनाने की घोषणा किसने की?",
-    "a": "शिवराज सिंह चौहान"
-   },
-   "depth": "headlines"
+   "model": "manual-review",
+   "added": "2026-12-28T19:30:00.000Z"
   },
   {
    "id": "mkb27dec26",
