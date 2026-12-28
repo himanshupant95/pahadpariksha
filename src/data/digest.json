@@ -11699,45 +11699,58 @@
   },
   {
    "id": "e375c049b9",
-   "date": "2026-11-13",
-   "fact": "उत्तराखंड के स्वच्छ सर्वेक्षण में काशीपुर और रुद्रपुर ने पहला स्थान प्राप्त किया।",
+   "date": "2026-11-11",
+   "fact": "स्वच्छ सर्वेक्षण 2025-26 में रुद्रपुर देश के हिमालयी शहरों की श्रेणी में पहले स्थान पर रहा और काशीपुर को उत्तराखंड का सबसे स्वच्छ शहर चुना गया।",
    "cat": "रिपोर्ट/रैंकिंग",
-   "imp": 2,
-   "tag": "स्वच्छ सर्वेक्षण",
-   "model": "editor",
+   "imp": 3,
+   "tag": "रुद्रपुर: सबसे स्वच्छ हिमालयी शहर",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड स्वच्छ सर्वेक्षण में काशीपुर और रुद्रपुर का जलवा, हासिल किया पहला स्थान",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmVLeWZaWHpPSEExNlUtTEUycFhwMnFJUTMwY0Nsd2R2WW9TdUpDaTlVV3JtMEVRN0Y2OThDM0ExZFNCSEFSbFdSUUpvWWh1MklIMzI2ZDBwbGhPRDI3WnpYOG5zei1rcVhkWmRQWkQ1NTVhMG9OR29iTTZpaVFrUmktWUJjMTJualdvX3ZCSEpDNEdrbFYtRzc1OUZpVndJNGM4ZXJobTRxTHZX0gGyAUFVX3lxTE5jREZQRnllQ2NQcmt4Yl9tVVlkUFQ1ajZSbGxOQ2t3X3RJX1d5MnZoVlRQUEFhU29KVnJORy02MXl5cGhvYm5mX3FNTWpZTk1raXBXOTl5VFRPeVozVjBuVDFVSkI2SG82TFpfeWhSN2ZLMUs4Umhqb1JXLTlxcl9zaVFMSDBXMjFnZTJFRHVGN0ZWaWZ1V2N6NC01ZUlSVTl1bEJoYzdTQ1J3bDJTR2JWZ0E?oc=5",
-     "source": "ABP News"
+     "title": "Uttarakhand's Kashipur, Rudrapur honoured at Swachh Survekshan 2025-26 awards",
+     "link": "https://www.theweek.in/wire-updates/national/2026/11/11/uttarakhand-s-kashipur-rudrapur-honoured-at-swachh-survekshan-2025-26-awards.amp.html",
+     "source": "PTI"
+    },
+    {
+     "title": "Swachh Survekshan Awards 2025-26",
+     "link": "https://ddnews.gov.in/en/president-droupadi-murmu-honours-indias-cleanest-cities-at-swachh-survekshan-awards-2025-26/",
+     "source": "DD News"
     }
    ],
    "added": "2026-11-16T12:58:45.388Z",
    "details": [
     {
-     "k": "शहर",
-     "v": "काशीपुर और रुद्रपुर"
+     "k": "हिमालयी शहरों में",
+     "v": "रुद्रपुर पहला। यह श्रेणी इसी साल पहली बार जोड़ी गई"
+    },
+    {
+     "k": "राज्य में",
+     "v": "काशीपुर पहला"
     },
     {
      "k": "ज़िला",
-     "v": "ऊधम सिंह नगर"
+     "v": "दोनों शहर ऊधम सिंह नगर में हैं"
     },
     {
-     "k": "उपलब्धि",
-     "v": "राज्य में पहला स्थान"
+     "k": "समारोह",
+     "v": "11 नवंबर 2026, विज्ञान भवन, नई दिल्ली। पुरस्कार राष्ट्रपति द्रौपदी मुर्मू ने दिए"
+    },
+    {
+     "k": "ध्यान दें",
+     "v": "आबादी वाली राष्ट्रीय रैंक अलग है: काशीपुर 30वाँ और रुद्रपुर 40वाँ"
     },
     {
      "k": "स्वच्छ सर्वेक्षण",
-     "v": "आवासन एवं शहरी कार्य मंत्रालय (MoHUA); 2016 से, स्वच्छ भारत मिशन (शहरी) के तहत",
+     "v": "आवासन और शहरी कार्य मंत्रालय (MoHUA) कराता है, 2016 से",
      "t": "g"
     }
    ],
-   "sum": "स्वच्छ सर्वेक्षण में उत्तराखंड के काशीपुर और रुद्रपुर नगर निगमों ने राज्य में पहला स्थान प्राप्त किया।",
+   "sum": "रुद्रपुर का पहला स्थान हिमालयी शहरों में है और काशीपुर का उत्तराखंड में।",
    "quiz": {
-    "q": "स्वच्छ सर्वेक्षण में राज्य में पहला स्थान पाने वाले काशीपुर और रुद्रपुर किस ज़िले में हैं?",
-    "a": "ऊधम सिंह नगर"
+    "q": "स्वच्छ सर्वेक्षण 2025-26 में हिमालयी शहरों की श्रेणी में पहला स्थान किसे मिला?",
+    "a": "रुद्रपुर"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "1a9571e32a",
@@ -15004,6 +15017,51 @@
    "quiz": {
     "q": "उत्तराखंड से फ़्रोज़न फ़्रेंच फ़्राइज़ का पहला निर्यात किस देश को हुआ?",
     "a": "इराक"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "ifi17jul26",
+   "date": "2026-07-17",
+   "fact": "नीति आयोग के पहले निवेश अनुकूलता सूचकांक (इन्वेस्टमेंट फ्रेंडलीनेस इंडेक्स) 2026 में उत्तराखंड पर्वतीय और पूर्वोत्तर राज्यों में 47.5 अंकों के साथ पहले स्थान पर रहा।",
+   "cat": "रिपोर्ट/रैंकिंग",
+   "imp": 3,
+   "tag": "निवेश अनुकूलता सूचकांक में पहला स्थान",
+   "model": "manual-backfill",
+   "refs": [
+    {
+     "title": "Investment Friendliness Index 2026",
+     "link": "https://www.niti.gov.in/sites/default/files/2026-07/Investment-Friendliness-Index.pdf",
+     "source": "नीति आयोग"
+    }
+   ],
+   "added": "2026-12-28T08:00:00.000Z",
+   "details": [
+    {
+     "k": "देश में स्थान",
+     "v": "सभी राज्यों और केंद्र शासित प्रदेशों में 11वाँ, फ्रंटरनर श्रेणी"
+    },
+    {
+     "k": "पर्वतीय और पूर्वोत्तर राज्य",
+     "v": "उत्तराखंड 47.5, असम 47.3, हिमाचल प्रदेश 46.1"
+    },
+    {
+     "k": "बड़े राज्य",
+     "v": "गुजरात पहला, महाराष्ट्र दूसरा, तमिलनाडु तीसरा"
+    },
+    {
+     "k": "ढाँचा",
+     "v": "8 स्तंभ और 84 संकेतक"
+    },
+    {
+     "k": "ध्यान दें",
+     "v": "पहला स्थान केवल पर्वतीय और पूर्वोत्तर राज्यों की श्रेणी में है, पूरे देश में नहीं"
+    }
+   ],
+   "sum": "देश में 11वाँ, पर पर्वतीय और पूर्वोत्तर राज्यों में पहला।",
+   "quiz": {
+    "q": "निवेश अनुकूलता सूचकांक 2026 में पर्वतीय और पूर्वोत्तर राज्यों में पहला स्थान किसका रहा?",
+    "a": "उत्तराखंड"
    },
    "depth": "article"
   },
@@ -18426,7 +18484,13 @@
    "imp": 3,
    "tag": "ज़ोन VI वाला भूकंप मानक वापस",
    "model": "manual-backfill",
-   "refs": [],
+   "refs": [
+    {
+     "title": "भारत का राजपत्र, 3 मार्च 2026: BIS अधिसूचना 1452",
+     "link": "https://egazette.gov.in/WriteReadData/2026/270643.pdf",
+     "source": "भारत का राजपत्र"
+    }
+   ],
    "added": "2026-12-17T10:00:00.000Z",
    "details": [
     {
