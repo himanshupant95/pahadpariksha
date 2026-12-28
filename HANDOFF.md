@@ -724,3 +724,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - `src/components/DownloadOffer.astro`: a small card slides up about a second after a free PDF download starts and shows one matching paid PDF. It never blocks the download, and closing or clicking it hides it for 7 days on that device (localStorage `pp_dlo_<item>`). Live only on `/mock-test/uksssc-group-c-mock-2027/` (mock pack); it hides when the online test starts.
 - GA4: `offer_view`, `offer_close`, and `store_click` with `placement: download_card`. `store_click` now also sends the ₹99 value for the mock pack.
 - Review after two weeks (about 11 Jan 2027) before adding it to other downloads.
+
+## 2026-12-29: Keywords for the store and the mock test hub
+- "uksssc mock test" (free, take a test) belongs to `/mock-test/`; "uksssc mock test pdf" and "uttarakhand gk pdf" belong to `/store/`. Do not aim both pages at the same keyword. Google already showed /store/ at about position 8 for "uttarakhand gk pdf".
+- New titles, descriptions, H1 and H2 on both pages, two new FAQ on the store, one on the hub, links between free tests and the paid pack, return policy in the Offer schema (matches the FAQ: no refund after download).
+- Baseline, GSC last 28 days: /store/ 7 queries, 0 clicks; "uksssc mock test in hindi" 1 impression, position 6 (/mock-test/). Check again about 26 Jan 2027. The domain move on 11 Jan 2027 will disturb positions for a while.

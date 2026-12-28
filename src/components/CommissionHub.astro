@@ -73,7 +73,7 @@ const schema = [
       </section>
 
       <div class="two">
-        <section aria-labelledby="mock"><h2 id="mock">मॉक टेस्ट</h2><ul class="ln mk">{C.mocks.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul><p><a href="/mock-test/">सभी मॉक टेस्ट</a></p></section>
+        <section aria-labelledby="mock"><h2 id="mock">{com} मॉक टेस्ट</h2><ul class="ln mk">{C.mocks.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul><p><a href="/mock-test/">{com === 'UKSSSC' ? 'सभी फ़्री UKSSSC मॉक टेस्ट' : 'सभी मॉक टेस्ट'}</a>{com === 'UKSSSC' && <> · <a href="/store/#mock">UKSSSC मॉक टेस्ट PDF</a></>}</p></section>
         <section aria-labelledby="kunji"><h2 id="kunji">{com === 'UKSSSC' ? 'उत्तर कुंजी और आवेदन' : 'उत्तर कुंजी और विश्लेषण'}</h2><ul class="ln">{C.keys.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul>
           <h2 id="taiyari">तैयारी कहाँ से शुरू करें</h2><ul class="ln">{C.start.map((l) => <li><a href={l.href}>{l.t}</a><small>{l.d}</small></li>)}</ul></section>
       </div>

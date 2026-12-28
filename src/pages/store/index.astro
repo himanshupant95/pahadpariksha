@@ -6,8 +6,9 @@ import { SITE } from '../../data/site';
 
 const { kit, pyq, combo, mock } = STORE;
 const abs = (p: string) => new URL(p, SITE.url).href;
-const title = 'Uttarakhand GK PDF: मॉक टेस्ट, PYQ बैंक और पुलिस किट';
-const description = `UKSSSC स्नातक स्तर के 10 मॉक टेस्ट (₹${mock.price}), उत्तराखंड GK के ${PYQ_BOOK.qs} हल PYQ (₹${pyq.price}), पुलिस SI-कांस्टेबल 2027 रिवीजन किट (₹${kit.price}) और कॉम्बो (₹${combo.price})। हिंदी PDF।`;
+// keywords: "uttarakhand gk pdf", "uksssc mock test pdf". The free "uksssc mock test" searches belong to /mock-test/.
+const title = `Uttarakhand GK PDF और UKSSSC Mock Test PDF: 10 टेस्ट ₹${mock.price}`;
+const description = `Uttarakhand GK PDF और UKSSSC Mock Test PDF हिंदी में: 10 मॉक टेस्ट ₹${mock.price}, ${PYQ_BOOK.qs} हल PYQ ₹${pyq.price}, पुलिस SI-कांस्टेबल किट ₹${kit.price}। व्याख्या सहित, तुरंत डाउनलोड।`;
 
 const exams = [
   { e: 'पटवारी · लेखपाल · VPDO · स्नातक स्तर 2027', s: 'UKSSSC', pick: mock, why: 'विज्ञापन 87 के पूरे पाठ्यक्रम पर 10 टेस्ट' },
@@ -17,19 +18,19 @@ const exams = [
 ];
 
 const detail = [
-  { p: mock, tag: 'UKSSSC समूह-ग स्नातक स्तर, विज्ञापन 87', pages: 149, inside: [
+  { p: mock, h: 'UKSSSC Mock Test PDF: स्नातक स्तर के 10 मॉक टेस्ट', tag: 'UKSSSC समूह-ग स्नातक स्तर, विज्ञापन 87', pages: 149, inside: [
       '100-100 प्रश्नों के 10 टेस्ट, हर टेस्ट में सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड 40',
       'कुल 1,000 प्रश्न: 800 नए और 200 पिछले वर्षों के, जिन पर परीक्षा का नाम लिखा है',
       'सुमेलन, कथन और कालक्रम वाले प्रश्न, साथ में 2026 के समसामयिक प्रश्न',
       'हर टेस्ट के अंत में उत्तर कुंजी और हर प्रश्न की व्याख्या। 10 PDF एक ZIP फ़ाइल में',
     ], not: 'ये पहाड़ परीक्षा के अभ्यास प्रश्नपत्र हैं, आयोग के प्रश्नपत्र नहीं। पुलिस SI और कांस्टेबल का पाठ्यक्रम अलग है।' },
-  { p: pyq, tag: 'सभी UKPSC / UKSSSC परीक्षाओं के लिए', pages: PYQ_BOOK.pages, inside: [
+  { p: pyq, h: `Uttarakhand GK PDF: ${PYQ_BOOK.qs} असली PYQ, हल सहित`, tag: 'सभी UKPSC / UKSSSC परीक्षाओं के लिए', pages: PYQ_BOOK.pages, inside: [
       `UKPSC के ${PYQ_BOOK.papers} असली प्रश्नपत्र (2002 से 2026) के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न`,
       'सात अध्याय: इतिहास 136, भूगोल 153, जनगणना 22, संस्कृति 81, राजव्यवस्था 75, अर्थव्यवस्था 52, सामान्य हिंदी 34',
       `${PYQ_BOOK.official} हाल के प्रश्नपत्र आयोग की अंतिम कुंजी से; पुराने प्रश्नपत्रों के उत्तर मानक स्रोतों से जाँचे हुए`,
       'हर प्रश्न पर परीक्षा का नाम, कथन और सुमेलन वाले प्रश्न पूरे रूप में, हर उत्तर की व्याख्या',
     ], not: 'केवल औपबंधिक कुंजी वाले प्रश्नपत्र और पुराने करेंट अफेयर्स प्रश्न शामिल नहीं।' },
-  { p: kit, tag: 'उत्तराखंड पुलिस SI और कांस्टेबल 2027', pages: 122, inside: [
+  { p: kit, h: 'पुलिस SI और कांस्टेबल 2027: रिवीजन किट PDF', tag: 'उत्तराखंड पुलिस SI और कांस्टेबल 2027', pages: 122, inside: [
       'उत्तराखंड GK के 5 हाई-यील्ड अध्याय: 13 ज़िले और 2 मंडल, तुलनात्मक तालिकाएँ, उत्तराखंड के "पहले", इतिहास की 29 मुख्य घटनाएँ',
       'सामान्य हिंदी के 9 पूरे अध्याय: संधि, समास, वर्तनी, वाक्य-शुद्धि, मुहावरे-लोकोक्तियाँ, कार्यालयी हिंदी आदि',
       '100-100 प्रश्नों के 2 अभ्यास सेट (60 GK + 40 हिंदी), उत्तर कुंजी और व्याख्या सहित',
@@ -38,6 +39,8 @@ const detail = [
 ];
 
 const faq = [
+  { q: 'UKSSSC Mock Test PDF में क्या मिलता है?', a: `UKSSSC समूह-ग स्नातक स्तर (विज्ञापन 87) के पाठ्यक्रम पर 100-100 प्रश्नों के 10 मॉक टेस्ट, यानी कुल 1,000 प्रश्न। हर टेस्ट के अंत में उत्तर कुंजी और हर प्रश्न की व्याख्या है। कीमत ₹${mock.price} है।` },
+  { q: 'क्या UKSSSC का फ़्री मॉक टेस्ट भी है?', a: 'हाँ। मॉक टेस्ट पेज पर UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के फ़्री टेस्ट बिना लॉगिन के मिलते हैं। समूह-ग मॉक टेस्ट 2027 की PDF भी फ़्री है। पहले उसे देकर स्तर परखिए, फिर ख़रीदिए।' },
   { q: 'PDF कैसे मिलेगी?', a: 'भुगतान सफल होते ही डाउनलोड बटन स्क्रीन पर आता है और डाउनलोड लिंक आपके ईमेल पर भी आता है। ईमेल न दिखे तो Spam या Promotions फ़ोल्डर देखिए।' },
   { q: 'भुगतान कैसे करें?', a: 'UPI, डेबिट या क्रेडिट कार्ड और नेट बैंकिंग से। भुगतान Instamojo के सुरक्षित पेज पर होता है।' },
   { q: 'क्या PYQ बैंक पुलिस परीक्षा के लिए उपयोगी है?', a: 'इसमें UKPSC के प्रश्नपत्र हैं, पुलिस भर्ती के प्रश्नपत्र नहीं। पुलिस SI और कांस्टेबल परीक्षा के उत्तराखंड GK खंड के अभ्यास के लिए यह उपयोगी है। पूरी तैयारी के लिए किट या कॉम्बो लीजिए।' },
@@ -46,6 +49,8 @@ const faq = [
   { q: 'रिफ़ंड मिलेगा?', a: 'डाउनलोड के बाद रिफ़ंड नहीं होता। फ़ाइल खुलती नहीं, खराब है या विवरण से मेल नहीं खाती, तो 7 दिन के भीतर ऑर्डर नंबर के साथ blog.hypehive@gmail.com पर लिखिए। सही फ़ाइल भेजी जाएगी या पैसे लौटाए जाएँगे।' },
 ];
 
+// matches the refund answer in the FAQ above
+const returns = { '@type': 'MerchantReturnPolicy', applicableCountry: 'IN', returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted' };
 const seller = { '@type': 'Organization', name: SITE.name, url: SITE.url };
 const schema = [
   {
@@ -53,9 +58,9 @@ const schema = [
     itemListElement: [mock, pyq, kit, combo].map((p, i) => ({
       '@type': 'ListItem', position: i + 1,
       item: {
-        '@type': 'Product', name: p.title, sku: `pp-${p.key}`, image: abs(`${p.img}-960.webp`),
+        '@type': 'Product', name: p.title, sku: `pp-${p.key}`, url: abs(p.key === 'combo' ? '/store/#pdf' : `/store/#${p.key}`), image: abs(`${p.img}-960.webp`),
         description: p.points.join('। '), brand: { '@type': 'Brand', name: SITE.name }, inLanguage: 'hi',
-        offers: { '@type': 'Offer', url: p.url, price: p.price, priceCurrency: 'INR', availability: 'https://schema.org/InStock', seller },
+        offers: { '@type': 'Offer', url: p.url, price: p.price, priceCurrency: 'INR', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', seller, hasMerchantReturnPolicy: returns },
       },
     })),
   },
@@ -65,8 +70,8 @@ const schema = [
 <Base title={title} description={description} schema={schema} image={`${pyq.img}-960.webp`}>
   <section class="st-hero">
     <p class="st-eye">पहाड़ परीक्षा PDF स्टोर</p>
-    <h1>उत्तराखंड परीक्षा PDF: <span>मॉक टेस्ट</span>, असली PYQ और पुलिस किट</h1>
-    <p class="st-lead">UKPSC और UKSSSC की हर परीक्षा में उत्तराखंड GK आता है। परीक्षा-वार सजी, हिंदी में, प्रिंट करने लायक PDF, ₹{pyq.price} से।</p>
+    <h1>Uttarakhand GK PDF और <span>UKSSSC Mock Test PDF</span>, हिंदी में</h1>
+    <p class="st-lead">UKPSC और UKSSSC की हर परीक्षा में उत्तराखंड GK आता है। 10 मॉक टेस्ट, {PYQ_BOOK.qs} असली PYQ और पुलिस SI-कांस्टेबल किट: प्रिंट करने लायक PDF, ₹{pyq.price} से।</p>
     <div class="st-cta">
       <a class="st-btn" href="#kaun-si">अपनी परीक्षा चुनिए</a>
       <a class="st-btn st-ghost" href="#pdf">सभी PDF देखिए</a>
@@ -98,7 +103,7 @@ const schema = [
       <article class={`st-card${p.key === 'combo' ? ' st-best' : ''}`}>
         {p.key === 'combo' && <span class="st-badge">सबसे फ़ायदेमंद · ₹{(p.was ?? p.price) - p.price} की बचत</span>}
         <a href={p.url} rel="noopener" target="_blank" data-store={p.key}>
-          <img src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 700px) calc(100vw - 68px), 320px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.short} PDF का कवर`} />
+          <img src={`${p.img}-480.webp`} srcset={`${p.img}-480.webp 480w, ${p.img}-640.webp 640w, ${p.img}-960.webp 960w`} sizes="(max-width: 700px) calc(100vw - 68px), 320px" width="480" height="480" loading="lazy" decoding="async" alt={`${p.title} का कवर`} />
         </a>
         <h3>{p.title}</h3>
         <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
@@ -126,9 +131,12 @@ const schema = [
 
   {detail.map((d) => (
     <section class="st-det" id={d.p.key}>
-      <h2>{d.p.short} में क्या है <small>{d.tag} · {d.pages} पेज</small></h2>
+      <h2>{d.h} <small>{d.tag} · {d.pages} पेज</small></h2>
       <ul>{d.inside.map((x) => <li>{x}</li>)}</ul>
       <p class="st-not">{d.not}</p>
+      {d.p.key === 'mock' && <p class="st-free">पहले स्तर परखिए: <a href="/mock-test/uksssc-group-c-mock-2027/">फ़्री UKSSSC समूह-ग मॉक टेस्ट 2027</a> दीजिए। बाकी <a href="/mock-test/">फ़्री UKSSSC मॉक टेस्ट</a> भी इसी साइट पर हैं।</p>}
+      {d.p.key === 'pyq' && <p class="st-free">फ़्री में शुरू करना है? <a href="/gk/uttarakhand-gk-pdf/">उत्तराखंड GK की फ़्री PDF</a> और <a href="/pyq/">पिछले प्रश्नपत्र</a> देखिए।</p>}
+      {d.p.key === 'kit' && <p class="st-free">परीक्षा की पूरी जानकारी: <a href="/exams/uttarakhand-police-si/">पुलिस SI</a> और <a href="/exams/uttarakhand-police-constable/">पुलिस कांस्टेबल</a>।</p>}
       <a class="st-btn" href={d.p.url} rel="noopener" target="_blank" data-store={d.p.key}>₹{d.p.price} में ख़रीदें</a>
     </section>
   ))}
@@ -194,6 +202,7 @@ const schema = [
   .st-det h2 { margin-top: 0; }
   .st-det h2 small { display: block; font-size: .85rem; font-weight: 600; opacity: .9; margin-top: 2px; }
   .st-det ul { padding-left: 20px; line-height: 1.6; }
+  .st-free { font-size: .95rem; } .st-det { scroll-margin-top: 110px; }
   .st-not { font-size: .88rem; opacity: .8; }
 
   .st-steps { list-style: none; counter-reset: s; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }

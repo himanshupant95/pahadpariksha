@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { MOCK_SETS } from '../../data/mock-sets';
+import { STORE } from '../../data/store';
 import BuyPdf from '../../components/BuyPdf.astro';
 import PracticeTabs from '../../components/PracticeTabs.astro';
 import { phase } from '../../lib/phase';
@@ -12,15 +13,16 @@ const lpcs: Row[] = [1, 2, 3, 4, 5, 6].map((k) => ({ href: `/exams/lower-pcs-202
 const P = { snatak: '/exams/uksssc-snatak-star-2026/', con: '/exams/uttarakhand-police-constable/', si: '/exams/uttarakhand-police-si/', lpcs: '/exams/lower-pcs-2026/' };
 const L = { id: 'lower-pcs', h: 'लोअर PCS 2026', note: 'हर टेस्ट 60 प्रश्न, 48 मिनट: उत्तराखंड खंड की इकाई 5 से 10 · RO/ARO की तैयारी में भी काम के', page: P.lpcs, rows: lpcs };
 const rest = [
-  { id: 'snatak', h: 'UKSSSC स्नातक स्तर', note: 'पटवारी, लेखपाल, ग्राम पंचायत विकास अधिकारी · परीक्षा 23 मई 2027 (संभावित)', page: P.snatak, rows: of(P.snatak) },
-  { id: 'constable', h: 'पुलिस कांस्टेबल', note: 'लिखित परीक्षा 4 अप्रैल 2027 (अनंतिम)', page: P.con, rows: of(P.con) },
-  { id: 'si', h: 'पुलिस SI', note: 'लिखित परीक्षा 18 अप्रैल 2027 (संभावित)', page: P.si, rows: of(P.si) },
+  { id: 'snatak', h: 'UKSSSC स्नातक स्तर मॉक टेस्ट', note: 'पटवारी, लेखपाल, ग्राम पंचायत विकास अधिकारी · परीक्षा 23 मई 2027 (संभावित)', page: P.snatak, rows: of(P.snatak) },
+  { id: 'constable', h: 'पुलिस कांस्टेबल मॉक टेस्ट', note: 'लिखित परीक्षा 4 अप्रैल 2027 (अनंतिम)', page: P.con, rows: of(P.con) },
+  { id: 'si', h: 'पुलिस SI मॉक टेस्ट', note: 'लिखित परीक्षा 18 अप्रैल 2027 (संभावित)', page: P.si, rows: of(P.si) },
 ];
-const gkG = { id: 'gk', h: 'उत्तराखंड सामान्य ज्ञान', note: 'हर परीक्षा के काम का', page: '/gk/', rows: MOCK_SETS.filter((m) => m.group === 'gk').map(row) };
+const gkG = { id: 'gk', h: 'उत्तराखंड GK मॉक टेस्ट', note: 'हर परीक्षा के काम का', page: '/gk/', rows: MOCK_SETS.filter((m) => m.group === 'gk').map(row) };
 const groups = phase('LPCS') === 'over' ? [...rest, L, gkG] : [L, ...rest, gkG];
 const total = groups.reduce((a, g) => a + g.rows.length, 0);
 if (total !== MOCK_SETS.length + 6) throw new Error('mock-test hub: a test in mock-sets.ts has no exam group');
 const faq = [
+  { q: 'UKSSSC का फ़्री मॉक टेस्ट कहाँ दें?', a: 'इसी पेज पर। UKSSSC समूह-ग स्नातक मॉक टेस्ट 2027 और 100-100 प्रश्नों के 3 पूरे टेस्ट हिंदी में हैं, हर टेस्ट 2 घंटे का। लॉगिन नहीं चाहिए और समूह-ग मॉक टेस्ट 2027 की PDF भी फ़्री है।' },
   { q: 'उत्तराखंड GK का फ़्री मॉक टेस्ट कहाँ दें?', a: 'इसी पेज पर। उत्तराखंड GK के 3 टेस्ट, इतिहास, भूगोल और राजव्यवस्था के 50-50 असली प्रश्नों के टेस्ट, UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के एक-एक टेस्ट, UKSSSC के 100-100 प्रश्नों वाले 4 पूरे टेस्ट, पुलिस SI 2025, पुलिस कांस्टेबल 2025 और 2022 तथा पटवारी/लेखपाल 2022 के असली पेपर और लोअर PCS 2026 के 6 टेस्ट उपलब्ध हैं। किसी में लॉगिन नहीं चाहिए।' },
   { q: 'क्या टेस्ट में ऋणात्मक अंकन है?', a: 'हाँ। हर सही उत्तर पर 1 अंक और हर गलत उत्तर पर ¼ अंक की कटौती, जैसा UKSSSC और UKPSC की परीक्षाओं में होता है।' },
   { q: 'क्या उत्तर की व्याख्या मिलती है?', a: 'हाँ। टेस्ट जमा करते ही कुल अंक, विषयवार प्रदर्शन और हर प्रश्न की व्याख्या अध्याय के लिंक के साथ मिलती है।' },
@@ -32,12 +34,12 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title="उत्तराखंड GK मॉक टेस्ट फ़्री (हिंदी): UKSSSC, UKPSC, पुलिस" description="Uttarakhand GK Mock Test Free in Hindi: UKSSSC स्नातक स्तर, पुलिस कांस्टेबल, SI और लोअर PCS के मॉक टेस्ट, टाइमर, ¼ ऋणात्मक अंक और पूरी व्याख्या के साथ।" schema={schema}>
+<Base title="UKSSSC Mock Test Free in Hindi 2027: उत्तराखंड GK, पुलिस" description="UKSSSC Mock Test Free in Hindi: स्नातक स्तर, पटवारी, पुलिस कांस्टेबल, SI और उत्तराखंड GK के फ़्री मॉक टेस्ट। टाइमर, ¼ ऋणात्मक अंक, पूरी व्याख्या, बिना लॉगिन।" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › मॉक टेस्ट</nav>
   <header class="mh">
-    <h1>उत्तराखंड मॉक टेस्ट: GK, UKSSSC, UKPSC और पुलिस</h1>
+    <h1>UKSSSC मॉक टेस्ट फ़्री: उत्तराखंड GK, पुलिस और लोअर PCS</h1>
     <p>{total} फ़्री टेस्ट, हिंदी में। घड़ी चलती है, गलत उत्तर पर ¼ अंक कटता है और अंत में हर प्रश्न की व्याख्या मिलती है।</p>
-    <nav class="mj" aria-label="परीक्षा चुनिए">{groups.map((g) => <a href={`#${g.id}`}>{g.h} <small>{g.rows.length}</small></a>)}</nav>
+    <nav class="mj" aria-label="परीक्षा चुनिए">{groups.map((g) => <a href={`#${g.id}`}>{g.h.replace(' मॉक टेस्ट', '')} <small>{g.rows.length}</small></a>)}</nav>
   </header>
   <PracticeTabs on="mock" />
   {groups.map((g) => (
@@ -47,7 +49,7 @@ const schema = [
       {g.id === 'lower-pcs' ? <div class="m6">{g.rows.map((r, i) => <a href={r.href}>टेस्ट {i + 1}</a>)}</div> : <ul class="ml">
         {g.rows.map((r) => <li><a href={r.href}><span class="mt1"><strong>{r.t}</strong>{r.real && <em>असली पेपर</em>}{r.isNew && <em class="nw">नया</em>}</span><span class="ms">{r.s}</span><small>{r.d}</small></a></li>)}
       </ul>}
-      {g.id === 'snatak' && <BuyPdf items={['mock']} head="स्नातक स्तर के 10 और मॉक टेस्ट, PDF में" note="पहले ऊपर का फ़्री मॉक टेस्ट 2027 दीजिए। स्तर ठीक लगे, तभी ख़रीदिए।" />}
+      {g.id === 'snatak' && <BuyPdf items={['mock']} head={`10 और मॉक टेस्ट PDF, ₹${STORE.mock.price}`} note="पहले ऊपर का फ़्री मॉक टेस्ट 2027 दीजिए। स्तर ठीक लगे, तभी ख़रीदिए।" />}
     </section>
   ))}
   <h2 id="aur">और अभ्यास</h2>
