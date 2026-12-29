@@ -2336,6 +2336,422 @@
  ],
  "points": [
   {
+   "id": "756e9d1206",
+   "date": "2026-12-29",
+   "cat": "पर्यावरण",
+   "imp": 3,
+   "tag": "राष्ट्रपति उद्यान, देहरादून",
+   "fact": "राष्ट्रपति द्रौपदी मुर्मू ने 29 दिसंबर 2026 को देहरादून में लगभग 132 एकड़ में फैले राष्ट्रपति उद्यान का उद्घाटन किया। यह 1 जनवरी 2027 से आम लोगों के लिए खुलेगा।",
+   "details": [
+    {
+     "k": "शिलान्यास",
+     "v": "20 जून 2025, राष्ट्रपति मुर्मू ने ही किया था"
+    },
+    {
+     "k": "प्रवेश शुल्क",
+     "v": "₹20 प्रति व्यक्ति"
+    },
+    {
+     "k": "समय",
+     "v": "सर्दियों में सुबह 6 से रात 8 बजे, गर्मियों में सुबह 5 से रात 9 बजे"
+    },
+    {
+     "k": "खास बातें",
+     "v": "जीवन यात्रा के दर्शन पर बने 9 थीम गार्डन, मियावाकी वन, बटरफ्लाई पार्क, 60 मीटर लंबी जलधारा और 700 लोगों का एम्फीथिएटर"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "स्थानीय प्रजातियों का संरक्षण और शहर के बीच हरित क्षेत्र"
+    }
+   ],
+   "refs": [
+    {
+     "title": "President of India inaugurates Rashtrapati Udyan at Dehradun",
+     "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356595",
+     "source": "PIB (राष्ट्रपति सचिवालय)"
+    }
+   ],
+   "quiz": {
+    "q": "दिसंबर 2026 में देहरादून में खुले राष्ट्रपति उद्यान का क्षेत्रफल लगभग कितना है?",
+    "a": "132 एकड़"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "neeti29dec26",
+   "date": "2026-12-29",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "कैबिनेट: तीन नई नीतियाँ 2026",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को जैव ऊर्जा नीति 2026, फार्म फेंसिंग नीति 2026 और बद्री-ई-किसान नीति 2026 को मंज़ूरी दी।",
+   "details": [
+    {
+     "k": "जैव ऊर्जा नीति",
+     "v": "जैव-भार और कचरे से ऊर्जा, तथा संपीडित जैव गैस (CBG) के उत्पादन को बढ़ावा"
+    },
+    {
+     "k": "फार्म फेंसिंग नीति",
+     "v": "जंगली जानवरों और निराश्रित पशुओं से फसल बचाने के लिए खेतों की घेरबाड़"
+    },
+    {
+     "k": "बद्री-ई-किसान नीति",
+     "v": "कृषि विभाग की योजनाएँ और सेवाएँ एक साझा डिजिटल मंच पर"
+    },
+    {
+     "k": "बैठक",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी की अध्यक्षता में, कुल 27 प्रस्ताव"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Proposals on employee welfare, governance cleared by Uttarakhand Cabinet",
+     "link": "https://www.hindustantimes.com/cities/dehradun-news/proposals-on-employee-welfare-governance-cleared-by-uttarakhand-cabinet-101798571873034.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "U'khand cabinet approves minimum pay scale, DA for UPNL workers",
+     "link": "https://timesofindia.indiatimes.com/city/dehradun/ukhand-cabinet-approves-minimum-pay-scale-da-for-upnl-workers/articleshow/137147300.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट: कर्मचारियों और किसानों का राहत, खेल समेत तीन नीतियों को हरी झंडी, पढ़ें अन्य फैसले",
+     "link": "https://www.amarujala.com/amp/dehradun/uttarakhand-cabinet-meeting-held-today-several-proposals-approved-by-cm-dhami-2026-12-29",
+     "source": "Amar Ujala"
+    }
+   ],
+   "quiz": {
+    "q": "उत्तराखंड की बद्री-ई-किसान नीति 2026 का संबंध किससे है?",
+    "a": "कृषि योजनाओं और सेवाओं को एक डिजिटल मंच पर लाने से"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "ganna29dec26",
+   "date": "2026-12-29",
+   "cat": "अर्थव्यवस्था",
+   "imp": 3,
+   "tag": "गन्ना मूल्य 2026-27",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को पेराई सत्र 2026-27 के लिए गन्ने का राज्य परामर्शित मूल्य (SAP) तय किया: अगेती प्रजाति ₹455 और सामान्य प्रजाति ₹435 प्रति क्विंटल।",
+   "details": [
+    {
+     "k": "बढ़ोतरी",
+     "v": "₹50 प्रति क्विंटल तक"
+    },
+    {
+     "k": "परिवहन कटौती",
+     "v": "बाहरी क्रय केंद्र से मिल तक ₹12 प्रति क्विंटल, पहले जितनी ही"
+    },
+    {
+     "k": "गन्ना विकास अंशदान",
+     "v": "₹5.50 प्रति क्विंटल, कोई बदलाव नहीं"
+    },
+    {
+     "k": "SAP और FRP में अंतर",
+     "v": "SAP राज्य सरकार तय करती है, जबकि FRP (उचित एवं लाभकारी मूल्य) केंद्र सरकार",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Proposals on employee welfare, governance cleared by Uttarakhand Cabinet",
+     "link": "https://www.hindustantimes.com/cities/dehradun-news/proposals-on-employee-welfare-governance-cleared-by-uttarakhand-cabinet-101798571873034.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "U'khand cabinet approves minimum pay scale, DA for UPNL workers",
+     "link": "https://timesofindia.indiatimes.com/city/dehradun/ukhand-cabinet-approves-minimum-pay-scale-da-for-upnl-workers/articleshow/137147300.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट: कर्मचारियों और किसानों का राहत, खेल समेत तीन नीतियों को हरी झंडी, पढ़ें अन्य फैसले",
+     "link": "https://www.amarujala.com/amp/dehradun/uttarakhand-cabinet-meeting-held-today-several-proposals-approved-by-cm-dhami-2026-12-29",
+     "source": "Amar Ujala"
+    }
+   ],
+   "quiz": {
+    "q": "पेराई सत्र 2026-27 के लिए उत्तराखंड में अगेती गन्ने का राज्य परामर्शित मूल्य कितना है?",
+    "a": "₹455 प्रति क्विंटल"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "s4c29dec26",
+   "date": "2026-12-29",
+   "cat": "प्रशासन",
+   "imp": 3,
+   "tag": "साइबर अपराध समन्वय केंद्र (S4C)",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को राज्य साइबर अपराध समन्वय केंद्र (S4C) के गठन और उसके लिए 62 पदों को मंज़ूरी दी।",
+   "details": [
+    {
+     "k": "पद",
+     "v": "50 नियमित और 12 आउटसोर्स साइबर विशेषज्ञ"
+    },
+    {
+     "k": "नशे के विरुद्ध",
+     "v": "एंटी नारकोटिक्स टास्क फ़ोर्स निदेशालय के लिए 28 पद"
+    },
+    {
+     "k": "नारकोटिक्स पुलिस स्टेशन",
+     "v": "रुद्रपुर (ऊधम सिंह नगर), 20 नियमित पद"
+    },
+    {
+     "k": "राष्ट्रीय स्तर पर",
+     "v": "I4C (भारतीय साइबर अपराध समन्वय केंद्र) केंद्रीय गृह मंत्रालय के अधीन है",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Proposals on employee welfare, governance cleared by Uttarakhand Cabinet",
+     "link": "https://www.hindustantimes.com/cities/dehradun-news/proposals-on-employee-welfare-governance-cleared-by-uttarakhand-cabinet-101798571873034.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "U'khand cabinet approves minimum pay scale, DA for UPNL workers",
+     "link": "https://timesofindia.indiatimes.com/city/dehradun/ukhand-cabinet-approves-minimum-pay-scale-da-for-upnl-workers/articleshow/137147300.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट: कर्मचारियों और किसानों का राहत, खेल समेत तीन नीतियों को हरी झंडी, पढ़ें अन्य फैसले",
+     "link": "https://www.amarujala.com/amp/dehradun/uttarakhand-cabinet-meeting-held-today-several-proposals-approved-by-cm-dhami-2026-12-29",
+     "source": "Amar Ujala"
+    }
+   ],
+   "quiz": {
+    "q": "दिसंबर 2026 की कैबिनेट ने नारकोटिक्स पुलिस स्टेशन के पद किस शहर के लिए मंज़ूर किए?",
+    "a": "रुद्रपुर (ऊधम सिंह नगर)"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "upnl29dec26",
+   "date": "2026-12-29",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "उपनल और नियमितीकरण",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को उपनल कर्मियों को पद के वेतनमान का न्यूनतम और महंगाई भत्ता चरणबद्ध रूप से देने का निर्णय लिया।",
+   "details": [
+    {
+     "k": "पहला चरण",
+     "v": "12 नवंबर 2018 तक नियोजित कर्मी, तत्काल प्रभाव से"
+    },
+    {
+     "k": "दूसरा चरण",
+     "v": "13 नवंबर 2018 से 15 अक्टूबर 2024 तक नियोजित कर्मी, 1 अप्रैल 2027 से"
+    },
+    {
+     "k": "नियमितीकरण",
+     "v": "31 मार्च 2026 तक 10 साल की सेवा पूरी करने वाले दैनिक वेतन, संविदा और तदर्थ जैसे कर्मी दायरे में आएँगे"
+    },
+    {
+     "k": "उपनल",
+     "v": "उत्तराखंड पूर्व सैनिक कल्याण निगम लिमिटेड",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Proposals on employee welfare, governance cleared by Uttarakhand Cabinet",
+     "link": "https://www.hindustantimes.com/cities/dehradun-news/proposals-on-employee-welfare-governance-cleared-by-uttarakhand-cabinet-101798571873034.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "U'khand cabinet approves minimum pay scale, DA for UPNL workers",
+     "link": "https://timesofindia.indiatimes.com/city/dehradun/ukhand-cabinet-approves-minimum-pay-scale-da-for-upnl-workers/articleshow/137147300.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "उत्तराखंड में 10 साल की सेवा पूरी करने वाले कर्मचारी होंगे नियमित, 31 मार्च 2026 होगी कट ऑफ डेट",
+     "link": "https://www.etvbharat.com/hi/state/uttarakhand-cabinet-decides-to-regularize-employees-who-have-completed-10-years-of-service-uts26122908068",
+     "source": "ETV Bharat"
+    }
+   ],
+   "quiz": {
+    "q": "उपनल का पूरा नाम क्या है?",
+    "a": "उत्तराखंड पूर्व सैनिक कल्याण निगम लिमिटेड"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "nyayik29dec26",
+   "date": "2026-12-29",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "न्यायिक सेवा और UCC नियमावली",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को न्यायिक सेवा और उच्चतर न्यायिक सेवा की संशोधन नियमावली 2026 तथा समान नागरिक संहिता (द्वितीय संशोधन) नियमावली 2026 को मंज़ूरी दी।",
+   "details": [
+    {
+     "k": "न्यायिक सेवा में भर्ती",
+     "v": "कम से कम 1 वर्ष की वकालत और 5 मामलों में पेश होने का प्रमाण ज़रूरी"
+    },
+    {
+     "k": "चयन के बाद",
+     "v": "1 वर्ष का न्यायिक अकादमी प्रशिक्षण, फिर विधि क्लर्कशिप"
+    },
+    {
+     "k": "उच्चतर न्यायिक सेवा का कोटा",
+     "v": "पदोन्नति 65% से घटकर 50%, सीमित प्रतियोगी परीक्षा 10% से बढ़कर 25%, अधिवक्ता 25%"
+    },
+    {
+     "k": "UCC नियमावली क्यों बदली",
+     "v": "वसीयत जैसे इच्छापत्रीय कथनों के पंजीकरण में आ रही दिक्कतें दूर करने के लिए"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड कैबिनेट: कर्मचारियों और किसानों का राहत, खेल समेत तीन नीतियों को हरी झंडी, पढ़ें अन्य फैसले",
+     "link": "https://www.amarujala.com/amp/dehradun/uttarakhand-cabinet-meeting-held-today-several-proposals-approved-by-cm-dhami-2026-12-29",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "Proposals on employee welfare, governance cleared by Uttarakhand Cabinet",
+     "link": "https://www.hindustantimes.com/cities/dehradun-news/proposals-on-employee-welfare-governance-cleared-by-uttarakhand-cabinet-101798571873034.html",
+     "source": "Hindustan Times"
+    }
+   ],
+   "quiz": {
+    "q": "दिसंबर 2026 के संशोधन के अनुसार उत्तराखंड न्यायिक सेवा में भर्ती के लिए न्यूनतम कितने वर्ष की वकालत ज़रूरी है?",
+    "a": "1 वर्ष"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "sheet29dec26",
+   "date": "2026-12-29",
+   "cat": "पर्यटन/पर्यावरण",
+   "imp": 2,
+   "tag": "शीतकालीन पर्यटन: मुनस्यारी, मिलम, मुखबा",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को मुनस्यारी, मिलम और मुखबा में शीतकालीन पर्यटन के विकास की योजना बनाने के लिए INI डिजाइन स्टूडियो की सेवाएँ लेने को मंज़ूरी दी।",
+   "details": [
+    {
+     "k": "जिले",
+     "v": "मुनस्यारी और मिलम पिथौरागढ़ में, मुखबा उत्तरकाशी में"
+    },
+    {
+     "k": "योजना",
+     "v": "डेस्टिनेशन डेवलपमेंट प्लान"
+    },
+    {
+     "k": "मुखबा",
+     "v": "माँ गंगा का शीतकालीन प्रवास। गंगोत्री के कपाट बंद होने पर डोली यहीं आती है",
+     "t": "g"
+    },
+    {
+     "k": "मिलम",
+     "v": "जोहार घाटी का गाँव। मिलम हिमनद से गोरी गंगा निकलती है",
+     "t": "g"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Proposals on employee welfare, governance cleared by Uttarakhand Cabinet",
+     "link": "https://www.hindustantimes.com/cities/dehradun-news/proposals-on-employee-welfare-governance-cleared-by-uttarakhand-cabinet-101798571873034.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "U'khand cabinet approves minimum pay scale, DA for UPNL workers",
+     "link": "https://timesofindia.indiatimes.com/city/dehradun/ukhand-cabinet-approves-minimum-pay-scale-da-for-upnl-workers/articleshow/137147300.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "उत्तराखंड कैबिनेट: कर्मचारियों और किसानों का राहत, खेल समेत तीन नीतियों को हरी झंडी, पढ़ें अन्य फैसले",
+     "link": "https://www.amarujala.com/amp/dehradun/uttarakhand-cabinet-meeting-held-today-several-proposals-approved-by-cm-dhami-2026-12-29",
+     "source": "Amar Ujala"
+    }
+   ],
+   "quiz": {
+    "q": "गंगोत्री धाम का शीतकालीन प्रवास मुखबा किस जिले में है?",
+    "a": "उत्तरकाशी"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "akhada29dec26",
+   "date": "2026-12-29",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "कुंभ 2027: अखाड़ों को सहायता",
+   "fact": "मुख्यमंत्री धामी ने 29 दिसंबर 2026 को हरिद्वार कुंभ मेला 2027 के लिए सभी 13 प्रमुख अखाड़ों को ₹1-1 करोड़ देने की घोषणा की।",
+   "details": [
+    {
+     "k": "किसलिए",
+     "v": "अखाड़ों से जुड़ी व्यवस्थाओं और सुविधाओं के लिए"
+    },
+    {
+     "k": "खाद्यान्न",
+     "v": "केंद्र से मिलने वाले खाद्यान्न की कीमत का 60% राज्य सरकार देगी"
+    },
+    {
+     "k": "बैठक",
+     "v": "हरिद्वार के सीसीआर सभागार में। खराब मौसम के कारण मुख्यमंत्री वर्चुअल जुड़े"
+    }
+   ],
+   "refs": [
+    {
+     "title": "कुंभ 2027: सीएम धामी ने संतों के साथ की बैठक, सभी 13 प्रमुख अखाड़ों को एक-एक करोड़ रुपये देगी राज्य सरकार",
+     "link": "https://www.amarujala.com/uttarakhand/haridwar/haridwar-kumbh-2027-cm-dhami-holds-meeting-state-government-will-give-1-crore-each-to-all-13-akharas-2026-12-29",
+     "source": "Amar Ujala"
+    },
+    {
+     "title": "हरिद्वार अर्धकुंभ 2027: उत्तराखंड सरकार का बड़ा फैसला, 13 अखाड़ों को मिलेगी एक-एक करोड़ की सहायता",
+     "link": "https://www.jagran.com/uttarakhand/haridwar-uttarakhand-grants-1-cr-to-13-akharas-for-ardhkumbh-2027-40485134.html",
+     "source": "Jagran"
+    }
+   ],
+   "quiz": {
+    "q": "हरिद्वार कुंभ 2027 के लिए राज्य सरकार ने कितने प्रमुख अखाड़ों को ₹1-1 करोड़ देने की घोषणा की?",
+    "a": "13"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "teer29dec26",
+   "date": "2026-12-29",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "अंडर-15 तीरंदाजी: पहला राष्ट्रीय पदक",
+   "fact": "उत्तराखंड की कंपाउंड बालिका टीम ने विजयवाड़ा (आंध्र प्रदेश) में 16वीं NTPC अंडर-15 राष्ट्रीय तीरंदाजी प्रतियोगिता में रजत पदक जीता। इस वर्ग में यह राज्य का पहला राष्ट्रीय पदक है।",
+   "details": [
+    {
+     "k": "टीम",
+     "v": "इशिता सिंह (देहरादून), धारा बिष्ट (अल्मोड़ा), मनस्वी (पौड़ी) और देवासी (ऋषिकेश)"
+    },
+    {
+     "k": "फाइनल",
+     "v": "तमिलनाडु से 7 अंकों से हार"
+    },
+    {
+     "k": "मुख्य कोच",
+     "v": "रमेश प्रसाद"
+    },
+    {
+     "k": "तारीख",
+     "v": "खबर 29 दिसंबर 2026 को आई"
+    }
+   ],
+   "refs": [
+    {
+     "title": "उत्तराखंड की बेटियों ने तीरंदाजी में रचा इतिहास, आंध्र प्रदेश के विजयवाड़ा में अंडर-15 में जीता राष्ट्रीय पदक",
+     "link": "https://www.jagran.com/uttarakhand/dehradun-city-uttarakhand-girls-win-silver-in-u15-national-archery-40485036.html",
+     "source": "Jagran"
+    }
+   ],
+   "quiz": {
+    "q": "16वीं NTPC अंडर-15 राष्ट्रीय तीरंदाजी प्रतियोगिता में उत्तराखंड की कंपाउंड बालिका टीम ने कौन-सा पदक जीता?",
+    "a": "रजत पदक"
+   },
+   "model": "manual-review",
+   "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
    "id": "bfdfe1431f",
    "date": "2026-12-28",
    "cat": "पुरस्कार/सम्मान",
@@ -2597,52 +3013,6 @@
    },
    "model": "manual-review",
    "added": "2026-12-28T19:30:00.000Z"
-  },
-  {
-   "id": "756e9d1206",
-   "date": "2026-12-28",
-   "fact": "राष्ट्रपति द्रौपदी मुर्मू ने देहरादून के राष्ट्रपति उद्यान का लोकार्पण किया।",
-   "cat": "पर्यावरण",
-   "imp": 2,
-   "tag": "राष्ट्रपति उद्यान",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड: आम जनता के लिए खुलेंगे देहरादून के 'राष्ट्रपति उद्यान' के द्वार, आज राष्ट्रपति द्रौपदी मुर्मू करेंगी लोकार्पण",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0RqZXFpTk4xSTQ5VVFJSW9wSUlhOFRMRFBaMTVfU3VHVzJYRE9FLVFJSXVvVVdtUGR2dUluaER2cUhqd2RMMjVBdlV0SU5VNllxVS1JWVBYLWdqRDRzOUp3TGtOekM0ZEJHYnlsSHkwa2tIMlo1QTRhQ3V5d3NROG1aai1ZV1FZc1g0Zm5SQUk2VFBtb0FZcUpHdm9JYzVFZUsyS3VfLThrOUVkOXg2djEzbXhadWZUSjdVd2VQdzY2SEpINnpLMXVQeTRsM2s3Z1A1aUJNUXJHTW9JSU04d3k2VFYyQkY30gHuAUFVX3lxTFAwVmNpR3lJb1ZTLUpTc2hrRW1qNDlNSllQNFk1YXlEZUtfVDZVNXRkeWNfODlwSTJrWkhqYk9keTZxTXc1WjIzUW5zampkWW1fNlNORG9YalV4clIwbHJSNXRVcWYwMy1RaGpWekxVN2NLUmdyOWt3TExibFlUUERDc09nXzMtRUxVc1FhQ1VXWjVxWGlmS2l2LWNHb1FYcDItTkQxTy1fQ3ZaSTNxQkJESV9OODVvRGNWZHEwdzgyY01HSlRKYjNuM0VJbGs4aS1wQm50OGdVZUd5S0Q5WUgxaklZYkhISGtwaVY4Z3c?oc=5",
-     "source": "ETV Bharat"
-    }
-   ],
-   "added": "2026-12-29T18:36:15.596Z",
-   "details": [
-    {
-     "k": "स्थान",
-     "v": "राजपुर रोड, देहरादून"
-    },
-    {
-     "k": "क्षेत्रफल",
-     "v": "132 एकड़"
-    },
-    {
-     "k": "प्रवेश शुल्क",
-     "v": "20 रुपये"
-    },
-    {
-     "k": "राष्ट्रपति",
-     "v": "द्रौपदी मुर्मू भारत की 15वीं राष्ट्रपति हैं",
-     "t": "g"
-    },
-    {
-     "k": "राष्ट्रपति निकेतन",
-     "v": "देहरादून में राष्ट्रपति निकेतन एक आधिकारिक आवासीय परिसर है",
-     "t": "g"
-    }
-   ],
-   "quiz": {
-    "q": "राष्ट्रपति उद्यान का क्षेत्रफल कितना है?",
-    "a": "132 एकड़"
-   },
-   "depth": "headlines"
   },
   {
    "id": "mkb27dec26",
