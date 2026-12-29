@@ -730,3 +730,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - New titles, descriptions, H1 and H2 on both pages, two new FAQ on the store, one on the hub, links between free tests and the paid pack, return policy in the Offer schema (matches the FAQ: no refund after download).
 - Baseline, GSC last 28 days: /store/ 7 queries, 0 clicks; "uksssc mock test in hindi" 1 impression, position 6 (/mock-test/). Check again about 26 Jan 2027. The domain move on 11 Jan 2027 will disturb positions for a while.
 - /store/ comparison table: class `keep` stops Base.astro from stacking it on phones. Keep every cell to one short value (`compare` in the page) so all four PDFs fit at 320px. Prices and buy buttons are its last row.
+
+## 2026-12-29: UKPSC and UKSSSC check
+- UKPSC (built-in browser on the owner's PC, all candidate-corner sections and the calendar): one new notice, Lower PCS 2026 stage 1 objections on question structure (28 Dec). Series A paper goes online 30 Dec, free objections till 5 Jan 2027 23:59, key comes in stage 2 with a separate notice. Added to notices.json (lss26obj2812), calendar.ts, the Lower PCS page (steps + FAQ) and its answer-key page. TODO after 30 Dec: compare the official series A paper with our Set C text.
+- UKSSSC homepage: nothing new since 24 Dec.
+- Firecrawl with location IN opens the psc.uk.gov.in homepage (announcement titles and dates), but its inner pages and PDFs fail. In the built-in browser, open the homepage, then `fetch('/candidate-corner/answerkey')` from the page gives the full table with PDF links.

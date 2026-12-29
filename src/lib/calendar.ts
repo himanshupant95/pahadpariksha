@@ -46,6 +46,8 @@ const MANUAL: (CalEvent & { advt?: string })[] = [
   { id: 'ukpsc-lpcs-admit', date: '2026-12-19', title: 'लोअर PCS 2026: प्रवेश पत्र डाउनलोड शुरू', kind: 'other', source: 'UKPSC', href: '/exams/lower-pcs-2026/', official: 'https://psc.uk.gov.in/public/uploads/admitcard/1645744262.pdf' },
   { id: 'uksssc-78-objection', date: '2026-12-23', end: '2026-12-27', title: 'HC कनिष्ठ सहायक 2026: औपबंधिक उत्तर कुंजी पर आपत्ति (27 दिसंबर शाम 5 बजे तक)', kind: 'other', source: 'UKSSSC', href: '/answer-key/uksssc-junior-assistant-answer-key-2026/', official: 'https://sssc.uk.gov.in/' },
   { id: 'ukpsc-upcs26-objection', date: '2026-12-23', end: '2026-12-29', title: 'अपर PCS 2026 प्रारंभिक: औपबंधिक उत्तर कुंजी पर आपत्ति', kind: 'other', source: 'UKPSC', href: '/exams/upper-pcs-2026-prelims-analysis/', official: 'https://psc.uk.gov.in/public/uploads/answerkey/1119934112.pdf' },
+  // Notice of 28 Dec 2026, read as PDF on 29 Dec: series A paper online on 30 Dec, free objections till 5 Jan 23:59
+  { id: 'ukpsc-lpcs26-objection', date: '2026-12-30', end: '2027-01-05', title: 'लोअर PCS 2026 प्रारंभिक: प्रश्नों और विकल्पों की संरचना पर ऑनलाइन आपत्ति (बिना शुल्क)', kind: 'other', source: 'UKPSC', href: '/exams/lower-pcs-2026/#aage', official: 'https://psc.uk.gov.in/public/uploads/answerkey/485463271.pdf' },
   { id: 'ukpsc-lpcs-corr', date: '2026-12-03', end: '2026-12-12', title: 'लोअर PCS 2026: आवेदन में सुधार (एक बार)', kind: 'correction', source: 'UKPSC', href: '/exams/lower-pcs-2026/' },
 ];
 

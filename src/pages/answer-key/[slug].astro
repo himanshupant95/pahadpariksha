@@ -47,6 +47,7 @@ const schema = [
   {e.key && e.keyStatus === 'expected' && <p class="ak-warn"><b>ध्यान दीजिए:</b> यह आयोग की नहीं, हमारी शोध-आधारित संभावित उत्तर कुंजी है। आयोग की अनंतिम कुंजी आते ही यहाँ वही लगेगी, तब अंक बदल सकते हैं।</p>}
   {e.keyUrl && e.keyStatus !== 'expected' && <p class="muted">आयोग की {e.keyStatus === 'final' ? 'अंतिम' : 'अनंतिम'} उत्तर कुंजी: <a href={e.keyUrl} rel="noopener" target="_blank">आधिकारिक PDF</a></p>}
 
+  {lp && new Date().toISOString().slice(0, 10) <= '2027-01-05' && <p class="ak-warn"><b>आपत्ति का मौका:</b> प्रश्नों और विकल्पों की बनावट पर 5 जनवरी 2027 तक ऑनलाइन आपत्ति दे सकते हैं, बिना शुल्क। <a href="/exams/lower-pcs-2026/#aage">पूरी जानकारी</a></p>}
   {lp && <LpcsPaper part="top" />}
   {lp && <TgExamCta />}
 
