@@ -39,20 +39,6 @@
   "a8759db26023",
   "c5faf654bb18",
   "d55629165bdb",
-  "0f9c0eff40de",
-  "e6912a1908df",
-  "6951d083ae17",
-  "b39a7f84d49c",
-  "c77e20e70bfe",
-  "759f9f9919c3",
-  "a3669c46c959",
-  "5e29c48dd726",
-  "3d17058f638d",
-  "f8ce2ffeccd1",
-  "d40aed0c4170",
-  "6973a179eac4",
-  "783ea47bcd15",
-  "0c63aab59749",
   "4f3902a6fe06",
   "3f598ef7728f",
   "2923af5141f9",
@@ -2280,7 +2266,73 @@
   "e8bc55e5fdbc",
   "9d2e67f807db",
   "35a5f701e16c",
-  "b80d4481e210"
+  "b80d4481e210",
+  "4129be05333f",
+  "906234f5066b",
+  "2c11efb71761",
+  "70ad6c5877f7",
+  "66fb101cf459",
+  "f8a68a8cb2ea",
+  "41da9f2d9402",
+  "277989e43ed7",
+  "2f6ba49b874c",
+  "510d118d371c",
+  "2152281e40d5",
+  "e4be13eb8f87",
+  "3960de39a4af",
+  "338feb9ec8d9",
+  "8cf05246be1a",
+  "e61d1e8bae3b",
+  "f638432b9052",
+  "48c8d2d3c428",
+  "c7a92e6dd14f",
+  "3eae3a3d5169",
+  "fff644bfd4fb",
+  "23ccb0674912",
+  "587eddbcc122",
+  "7844a9cd0f36",
+  "2a41cbf247d6",
+  "fad0f70a1508",
+  "fd82b1b067cf",
+  "665d746a488e",
+  "5684901918cf",
+  "9dbee837ce00",
+  "601f7133b284",
+  "77346e3a9800",
+  "5856d8447604",
+  "063b79c9f723",
+  "71971cf3c153",
+  "bee99b2c72d3",
+  "98b3886c3d11",
+  "a5949681fcd1",
+  "97587fd2e561",
+  "5e7b5278ef33",
+  "a21b9b1627d5",
+  "80fd4168cc48",
+  "79f88cb19f92",
+  "efb10525714d",
+  "ad101ccb50f5",
+  "28b5bbedb905",
+  "f2d5de85723c",
+  "18696d850dd0",
+  "0f40647b9e30",
+  "483b5e18b7c3",
+  "29911dd09b92",
+  "91b7c2e28d7f",
+  "f5d365cf04ee",
+  "a056978e8173",
+  "6e17b2be0667",
+  "d5724af42f82",
+  "7a2cf9f497cd",
+  "71fa3071047c",
+  "96f5df0a3905",
+  "5873e9661a32",
+  "3627aa8ccf80",
+  "401bb01db23e",
+  "75569e20488c",
+  "33fab49a0a7f",
+  "2fae0a0e1102",
+  "80fc31a0b8ba"
  ],
  "points": [
   {
@@ -2545,6 +2597,52 @@
    },
    "model": "manual-review",
    "added": "2026-12-28T19:30:00.000Z"
+  },
+  {
+   "id": "756e9d1206",
+   "date": "2026-12-28",
+   "fact": "राष्ट्रपति द्रौपदी मुर्मू ने देहरादून के राष्ट्रपति उद्यान का लोकार्पण किया।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "राष्ट्रपति उद्यान",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: आम जनता के लिए खुलेंगे देहरादून के 'राष्ट्रपति उद्यान' के द्वार, आज राष्ट्रपति द्रौपदी मुर्मू करेंगी लोकार्पण",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0RqZXFpTk4xSTQ5VVFJSW9wSUlhOFRMRFBaMTVfU3VHVzJYRE9FLVFJSXVvVVdtUGR2dUluaER2cUhqd2RMMjVBdlV0SU5VNllxVS1JWVBYLWdqRDRzOUp3TGtOekM0ZEJHYnlsSHkwa2tIMlo1QTRhQ3V5d3NROG1aai1ZV1FZc1g0Zm5SQUk2VFBtb0FZcUpHdm9JYzVFZUsyS3VfLThrOUVkOXg2djEzbXhadWZUSjdVd2VQdzY2SEpINnpLMXVQeTRsM2s3Z1A1aUJNUXJHTW9JSU04d3k2VFYyQkY30gHuAUFVX3lxTFAwVmNpR3lJb1ZTLUpTc2hrRW1qNDlNSllQNFk1YXlEZUtfVDZVNXRkeWNfODlwSTJrWkhqYk9keTZxTXc1WjIzUW5zampkWW1fNlNORG9YalV4clIwbHJSNXRVcWYwMy1RaGpWekxVN2NLUmdyOWt3TExibFlUUERDc09nXzMtRUxVc1FhQ1VXWjVxWGlmS2l2LWNHb1FYcDItTkQxTy1fQ3ZaSTNxQkJESV9OODVvRGNWZHEwdzgyY01HSlRKYjNuM0VJbGs4aS1wQm50OGdVZUd5S0Q5WUgxaklZYkhISGtwaVY4Z3c?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-29T18:36:15.596Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "राजपुर रोड, देहरादून"
+    },
+    {
+     "k": "क्षेत्रफल",
+     "v": "132 एकड़"
+    },
+    {
+     "k": "प्रवेश शुल्क",
+     "v": "20 रुपये"
+    },
+    {
+     "k": "राष्ट्रपति",
+     "v": "द्रौपदी मुर्मू भारत की 15वीं राष्ट्रपति हैं",
+     "t": "g"
+    },
+    {
+     "k": "राष्ट्रपति निकेतन",
+     "v": "देहरादून में राष्ट्रपति निकेतन एक आधिकारिक आवासीय परिसर है",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "राष्ट्रपति उद्यान का क्षेत्रफल कितना है?",
+    "a": "132 एकड़"
+   },
+   "depth": "headlines"
   },
   {
    "id": "mkb27dec26",
@@ -20277,5 +20375,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-29T04:44:00.377Z"
+ "updated": "2026-12-29T18:48:44.520Z"
 }
