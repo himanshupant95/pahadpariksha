@@ -38,5 +38,27 @@
     "end": "2027-01-10",
     "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Navbars/Important_Dates.aspx?id=87",
     "apply": "https://ukssscrecruitment.in/"
+  },
+  {
+    "source": "UKPSC",
+    "advt": "UKPSC",
+    "type": "UKPSC",
+    "title": "संयुक्त राज्य अभियंत्रण सेवा परीक्षा-2026 (सहायक अभियंता)",
+    "start": "2026-12-30",
+    "end": "2027-01-19",
+    "url": "https://psc.uk.gov.in/public/uploads/recruitment/904354661.pdf",
+    "apply": "https://pscuk.net.in/",
+    "manual": true
+  },
+  {
+    "source": "UKPSC",
+    "advt": "UKPSC",
+    "type": "UKPSC",
+    "title": "संयुक्त राज्य कनिष्ठ अभियंता सेवा परीक्षा-2026",
+    "start": "2026-12-30",
+    "end": "2027-01-19",
+    "url": "https://psc.uk.gov.in/public/uploads/recruitment/377902513.pdf",
+    "apply": "https://pscuk.net.in/",
+    "manual": true
   }
 ]
