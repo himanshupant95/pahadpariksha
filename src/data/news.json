@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-30T18:36:08.198Z",
+ "updated": "2026-12-30T23:54:18.244Z",
  "items": [
+  {
+   "id": "98abf26f8e83",
+   "title": "Nainital News: स्वच्छता व समाज सेवा के लिए युवा मंगल दल तलिया सम्मानित",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/yuva-mangal-dal-taliya-honored-for-cleanliness-and-social-service-nainital-news-c-418-1-hd51001-13121-2026-12-31",
+   "source": "Amar Ujala",
+   "published": "2026-12-30T20:36:34.000Z",
+   "lang": "hi",
+   "summary": "स्वच्छता व समाज सेवा के लिए युवा मंगल दल तलिया सम्मानित",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-30T23:54:10.226Z"
+  },
+  {
+   "id": "d166e3d94f07",
+   "title": "Pithoragarh News: जीआईसी गांधीनगर के विद्यार्थियों शैक्षिण भ्रमण किया",
+   "link": "https://www.amarujala.com/uttarakhand/pithoragarh/students-from-gic-gandhinagar-went-on-an-educational-excursion-pithoragarh-news-c-8-1-hld1027-890535-2026-12-31",
+   "source": "Amar Ujala",
+   "published": "2026-12-30T20:31:35.000Z",
+   "lang": "hi",
+   "summary": "जीआईसी गांधीनगर के विद्यार्थियों शैक्षिण भ्रमण किया",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2026-12-30T23:54:12.042Z"
+  },
+  {
+   "id": "924363789d18",
+   "title": "Pithoragarh News: स्वयंसेवकों ने चलाया स्वच्छता अभियान",
+   "link": "https://www.amarujala.com/uttarakhand/pithoragarh/volunteers-conducted-a-cleanliness-drive-pithoragarh-news-c-230-1-pth1004-150340-2026-12-31",
+   "source": "Amar Ujala",
+   "published": "2026-12-30T20:28:09.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-30T23:54:12.051Z"
+  },
+  {
+   "id": "ca5973eab3f9",
+   "title": "Dehradun News: यूकॉस्ट और आईआईटी दिल्ली के स्टार्टअप में तकनीकी सहयोग समझौता",
+   "link": "https://www.amarujala.com/dehradun/technical-collaboration-agreement-between-ucost-and-an-iit-delhi-startup-dehradun-news-c-5-drn1043-1143845-2026-12-31",
+   "source": "Amar Ujala",
+   "published": "2026-12-30T20:01:07.000Z",
+   "lang": "hi",
+   "summary": "यह समझौता कृत्रिम बुद्धिमत्ता, भू-स्थानिक बुद्धिमत्ता, उभरती प्रौद्योगिकियों और उत्तराखंड के सतत विकास पर केंद्रित रहेगा।",
+   "score": 2,
+   "cat": "अर्थव्यवस्था",
+   "sources": [],
+   "firstSeen": "2026-12-30T23:54:08.111Z"
+  },
   {
    "id": "ba121c94f68d",
    "title": "उत्तराखंड में व्यय-वित्त समिति ने खेल, शिक्षा और पर्यटन सहित 13 परियोजनाओं को मंजूरी दी",
@@ -10,8 +61,12 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-12-30T18:36:03.463Z"
+   "sources": [
+    "Amar Ujala"
+   ],
+   "firstSeen": "2026-12-30T18:36:03.463Z",
+   "summary": "मुख्य सचिव आनंद बर्द्धन की अध्यक्षता में व्यय-वित्त समिति की बैठक में खेल, शिक्षा, पेयजल, पर्यटन एवं आधारभूत सुविधाओं से जुड़ी 13 परियोजनाओं को मंजूरी दी गई।",
+   "read": "https://www.amarujala.com/dehradun/the-expenditure-finance-committee-has-approved-13-projects-including-the-construction-of-a-sports-university-in-haldwani-dehradun-news-c-5-hld1006-1144388-2026-12-31"
   },
   {
    "id": "61d6d8935437",
@@ -34,7 +89,9 @@
    "lang": "en",
    "score": 3,
    "cat": "पर्यावरण",
-   "sources": [],
+   "sources": [
+    "The Times of India"
+   ],
    "firstSeen": "2026-12-30T18:36:06.858Z"
   },
   {
@@ -46,7 +103,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Breaking Tube"
+   ],
    "firstSeen": "2026-12-30T18:36:04.179Z"
   },
   {
@@ -203,7 +262,8 @@
     "Social News XYZ",
     "The Times of India",
     "The Hawk",
-    "tennews.in"
+    "tennews.in",
+    "IANS LIVE"
    ],
    "firstSeen": "2026-12-30T14:41:53.148Z"
   },
@@ -217,7 +277,8 @@
    "score": 2,
    "cat": "योजना/नीति",
    "sources": [
-    "Hindustan Times"
+    "Hindustan Times",
+    "Free Press Journal"
    ],
    "firstSeen": "2026-12-30T14:41:53.120Z"
   },
@@ -395,7 +456,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Naya Bharat Live"
+   ],
    "firstSeen": "2026-12-30T14:41:49.416Z"
   },
   {
@@ -675,7 +738,8 @@
    "score": 5,
    "cat": "पुरस्कार/खेल",
    "sources": [],
-   "firstSeen": "2026-12-30T18:36:00.542Z"
+   "firstSeen": "2026-12-30T18:36:00.542Z",
+   "summary": "गौरव सम्मान यात्रा में एक वीर माता और आठ वीर नारियां सम्मानित"
   },
   {
    "id": "c20437649391",
@@ -799,7 +863,8 @@
    "score": 2,
    "cat": "संस्कृति",
    "sources": [
-    "India's News.Net"
+    "India's News.Net",
+    "ANI News"
    ],
    "firstSeen": "2026-12-30T14:41:53.628Z"
   },
@@ -947,7 +1012,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Newsdesk"
+   ],
    "firstSeen": "2026-12-30T14:41:51.130Z"
   },
   {
@@ -1663,6 +1730,18 @@
    "firstSeen": "2026-12-29T06:41:56.495Z"
   },
   {
+   "id": "b954528a9bc6",
+   "title": "Spectrum Talent Management Receives Letter Of Award From Government Of Uttarakhand",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSDl2RjBRaXZwLXRpc1o4Vjh5N0tveVZmOEZHcTZGamJKeGhlNHo5aTZyYVFrZU5CSGZXbmFBdjN6NmN0Sy1lTWlaNHp3VzNHRTU2NThadXFPN1pZdXhRZnh0LWxWcEFuNFQwVE94bXNyNlNWNGNQR1ZGU2tUUXBnLVlqbVBLcEZxSkwxTUxIN2JJS013UlRVMFpkWlZrdjY0TmFUaWZlNU5NdGJWdXNzQU95M2hCZENCR3VyenQzZDZjM0d4ZXJTZXNSR3Vsc29qbFZYLXdOOG85aW9MaHRmckFFZWtIaFE?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-29T06:41:00.000Z",
+   "lang": "en",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-30T23:54:18.232Z"
+  },
+  {
    "id": "fd82b1b067cf",
    "title": "Rishikesh News: तेलपुर में 500 से अधिक महिलाओं ने भजन-कीर्तन में लिया भाग, कीर्तन मंडलियों का हुआ सम्मान",
    "link": "https://www.amarujala.com/uttarakhand/rishikesh/more-than-500-women-participated-in-bhajan-kirtan-in-telpur-kirtan-groups-were-honored-rishikesh-news-c-5-1-drn1086-1142907-2026-12-29",
@@ -1777,7 +1856,8 @@
     "Uttaranchal Today",
     "ET Now Swadesh",
     "Devbhoomi Dialogue",
-    "NewsTak"
+    "NewsTak",
+    "Devbhoomi Media"
    ],
    "firstSeen": "2026-12-29T04:43:50.266Z"
   },
@@ -2108,7 +2188,8 @@
     "NewsBytes",
     "India TV News",
     "Newstrack English",
-    "The Economic Times"
+    "The Economic Times",
+    "The Hindu"
    ],
    "firstSeen": "2026-12-28T17:14:17.840Z"
   },
@@ -31407,81 +31488,6 @@
    "cat": "परीक्षा/भर्ती",
    "sources": [],
    "firstSeen": "2026-11-18T15:57:37.892Z"
-  },
-  {
-   "id": "2ba24da0c5d9",
-   "title": "Tehri News: विज्ञान महोत्सव में बाल वैज्ञानिकों ने दिखाई प्रतिभा",
-   "link": "https://www.amarujala.com/uttarakhand/tehri/child-scientists-showcase-their-talent-at-the-science-festival-tehri-news-c-50-1-sdrn1016-122383-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-15T23:42:57.000Z",
-   "lang": "hi",
-   "summary": "विज्ञान महोत्सव में बाल वैज्ञानिकों ने दिखाई प्रतिभा",
-   "score": 3,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.308Z"
-  },
-  {
-   "id": "375377f7fed1",
-   "title": "Uttarakhand’s Chir Pine Forests Generate Crores in Revenue, but Local Communities See Few Benefits",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2pNbkI5Qks4SWlYUUJ0VUZmOGEyQWdWYUJIMHVrcEx6ZXZBaThmcHUyb1ZOc0FFeWhRQ3hqYTdySER0RFpSUHo2ZlBmSnFmMmw4aDZEYi1jSWRCYlFUcmlwY052cFpkSnotdXVKMmVaVjZ5MzRYaWRPZnlZazZfUUFjT3d3cGNwRGZPZ0owNXNYZmNZ0gGiAUFVX3lxTE40M3VhZEZTVnJZNl8tWUJzRzdHSDd5N3NpYUFsWld4dnNhNjRvd1lpRUhVRlRJeE55VVlMRFhtZGQyY2lVR0tudmxuT0djdHV3RGhTLS00cGRWSUdJRHo0TEthQ0tQOUVrcXRGMmtLbEpCZzNMZG1WSk1MWkY5V1ZoTmJ4d0NwWDlOMkxGcGZsLTlWM3dDVXdOdjhXV3poRFVkQQ?oc=5",
-   "source": "NewsGram",
-   "published": "2026-11-15T23:30:00.000Z",
-   "lang": "en",
-   "score": 2,
-   "cat": "पर्यावरण",
-   "sources": [],
-   "firstSeen": "2026-11-16T12:20:46.915Z"
-  },
-  {
-   "id": "412389283f4e",
-   "title": "Uttarkashi News: जंगलों की सुरक्षा को वन विभाग का लंबा पहरा",
-   "link": "https://www.amarujala.com/uttarakhand/uttarkashi/forest-department-keeps-a-long-vigil-to-protect-the-forests-uttarkashi-news-c-54-1-uki1010-123355-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-15T23:23:50.000Z",
-   "lang": "hi",
-   "summary": "जंगलों की सुरक्षा को वन विभाग का लंबा पहरा",
-   "score": 2,
-   "cat": "पर्यावरण",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.371Z"
-  },
-  {
-   "id": "8bf51099e5e2",
-   "title": "Bageshwar News: प्रवेश परीक्षा के लिए हुआ मॉक टेस्ट",
-   "link": "https://www.amarujala.com/uttarakhand/bageshwar/mock-test-held-for-the-entrance-examination-bageshwar-news-c-232-1-alm1002-151073-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-15T19:57:42.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "परीक्षा/भर्ती",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.456Z"
-  },
-  {
-   "id": "40f6c98e3d84",
-   "title": "Almora News: नौलाकोट विद्यालय में पीएम ई विद्या योजना का शुभारंभ",
-   "link": "https://www.amarujala.com/uttarakhand/almora/launch-of-the-pm-e-vidya-scheme-at-naulakot-school-almora-news-c-232-1-alm1002-151070-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-15T19:55:51.000Z",
-   "lang": "hi",
-   "summary": "नौलाकोट विद्यालय में पीएम ई विद्या योजना का शुभारंभ",
-   "score": 2,
-   "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:36.849Z"
-  },
-  {
-   "id": "4f3902a6fe06",
-   "title": "उत्तराखंड में 6-7 सरकारी जमीनों से निवेश जुटाएगी सरकार: 300 करोड़ रुपए महीने की कमाई का लक्ष्य; UIIDB पर उठ...",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmtFU1pGN2dPeWVISFUyOVlLRGt0ZFd0UWduUENPMzEzYmZ0OUVJRWFCOU9XSjVySk1uRmFfM191VUV3aVJzazk0Y0MwWTJxM0Nlbl92a2xnaDY0QkIyQnpSVW50cndzaVNuUTVYVkRBNVU2bE9OeWdYWnZLVk5BR19JYTVvS3lZU0NNMWVEU3dRZnJBQkpfTFpMbEVSMWN2OUVQMTlIT1RwZDNBWDRKNm9vQ05wZmFERm5UbjlVbWwyeGtTakZBdGJnU0RlSmROUUM2R9IB2gFBVV95cUxNREo0RnBuY2tvbE5VRFpKenVzaXlrZ2dtckJtX0F5RGdtb2M1V3ktd0VJRXhsa2JDMUY3WXZCaWZqUHNQUXM4a3JmSGIyYW9uUURMSzR5Q3lfY3dGak1zV0d4U1cwVW9UcjJfOWlUVlJfOEN5Z2VhS3B4UVVDUE83SjhrRTBubEJXUUFjaE1pbFBKcUoxTXloMFgydTkxYzY0VkhZZGhMUkhuam5MQ0NXZEF5V3RlWlY5NF8wNnl0Y1Bod0dsVkVRVTJvQmxXOXY1N29sUFJHa3Z5Zw?oc=5",
-   "source": "Dainik Bhaskar",
-   "published": "2026-11-15T18:51:20.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "अर्थव्यवस्था",
-   "sources": [],
-   "firstSeen": "2026-11-16T15:32:13.568Z"
   }
  ]
 }
