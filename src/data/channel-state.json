@@ -2,7 +2,7 @@
  "daily": "2026-12-29",
  "weekly": "2026-w52",
  "monthly": "2026-11",
- "quiz": "2026-12-29",
+ "quiz": "2026-12-30",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -39,7 +39,8 @@
   "polity-panchayati-raj#11",
   "polity-hub#0",
   "history-katyuri#9",
-  "sanskriti-janjatiyan#2"
+  "sanskriti-janjatiyan#2",
+  "hindi-samas#6"
  ],
  "pyq": {
   "start": "2026-12-06",
