@@ -19,7 +19,7 @@
 
 **29 Dec 2026, about 5:12 pm, list reel "कौन-सा बाँध किस नदी पर?"** (22 s, `lists/bandh-nadi-7.json`, approved by Himanshu): YouTube Short jy679hyUmug, Instagram reel Dhh_wgKs1zo. Not yet on Facebook, Pinterest or Telegram. The pant-7 reel was never posted on Instagram (checked 29 Dec).
 
-**30 Dec 2026, about 7 pm, list reel "कौन-सी नदी किस ग्लेशियर से?"** (22 s, `lists/himnad-nadi-7.json`, approved by Himanshu): YouTube Short 1mqykVB2xF4, Instagram reel, Facebook Page reel. Not on Pinterest or Telegram. The bandh-nadi reel of 29 Dec is still not on Facebook (checked 30 Dec).
+**30 Dec 2026, about 7 pm, list reel "कौन-सी नदी किस ग्लेशियर से?"** (22 s, `lists/himnad-nadi-7.json`, approved by Himanshu): YouTube Short 1mqykVB2xF4, Instagram reel, Facebook Page reel. Not on Pinterest or Telegram. The bandh-nadi reel of 29 Dec went to the Facebook Page on 30 Dec, about 7:10 pm (same caption as Instagram). After Post, Facebook may ask "Hosting an event?": choose "Publish Original Post" before leaving the page, or nothing is published.
 
 ## Rules agreed
 - Post as Himanshu / Pahad Pariksha openly; disclose the site is ours; no fake accounts.
