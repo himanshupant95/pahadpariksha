@@ -20,36 +20,17 @@
   "d30bff0b3397",
   "6e3d68d0f4b1",
   "375377f7fed1",
-  "0ee9cc924160",
-  "63949004d34c",
-  "30dd0350bdca",
-  "abccd98e8af1",
-  "97739467d883",
-  "d4d928c5d3e6",
-  "3ffde4ba91f7",
-  "10fd3f1a6c8d",
-  "58af53aa491e",
-  "17f3c837eece",
-  "0b4265de705e",
-  "545f2430e1af",
-  "ee9563bfcafa",
-  "d0a81e690cb9",
-  "0021743b0ba4",
-  "24e4009458e1",
   "4f3902a6fe06",
   "3f598ef7728f",
   "2923af5141f9",
   "2bc84d79707e",
   "214f19719b89",
-  "24e6672b8425",
   "deddd64c0358",
   "d8e5ba013bd4",
   "a15e8ef671cf",
   "ecb2acaf94c7",
   "d29a4ecbe602",
   "c0a221f66f08",
-  "981da3555bd3",
-  "1ad7922f1e8e",
   "7066d2544859",
   "bb0c40c278be",
   "494ff9746e98",
@@ -172,14 +153,6 @@
   "412389283f4e",
   "8bf51099e5e2",
   "40f6c98e3d84",
-  "e192c8c6b16f",
-  "e670fac389ab",
-  "c9d36cf8d8c4",
-  "29281787a8b6",
-  "375b2429bdc9",
-  "5f156b478e1d",
-  "4623f4e3c0d4",
-  "72427c389c94",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -2333,9 +2306,225 @@
   "6fb59a702727",
   "95266ba84099",
   "9205c2b37e88",
-  "433ebf000827"
+  "433ebf000827",
+  "73a3482569cf",
+  "de3f859a6f82",
+  "3c3315e1a11d",
+  "6d4b8cc8f06d",
+  "c6555089e23d",
+  "7cc49c1d928f",
+  "cfd1b1bd5235",
+  "a6401d780ee0",
+  "6a2a33f2fac4",
+  "6a0f5babd1b9",
+  "f4b25fe4316a",
+  "38ee9efc6c38",
+  "3b0db50a84c7",
+  "bd3cf257d6f1",
+  "feaf6e3979cf",
+  "148484eafee9",
+  "d13be629f1d6",
+  "104f2c8f4e88",
+  "431ea7becafd",
+  "347b33643dda",
+  "3e3fb4c66f27",
+  "431ec940dca9",
+  "31c20df4ef4c",
+  "2356adb310ba",
+  "3e43c714ca65",
+  "4acc2a743446",
+  "b22e28b1ed2a",
+  "0041abdd5287",
+  "cf905439b3f0",
+  "c20437649391",
+  "6761958571a6",
+  "3998a9a9311b",
+  "bb65af266ce8",
+  "e715ed7fb0f6",
+  "47c7e0b8e1b4",
+  "cced4510af03",
+  "b02046f0bf9d",
+  "9c1842324b62",
+  "ef889450012c",
+  "18bf2fbeef0d",
+  "c19347c4a180",
+  "8c29f71e7650",
+  "a2773785e298",
+  "e48cea3edfbe",
+  "ce9a36096287",
+  "656c94d52b08",
+  "294312cc0637",
+  "943ff42884d3",
+  "63974289eee6",
+  "4c1281707e5c",
+  "3717eced7639",
+  "5d95551ba028",
+  "0daaef138fab",
+  "0938a17c7884",
+  "4159f698e911",
+  "a6cc43b88638",
+  "929836420a5d",
+  "029980b3f0e3",
+  "24ab6da7052e",
+  "51c4c1f6f468",
+  "c406b27da8cd",
+  "3e389895a85b",
+  "49d5d975c3bc",
+  "d88e3f749d6a",
+  "fa313b5ef484",
+  "3cbf2ecbe910",
+  "a99fee893980",
+  "0293d25165d5",
+  "a363b96215fe",
+  "10463aebf4bd",
+  "fe9b274a5ed8",
+  "c69d78a49cc3",
+  "50aa5ca8e42e",
+  "df9357ca376a",
+  "6b730cfa9fb0",
+  "1d2212b148ea",
+  "26c3494a9faa",
+  "d2070deff9d8",
+  "cacc6b4afeb7",
+  "c3304eaa473d",
+  "ea13cec5f6af",
+  "61d6d8935437",
+  "ba121c94f68d"
  ],
  "points": [
+  {
+   "id": "76bb1bea82",
+   "date": "2026-12-30",
+   "fact": "बैनी-भुली योजना: उत्तराखंड सरकार ने 30 दिसंबर 2026 को 10,000 रुपये की पहली किस्त 5.21 लाख महिलाओं के खातों में भेजी, योजना का शुभारंभ किया।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "बैनी-भुली योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Cabinet Clears 27 Decisions, UPNL Pay Hike, Higher Sugarcane Prices Among Key Announcements",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWHB1YTZBWHlpb3k5d1I3MWxIdHJ5MXJzTlotemJFTElzdmQ1MTBDNFpmOG1BdG9yVHZHd2xUMnV3UndKSDY0RUdxT2ZHOVczX0J5S2ZvM2l1SGpKelQyMDIxRWxYWU8tbnI0N21VUG1DOGx1VUVfdE1qOFBBVG4zbmxiRFVkLVZMZGswX0hTZEQ1T2lUSExQNy1mNjVQSjNfUnM3N3lST011ZGRIQlBSNVNfVXpaSnROcmNkUGpzMnh2MUJkUnRjRmFZQVkwNWNHY19QMHBVRUpBZ9IB3wFBVV95cUxNOTJnbjhnVmRFNGlMaUJFMVhYeE9BQkIzbW9nQWFwaVdQdDJxQ3M0bjlOUWh5cDN0dFFRN2ktU2s5eUJ5ZWhTeE5hT2xvOTN6aTQzMElCM0JtemZLWVJocW5QOV9BbU9Jd0RleDlOLU45MzNnTjZkbk01UmVoNVZlemNiQURYdWU4MXA1ZGR3VnlVQ2R0QjZqNHlKZmpSX2FRbVBQanVobnIweUwtRWZkLVFHT2duZDJVNmpJZnY1c0QzYXF6bjU3T09zTWRlYTJFYnJuOTZmQV9mcFE0b0Fv?oc=5",
+     "source": "ABP Live English"
+    },
+    {
+     "title": "बाबा केदार की धरती से उत्तराखंड में 'बैणी-भुली योजना' की शुरुआत, 5.21 लाख महिलाओं के खातों में भेजे 10000 रुपये",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXpHM0Z1a0Q3eDM1SXkzZWc0VWpNZUxLMl80Zkt1R3pJRnF3MW81NGNCYnUxM2VFVkZpaWtzaGhlYzJ6SVNpYzdTbi1YTkJDbFRnVUltOTZJWkdpZkhQclc0ZWdCVVRFaFBFSEtWQm9PUHR6Yzh0akZmYk1VZF9tZXlwRjBrNWNnSENZazVnRDRsOVpxcjRJQmxac3lHTldONFpvZENNdmVUMEx5TjVFeGFlUC1IdzYybEE?oc=5",
+     "source": "Jagran"
+    },
+    {
+     "title": "उत्तराखंड के 13 जिलों में बैणी-भुली योजना शुरू, रुद्रप्रयाग को 483 करोड़ की सौगात",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUUZXdUpIcFVfN01vUXUyc1pLcVhuc2ZOdmhfR1NwdHVIQy03Y3FlVTZObzBReFFpWG9mN2hjSXhTdWVzeDRDTjB0SUY2M3h2MnZkUWYzQjNQdFYyZFdPUDFZdlpES0Y4ajBaTjdQeU5pMGdzQmhMdXFmS1Y2SXpIVUF1dGVCQWU2bW5kNE9sM1NZSG9LT2xWN2YwNkNjZDk1UkdMQUtxTFE0Tm5XZHNFWkJ3UnNhZHZBX3Zhbw?oc=5",
+     "source": "Jagran"
+    },
+    {
+     "title": "\"Lakhpati Didis to become Crorepati Didis\": CM Dhami at Baini-Bhuli scheme launch",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXNGQ2VvcmVXTUV3bUpxWkhSVW1HODVSc19uWUNlQ2ZjUnBSRDFub2s4WWlNVmJBVGppR0tyLTFMWkFuNlluTzNaRGdvTkFuQWxhaGVoMndBMHhTeEx4UmVaU0dFS1k2R1JBUkZoRUotbDVDRFMwUnFVTEZ1TTBfcFdOY0dmVHJvYmNaUEdSMzV6eU53YnlIdEgxa0QxYVlwSmdmZjdodEtSRU9vUzJhQ09jRVRKeEk1ZFJDNTM3QQ?oc=5",
+     "source": "https://www.indiagazette.com/"
+    },
+    {
+     "title": "उत्तराखंड: धामी सरकार ने महिलाओं के लिए शुरू की योजना, ऋतु खंडूरी को सौंपी बड़ी कमान",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUFkzVE9oV1dGZ0ZPdnE2ZmQweU4yOTZJRThEMlNRT2hVYktQLWRSZlNiSFlmSllTVGMzZ0xZYXJLOUo4WWlFYnBZNnBoSjdqNmZfVWhsZm8wblJxVUlQT0hQdEVGNWFlZ05kVHFIVGlFcUViMmVKMU40dnpBX0VuSllVa2tIYkowQ2p2TWUyRHZGamkycTRhbE9xSjg2U3dEU2ZQUF9xb1ZFX05YelVfTVNlaUw5SlpmcDEybF9pbGJnNEZDT1FZb25DRDhzV19wLVl1ZHp5OXJ4aUo20gHiAUFVX3lxTFBpTlE0ak5hVVh2Q251bldPLWF2S0FqdUxfWGhmWkpZUWhZUXp5MHYxX2llaFAzUWVJRTlGaXc5SVJ2MVBkbUpzVlZMVDZGaDBsMGZVNnZHZWpqcUF1U0xvTE1mWFhhaDJYU0JJUG1KVGp6UXJBYVVaM3pPSEpDS0N1SXFOVl9lVWp5MzRaekZ6ckJfdmNBUktwUFlIRjIzZmhONUpXTm9UUGJ2UzNEQzZ3SmJTSFVrTTlwN0pnbjFaUmIydEZ6YnBacFB0SVRFUlM3Rk9CUTB6T1lQYVBjX19Qd0E?oc=5",
+     "source": "AajTak"
+    },
+    {
+     "title": "उत्तराखंड में चुनाव से पहले महिलाओं को तोहफा, धामी सरकार ने शुरू की बेनी भूली योजना",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZng0RkVZSGc4Q3IxNkJkVVBCeG01VmQxem9UbXVqclA5R2lCbmdGOGpHTHpiZ01ZVVZyZzRUTTFGOTlsbVRMUzFtcmxqOTdhLWJ6UzYxYkpCOXhIbXJNVC1OaU1pZ3lhdnFnajNFVGxHWExSb3J1NFRFR1AtMl9kajFvQmg1WVZMYmo0dFRjbUpKdzhFRm94LVhSVDAxM3lOaV9uOUVDR3VZMnpJWDRGeFhyeDBDV2NDcThGR21OUmpBRzFuMHVleHpURnNzT0VIdzFjTFlmTmN3eFdtMTFOaVdZYlRXbHJK0gHuAUFVX3lxTE5aOWhLaHZBNkdPQjVIMWplTEpSNi1MS0w0Rks3cW1zLVBUTjhITU5BMXVFYVJSRTJkVUVRazB4ZFA0cTVMSHltS1FMZmZnZ013bEVUVExpdFRmVDhqcXJFUGxrMUpuX2lOVy0yMG9zUnlxbXFVMmRXcnVsd2R6YXpfWVloY0NvWXVRQ3FRX1hCTXBQNWFlbVpDUmN1V1BYWktuZlM2UmJNMnR0UkF6dlg0YWotY2M5VDJrVVRSSW1GNVpQT3k0NW5uMlN3bTdiak9GUUlBNjBpckY2TkhOYXNnX1BLTU5UblkwX1Nvb1E?oc=5",
+     "source": "AajTak"
+    }
+   ],
+   "added": "2026-12-30T18:39:25.529Z",
+   "details": [
+    {
+     "k": "मुख्य मंत्री",
+     "v": "पुष्कर सिंह धामी ने योजना का शुभारंभ किया"
+    },
+    {
+     "k": "जिलों की संख्या",
+     "v": "योजना 13 जिलों में लागू हुई"
+    },
+    {
+     "k": "रुद्रप्रयाग को आवंटन",
+     "v": "रुद्रप्रयाग को 483 करोड़ रुपये की सौगात मिली"
+    },
+    {
+     "k": "कुल लाभ",
+     "v": "दो किस्तों में प्रत्येक महिला को कुल ₹20 हज़ार मिलेगा"
+    },
+    {
+     "k": "रुद्रप्रयाग",
+     "v": "रुद्रप्रयाग उत्तराखंड का एक जिला है, जहाँ गंगा के उद्गम स्थल स्थित हैं",
+     "t": "g"
+    }
+   ],
+   "quiz": {
+    "q": "बैणी‑भुली योजना के तहत पहली किस्त में प्रत्येक महिला को कितना भुगतान किया गया?",
+    "a": "₹10 हज़ार"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "cb6de7d030",
+   "date": "2026-12-30",
+   "fact": "उत्तराखंड बायो-एनर्जी नीति को राज्य कैबिनेट ने मंजूरी दी, बायोमास ऊर्जा को बढ़ावा देने के लिए प्रमुख दिशा-निर्देश स्थापित किए।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "बायो-एनर्जी नीति",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand Bio-Energy Policy Clears Biomass Push",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03OEFGanF3YlplaVBSN21mUjQ4TW95cmxWclB3MHRiVFR6bkxTSEhjVmZmd2U0dl95aGVwdkFkcnVobnZXd0lzcTBPY1ZDYTFnWkUyallMeDdJSGZBazEtdnUtNVRhYk4ydEFsUlJ2Zk5saEsyRVc4QkVR?oc=5",
+     "source": "Urban Acres"
+    }
+   ],
+   "added": "2026-12-30T18:39:25.529Z",
+   "details": [
+    {
+     "k": "नीति वर्ष",
+     "v": "2026"
+    },
+    {
+     "k": "नोडल एजेंसी",
+     "v": "उत्तarakंड नवीकरणीय ऊर्जा विकास एजेंसी (UREDA) राज्य में नवीकरणीय ऊर्जा को बढ़ावा देती है",
+     "t": "g"
+    }
+   ],
+   "depth": "headlines"
+  },
+  {
+   "id": "ab2d69c217",
+   "date": "2026-12-30",
+   "fact": "उत्तarakंड ने महिलाओं को व्यवसाय के लिए 20,000 रुपये देने वाली नई योजना शुरू की, कुल 520 करोड़ रुपये का बजट आवंटित किया गया।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "महिला उद्यमी योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Uttarakhand launches scheme to give women ₹20,000 each for businesses",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVm85SjJhQ3RHNTFjbTlUa0tvQmdrRDdEWDhENXdpQjlqZnJyc3dYbEpaUGEzSWNkZTZMR2V1TGtCU1I3ektWV0h3dWVkZDZrYTRUZmdYRHJHWThxc1R1T0dpSkZzd094Zy02bFEwX2tIbGFPbG95YnA0QTc0QnU5QmVZRDVxUGF2WlhOTGdVNWZ0V1ZpNjJ5RjdQYzJoOFc2cml0OWl6dnpUUEM5Wk9tVGZwejk?oc=5",
+     "source": "NewsBytes"
+    },
+    {
+     "title": "Uttarakhand scheme transfers ₹520 crore to women, backs rural enterprise",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUxWTWs5LVVhRllQQTdGWlNaZnFMSTBCUDk2N3BpY01aa1ZudkY0QUtYdXFNR3AzN29kV0Fza2JrbGNwbUx0TkxhQmVSVnhjVlIxalBHallTYTlYcnFVYzRpWHRHdURESjJQeF8yYXYzcm5RRG12eC1fRHJuQlJ1NzJkN2xadEFDbFZ6Sl9vcXU0ZDlRclVHUktybVFBWW9OOWlvdVFJWGRyTkpkLVV1M0pBR2lsUmNtUEVNNHg1LXBmQQ?oc=5",
+     "source": "Livemint"
+    }
+   ],
+   "added": "2026-12-30T18:39:25.529Z",
+   "details": [
+    {
+     "k": "सहायक ऋण",
+     "v": "10 लाख रुपये तक ब्याज‑मुक्त ऋण"
+    }
+   ],
+   "sum": "उत्तराखंड सरकार ने महिलाओं को छोटे व्यवसाय शुरू करने के लिये 20,000 रुपये की आर्थिक सहायता देने की नई योजना शुरू की, जिससे महिला उद्यमिता को प्रोत्साहन मिलेगा।",
+   "quiz": {
+    "q": "इस योजना के तहत प्रत्येक महिला को कितनी राशि दी जाएगी?",
+    "a": "20,000 रुपये"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "756e9d1206",
    "date": "2026-12-29",
@@ -2751,6 +2940,45 @@
    },
    "model": "manual-review",
    "added": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "id": "cc7d13b3e7",
+   "date": "2026-12-29",
+   "fact": "पंचाचूली मार्ग चीन सीमा के पास ग्लेशियर टूटने से बंद हो गया, 150 से अधिक पर्यटक फंसे।",
+   "cat": "पर्यावरण",
+   "imp": 2,
+   "tag": "पंचाचूली मार्ग बंद",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड: चीन सीमा के पास ग्लेशियर टूटने से पंंचाचूली मार्ग बंद, 150 से अधिक पर्यटक फंसे, आदि कैलाश मार्ग भी बाधित",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLTdkUzJadnJkRk9xdHVNNXVySjctZk1JXzBQSktES3ZrcGFxOXpqZTFMRHdDVWdkbC12d0t4X2s4YjZMY0tMM09ZSG5YampwYVJEZUU5YjgwN294RHgtaDFnTFhhbEpScDNuUjNaM083YV91SldmOHljcktucXExS3U4ZXpsd01oR2VwWGE4TFB4Q2dHYkZUd25Lc1NoMkFMZ1d5VnMzclhhOU9QUndMMFdJS1dkRjQtLTdWRWlIWTFMbFpv0gHKAUFVX3lxTFBQaFFSbkxaanJUT0lmNU82UXUyNEpXMlYtV2FpdXV4Ul9FaVR1dzV2dEJ4RWFoa1Rxb05hc1FYaU1CRTV0N3BIYVVqZ1RrR1h1Y2xXb2FWdHZBRG41M2tSR0xrQzM3dDk2NEhYRWJZcGFyWTRid01IcUItQVp0aXdSQzFueHlwT3MxWWdfZU9kM3FfcElBb0lQd2pxYnhVdzBibFVxMXVZYjJ6Tm9wb3hNLWMzbzRZOWRoV1RwVW9feFJHZE9iUXFSRnc?oc=5",
+     "source": "ETV Bharat"
+    }
+   ],
+   "added": "2026-12-30T18:36:24.848Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "पिथौरागढ़ के दारमा घाटी में"
+    },
+    {
+     "k": "पंचाचूली शिखर",
+     "v": "पंचाचूली पाँच शिखरों का समूह है, जो कुमाऊँ के पिथौरागढ़ जिले में स्थित हैं",
+     "t": "g"
+    },
+    {
+     "k": "BRO",
+     "v": "बॉर्डर रोड्स ऑर्गनाइज़ेशन भारत की सीमा क्षेत्रों में सड़कों का निर्माण व रखरखाव करता है",
+     "t": "g"
+    }
+   ],
+   "sum": "पिथौरागढ़ के दारमा घाटी में ग्लेशियर टूटने से पंचाचूली और आदि कैलाश मार्ग बंद हो गए, जिससे 150 से अधिक पर्यटक फँस गए।",
+   "quiz": {
+    "q": "ग्लेशियर टूटने के कारण कौन‑सा प्रमुख पर्यटन मार्ग बंद हो गया?",
+    "a": "पंचाचूली मार्ग"
+   },
+   "depth": "headlines"
   },
   {
    "id": "bfdfe1431f",
@@ -20746,5 +20974,5 @@
    "depth": "article"
   }
  ],
- "updated": "2026-12-30T03:35:14.815Z"
+ "updated": "2026-12-30T18:40:38.443Z"
 }
