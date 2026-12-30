@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T23:53:07.880Z",
+ "updated": "2026-12-30T01:39:21.855Z",
  "items": [
+  {
+   "id": "38ee9efc6c38",
+   "title": "Uttarakhand SDRF wins Gold SKOCH award for disaster response",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ2E4eVF5cmIzelhDOVAtdEsxQ0NLbVNBN1lmWWZZcXJ5TWxTTWFsbEozbDNZck9FUXlpbnBzczQ1Q3NDbEt2Vm9uRlMyTUFRd3JSalZVWUliTVoxQzM5NzU5eGRPZW1BQmlyYXhKbDlyclczRXVnNXJmM2o5S0pRYVFTaGVobXYtcGQ0Ng?oc=5",
+   "source": "Pioneer Edge",
+   "published": "2026-12-29T22:41:10.000Z",
+   "lang": "en",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2026-12-30T01:39:19.963Z"
+  },
   {
    "id": "a6401d780ee0",
    "title": "धामी कैबिनेट के बड़े फैसले : उपनल कर्मियों को न्यूनतम वेतनमान व DA, गन्ना मूल्य ₹455 प्रति कुंतल तय; विभिन्न विभागों में 280 से अधिक नए पदों को मंजूरी",
@@ -10,7 +22,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Panchjanya"
+   ],
    "firstSeen": "2026-12-29T23:53:04.834Z"
   },
   {
@@ -126,7 +140,8 @@
    "cat": "रिपोर्ट/रैंकिंग",
    "sources": [
     "deshbandhump.com",
-    "देशबन्धु MP, देशबन्धु, मध्य प्रदेश, भारत लाइव updates"
+    "देशबन्धु MP, देशबन्धु, मध्य प्रदेश, भारत लाइव updates",
+    "Deshbandhu"
    ],
    "firstSeen": "2026-12-29T18:36:01.808Z"
   },
@@ -189,7 +204,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Devbhoomi Media"
+   ],
    "firstSeen": "2026-12-29T18:36:01.681Z"
   },
   {
@@ -30782,19 +30799,6 @@
    "cat": "योजना/नीति",
    "sources": [],
    "firstSeen": "2026-11-16T12:20:46.278Z"
-  },
-  {
-   "id": "987b858bd891",
-   "title": "Pauri News: प्रोजेक्ट बाल मेला में कल्जीखाल और दुगड्डा का दबदबा",
-   "link": "https://www.amarujala.com/uttarakhand/pauri/kaljikhal-and-dugadda-dominate-at-the-project-bal-mela-shrinagar-news-c-53-1-sri1002-128574-2026-11-15",
-   "source": "Amar Ujala",
-   "published": "2026-11-15T01:20:22.000Z",
-   "lang": "hi",
-   "summary": "जिला शिक्षा एवं प्रशिक्षण संस्थान (डायट) में ‘विज्ञान से ज्ञान की ओर’ थीम पर आयोजित जनपद स्तरीय ‘प्रोजेक्ट बाल मेला-2026’ में जिले के सभी 13 विकासखंडों के छात्र-छात्राओं ने प्रोजेक्ट प्रदर्शित किए,",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:36.932Z"
   }
  ]
 }
