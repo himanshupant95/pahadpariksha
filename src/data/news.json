@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-31T18:36:03.747Z",
+ "updated": "2026-12-31T23:50:03.556Z",
  "items": [
+  {
+   "id": "7ff16fe9784c",
+   "title": "Dehradun News: कीवी मिशन में किसानों की मेहनत मानी जाएगी अंशदान",
+   "link": "https://www.amarujala.com/dehradun/farmers-hard-work-in-the-kiwi-mission-will-be-considered-a-contribution-dehradun-news-c-5-drn1043-1144873-2027-01-01",
+   "source": "Amar Ujala",
+   "published": "2026-12-31T20:38:05.000Z",
+   "lang": "hi",
+   "summary": "प्रदेश में कीवी उत्पादन को बढ़ावा देने के लिए संचालित कीवी मिशन के तहत अब किसानों के नकद अंशदान के विकल्प पर विचार किया जा रहा है।",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-31T23:49:52.648Z"
+  },
+  {
+   "id": "29cd3423be48",
+   "title": "उत्तराखंड राज्य युवा महोत्सव-2026 का भव्य समापन : सीएम धामी बोले – युवा शक्ति से बनेगा विकसित उत्तराखंड; ‘नशामुक्त उत्तराखंड’ अभियान और ‘सीएम नमन’ योजना का भी बड़ा ऐलान",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORU1heUt0RnRYaFlHQWhKa3IyeUF6S0o3UUpkTU9OamQzVEg2TWF6X0RhWFZUY3dfN1psekJ0RVR0TUt6R2lBdEZ4M1YzMkxtUVdtYWF3QTI3NkRRTFBFd1pQSTloazIzQ2tWZ3RfT0RYU3hwWGNIUGwtRkM3aE4tc1A3WUJOR1h3OG9qTGdBMTJuWlVuSW1ZOURnTWlQZXJUcjNtOEZLbEVHdVV6eHJFYkFQNXB0RnQ3NUY0cXJrTVlWdlVxaXVPQjRfT1I0a0NDRkFsUmZRS3BhTE1XZkFBaWlaTkN1cnVSSThtMFNGQV9zNlp6OTFwdFVrSVlzeDNETzlpVTNaWHUwNE5ESjNqeS1lVDhYdGRiNFFWWFVpaW5hZENMZE14bUp6TmZFdFJJanhtVjFrUWZ5dkFlSm04aWVXd3FNdHg5WFE?oc=5",
+   "source": "liveskgnews",
+   "published": "2026-12-31T19:42:00.000Z",
+   "lang": "hi",
+   "score": 4,
+   "cat": "योजना/नीति",
+   "sources": [
+    "संवाद जान्हवी"
+   ],
+   "firstSeen": "2026-12-31T23:49:59.146Z"
+  },
+  {
+   "id": "d1a4f33a0aeb",
+   "title": "Lucknow News: उत्तरायणी कौथिग में शामिल होंगे उत्तराखंड के सीएम धामी",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa21WTnZPTDBXQ3h1aHphQVk5dXBjeXhQUS1TS2lPaVVpZDl2Q0R6aEtFREI2Nk5RcWlvejdhRkNkU0o2NzVudV9WSW90TFo3V21QZXBRWVRDdENna3dtNENlM09GRFdEY281UUx5QWNUMEhfZGwzVmZBaGdmNDFwVENxNnZzYVVwTDduOUY5NUlLVl9wZW5pMHR5OGFab1I1dFJMUzBpcEZlWlBPTnI2MmJsblBGbkVfVHAyRWxCT0xOWnRMSWYzWTFEOUNMSHhnRl9WaNIB2gFBVV95cUxNTDJDZnlWN1BnM2tGd05rbVRNam93U1JlM01OaXFOSG9BNmg1X3VaYWM5dzdOWXk4WHk5cF91WHBZOUNCMjVKQjFsQ2ZURFVFMk1UajVjMkk4eWppRFBjZkUtdVlyZXA5UExaY0doNmQ4dEtrWUQ2NzAyMjVDTXJPQUJuNHJ0U0s3bWNwREc3T1FIR0tTYk1Pd1ZxTVR0NnN4VGNROUVqSUVPLWRFRU9TdXJFS3Q1aURZaE9YcmhlemYzcmVIM2NFUG82OU54YTFEOUx6cm1KYkNJZw?oc=5",
+   "source": "Amar Ujala",
+   "published": "2026-12-31T19:19:21.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-31T23:49:59.066Z"
+  },
   {
    "id": "7db12a7ef092",
    "title": "CM Yogi Adityanath Cabinet Approves Major Welfare & Infrastructure Measures, Ganga Expressway To Be Extended Up To Haridwar",
@@ -22,7 +61,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "नियुक्ति",
-   "sources": [],
+   "sources": [
+    "bhaskarhindi.com"
+   ],
    "firstSeen": "2026-12-31T18:35:59.346Z"
   },
   {
@@ -475,7 +516,9 @@
    "lang": "hi",
    "score": 5,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "liveskgnews"
+   ],
    "firstSeen": "2026-12-31T14:53:09.639Z"
   },
   {
@@ -613,6 +656,18 @@
    "cat": "परियोजना",
    "sources": [],
    "firstSeen": "2026-12-31T14:53:06.316Z"
+  },
+  {
+   "id": "20536cec7b02",
+   "title": "Uttarakhand govt to focus on livelihood enhancement, job creation under Green India Mission",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUxjSVZtV0FwUFVDclNfM0ZDbTl5M2xYMVowR2hRUlVHN0hGeEV2bDhJQXlfdmdUSngtaU9WVVJnc0tvNkVreHBGeGNXVWVscDFia2t1VzdzSWFNb3dZclVva0pzNkJhcjQ3anBHZkVMR3JVdFVEY1FGR3BQLXdoU0hSUlZkN0U2VGs0SjhtZGhaakNQZ2F4djdycEJocW03UmlodV9yZ0pPVDdHN3RtZWhFMFFnekU?oc=5",
+   "source": "DD News",
+   "published": "2026-12-30T21:20:00.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-31T23:50:01.925Z"
   },
   {
    "id": "e0ebcdcafe92",
@@ -819,7 +874,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "रिपोर्ट/रैंकिंग",
-   "sources": [],
+   "sources": [
+    "liveskgnews"
+   ],
    "firstSeen": "2026-12-30T14:41:49.451Z"
   },
   {
@@ -1384,7 +1441,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Breaking Tube"
+   ],
    "firstSeen": "2026-12-31T18:36:00.509Z"
   },
   {
@@ -1435,7 +1494,9 @@
    "summary": "परेड ग्राउंड में आयोजित पांच दिवसीय उत्तराखंड राज्य युवा महोत्सव का बुधवार को मुख्यमंत्री पुष्कर सिंह धामी ने समापन किया।",
    "score": 2,
    "cat": "संस्कृति",
-   "sources": [],
+   "sources": [
+    "liveskgnews"
+   ],
    "firstSeen": "2026-12-30T18:35:55.713Z"
   },
   {
@@ -1776,7 +1837,9 @@
    "lang": "hi",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "ABP News"
+   ],
    "firstSeen": "2026-12-31T18:36:00.448Z"
   },
   {
@@ -2239,7 +2302,8 @@
     "Front News Network",
     "Newstrack",
     "Dainik Bhaskar",
-    "उत्तरा न्यूज"
+    "उत्तरा न्यूज",
+    "liveskgnews"
    ],
    "firstSeen": "2026-12-29T15:25:51.054Z",
    "summary": "आप अगर महिला हैं और उत्तराखंड से हैं तो यह खबर आपके लिए है। सरकार ने आज बैंणी-भुली योजना की शुरुआत की है। योजना में प्रदेश की 5.54 लाख महिलाओं को दस-दस हजार रुपये की दो किस्तों के माध्यम से बीस हजार रुपये की आर्थिक सहायता मिलेगी।",
@@ -2596,7 +2660,9 @@
    "summary": "उत्तराखंड में मुख्यमंत्री पुष्कर सिंह धामी की अध्यक्षता में आज कैबिनेट की बैठक हुई। बैठक में 27 प्रस्तावों पर मुहर लगी।",
    "score": 3,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Breaking Tube"
+   ],
    "firstSeen": "2026-12-29T18:35:56.192Z"
   },
   {
@@ -31544,73 +31610,6 @@
    "cat": "परियोजना",
    "sources": [],
    "firstSeen": "2026-11-17T01:57:18.592Z"
-  },
-  {
-   "id": "9dd166a5a21d",
-   "title": "देहरादून: आइसा का राज्य सम्मेलन, अध्यक्ष नेहा बोरा बोलीं- उत्तराखंड में पर्यावरण से लेकर लोकतंत्र तक पर संकट",
-   "link": "https://www.amarujala.com/dehradun/aisa-state-conference-president-neha-bora-raise-question-on-government-2026-11-17",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T22:10:01.000Z",
-   "lang": "hi",
-   "summary": "ऑल इंडिया स्टूडेंट्स एसोसिएशन (आइसा) का आज देहरादून में राज्य सम्मेलन हुआ।",
-   "score": 2,
-   "cat": "पर्यावरण",
-   "sources": [],
-   "firstSeen": "2026-11-17T16:28:19.912Z"
-  },
-  {
-   "id": "9a61454c8dbb",
-   "title": "चमोली: बेणी-भुली योजना से समूह की महिलाओं को मिलेगी प्रोत्साहन राशि, सीएम धामी ने पीपलकोटी में की घोषणा",
-   "link": "https://www.amarujala.com/uttarakhand/chamoli/cm-pushkar-singh-dhami-reaches-pipalkoti-to-attend-matri-shakti-sammelan-in-chamoli-2026-11-17",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T21:24:57.000Z",
-   "lang": "hi",
-   "summary": "मुख्यमंत्री पुष्कर सिंह धामी मंगलवार को चमोली जिले के पीपलकोटी पहुंचे। यहां उन्होंने मातृ शक्ति सम्मेलन में प्रतिभाग किया।",
-   "score": 2,
-   "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-17T16:28:19.914Z"
-  },
-  {
-   "id": "42e50085d87f",
-   "title": "Rahul Gandhi, Kharge mourn Uttarakhand road acc…",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQTNwbk9MWkVTZXEzSXRMc1NnNi04SGFSbU5VdEVPWEU1NTdJWHZSRW10SjRubGFpRGpLNzYtUVkxYndOYkx3aHVSQ1ktd094X3pyeGRWZVpWT2tfdmpBanRVdGlvR1Zyb3BNdXB2NV9lTDZTZ0tMNkZROW42Rzl0cDY2UkxLbVpQV0w5RW9WNHA4WnpiRG9pYXZWaURPOElKT0x5bWIwMXNLdHczS2VXWlZnUTVzaEpOb1VMZkljRzNWcHhaUk9SbE1QYw?oc=5",
-   "source": "United News of India",
-   "published": "2026-11-16T19:45:00.000Z",
-   "lang": "en",
-   "score": 2,
-   "cat": "अर्थव्यवस्था",
-   "sources": [],
-   "firstSeen": "2026-11-17T16:28:24.328Z"
-  },
-  {
-   "id": "dd1ce3274285",
-   "title": "Bareilly News: लोक संस्कृति के रंगों से भरा रहा उत्तराखंड स्थापना दिवस समारोह",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZ1NaMmtmb2xMNXpVSGJvaUJzQzA0UU5QQ2lMUndES2VKcEQtZzJ5clM1NEc5WFU4WmxGWFp4YVhOTklZeUxSYXVHVjZvX0hoSEtubEs4TTJQXzRzQ1V0anRzbDFVUVFIbThDZnVwbXZHc0hCOWl3UVB1ck9IbURKZlBaRVBFcHBzVE1jQUNJVS10dEVnSmF6Z2dRS3c5Y1Q3aU1FN1Y5UzVEVTBYM193Ni1MMThrZXRlc2N3dzdCR2owUDJ1bTdkcDdvejFOcUlsd19ZemJOUHJEMnFvMjVud2tWYUYyQlhHRENoMHFVa2JveVJlblVYbEFsMlozdnliMGViTTVOUk9PWlpFTUMxNDJJSdIBmAJBVV95cUxOS2h2VGQycnpoTThnRVZQZHRJMmh6b3ZGQnphSVJTaFhtT0VlWU9kSlo5RkFKcmplQnVla3dhODdGZ2l3YXJNUzJvTlVTb2NLV2x5RHZjejNaLVVlamR6cy0zZVNncnZQN2swdldCRzBNNTJVZVpaUjRqUHJEeW5RNWpVRmZ4bllpOVo1YjhuVWxaYjVneURGZXRZMzhybUc0UWJqZ04tTmc4b1BQRmNOSnhGRmw4d3ljQ1FUTFRsUWJYeXczX1poSXF4cGRhaUVNdGZxUTNWWFF2QmNnYUNSVDJUYWs1NjQ1VUhFSDVPUVA4MXQ1Y1pBWVRuTkxSTE4yQi1BSW5VVUVkT1pIdEdGbkJOV0FzczY2?oc=5",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T19:23:22.000Z",
-   "lang": "hi",
-   "score": 3,
-   "cat": "संस्कृति",
-   "sources": [
-    "Hindustan",
-    "inextlive"
-   ],
-   "firstSeen": "2026-11-17T01:57:18.599Z"
-  },
-  {
-   "id": "7597e9706407",
-   "title": "Udham Singh Nagar News: पंतनगर विवि के डॉ. कश्यप को सर्वश्रेष्ठ कुलपति का पुरस्कार",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd1dZR2ktS2Mwd2s0LV9FNElPU3ZFSU9oSXFzODVOQUV6NmRzUE5lQ25qOFQtdGtNc0ZKMmp1UUFVbmRsME5GMU9UbU53VzR6V0J0SzYwaG9HclJnOFlsamdxUVlpaTZMdVJhRE9zR0lCclZmaG84SGswbm5FR2NpVGFlREFaUkk2RzcwZ2NVN0J0RzJqQXU1eWhZODZyMXRtWmo4VHJjOWUydDY3WGhCM3Q0Q2dacEpkdlNiQnJORTdhNWI0bWdFN09HUWRwR2pwYU4xNDlFN3pxQUNQQjBHVV9ramhqWFNiNS1LdGxGb3Q5U1Q1UHV3XzdGZEU5OG1HMmUw0gGIAkFVX3lxTE5kSTB2dWJMNnRTTC01cnRPWmZxMXlITV9ndGJOQ0pGYXN5eVYteEMwWXZfWjhyazV1UDdHa1NRbEt1ZUw0djFjaDYta3AycEJvcGlRek5nek1nS002dlZROUpZZjRQaXo3UnBDRHVWNF9TWTFvR3JXQ1hrMXJhbnFDMmdnUE1mS05DSXFERzNZaGtOQXRfd2dURThXZFlOU0tKMU96M1dtWGZhM2JTaDRFam9uTzVaT0Y0aXdyTUw2M2pqZlNSUWRJLW9PTTZ5SUV2ZV84LWhYbmhUNF9od3dmMEQ1TVp2LUFhc093N015aGE0ck9SZVpfaVJXdUdnZ24zOXJudTM1QQ?oc=5",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T19:20:41.000Z",
-   "lang": "hi",
-   "score": 6,
-   "cat": "नियुक्ति",
-   "sources": [],
-   "firstSeen": "2026-11-17T01:57:19.682Z",
-   "summary": "पंतनगर विवि के डॉ. कश्यप को सर्वश्रेष्ठ कुलपति का पुरस्कार",
-   "read": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/dr-kashyap-of-pantnagar-university-receives-best-vice-chancellor-award-khatima-news-c-242-1-rdp1025-149801-2026-11-17"
   }
  ]
 }
