@@ -247,15 +247,23 @@ async function monthPdf(state) {
   state.monthlyPdf.push(m); await saveState(state); console.log('monthpdf: posted', m);
 }
 
-// `announce`: a one-off channel post from src/data/announcement.json {key, text (HTML), pin?}; each key is posted once.
+// `announce`: a one-off channel post from src/data/announcement.json {key, text (HTML), pin?} or {key, posts:[{text, photo?, pin?}]}; each key is posted once.
 async function announce(state) {
   const a = JSON.parse(await readFile('src/data/announcement.json', 'utf8').catch(() => '{}'));
-  if (!a.key || !a.text) return console.log('announce: nothing to post');
+  const posts = a.posts || (a.text ? [a] : []);
+  if (!a.key || !posts.length) return console.log('announce: nothing to post');
   state.announced ||= [];
   if (state.announced.includes(a.key)) return console.log('announce: already posted', a.key);
-  const r = await tg('sendMessage', { text: a.text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } });
-  if (a.pin && r?.message_id) await tg('pinChatMessage', { message_id: r.message_id, disable_notification: true }).catch((e) => console.log('pin failed', e.message));
-  state.announced.push(a.key); await saveState(state); console.log('announce: posted', a.key);
+  for (const [i, p] of posts.entries()) {
+    const id = posts.length > 1 ? `${a.key}#${i + 1}` : a.key;
+    if (state.announced.includes(id)) continue;
+    const r = p.photo
+      ? await tg('sendPhoto', { photo: p.photo, caption: p.text, parse_mode: 'HTML' })
+      : await tg('sendMessage', { text: p.text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } });
+    if (p.pin && r?.message_id) await tg('pinChatMessage', { message_id: r.message_id, disable_notification: true }).catch((e) => console.log('pin failed', e.message));
+    state.announced.push(id); await saveState(state); console.log('announce: posted', id);
+  }
+  if (posts.length > 1) { state.announced.push(a.key); await saveState(state); }
 }
 
 async function notices(given) {
