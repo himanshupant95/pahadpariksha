@@ -4,13 +4,15 @@ import Base from '../../layouts/Base.astro';
 import { STORE, STORE_URL, PYQ_BOOK } from '../../data/store';
 import { SITE } from '../../data/site';
 
-const { kit, pyq, combo, mock } = STORE;
+const { kit, pyq, combo, mock, ca, cacombo } = STORE;
+const all = [ca, cacombo, mock, pyq, kit, combo];
 const abs = (p: string) => new URL(p, SITE.url).href;
-// keywords: "uttarakhand gk pdf", "uksssc mock test pdf". The free "uksssc mock test" searches belong to /mock-test/.
-const title = `Uttarakhand GK PDF और UKSSSC Mock Test PDF: 10 टेस्ट ₹${mock.price}`;
-const description = `Uttarakhand GK PDF और UKSSSC Mock Test PDF हिंदी में: 10 मॉक टेस्ट ₹${mock.price}, ${PYQ_BOOK.qs} हल PYQ ₹${pyq.price}, पुलिस SI-कांस्टेबल किट ₹${kit.price}। व्याख्या सहित, तुरंत डाउनलोड।`;
+// keywords: "uttarakhand current affairs 2026 book pdf", "uttarakhand gk pdf", "uksssc mock test pdf". The free 2026 sample belongs to /current-affairs/uttarakhand-2026/. The free "uksssc mock test" searches belong to /mock-test/.
+const title = `Uttarakhand Current Affairs 2026 Book PDF ₹${ca.price} | GK PDF, Mock Test`;
+const description = `Uttarakhand Current Affairs 2026 की किताब (200 विषय, 200 MCQ) ₹${ca.price}। साथ में Uttarakhand GK PDF और UKSSSC Mock Test PDF: 10 मॉक टेस्ट ₹${mock.price}, ${PYQ_BOOK.qs} हल PYQ ₹${pyq.price}, पुलिस SI-कांस्टेबल किट ₹${kit.price}। व्याख्या सहित, तुरंत डाउनलोड।`;
 
 const exams = [
+  { e: 'करेंट अफेयर्स 2026 · हर परीक्षा', s: 'UKPSC · UKSSSC', pick: ca, alt: cacombo, why: 'पूरे साल के 200 विषय, MCQ सहित' },
   { e: 'पटवारी · लेखपाल · VPDO · स्नातक स्तर 2027', s: 'UKSSSC', pick: mock, why: 'विज्ञापन 87 के पूरे पाठ्यक्रम पर 10 टेस्ट' },
   { e: 'पुलिस SI / कांस्टेबल 2027', s: 'UKSSSC', pick: combo, alt: kit, why: 'उत्तराखंड GK + सामान्य हिंदी + GK का PYQ अभ्यास' },
   { e: 'Upper PCS · Lower PCS', s: 'UKPSC', pick: pyq, why: 'ज़्यादातर प्रश्न इन्हीं परीक्षाओं के प्रश्नपत्रों से' },
@@ -18,6 +20,12 @@ const exams = [
 ];
 
 const detail = [
+  { p: ca, h: 'Uttarakhand Current Affairs 2026 PDF: पूरे साल की किताब', tag: 'UKPSC और UKSSSC की सभी परीक्षाओं के लिए', pages: 225, inside: [
+      'जनवरी से दिसंबर 2026 तक के 200 विषय, हर विषय पर पूरा एक पन्ना',
+      'हर विषय में मुख्य बिंदु, जगह या पीछे की कहानी, नक़्शा और "यहाँ लोग फँसते हैं" वाली सावधानी',
+      '200 MCQ, उत्तर और व्याख्या सहित; जहाँ मिले, वहाँ पुराने पेपर का सवाल',
+      '52 ★ ज़रूरी विषय और आख़िरी दिन के 50 फ़ैक्ट',
+    ], not: 'तथ्य 31 दिसंबर 2026 तक जाँचे गए हैं। चित्र AI से बने हैं, सांकेतिक हैं। यह पहाड़ परीक्षा की अपनी किताब है, आयोग का प्रकाशन नहीं।' },
   { p: mock, h: 'UKSSSC Mock Test PDF: स्नातक स्तर के 10 मॉक टेस्ट', tag: 'UKSSSC समूह-ग स्नातक स्तर, विज्ञापन 87', pages: 149, inside: [
       '100-100 प्रश्नों के 10 टेस्ट, हर टेस्ट में सामान्य हिंदी 20, सामान्य ज्ञान और सामान्य अध्ययन 40, उत्तराखंड 40',
       'कुल 1,000 प्रश्न: 800 नए और 200 पिछले वर्षों के, जिन पर परीक्षा का नाम लिखा है',
@@ -49,6 +57,7 @@ const compare = [
 ];
 
 const faq = [
+  { q: 'Uttarakhand Current Affairs 2026 की किताब में क्या है?', a: `जनवरी से दिसंबर 2026 तक के 200 विषय, हर विषय पर एक पन्ना, 200 MCQ व्याख्या सहित और आख़िरी दिन के 50 फ़ैक्ट। 225 पेज की PDF ₹${ca.price} की है। GK PYQ बैंक के साथ कॉम्बो ₹${cacombo.price} का है।` },
   { q: 'UKSSSC Mock Test PDF में क्या मिलता है?', a: `UKSSSC समूह-ग स्नातक स्तर (विज्ञापन 87) के पाठ्यक्रम पर 100-100 प्रश्नों के 10 मॉक टेस्ट, यानी कुल 1,000 प्रश्न। हर टेस्ट के अंत में उत्तर कुंजी और हर प्रश्न की व्याख्या है। कीमत ₹${mock.price} है।` },
   { q: 'क्या UKSSSC का फ़्री मॉक टेस्ट भी है?', a: 'हाँ। मॉक टेस्ट पेज पर UKSSSC स्नातक स्तर, पुलिस कांस्टेबल और पुलिस SI के फ़्री टेस्ट बिना लॉगिन के मिलते हैं। समूह-ग मॉक टेस्ट 2027 की PDF भी फ़्री है। पहले उसे देकर स्तर परखिए, फिर ख़रीदिए।' },
   { q: 'PDF कैसे मिलेगी?', a: 'भुगतान सफल होते ही डाउनलोड बटन स्क्रीन पर आता है और डाउनलोड लिंक आपके ईमेल पर भी आता है। ईमेल न दिखे तो Spam या Promotions फ़ोल्डर देखिए।' },
@@ -65,10 +74,10 @@ const seller = { '@type': 'Organization', name: SITE.name, url: SITE.url };
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'ItemList', name: 'पहाड़ परीक्षा PDF',
-    itemListElement: [mock, pyq, kit, combo].map((p, i) => ({
+    itemListElement: all.map((p, i) => ({
       '@type': 'ListItem', position: i + 1,
       item: {
-        '@type': 'Product', name: p.title, sku: `pp-${p.key}`, url: abs(p.key === 'combo' ? '/store/#pdf' : `/store/#${p.key}`), image: abs(`${p.img}-960.webp`),
+        '@type': 'Product', name: p.title, sku: `pp-${p.key}`, url: abs(p.key === 'combo' || p.key === 'cacombo' ? '/store/#pdf' : `/store/#${p.key}`), image: abs(`${p.img}-960.webp`),
         description: p.points.join('। '), brand: { '@type': 'Brand', name: SITE.name }, inLanguage: 'hi',
         offers: { '@type': 'Offer', url: p.url, price: p.price, priceCurrency: 'INR', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', seller, hasMerchantReturnPolicy: returns },
       },
@@ -77,11 +86,11 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={title} description={description} schema={schema} image={`${pyq.img}-960.webp`}>
+<Base title={title} description={description} schema={schema} image={`${ca.img}-960.webp`}>
   <section class="st-hero">
     <p class="st-eye">पहाड़ परीक्षा PDF स्टोर</p>
-    <h1>Uttarakhand GK PDF और <span>UKSSSC Mock Test PDF</span>, हिंदी में</h1>
-    <p class="st-lead">UKPSC और UKSSSC की हर परीक्षा में उत्तराखंड GK आता है। 10 मॉक टेस्ट, {PYQ_BOOK.qs} असली PYQ और पुलिस SI-कांस्टेबल किट: प्रिंट करने लायक PDF, ₹{pyq.price} से।</p>
+    <h1>Uttarakhand Current Affairs 2026, <span>GK और Mock Test PDF</span></h1>
+    <p class="st-lead">UKPSC और UKSSSC की हर परीक्षा में उत्तराखंड GK आता है। नई किताब: 2026 के 200 करेंट अफेयर्स विषय। साथ में 10 मॉक टेस्ट, {PYQ_BOOK.qs} असली PYQ और पुलिस SI-कांस्टेबल किट, ₹{ca.price} से।</p>
     <div class="st-cta">
       <a class="st-btn" href="#kaun-si">अपनी परीक्षा चुनिए</a>
       <a class="st-btn st-ghost" href="#pdf">सभी PDF देखिए</a>
@@ -109,7 +118,7 @@ const schema = [
 
   <h2 id="pdf">सभी PDF</h2>
   <div class="st-grid">
-    {[mock, pyq, kit, combo].map((p) => (
+    {all.map((p) => (
       <article class={`st-card${p.key === 'combo' ? ' st-best' : ''}`}>
         {p.key === 'combo' && <span class="st-badge">सबसे फ़ायदेमंद · ₹{(p.was ?? p.price) - p.price} की बचत</span>}
         <a href={p.url} rel="noopener" target="_blank" data-store={p.key}>
@@ -125,7 +134,7 @@ const schema = [
     ))}
   </div>
 
-  <h2 id="tulna">तुलना एक नज़र में</h2>
+  <h2 id="tulna">परीक्षा वाली PDF की तुलना</h2>
   <div class="st-tbl"><table class="keep">
     <thead><tr><th scope="col"><span class="st-sr">तुलना</span></th><th scope="col">मॉक टेस्ट</th><th scope="col">PYQ बैंक</th><th scope="col">पुलिस किट</th><th scope="col" class="st-top">कॉम्बो</th></tr></thead>
     <tbody>
@@ -185,7 +194,7 @@ const schema = [
 
   .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 12px 0 8px; }
   .st-buy .st-btn { white-space: nowrap; }
-  @media (min-width: 1000px) { .st-grid { grid-template-columns: repeat(4, 1fr); } .st-buy .st-btn { padding: 8px 13px; font-size: .92rem; } }
+  @media (min-width: 1000px) { .st-grid { grid-template-columns: repeat(3, 1fr); } .st-buy .st-btn { padding: 8px 13px; font-size: .92rem; } }
   .st-card { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); box-shadow: 0 6px 18px rgba(15,23,42,.06); }
   .st-best { border: 2px solid #f59e0b; box-shadow: 0 10px 26px rgba(245,158,11,.22); }
   .st-badge { position: absolute; top: -12px; left: 14px; background: #b45309; color: #fff; font-size: .78rem; font-weight: 800; padding: 3px 10px; border-radius: 99px; }

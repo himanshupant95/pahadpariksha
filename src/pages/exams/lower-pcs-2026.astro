@@ -141,7 +141,7 @@ const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')
     <div><b>4. रोज़ करेंट</b><p><a href="/current-affairs/">उत्तराखंड करेंट अफेयर्स</a> रोज़ 10 मिनट। इकाई 5 पूरी तरह इसी से आती है।</p></div>
   </div>
 
-  <BuyPdf items={['pyq']} head="लोअर PCS: उत्तराखंड GK के असली PYQ एक PDF में" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
+  <BuyPdf items={['ca', 'pyq']} head="लोअर PCS: उत्तराखंड GK के असली PYQ एक PDF में" note={`UKPSC के ${PYQ_BOOK.papers} प्रश्नपत्रों के उत्तराखंड GK के ${PYQ_BOOK.qs} प्रश्न, विषयवार, व्याख्या सहित।`} />
   <h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
   {(schema.at(-1) as any).mainEntity.map((f: any) => <details class="fq"><summary>{f.name}</summary><p>{f.acceptedAnswer.text}</p></details>)}
 

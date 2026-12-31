@@ -1,4 +1,5 @@
 ---
+import BuyPdf from './BuyPdf.astro';
 import type { Point } from '../lib/digest';
 import { byCategory } from '../lib/digest';
 import PointList from './PointList.astro';
@@ -49,6 +50,7 @@ const tags = [...new Set(items.filter((p) => p.tag).map((p) => p.tag))];
 <p class="note">बिंदु समाचार शीर्षकों से AI सहायता द्वारा संकलित हैं और मूल स्रोत से जुड़े हैं। परीक्षा में लिखने से पहले आधिकारिक स्रोत से पुष्टि कीजिए।</p>
 <div class="print-brand foot">© <span class="notranslate" translate="no">पहाड़ परीक्षा</span>, pahadpariksha.in: मुफ़्त अध्ययन सामग्री, उत्तराखंड की परीक्षाओं के लिए</div>
 
+<div class="no-print"><BuyPdf items={['ca', 'cacombo']} head="2026 के करेंट अफेयर्स, एक किताब में" note="200 विषय, 200 MCQ और आख़िरी दिन के 50 फ़ैक्ट। तथ्य 31 दिसंबर 2026 तक जाँचे गए।" /></div>
 <style>
   h1 .sub { display: block; font-size: 1.05rem; color: var(--muted); font-weight: 600; margin-top: 4px; }
   .lead { margin-top: 4px; }

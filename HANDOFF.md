@@ -736,3 +736,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - UKPSC (built-in browser on the owner's PC, all candidate-corner sections and the calendar): one new notice, Lower PCS 2026 stage 1 objections on question structure (28 Dec). Series A paper goes online 30 Dec, free objections till 5 Jan 2027 23:59, key comes in stage 2 with a separate notice. Added to notices.json (lss26obj2812), calendar.ts, the Lower PCS page (steps + FAQ) and its answer-key page. TODO after 30 Dec: compare the official series A paper with our Set C text.
 - UKSSSC homepage: nothing new since 24 Dec.
 - Firecrawl with location IN opens the psc.uk.gov.in homepage (announcement titles and dates), but its inner pages and PDFs fail. In the built-in browser, open the homepage, then `fetch('/candidate-corner/answerkey')` from the page gives the full table with PDF links.
+
+## 2026-12-31: "करेंट अफेयर्स 2026" book (200 topics) on sale
+
+- Instamojo: book ₹79 (`/product/uttarakhand-current-affairs-2026`, product 7773798) and combo with PYQ bank ₹149 (`…-pyq-combo`, 7773797), 3 downloads each. Files are not in the repo.
+- Site: `ca` and `cacombo` in `src/data/store.ts`; buy boxes on home, /current-affairs/ (and week/month pages), the free 20-topic page, exam pages; /store/ title and H1 now lead with the book.
+- Keywords: "uttarakhand current affairs 2026 book pdf" belongs to /store/; the free sample keeps /current-affairs/uttarakhand-2026/.

@@ -2,6 +2,7 @@
 import { storyDays } from '../../lib/stories';
 // Daily Uttarakhand current affairs — ONE page for every day's edition (newest first), rolling 30-day window.
 // Older days live on in the weekly/monthly compilations linked at the bottom.
+import BuyPdf from '../../components/BuyPdf.astro';
 import Base from '../../layouts/Base.astro';
 import CaCards from '../../components/CaCards.astro';
 import { SITE } from '../../data/site';
@@ -181,6 +182,7 @@ const stories = new Set(storyDays().map(([d]) => d));
   </>)}
 
   <section class="cw arch-wrap" aria-labelledby="archive">
+    <BuyPdf items={['ca', 'cacombo']} head="2026 के करेंट अफेयर्स, एक किताब में" note="200 विषय, 200 MCQ और आख़िरी दिन के 50 फ़ैक्ट। तथ्य 31 दिसंबर 2026 तक जाँचे गए।" />
     <h2 id="archive" class="dsp sec">पुराने संस्करण</h2>
     <p class="muted">यह पेज पिछले {CA_WINDOW_DAYS} दिन दिखाता है: पिछले {FULL_DAYS} दिन पूरे विवरण के साथ, उससे पहले के दिन शीर्षकों में। पुराने बिंदु साप्ताहिक और मासिक संकलन में विषय के हिसाब से मिलेंगे।</p>
     <div class="arch">

@@ -8,7 +8,7 @@ export const PYQ_BOOK = { qs: 553, papers: 28, pages: 73, official: 8 };
 export const STORE_URL = 'https://pahadpariksha.myinstamojo.com/';
 
 export interface StoreItem {
-  key: 'kit' | 'pyq' | 'combo' | 'mock';
+  key: 'kit' | 'pyq' | 'combo' | 'mock' | 'ca' | 'cacombo';
   title: string;
   short: string;
   price: number;
@@ -19,7 +19,31 @@ export interface StoreItem {
   img: string; // cover from public/images/store/<key>-480.webp, -640.webp and -960.webp (square)
 }
 
+// "उत्तराखंड करेंट अफेयर्स 2026" book (built outside the repo; facts checked to 31 Dec 2026).
+export const CA_BOOK = { topics: 200, mcq: 200, facts: 50, star: 52, pages: 225 };
+
 export const STORE: Record<StoreItem['key'], StoreItem> = {
+  ca: {
+    key: 'ca',
+    img: '/images/store/ca',
+    title: 'उत्तराखंड करेंट अफेयर्स 2026: 200 विषय और 200 MCQ (PDF)',
+    short: 'करेंट अफेयर्स 2026 किताब',
+    price: 79,
+    url: 'https://pahadpariksha.myinstamojo.com/product/uttarakhand-current-affairs-2026',
+    points: ['जनवरी से दिसंबर 2026 के 200 विषय, हर एक पर पूरा पन्ना', '200 MCQ, उत्तर और व्याख्या सहित', '52 ★ ज़रूरी विषय और आख़िरी दिन के 50 फ़ैक्ट', '225 पेज की PDF'],
+    tone: 'linear-gradient(135deg,#7c2d12,#065f46)',
+  },
+  cacombo: {
+    key: 'cacombo',
+    img: '/images/store/cacombo',
+    title: 'कॉम्बो: करेंट अफेयर्स 2026 + GK PYQ बैंक (2 PDF)',
+    short: 'करेंट अफेयर्स + PYQ',
+    price: 149,
+    was: 178,
+    url: 'https://pahadpariksha.myinstamojo.com/product/uttarakhand-current-affairs-2026-pyq-combo',
+    points: [`200 विषय वाली किताब (225 पेज) + PYQ बैंक (${PYQ_BOOK.pages} पेज)`, 'एक ZIP फ़ाइल में दोनों PDF', '₹29 की बचत'],
+    tone: 'linear-gradient(135deg,#9a3412,#14532d)',
+  },
   mock: {
     key: 'mock',
     img: '/images/store/mock',
