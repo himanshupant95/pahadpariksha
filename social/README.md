@@ -33,3 +33,5 @@
 - `tools/make_fb_cover.py`: branded Facebook cover from facebook/cover-nainital-night-1640x624.jpg.
 - `tools/make_list_card.py`: simple daily reel + pin from one JSON list (`lists/`).
 - `tools/make_comic_reel.py`: creative comic reel from 6 panels + subtitles (`stories/`).
+
+**31 Dec 2026, "करेंट अफेयर्स 2026" book launch** (picture `public/images/store/ca-1024.jpg`, text approved by Himanshu): Instagram instagram.com/pahadpariksha/p/DhmYWZhMiai/, Facebook Page photo post, Pinterest pin (GK board, link /store/), Telegram (book and combo, `announcement.json` key 2026-12-31-ca-book). Still to do: combo post on the other three, planned 2 Jan.
