@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T03:45:18.359Z",
+ "updated": "2026-12-31T06:42:08.066Z",
  "items": [
+  {
+   "id": "b0b02a9cb28c",
+   "title": "Uttarakhand Youth Festival CM धामी की युवाओं को सौगात",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFE1UTZPZl9YVlhrZG53RE5NYzdudkh6ZnJPVmZFOHY0X1VrU1lXV0FuOEl2TkdpZjBjQmtYVzdaa3hQQVk5UThCOHlIUWFqNnRtajJqSEk4ZVZxUGlOZzBQMFJmOEN0VkFLcDJoRWRjWkpvZ1FPaGV2cldXSnpWWVc5RFk2UQ?oc=5",
+   "source": "Jagmarg News",
+   "published": "2026-12-31T06:03:17.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-31T06:42:06.271Z"
+  },
+  {
+   "id": "1a6690d67a26",
+   "title": "Uttarakhand News: कैबिनेट मंत्री गणेश जोशी ने PWD अधिकारियों को दिए सख्त निर्देश, लंबित काम जल्द पूरे करने का दिया आदेश",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdXk3ZTlPdVhpdldPZGdGYlZDaUhaVkpBV29YS1cyYl9kUnNBeXNuTGRGU29oX2NvOURIc0hsMklDTUo1dUFub3cxSll2Z05lNFFxN3ZxdW53S3NiZ1VYVnRJRmlvLTV6eGJMZDFkZnItdUx2MEhOZ0g3Yk55Tzk0X2RDUF85aVRwVWk4a3M2RWd2V0pocEJoTjNxaGxoTHdBeVJSVnJQRUxwY0J0VVFScDVwR1NuQzFQd2RfUjdFUTRweWZoTFk1LUNYb1ZwT0FVdnlvRVhpUFU2cjdlQjR3Zlp6QTNMV0lRLXh3amNB?oc=5",
+   "source": "Khabar Fast",
+   "published": "2026-12-31T05:25:00.000Z",
+   "lang": "hi",
+   "score": 3,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2026-12-31T06:42:05.240Z"
+  },
+  {
+   "id": "6b11da6c9915",
+   "title": "नए साल में हरिद्वार सहित उत्तराखंड के चार जिलों में बदलेगी व्यवस्था, 30 अप्रैल तक लागू रहेगा अर्धकुंभ 'मेला एक्ट, आ सकते हैं पीएम मोदी - haridwar system change from new year 2027 due to ardh kumbh mela arra",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVliVTh3WWF5TlBkMHE4VWozaGxPUVdtRHJXdlg4TVlzTTVzNTIxLUVZM3M5c0xTSWJUTnpxZFVhNmRWS1BONHVlYl8xNEN6akk1Z2FOc3FOYml6UTdwSnRuSnExQVVWUkVmWVhUVTdzZkItMnpRVzYxN0p0NU1PdTBBem5fLXNmUGxDdzBSd2QxRUxUZkVscURjMElrZHlDRXNrOEpoaU10dnpOUzdQSjZJcFRETTZOTzN0eGhyNlBBMDVhYVRLM3BjM1BYQWp5?oc=5",
+   "source": "Jagran",
+   "published": "2026-12-31T04:31:00.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "संस्कृति",
+   "sources": [],
+   "firstSeen": "2026-12-31T06:42:04.129Z"
+  },
   {
    "id": "ad6ffa868a51",
    "title": "कॉर्बेट जिप्सी संचालकों को राहत, राज्यपाल के आदेश पर क्लीयर हुआ पुराना पेमेंट, एसोसिएशन ने जताया आभार",
@@ -153,7 +189,9 @@
    "lang": "en",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "India TV Hindi"
+   ],
    "firstSeen": "2026-12-30T18:36:06.827Z"
   },
   {
@@ -481,7 +519,8 @@
    "score": 2,
    "cat": "योजना/नीति",
    "sources": [
-    "Naya Bharat Live"
+    "Naya Bharat Live",
+    "RajyaSameeksha"
    ],
    "firstSeen": "2026-12-30T14:41:49.416Z"
   },
@@ -811,8 +850,12 @@
    "lang": "hi",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
-   "firstSeen": "2026-12-30T06:41:53.872Z"
+   "sources": [
+    "Amar Ujala"
+   ],
+   "firstSeen": "2026-12-30T06:41:53.872Z",
+   "summary": "सैनिक कल्याण विभाग के निदेशक ब्रिगेडियर डीएस बसेड़ा (सेनि) ने बताया कि रक्षा मंत्री राजनाथ सिंह तीन जनवरी को सैन्य धाम का लोकार्पण करेंगे।",
+   "read": "https://www.amarujala.com/dehradun/defence-minister-rajnath-singh-to-inaugurate-sainya-dham-on-january-3-in-dehradun-2026-12-31"
   },
   {
    "id": "4acc2a743446",
@@ -823,7 +866,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "रिपोर्ट/रैंकिंग",
-   "sources": [],
+   "sources": [
+    "Newsdesk"
+   ],
    "firstSeen": "2026-12-30T06:41:53.829Z"
   },
   {
@@ -1064,7 +1109,8 @@
    "score": 3,
    "cat": "योजना/नीति",
    "sources": [
-    "Panchjanya"
+    "Panchjanya",
+    "Breaking Tube"
    ],
    "firstSeen": "2026-12-29T23:53:04.834Z"
   },
@@ -31198,118 +31244,6 @@
    "cat": "संस्कृति",
    "sources": [],
    "firstSeen": "2026-11-16T12:20:44.743Z"
-  },
-  {
-   "id": "b870d607d660",
-   "title": "Bageshwar News: बॉक्सिंग में कविता, भूमिका और अक्षिता ने जीता स्वर्ण",
-   "link": "https://www.amarujala.com/uttarakhand/bageshwar/kavita-bhumika-and-akshita-won-gold-in-boxing-bageshwar-news-c-231-1-bgs1005-129412-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T06:16:16.000Z",
-   "lang": "hi",
-   "summary": "बॉक्सिंग में कविता, भूमिका और अक्षिता ने जीता स्वर्ण",
-   "score": 3,
-   "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.453Z"
-  },
-  {
-   "id": "503a55ba654b",
-   "title": "Bageshwar News: बुजुर्ग पेंशनर हुए सम्मानित",
-   "link": "https://www.amarujala.com/uttarakhand/bageshwar/elderly-pensioners-honored-bageshwar-news-c-231-1-bgs1005-129411-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T06:05:34.000Z",
-   "lang": "hi",
-   "score": 3,
-   "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.454Z"
-  },
-  {
-   "id": "cf44bb01e32e",
-   "title": "उत्तराखंड महोत्सव में लोकनृत्य और गीतों की प्रस्तुतियां: लखनऊ में छोलिया, झोड़ा, छपेली के साथ जैविक उत्पादो...",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR3YxSHNxNTdad2w4dFdVbC1HZ1hZeG5lMFJBMWR0d3JsQ09HS1JYZDhBU0tGMjhrbUNacXAxQzI0WDU3a3BkbVdNWHYwb0tqNWlFeHNjVVNKR3NLaU1Va0dLSXJ3WUcwS21UUTI5T0h2c01aMWwxaktUOWtSN0VpX3pDb1RMRWppYkhUc0dFV0pWaFFSNl9XUlhhRWFyRFVJS2tUQmVYd0k4c2N2aFk1UnBEV3RIa2JCd1VIMUlrcGV5Z0tLc0U2RlNFeEhzZEZKQm02RGJjRnFseFZ3cENhR9IB5gFBVV95cUxPeWJNT05CV2V4R0FBMUdqUU80MDRTa1RjcDJoM0liSEhrUWhCUDZJS0FHWkcwSlNjTWd6TWpEN05kSE1vOXNfSm5oOWVzTEhWM1FqeV9uanpENzRfVTVCTzhPX2F0bGRvQUw4eU54c3BiVnBxZ0FFX1hKRzByTnJ2WnFCU1ZOblJqTXFNckZRYjR4TmExX0NDaVJKVEJWWkhhUlg2MU9RY0ZEbDNHUHU2aWtUT0xobFY0eGVld0ROaHRYQ0xiWlYtWFdIamdhUm9fNUhac0pmRWNBZHJEbnVZVVJqQ0NhUQ?oc=5",
-   "source": "Dainik Bhaskar",
-   "published": "2026-11-16T05:48:22.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [
-    "Dainik Bhaskar"
-   ],
-   "firstSeen": "2026-11-16T12:20:44.730Z"
-  },
-  {
-   "id": "3b384e13e887",
-   "title": "Pithoragarh News: क्रिकेट उद्घाटन मैच गोरंग घाटी वॉरियर्स ने जीता",
-   "link": "https://www.amarujala.com/uttarakhand/pithoragarh/gorang-valley-warriors-won-the-opening-cricket-match-pithoragarh-news-c-230-1-pth1005-148987-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T05:43:40.000Z",
-   "lang": "hi",
-   "summary": "स्पोर्ट्स स्टेडियम में सोमवार को पिथौरागढ़ प्रो लीग सीजन प्रथम, क्रिकेट टूर्नामेंट की शुरुआत हुई।",
-   "score": 2,
-   "cat": "परियोजना",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.399Z"
-  },
-  {
-   "id": "de7191787d31",
-   "title": "Pithoragarh News: महामंगलेश्वर सांस्कृतिक दल गोली प्रथम",
-   "link": "https://www.amarujala.com/uttarakhand/pithoragarh/mahamangaleshwar-cultural-group-goli-pratham-pithoragarh-news-c-229-1-shld1026-146870-2026-11-16",
-   "source": "Amar Ujala",
-   "published": "2026-11-16T05:41:33.000Z",
-   "lang": "hi",
-   "summary": "युवा कल्याण व प्रांतीय रक्षक दल विभाग द्वारा सोमवार को चंपावत ब्लॉक सभागार में ब्लॉक स्तरीय युवा महोत्सव का आयोजन किया गया।",
-   "score": 2,
-   "cat": "रिपोर्ट/रैंकिंग",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.400Z"
-  },
-  {
-   "id": "e6d2d8f497c2",
-   "title": "मुख्यमंत्री धामी ने ‘रैबार उत्तराखण्ड @26 : मिशन 2047’ में भाग लिया, विकसित उत्तराखण्ड का रोडमैप साझा किया",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMlR2WUFZTTJ0V1F1S1lwTzM1VEVXU2JEblJXZHBVai1CaGpCeFZVNnpvSGQ0Rm1EM25tMkFOeEcwR2ZpT3BiZ2ptajdRREh5M0g3UjNrWU53bk9ZVzNlYXI0UWRGNGsxOE93NnhDbFpmbm9NRkFqRmJQcHI4Q08wUkZTbG5OSHVMTkZ0ZXI1VlJ4VlpGeDlFeVl4ZzJNYVJubmpOMWZwb9IBrAFBVV95cUxQZ3V0RUpvSFhSMTRhN3UtU2VucVVCRW9ubFk0emVwOFUxS2Q5Rmk4R1dMSXhIZmlfbjF1eU5DVHdxdGdodjZPVV90a0tPVzhaV1VIbktFMTAzN2taMFNzWDdjYTlYdlJjSGRwZl9kWFpxc2VKWVJZZy14LS1FYnU5dUZXa3hGTzZPTzR2Vk10TmozRHFKOVZZSkE5NnBERG1HUGotZkU0cWNqb3I5?oc=5",
-   "source": "Panchjanya",
-   "published": "2026-11-16T05:21:00.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-16T12:20:45.899Z"
-  },
-  {
-   "id": "4cb075bcb4a3",
-   "title": "मुख्यमंत्री धामी ने कालाढूंगी में नारी शक्ति सम्मान समारोह में 22 महिलाओं को किया सम्मानित",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ29PbTNIUjFObmJFaVhVVW4xOUFmb2pJVHNfUnNCR1FMSVVneGRsWm5YRS0wUXR1R2RVWFpTbkZfT1l5RzVUdTJJRzhVS000UFkxdDNkZk9HNlh2Tm9IZkNUT3NhTE1MUmNnUFNyaTR4Mm5CMVRDbHp0Slg2aXdVemc2OEIyaWxrTlpGaEpjZHZrY0QtTDVHWjEtdGY4ajhRdmhfcVZFZnRlLTZHTjRHcVdSeE5LSzhRbDlwV1BKcFB1b184QktMUjlDQUdWeWU1OGFVQmFIT1BpRGFpUFN30gHkAUFVX3lxTE1LNWxYWl95NjRGLV8wV2Y1cjdRQURNMlkwU2VKVEFsa2pDaVF6MXVOSkJrQm1lR1k3Z28zczY0T2IyMnRpUk5rN0dfZjQzWXZCeW9hT25jbndmSUlreDU0ZHJ2RjRLX0lIUmhBZ1ZtSDM3dl9sUV9FcUlCWFRqT3I3b2dJYVhUOWtjS25RSDl3Q0xucXd2ZTRPdVEyUjJhbUpVSGhsRjhBVzJyM3FVMnhsY3dSMEkyamVoSVdBNkhpd2NvZVhqQ2lVdl90S0NCZ1lSMXJXWk5Ccmgza2M2ZVJNRHZJaw?oc=5",
-   "source": "Panchjanya",
-   "published": "2026-11-16T04:54:00.000Z",
-   "lang": "hi",
-   "score": 3,
-   "cat": "पुरस्कार/खेल",
-   "sources": [
-    "Inshorts",
-    "News Watch India",
-    "Navbharat Times",
-    "awaaz24x7.com",
-    "Oneindia Hindi",
-    "The Bharat Now",
-    "Prabhat Khabar",
-    "Amar Ujala"
-   ],
-   "firstSeen": "2026-11-16T12:20:45.583Z",
-   "summary": "राज्य आंदोलनकारी महिलाओं को किया सम्मानित",
-   "read": "https://www.amarujala.com/uttarakhand/pauri/state-agitating-women-honored-shrinagar-news-c-53-1-sri1002-128540-2026-11-14"
-  },
-  {
-   "id": "70e2411cf814",
-   "title": "चंपावत:राष्ट्रीय कुमाउनी भाषा सम्मेलन में जनार्दन चिलकोटी को मिला ‘जमुना देवी खनी स्मृति कुमाउनी संस्मरण लेखन पुरस्कार’",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZmw2RkZnUGZHVTRDbllWTllZX3dad0x2X19Ma3d3czA2OGhoUTh3QXdhVlZQcjRGT2lTZVgxSnAwRWpCY0VxRXUyVWVKTmZWclVQU0JCNzdUZl8wVHd2MkNYY0pBbVlXUkF2TEpBWnNvc1V2c29qUXFwWkhCVHE3Ynhsb050UkxLQjlGb2cyRmN1VXRITUZGdzZtYVVmajRSRGZZZjhKa2c5V3J5ZDFuTVh5M2s5QWVrcGxwSXh0T3VmQnR6R0stRV9SbzU4REsyblNnXzlfakFEc052TVdCOEViWmRQcFlmVm1pUWczbUdSVE5xLUpzMk8wQ2FmMDhFc0c3SDB3?oc=5",
-   "source": "Kali Kumaun Khabar",
-   "published": "2026-11-16T04:04:00.000Z",
-   "lang": "hi",
-   "score": 3,
-   "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-11-16T12:20:45.594Z"
   }
  ]
 }
