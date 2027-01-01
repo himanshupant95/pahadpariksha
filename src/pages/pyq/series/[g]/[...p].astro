@@ -84,7 +84,7 @@ const schema = [
         <div class="opts">{q.o.map((o, j) => <button type="button" data-i={j}><b>({L[j]})</b> {o}</button>)}</div>
         <details>
           <summary>उत्तर और व्याख्या</summary>
-          {q.gov && <p class="ex"><b>सही उत्तर (सरकारी स्रोत): {q.gov.a}</b><br />{q.gov.s} <a href={q.gov.u} target="_blank" rel="noopener nofollow">स्रोत देखिए</a></p>}
+          {q.gov && <p class="ex"><b>{q.gov.l ?? 'सही उत्तर (सरकारी स्रोत)'}: {q.gov.a}</b><br />{q.gov.s} <a href={q.gov.u} target="_blank" rel="noopener nofollow">स्रोत देखिए</a></p>}
           {q.a === null
             ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class={q.gov ? "ans key" : "ans"}>{q.gov ? "आयोग की कुंजी" : "उत्तर"}: ({L[q.a]}) {q.o[q.a]}</p>}

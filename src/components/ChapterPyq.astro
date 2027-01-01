@@ -22,7 +22,7 @@ const SHOW = 8;
       {items.slice(0, SHOW).map(({ p, q, i }) => (
         <li>
           <a class="cp-q" href={`/pyq/${p.slug}/#q${i + 1}`}>{q.q}</a>
-          {q.gov && <span class="cp-gov">सही उत्तर (सरकारी स्रोत): <b>{q.gov.a}</b></span>}
+          {q.gov && <span class="cp-gov">{q.gov.l ?? 'सही उत्तर (सरकारी स्रोत)'}: <b>{q.gov.a}</b></span>}
           <span class={q.gov ? 'cp-key' : 'cp-a'}>{q.a === null ? 'आयोग ने यह प्रश्न हटाया या बोनस किया' : <>{q.gov ? 'आयोग की कुंजी' : 'उत्तर'}: <b>{q.o[q.a]}</b></>}</span>
           {q.a !== null && <span class="cp-e">{firstSentence(q.e)}</span>}
           {q.now && <span class="cp-now">स्थिति अब: {q.now}</span>}
@@ -37,7 +37,7 @@ const SHOW = 8;
           {items.slice(SHOW).map(({ p, q, i }) => (
             <li>
               <a class="cp-q" href={`/pyq/${p.slug}/#q${i + 1}`}>{q.q}</a>
-              {q.gov && <span class="cp-gov">सही उत्तर (सरकारी स्रोत): <b>{q.gov.a}</b></span>}
+              {q.gov && <span class="cp-gov">{q.gov.l ?? 'सही उत्तर (सरकारी स्रोत)'}: <b>{q.gov.a}</b></span>}
           <span class={q.gov ? 'cp-key' : 'cp-a'}>{q.a === null ? 'आयोग ने यह प्रश्न हटाया या बोनस किया' : <>{q.gov ? 'आयोग की कुंजी' : 'उत्तर'}: <b>{q.o[q.a]}</b></>}</span>
               {q.a !== null && <span class="cp-e">{firstSentence(q.e)}</span>}
           {q.now && <span class="cp-now">स्थिति अब: {q.now}</span>}

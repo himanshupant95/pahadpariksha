@@ -65,7 +65,7 @@ const faq = [
         <ol class="opts" type="a">{q.o.map((o) => <li>{o}</li>)}</ol>
         <details>
           <summary>उत्तर देखिए</summary>
-          {q.gov && <p class="gov"><b>सही उत्तर (सरकारी स्रोत): {q.gov.a}</b><br />{q.gov.s} <a href={q.gov.u} target="_blank" rel="noopener nofollow">स्रोत देखिए</a></p>}
+          {q.gov && <p class="gov"><b>{q.gov.l ?? 'सही उत्तर (सरकारी स्रोत)'}: {q.gov.a}</b><br />{q.gov.s} <a href={q.gov.u} target="_blank" rel="noopener nofollow">स्रोत देखिए</a></p>}
           {q.a === null
             ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class={q.gov ? "ans key" : "ans"}>{q.gov ? "आयोग की कुंजी" : "उत्तर"}: ({LETTER[q.a].toLowerCase()}) {q.o[q.a]}</p>}
