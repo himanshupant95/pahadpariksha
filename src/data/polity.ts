@@ -4,7 +4,7 @@
 // Language rule (owner, 20 Nov 2026): simple everyday Hindi in full sentences; keep a constitutional term only
 // where the exam uses it, and explain it in brackets. Avoid telegraphic notes, symbols (आगे ≠ ·) and stacked semicolons.
 
-export const VERIFIED_ON = '2026-12-10';
+export const VERIFIED_ON = '2027-01-01';
 
 export const PSERIES = {
   name: 'उत्तराखंड राजव्यवस्था',
@@ -89,14 +89,14 @@ export const OFFICE: Office[] = [
   { post: 'मुख्यमंत्री', name: 'पुष्कर सिंह धामी', since: '4 जुलाई 2021 से। दूसरा कार्यकाल 23 मार्च 2022 से', src: { t: 'मुख्यमंत्री कार्यालय', u: 'https://cm.uk.gov.in/' } },
   { post: 'विधानसभा अध्यक्ष', name: 'ऋतु खंडूड़ी भूषण', since: '26 मार्च 2022 से। राज्य की पहली महिला अध्यक्ष', src: { t: 'उत्तराखंड विधानसभा', u: 'https://ukvidhansabha.uk.gov.in/dpages/speaker' } },
   { post: 'नेता प्रतिपक्ष', name: 'यशपाल आर्य', since: '2022 से', src: { t: 'लोक भवन प्रेस नोट, 9 मार्च 2026', u: 'https://governoruk.gov.in/?p=57600' } },
-  { post: 'मुख्य न्यायाधीश, उच्च न्यायालय', name: 'न्यायमूर्ति मनोज कुमार तिवारी (कार्यवाहक)', since: '9 अक्टूबर 2026 से (मुख्य न्यायाधीश मनोज कुमार गुप्ता 8 अक्टूबर 2026 को सेवानिवृत्त, कॉलेजियम ने 26 अक्टूबर 2026 को न्यायमूर्ति सुधीर सिंह की सिफ़ारिश की, नियुक्ति बाकी)', src: { t: 'SCC Online (8 अक्टूबर 2026): केंद्र की 6 अक्टूबर 2026 की अधिसूचना, अनुच्छेद 223', u: 'https://www.scconline.com/blog/post/2026/10/08/manoj-kumar-tiwari-appointed-acting-chief-justice-uttaranchal-high-court/' }, note: 'कार्यवाहक' },
+  { post: 'मुख्य न्यायाधीश, उच्च न्यायालय', name: 'न्यायमूर्ति सुधीर सिंह (नियुक्त)', since: 'केंद्र की अधिसूचना 31 दिसंबर 2026 की। शपथ लेने तक न्यायमूर्ति मनोज कुमार तिवारी कार्यवाहक मुख्य न्यायाधीश हैं', src: { t: 'Bar and Bench (31 दिसंबर 2026): केंद्र की अधिसूचना', u: 'https://www.barandbench.com/news/justice-sudhir-singh-appointed-chief-justice-of-uttarakhand-high-court' }, note: 'शपथ बाकी' },
   { post: 'राज्य निर्वाचन आयुक्त', name: 'सुशील कुमार', since: '', src: { t: 'राज्य निर्वाचन आयोग, उत्तराखंड', u: 'https://sec.uk.gov.in/' } },
   { post: 'छठा राज्य वित्त आयोग (अध्यक्ष)', name: 'एन. रविशंकर', since: 'सिफ़ारिशें 1 अप्रैल 2026 से 5 साल के लिए', src: { t: 'लोक भवन प्रेस नोट, 31 मार्च 2026', u: 'https://governoruk.gov.in/?p=58515' } },
   { post: 'मुख्य सचिव', name: 'आनंद बर्द्धन', since: '31 मार्च 2025 से। राज्य के 19वें मुख्य सचिव', src: { t: 'लोक भवन प्रेस नोट, 22 जुलाई 2026', u: 'https://governoruk.gov.in/?p=62073' } },
   { post: 'पुलिस महानिदेशक', name: 'दीपम सेठ', since: 'नवंबर 2024 से। राज्य के 13वें DGP', src: { t: 'लोक भवन प्रेस नोट, 1 अगस्त 2026', u: 'https://governoruk.gov.in/?p=62402' } },
   { post: 'अध्यक्ष, उत्तराखंड लोक सेवा आयोग', name: 'ले. जन. गजेंद्र जोशी (से.नि.)', since: 'जुलाई 2026 से', src: { t: 'लोक भवन प्रेस नोट, 23 जुलाई 2026', u: 'https://governoruk.gov.in/?p=62110' } },
   { post: 'मुख्य सूचना आयुक्त', name: 'राधा रतूड़ी', since: 'अप्रैल 2025 से। इस पद पर पहली महिला', src: { t: 'लोक भवन प्रेस नोट, 24 सितंबर 2025', u: 'https://governoruk.gov.in/?p=52534' } },
-  { post: 'विधानसभा उपाध्यक्ष', name: 'पद ख़ाली (2022 से)', since: '', src: { t: 'दूसरे स्रोतों से। विधानसभा की वेबसाइट से पुष्टि बाकी', u: 'https://ukvidhansabha.uk.gov.in/' }, note: 'पुष्टि बाकी' },
+  { post: 'विधानसभा उपाध्यक्ष', name: 'पद ख़ाली (2022 से)', since: '', src: { t: 'उत्तराखंड विधानसभा: उपाध्यक्षों की सूची (आख़िरी नाम 2022 तक)', u: 'https://ukvidhansabha.uk.gov.in/dpages/deputy-speaker' } },
 ];
 
 export interface TL { d: string; e: string; kind: Kind }
@@ -138,6 +138,7 @@ export const TIMELINE: TL[] = [
   { d: '9 अक्टूबर 2026', e: 'मुख्य न्यायाधीश मनोज कुमार गुप्ता की सेवानिवृत्ति के बाद न्यायमूर्ति मनोज कुमार तिवारी कार्यवाहक मुख्य न्यायाधीश बने।', kind: 'समसामयिक' },
   { d: '19 अक्टूबर 2026', e: 'डॉ. ढाल सिंह बिसेन ने राज्यपाल पद की शपथ ली।', kind: 'समसामयिक' },
   { d: '10 दिसंबर 2026', e: 'विधानसभा ने विशेष सत्र में संविधान (132वाँ संशोधन) विधेयक 2026 के अनुसमर्थन का संकल्प पारित किया। राष्ट्रपति की स्वीकृति 12 दिसंबर 2026 को मिली और यह संविधान (107वाँ संशोधन) अधिनियम, 2026 बना। परिसीमन के बाद विधानसभा 70 से 105 सीटों की होगी, 33% महिला आरक्षण के साथ।', kind: 'समसामयिक' },
+  { d: '31 दिसंबर 2026', e: 'केंद्र ने न्यायमूर्ति सुधीर सिंह को उत्तराखंड उच्च न्यायालय का मुख्य न्यायाधीश नियुक्त किया। शपथ बाकी है।', kind: 'समसामयिक' },
 ];
 
 // Places where sources disagree: shown, never silently resolved.

@@ -793,3 +793,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - `polity/chief-minister-council-of-ministers`: new `#parichay` (all ten, one by one), six by-election cases, March 2026 portfolios, quiz 12 to 18.
 - Corrected site-wide: Harish Rawat did not take oath three times (the government was restored on 11 May 2016). Tiwari is the only CM to complete five years in one Assembly; Dhami completed five continuous years on 4 July 2026 across two.
 - Recheck after the 2027 Assembly election: current CM, ministers, portfolios, "longest" and "only" claims.
+
+## 1 Jan 2027: Governor and Vidhan Sabha chapters checked
+- Gurmit Singh's last day is 19 Oct 2026 everywhere (some pages said 18). Sixth State Finance Commission: formed January 2025, report 31 March 2026.
+- State universities are 12 now: Uttarakhand State Sports University, Gaulapar (Act 12 of 2025) is the newest. Lok Bhavan's own list still showed 11 when last read.
+- Vidhan Sabha page: added deputy speakers and leaders of opposition.
+- Justice Sudhir Singh notified as Chief Justice on 31 Dec 2026. **When he takes oath**, update `OFFICE` in `src/data/polity.ts`, `judiciary.astro` and the year-review page.
