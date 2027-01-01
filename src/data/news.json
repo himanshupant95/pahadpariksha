@@ -1,6 +1,31 @@
 {
- "updated": "2027-01-01T18:35:55.967Z",
+ "updated": "2027-01-01T23:58:29.786Z",
  "items": [
+  {
+   "id": "0fe52bb0dba9",
+   "title": "Nainital News: चिकित्सकों ने काला फीता बांधकर किया काम",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/doctors-worked-while-wearing-black-armbands-haldwani-news-c-337-1-shld1032-140144-2027-01-02",
+   "source": "Amar Ujala",
+   "published": "2027-01-01T20:17:52.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "परियोजना",
+   "sources": [],
+   "firstSeen": "2027-01-01T23:58:22.034Z"
+  },
+  {
+   "id": "eba00ef4f1aa",
+   "title": "Nainital News: टैबलेट योजना के लिए दोबारा करना होगा आवेदन",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/applications-for-the-tablet-scheme-will-need-to-be-submitted-again-nainital-news-c-418-1-ntl1004-13156-2027-01-02",
+   "source": "Amar Ujala",
+   "published": "2027-01-01T20:09:08.000Z",
+   "lang": "hi",
+   "summary": "टैबलेट योजना के लिए दोबारा करना होगा आवेदन",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2027-01-01T23:58:22.044Z"
+  },
   {
    "id": "1aeea58408db",
    "title": "नंदा गौरा योजना से सड़क और पेयजल तक, धामी सरकार ने विकास कार्यों के लिए मंजूर किए ₹394.22 करोड़ | News...",
@@ -120,6 +145,18 @@
    "cat": "संस्कृति",
    "sources": [],
    "firstSeen": "2027-01-01T15:21:56.621Z"
+  },
+  {
+   "id": "3a44bb2e8f8f",
+   "title": "Uttarakhand: Wild elephant enters Vikasnagar residential area, Forest Department monitors its movement",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOakdvT2RyaW8zYXZKQTh5SkJ3LThGb0prVTlzYnJLU2RSQXhMcXU3ZFBQRXljN2Y0VHV0NTY3N1NzR0RKb2oyYkpwRlBXY2lINDZic0wzS2ZKV1NZbWxsTndEQ0NaeElmUEtDZUZmZU5nN0N0TjRSQU1pVHVZbDFZc21lQ3M1WjUyRWJzUy11Q0MwWktjNEVwNTdLZ0lVcjRQdy1aanB1dW9HY1BaRTh5NUJFOXVPaFVSWC1jbmdjcHAyOHBBRVdqek5BVm9XTjhTQjFvc0hVcEtaOGZxRHN3SzE3b1N4UFRCQTNONXc5MkpmQl9kcHhaWQ?oc=5",
+   "source": "ANI News",
+   "published": "2027-01-01T08:38:00.000Z",
+   "lang": "en",
+   "score": 2,
+   "cat": "पर्यावरण",
+   "sources": [],
+   "firstSeen": "2027-01-01T23:58:28.506Z"
   },
   {
    "id": "5f3c044265d4",
@@ -428,7 +465,9 @@
    "summary": "प्रदेश में कीवी उत्पादन को बढ़ावा देने के लिए संचालित कीवी मिशन के तहत अब किसानों के नकद अंशदान के विकल्प पर विचार किया जा रहा है।",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Janta Se Rishta"
+   ],
    "firstSeen": "2026-12-31T23:49:52.648Z"
   },
   {
@@ -31456,108 +31495,6 @@
     "Big News Network.com"
    ],
    "firstSeen": "2026-11-18T01:10:54.578Z"
-  },
-  {
-   "id": "6fa9156148ee",
-   "title": "Pauri News: लोकगीतों और नृत्यों की प्रस्तुतियों से सतरंगी हुई सांस्कृतिक संध्या",
-   "link": "https://www.amarujala.com/uttarakhand/pauri/a-cultural-evening-vibrant-with-performances-of-folk-songs-and-dances-pauri-news-c-51-1-pri1002-116340-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T23:13:38.000Z",
-   "lang": "hi",
-   "summary": "स्थानीय कलाकारों के लोकगीत और लोकनृत्यों की बेहतरीन प्रस्तुतियों ने शरदोत्सव की दूसरी सांस्कृतिक संध्या में सतरंगी छटा बिखेरी।",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:36.921Z"
-  },
-  {
-   "id": "f35d7d6f3313",
-   "title": "चमोली: चंद्रशिला पट्टी में भालू का आतंक जारी, वन विभाग ने प्रभावित क्षेत्रों में की वन गोष्ठियां",
-   "link": "https://www.amarujala.com/video/uttarakhand/chamoli/video-chamoli-bear-menace-continues-in-chandrashila-patti-forest-department-holds-community-meetings-in-affected-areas-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T23:12:58.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "पर्यावरण",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.341Z"
-  },
-  {
-   "id": "c40bd5ceb57c",
-   "title": "चमोली में ऋण मेला: महिला समूह को 25 लाख का ऋण दिया गया",
-   "link": "https://www.amarujala.com/video/uttarakhand/chamoli/video-loan-fair-in-chamoli-rs-25-lakh-loan-granted-to-womens-group-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T21:53:47.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.344Z"
-  },
-  {
-   "id": "e7e921caf21e",
-   "title": "उत्तराखंड: प्रदेश को पेपरलेस-कैशलेस अर्थव्यवस्था बनाने की तैयारी, सेतु आयोग ने वर्ष 2050 तक का रखा है लक्ष्य",
-   "link": "https://www.amarujala.com/dehradun/uttarakhand-targets-28-48-lakh-crore-economy-by-2050-plans-paperless-and-cashless-governance-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T20:39:52.000Z",
-   "lang": "hi",
-   "summary": "उत्तराखंड सेतु आयोग ने वर्ष 2050 तक राज्य को विकसित अर्थव्यवस्था बनाने का लक्ष्य रखा है।",
-   "score": 2,
-   "cat": "अर्थव्यवस्था",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:33.791Z"
-  },
-  {
-   "id": "a9db300dfd1d",
-   "title": "Almora News: कॉप-31 में स्निग्धा तिवारी ने उठाए हिमालय के पर्यावरणीय मुद्दे",
-   "link": "https://www.amarujala.com/uttarakhand/almora/snigdha-tiwari-raised-environmental-issues-concerning-the-himalayas-at-cop-31-almora-news-c-232-1-alm1019-151153-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T20:03:56.000Z",
-   "lang": "hi",
-   "summary": "कॉप-31 में स्निग्धा तिवारी ने उठाए हिमालय के पर्यावरणीय मुद्दे",
-   "score": 2,
-   "cat": "पर्यावरण",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:36.842Z"
-  },
-  {
-   "id": "5136bddcd0ac",
-   "title": "पिथौरागढ़: जौलजीबी मेला घूमने आए युवक की काली नदी में बहने से बचाई जान, पुलिस-एसडीआरएफ ने दिखाई तत्परता",
-   "link": "https://www.amarujala.com/uttarakhand/pithoragarh/man-who-had-come-to-visit-the-jauljibi-fair-was-saved-from-drowning-in-the-kali-river-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T19:57:06.000Z",
-   "lang": "hi",
-   "summary": "जौलजीबी मेले के दौरान एक युवक सेल्फी लेने के लिए काली नदी के बीच पत्थर पर चला गया, तभी अचानक नदी का जलस्तर बढ़ गया और वह तेज प्रवाह में बहने लगा। पुलिस और एसडीआरएफ की टीम ने कड़ी मशक्कत के बाद युवक को रेस्क्यू कर उसकी जान बचाई।",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.393Z"
-  },
-  {
-   "id": "5e1555c3eaa4",
-   "title": "Almora News: जिले में कल से शुरू होगा ईवीएम-वीवीपैट जागरूकता अभियान",
-   "link": "https://www.amarujala.com/uttarakhand/almora/an-evm-vvpat-awareness-campaign-will-begin-in-the-district-tomorrow-almora-news-c-232-1-alm1019-151152-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T19:45:57.000Z",
-   "lang": "hi",
-   "summary": "जिले में कल से शुरू होगा ईवीएम-वीवीपैट जागरूकता अभियान",
-   "score": 2,
-   "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:36.844Z"
-  },
-  {
-   "id": "42130f80a158",
-   "title": "Nainital News: होमगार्ड भर्ती से असंतुष्ट अभ्यर्थियों की कल से दो दिन होगी सुनवाई",
-   "link": "https://www.amarujala.com/uttarakhand/nainital/hearings-for-home-guard-recruitment-candidates-who-are-dissatisfied-will-be-held-over-two-days-starting-tomorrow-haldwani-news-c-337-1-ha11021-138916-2026-11-18",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T19:43:01.000Z",
-   "lang": "hi",
-   "summary": "होमगार्ड भर्ती से असंतुष्ट अभ्यर्थियों की कल से दो दिन होगी सुनवाई",
-   "score": 2,
-   "cat": "परीक्षा/भर्ती",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:36.814Z"
   }
  ]
 }
