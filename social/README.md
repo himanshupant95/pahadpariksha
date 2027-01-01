@@ -35,3 +35,5 @@
 - `tools/make_comic_reel.py`: creative comic reel from 6 panels + subtitles (`stories/`).
 
 **31 Dec 2026, "करेंट अफेयर्स 2026" book launch** (picture `public/images/store/ca-1024.jpg`, text approved by Himanshu): Instagram instagram.com/pahadpariksha/p/DhmYWZhMiai/, Facebook Page photo post, Pinterest pin (GK board, link /store/), Telegram (book and combo, `announcement.json` key 2026-12-31-ca-book). Still to do: combo post on the other three, planned 2 Jan.
+
+**1 Jan 2027, 20 years of the name उत्तराखंड**: a comic reel ("उत्तरांचल से उत्तराखंड कब बना?") was already live on YouTube and the Facebook Page that morning (found on the profiles, not logged by the session that posted it). The quiz reel `lists/naam-badla-7.json` (22 s, text approved by Himanshu) went to Instagram only, about 12:20 pm. It was held back from YouTube and Facebook because the same topic was already there.
