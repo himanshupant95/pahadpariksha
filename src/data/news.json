@@ -1,6 +1,70 @@
 {
- "updated": "2027-01-01T03:51:54.867Z",
+ "updated": "2027-01-01T06:42:08.676Z",
  "items": [
+  {
+   "id": "55e7f6c113f5",
+   "title": "Nainital News: इंजीनियरिंग के टॉपर रुद्रांश जोशी गोल्ड मेडल से पुरस्कृत",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/engineering-topper-rudransh-joshi-awarded-a-gold-medal-haldwani-news-c-337-1-ha11021-140125-2027-01-01",
+   "source": "Amar Ujala",
+   "published": "2027-01-01T07:17:44.000Z",
+   "lang": "hi",
+   "summary": "इंजीनियरिंग के टॉपर रुद्रांश जोशी गोल्ड मेडल से पुरस्कृत",
+   "score": 3,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2027-01-01T06:41:58.062Z"
+  },
+  {
+   "id": "b5dd5e7ad339",
+   "title": "Nainital News: कुमाऊं विवि के प्राध्यापक व पूर्व छात्र वैश्विक शोध रैंकिंग में चमके",
+   "link": "https://www.amarujala.com/uttarakhand/nainital/kumaun-university-professors-and-alumni-shine-in-global-research-rankings-nainital-news-c-238-1-ntl1003-133666-2027-01-01",
+   "source": "Amar Ujala",
+   "published": "2027-01-01T07:15:19.000Z",
+   "lang": "hi",
+   "summary": "कुमाऊं विवि के प्राध्यापक व पूर्व छात्र वैश्विक शोध रैंकिंग में चमके",
+   "score": 3,
+   "cat": "रिपोर्ट/रैंकिंग",
+   "sources": [],
+   "firstSeen": "2027-01-01T06:41:58.079Z"
+  },
+  {
+   "id": "b0d711eb3653",
+   "title": "Udham Singh Nagar News: पीजी महाविद्यालय सितारगंज को मिलेगा नया परीक्षा भवन",
+   "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/pg-college-sitarganj-to-get-a-new-examination-building-sitarganj-news-c-242-1-rdp1022-151675-2027-01-01",
+   "source": "Amar Ujala",
+   "published": "2027-01-01T07:09:48.000Z",
+   "lang": "hi",
+   "summary": "पीजी महाविद्यालय सितारगंज को मिलेगा नया परीक्षा भवन",
+   "score": 2,
+   "cat": "परीक्षा/भर्ती",
+   "sources": [],
+   "firstSeen": "2027-01-01T06:41:58.850Z"
+  },
+  {
+   "id": "bf6fa2cf560d",
+   "title": "Udham Singh Nagar News: 34वीं जूनियर राष्ट्रीय तलवारबाजी चैंपियनशिप में हरियाणा का दबदबा",
+   "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/haryana-dominates-the-34th-junior-national-fencing-championship-kashipur-news-c-242-1-rdp1022-151691-2027-01-01",
+   "source": "Amar Ujala",
+   "published": "2027-01-01T07:07:23.000Z",
+   "lang": "hi",
+   "summary": "34वीं जूनियर राष्ट्रीय तलवारबाजी चैंपियनशिप में हरियाणा का दबदबा",
+   "score": 2,
+   "cat": "पुरस्कार/खेल",
+   "sources": [],
+   "firstSeen": "2027-01-01T06:41:58.865Z"
+  },
+  {
+   "id": "16e11f1a634d",
+   "title": "उत्तराखंड में महिलाओं के लिए नई स्वरोजगार योजना की घोषणा, सीएम नमन के नाम से शुरू होगी योजना",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xQlJ2UjRmTkFWNFUzWFBNYjdQY1JrNXhZa0VqVG1iQ2xtWnRnT2dITmI4OFFfbGJsU3RoQk04ZWlrbXItWXNScW9BX1hYVXZNVkp5aGFZc09pVS1BOWc?oc=5",
+   "source": "AIMA Media",
+   "published": "2027-01-01T02:59:00.000Z",
+   "lang": "hi",
+   "score": 2,
+   "cat": "योजना/नीति",
+   "sources": [],
+   "firstSeen": "2027-01-01T06:42:04.382Z"
+  },
   {
    "id": "0e2b9f935256",
    "title": "2027 में चुनाव समेत उत्तराखंड के ये टॉप 5 इवेंट्स: इस साल टूट सकता है 2026 का रिकॉर्ड, पहले कुंभ और फिर होग...",
@@ -74,7 +138,8 @@
    "score": 3,
    "cat": "नियुक्ति",
    "sources": [
-    "bhaskarhindi.com"
+    "bhaskarhindi.com",
+    "AIMA Media"
    ],
    "firstSeen": "2026-12-31T18:35:59.346Z"
   },
@@ -87,7 +152,10 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Khabar Fast",
+    "Dainik Bhaskar"
+   ],
    "firstSeen": "2027-01-01T03:51:51.675Z"
   },
   {
@@ -142,7 +210,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "परियोजना",
-   "sources": [],
+   "sources": [
+    "Prabhat Khabar"
+   ],
    "firstSeen": "2026-12-31T18:35:59.316Z"
   },
   {
@@ -205,7 +275,9 @@
    "lang": "hi",
    "score": 5,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Prabhat Khabar"
+   ],
    "firstSeen": "2027-01-01T03:51:52.031Z"
   },
   {
@@ -333,7 +405,9 @@
    "lang": "hi",
    "score": 4,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "Oneindia Hindi"
+   ],
    "firstSeen": "2026-12-31T14:53:10.101Z"
   },
   {
@@ -875,7 +949,9 @@
    "lang": "hi",
    "score": 2,
    "cat": "योजना/नीति",
-   "sources": [],
+   "sources": [
+    "संवाद जान्हवी"
+   ],
    "firstSeen": "2026-12-30T18:36:03.536Z"
   },
   {
@@ -1921,7 +1997,8 @@
     "ThePrint",
     "DD News",
     "DD India",
-    "People Matters - HR News"
+    "People Matters - HR News",
+    "Revoi.in"
    ],
    "firstSeen": "2026-12-29T23:53:03.347Z"
   },
@@ -31499,67 +31576,6 @@
    "cat": "पुरस्कार/खेल",
    "sources": [],
    "firstSeen": "2026-11-18T15:57:37.451Z"
-  },
-  {
-   "id": "3d7dd26d3b45",
-   "title": "Uttarkashi News: एनआईएम में स्पोर्ट क्लाइम्बिंग चैंपियनशिप का रोमांच, विजेता खिलाड़ियों को किया सम्मानित",
-   "link": "https://www.amarujala.com/uttarakhand/uttarkashi/sport-climbing-championship-thrills-at-nim-winners-honored-uttarkashi-news-c-5-1-drn1075-1114788-2026-11-17",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T06:24:44.000Z",
-   "lang": "hi",
-   "summary": "नेहरू पर्वतारोहण संस्थान में आयोजित 30वीं आईएमएफ नॉर्थ जोन स्पोर्ट क्लाइम्बिंग चैंपियनशिप के दूसरे दिन विभिन्न वर्गों में उत्कृष्ट प्रदर्शन करने वाले खिलाड़ियों को सम्मानित किया गया।",
-   "score": 5,
-   "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.369Z"
-  },
-  {
-   "id": "1ba1a13e5ab2",
-   "title": "ऋषिकेश: पंडवास की धुन पर जमकर थिरके छात्र-छात्राएं, इगास पर्व पर लोक संस्कृति की दिखी झलक",
-   "link": "https://www.amarujala.com/video/uttarakhand/rishikesh/video-rishikesh-students-danced-energetically-to-the-tunes-of-pandavas-a-glimpse-of-folk-culture-was-on-display-during-the-igas-festival-2026-11-17",
-   "source": "Amar Ujala",
-   "published": "2026-11-17T06:22:06.000Z",
-   "lang": "hi",
-   "score": 2,
-   "cat": "संस्कृति",
-   "sources": [],
-   "firstSeen": "2026-11-18T15:57:37.886Z"
-  },
-  {
-   "id": "5dd6168ee537",
-   "title": "Uttarakhand Government to Act as Industry Partner, Not Regulator, Says CM Pushkar Singh Dhami",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNlZMM2NieHk4Z2pvSmVUd0FxRTU3UXVDYnZYUXFOTTRsYXFhWERZRGFvTEkyal9hU3VfM2FsV1RiQ2NtemdOWmVkWkZtR2lMSUxsa3haeVR2Y205V1ZsOHVCUnI1c2NtZEhwS2dJUGZ2TVgwazJXOVh1RnhJM2xiSTRwMXpDZ2s3U19VMGlmZjRfUEZPQW5fUXlic091SmRyNEE?oc=5",
-   "source": "Indian Masterminds",
-   "published": "2026-11-17T06:19:26.000Z",
-   "lang": "en",
-   "score": 3,
-   "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-17T06:32:55.289Z"
-  },
-  {
-   "id": "5a9f895d5b79",
-   "title": "Dhami honours Uttarakhand achievers at Yuva Kaushal Mahotsav | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2RoM1h0ODNPRkNVVWJzRGIydGRUQzBkcmdtanVkQzhDY0g1LTNISkJROTFPa3ZjZEtpR3ZIMGRuSjZmWTEyWHdIX2tWZmJDQlJSeGdZcF92RlJXanJtT25HOW90QUhXb1E5SnNVLUpHa19HcE5NS2lVSjRuU3A5WTU0RnJWOHdBYXZfbTVFNUh1blZBamM5andhaUhTQ2hvLU5wd1hkNHhKSkZiQWtDSzFMTXZWNVJCVE5wWtIBwgFBVV95cUxOcFhYYy11TU1FSmxJelVSc3diS1Y1NFRHWHZqZ3FfdVppRmNySHlGeHZxSkphZVZmN3JvNkQ2d1hIMVliVExPSlMtMnNSSFU0UkstRGtXaUtCdUtJVExUWlN1dWxEWW1yeHd1SjV0VEg3XzR1X0lzMTg0NExfWFFfT1BFNUQ5QW85STc5VWw2dzlTMm11XzB6R1NVLWdSMEg2cTJFMTlxbGZKMGNoaXJYTDVQRi16R2h2TDkxa2VwXzZhdw?oc=5",
-   "source": "Hindustan Times",
-   "published": "2026-11-17T05:47:06.000Z",
-   "lang": "en",
-   "score": 3,
-   "cat": "पुरस्कार/खेल",
-   "sources": [],
-   "firstSeen": "2026-11-17T06:32:55.287Z"
-  },
-  {
-   "id": "775e9a8f4856",
-   "title": "Caste, old rivalries and Uttarakhand’s shadow on U.P. Assembly poll",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVm15YUNmWWlidUQzcDBZWGNxekRNN3d5ZlZxaDAxaWFPeU52ZUZQWXNWLWhubnd1NWU3SjNPZ0FWZF90akFtTnY3TXpTUHR0QXpoWVdOdVJkWUdhZFpobHE4WG9DZ19RRVZNbEVGM0drUG9CSkdMbzl4RHczVGtyTHE5QXJWeUkzc2dMRVhSRndtTWRLNF9FclBqeDZxdThVUThwRWdjQVRjUVJXdGY0aFFJUlJRd0lBbElLMWYyOHJtLTJReHNzazcwc3B3SF92d2fSAdgBQVVfeXFMT3FxeW82T3ZRUlhsU3M3Mmpfa0FGemZZUFBCWndULWN1R1doeXh0NzRkVk9YTWNkNUpFOHY1LUFueWdLYkF6c1dWNjhEeUtKc2FNSlJ2UG1xZ3BEWnZtaG1xcVBqQTdwVDlqa0JScXkweGFyLUd4c210dVZhelJIazBZS2dncEhTcVMzNFI2U3JIN1NuN0JXaFlBRHpvUWtOVGYxWGJ0Y3pnbkt1a1VZWl9GdWdGOGFtYl8wR0lJdmllOEVKbjdpOXpqZmJuYmZfTHpfb2NwQTdy?oc=5",
-   "source": "The Hindu",
-   "published": "2026-11-17T05:25:34.000Z",
-   "lang": "en",
-   "score": 3,
-   "cat": "योजना/नीति",
-   "sources": [],
-   "firstSeen": "2026-11-17T05:45:53.699Z"
   }
  ]
 }
