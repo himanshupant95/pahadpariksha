@@ -759,4 +759,4 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - 2027-01-01: RO/ARO syllabus depth audit (units 6 to 10 against the English advert text, PDF pages 33-34). New sections: sanskriti #lok-vishwas #riti #smarak #kadam, freedom-struggle #samaj-sudhar, vibhutiyan #sena-yogdan, arthvyavastha #manav #niyojan, panchayati-raj #samudayik, administrative-structure #sevaen (expanded), resources #jadi (expanded), disasters #doorasth, yojanayen #samaj-kalyan. To update: Sainya Dham line (vibhutiyan) after the 3 Jan 2027 inauguration. डडवार stays short: only one reliable source found.
 
 ## 1 Jan 2027: past questions woven into chapters
-- Done: polity/land-revenue-system (sample, approved by Himanshu). Rules are in scripts/tone/README.md. Next: arthvyavastha, then veshbhusha-vadya-sahitya.
+- Done: polity/land-revenue-system (sample, approved by Himanshu). Rules are in scripts/tone/README.md. gk/uttarakhand-arthvyavastha (1 Jan 2027). Himanshu approved doing the whole syllabus this way. Next: veshbhusha-vadya-sahitya.
