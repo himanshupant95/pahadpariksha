@@ -827,3 +827,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 ## 1 Jan 2027: /gk/ hub rebuilt
 - Order: district map, five subjects ranked by PYQ count (from pyq-series), facts in tabs with a hide-answers button, three live questions, exam paths (RO/ARO first), districts, maps, revision, latest, FAQ.
 - "अभी कौन किस पद पर" is built from OFFICE in polity.ts, so it updates itself. Neighbouring states are Himachal and UP only, never Haryana.
+
+## 1 Jan 2027: geography section checked
+- disasters: 1,792 empty villages = 1,034 (Census 2011) + 758 after it. Added Mana avalanche, Tharali/Dehradun/Nandanagar 2025, 2025 and 2026 monsoon toll. Quiz 13. glaciers: Vasudhara Tal early-warning system. Quiz 11.
+- biodiversity: leopards 652, wildlife attack deaths, tiger estimate 2026 report due 2027. resources: Bajrang Setu. climate: 2025 rain. soils: ten-year fire count.
+- RECHECK: tiger estimate 2026, ISFR 2025, Census 2027 first figures, Bajrang Setu inauguration, Silkyara tunnel, 2026 season rainfall for the state, 21st livestock census.
+- Base.astro now sets --hdr on every page (sticky bars and scroll offsets).

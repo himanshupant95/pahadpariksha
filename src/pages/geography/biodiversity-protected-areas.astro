@@ -61,6 +61,10 @@ const sources = [
   { label: 'Wikipedia: List of Uttarakhand state symbols (राज्य तितली 7 नवंबर 2016, राज्य मछली गोल्डन महसीर)', url: 'https://en.wikipedia.org/wiki/List_of_Uttarakhand_state_symbols' },
   { label: 'मानचित्र: पहाड़ परीक्षा: संरक्षित क्षेत्र सीमाएँ © OpenStreetMap contributors (ODbL), सीमाएँ DataMeet/Survey of India (CC BY 4.0)' },
   { label: 'चित्र: Wikimedia Commons: Timothy Gonsalves (CC BY-SA 4.0), Rohit Sharma (CC BY-SA 4.0), Wang.QG (CC BY 4.0), Mildeep (CC BY-SA 4.0)' },
+  { tier: 3 as const, label: "PIB (29 फ़रवरी 2024): Status of Leopards in India 2022", url: 'https://pib.gov.in/PressReleasePage.aspx?PRID=2010001' },
+  { tier: 3 as const, label: "Down To Earth: उत्तराखंड में 652 गुलदार (2018 में 839)", url: 'https://www.downtoearth.org.in/news/uttarakhand-land-of-the-rudrapayag-maneater-will-see-more-human-leopard-conflict-in-future-warns-report-94742' },
+  { tier: 3 as const, label: "Nazariya News (जनवरी 2026): 2025 में वन्यजीव हमलों से 68 मौतें", url: 'https://www.nazariyanews.com/38394/' },
+  { tier: 3 as const, label: "काफल ट्री (2026): विधानसभा में रखे आँकड़े, 2000 से जनवरी 2026 तक 1,296 मौतें", url: 'https://kafaltree.com/human-animal-conflict-uttarakhand-hindi/' },
 ];
 
 const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Himalayan_Monal%2C_Chopta%2C_Uttarakhand.jpg/${w}px-Himalayan_Monal%2C_Chopta%2C_Uttarakhand.jpg`;
@@ -205,9 +209,11 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
     <tbody>
       <tr><td><b>बाघ</b></td><td>560</td><td>अखिल भारतीय बाघ आकलन 2022 (रिपोर्ट 2023)</td><td>2006 में 178 से 2022 में 560। कॉर्बेट टाइगर रिज़र्व में 260+: देश के सबसे घने बाघ-आवासों में</td></tr>
       <tr><td><b>हिम तेंदुआ</b></td><td>124</td><td>SPAI 2019-23 (रिपोर्ट 30 जनवरी 2024)</td><td>लद्दाख (477) के बाद दूसरा, भारत कुल 718</td></tr>
+      <tr><td><b>गुलदार (तेंदुआ)</b></td><td><b>652</b></td><td>Status of Leopards in India 2022 (रिपोर्ट 29 फ़रवरी 2024)</td><td>2018 में 839 थे। ऊँचे पहाड़ की गिनती नहीं हुई, इसलिए असली संख्या इससे अधिक मानी जाती है</td></tr>
       <tr><td><b>एशियाई हाथी</b></td><td>1,792</td><td>SAIEE 2021-25, DNA-आधारित (अक्टूबर 2025)</td><td>उत्तर भारत में सर्वाधिक, पहले के 2,026 से पद्धति अलग, सीधे तुलनीय नहीं</td></tr>
     </tbody>
   </table></div>
+  <p>अगली बाघ गणना, यानी छठा अखिल भारतीय बाघ आकलन, जनवरी 2026 में शुरू हुई। इसकी रिपोर्ट 2027 में आने की उम्मीद है। तब तक 560 ही सही उत्तर है।</p>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>राष्ट्रीय स्तर पर SAIEE में हाथी 22,446 आँके गए। कई समाचारों ने इसे 2017 की तुलना में "गिरावट" बताया, पर WII की रिपोर्ट स्वयं इसे <b>नई आधार-रेखा</b> कहती है। "उत्तराखंड में हाथी घटे" लिखने से पहले यह शर्त जोड़िए।</div>
   <div class="trick"><strong>याद रखने की ट्रिक</strong>बाघ <b>560</b>, हिम तेंदुआ <b>124</b>। हिम तेंदुए में पहले <b>लद्दाख</b>, फिर <b>उत्तराखंड</b>।</div>
 </section>
@@ -233,7 +239,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 
 <section id="sangharsh">
   <h2>मानव-वन्यजीव संघर्ष और ख़तरे</h2>
-  <p>जंगल और गाँव पास-पास हों, तो इंसान और जानवर टकराते हैं। पहाड़ के गाँवों में गुलदार (तेंदुआ) सबसे बड़ा ख़तरा है, और तराई-भाबर में हाथी और बाघ। वन्यजीव हमलों में 2021 में 71, 2022 में 82 और 2023 में 66 लोगों की मृत्यु हुई (राज्य आँकड़े, समाचार-संकलन)। बंदर और सूअर फ़सल उजाड़ देते हैं, और यह खेतों के बंजर होने का एक कारण है।</p>
+  <p>जंगल और गाँव पास-पास हों, तो इंसान और जानवर टकराते हैं। पहाड़ के गाँवों में गुलदार (तेंदुआ) सबसे बड़ा ख़तरा है, और तराई-भाबर में हाथी और बाघ। वन विभाग के अनुसार <b>2025</b> में वन्यजीव हमलों में 68 लोगों की मृत्यु हुई और 488 घायल हुए। 2022 में यह संख्या 82 और 2023 में 66 थी। राज्य बनने से जनवरी 2026 तक कुल 1,296 लोग मारे गए। इनमें लगभग 42% मौतें अकेले गुलदार के हमलों में हुईं। बंदर और सूअर फ़सल उजाड़ देते हैं, और यह खेतों के बंजर होने का एक कारण है।</p>
   <p>ख़तरा दूसरी ओर भी है। कस्तूरी के लिए मृग मारे जाते हैं, और खाल और हड्डी के लिए बाघ-गुलदार। कीड़ाजड़ी जैसे वन-उत्पादों का भी <b>अवैध व्यापार</b> होता है। राजमार्ग, रेल और नहरों ने जंगलों को टुकड़ों में बाँट दिया है। इसे <b>आवास-विखंडन</b> कहते हैं। राजाजी और कॉर्बेट के बीच के गलियारे, जैसे चीला-मोतीचूर, इसी कारण सँकरे हो गए हैं।</p>
   <p>वनाग्नि और लैंटाना जैसी बाहर से आई प्रजातियाँ भी चारे को घटाती हैं। और जलवायु गर्म हो रही है, तो हिम तेंदुए और ब्रह्मकमल जैसी ऊँचाई की प्रजातियाँ कहाँ जाएँगी? उनके लिए "ऊपर जाने की जगह" सीमित है।</p>
   <div class="box-soch"><strong>सोचिए</strong>गुलदार गाँव में आता है या गाँव जंगल में पहुँच गया है? दोनों पक्षों से एक-एक तर्क दीजिए।</div>

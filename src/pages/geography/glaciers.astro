@@ -25,7 +25,7 @@ const toc = [
   { id: 'mahatva', label: 'महत्त्व' },
   { id: 'atlas', label: 'हिमनद एक्सप्लोरर' },
   { id: 'seekha', label: 'सारांश व याद रखिए' },
-  { id: 'quiz', label: 'क्विज़ (10 MCQ)' },
+  { id: 'quiz', label: 'क्विज़ (11 MCQ)' },
   { id: 'faq', label: 'FAQ' },
 ];
 
@@ -58,6 +58,7 @@ const sources = [
   { label: 'हिमनद मानचित्र: हिमनद-आकृतियाँ © OpenStreetMap contributors (ODbL), सीमाएँ DataMeet/Survey of India (CC BY 4.0)' },
   { label: 'चित्र: Wikimedia Commons: Yann (CC BY-SA 4.0), Pathupawar (CC BY-SA 4.0), NASA Earth Observatory (Public domain)' },
   { label: 'World Glacier Monitoring Service: Tipra Glacier (6 किमी, 1962-2008 में 14.41 मी प्रति वर्ष पीछे)', url: 'https://wgms.ch/data/glacier-profiles/1049.html' },
+  { tier: 3 as const, label: "GKToday (सितंबर 2026): वसुधारा ताल पर राज्य की पहली हिमनद-झील पूर्व चेतावनी प्रणाली", url: 'https://www.gktoday.in/uttarakhand-installs-first-glacial-lake-early-warning-system/' },
 ];
 
 const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Gaumukh_-_gangotri_national_park.jpg/${w}px-Gaumukh_-_gangotri_national_park.jpg`;
@@ -70,7 +71,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   image={img(960)} heroSrcset={`${img(500)} 500w, ${img(960)} 960w, ${img(1280)} 1280w`}
   imageAlt="गंगोत्री हिमनद का मुहाना गोमुख: मलबे से ढकी बर्फ़ की ऊँची दीवार और उसके नीचे से निकलती भागीरथी"
   heroCredit={{ text: 'गोमुख, गंगोत्री हिमनद: Gauravkaintura1234, CC BY-SA 4.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Gaumukh_-_gangotri_national_park.jpg' }}
-  published="2026-11-19" updated="2026-12-27" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-19" updated="2027-01-01" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <p class="pull">गंगा, यमुना, अलकनंदा, काली: उत्तराखंड की हर बड़ी नदी किसी हिमनद की बेटी है। गर्मियों में जब मैदान सूखते हैं, तब यही बर्फ़ पिघलकर नदियों को बहता रखती है।</p>
@@ -236,7 +237,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
   <ol class="steps">
     <li><b>GLOF क्या</b>Glacial Lake Outburst Flood: हिमनदीय झील का बाँध (मोरेन या बर्फ़) अचानक टूटना और भारी बाढ़।</li>
     <li><b>ट्रिगर</b>भूकंप, हिमस्खलन या चट्टान गिरना झील में, अत्यधिक वर्षा, बर्फ़-कोर का पिघलना।</li>
-    <li><b>उत्तराखंड का जोखिम</b>NDMA ने हिमालयी राज्यों में 188 संभावित ख़तरनाक झीलें चिह्नित की हैं। इनमें 13 उत्तराखंड में हैं और उन 13 में 5 श्रेणी-A की हैं: पिथौरागढ़ की दारमा, लस्सर यांकती व कुटी यांकती घाटियों की 4 झीलें और चमोली का वसुधारा ताल।</li>
+    <li><b>उत्तराखंड का जोखिम</b>NDMA ने हिमालयी राज्यों में 188 संभावित ख़तरनाक झीलें चिह्नित की हैं। इनमें 13 उत्तराखंड में हैं और उन 13 में 5 श्रेणी-A की हैं: पिथौरागढ़ की दारमा, लस्सर यांकती व कुटी यांकती घाटियों की 4 झीलें और चमोली का वसुधारा ताल। <b>वसुधारा ताल</b> पर 29 सितंबर 2026 से राज्य की पहली हिमनद-झील पूर्व चेतावनी प्रणाली लगाने का काम शुरू हुआ। इसके सेंसर पानी का स्तर, मौसम और ज़मीन की हलचल नापेंगे।</li>
     <li><b>प्रबंधन</b>झीलों का सर्वेक्षण, बाथिमेट्री, स्वचालित मौसम या जल-स्तर स्टेशन, पूर्व-चेतावनी प्रणाली, ज़रूरत पड़ने पर झील का नियंत्रित निकास।</li>
   </ol>
   <div class="table-wrap"><table>
@@ -300,7 +301,7 @@ const img = (w: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb
 />
 
 <section id="quiz">
-  <h2>क्विज़: हिमनद (10 प्रश्न)</h2>
+  <h2>क्विज़: हिमनद (11 प्रश्न)</h2>
   <p>UKPSC स्तर के अभ्यास प्रश्न: पिछले वर्षों के प्रश्न नहीं।</p>
   <Quiz id="geo-glaciers" title="उत्तराखंड भूगोल: हिमनद" questions={questions} />
 </section>
