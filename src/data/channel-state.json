@@ -45,7 +45,7 @@
  ],
  "pyq": {
   "start": "2026-12-06",
-  "no": 27,
+  "no": 28,
   "posted": [
    "upper-pcs-2025-pre#14",
    "upper-pcs-2025-pre#15",
@@ -309,9 +309,19 @@
    "uttarakhand-constable-2025#48",
    "uttarakhand-constable-2025#49",
    "uttarakhand-constable-2025#50",
-   "uttarakhand-constable-2025#51"
+   "uttarakhand-constable-2025#51",
+   "uttarakhand-constable-2025#52",
+   "uttarakhand-constable-2025#53",
+   "uttarakhand-constable-2025#54",
+   "uttarakhand-constable-2025#55",
+   "uttarakhand-constable-2025#56",
+   "uttarakhand-constable-2025#57",
+   "uttarakhand-constable-2025#58",
+   "uttarakhand-constable-2025#59",
+   "uttarakhand-constable-2025#60",
+   "uttarakhand-constable-2025#61"
   ],
-  "done": "2026-12-31"
+  "done": "2027-01-01"
  },
  "monthlyPdf": [
   "2026-11"
