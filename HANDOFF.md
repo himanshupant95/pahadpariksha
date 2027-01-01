@@ -806,7 +806,7 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - **Update due:** final electoral roll on 4 Jan 2027; election dates when the ECI announces them (no announcement found on 1 Jan 2027); results after that.
 
 ## 1 Jan 2027: Panchayati Raj and municipal bodies chapters updated
-- Himanshu: no office-holder names in these chapters, only functioning and new laws. Names of the State Election Commissioner and Finance Commission chair removed from both.
+- Names rule (Himanshu, corrected same day): DO include current officers (State Election Commissioner etc.), firsts, and people who matter in history or did something very important. Skip other names. All seven State Election Commissioners are on the Panchayati Raj page (source sec.uk.gov.in).
 - Panchayati Raj: new sections #sanshodhan-2025 (Act 19 of 2025) and #gramg (VB-G RAM G), exact education rule (s. 8), Sixth SFC shares, 16th FC grants. Quiz 20.
 - Urban: new section #naye-niyam (Act 06 of 2025, Solid Waste Rules 2026, slum relief till 2027), DPC Act 2007, Sixth SFC shares. Quiz 20.
 - Recheck: slum relief ends 2027; local bodies' share for 2027-28 (report says 13%).
