@@ -37,3 +37,16 @@
 **31 Dec 2026, "करेंट अफेयर्स 2026" book launch** (picture `public/images/store/ca-1024.jpg`, text approved by Himanshu): Instagram instagram.com/pahadpariksha/p/DhmYWZhMiai/, Facebook Page photo post, Pinterest pin (GK board, link /store/), Telegram (book and combo, `announcement.json` key 2026-12-31-ca-book). Still to do: combo post on the other three, planned 2 Jan.
 
 **1 Jan 2027, 20 years of the name उत्तराखंड**: a comic reel ("उत्तरांचल से उत्तराखंड कब बना?") was already live on YouTube and the Facebook Page that morning (found on the profiles, not logged by the session that posted it). The quiz reel `lists/naam-badla-7.json` (22 s, text approved by Himanshu) went to Instagram only, about 12:20 pm. It was held back from YouTube and Facebook because the same topic was already there.
+
+**1 Jan 2027, scheduled for 9 Jan 2027, 8:00 am: सुंदरलाल बहुगुणा 100वीं जयंती** (list reel `lists/bahuguna-7.json`, 22 s, reel, caption and pin approved by Himanshu): YouTube Short bKTsBjvMc08 (scheduled), Facebook Page reel (scheduled, seen in Planner). **PENDING on 9 Jan, by hand:** Instagram reel, and the Pinterest pin, which is saved as a draft (GK board, link /gk/uttarakhand-vibhutiyan/). Pinterest offers no scheduling in the pin tool. Title on YouTube and Pinterest: "बहुगुणा जी को कितना जानते हो? | Sunderlal Bahuguna GK". Caption:
+
+> आज सुंदरलाल बहुगुणा जी की 100वीं जयंती है। 🌳
+>
+> जब लोग पेड़ काटने को तरक्की कहते थे, तब उन्होंने कहा था: पारिस्थितिकी ही स्थायी अर्थव्यवस्था है। यही बात समझाने वे कश्मीर से कोहिमा तक पैदल चले, करीब 4,800 किलोमीटर।
+>
+> 7 में से कितने सही हुए? कमेंट में स्कोर लिखो।
+> उस दोस्त को भेजो जिसे पहाड़ से प्यार है। 💚
+>
+> पूरी कहानी: pahadpariksha.in (लिंक प्रोफ़ाइल में)
+>
+> #sunderlalbahuguna #chipko #uttarakhand #uttarakhandgk #uksssc #ukpsc #pahadpariksha
