@@ -9,7 +9,7 @@ import Quiz from '../../components/Quiz.astro';
 import Figure from '../../components/Figure.astro';
 import questions from '../../data/quizzes/budget-2026-27.json';
 
-const CHECKED = '10 दिसंबर 2026';
+const CHECKED = '1 जनवरी 2027';
 const BAG_PAGE = 'https://budget.uk.gov.in/budget-2026-27/';
 const BAG_PDF = 'https://cdnbbsr.s3waas.gov.in/s3c65d7bd70fe3e5e3a2f3de681edc193d/uploads/2026/03/202603091170424764.pdf';
 const SVG_ASSET = '/images/budget/uttarakhand-budget-2026-27.svg';
@@ -139,7 +139,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
     <li><b>कब और कहाँ:</b> 9 मार्च 2026, विधानसभा भवन भराड़ीसैंण (गैरसैंण), बजट सत्र के पहले ही दिन।</li>
     <li><b>किसने:</b> मुख्यमंत्री <b>पुष्कर सिंह धामी</b>, जिनके पास वित्त विभाग भी है। राज्य के इतिहास में पहली बार बजट सत्र के पहले दिन, राज्यपाल के अभिभाषण के बाद ही बजट पेश हुआ।</li>
     <li><b>ढाँचा:</b> <b>SANTULAN</b> (संतुलन) के आठ सिद्धांत। 2025-26 का <b>GYAN</b> (गरीब, युवा, अन्नदाता, नारी) मॉडल भी केंद्र में रहा।</li>
-    <li><b>बाद में:</b> 27 अक्टूबर 2026 को ₹7,844.18 करोड़ का अनुपूरक बजट, कुल बढ़कर <b>₹1,19,547.39 करोड़</b>।</li>
+    <li><b>बाद में:</b> 27 अक्टूबर 2026 को ₹7,844.18 करोड़ का अनुपूरक बजट पेश (28 अक्टूबर को पारित), कुल बढ़कर <b>₹1,19,547.39 करोड़</b>।</li>
   </ul>
   <figure class="asset" id="infographic">
     <img src={SVG_ASSET} width="1200" height="675" loading="lazy" alt="उत्तराखंड बजट 2026-27 इन्फ़ोग्राफ़िक: कुल बजट, प्राप्तियाँ, व्यय, घाटा और SANTULAN" />
@@ -197,6 +197,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
       <tr class="b"><td>कुल प्रतिबद्ध व्यय</td><td>{inr(committedTotal)}</td><td>{pct(committedTotal, TOTAL_E)}%</td></tr>
     </tbody>
   </table></div>
+<p>यहाँ "वेतन" में महँगाई भत्ता शामिल नहीं है। वह बजट में अलग मद है। वेतन और महँगाई भत्ता जोड़ें, तो रक़म <b>₹17,894 करोड़</b> बनती है, जो <a href="/gk/uttarakhand-arthvyavastha/#bajat">अर्थव्यवस्था</a> पेज पर दी गई है।</p>
   <div class="box-trap"><strong><span class="tag trap">सावधान</span></strong>"कुल पूँजीगत व्यय" ₹46,713.77 करोड़ और "पूँजीगत परिव्यय" ₹18,152.73 करोड़ अलग हैं। पूँजीगत व्यय में ₹28,160.63 करोड़ ऋण वापसी (जिसमें RBI के अल्पकालिक अग्रिम WMA के ₹21,000 करोड़ भी हैं) शामिल है। सड़क, पुल, भवन जैसी नई संपत्ति पर ख़र्च पूँजीगत परिव्यय है। हर ₹100 में कितने पैसे किस काम पर जाते हैं, इसका सिक्का-चार्ट <a href="/gk/uttarakhand-arthvyavastha/#bajat">अर्थव्यवस्था</a> पेज पर है।</div>
 
   <h2 id="santulan">5. SANTULAN: आठ अक्षर, आठ सिद्धांत</h2>
@@ -228,7 +229,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
 
   <h2 id="anupurak">7. अनुपूरक बजट (अक्टूबर 2026)</h2>
   <p>साल के बीच में पैसा कम पड़ जाए या नया काम आ जाए, तो सरकार विधानसभा से और पैसा माँगती है। इसे अनुपूरक बजट कहते हैं, और इसकी व्यवस्था संविधान के <b>अनुच्छेद 205</b> में है।</p>
-<p><b>27 अक्टूबर 2026</b> को गैरसैंण सत्र में ₹7,844.18 करोड़ का अनुपूरक बजट पारित हुआ। इससे 2026-27 का कुल बजट बढ़कर <b>₹1,19,547.39 करोड़</b> हो गया। बजट की पूरी विधायी प्रक्रिया (अनुच्छेद 202 से 207, कटौती प्रस्ताव, गिलोटिन) <a href="/polity/legislative-process-budget/">विधायी प्रक्रिया और बजट</a> अध्याय में है।</p>
+<p><b>27 अक्टूबर 2026</b> को गैरसैंण सत्र में ₹7,844.18 करोड़ का अनुपूरक बजट पेश हुआ और अगले दिन, <b>28 अक्टूबर</b> को, पारित हुआ। इससे 2026-27 का कुल बजट बढ़कर <b>₹1,19,547.39 करोड़</b> हो गया। बजट की पूरी विधायी प्रक्रिया (अनुच्छेद 202 से 207, कटौती प्रस्ताव, गिलोटिन) <a href="/polity/legislative-process-budget/">विधायी प्रक्रिया और बजट</a> अध्याय में है।</p>
 
   <h2 id="shabd">8. शब्दावली</h2>
   <p>बजट को अपने घर के हिसाब की तरह समझिए। तनख़्वाह आय है और किराया-राशन रोज़ का ख़र्च। घर बनाना पूँजीगत काम है। और पैसा कम पड़ने पर जो कर्ज़ लेना पड़े, वही घाटा है।</p>
@@ -259,7 +260,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
     <dt>प्राथमिक घाटा (प्राइमरी डेफ़िसिट)</dt><dd>राजकोषीय घाटे में से पुराने कर्ज़ का ब्याज घटाकर: ₹12,579.70 − ₹7,929.40 = ₹4,650.30 करोड़। यह बताता है कि पुराने कर्ज़ के अलावा इस साल की नीतियों से कितना नया उधार चाहिए।</dd>
     <dt>वास्तविक, बजट अनुमान, संशोधित अनुमान</dt><dd>बजट अनुमान (BE, बजट एस्टिमेट): साल शुरू होने से पहले का अंदाज़ा। संशोधित अनुमान (RE, रिवाइज़्ड एस्टिमेट): साल के बीच सुधारा गया अंदाज़ा। वास्तविक (एक्चुअल): साल ख़त्म होने के बाद का असली हिसाब।</dd>
     <dt>अनुपूरक बजट</dt><dd>साल के बीच मूल बजट की रकम कम पड़े तो विधानसभा से माँगा गया अतिरिक्त पैसा (संविधान का अनुच्छेद 205)।</dd>
-    <dt>FRBM (फ़िस्कल रिस्पॉन्सिबिलिटी एंड बजट मैनेजमेंट), राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन</dt><dd>वह कानून जो घाटे और कर्ज़ की सीमा तय करता है, ताकि सरकार बेहिसाब उधार न ले। उत्तराखंड का कानून 2005 का है।</dd>
+    <dt>FRBM (फ़िस्कल रिस्पॉन्सिबिलिटी एंड बजट मैनेजमेंट), राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन</dt><dd>वह कानून जो घाटे और कर्ज़ की सीमा तय करता है, ताकि सरकार बेहिसाब उधार न ले। उत्तराखंड का कानून 2005 का है। अक्टूबर 2026 में पास संशोधन विधेयक में घाटे की सीमा GSDP का 3% और कुल क़र्ज़ की सीमा 30% रखी गई है (2026-27 से 2030-31)।</dd>
     <dt>विशेष श्रेणी राज्य</dt><dd>पहाड़ी, सीमावर्ती और कम संसाधन वाले राज्य, जिन्हें केंद्र की योजनाओं में ज़्यादा हिस्सेदारी (कई योजनाओं में 90:10) मिलती रही है। उत्तराखंड इनमें है।</dd>
   </dl>
   <h3 id="shabd-sankshipt">बजट में आए दूसरे संक्षिप्त रूप</h3>
@@ -277,7 +278,7 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
   <div class="box-trap"><strong><span class="tag trap">जाल 1</span></strong>₹1,11,703.21 करोड़ बजट का आकार (कुल व्यय) है, ₹1,10,143.12 करोड़ कुल प्राप्तियाँ हैं और ₹1,19,547.39 करोड़ अनुपूरक के बाद का आकार। प्रश्न में "मूल बजट" लिखा हो तो ₹1,11,703.21 करोड़।</div>
   <div class="box-trap"><strong><span class="tag trap">जाल 2</span></strong>वृद्धि <b>{growth}%</b> है, 2025-26 के मूल बजट ₹1,01,175.33 करोड़ से तुलना में। संशोधित अनुमान ₹1,01,611.04 करोड़ से तुलना करें तो वृद्धि {((111703.21 / 101611.04 - 1) * 100).toFixed(2)}% बनती है, इसलिए प्रश्न में आधार वर्ष ध्यान से देखिए।</div>
   <div class="box-trap"><strong><span class="tag trap">जाल 3</span></strong>SANTULAN बजट 2026-27 का ढाँचा है, GYAN 2025-26 का। दोनों विकल्प में हों तो वर्ष देखिए।</div>
-  <div class="box-trap"><strong><span class="tag trap">जाल 4</span></strong>राजकोषीय घाटा ₹12,579.70 करोड़ <b>SASCI ऋण छोड़कर</b> है। SASCI ऋण जोड़ने पर यह आँकड़ा बड़ा हो जाता है, इसलिए विश्लेषक संस्थाएँ अलग संख्या दिखाती हैं।</div>
+  <div class="box-trap"><strong><span class="tag trap">जाल 4</span></strong>राजकोषीय घाटा ₹12,579.70 करोड़ <b>SASCI ऋण छोड़कर</b> है। SASCI ऋण जोड़ने पर यह आँकड़ा बड़ा हो जाता है, इसलिए विश्लेषक संस्थाएँ अलग संख्या दिखाती हैं। जैसे PRS इसे ₹15,989 करोड़ यानी GSDP का 3.7% बताता है, जबकि 2026-27 का अनुमानित GSDP ₹4,27,716 करोड़ है।</div>
 
   <h2 id="quiz">10. अभ्यास क्विज़ (10 प्रश्न)</h2>
   <p>ये इस पेज से बने अभ्यास प्रश्न हैं, पिछले वर्षों के प्रश्न नहीं।</p>
@@ -291,6 +292,8 @@ const yOf = (v: number) => H - PAD - (v / yMax) * (H - PAD * 2);
     <li>बजट निदेशालय: "बजट एक नज़र में" (Budget at a Glance) 2026-27, विधानसभा में रखा गया रूप: <a href={BAG_PDF} rel="nofollow noopener" target="_blank">PDF</a>। सभी आय-व्यय, घाटा, प्राप्तियों का ब्योरा और मानक मद-वार व्यय।</li>
     <li>सरकार का बजट-दिवस वक्तव्य (9 मार्च 2026), SANTULAN के प्रावधान और क्षेत्रवार आँकड़े, जैसा प्रकाशित: <a href="https://www.satyawani.com/2026/03/Bharadisen-Budget-2026-presented-by-CM-Dhami.html" rel="nofollow noopener" target="_blank">सत्यवाणी</a></li>
     <li>Garhwal Post (9 मार्च 2026): बजट ₹1,11,703.21 करोड़, भराड़ीसैंण: <a href="https://garhwalpost.in/?p=101507" rel="nofollow noopener" target="_blank">garhwalpost.in</a>। Asianet/ANI: पहली बार सत्र के पहले दिन बजट: <a href="https://newsable.asianetnews.com/india/uttarakhand-budget-202627-cm-dhami-unveils-rs-111-lakh-crore-plan-articleshow-x23dfzo" rel="nofollow noopener" target="_blank">asianetnews.com</a>। SANTULAN ढाँचा: <a href="https://www.lokmattimes.com/national/uttarakhand-cm-dhami-presents-santulan-state-budget-based-on-8-core-principles" rel="nofollow noopener" target="_blank">ANI</a></li>
+    <li>PRS Legislative Research: उत्तराखंड बजट विश्लेषण 2026-27 (GSDP ₹4,27,716 करोड़, घाटा 3.7%): <a href="https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27" rel="nofollow noopener" target="_blank">prsindia.org</a></li>
+    <li>Construction World (अक्टूबर 2026): FRBM (संशोधन) विधेयक: <a href="https://www.constructionworld.in/policy-updates-and-economic-news/uttarakhand-cabinet-clears-24-proposals-at-banbasa-meeting/98561" rel="nofollow noopener" target="_blank">constructionworld.in</a></li>
     <li>Devdiscourse/ANI (27 अक्टूबर 2026): अनुपूरक बजट ₹7,844.18 करोड़, कुल ₹1,19,547.39 करोड़: <a href="https://www.devdiscourse.com/article/headlines/3998049-uttarakhand-state-budget-expands-to-rs-119-lakh-crore-major-boost-for-farmers-infrastructurelocal-bodies" rel="nofollow noopener" target="_blank">devdiscourse.com</a></li>
   </ol>
 </Article>

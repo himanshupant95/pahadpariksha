@@ -817,3 +817,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - contemporary-governance, centre-state-relations: MGNREGA wording updated after VB-G RAM G. legislative-process-budget: 132nd Bill / 107th Amendment Act as the Art. 368(2) example. political-evolution: revenue police count. administrative-structure: first woman DGP.
 - land-revenue-system and state-formation: read for dated lines, nothing to change.
 - Revision page skips facts rows built from OFFICE on purpose, so names there never go stale. Keep a name in its own facts row.
+
+## 1 Jan 2027: economy section checked
+- arthvyavastha: SDG 2023-24 (joint first, 79), #ifi (Investment Friendliness Index 2026), solar 1,027.87 MW (old 861 MW was a different count), Tehri 2,400 MW complete, Char Dham 2026 total, FRBM amendment Bill, 25 new GI candidates. Quiz 30.
+- budget: supplementary budget presented 27 October, PASSED 28 October 2026. PRS counts the deficit as 3.7% of GSDP. Salary head excludes DA.
+- schemes: Baini-Bhuli launched 30 Dec 2026, Devbhoomi Parivar Act, farm fencing policy card. agriculture: irrigation Bill passed, cane price 2026-27.
+- RECHECK: assent to FRBM and irrigation Bills, 21st livestock census state figures, Economic Survey and Budget 2027-28, GSDP on the 2022-23 base, farm fencing subsidy rate.
