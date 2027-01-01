@@ -788,3 +788,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 ## 1 Jan 2027: sources for past answers
 - 19 past-question answers had no separate source. 14 now have one: field `src: { s, u }` in `src/data/pyq/*.json`, shown under the explanation. All 14 agree with the commission's key.
 - Still key only: draftsman 111 (Pant took part in 1940, but "who started it in Kumaon" is unproven), dso 40 (Bhabar trust fund 1906), lower-pcs 65 (samiti at Haldwani), kanishth-sahayak 2026 Q7 (Suman park), constable 2025 Q73 (Gangolihat and Sujandev). Only exam sites repeat them.
+
+## 1 Jan 2027: Chief Ministers chapter deepened
+- `polity/chief-minister-council-of-ministers`: new `#parichay` (all ten, one by one), six by-election cases, March 2026 portfolios, quiz 12 to 18.
+- Corrected site-wide: Harish Rawat did not take oath three times (the government was restored on 11 May 2016). Tiwari is the only CM to complete five years in one Assembly; Dhami completed five continuous years on 4 July 2026 across two.
+- Recheck after the 2027 Assembly election: current CM, ministers, portfolios, "longest" and "only" claims.
