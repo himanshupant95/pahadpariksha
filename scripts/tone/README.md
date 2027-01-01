@@ -137,3 +137,8 @@ Whole-site check after any change: `npx astro build && python3 scripts/tone/site
 - [x] vartani-vakya-shuddhi
 
 - `phrasing.py` (after a build): scans `dist` for spacing, punctuation and mixed verb forms in one sentence. `--all` shows everything. Instructions to the reader use -इए, but "ताकि/जो/अगर ... तो" clauses keep -एँ, and lists after a full clause take a colon.
+
+## Past questions in the chapter (approved 1 Jan 2027, sample: polity/land-revenue-system)
+- Keep the "आयोग ने इस विषय से क्या पूछा" list at the end as a self-test. Every fact behind a question must also be taught in the story, with its reason.
+- A fact asked two or more times gets one small `.asked` pill ("4 बार पूछा गया") that links to a question. At most 6 in a chapter. One-off odd facts stay in the list only.
+- If a commission key differs from the books, say so in a `box-trap`. Never change the fact silently.
