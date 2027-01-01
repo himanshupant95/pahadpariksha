@@ -823,3 +823,7 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - budget: supplementary budget presented 27 October, PASSED 28 October 2026. PRS counts the deficit as 3.7% of GSDP. Salary head excludes DA.
 - schemes: Baini-Bhuli launched 30 Dec 2026, Devbhoomi Parivar Act, farm fencing policy card. agriculture: irrigation Bill passed, cane price 2026-27.
 - RECHECK: assent to FRBM and irrigation Bills, 21st livestock census state figures, Economic Survey and Budget 2027-28, GSDP on the 2022-23 base, farm fencing subsidy rate.
+
+## 1 Jan 2027: /gk/ hub rebuilt
+- Order: district map, five subjects ranked by PYQ count (from pyq-series), facts in tabs with a hide-answers button, three live questions, exam paths (RO/ARO first), districts, maps, revision, latest, FAQ.
+- "अभी कौन किस पद पर" is built from OFFICE in polity.ts, so it updates itself. Neighbouring states are Himachal and UP only, never Haryana.
