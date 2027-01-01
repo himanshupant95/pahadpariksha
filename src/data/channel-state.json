@@ -2,7 +2,7 @@
  "daily": "2026-12-31",
  "weekly": "2026-w52",
  "monthly": "2026-12",
- "quiz": "2026-12-31",
+ "quiz": "2027-01-01",
  "quizPosted": [
   "tulnatmak-talikayen#3",
   "arthvyavastha#6",
@@ -41,7 +41,8 @@
   "history-katyuri#9",
   "sanskriti-janjatiyan#2",
   "hindi-samas#6",
-  "uttarakhand-yojanayen#23"
+  "uttarakhand-yojanayen#23",
+  "hindi-vakya-parichay#10"
  ],
  "pyq": {
   "start": "2026-12-06",
