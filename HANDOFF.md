@@ -804,3 +804,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - High Court: civil judge practice rule (SC, 21 Aug 2026), combined 7 years for district judge (Oct 2025), Lamachaur land identified but no forest clearance, Lokayukta status to Oct 2026.
 - Elections: Rajya Sabha notification was 29 Sept 2026 (page said 22). Added Dinesh Arya, the three sitting members, voter totals and candidate spending limits.
 - **Update due:** final electoral roll on 4 Jan 2027; election dates when the ECI announces them (no announcement found on 1 Jan 2027); results after that.
+
+## 1 Jan 2027: Panchayati Raj and municipal bodies chapters updated
+- Himanshu: no office-holder names in these chapters, only functioning and new laws. Names of the State Election Commissioner and Finance Commission chair removed from both.
+- Panchayati Raj: new sections #sanshodhan-2025 (Act 19 of 2025) and #gramg (VB-G RAM G), exact education rule (s. 8), Sixth SFC shares, 16th FC grants. Quiz 20.
+- Urban: new section #naye-niyam (Act 06 of 2025, Solid Waste Rules 2026, slum relief till 2027), DPC Act 2007, Sixth SFC shares. Quiz 20.
+- Recheck: slum relief ends 2027; local bodies' share for 2027-28 (report says 13%).
