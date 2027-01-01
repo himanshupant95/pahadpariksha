@@ -810,3 +810,10 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Panchayati Raj: new sections #sanshodhan-2025 (Act 19 of 2025) and #gramg (VB-G RAM G), exact education rule (s. 8), Sixth SFC shares, 16th FC grants. Quiz 20.
 - Urban: new section #naye-niyam (Act 06 of 2025, Solid Waste Rules 2026, slum relief till 2027), DPC Act 2007, Sixth SFC shares. Quiz 20.
 - Recheck: slum relief ends 2027; local bodies' share for 2027-28 (report says 13%).
+
+## 1 Jan 2027: rest of the polity section checked
+- special-laws: #naye-2026 (Devbhoomi Parivar Act, Jan Vishwas Act, UCC amendment Act). October 2026 bills are shown as bills: no confirmed assent found. RECHECK assent.
+- constitutional-statutory-bodies: child rights commission chair is Venu Agrahari Dhingra (13 Nov 2026), UDMA (DM Amendment Act 2025, s. 41A).
+- contemporary-governance, centre-state-relations: MGNREGA wording updated after VB-G RAM G. legislative-process-budget: 132nd Bill / 107th Amendment Act as the Art. 368(2) example. political-evolution: revenue police count. administrative-structure: first woman DGP.
+- land-revenue-system and state-formation: read for dated lines, nothing to change.
+- Revision page skips facts rows built from OFFICE on purpose, so names there never go stale. Keep a name in its own facts row.
