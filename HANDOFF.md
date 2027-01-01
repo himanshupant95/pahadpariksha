@@ -774,3 +774,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - gk pariyojanayen: done (1,000 table words to a full story chapter, 21 quiz questions). Leftover mains mentions removed from chapters.
 - Also deepened 1 Jan: gk van-report, pratham-sansthan-niti, districts champawat and bageshwar, population-settlement. That finishes the thin list from the first audit. ISFR 2025 not released as of 1 Jan 2027. Next step: run the depth audit again.
 - Checked 1 Jan 2027: Freedom of Religion (Amendment) Bill 2025 returned Dec 2025 and absent from the March and October 2026 bill lists (April session had no legislative work), so the 2022 punishment stands. Dehradun and Clement Town cantonments not merged, boards still issuing bye-laws in Aug and Oct 2026. Recheck both after the next Vidhan Sabha session.
+
+## 1 Jan 2027: full-site audit
+- Checked all 346 pages: links, anchors, ids, titles, quiz counts, phone overflow, script errors. Clean.
+- Fixed: quiz options are now mixed at build time in `Quiz.astro` (52% of right answers sat at B, 4% at D). Kishau dam 232.6 m everywhere (PIB Sept 2026), Tehri lake 44 sq km (THDC), stale quiz counts, Geography hub text, missing menu entry in parmar-dynasty, new sections linked from the RO/ARO syllabus map.
+- Thin against the RO/ARO 2026 syllabus (words in the linked section), fill in this order: Tibet trade 129, tourism 182, minerals 206, dadwar 46 and chakbandi 143, herbs 254, irrigation 275, revenue police 239, state services 290, mandis 337, cooperatives 330, folk belief 118 and folk literature forms 78.

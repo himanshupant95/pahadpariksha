@@ -2,7 +2,17 @@
 // Reusable MCQ quiz. Questions come from a JSON file in src/data/quizzes/.
 export interface Question { q: string; options: string[]; answer: number; explain: string }
 interface Props { id: string; title: string; questions: Question[] }
-const { id, title, questions } = Astro.props;
+const { id, title, questions: source } = Astro.props;
+
+// Options are mixed at build time, the same way on every build, so the right answer does not sit at B most of the time.
+// Order is kept where it carries meaning: statement options ("केवल 1", "दोनों", "इनमें से") and plain number or year lists.
+const hash = (s: string) => { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0)!; h = Math.imul(h, 16777619); } return h >>> 0; };
+const fixed = (o: string[]) => o.some((t) => /केवल|दोनों|इनमें से|उपर|सभी|कोई नहीं/.test(t)) || o.every((t) => /^[₹\d(]/.test(t.trim()));
+const questions: Question[] = source.map((x) => {
+  if (fixed(x.options)) return x;
+  const order = x.options.map((_, i) => i).sort((a, b) => hash(x.q + x.options[a]) - hash(x.q + x.options[b]));
+  return { ...x, options: order.map((i) => x.options[i]), answer: order.indexOf(x.answer) };
+});
 
 const schema = {
   '@context': 'https://schema.org',
