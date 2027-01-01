@@ -70,6 +70,7 @@ const faq = [
             ? <p class="ans del">आयोग ने यह प्रश्न हटा दिया या बोनस घोषित किया।</p>
             : <p class={q.gov ? "ans key" : "ans"}>{q.gov ? "आयोग की कुंजी" : "उत्तर"}: ({LETTER[q.a].toLowerCase()}) {q.o[q.a]}</p>}
           <p>{q.e} {q.link && <a href={q.link}>विस्तार से पढ़िए</a>}</p>
+          {q.src && <p class="srcl"><b>स्रोत:</b> <a href={q.src.u} target="_blank" rel="noopener nofollow">{q.src.s}</a></p>}
           {q.now && <p class="now"><b>स्थिति अब (दिसंबर 2026):</b> {q.now}</p>}
         </details>
       </li>
@@ -105,6 +106,7 @@ const faq = [
   details summary { cursor: pointer; color: #166534; font-weight: 600; }
   .ans { font-weight: 700; color: #14532d; margin: 6px 0 2px; }
   .ans.del { color: #b91c1c; }
+  .srcl { font-size: .88rem; color: #57534e; margin-top: 4px; }
   .gov { background: #ecfdf5; border-left: 4px solid #059669; border-radius: 6px; padding: 6px 10px; font-size: .93rem; }
   .now { background: #ecfeff; border-left: 4px solid #0891b2; border-radius: 6px; padding: 6px 10px; font-size: .93rem; }
 </style>

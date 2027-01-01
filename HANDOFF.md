@@ -784,3 +784,7 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Tibet trade and cooperatives (`gk/uttarakhand-arthvyavastha`), tourism, minerals, herbs (`geography/resources-industries`), irrigation and mandis (`geography/agriculture-land-use`), dadwar, chakbandi, revenue police (`polity/land-revenue-system`), services (`polity/administrative-structure`), folk beliefs (`gk/uttarakhand-sanskriti-janjatiyan`), folk literature (`gk/uttarakhand-boliyan`). 29 quiz questions added.
 - `.asked` links use the question's position on the page (`#q1`..), not the paper's question number. Check after every build.
 - Recheck later: remaining 2,440 revenue-police villages (proposal, Sept 2026), Uttarakhand Irrigation and Drainage Bill 2026 (cabinet, Oct 2026), CAP Selaqui renamed PARDI (cabinet, May 2026, one newspaper source).
+
+## 1 Jan 2027: sources for past answers
+- 19 past-question answers had no separate source. 14 now have one: field `src: { s, u }` in `src/data/pyq/*.json`, shown under the explanation. All 14 agree with the commission's key.
+- Still key only: draftsman 111 (Pant took part in 1940, but "who started it in Kumaon" is unproven), dso 40 (Bhabar trust fund 1906), lower-pcs 65 (samiti at Haldwani), kanishth-sahayak 2026 Q7 (Suman park), constable 2025 Q73 (Gangolihat and Sujandev). Only exam sites repeat them.
