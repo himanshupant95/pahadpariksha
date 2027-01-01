@@ -9,14 +9,18 @@ import questions from '../../data/quizzes/computer-cyber-security.json';
 
 const toc = [
   { id: 'cyber', label: 'साइबर सुरक्षा क्या है' }, { id: 'malware', label: 'मालवेयर के प्रकार' }, { id: 'threat', label: 'साइबर ख़तरे और धोखे' },
+  { id: 'thagi', label: 'साइबर अपराध: ठगी के 7 तरीके' }, { id: 'golden', label: 'ठगी हो जाए तो क्या करें' },
   { id: 'bachav', label: 'बचाव: फ़ायरवॉल, एन्क्रिप्शन, कुकीज़' }, { id: 'itact', label: 'भारतीय IT अधिनियम 2000' }, { id: 'sanstha', label: 'संस्थाएँ, हेल्पलाइन, DPDP' },
+  { id: 'uttarakhand', label: 'उत्तराखंड और साइबर अपराध' }, { id: 'prodyogiki', label: 'सूचना, मीडिया और अंतरिक्ष प्रौद्योगिकी' },
   { id: 'ai', label: 'उभरती तकनीकें: एक नज़र में' },
-  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचिए' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचिए' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (22 प्रश्न)' },
 ];
 const facts = [
   { k: 'IT अधिनियम', v: 'सूचना प्रौद्योगिकी अधिनियम 2000, लागू 17 अक्टूबर 2000; संशोधन 2008, लागू 27 अक्टूबर 2009' },
   { k: 'धाराएँ', v: '66C पहचान की चोरी, 66D प्रतिरूपण से धोखा, 66F साइबर आतंकवाद (आजीवन कारावास तक)। 66A रद्द: श्रेया सिंघल, 24 मार्च 2015' },
   { k: 'संस्थाएँ', v: 'CERT-In (2004, धारा 70B), I4C (गृह मंत्रालय)। साइबर अपराध हेल्पलाइन 1930, cybercrime.gov.in' },
+  { k: 'नया कानून', v: 'BNS 2023, 1 जुलाई 2024 से: धारा 318 ठगी (पुरानी 420), 319 रूप धरकर ठगी, 111 संगठित अपराध' },
+  { k: 'उत्तराखंड', v: 'साइबर थाने देहरादून और रुद्रपुर। S4C को मंज़ूरी 29 दिसंबर 2026। डेटा सेंटर पर रैनसमवेयर हमला 2 अक्टूबर 2024' },
   { k: 'डेटा संरक्षण', v: 'DPDP अधिनियम 2023 (11 अगस्त 2023), नियम नवंबर 2025 में अधिसूचित' },
   { k: 'क्लाउड', v: 'IaaS (ढाँचा), PaaS (प्लेटफ़ॉर्म), SaaS (सॉफ़्टवेयर, जैसे Gmail)' },
 ];
@@ -95,6 +99,34 @@ const itact: [string, string][] = [
   ['धारा 79', 'मध्यस्थ (इंटरमीडियरी, जैसे सोशल मीडिया) की सशर्त छूट'],
 ];
 
+// How the common frauds work. Patterns: I4C and PIB advisories, Uttarakhand STF year-end statement (30 Dec 2026). The opening lines are our own wording.
+const thagi: { t: string; i: string; say: string; how: string; truth: string }[] = [
+  { t: 'डिजिटल अरेस्ट', i: '👮', say: 'मैं CBI से बोल रहा हूँ। आपके नाम का पार्सल पकड़ा गया है।', how: 'वीडियो कॉल पर नकली थाना और वर्दी दिखाकर घंटों कैमरे के सामने बैठाए रखते हैं। फिर "जाँच" के नाम पर पैसे मँगवाते हैं।', truth: 'भारत के कानून में डिजिटल अरेस्ट जैसी कोई चीज़ नहीं है।' },
+  { t: 'निवेश का झाँसा', i: '📈', say: 'हमारे ग्रुप में रोज़ 10% मुनाफ़ा मिल रहा है।', how: 'नकली ट्रेडिंग ऐप में बढ़ता हुआ मुनाफ़ा दिखाते हैं। पैसा निकालने जाएँ, तो "टैक्स" के नाम पर और माँगते हैं।', truth: 'स्क्रीन पर दिखता मुनाफ़ा असली पैसा नहीं होता।' },
+  { t: 'घर बैठे काम', i: '💼', say: 'वीडियो लाइक कीजिए, हर लाइक के 50 रुपये।', how: 'पहले थोड़ा कमीशन सचमुच देते हैं। भरोसा बनते ही ज़्यादा कमाई के लिए बड़ी रकम जमा कराते हैं।', truth: 'जो नौकरी पहले पैसे माँगे, वह नौकरी नहीं है।' },
+  { t: 'नकली चालान वाली APK', i: '📲', say: 'आपकी गाड़ी का चालान कटा है, फ़ाइल खोलकर देखिए।', how: 'WhatsApp पर .apk फ़ाइल आती है। इंस्टॉल होते ही फ़ोन और उसके OTP ठग के हाथ में चले जाते हैं।', truth: 'चालान केवल परिवहन विभाग की वेबसाइट पर देखिए।' },
+  { t: 'UPI और QR कोड', i: '🔳', say: 'पैसे पाने के लिए यह QR स्कैन करके PIN डालिए।', how: 'पुराना सामान बेचने वालों को निशाना बनाते हैं। PIN डालते ही पैसे आने की जगह चले जाते हैं।', truth: 'पैसे पाने के लिए PIN कभी नहीं लगता।' },
+  { t: 'SIM स्वैप', i: '📶', say: 'आपका SIM 5G में बदलना है, OTP बताइए।', how: 'आपके नंबर का नया SIM निकलवा लेते हैं। फिर बैंक के सारे OTP उसी SIM पर आते हैं।', truth: 'अचानक नेटवर्क चला जाए, तो तुरंत मोबाइल कंपनी और बैंक को बताइए।' },
+  { t: 'किराए का खाता (म्यूल)', i: '🏦', say: 'अपना खाता दे दो, हर महीने 5,000 रुपये मिलेंगे।', how: 'ठगी का पैसा ऐसे ही खातों से घुमाया जाता है। खाता देने वाला भी मुक़दमे में फँसता है।', truth: 'अपना खाता, ATM कार्ड या SIM किसी को मत दीजिए।' },
+];
+const bns: [string, string][] = [
+  ['धारा 318', 'छल (ठगी)। संपत्ति दिलवाने वाली ठगी, धारा 318(4): 7 वर्ष तक कारावास और जुर्माना। यह पुरानी IPC 420 है'],
+  ['धारा 319', 'प्रतिरूपण से छल, यानी किसी और का रूप धरकर ठगना (पुरानी IPC 416 और 419)'],
+  ['धारा 308', 'जबरन वसूली, जैसे डिजिटल अरेस्ट या निजी तस्वीरों के नाम पर पैसे माँगना'],
+  ['धारा 78', 'पीछा करना। इसमें महिला के इंटरनेट या ईमेल पर नज़र रखना भी शामिल है (पुरानी IPC 354D)'],
+  ['धारा 111', 'संगठित अपराध। इसकी सूची में साइबर अपराध भी है'],
+];
+const netw: [string, string][] = [
+  ['समन्वय (Samanvaya)', 'राज्यों की पुलिस के बीच साइबर अपराध का साझा डेटा मंच'], ['प्रतिबिंब (Pratibimb)', 'समन्वय का हिस्सा, जो अपराधियों की जगह नक्शे पर दिखाता है'],
+  ['सहयोग (Sahyog)', 'सोशल मीडिया जैसी कंपनियों को ग़ैरकानूनी सामग्री हटाने का नोटिस भेजने का पोर्टल'], ['सस्पेक्ट रजिस्ट्री', 'संदिग्ध खातों की सूची, 10 सितंबर 2024 को बैंकों के साथ शुरू'],
+  ['साइबर कमांडो', 'विशेष प्रशिक्षण वाला बल, 10 सितंबर 2024 से'], ['साइट्रेन (CyTrain)', 'पुलिस और न्यायिक अधिकारियों का ऑनलाइन प्रशिक्षण पोर्टल'], ['साइबर दोस्त', 'I4C के जागरूकता वाले सोशल मीडिया खाते'],
+];
+const sat: [string, string, string][] = [
+  ['संचार उपग्रह', 'INSAT और GSAT', 'टीवी, DTH, फ़ोन, दूर-शिक्षा और दूर-चिकित्सा'],
+  ['भू-प्रेक्षण उपग्रह', 'Cartosat, Resourcesat, Oceansat', 'नक्शे, फ़सल, जंगल, हिमनद और आपदा की तस्वीरें'],
+  ['नौवहन उपग्रह', 'NavIC (पुराना नाम IRNSS)', 'भारत का अपना GPS जैसा तंत्र। बनावट 7 उपग्रहों की: 3 भूस्थिर और 4 भूतुल्यकालिक'],
+];
+
 const ai: [string, string][] = [
   ['AI (Artificial Intelligence)', 'हिंदी में: कृत्रिम बुद्धि। मशीन में सीखने, तर्क करने और निर्णय लेने की क्षमता। शब्द जॉन मैकार्थी ने 1956 के डार्टमाउथ सम्मेलन में दिया; एलन ट्यूरिंग ने 1950 में "ट्यूरिंग टेस्ट" सुझाया'],
   ['ML (Machine Learning)', 'AI की शाखा: मशीन बिना हर नियम लिखे, डेटा से पैटर्न सीखती है। प्रकार: सुपरवाइज़्ड (लेबल वाला डेटा), अनसुपरवाइज़्ड (बिना लेबल), रीइन्फ़ोर्समेंट (इनाम-दंड से)'],
@@ -128,6 +160,10 @@ const flip: [string, string][] = [
   ['साइबर ठगी की हेल्पलाइन?', '1930 (और cybercrime.gov.in)।'],
   ['Gmail किस क्लाउड मॉडल का उदाहरण?', 'SaaS।'],
   ['"आर्टिफ़िशियल इंटेलिजेंस" शब्द किसने दिया?', 'जॉन मैकार्थी, 1956।'],
+  ['BNS में ठगी की धारा (पुरानी 420)?', '318(4)।'],
+  ['उत्तराखंड के दो साइबर थाने?', 'देहरादून (गढ़वाल) और रुद्रपुर (कुमाऊँ)।'],
+  ['ठगी का पैसा घुमाने वाला किराए का खाता?', 'म्यूल खाता।'],
+  ['भारत का अपना नौवहन उपग्रह तंत्र?', 'NavIC।'],
 ];
 
 const milan = [
@@ -142,11 +178,16 @@ const milan = [
   { topic: 'तकनीक', clue: 'विकेंद्रीकृत, न बदलने वाला बही-खाता', answer: 'ब्लॉकचेन', options: ['क्लाउड', 'ब्लॉकचेन', 'IoT', 'बिग डेटा'], note: 'बिटकॉइन का आधार।' },
   { topic: 'तकनीक', clue: 'डेटा को स्रोत के पास प्रोसेस करना', answer: 'एज कंप्यूटिंग', options: ['क्लाउड', 'एज कंप्यूटिंग', 'ग्रिड', 'क्वांटम'], note: 'कम लेटेंसी।' },
   { topic: 'तकनीक', clue: 'असली दुनिया पर डिजिटल परत', answer: 'AR', options: ['VR', 'AR', 'AI', 'ML'], note: 'VR पूरी नकली दुनिया।' },
+  { topic: 'ठगी', clue: 'वीडियो कॉल पर नकली पुलिस', answer: 'डिजिटल अरेस्ट', options: ['SIM स्वैप', 'डिजिटल अरेस्ट', 'रूटकिट', 'DDoS'], note: 'कानून में ऐसी कोई गिरफ़्तारी नहीं।' },
+  { topic: 'I4C', clue: 'अपराधियों की जगह नक्शे पर', answer: 'प्रतिबिंब', options: ['प्रतिबिंब', 'सहयोग', 'साइट्रेन', 'भुवन'], note: 'समन्वय मंच का हिस्सा।' },
+  { topic: 'उत्तराखंड', clue: 'अंतरिक्ष तकनीक की नोडल एजेंसी', answer: 'USAC', options: ['ITDA', 'USAC', 'NIC', 'S4C'], note: '2005, देहरादून।' },
 ];
 
 const faq = [
   { q: 'वायरस, वर्म और ट्रोजन में क्या अंतर है?', a: 'वायरस किसी फ़ाइल या प्रोग्राम से चिपककर फैलता है और उस फ़ाइल को खोलने पर सक्रिय होता है। वर्म बिना किसी फ़ाइल के नेटवर्क के ज़रिए अपने-आप फैलता है। ट्रोजन हॉर्स उपयोगी प्रोग्राम के भेस में आता है और ख़ुद नहीं फैलता; उपयोगकर्ता उसे ख़ुद इंस्टॉल करता है।' },
   { q: 'साइबर ठगी होने पर क्या करें?', a: 'तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल कीजिए या cybercrime.gov.in पर शिकायत दर्ज कीजिए। जल्दी शिकायत करने से ठगे गए पैसे रोके जाने की संभावना बढ़ती है। बैंक को भी तुरंत सूचित कीजिए और कार्ड या UPI बंद करवाइए।' },
+  { q: 'डिजिटल अरेस्ट क्या है और क्या यह कानूनी है?', a: 'यह ठगी का एक तरीका है। ठग पुलिस या CBI का अधिकारी बनकर वीडियो कॉल पर डराते हैं और पैसे मँगवाते हैं। भारत के कानून में डिजिटल अरेस्ट जैसी कोई व्यवस्था नहीं है। ऐसा कॉल आए, तो फ़ोन काटकर 1930 पर शिकायत कीजिए।' },
+  { q: 'उत्तराखंड में साइबर अपराध की शिकायत कहाँ करें?', a: 'सबसे पहले 1930 पर कॉल कीजिए या cybercrime.gov.in पर शिकायत दर्ज कीजिए। राज्य में STF के दो साइबर थाने हैं: गढ़वाल के लिए देहरादून और कुमाऊँ के लिए रुद्रपुर। नज़दीकी थाने में भी रिपोर्ट दी जा सकती है।' },
   { q: 'IT अधिनियम 2000 की धारा 66A क्यों रद्द हुई?', a: 'धारा 66A "आपत्तिजनक" ऑनलाइन संदेश भेजने को अपराध बनाती थी। सर्वोच्च न्यायालय ने 24 मार्च 2015 को श्रेया सिंघल बनाम भारत संघ मामले में इसे अस्पष्ट और अनुच्छेद 19(1)(a) (अभिव्यक्ति की स्वतंत्रता) का उल्लंघन मानकर पूरी तरह रद्द कर दिया।' },
 ];
 
@@ -158,13 +199,25 @@ const sources = [
   { label: 'राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल (I4C, गृह मंत्रालय)', url: 'https://cybercrime.gov.in/' },
   { label: 'PIB: डिजिटल व्यक्तिगत डेटा संरक्षण नियम 2025 की अधिसूचना', url: 'https://www.pib.gov.in/' },
   { label: 'सर्वोच्च न्यायालय: श्रेया सिंघल बनाम भारत संघ (2015)', url: 'https://www.sci.gov.in/' },
+  { label: 'UKPSC: राज्य निर्वाचन आयोग समीक्षा अधिकारी परीक्षा 2026 का विज्ञापन, पेज 19 और 21 (सामान्य विज्ञान और प्रौद्योगिकी का पाठ्यक्रम)', url: 'https://psc.uk.gov.in/public/uploads/recruitment/1786245650.pdf' },
+  { label: 'PIB, गृह मंत्रालय (28 जुलाई 2026): I4C, CFCFRMS, समन्वय, प्रतिबिंब, सहयोग और साइबर कमांडो', url: 'https://pib.gov.in/PressReleasePage.aspx?PRID=2290366' },
+  { label: 'PIB: घर बैठे काम और निवेश के नाम पर ठगी का तरीका', url: 'https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1982936' },
+  { label: 'Hindustan Times (नवंबर 2024): डिजिटल अरेस्ट पर I4C और ED की चेतावनी', url: 'https://hindustantimes.com/india-news/digital-arrest-scams-ed-reveals-eight-member-gangs-modus-operandi-issues-fresh-advisory-101730624381161.html' },
+  { label: 'ETV भारत (30 दिसंबर 2026): उत्तराखंड STF के 2026 के साइबर अपराध के आँकड़े', url: 'https://etvbharat.com/hi/state/31296-cyber-fraud-cases-registered-in-uttarakhand-in-year-2026-uts26123005597' },
+  { label: 'ETV भारत (30 दिसंबर 2026): S4C और 62 पदों को कैबिनेट की मंज़ूरी', url: 'https://etvbharat.com/hi/state/uttarakhand-cabinet-approves-state-cyber-crime-coordination-centre-s4c-new-police-posts-uts26123000487' },
+  { label: 'PTI (10 अक्टूबर 2024): ITDA पर साइबर हमला और फिरौती की माँग', url: 'https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/cyber-attack-on-uttarakhands-itda-hacker-seeks-ransom/114107670' },
+  { label: 'ETV भारत (19 दिसंबर 2026): ऑपरेशन हॉटस्पॉट 2.0', url: 'https://etvbharat.com/hi/state/uttarakhand-stf-operation-hotspot-2-registers-47-cases-in-cyber-crime-case-uts26121903693' },
+  { label: 'Business Standard (6 अक्टूबर 2024): हमले के बाद प्रमुख सरकारी वेबसाइटें बहाल', url: 'https://business-standard.com/india-news/major-uttarakhand-govt-websites-impacted-by-malware-attack-restored-124100600563_1.html' },
+  { label: 'PIB (30 जून 2025): डिजिटल इंडिया के दस वर्ष', url: 'https://pib.gov.in/PressNoteDetails.aspx?NoteId=154788' },
+  { label: 'ISRO: संचार उपग्रह और INSAT प्रणाली', url: 'https://isro.gov.in/CommunicatioSatellitenNew.html' },
+  { label: 'उत्तराखंड अंतरिक्ष उपयोग केंद्र (USAC): परिचय', url: 'https://usac.uk.gov.in/about-department/introduction' },
 ];
 ---
 <ComputerChapter slug="cyber-security" glyph="AI"
-  title="साइबर सुरक्षा, IT अधिनियम, CERT-In और DPDP | कंप्यूटर"
-  description="मालवेयर, फ़िशिंग-विशिंग-स्मिशिंग, डिजिटल अरेस्ट, DDoS, फ़ायरवॉल, कुकीज़, एन्क्रिप्शन, डिजिटल हस्ताक्षर, IT अधिनियम 2000 की धाराएँ, CERT-In, I4C, 1930 हेल्पलाइन और DPDP अधिनियम। UKSSSC के असली प्रश्न और क्विज़।"
-  sub="ऑनलाइन ख़तरे, उनसे बचाव, भारत का साइबर कानून और नई तकनीकें"
-  published="2026-12-23" minutes={24} toc={toc} facts={facts} sources={sources} faq={faq}>
+  title="साइबर सुरक्षा और साइबर अपराध: IT अधिनियम, 1930 | कंप्यूटर"
+  description="साइबर अपराध और सुरक्षा आसान हिंदी में: ठगी के 7 तरीके, डिजिटल अरेस्ट, 1930, IT अधिनियम और BNS की धाराएँ, CERT-In, I4C, उत्तराखंड का S4C और 22 प्रश्नों का क्विज़।"
+  sub="ठग कैसे फँसाते हैं, उनसे कैसे बचें, कानून क्या कहता है और नई तकनीकें कैसे काम करती हैं"
+  published="2026-12-23" updated="2027-01-01" minutes={34} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="cyber"><span class="n">1</span>साइबर सुरक्षा क्या है</h2>
   <p>कंप्यूटर, नेटवर्क, प्रोग्राम और डेटा को अनधिकृत पहुँच, चोरी और नुकसान से बचाने के तरीकों को <b>साइबर सुरक्षा</b> कहते हैं। इसके तीन मूल लक्ष्य हैं, जिन्हें <b>CIA त्रय</b> कहा जाता है:</p>
@@ -189,30 +242,78 @@ const sources = [
   <h3>हैकर के प्रकार</h3>
   <table><thead><tr><th>प्रकार</th><th>पहचान</th></tr></thead><tbody>{hacker.map((h) => <tr><td><b>{h[0]}</b></td><td>{h[1]}</td></tr>)}</tbody></table>
 
-  <h2 id="bachav"><span class="n">4</span>बचाव: फ़ायरवॉल, एन्क्रिप्शन, कुकीज़</h2>
+  <h2 id="thagi"><span class="n">4</span>साइबर अपराध: ठगी के 7 तरीके</h2>
+  <p>कंप्यूटर, मोबाइल या इंटरनेट की मदद से किया गया अपराध <b>साइबर अपराध</b> है। इसमें कंप्यूटर कभी <b>निशाना</b> होता है, जैसे हैकिंग में। कभी वह <b>साधन</b> होता है, जैसे ऑनलाइन ठगी में। ठग ताला नहीं तोड़ता, वह आपसे ही ताला खुलवाता है। इसके लिए वह दो चीज़ें जगाता है: <b>डर</b> या <b>लालच</b>।</p>
+  <div class="cyf">{thagi.map((x) => <article><header><span aria-hidden="true">{x.i}</span><h3>{x.t}</h3></header><p class="say">"{x.say}"</p><p>{x.how}</p><p class="tru"><b>सच:</b> {x.truth}</p></article>)}</div>
+  <div class="box-exam"><strong>एक पहचान जो हर ठगी में काम आती है</strong>अगर कोई <b>जल्दी</b> कराए, <b>किसी को बताने से रोके</b> और <b>पैसे या OTP</b> माँगे, तो फ़ोन काट दीजिए। असली पुलिस या बैंक ये तीनों बातें एक साथ कभी नहीं करते।</div>
+
+  <h2 id="golden"><span class="n">5</span>ठगी हो जाए, तो पहला घंटा सबसे क़ीमती</h2>
+  <p>ठगी का पैसा कुछ ही मिनटों में एक खाते से दूसरे और तीसरे खाते में चला जाता है। इसलिए शुरुआती समय को <b>गोल्डन ऑवर</b> कहते हैं। जितनी जल्दी शिकायत होगी, पैसा रुकने की संभावना उतनी ज़्यादा होगी।</p>
+  <ol class="cys">
+    <li><b>1930 पर कॉल कीजिए</b><span>खाता संख्या या UPI ID, रकम, समय और लेन-देन की संख्या बताइए।</span></li>
+    <li><b>बैंक पैसा रोकता है</b><span>शिकायत CFCFRMS से सीधे बैंकों तक जाती है। बैंक उस रकम पर रोक (लियन) लगा देता है।</span></li>
+    <li><b>cybercrime.gov.in पर शिकायत</b><span>स्क्रीनशॉट, नंबर और रसीद जोड़िए। शिकायत की संख्या सँभालकर रखिए।</span></li>
+    <li><b>साइबर थाने में रिपोर्ट</b><span>रोकी गई रकम कानूनी प्रक्रिया के बाद पीड़ित को लौटाई जाती है।</span></li>
+  </ol>
+  <div class="cyn"><div><b>₹11,158 करोड़</b><span>से ज़्यादा रकम बचाई गई (30 जून 2026 तक, पूरे देश में)</span></div><div><b>32.80 लाख</b><span>शिकायतों में यह रकम बची</span></div><div><b>2021</b><span>में CFCFRMS शुरू हुआ</span></div></div>
+
+  <h2 id="bachav"><span class="n">6</span>बचाव: फ़ायरवॉल, एन्क्रिप्शन, कुकीज़</h2>
   <table><thead><tr><th>उपाय</th><th>काम</th></tr></thead><tbody>{bachav.map((b) => <tr><td><b>{b[0]}</b></td><td>{b[1]}</td></tr>)}</tbody></table>
   <h3>कुकीज़</h3>
   <table><thead><tr><th>पहलू</th><th>विवरण</th></tr></thead><tbody>{cookie.map((c) => <tr><td><b>{c[0]}</b></td><td>{c[1]}</td></tr>)}</tbody></table>
   <div class="box-exam"><strong>कुकी वायरस नहीं है</strong>कुकी केवल एक छोटी टेक्स्ट फ़ाइल है, जो प्रोग्राम की तरह चलती नहीं; पर थर्ड-पार्टी कुकीज़ आपको कई साइटों पर ट्रैक करती हैं, इसलिए उनसे निजता का ख़तरा होता है। <i>परीक्षा में: कुकीज़ और डिजिटल हस्ताक्षर, दोनों पर प्रश्न <a href="#pyq">UKSSSC कनिष्ठ सहायक परीक्षा (20 दिसंबर 2026)</a> में पूछे जा चुके हैं।</i></div>
 
-  <h2 id="itact"><span class="n">5</span>भारतीय IT अधिनियम 2000</h2>
+  <h2 id="itact"><span class="n">7</span>भारतीय IT अधिनियम 2000</h2>
   <p>भारत का मुख्य साइबर कानून <b>सूचना प्रौद्योगिकी अधिनियम, 2000</b> (Information Technology Act, 2000) है। ई-कॉमर्स को कानूनी आधार देने वाला यह भारत का पहला कानून था।</p>
   <div class="table-wrap"><table><thead><tr><th>प्रावधान</th><th>विवरण</th></tr></thead><tbody>{itact.map((i) => <tr><td><b>{i[0]}</b></td><td>{i[1]}</td></tr>)}</tbody></table></div>
   <div class="box-trap"><strong>धारा 66A अब नहीं</strong>"आपत्तिजनक संदेश" वाली धारा 66A को सर्वोच्च न्यायालय ने <b>24 मार्च 2015</b> को <b>श्रेया सिंघल बनाम भारत संघ</b> मामले में अनुच्छेद 19(1)(a) का उल्लंघन मानकर रद्द कर दिया।</div>
 
-  <h2 id="sanstha"><span class="n">6</span>संस्थाएँ, हेल्पलाइन और डेटा संरक्षण</h2>
+  <h3 id="bns">ठगी पर भारतीय न्याय संहिता (BNS) की धाराएँ</h3>
+  <p>IT अधिनियम के साथ पुलिस <b>भारतीय न्याय संहिता, 2023</b> की धाराएँ भी लगाती है। यह संहिता <b>1 जुलाई 2024</b> से IPC की जगह लागू है।</p>
+  <table><thead><tr><th>धारा</th><th>अपराध</th></tr></thead><tbody>{bns.map((b) => <tr><td><b>{b[0]}</b></td><td>{b[1]}</td></tr>)}</tbody></table>
+  <div class="box-trap"><strong>420 अब 318 है</strong>बोलचाल में ठग को आज भी "420" कहते हैं, लेकिन नए कानून में यह <b>धारा 318(4)</b> है। प्रश्न में IPC लिखा हो, तो 420 चुनिए। BNS लिखा हो, तो 318।</div>
+
+  <h2 id="sanstha"><span class="n">8</span>संस्थाएँ, हेल्पलाइन और डेटा संरक्षण</h2>
   <div class="idg">
     <div class="idc"><b>CERT-In</b><span class="u">Indian Computer Emergency Response Team (भारतीय कंप्यूटर आपात प्रतिक्रिया दल), 2004, इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के अधीन। साइबर घटनाओं पर राष्ट्रीय एजेंसी (धारा 70B)।</span></div>
     <div class="idc lk"><b>I4C</b><span class="u">Indian Cyber Crime Coordination Centre (भारतीय साइबर अपराध समन्वय केंद्र), गृह मंत्रालय। राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल <b>cybercrime.gov.in</b> और हेल्पलाइन <b>1930</b> चलाता है।</span></div>
     <div class="idc"><b>NCIIPC</b><span class="u">National Critical Information Infrastructure Protection Centre (राष्ट्रीय महत्त्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र) (धारा 70A): बिजली, बैंक, रेलवे जैसी प्रणालियों की सुरक्षा।</span></div>
     <div class="idc lk"><b>साइबर स्वच्छता केंद्र</b><span class="u">CERT-In का बॉटनेट सफ़ाई और मालवेयर विश्लेषण केंद्र, मुफ़्त सफ़ाई टूल।</span></div>
   </div>
+  <h3>I4C के मंच: नाम और काम</h3>
+  <table><thead><tr><th>मंच</th><th>काम</th></tr></thead><tbody>{netw.map((n) => <tr><td><b>{n[0]}</b></td><td>{n[1]}</td></tr>)}</tbody></table>
   <div class="rule">
     <div class="rule-h"><h3>DPDP (Digital Personal Data Protection) अधिनियम 2023</h3><span class="tagline">व्यक्तिगत डेटा की सुरक्षा का कानून</span></div>
     <div class="rule-b"><p>आप किसी ऐप को अपना नाम और नंबर देते हैं, तो वह उसका क्या कर सकता है? यही यह कानून तय करता है। इसे राष्ट्रपति की स्वीकृति <b>11 अगस्त 2023</b> को मिली, और इसके नियम नवंबर 2025 में अधिसूचित हुए। डेटा देने वाला व्यक्ति <b>डेटा प्रिंसिपल</b> कहलाता है और डेटा इकट्ठा करने वाली संस्था <b>डेटा फ़िड्यूशरी</b>। डेटा लेने से पहले <b>सहमति</b> ज़रूरी है, और शिकायतें <b>डेटा संरक्षण बोर्ड</b> सुनता है। इस कानून की पृष्ठभूमि में 2017 का पुट्टस्वामी फ़ैसला है, जिसमें निजता को मौलिक अधिकार माना गया।</p></div>
   </div>
 
-  <h2 id="ai"><span class="n">7</span>उभरती तकनीकें: एक नज़र में</h2>
+  <h2 id="uttarakhand"><span class="n">9</span>उत्तराखंड और साइबर अपराध</h2>
+  <p>राज्य में साइबर अपराध की जाँच <b>STF (स्पेशल टास्क फ़ोर्स)</b> देखती है। इसके दो साइबर थाने हैं: गढ़वाल के लिए <b>देहरादून</b> और कुमाऊँ के लिए <b>रुद्रपुर</b>।</p>
+  <div class="cyn"><div><b>31,296</b><span>शिकायतें 2026 में 1930 और पोर्टल पर</span></div><div><b>₹37.53 करोड़</b><span>समय रहते खातों में रोके गए</span></div><div><b>62 पद</b><span>नए समन्वय केंद्र S4C के लिए</span></div></div>
+  <ul class="cyt">
+    <li><b>2 अक्टूबर 2024</b><span>राज्य के डेटा सेंटर (ITDA) पर <b>रैनसमवेयर</b> हमला हुआ। हैकर ने फिरौती माँगी। 180 से ज़्यादा सरकारी वेबसाइटें बंद करनी पड़ीं। अपुणि सरकार, ई-ऑफ़िस और चारधाम पंजीकरण जैसी सेवाएँ कुछ दिनों में लौट आईं। सरकार के अनुसार डेटा नहीं खोया।</span></li>
+    <li><b>7 से 13 दिसंबर 2026</b><span><b>ऑपरेशन हॉटस्पॉट 2.0</b>: एक सप्ताह में 47 मुक़दमे दर्ज हुए। निशाने पर म्यूल खाते और फ़र्ज़ी SIM थे।</span></li>
+    <li><b>29 दिसंबर 2026</b><span>कैबिनेट ने <b>राज्य साइबर अपराध समन्वय केंद्र (S4C)</b> को मंज़ूरी दी। इसमें 50 नियमित पद और 12 साइबर विशेषज्ञ होंगे।</span></li>
+  </ul>
+  <div class="box-exam"><strong>I4C और S4C में अंतर</strong><b>I4C</b> पूरे देश का केंद्र है और <b>गृह मंत्रालय</b> के अधीन है। <b>S4C</b> उत्तराखंड का अपना केंद्र है। I यानी Indian, S यानी State। "पुलिस" राज्य सूची का विषय है, इसलिए ऐसे मामलों की जाँच मुख्य रूप से राज्य की पुलिस करती है।</div>
+
+  <h2 id="prodyogiki"><span class="n">10</span>सूचना, मीडिया और अंतरिक्ष प्रौद्योगिकी</h2>
+  <p>UKPSC के राज्य निर्वाचन आयोग RO के पाठ्यक्रम में साइबर अपराध के साथ <b>सूचना प्रौद्योगिकी</b>, <b>इलेक्ट्रॉनिक मीडिया</b> और <b>अंतरिक्ष प्रौद्योगिकी</b> भी लिखे हैं। तीनों एक ही धागे से जुड़े हैं: जानकारी को दूर तक और जल्दी पहुँचाना।</p>
+  <h3>सूचना प्रौद्योगिकी (IT)</h3>
+  <p>कंप्यूटर और नेटवर्क से जानकारी को इकट्ठा करना, रखना, बदलना और भेजना सूचना प्रौद्योगिकी है। भारत में इसके बड़े पड़ाव ये हैं:</p>
+  <ul class="cyt">
+    <li><b>1 जुलाई 2015</b><span><b>डिजिटल इंडिया</b> कार्यक्रम शुरू हुआ। इसके <b>9 स्तंभ</b> हैं। <b>डिजिलॉकर</b> भी इसी साल आया।</span></li>
+    <li><b>2016</b><span><b>UPI</b> शुरू हुआ। इसे <b>NPCI</b> (भारतीय राष्ट्रीय भुगतान निगम) चलाता है। BHIM भी NPCI का ही ऐप है।</span></li>
+    <li><b>अक्टूबर 2022</b><span>देश में <b>5G</b> सेवा शुरू हुई।</span></li>
+  </ul>
+  <h3>इलेक्ट्रॉनिक मीडिया</h3>
+  <p>जो माध्यम बिजली के संकेतों से आवाज़ या तस्वीर पहुँचाते हैं, वे इलेक्ट्रॉनिक मीडिया हैं: रेडियो, टीवी, वेबसाइट, सोशल मीडिया और OTT। अख़बार और पत्रिका <b>प्रिंट मीडिया</b> हैं। रेडियो और दूरदर्शन की तिथियाँ <a href="/hindi/jansanchar-computer/#itihas">जनसंचार के अध्याय</a> में हैं। AI से बनी नकली तस्वीर और वीडियो के ख़तरे <a href="/computer/generative-ai/#khatre">जनरेटिव AI के अध्याय</a> में पढ़िए।</p>
+  <h3>अंतरिक्ष प्रौद्योगिकी: उपग्रह किस काम के</h3>
+  <table><thead><tr><th>प्रकार</th><th>भारतीय उदाहरण</th><th>काम</th></tr></thead><tbody>{sat.map((x) => <tr><td><b>{x[0]}</b></td><td>{x[1]}</td><td>{x[2]}</td></tr>)}</tbody></table>
+  <p><b>INSAT</b> प्रणाली 1983 में INSAT-1B से शुरू हुई। <b>GAGAN</b> विमानों के लिए GPS को और सटीक बनाता है। <b>भुवन</b> ISRO का नक्शों वाला पोर्टल है।</p>
+  <div class="box-exam"><strong>उत्तराखंड से जुड़ाव: USAC</strong><b>उत्तराखंड अंतरिक्ष उपयोग केंद्र (USAC)</b>, देहरादून <b>2005</b> में बना। यह राज्य में अंतरिक्ष तकनीक की नोडल एजेंसी है। उपग्रह की तस्वीरों से जंगल, फ़सल, हिमनद और आपदा पर नज़र रखने में यह विभागों की मदद करता है।</div>
+
+  <h2 id="ai"><span class="n">11</span>उभरती तकनीकें: एक नज़र में</h2>
   <p>पाठ्यक्रम की इसी इकाई में AI, डेटा साइंस, मशीन लर्निंग, IoT, ब्लॉकचेन, क्लाउड, बिग डेटा, एज कंप्यूटिंग, जनरेटिव AI, AR-VR और ग्रीन कंप्यूटिंग भी हैं। इनका पूरा अध्याय, चित्रों, IndiaAI मिशन और उत्तराखंड AI मिशन के साथ, अलग है: <a href="/computer/generative-ai/"><b>जनरेटिव AI और उभरती तकनीकें</b></a>। यहाँ झटपट दोहराव:</p>
   <table><thead><tr><th>तकनीक</th><th>एक लाइन में</th></tr></thead><tbody>
     <tr><td><b>AI (Artificial Intelligence)</b></td><td>मशीन में सीखने और फ़ैसले लेने की क्षमता; शब्द जॉन मैकार्थी (1956)</td></tr>
@@ -227,19 +328,36 @@ const sources = [
     <tr><td><b>ग्रीन कंप्यूटिंग</b></td><td>कम बिजली, ई-कचरे का पुनर्चक्रण, पर्यावरण के अनुकूल कंप्यूटिंग</td></tr>
   </tbody></table>
 
-  <h2 id="fullform"><span class="n">8</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
+  <h2 id="fullform"><span class="n">12</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
   <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
-  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>IT Act</b></td><td lang="en">Information Technology Act, 2000</td><td>सूचना प्रौद्योगिकी अधिनियम</td></tr><tr><td><b>CERT-In</b></td><td lang="en">Indian Computer Emergency Response Team</td><td>भारतीय कंप्यूटर आपात प्रतिक्रिया दल</td></tr><tr><td><b>I4C</b></td><td lang="en">Indian Cyber Crime Coordination Centre</td><td>भारतीय साइबर अपराध समन्वय केंद्र</td></tr><tr><td><b>NCIIPC</b></td><td lang="en">National Critical Information Infrastructure Protection Centre</td><td>राष्ट्रीय महत्त्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र</td></tr><tr><td><b>DPDP</b></td><td lang="en">Digital Personal Data Protection</td><td>डिजिटल व्यक्तिगत डेटा संरक्षण</td></tr><tr><td><b>DoS / DDoS</b></td><td lang="en">Denial of Service / Distributed Denial of Service</td><td>सेवा ठप करने वाला हमला</td></tr><tr><td><b>VPN</b></td><td lang="en">Virtual Private Network</td><td>आभासी निजी नेटवर्क</td></tr><tr><td><b>2FA / MFA</b></td><td lang="en">Two-Factor / Multi-Factor Authentication</td><td>दो या अधिक चरणों में पहचान</td></tr><tr><td><b>OTP</b></td><td lang="en">One Time Password</td><td>एक बार काम आने वाला पासवर्ड</td></tr><tr><td><b>CAPTCHA</b></td><td lang="en">Completely Automated Public Turing test to tell Computers and Humans Apart</td><td>इंसान और बॉट में अंतर की जाँच</td></tr><tr><td><b>CA / CCA</b></td><td lang="en">Certifying Authority / Controller of Certifying Authorities</td><td>डिजिटल प्रमाणपत्र देने वाले या उनका नियंत्रक</td></tr><tr><td><b>AI</b></td><td lang="en">Artificial Intelligence</td><td>कृत्रिम बुद्धि</td></tr><tr><td><b>ML</b></td><td lang="en">Machine Learning</td><td>मशीन द्वारा सीखना</td></tr><tr><td><b>LLM</b></td><td lang="en">Large Language Model</td><td>बड़ा भाषा मॉडल</td></tr><tr><td><b>GPT</b></td><td lang="en">Generative Pre-trained Transformer</td><td>ChatGPT में "GPT"</td></tr><tr><td><b>IoT</b></td><td lang="en">Internet of Things</td><td>चीज़ों का इंटरनेट</td></tr><tr><td><b>AR</b></td><td lang="en">Augmented Reality</td><td>संवर्धित वास्तविकता</td></tr><tr><td><b>VR</b></td><td lang="en">Virtual Reality</td><td>आभासी वास्तविकता</td></tr><tr><td><b>MR</b></td><td lang="en">Mixed Reality</td><td>मिश्रित वास्तविकता</td></tr><tr><td><b>IaaS</b></td><td lang="en">Infrastructure as a Service</td><td>ढाँचा सेवा के रूप में</td></tr><tr><td><b>PaaS</b></td><td lang="en">Platform as a Service</td><td>प्लेटफ़ॉर्म सेवा के रूप में</td></tr><tr><td><b>SaaS</b></td><td lang="en">Software as a Service</td><td>सॉफ़्टवेयर सेवा के रूप में</td></tr></tbody></table></div>
+  <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>IT Act</b></td><td lang="en">Information Technology Act, 2000</td><td>सूचना प्रौद्योगिकी अधिनियम</td></tr><tr><td><b>CERT-In</b></td><td lang="en">Indian Computer Emergency Response Team</td><td>भारतीय कंप्यूटर आपात प्रतिक्रिया दल</td></tr><tr><td><b>I4C</b></td><td lang="en">Indian Cyber Crime Coordination Centre</td><td>भारतीय साइबर अपराध समन्वय केंद्र</td></tr><tr><td><b>CFCFRMS</b></td><td lang="en">Citizen Financial Cyber Fraud Reporting and Management System</td><td>वित्तीय साइबर ठगी की शिकायत और रोक की प्रणाली</td></tr><tr><td><b>NavIC</b></td><td lang="en">Navigation with Indian Constellation</td><td>भारत का नौवहन उपग्रह तंत्र</td></tr><tr><td><b>UPI</b></td><td lang="en">Unified Payments Interface</td><td>मोबाइल से तुरंत भुगतान की प्रणाली</td></tr><tr><td><b>NCIIPC</b></td><td lang="en">National Critical Information Infrastructure Protection Centre</td><td>राष्ट्रीय महत्त्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र</td></tr><tr><td><b>DPDP</b></td><td lang="en">Digital Personal Data Protection</td><td>डिजिटल व्यक्तिगत डेटा संरक्षण</td></tr><tr><td><b>DoS / DDoS</b></td><td lang="en">Denial of Service / Distributed Denial of Service</td><td>सेवा ठप करने वाला हमला</td></tr><tr><td><b>VPN</b></td><td lang="en">Virtual Private Network</td><td>आभासी निजी नेटवर्क</td></tr><tr><td><b>2FA / MFA</b></td><td lang="en">Two-Factor / Multi-Factor Authentication</td><td>दो या अधिक चरणों में पहचान</td></tr><tr><td><b>OTP</b></td><td lang="en">One Time Password</td><td>एक बार काम आने वाला पासवर्ड</td></tr><tr><td><b>CAPTCHA</b></td><td lang="en">Completely Automated Public Turing test to tell Computers and Humans Apart</td><td>इंसान और बॉट में अंतर की जाँच</td></tr><tr><td><b>CA / CCA</b></td><td lang="en">Certifying Authority / Controller of Certifying Authorities</td><td>डिजिटल प्रमाणपत्र देने वाले या उनका नियंत्रक</td></tr><tr><td><b>AI</b></td><td lang="en">Artificial Intelligence</td><td>कृत्रिम बुद्धि</td></tr><tr><td><b>ML</b></td><td lang="en">Machine Learning</td><td>मशीन द्वारा सीखना</td></tr><tr><td><b>LLM</b></td><td lang="en">Large Language Model</td><td>बड़ा भाषा मॉडल</td></tr><tr><td><b>GPT</b></td><td lang="en">Generative Pre-trained Transformer</td><td>ChatGPT में "GPT"</td></tr><tr><td><b>IoT</b></td><td lang="en">Internet of Things</td><td>चीज़ों का इंटरनेट</td></tr><tr><td><b>AR</b></td><td lang="en">Augmented Reality</td><td>संवर्धित वास्तविकता</td></tr><tr><td><b>VR</b></td><td lang="en">Virtual Reality</td><td>आभासी वास्तविकता</td></tr><tr><td><b>MR</b></td><td lang="en">Mixed Reality</td><td>मिश्रित वास्तविकता</td></tr><tr><td><b>IaaS</b></td><td lang="en">Infrastructure as a Service</td><td>ढाँचा सेवा के रूप में</td></tr><tr><td><b>PaaS</b></td><td lang="en">Platform as a Service</td><td>प्लेटफ़ॉर्म सेवा के रूप में</td></tr><tr><td><b>SaaS</b></td><td lang="en">Software as a Service</td><td>सॉफ़्टवेयर सेवा के रूप में</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">9</span>ख़ुद जाँचिए: टैप कीजिए</h2>
+  <h2 id="abhyas"><span class="n">13</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">10</span>दोहराव शृंखला</h2>
+  <h2 id="milan"><span class="n">14</span>दोहराव शृंखला</h2>
   <MatchSeries id="milan-series" title="साइबर सुरक्षा: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">11</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">15</span>अभ्यास क्विज़ (22 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं। UKSSSC परीक्षा में पूछे गए असली प्रश्न ऊपर <a href="#pyq">UKSSSC परीक्षा में पूछे गए प्रश्न</a> खंड में हैं।</p>
   <Quiz id="computer-cyber-security" title="साइबर सुरक्षा क्विज़" questions={questions} />
 </ComputerChapter>
+
+<style>
+  .cyf { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; margin: 16px 0; }
+  .cyf article { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+  .cyf header { display: flex; align-items: center; gap: 10px; padding: 11px 14px; background: linear-gradient(120deg, #115e59, #1e3a8a); } .cyf header span { font-size: 1.5rem; line-height: 1; } .cyf h3 { margin: 0; color: #fff; font-size: 1.08rem; }
+  .cyf p { margin: 10px 14px 0; font-size: .96rem; line-height: 1.6; }
+  .cyf .say { position: relative; padding: 9px 13px; border-radius: 4px 14px 14px 14px; background: #ffe4e6; color: #881337; font-weight: 600; margin-right: 30px; }
+  .cyf .tru { margin: auto 0 0; padding: 10px 14px; background: #ecfdf5; color: #064e3b; } .cyf .say + p { margin-bottom: 12px; }
+  .cys { list-style: none; counter-reset: c; margin: 16px 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .cys li { counter-increment: c; margin: 0; padding: 14px; border-radius: 16px; background: #f0fdfa; border: 1px solid #99f6e4; }
+  .cys li::before { content: counter(c); display: grid; place-items: center; width: 34px; height: 34px; margin-bottom: 8px; border-radius: 50%; background: #0f766e; color: #fff; font-weight: 800; }
+  .cys li:first-child { background: #b91c1c; border-color: #b91c1c; color: #fff; } .cys li:first-child::before { background: #fff; color: #b91c1c; }
+  .cys b { display: block; line-height: 1.4; } .cys span { display: block; margin-top: 3px; font-size: .92rem; line-height: 1.55; }
+  .cyn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; } .cyn div { padding: 14px; border-radius: 16px; background: #1e293b; color: #e2e8f0; } .cyn b { display: block; font-size: 1.45rem; line-height: 1.25; color: #fcd34d; } .cyn span { font-size: .9rem; line-height: 1.5; }
+  .cyt { list-style: none; margin: 14px 0; padding: 0 0 0 20px; border-left: 3px solid #14b8a6; } .cyt li { position: relative; margin: 0; padding: 0 0 16px 8px; } .cyt li::before { content: ''; position: absolute; left: -29px; top: 7px; width: 15px; height: 15px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 4px solid #0f766e; } .cyt li > b { display: block; color: #0f766e; }
+  @media (max-width: 760px) { .cys { grid-template-columns: 1fr; } .cys li { position: relative; padding-left: 60px; } .cys li::before { position: absolute; left: 14px; top: 14px; } .cyn { grid-template-columns: 1fr; gap: 8px; } .cyn div { padding: 11px 14px; } }
+</style>

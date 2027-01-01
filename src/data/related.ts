@@ -39,7 +39,7 @@ const L: Record<string, string> = {
   '/mock-test/': 'उत्तराखंड GK मॉक टेस्ट', '/gk/uttarakhand-gk-pdf/': 'उत्तराखंड GK PDF', '/exams/uksssc-kanishth-sahayak-2026/': 'UKSSSC कनिष्ठ सहायक 2026',
   '/computer/': 'कंप्यूटर का आधारभूत ज्ञान (7 अध्याय)', '/computer/computer-fundamentals/': 'कंप्यूटर की मूल बातें: CPU, मेमोरी', '/computer/operating-system/': 'ऑपरेटिंग सिस्टम, विंडोज़, लिनक्स',
   '/computer/office-automation/': 'MS Word, Excel, PowerPoint', '/computer/computer-networks/': 'कंप्यूटर नेटवर्क और OSI मॉडल', '/computer/internet-web/': 'इंटरनेट, ईमेल और HTML',
-  '/computer/cyber-security/': 'साइबर सुरक्षा और IT अधिनियम', '/computer/generative-ai/': 'जनरेटिव AI, ChatGPT और उभरती तकनीकें', '/computer/diagrams/': 'कंप्यूटर के मुफ़्त हिंदी डायग्राम', '/hindi/jansanchar-computer/': 'जनसंचार और हिंदी में कंप्यूटर',
+  '/computer/cyber-security/': 'साइबर सुरक्षा, साइबर अपराध और IT अधिनियम', '/computer/generative-ai/': 'जनरेटिव AI, ChatGPT और उभरती तकनीकें', '/computer/diagrams/': 'कंप्यूटर के मुफ़्त हिंदी डायग्राम', '/hindi/jansanchar-computer/': 'जनसंचार और हिंदी में कंप्यूटर',
 };
 const M: Record<string, string[]> = {
   // परीक्षा पेज
