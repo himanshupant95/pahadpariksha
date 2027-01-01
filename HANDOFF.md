@@ -760,3 +760,7 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 
 ## 1 Jan 2027: past questions woven into chapters
 - Done: polity/land-revenue-system (sample, approved by Himanshu). Rules are in scripts/tone/README.md. gk/uttarakhand-arthvyavastha (1 Jan 2027). Himanshu approved doing the whole syllabus this way. Next: veshbhusha-vadya-sahitya.
+- 1 Jan 2027: the pass over the remaining chapters is done (Himanshu: "do all chapters"). About 30 chapters changed. Check gaps any time with `python3 scripts/tone/pyq_gaps.py [page path]` after a build. It over-reports: spelling variants and "which is NOT" questions show as gaps.
+- Left in the end list on purpose: one-off figures for one old year (arthvyavastha) and old current affairs (varsh-2025-26), and /polity/ hub questions.
+- Many of the added facts rest on the commission's final key or our answer note, without a separate source in the page's list. Strengthen first: ट्रेल के 7 बंदोबस्त, जोगामल्ल शाह, मिझारी, गंगोलीहाट-सुजानदेव, पाला बिसाऊ-कठैत, सिरोली अभिलेख, थारू विवाह के शब्द.
+- Keys that differ from books, shown in boxes: पगरी/पुंगड़ी, ज़मींदारी 2021, पहली औद्योगिक नीति 2001/2003, जेल जाने वाली पहली महिला (बिशनी देवी/कुंती वर्मा).
