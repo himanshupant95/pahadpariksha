@@ -799,3 +799,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - State universities are 12 now: Uttarakhand State Sports University, Gaulapar (Act 12 of 2025) is the newest. Lok Bhavan's own list still showed 11 when last read.
 - Vidhan Sabha page: added deputy speakers and leaders of opposition.
 - Justice Sudhir Singh notified as Chief Justice on 31 Dec 2026. **When he takes oath**, update `OFFICE` in `src/data/polity.ts`, `judiciary.astro` and the year-review page.
+
+## 1 Jan 2027: High Court and Elections chapters checked
+- High Court: civil judge practice rule (SC, 21 Aug 2026), combined 7 years for district judge (Oct 2025), Lamachaur land identified but no forest clearance, Lokayukta status to Oct 2026.
+- Elections: Rajya Sabha notification was 29 Sept 2026 (page said 22). Added Dinesh Arya, the three sitting members, voter totals and candidate spending limits.
+- **Update due:** final electoral roll on 4 Jan 2027; election dates when the ECI announces them (no announcement found on 1 Jan 2027); results after that.
