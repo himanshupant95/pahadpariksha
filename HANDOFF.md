@@ -767,3 +767,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - 1 Jan 2027: **answer rule** (also in CLAUDE.md): government source wins over a commission key; if government sources are silent or disagree, the latest final UKPSC or UKSSSC key. Applied so far: first industrial policy 2001, ज़मींदारी Act adopted 2001, बिशनी देवी साह first woman jailed. New question field `gov` in `src/data/pyq`. बिशनी देवी rests on dates: arrested December 1930 (Jagran, Amar Ujala), कुंती वर्मा and her group January 1931 (Kafal Tree). (1 Jan 2027: reasons written for 42 history and culture PYQ answers; 11 still say "इसका अलग स्रोत हमें अभी नहीं मिला", search that line to find them. Economy, schemes, polity, geography and the rest followed the same day, 76 more. The Economic Survey PDFs on des.uk.gov.in use an old Hindi font and OCR returns rubbish, so those figures are marked with their year, not as verified.) Searched PIB on 1 Jan 2027: it honours बिशनी देवी, and no PIB page naming कुंती वर्मा was found. Useful government books: Almora Gazetteer 1911 and Naini Tal Gazetteer 1904 on indica.akshara.ink.
 - Still without a government source: जोगामल्ल शाह, गंगोलीहाट-सुजानदेव, पाला बिसाऊ-कठैत, सिरोली अभिलेख, थारू विवाह के शब्द, पगरी (state university book only).
 - 9 Jan reel ready, waiting for approval: `social/lists/bahuguna-7.json`.
+
+## 1 Jan 2027: chapter depth
+- Made deeper (new sections, 5 more quiz questions each): legislative-assembly, urban-local-bodies, judiciary, elections-parties, panchayati-raj, special-laws.
+- Mains-style block removed from `ChapterEnd.astro` (28 chapters). The `analytical` prop is ignored.
+- Next, thinnest first: gk pariyojanayen, gk van-report, districts champawat and bageshwar, pratham-sansthan-niti, population-settlement.
+- Watch: Freedom of Religion (Amendment) Bill 2025 was returned in Dec 2025, later status not confirmed. Dehradun and Clement Town cantonment merger, final notification not confirmed.
