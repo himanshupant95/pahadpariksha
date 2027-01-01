@@ -47,8 +47,8 @@ export const PRE_UNITS: Unit[] = [
   ] },
   { n: 7, name: 'उत्तराखंड की संस्कृति', icon: 'क', uk: true, test: ['संस्कृति के असली प्रश्न', '/pyq/series/sanskriti/'], topics: [
     { t: 'जातियाँ और जनजातियाँ', l: [['पाँच जनजातियाँ', SAN + '#janjati']] },
-    { t: 'धर्म और लोक विश्वास', l: [['लोक-देवता', SAN + '#devta'], ['लोक-विश्वास और जागर', SAN + '#lok-vishwas']] },
-    { t: 'साहित्य और लोक साहित्य', l: [['साहित्य और साहित्यकार', VES + '#sahitya'], ['लोक-साहित्य की विधाएँ', K + 'uttarakhand-boliyan/#vidha']] },
+    { t: 'धर्म और लोक विश्वास', l: [['लोक-देवता', SAN + '#devta'], ['लोक-विश्वास', SAN + '#lok-vishwas'], ['जागर', SAN + '#jagar']] },
+    { t: 'साहित्य और लोक साहित्य', l: [['साहित्य और साहित्यकार', VES + '#sahitya'], ['लोक-साहित्य की विधाएँ', K + 'uttarakhand-boliyan/#lok-sahitya'], ['लोकगाथाएँ', K + 'uttarakhand-boliyan/#lokgatha']] },
     { t: 'परंपराएँ और रीति-रिवाज', l: [['रीति-रिवाज', SAN + '#riti'], ['प्रमुख पर्व', SAN + '#parv']] },
     { t: 'वेशभूषा और आभूषण', l: [['वेशभूषा', VES + '#veshbhusha'], ['आभूषण', VES + '#aabhushan']] },
     { t: 'मेले और त्योहार', l: [['मेले', SAN + '#mele'], ['पर्व', SAN + '#parv']] },
@@ -80,7 +80,7 @@ export const PRE_UNITS: Unit[] = [
   ] },
   { n: 9, name: 'आर्थिक, राजनीतिक और प्रशासनिक परिवेश', icon: 'रा', uk: true, test: ['राजव्यवस्था का टेस्ट दीजिए', '/mock-test/uttarakhand-rajvyavastha-1/'], topics: [
     { t: 'उत्तराखंड की सरकारें और उनकी नीतियाँ', l: [['राज्य: 2000 से 2026', H + 'uttarakhand-since-2000/'], ['मुख्यमंत्री और मंत्रिपरिषद', P + 'chief-minister-council-of-ministers/'], ['राज्य की नीतियाँ', K + 'uttarakhand-pratham-sansthan-niti/#niti'], ['ख़ास कानून', P + 'special-laws/']] },
-    { t: 'राज्य की सेवाएँ', l: [['सिविल सेवाएँ', P + 'administrative-structure/#sevaen']] },
+    { t: 'राज्य की सेवाएँ', l: [['सिविल सेवाएँ', P + 'administrative-structure/#sevaen'], ['RO और ARO का काम', P + 'administrative-structure/#ro-aro'], ['क्षैतिज आरक्षण', P + 'administrative-structure/#kshaitij']] },
     { t: 'राजनीतिक और प्रशासनिक व्यवस्था', l: [['सचिवालय से गाँव तक', P + 'administrative-structure/'], ['विधानसभा', P + 'legislative-assembly/'], ['राज्यपाल', P + 'governor/'], ['उच्च न्यायालय', P + 'judiciary/'], ['चुनाव और दल', P + 'elections-parties/'], ['नगर निकाय', P + 'urban-local-bodies/']] },
     { t: 'पंचायती राज और सामुदायिक विकास', l: [['पंचायती राज', P + 'panchayati-raj/'], ['बैठक, कोरम, अविश्वास प्रस्ताव', P + 'panchayati-raj/#niyam'], ['सामुदायिक विकास', P + 'panchayati-raj/#samudayik']] },
     { t: 'सहकारिता', l: [['सहकारिता', ART + '#sahkarita'], ['सहकारिता नीति 2026', K + 'uttarakhand-yojanayen/']] },

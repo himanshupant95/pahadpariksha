@@ -779,3 +779,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Checked all 346 pages: links, anchors, ids, titles, quiz counts, phone overflow, script errors. Clean.
 - Fixed: quiz options are now mixed at build time in `Quiz.astro` (52% of right answers sat at B, 4% at D). Kishau dam 232.6 m everywhere (PIB Sept 2026), Tehri lake 44 sq km (THDC), stale quiz counts, Geography hub text, missing menu entry in parmar-dynasty, new sections linked from the RO/ARO syllabus map.
 - Thin against the RO/ARO 2026 syllabus (words in the linked section), fill in this order: Tibet trade 129, tourism 182, minerals 206, dadwar 46 and chakbandi 143, herbs 254, irrigation 275, revenue police 239, state services 290, mandis 337, cooperatives 330, folk belief 118 and folk literature forms 78.
+
+## 1 Jan 2027 (evening): nine thin RO/ARO topics filled
+- Tibet trade and cooperatives (`gk/uttarakhand-arthvyavastha`), tourism, minerals, herbs (`geography/resources-industries`), irrigation and mandis (`geography/agriculture-land-use`), dadwar, chakbandi, revenue police (`polity/land-revenue-system`), services (`polity/administrative-structure`), folk beliefs (`gk/uttarakhand-sanskriti-janjatiyan`), folk literature (`gk/uttarakhand-boliyan`). 29 quiz questions added.
+- `.asked` links use the question's position on the page (`#q1`..), not the paper's question number. Check after every build.
+- Recheck later: remaining 2,440 revenue-police villages (proposal, Sept 2026), Uttarakhand Irrigation and Drainage Bill 2026 (cabinet, Oct 2026), CAP Selaqui renamed PARDI (cabinet, May 2026, one newspaper source).
