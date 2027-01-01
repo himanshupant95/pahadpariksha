@@ -833,3 +833,4 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - biodiversity: leopards 652, wildlife attack deaths, tiger estimate 2026 report due 2027. resources: Bajrang Setu. climate: 2025 rain. soils: ten-year fire count.
 - RECHECK: tiger estimate 2026, ISFR 2025, Census 2027 first figures, Bajrang Setu inauguration, Silkyara tunnel, 2026 season rainfall for the state, 21st livestock census.
 - Base.astro now sets --hdr on every page (sticky bars and scroll offsets).
+- 2027-01-02: Current affairs 1 Jan reviewed by hand (digest.json). Dropped: CM-NAMAN (election pledge, second time), Saryu lift power house, Tanakpur e-rickshaws, Tehri taekwondo (district level; AI put Tehri in Dehradun district), contract staff rules (duplicate of upnl29dec26). Rewrote: Nanda Gaura (Rs 180.18 cr of the Rs 394.22 cr), medical faculty. Added: aayukt31dec26 (both divisional commissioners changed), fencing31dec26, aamkhark1jan27.

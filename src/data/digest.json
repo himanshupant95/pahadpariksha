@@ -2397,100 +2397,55 @@
  ],
  "points": [
   {
-   "id": "d4403ac323",
-   "date": "2027-01-01",
-   "fact": "मुख्यमंत्री नमन योजना उत्तराखंड में महिलाओं के स्वरोजगार के लिए नई योजना के रूप में घोषित की गई।",
-   "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "मुख्यमंत्री नमन योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखंड राज्य युवा महोत्सव-2026 का भव्य समापन : सीएम धामी बोले – युवा शक्ति से बनेगा विकसित उत्तराखंड; ‘नशामुक्त उत्तराखंड’ अभियान और ‘सीएम नमन’ योजना का भी बड़ा ऐलान",
-     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORU1heUt0RnRYaFlHQWhKa3IyeUF6S0o3UUpkTU9OamQzVEg2TWF6X0RhWFZUY3dfN1psekJ0RVR0TUt6R2lBdEZ4M1YzMkxtUVdtYWF3QTI3NkRRTFBFd1pQSTloazIzQ2tWZ3RfT0RYU3hwWGNIUGwtRkM3aE4tc1A3WUJOR1h3OG9qTGdBMTJuWlVuSW1ZOURnTWlQZXJUcjNtOEZLbEVHdVV6eHJFYkFQNXB0RnQ3NUY0cXJrTVlWdlVxaXVPQjRfT1I0a0NDRkFsUmZRS3BhTE1XZkFBaWlaTkN1cnVSSThtMFNGQV9zNlp6OTFwdFVrSVlzeDNETzlpVTNaWHUwNE5ESjNqeS1lVDhYdGRiNFFWWFVpaW5hZENMZE14bUp6TmZFdFJJanhtVjFrUWZ5dkFlSm04aWVXd3FNdHg5WFE?oc=5",
-     "source": "liveskgnews"
-    },
-    {
-     "title": "उत्तराखंड में महिलाओं के लिए नई स्वरोजगार योजना की घोषणा, सीएम नमन के नाम से शुरू होगी योजना",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xQlJ2UjRmTkFWNFUzWFBNYjdQY1JrNXhZa0VqVG1iQ2xtWnRnT2dITmI4OFFfbGJsU3RoQk04ZWlrbXItWXNScW9BX1hYVXZNVkp5aGFZc09pVS1BOWc?oc=5",
-     "source": "AIMA Media"
-    }
-   ],
-   "added": "2027-01-01T18:37:45.708Z",
-   "details": [
-    {
-     "k": "लक्ष्य समूह",
-     "v": "स्वरोजगार चाहने वाली महिलाएँ"
-    },
-    {
-     "k": "घोषणा करने वाला",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
-    },
-    {
-     "k": "मुख्यमंत्री पद ग्रहण",
-     "v": "धामी ने जुलाई 2021 में मुख्यमंत्री पद संभाला",
-     "t": "g"
-    },
-    {
-     "k": "राजनीतिक दल",
-     "v": "धामी भारतीय जनता पार्टी के सदस्य हैं",
-     "t": "g"
-    }
-   ],
-   "sum": "उत्तराखंड के मुख्यमंत्री पुष्कर सिंह धामी ने महिलाओं के स्वरोजगार को बढ़ावा देने हेतु ‘सीएम नमन योजना’ की घोषणा की।",
-   "quiz": {
-    "q": "उत्तराखंड में महिलाओं के स्वरोजगार के लिए घोषित नई योजना का नाम क्या है?",
-    "a": "सीएम नमन योजना"
-   },
-   "depth": "headlines"
-  },
-  {
    "id": "5cb2947090",
    "date": "2027-01-01",
-   "fact": "धामी सरकार ने नंदा गौरा योजना के तहत सड़क और पेयजल कार्यों के लिए ₹394.22 करोड़ की मंजूरी दी।",
+   "fact": "मुख्यमंत्री ने 1 जनवरी 2027 को विकास कार्यों के लिए कुल ₹394.22 करोड़ मंज़ूर किए। इसमें नंदा गौरा योजना के लिए ₹180.18 करोड़ हैं।",
    "cat": "योजना/नीति",
    "imp": 2,
-   "tag": "नंदा गौरा योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "नंदा गौरा योजना: ₹180.18 करोड़",
+   "model": "manual-review",
    "refs": [
     {
      "title": "नंदा गौरा योजना से सड़क और पेयजल तक, धामी सरकार ने विकास कार्यों के लिए मंजूर किए ₹394.22 करोड़ | News...",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjlsUUdiaGlJeEFqOG41aTllbkpjYzRWbkJXeTBkeUk0OVp6al9peW1YU3NXSmljTWRmUzI0UVc0RWJqV29zSjMwTzcyN0R4bm1vUC1Db19iN1UxX2JLdllUdWhqd3JKaDBNRGRLWE1XSktpQUowSFMwb2dqeU1oaHlQSERkQ1NiR3pOQ1dfa1RpZ1h6MFZFdU41ZmE3cUlnT2pV0gGoAUFVX3lxTFB2UTVSTFE0UU5YNjUtdENkTFBWM0dqbTJxOG9UaTJiM01yLUhDVWU4TjFqN1lwZkI1SXRWdnNPVlpxazA1T0NTT3V2UXR0QjViSkJRaDdkYVFidEdmOW8wT18tU1hZZ1VaLXNmeE5PNWRYUHJ1ZTRKeG1wa3hkNXA5WGw1NS1ORm1Kdy1kbXF2M01qWG85djgzVlpfVWNWSkdwdXF4bUNUNg?oc=5",
      "source": "Newstrack"
+    },
+    {
+     "title": "भिकियासैंण सहित सभी क्षेत्रों में बुनियादी सुविधाओं का विस्तार सरकार की प्राथमिकता : धामी",
+     "link": "https://www.varta24live.com/state/--740111",
+     "source": "भाषा (PTI)"
     }
    ],
    "added": "2027-01-01T18:37:45.708Z",
+   "depth": "article",
    "details": [
     {
-     "k": "मुख्य क्षेत्र",
-     "v": "भिकियासैंण सहित सभी क्षेत्रों में कार्य"
+     "k": "डिजिटल शिक्षा",
+     "v": "उच्च शिक्षा में डिजिटल लर्निंग, ई-लाइब्रेरी और टैबलेट योजना के लिए ₹113.34 करोड़"
     },
     {
-     "k": "जिम्मेदार विभाग",
-     "v": "उत्तराखंड में सार्वजनिक कार्य विभाग सड़क कार्यों के लिए जिम्मेदार है",
-     "t": "g"
+     "k": "पीएम स्वनिधि",
+     "v": "9,758 महिला स्ट्रीट वेंडरों की प्रोत्साहन राशि के लिए ₹9.76 करोड़"
     },
     {
-     "k": "जल विभाग",
-     "v": "जल आपूर्ति विभाग राज्य में पेयजल परियोजनाओं का प्रबंधन करता है",
+     "k": "नंदा गौरा योजना",
+     "v": "बेटी के जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000",
      "t": "g"
     }
    ],
-   "sum": "धामी सरकार ने नंदा गौरा योजना के तहत सड़क निर्माण और पेयजल सुविधाओं के लिए 394.22 करोड़ रुपये की मंजूरी दी।",
    "quiz": {
-    "q": "नंदा गौरा योजना के तहत सड़क और पेयजल कार्यों के लिए कितनी राशि मंजूर की गई?",
-    "a": "394.22 करोड़ रुपये"
-   },
-   "depth": "headlines"
+    "q": "नंदा गौरा योजना में बेटी के जन्म पर कितनी सहायता मिलती है?",
+    "a": "₹11,000"
+   }
   },
   {
    "id": "dbcb0b10a7",
    "date": "2027-01-01",
-   "fact": "उत्तराखंड में मेडिकल कॉलेजों में फैकल्टी की नियुक्ति अब राज्य स्तर पर की जाएगी, स्थानीय साक्षात्कार नहीं होंगे।",
+   "fact": "उत्तराखंड के सरकारी मेडिकल कॉलेज अब फैकल्टी के लिए अपने स्तर पर साक्षात्कार नहीं करेंगे। साक्षात्कार निदेशालय में होंगे और तैनाती शासन स्तर से होगी।",
    "cat": "प्रशासन",
    "imp": 2,
-   "tag": "मेडिकल कॉलेज नियुक्ति",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "मेडिकल कॉलेज फैकल्टी: साक्षात्कार निदेशालय में",
+   "model": "manual-review",
    "refs": [
     {
      "title": "Pithoragarh News: अब मेडिकल कॉलेजों में फैकल्टी की तैनाती के लिए नहीं होंगे साक्षात्कार, शासन स्तर पर होगी नियुक्ति",
@@ -2499,138 +2454,104 @@
     }
    ],
    "added": "2027-01-01T18:37:45.708Z",
+   "depth": "article",
    "details": [
     {
-     "k": "स्थान",
-     "v": "पिथौरागढ़ मेडिकल कॉलेज"
+     "k": "पिथौरागढ़ मेडिकल कॉलेज",
+     "v": "28 फैकल्टी मिली हैं, 57 पद ख़ाली हैं"
     },
     {
-     "k": "खाली पद",
-     "v": "57 फैकल्टी पद अभी भी रिक्त"
+     "k": "विद्यार्थी",
+     "v": "पहले बैच में 50"
+    }
+   ],
+   "quiz": {
+    "q": "अब मेडिकल कॉलेजों की फैकल्टी के साक्षात्कार कहाँ होंगे?",
+    "a": "निदेशालय में"
+   }
+  },
+  {
+   "id": "aamkhark1jan27",
+   "date": "2027-01-01",
+   "fact": "चंपावत के आमखर्क गाँव में सात मूर्ति स्मारक और स्वतंत्रता संग्राम संग्रहालय के पुनर्निर्माण के लिए ₹165.85 लाख मंज़ूर हुए।",
+   "cat": "संस्कृति/धर्म",
+   "imp": 2,
+   "tag": "आमखर्क: सात मूर्ति स्मारक",
+   "model": "manual-review",
+   "refs": [
+    {
+     "title": "आमखर्क में संवरेगी आजादी के संघर्ष की विरासत",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/the-legacy-of-the-freedom-struggle-will-be-revitalized-in-aamkhark-pithoragarh-news-c-229-1-cpt1009-148614-2027-01-01",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2027-01-01T18:45:00.000Z",
+   "details": [
+    {
+     "k": "पहली किस्त",
+     "v": "₹99.51 लाख"
     },
     {
-     "k": "विद्यार्थी संख्या",
-     "v": "वर्तमान में 50 छात्रों को 33% फैकल्टी पढ़ा रही है"
+     "k": "कार्यदायी संस्था",
+     "v": "लोक निर्माण विभाग"
     },
     {
-     "k": "निर्देशालय",
-     "v": "मेडिकल शिक्षा निदेशालय उत्तराखंड स्वास्थ्य एवं परिवार कल्याण विभाग के अंतर्गत कार्य करता है",
+     "k": "आमखर्क",
+     "v": "चंपावत विकासखंड के सूखीढांग क्षेत्र का गाँव, स्वतंत्रता सेनानियों के गाँव के रूप में जाना जाता है",
      "t": "g"
     }
    ],
-   "sum": "उत्तराखंड में अब मेडिकल कॉलेजों की फैकल्टी की नियुक्ति केवल राज्य निदेशालय स्तर पर होगी, स्थानीय साक्षात्कार बंद कर दिए गए हैं।",
    "quiz": {
-    "q": "पिथौरागढ़ मेडिकल कॉलेज में कितने फैकल्टी पद खाली हैं",
-    "a": "57"
+    "q": "सात मूर्ति स्मारक किस ज़िले में है?",
+    "a": "चंपावत (आमखर्क गाँव)"
    },
    "depth": "article"
   },
   {
-   "id": "a61801e059",
-   "date": "2027-01-01",
-   "fact": "लोहाघाट में सरयू लिफ्ट पेयजल योजना के लिए पावर हाउस का निर्माण कार्य शुरू हुआ।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "सरयू लिफ्ट जल योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "id": "aayukt31dec26",
+   "date": "2026-12-31",
+   "fact": "31 दिसंबर 2026 के आदेश से दीपक रावत गढ़वाल मंडल के और ज्योति यादव कुमाऊँ मंडल की आयुक्त बनाई गईं।",
+   "cat": "नियुक्ति",
+   "imp": 3,
+   "tag": "गढ़वाल और कुमाऊँ के नए आयुक्त",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "Pithoragarh News: लोहाघाट की सरयू लिफ्ट पेयजल योजना के लिए पावर हाउस का निर्माण कार्य शुरू",
-     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/construction-work-on-the-power-house-for-the-saryu-lift-drinking-water-scheme-in-lohaghat-has-begun-pithoragarh-news-c-229-1-shld1019-148616-2027-01-01",
-     "source": "Amar Ujala"
+     "title": "उत्तराखंड में प्रशासनिक फेरबदल: दीपक रावत बने गढ़वाल आयुक्त, ज्योति यादव को कुमाऊं मंडल की कमान",
+     "link": "https://haldwaniexpressnews.com/administrative-reshuffle-in-uttarakhand-deepak-rawat-becomes-garhwal-commissioner-jyoti-yadav-given-command-of-kumaon-division/",
+     "source": "Haldwani Express"
+    },
+    {
+     "title": "कुमाऊं कमिश्नर बनीं आईएएस ज्योति यादव, दीपक रावत बनें गढ़वाल मंडल के कमिश्नर",
+     "link": "https://haldwanilive.com/deepak-rawat-appointed-garhwal-commissioner-jyoti-yadav-takes-charge-of-kumaon/",
+     "source": "Haldwani Live"
     }
    ],
-   "added": "2027-01-01T18:37:45.708Z",
+   "added": "2027-01-01T18:45:00.000Z",
    "details": [
     {
-     "k": "स्थान",
-     "v": "लोहाघाट, चम्पावत जिला"
+     "k": "दीपक रावत",
+     "v": "पहले कुमाऊँ मंडल के आयुक्त और मुख्यमंत्री के सचिव थे"
     },
     {
-     "k": "देखरेख अवधि",
-     "v": "ठेकेदार कार्य पूरा होने के पाँच साल तक देखरेख करेगा"
-    }
-   ],
-   "depth": "article"
-  },
-  {
-   "id": "497bd4539d",
-   "date": "2027-01-01",
-   "fact": "स्वच्छ भारत मिशन के तहत पंछायत को पाँच ई‑रिक्शा और पाँच सफाई ठेले प्रदान किए गए।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "ई‑रिक्शा स्वच्छ भारत",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Pithoragarh News: स्वच्छ भारत मिशन में पालिका को मिले ई रिक्शा और ठेले",
-     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/municipal-body-receives-e-rickshaws-and-carts-under-the-swachh-bharat-mission-pithoragarh-news-c-229-1-shld1007-148611-2027-01-01",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2027-01-01T18:37:45.708Z",
-   "details": [
-    {
-     "k": "प्रदान करने वाला",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+     "k": "ज्योति यादव",
+     "v": "पहले विद्यालयी शिक्षा सचिव थीं"
     },
     {
-     "k": "स्थल",
-     "v": "टनकपुर, चंपावत"
+     "k": "आनंद स्वरूप",
+     "v": "गढ़वाल आयुक्त से अब विद्यालयी शिक्षा सचिव"
     },
     {
-     "k": "उद्देश्य",
-     "v": "कूड़ा एकत्रण व निस्तारण में सुविधा"
-    },
-    {
-     "k": "आरम्भ वर्ष",
-     "v": "2014",
+     "k": "मंडल मुख्यालय",
+     "v": "गढ़वाल का पौड़ी, कुमाऊँ का नैनीताल",
      "t": "g"
     }
    ],
-   "depth": "article"
-  },
-  {
-   "id": "97d169257d",
-   "date": "2027-01-01",
-   "fact": "टिहरी की बेटियों ने राष्ट्रीय ताइक्वांडो चैंपियनशिप में पदक जीतकर उत्तराखंड का नाम रोशन किया।",
-   "cat": "खेल",
-   "imp": 2,
-   "tag": "ताइक्वांडो राष्ट्रीय पदक",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "टिहरी की बेटियों ने राष्ट्रीय ताइक्वांडो चैंपियनशिप में जीते पदक, गुजरात में रोशन किया उत्तराखंड का नाम",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWlOajk5UXF5RWJtNGstRG5ZSjBhWHhBSzI0NFdMMjA5LTdueVl4TTNDMjVxUEYzZkVsSWtSeU8yaFVGXzVGelBJdFg0ZlE3SklKajh2MXFiM25KUG9GeUpEbHpkQVFJZGFneXlhX3loSlVaRXlnZzh0UWVKMEl0aEdxWDFOTWtpLUVNZHR6RnRVV3Fsb1NCUU8ydk9KZkY0bWtxMWhxSFBubEEyRnZCc2VFcmNHMFpwNUpwOQ?oc=5",
-     "source": "Jagran"
-    }
-   ],
-   "added": "2027-01-01T18:37:45.708Z",
-   "details": [
-    {
-     "k": "खिलाड़ी‑रजत",
-     "v": "अनुष्का ने रजत पदक जीता"
-    },
-    {
-     "k": "खिलाड़ी‑कांस्य",
-     "v": "शालिनी ने कांस्य पदक जीता"
-    },
-    {
-     "k": "स्थल",
-     "v": "अहमदाबाद, गुजरात में चैंपियनशिप आयोजित हुई"
-    },
-    {
-     "k": "जिला",
-     "v": "टिहरी उत्तराखंड के देहरादून जिले में स्थित है",
-     "t": "g"
-    }
-   ],
-   "sum": "टिहरी के दो खिलाड़ी अनुष्का और शालिनी ने अहमदाबाद में आयोजित राष्ट्रीय ताइक्वांडो चैंपियनशिप में क्रमशः रजत और कांस्य पदक जीते, जिससे उत्तराखंड का मान बढ़ा।",
    "quiz": {
-    "q": "टिहरी की कौन‑सी दो खिलाड़ी ने राष्ट्रीय ताइक्वांडो चैंपियनशिप में पदक जीते?",
-    "a": "अनुष्का और शालिनी"
+    "q": "जनवरी 2027 में कुमाऊँ मंडल की आयुक्त कौन हैं?",
+    "a": "ज्योति यादव"
    },
-   "depth": "headlines"
+   "depth": "article"
   },
   {
    "id": "fafa034f56",
@@ -2790,33 +2711,36 @@
    }
   },
   {
-   "id": "9736de4ceb",
+   "id": "fencing31dec26",
    "date": "2026-12-31",
-   "fact": "संविदा एवं दैनिक वेतनभोगी कर्मियों के पक्के होने के लिए उत्तराखंड सरकार ने नए नियम जारी किए।",
-   "cat": "प्रशासन",
+   "fact": "रुद्रपुर (ऊधम सिंह नगर) में 27 से 31 दिसंबर 2026 तक 34वीं जूनियर राष्ट्रीय तलवारबाज़ी चैंपियनशिप हुई। हरियाणा बालक और बालिका, दोनों वर्गों में ओवरऑल चैंपियन रहा।",
+   "cat": "खेल",
    "imp": 2,
-   "tag": "कर्मचारी पक्कीकरण",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "जूनियर राष्ट्रीय तलवारबाज़ी, रुद्रपुर",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड में पक्के होंगे संविदा और दैनिक वेतनभोगी कर्मी, जानें क्या हैं सरकार के नए नियम? - uttarakhand contract staff regularization new rules eligibility",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSTWRWSjRSRU9lQmJ1TkcxWmZOVzBnYlZvdTQzZ3Z3ZVB3NWFOSUhyZmd0YUI0cEtXVEM0YXB3UUxxYmN1LTQyYUkyRC1HX0xiTURQXzV4UVZCcDRvaVU0SlltS3lQdm83RVRwMWZB?oc=5",
-     "source": "Head Topics"
+     "title": "34वीं जूनियर राष्ट्रीय तलवारबाजी चैंपियनशिप में हरियाणा का दबदबा",
+     "link": "https://www.amarujala.com/uttarakhand/udham-singh-nagar/haryana-dominates-the-34th-junior-national-fencing-championship-kashipur-news-c-242-1-rdp1022-151691-2027-01-01",
+     "source": "Amar Ujala"
     }
    ],
-   "added": "2027-01-01T03:52:17.246Z",
+   "added": "2027-01-01T18:45:00.000Z",
    "details": [
     {
-     "k": "सुप्रीम कोर्ट का फैसला",
-     "v": "राज्य की योजना संविदा कर्मचारियों पर लागू नहीं थी"
+     "k": "वर्ग",
+     "v": "अंडर-20"
     },
     {
-     "k": "सुप्रीम कोर्ट का स्थान",
-     "v": "नई दिल्ली में स्थित भारत का सर्वोच्च न्यायालय",
-     "t": "g"
+     "k": "खिलाड़ी",
+     "v": "650 से अधिक"
     }
    ],
-   "depth": "headlines"
+   "quiz": {
+    "q": "34वीं जूनियर राष्ट्रीय तलवारबाज़ी चैंपियनशिप उत्तराखंड में कहाँ हुई?",
+    "a": "रुद्रपुर"
+   },
+   "depth": "article"
   },
   {
    "id": "76bb1bea82",
@@ -21434,5 +21358,5 @@
    "depth": "article"
   }
  ],
- "updated": "2027-01-01T18:39:30.619Z"
+ "updated": "2027-01-01T18:45:00.000Z"
 }
