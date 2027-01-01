@@ -2,10 +2,11 @@
 // "Join Telegram for the Lower PCS answer key" call-to-action for exam pages. Rebuilt daily, so the wording follows the date:
 // before 27 Dec 2026 → join now; 27 Dec to 10 Jan → answer key / analysis out; after that → generic exam updates.
 // `extra` adds one page-specific line (e.g. Police SI syllabus alerts).
-interface Props { extra?: string }
-const { extra } = Astro.props;
+// `general` skips the Lower PCS wording on pages about another exam.
+interface Props { extra?: string; general?: boolean }
+const { extra, general } = Astro.props;
 const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
-const phase = today < '2026-12-27' ? 'before' : today <= '2027-01-10' ? 'after' : 'later';
+const phase = general ? 'later' : today < '2026-12-27' ? 'before' : today <= '2027-01-10' ? 'after' : 'later';
 const head = phase === 'before' ? 'लोअर PCS 27 दिसंबर: उत्तर कुंजी सबसे पहले Telegram पर'
   : phase === 'after' ? 'लोअर PCS 2026: उत्तर कुंजी और विश्लेषण Telegram पर'
   : 'UKPSC और UKSSSC की हर ज़रूरी सूचना सबसे पहले Telegram पर';

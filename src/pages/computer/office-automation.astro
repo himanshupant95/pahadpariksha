@@ -10,14 +10,16 @@ import questions from '../../data/quizzes/computer-office-automation.json';
 const toc = [
   { id: 'office', label: 'ऑफ़िस ऑटोमेशन क्या है' }, { id: 'word', label: 'वर्ड प्रोसेसर (MS Word)' }, { id: 'excel', label: 'स्प्रेडशीट (MS Excel)' },
   { id: 'formula', label: 'एक्सेल के फ़ॉर्मूले और फ़ंक्शन' }, { id: 'chart', label: 'चार्ट, सॉर्ट, फ़िल्टर' }, { id: 'ppt', label: 'प्रेज़ेंटेशन (PowerPoint)' },
+  { id: 'access', label: 'डेटाबेस (MS Access)' },
   { id: 'shortcut', label: 'ऑफ़िस के शॉर्टकट' }, { id: 'ext', label: 'फ़ाइल एक्सटेंशन' },
-  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचिए' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'pyq', label: 'असली प्रश्न' }, { id: 'fullform', label: 'फ़ुल फ़ॉर्म (पूरे नाम)' }, { id: 'abhyas', label: 'ख़ुद जाँचिए' }, { id: 'milan', label: 'दोहराव शृंखला' }, { id: 'quiz', label: 'क्विज़ (18 प्रश्न)' },
 ];
 const facts = [
   { k: 'तीन टूल', v: 'वर्ड प्रोसेसर (Word, Writer), स्प्रेडशीट (Excel, Calc), प्रेज़ेंटेशन (PowerPoint, Impress)' },
   { k: 'एक्सेल का आकार', v: '1,048,576 पंक्तियाँ × 16,384 स्तंभ, अंतिम स्तंभ XFD (एक्सेल 2007 से)' },
   { k: 'फ़ॉर्मूला', v: 'हमेशा = से शुरू। $A$1 निरपेक्ष (absolute) संदर्भ, A1 सापेक्ष' },
   { k: 'PowerPoint', v: 'F5 शुरू से स्लाइड शो, Shift+F5 वर्तमान स्लाइड से। ट्रांज़िशन स्लाइड के बीच, एनिमेशन स्लाइड के अंदर' },
+  { k: 'MS Access', v: 'डेटाबेस। टेबल डेटा रखती है, क्वेरी ढूँढ़ती है, फ़ॉर्म भरता है, रिपोर्ट छपती है। प्राइमरी की हर रिकॉर्ड को अलग पहचान देती है' },
   { k: 'एक्सटेंशन', v: '.docx, .xlsx, .pptx (2007 से)। पुराने: .doc, .xls, .ppt। ओपन-सोर्स: .odt, .ods, .odp' },
 ];
 
@@ -84,6 +86,24 @@ const ppt: [string, string][] = [
   ['स्लाइड शो', 'F5 शुरू से, Shift+F5 वर्तमान स्लाइड से, Esc बाहर'],
 ];
 
+const acObj: [string, string, string][] = [
+  ['टेबल (Table)', 'असली डेटा पंक्तियों और स्तंभों में रखती है', 'कर्मचारियों की सूची'],
+  ['क्वेरी (Query)', 'शर्त के अनुसार डेटा ढूँढ़ती और छाँटती है', 'केवल अल्मोड़ा के कर्मचारी'],
+  ['फ़ॉर्म (Form)', 'डेटा भरने और देखने की आसान स्क्रीन', 'नए कर्मचारी का विवरण भरना'],
+  ['रिपोर्ट (Report)', 'डेटा को छापने लायक रूप में दिखाती है', 'विभागवार वेतन सूची का प्रिंट'],
+];
+const acTerm: [string, string][] = [
+  ['फ़ील्ड', 'स्तंभ, यानी एक तरह की जानकारी, जैसे नाम या पद'], ['रिकॉर्ड', 'पंक्ति, यानी एक व्यक्ति या वस्तु की पूरी जानकारी'],
+  ['प्राइमरी की (Primary Key)', 'वह फ़ील्ड जो हर रिकॉर्ड को अलग पहचान देती है। यह ख़ाली नहीं रहती और दोहराती नहीं, जैसे कर्मचारी संख्या'],
+  ['फ़ॉरेन की (Foreign Key)', 'दूसरी टेबल की प्राइमरी की, जो दो टेबलों को जोड़ती है'], ['रिलेशनशिप', 'दो टेबलों का संबंध, जैसे एक विभाग और उसके अनेक कर्मचारी'],
+  ['डेटाशीट व्यू', 'टेबल में डेटा भरने और देखने का दृश्य'], ['डिज़ाइन व्यू', 'टेबल की बनावट, यानी फ़ील्ड और डेटा टाइप तय करने का दृश्य'],
+];
+const acType: [string, string][] = [
+  ['Short Text', 'नाम, पता, पद। अधिकतम 255 अक्षर (पहले इसका नाम Text था)'], ['Long Text', 'लंबी टिप्पणी (पहले इसका नाम Memo था)'],
+  ['Number, Currency', 'गणना वाली संख्या और रुपये'], ['Date/Time', 'जन्मतिथि, नियुक्ति की तिथि'],
+  ['AutoNumber', 'हर नए रिकॉर्ड की अपने आप बनने वाली अलग संख्या, प्राइमरी की के लिए उपयोगी'], ['Yes/No', 'दो ही उत्तर वाली जानकारी, जैसे स्थायी है या नहीं'],
+  ['Attachment', 'फ़ोटो या दस्तावेज़ जोड़ना'],
+];
 const sc: [string, string, string][] = [
   ['Ctrl + B / I / U', 'Word', 'बोल्ड, इटैलिक या अंडरलाइन'], ['Ctrl + E / L / R / J', 'Word', 'बीच, बाएँ या दाएँ या जस्टिफ़ाई'],
   ['Ctrl + H', 'Word, Excel', 'ढूँढें और बदलें'], ['Ctrl + K', 'सभी', 'हाइपरलिंक'], ['Ctrl + Enter', 'Word', 'पेज ब्रेक (नया पेज)'],
@@ -111,6 +131,8 @@ const flip: [string, string][] = [
   ['स्लाइड के बीच का प्रभाव?', 'ट्रांज़िशन (अंदर का = एनिमेशन)।'],
   ['वर्तमान स्लाइड से शो शुरू?', 'Shift + F5।'],
   ['#DIV/0! का अर्थ?', 'शून्य से भाग।'],
+  ['Access में हर रिकॉर्ड को अलग पहचान कौन देता है?', 'प्राइमरी की।'],
+  ['Access में शर्त के अनुसार डेटा कौन निकालता है?', 'क्वेरी।'],
 ];
 
 const milan = [
@@ -124,6 +146,7 @@ const milan = [
   { topic: 'Excel', clue: 'समय के साथ रुझान', answer: 'लाइन चार्ट', options: ['पाई चार्ट', 'लाइन चार्ट', 'बार चार्ट', 'स्कैटर'], note: 'प्रतिशत = पाई।' },
   { topic: 'PPT', clue: 'नई स्लाइड', answer: 'Ctrl + M', options: ['Ctrl + N', 'Ctrl + M', 'Ctrl + S', 'Ctrl + D'], note: 'Ctrl+D प्रतिलिपि।' },
   { topic: 'PPT', clue: 'सब स्लाइडें छोटे रूप में, क्रम बदलने को', answer: 'स्लाइड सॉर्टर', options: ['नॉर्मल व्यू', 'स्लाइड सॉर्टर', 'नोट्स पेज', 'रीडिंग व्यू'], note: 'व्यू टैब।' },
+  { topic: 'Access', clue: 'छापने लायक रूप', answer: 'रिपोर्ट', options: ['टेबल', 'क्वेरी', 'फ़ॉर्म', 'रिपोर्ट'], note: 'भरने के लिए फ़ॉर्म।' },
   { topic: 'फ़ाइल', clue: 'लिब्रेऑफ़िस की स्प्रेडशीट', answer: '.ods', options: ['.odt', '.ods', '.odp', '.xlsx'], note: 'odt लेख, odp प्रेज़ेंटेशन।' },
 ];
 
@@ -137,16 +160,19 @@ const sources = [
   { label: 'उत्तराखंड अधीनस्थ सेवा चयन आयोग: स्नातक स्तरीय परीक्षा पाठ्यक्रम (25 अगस्त 2026), ऑफ़िस ऑटोमेशन टूल', url: 'https://sssc.uk.gov.in/document-category/syllabus/' },
   { label: 'UKSSSC कनिष्ठ सहायक परीक्षा, 20 दिसंबर 2026: प्रश्न 102', url: '/answer-key/uksssc-junior-assistant-answer-key-2026/' },
   { label: 'Microsoft Support: Excel specifications and limits', url: 'https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3' },
+  { label: 'Microsoft Support: Access specifications', url: 'https://support.microsoft.com/en-us/access/access-specifications' },
+  { label: 'Microsoft Support: Data types for Access desktop databases', url: 'https://support.microsoft.com/en-us/access/data-types-for-access-desktop-databases' },
+  { label: 'Microsoft Support: Create a table and add fields', url: 'https://support.microsoft.com/en-gb/access/create-a-table-and-add-fields' },
   { label: 'Microsoft Support: Keyboard shortcuts in Word', url: 'https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-word-95ef89dd-7142-4b50-afb2-f762f663ceb2' },
   { label: 'Microsoft Support: Keyboard shortcuts in Excel', url: 'https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f' },
   { label: 'Microsoft Support: Use keyboard shortcuts to create PowerPoint presentations', url: 'https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-create-powerpoint-presentations-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4' },
 ];
 ---
 <ComputerChapter slug="office-automation" glyph="XL"
-  title="MS Word, Excel, PowerPoint: ऑफ़िस ऑटोमेशन | कंप्यूटर"
-  description="वर्ड प्रोसेसर, स्प्रेडशीट और प्रेज़ेंटेशन: Word के फ़ीचर, Excel की पंक्तियाँ-स्तंभ, फ़ॉर्मूले, VLOOKUP, त्रुटियाँ, चार्ट, PowerPoint, 21 शॉर्टकट और फ़ाइल एक्सटेंशन। UKSSSC असली प्रश्न और क्विज़।"
+  title="MS Word, Excel, PowerPoint और Access | कंप्यूटर"
+  description="MS Word, Excel, PowerPoint और Access आसान हिंदी में: फ़ॉर्मूले, VLOOKUP, चार्ट, टेबल और क्वेरी, 21 शॉर्टकट, असली प्रश्न और क्विज़।"
   sub="दफ़्तर का रोज़ का काम: दस्तावेज़, हिसाब की तालिका और प्रेज़ेंटेशन"
-  published="2026-12-23" minutes={20} toc={toc} facts={facts} sources={sources} faq={faq}>
+  published="2026-12-23" updated="2027-01-01" minutes={25} toc={toc} facts={facts} sources={sources} faq={faq}>
 
   <h2 id="office"><span class="n">1</span>ऑफ़िस ऑटोमेशन क्या है</h2>
   <p>दफ़्तर में रोज़ पत्र लिखे जाते हैं, हिसाब रखा जाता है, प्रस्तुति दी जाती है और डेटा सँभाला जाता है। ये काम कंप्यूटर से करने वाले सॉफ़्टवेयर <b>ऑफ़िस ऑटोमेशन टूल</b> या <b>ऑफ़िस सूट</b> कहलाते हैं। सबसे प्रसिद्ध <b>माइक्रोसॉफ़्ट ऑफ़िस</b> (अब Microsoft 365) है। मुफ़्त ओपन-सोर्स विकल्प <b>लिब्रेऑफ़िस</b> है और ऑनलाइन विकल्प <b>गूगल वर्कस्पेस</b>।</p>
@@ -194,28 +220,48 @@ const sources = [
   <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{ppt.map((p) => <tr><td><b>{p[0]}</b></td><td>{p[1]}</td></tr>)}</tbody></table>
   <div class="box-trap"><strong>ट्रांज़िशन बनाम एनिमेशन</strong>स्लाइड <b>बदलते</b> समय का प्रभाव = ट्रांज़िशन; स्लाइड के <b>अंदर</b> किसी वस्तु का प्रभाव = एनिमेशन।</div>
 
-  <h2 id="shortcut"><span class="n">7</span>ऑफ़िस के शॉर्टकट</h2>
+  <h2 id="access"><span class="n">7</span>डेटाबेस (MS Access)</h2>
+  <p>दफ़्तर में कर्मचारियों, पत्रों या शिकायतों की लंबी सूची रखनी होती है। Excel में सूची बन जाती है, लेकिन जब कई सूचियाँ आपस में जुड़ी हों, तब डेटाबेस चाहिए। MS Access ऐसा ही <b>डेटाबेस प्रबंधन प्रणाली (DBMS)</b> सॉफ़्टवेयर है। इसकी फ़ाइल का एक्सटेंशन <b>.accdb</b> है, और एक फ़ाइल अधिकतम <b>2 GB</b> की हो सकती है।</p>
+  <h3>Access के चार मुख्य हिस्से</h3>
+  <table><thead><tr><th>हिस्सा</th><th>क्या करता है</th><th>दफ़्तर का उदाहरण</th></tr></thead><tbody>{acObj.map((a) => <tr><td><b>{a[0]}</b></td><td>{a[1]}</td><td>{a[2]}</td></tr>)}</tbody></table>
+  <div class="box-exam"><strong>याद रखने की ट्रिक</strong><b>टेबल</b> रखती है, <b>क्वेरी</b> ढूँढ़ती है, <b>फ़ॉर्म</b> भरता है, <b>रिपोर्ट</b> छपती है।</div>
+  <h3>टेबल के शब्द</h3>
+  <table><thead><tr><th>शब्द</th><th>अर्थ</th></tr></thead><tbody>{acTerm.map((a) => <tr><td><b>{a[0]}</b></td><td>{a[1]}</td></tr>)}</tbody></table>
+  <h3>डेटा टाइप: किस फ़ील्ड में क्या भरेगा</h3>
+  <table><thead><tr><th>डेटा टाइप</th><th>किसके लिए</th></tr></thead><tbody>{acType.map((a) => <tr><td><b>{a[0]}</b></td><td>{a[1]}</td></tr>)}</tbody></table>
+  <h3>ख़ुद बनाइए: कर्मचारियों की सूची</h3>
+  <ol>
+    <li>Access खोलिए, <b>Blank desktop database</b> चुनिए, नाम दीजिए और Create दबाइए।</li>
+    <li>टेबल को <b>Design View</b> में खोलिए और फ़ील्ड लिखिए: EmpID, Name, Post, JoinDate, Salary।</li>
+    <li>हर फ़ील्ड का डेटा टाइप चुनिए। EmpID को चुनकर <b>Primary Key</b> दबाइए।</li>
+    <li>टेबल सेव कीजिए, <b>Datasheet View</b> में जाइए और पाँच कर्मचारियों का विवरण भरिए।</li>
+    <li><b>Create</b> टैब से <b>Query Design</b> लीजिए। Post के नीचे Criteria में "ARO" लिखिए और <b>Run</b> दबाइए। अब केवल ARO दिखेंगे।</li>
+    <li>टेबल चुनकर <b>Create</b> टैब से <b>Report</b> बनाइए और प्रिंट निकालिए।</li>
+  </ol>
+  <div class="box-trap"><strong>Excel और Access में अंतर</strong>Excel <b>गणना</b> के लिए है और Access <b>रिकॉर्ड</b> सँभालने के लिए। Access में <b>प्राइमरी की</b> दो रिकॉर्ड एक जैसे नहीं होने देती। Excel में यह रोक अपने आप नहीं लगती।</div>
+
+  <h2 id="shortcut"><span class="n">8</span>ऑफ़िस के शॉर्टकट</h2>
   <p>Ctrl+C, X, V, Z, S, P जैसे सामान्य शॉर्टकट <a href="/computer/operating-system/#shortcut">अध्याय 2</a> में हैं। यहाँ केवल ऑफ़िस के ख़ास शॉर्टकट पढ़िए:</p>
   <input class="sq" type="search" data-filter="osc-table" placeholder="शॉर्टकट या काम खोजें, जैसे Excel या स्लाइड" aria-label="ऑफ़िस शॉर्टकट खोजें" />
   <div class="table-wrap"><table id="osc-table"><thead><tr><th>शॉर्टकट</th><th>प्रोग्राम</th><th>काम</th></tr></thead><tbody>{sc.map((s) => <tr><td><b><code>{s[0]}</code></b></td><td>{s[1]}</td><td>{s[2]}</td></tr>)}</tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="ext"><span class="n">8</span>फ़ाइल एक्सटेंशन</h2>
+  <h2 id="ext"><span class="n">9</span>फ़ाइल एक्सटेंशन</h2>
   <table><thead><tr><th>एक्सटेंशन</th><th>फ़ाइल</th></tr></thead><tbody>{ext.map((e) => <tr><td><b><code>{e[0]}</code></b></td><td>{e[1]}</td></tr>)}</tbody></table>
 
-  <h2 id="fullform"><span class="n">9</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
+  <h2 id="fullform"><span class="n">10</span>फ़ुल फ़ॉर्म (पूरे नाम)</h2>
   <p>परीक्षा में पूरा नाम <b>अंग्रेज़ी में</b> ही पूछा जाता है, क्योंकि ये शब्द अंग्रेज़ी से आए हैं। इसलिए पहले अंग्रेज़ी का पूरा नाम याद कीजिए, फिर हिंदी अर्थ से उसे समझिए।</p>
   <input class="sq" type="search" data-filter="ff-table" placeholder="संक्षिप्त नाम खोजें, जैसे RAM" aria-label="फ़ुल फ़ॉर्म खोजें" />
   <div class="table-wrap"><table id="ff-table"><thead><tr><th>संक्षिप्त</th><th>पूरा नाम (Full Form)</th><th>हिंदी में अर्थ</th></tr></thead><tbody><tr><td><b>MS</b></td><td lang="en">Microsoft</td><td>माइक्रोसॉफ़्ट</td></tr><tr><td><b>PDF</b></td><td lang="en">Portable Document Format</td><td>हर जगह एक जैसा दिखने वाला दस्तावेज़</td></tr><tr><td><b>CSV</b></td><td lang="en">Comma-Separated Values</td><td>कॉमा से अलग किया तालिका-डेटा</td></tr><tr><td><b>RTF</b></td><td lang="en">Rich Text Format</td><td>फ़ॉर्मेटिंग वाला सरल दस्तावेज़</td></tr><tr><td><b>ODF</b></td><td lang="en">Open Document Format</td><td>लिब्रेऑफ़िस का खुला फ़ॉर्मेट</td></tr><tr><td><b>XML</b></td><td lang="en">Extensible Markup Language</td><td>.docx, .xlsx के "x" का अर्थ</td></tr><tr><td><b>WYSIWYG</b></td><td lang="en">What You See Is What You Get</td><td>जैसा स्क्रीन पर, वैसा ही छपेगा</td></tr><tr><td><b>VLOOKUP / HLOOKUP</b></td><td lang="en">Vertical Lookup / Horizontal Lookup</td><td>खड़ी या आड़ी खोज</td></tr><tr><td><b>SUM, AVG, MAX, MIN</b></td><td lang="en">Sum, Average, Maximum, Minimum</td><td>जोड़, औसत, अधिकतम, न्यूनतम</td></tr></tbody></table></div>
   <p class="sq-none" hidden>कोई मेल नहीं मिला।</p>
 
-  <h2 id="abhyas"><span class="n">10</span>ख़ुद जाँचिए: टैप कीजिए</h2>
+  <h2 id="abhyas"><span class="n">11</span>ख़ुद जाँचिए: टैप कीजिए</h2>
   <div class="flip">{flip.map((f) => <details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
 
-  <h2 id="milan"><span class="n">11</span>दोहराव शृंखला</h2>
+  <h2 id="milan"><span class="n">12</span>दोहराव शृंखला</h2>
   <MatchSeries id="milan-series" title="ऑफ़िस ऑटोमेशन: झटपट दोहराव" items={milan} />
 
-  <h2 id="quiz"><span class="n">12</span>अभ्यास क्विज़ (15 प्रश्न)</h2>
+  <h2 id="quiz"><span class="n">13</span>अभ्यास क्विज़ (18 प्रश्न)</h2>
   <p>ये प्रश्न इसी पेज से बनाए गए अभ्यास प्रश्न हैं। UKSSSC परीक्षा में पूछे गए असली प्रश्न ऊपर <a href="#pyq">UKSSSC परीक्षा में पूछे गए प्रश्न</a> खंड में हैं।</p>
   <Quiz id="computer-office-automation" title="ऑफ़िस ऑटोमेशन क्विज़" questions={questions} />
 </ComputerChapter>

@@ -750,3 +750,5 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Fixed: calendar.ts labelled every recruitments.json entry as UKSSSC; it now uses `source`.
 
 - 2027-01-01: RO/ARO syllabus added on /exams/ukpsc-ro-aro-2026/ (no separate page) from advert 818758625.pdf. Marks split of Hindi paper Q3 (correspondence) is unreadable in extraction, so not shown.
+- 2027-01-01: RO/ARO page rebuilt like the police pages. Syllabus-to-chapter map lives in src/data/ro-aro-2026.ts (read from the advert PDF pages, 10 prelims units; Hindi Q3 is 15+15+15). Topics with no chapter say so: when a chapter is added, add its link there. Dates come from exam-dates.json entry ROARO.
+- 2027-01-01: Himanshu set the scope: **prelims only, nothing for mains, and no national GK.** Mains and skill-test details on exam pages are short reference only, without lessons. Added for RO/ARO prelims: MS Access (office-automation #access), cooperatives (uttarakhand-arthvyavastha #sahkarita), dadwar (land-revenue-system #dadwar, thin sourcing).

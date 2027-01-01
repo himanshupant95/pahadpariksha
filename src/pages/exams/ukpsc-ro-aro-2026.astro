@@ -3,7 +3,10 @@ import Base from '../../layouts/Base.astro';
 import HeroPhoto from '../../components/HeroPhoto.astro';
 import TgExamCta from '../../components/TgExamCta.astro';
 import BuyPdf from '../../components/BuyPdf.astro';
+import Quiz from '../../components/Quiz.astro';
 import { UKPSC_CAL_URL } from '../../data/exams';
+import { phase, today } from '../../lib/phase';
+import { PRE_UNITS, GAT, MAINS_GS, POSTS, CITIES } from '../../data/ro-aro-2026';
 import { PAPERS } from '../../data/pyq';
 
 // Exam date: UKPSC calendar, letter 128/2026-27 (tentative). Posts, dates, eligibility, fee, pattern: advertisement A-1/E-3/DR(RO/ARO)/2026 of 31 Dec 2026.
@@ -20,34 +23,31 @@ papers.forEach((p) => p.questions.forEach((q) => count.set(q.t, (count.get(q.t) 
 const topics = [...count].filter(([t]) => LINK[t]).sort((a, b) => b[1] - a[1]).slice(0, 8);
 const max = topics[0][1];
 const cutoff = [['अनारक्षित', '107.94'], ['अनारक्षित महिला', '104.39'], ['OBC', '107.94'], ['OBC महिला', '104.14'], ['SC', '102.11']];
-const pre = [
-  ['सामान्य विज्ञान और कंप्यूटर', 'रोज़ के अनुभव से जुड़ा विज्ञान; कंप्यूटर की बुनियादी जानकारी और उपयोग', '/computer/'],
-  ['भारत का इतिहास और राष्ट्रीय आंदोलन', 'प्राचीन, मध्य और आधुनिक भारत के राजनीतिक, सामाजिक, आर्थिक, सांस्कृतिक पक्ष; स्वतंत्रता आंदोलन', ''],
-  ['भारतीय राजव्यवस्था और अर्थव्यवस्था', 'संविधान, पंचायती राज, सामुदायिक विकास, अर्थव्यवस्था और नियोजन', ''],
-  ['भारत का भूगोल और जनसांख्यिकी', 'भौगोलिक, पारिस्थितिक, सामाजिक-आर्थिक पक्ष', ''],
-  ['करेंट अफेयर्स', 'उत्तराखंड, राष्ट्रीय और अंतर्राष्ट्रीय घटनाएँ, खेल सहित', '/current-affairs/'],
-  ['उत्तराखंड का इतिहास', 'प्रारंभ से 1200 ई.; 1200 से 1815; गोरखा आक्रमण और शासन; ब्रिटिश शासन; टिहरी रियासत; स्वतंत्रता आंदोलन; राज्य आंदोलन; ऐतिहासिक स्थल; राष्ट्रीय-अंतर्राष्ट्रीय क्षेत्र (ख़ासकर सेना) में योगदान; सामाजिक सुधार आंदोलन; SC, ST, बच्चों, अल्पसंख्यकों और महिलाओं की कल्याण योजनाएँ', '/history/'],
-  ['उत्तराखंड की संस्कृति', 'जातियाँ और जनजातियाँ, धार्मिक व लोक विश्वास, साहित्य और लोक साहित्य, रीति-रिवाज, वेशभूषा और आभूषण, मेले-त्योहार, खान-पान, कला-शिल्प, नृत्य, गीत, वाद्य, पर्यटन स्थल, खेल और पुरस्कार, प्रमुख साहित्यकार, संस्कृति के विकास के कदम', '/gk/uttarakhand-sanskriti-janjatiyan/'],
-  ['उत्तराखंड का भूगोल और जनसंख्या', 'हिमालय की विशेषताएँ, नदियाँ, पर्वत, जलवायु, वन, बागवानी, फसलें और फसल चक्र, सिंचाई, कृषि जोत, आपदा प्रबंधन, जल संकट और जलागम, दूरस्थ क्षेत्र, पर्यावरण आंदोलन, जैव विविधता; जनसंख्या, घनत्व, लिंगानुपात, साक्षरता, पलायन', '/geography/'],
-  ['उत्तराखंड की अर्थव्यवस्था, राजनीति और प्रशासन', 'निर्वाचित सरकारें और नीतियाँ, राज्य सेवाएँ, पंचायती राज, सहकारिता; भूमि व्यवस्था (थोकदारी, वन पंचायत, सिविल-सोयम वन, नज़ूल, नयाबाद), ज़मींदारी उन्मूलन के बाद भूमि सुधार, राजस्व पुलिस; भारत-तिब्बत व्यापार, कृषि-पशुपालन, चकबंदी, बेगार; मानव और प्राकृतिक संसाधन, शिक्षा, जल विद्युत, खनिज, पर्यटन, उद्योग; ग़रीबी और रोज़गार की योजनाएँ, GDP, विकास की प्राथमिकताएँ, मंडी, राज्य बजट', '/polity/'],
+const ph = phase('ROARO');
+const left = (iso: string) => Math.round((Date.parse(iso) - Date.parse(today)) / 864e5);
+const formLeft = left('2027-01-20'), examLeft = left('2027-05-30');
+const allTopics = PRE_UNITS.flatMap((u) => u.topics), ready = allTopics.filter((t) => t.l).length;
+const MOCKS = Object.keys(import.meta.glob('./lower-pcs-2026/mock-test-*.astro')).map((p) => Number(p.match(/mock-test-(\d+)/)![1])).sort((a, b) => a - b);
+const PICK = [43, 48, 51, 52, 61, 64, 69, 76]; // real questions of the 2023 RO/ARO prelims, one per topic
+const quiz = PICK.map((n) => { const q = papers[0].questions.find((x) => x.n === n)!; return { q: q.q, options: q.o, answer: q.a!, explain: q.e }; });
+const marks: [string, number, number][] = [['अनारक्षित', 35, 45], ['OBC और EWS', 30, 40], ['SC और ST', 25, 35], ['स्वतंत्रता सेनानी आश्रित, पूर्व सैनिक', 25, 35], ['दिव्यांग', 20, 30]];
+const num = (x: number) => String(Math.round(x * 10) / 10);
+const sum = (i: 1 | 2 | 3 | 4) => POSTS.reduce((n, r) => n + r[i], 0);
+if (sum(1) + sum(2) + sum(3) !== 74) throw new Error('RO/ARO posts do not add up to 74');
+const plan: [string, string, string, [string, string][]][] = [
+  ['जनवरी', 'इतिहास और राज्य आंदोलन', 'इकाई 6 पूरी कीजिए। हर अध्याय के बाद उसी का क्विज़ दीजिए।', [['इतिहास', '/history/'], ['इतिहास टेस्ट', '/mock-test/uttarakhand-itihas-1/']]],
+  ['फ़रवरी', 'भूगोल और जनसंख्या', 'इकाई 8 और इकाई 10 साथ पढ़िए, क्योंकि कृषि, वन और जल दोनों में हैं।', [['भूगोल', '/geography/'], ['मानचित्र अभ्यास', '/geography/map-practice/']]],
+  ['मार्च', 'राजव्यवस्था और भूमि व्यवस्था', 'इकाई 9 में प्रशासन और ज़मीन के शब्द ध्यान से पढ़िए।', [['राजव्यवस्था', '/polity/'], ['भूमि व्यवस्था', '/polity/land-revenue-system/']]],
+  ['अप्रैल', 'संस्कृति, कंप्यूटर और तर्कशक्ति', 'इकाई 7 और 1 पूरी कीजिए। सामान्य बुद्धि के 50 प्रश्नों का रोज़ अभ्यास कीजिए।', [['संस्कृति', '/gk/uttarakhand-sanskriti-janjatiyan/'], ['कंप्यूटर', '/computer/']]],
+  ['मई', 'पुराने पेपर और करेंट', 'घड़ी लगाकर पेपर दीजिए। पूरे साल का करेंट अफेयर्स दोहराइए।', [['असली पेपर', '#paper'], ['मासिक करेंट टेस्ट', '/current-affairs/abhyas/']]],
 ];
-const mains = [
-  ['सामान्य विज्ञान और प्रौद्योगिकी', 'आविष्कार और खोज, सूचना, जैव, सौर और अंतरिक्ष प्रौद्योगिकी, कृत्रिम बुद्धिमत्ता, स्वास्थ्य में नई तकनीक, पर्यावरण जागरूकता, प्राकृतिक जैव संसाधन, इलेक्ट्रॉनिक मीडिया, साइबर अपराध'],
-  ['कंप्यूटर और विकास में उसका उपयोग', 'कंप्यूटर, इंटरनेट और संचार की बुनियादी जानकारी'],
-  ['भारत और उत्तराखंड का इतिहास और संस्कृति', 'आर्थिक, सामाजिक, सांस्कृतिक और राजनीतिक पक्ष'],
-  ['राष्ट्रीय आंदोलन और विदेश संबंध', 'आंदोलन की प्रकृति, राष्ट्रवाद का विकास; आज़ादी के बाद अन्य देशों, ख़ासकर पड़ोसियों से संबंध'],
-  ['भारत और उत्तराखंड का भूगोल और जनसंख्या', 'भौतिक, राजनीतिक, सामाजिक, आर्थिक भूगोल; प्रमुख राष्ट्रीय-अंतर्राष्ट्रीय संगठन और समझौते'],
-  ['आपदा प्रबंधन', 'प्राकृतिक और मानव जनित आपदाएँ, ग्लोबल वार्मिंग, ओज़ोन क्षरण, जैव विविधता, पर्यावरण समस्याएँ और समाधान'],
-  ['भारतीय राजव्यवस्था और अर्थव्यवस्था', 'संविधान, पंचायती राज, सामुदायिक विकास, अर्थव्यवस्था और नियोजन'],
-  ['उत्तराखंड की राजव्यवस्था और पंचायती राज', 'राज्यपाल, विधानमंडल, मुख्यमंत्री, मंत्रिपरिषद, लोक सेवाएँ, लोक सेवा आयोग, उच्च न्यायालय, अल्पसंख्यक और SC/ST प्रावधान, विशेष राज्य चयन मापदंड, राज्य भाषा, दल और निर्वाचन, स्थानीय शासन, लोक नीति, अधिकार के मुद्दे; लोकायुक्त, सिटिज़न चार्टर, ई-गवर्नेंस, सूचना का अधिकार, समाधान योजना, सेवा का अधिकार'],
-  ['उत्तराखंड की अर्थव्यवस्था', 'कृषि और पशुपालन, जोत और चकबंदी, वन और बागवानी, प्रमुख फसलें और फसल चक्र, सिंचाई'],
-  ['करेंट अफेयर्स', 'राष्ट्रीय और अंतर्राष्ट्रीय महत्व की घटनाएँ और खेल'],
-];
-const marks = [['अनारक्षित', '35%', '45%'], ['OBC और EWS', '30%', '40%'], ['SC, ST', '25%', '35%'], ['स्वतंत्रता सेनानी आश्रित और पूर्व सैनिक', '25%', '35%'], ['दिव्यांग', '20%', '30%']];
 const faq = [
   { q: 'UKPSC RO/ARO 2026 की परीक्षा कब है?', a: 'आयोग के कैलेंडर में प्रारंभिक परीक्षा की संभावित तिथि 30 मई 2027 (रविवार) है। समीक्षा अधिकारी (लेखा) और सहायक समीक्षा अधिकारी (लेखा) की प्रारंभिक परीक्षा 6 जून 2027 को प्रस्तावित है।' },
   { q: 'RO/ARO 2026 के फ़ॉर्म की अंतिम तिथि क्या है?', a: 'विज्ञापन 31 दिसंबर 2026 को आया है। ऑनलाइन आवेदन और शुल्क की अंतिम तिथि 20 जनवरी 2027 (रात 11:59 बजे तक) है। आवेदन में सुधार 25 जनवरी से 3 फ़रवरी 2027 तक होगा।' },
-  { q: 'RO/ARO 2026 में कितने पद हैं और योग्यता क्या है?', a: 'कुल 74 पद हैं। योग्यता किसी भी विषय में स्नातक और कंप्यूटर पर हिंदी टंकण (4000 की-डिप्रेशन प्रति घंटा) है। आयु 1 जुलाई 2026 को 21 से 42 वर्ष होनी चाहिए; आरक्षित वर्गों को नियमानुसार छूट है।' },
+  { q: 'RO/ARO 2026 में कितने पद हैं और योग्यता क्या है?', a: 'कुल 74 पद हैं: सचिवालय में समीक्षा अधिकारी 63, राजस्व परिषद में समीक्षा अधिकारी 2 और लोक सेवा आयोग में सहायक समीक्षा अधिकारी 9। योग्यता किसी भी विषय में स्नातक और कंप्यूटर पर हिंदी टंकण (4000 की-डिप्रेशन प्रति घंटा) है। आयु 1 जुलाई 2026 को 21 से 42 वर्ष होनी चाहिए।' },
+  { q: 'क्या दूसरे राज्य के अभ्यर्थी RO/ARO 2026 का फ़ॉर्म भर सकते हैं?', a: 'ये समूह ग के पद हैं, इसलिए विज्ञापन के बिंदु 5 की कोई एक शर्त पूरी होनी चाहिए। जैसे हाईस्कूल और इंटर उत्तराखंड के मान्यता प्राप्त संस्थान से हो, या उत्तराखंड के किसी सेवायोजन कार्यालय में 20 जनवरी 2027 तक पंजीकरण हो। आरक्षण का लाभ केवल उत्तराखंड के निवासियों को मिलता है।' },
+  { q: 'क्या RO/ARO में साक्षात्कार होता है?', a: 'नहीं। 2026 के विज्ञापन में तीन चरण हैं: प्रारंभिक, मुख्य और प्रयोगात्मक परीक्षा। अंतिम चयन मुख्य परीक्षा के अंकों की मेरिट और पदों की वरीयता से होगा। कंप्यूटर और टंकण की परीक्षा में केवल पास होना है।' },
+  { q: 'RO/ARO की टाइपिंग परीक्षा में कितनी गति चाहिए?', a: 'हिंदी टंकण सबके लिए ज़रूरी है: 4000 की-डिप्रेशन प्रति घंटा, परीक्षा 10 मिनट की। अंग्रेज़ी टंकण वैकल्पिक है और उससे केवल अधिमान मिलता है। उसके लिए RO में 8000 और ARO में 9000 की-डिप्रेशन प्रति घंटा की गति चाहिए।' },
   { q: 'RO/ARO की प्रारंभिक परीक्षा में क्या आता है?', a: '2023 की परीक्षा में एक ही पेपर था: सामान्य ज्ञान और सामान्य बुद्धि परीक्षण, कुल 150 प्रश्न, 2 घंटे। 2026 के विज्ञापन में भी यही है: 100 प्रश्न सामान्य अध्ययन और 50 सामान्य बुद्धि के, गलत उत्तर पर एक चौथाई अंक की कटौती।' },
   { q: 'पिछली RO/ARO प्रारंभिक परीक्षा का कट-ऑफ़ कितना था?', a: '2023 की प्रारंभिक परीक्षा में अनारक्षित और OBC का कट-ऑफ़ 107.94, अनारक्षित महिला का 104.39 और SC का 102.11 अंक था, कुल 150 में से।' },
 ];
@@ -61,7 +61,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title="UKPSC RO/ARO 2026: 74 पद, सिलेबस, योग्यता और अंतिम तिथि" description="UKPSC RO/ARO 2026: 74 पद, आवेदन 20 जनवरी 2027 तक। पदवार संख्या, वेतन, योग्यता, आयु, शुल्क, पूरा सिलेबस, पिछला कट-ऑफ़ और असली पेपर।" schema={schema}>
+<Base title="UKPSC RO/ARO 2026: 74 पद, सिलेबस, योग्यता और अंतिम तिथि" description="UKPSC RO/ARO 2026: 74 पद, आवेदन 20 जनवरी 2027 तक। पूरा सिलेबस हर अध्याय के लिंक के साथ, श्रेणीवार पद, योग्यता, कट-ऑफ़ और असली पेपर।" schema={schema}>
   <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › <a href="/exams/">परीक्षाएँ</a> › <a href="/exams/ukpsc/">UKPSC</a> › UKPSC RO/ARO 2026</nav>
 
   <header class="ph photo" style="--hc:#2a1140">
@@ -72,109 +72,174 @@ const schema = [
       <div><b>74 पद</b><small>विज्ञापन 31 दिसंबर 2026</small></div>
       <div><b>20 जनवरी 2027</b><small>आवेदन की अंतिम तिथि</small></div>
       <div><b>30 मई 2027</b><small>प्रारंभिक परीक्षा (संभावित)</small></div>
+      <div><b>150 प्रश्न</b><small>प्रारंभिक परीक्षा, 2 घंटे</small></div>
     </div>
   </header>
 
-  <div class="box"><b>अभी की स्थिति:</b> आवेदन खुले हैं, अंतिम तिथि <b>20 जनवरी 2027</b>। <a href="https://pscuk.net.in/" rel="noopener" target="_blank">pscuk.net.in</a> पर आवेदन कीजिए और पहले <a href={ADVT} rel="noopener" target="_blank">आयोग का विज्ञापन</a> पढ़ लीजिए।</div>
+  <section class="apply" aria-label="आवेदन और विज्ञापन">
+    <div class="ab">
+      {ph === 'open' ? <a class="btn pri" href="https://pscuk.net.in/" rel="noopener" target="_blank">ऑनलाइन आवेदन कीजिए<small>{formLeft > 0 ? `${formLeft} दिन बाकी, 20 जनवरी तक` : 'आज आख़िरी दिन है'}</small></a>
+        : ph === 'correction' ? <a class="btn pri" href="https://pscuk.net.in/" rel="noopener" target="_blank">फ़ॉर्म में सुधार कीजिए<small>3 फ़रवरी 2027 तक</small></a>
+        : <span class="btn">आवेदन बंद<small>अंतिम तिथि 20 जनवरी 2027 थी</small></span>}
+      <a class="btn" href="#syllabus">सिलेबस और अध्याय<small>{ready} टॉपिक के सीधे लिंक</small></a>
+      <a class="btn" href={ADVT} rel="noopener" target="_blank">विज्ञापन की PDF<small>आयोग की वेबसाइट, 61 पेज</small></a>
+    </div>
+    {examLeft > 0 && <p class="cd">प्रारंभिक परीक्षा में <b>{examLeft} दिन</b> बाकी हैं (संभावित तिथि)।</p>}
+  </section>
 
-  <p class="small"><a href="#tithi">तिथियाँ</a> · <a href="#pad">पद</a> · <a href="#yogyata">योग्यता</a> · <a href="#pattern">पैटर्न</a> · <a href="#syllabus">सिलेबस</a> · <a href="#nagar">परीक्षा नगर</a> · <a href="#cutoff">कट-ऑफ़</a> · <a href="#paper">पुराने पेपर</a></p>
+  <nav class="jump" aria-label="इस पेज पर">
+    <a href="#pad">पद</a><a href="#yogyata">योग्यता</a><a href="#aavedan">आवेदन</a><a href="#pattern">पैटर्न</a><a href="#syllabus">प्रारंभिक सिलेबस</a><a href="#cutoff">कट-ऑफ़</a><a href="#paper">असली पेपर</a><a href="#yojana">तैयारी</a><a href="#faq">सवाल-जवाब</a>
+  </nav>
 
   <h2 id="tithi">ज़रूरी तिथियाँ</h2>
-  <div class="co-wrap"><table class="co keep"><tbody>
-    <tr><td>विज्ञापन</td><td>31 दिसंबर 2026</td></tr>
-    <tr><td>आवेदन और शुल्क की अंतिम तिथि</td><td>20 जनवरी 2027, रात 11:59 तक</td></tr>
-    <tr><td>आवेदन में सुधार</td><td>25 जनवरी से 3 फ़रवरी 2027</td></tr>
-    <tr><td>प्रारंभिक परीक्षा</td><td>30 मई 2027 (आयोग के कैलेंडर में संभावित)</td></tr>
-  </tbody></table></div>
-
-  <h2 id="pad">पद और वेतन (कुल 74)</h2>
-  <div class="co-wrap"><table class="co keep">
-    <thead><tr><th>पद</th><th>संख्या</th><th>वेतन</th></tr></thead>
-    <tbody>
-      <tr><td>समीक्षा अधिकारी, सचिवालय</td><td>63</td><td>लेवल 8 (₹47,600–1,51,100)</td></tr>
-      <tr><td>समीक्षा अधिकारी, राजस्व परिषद</td><td>2</td><td>लेवल 8 (₹47,600–1,51,100)</td></tr>
-      <tr><td>सहायक समीक्षा अधिकारी, लोक सेवा आयोग</td><td>9</td><td>लेवल 7 (₹44,900–1,42,400)</td></tr>
-    </tbody>
-  </table></div>
-  <p class="small">आयोग के अनुसार पदों की संख्या घट-बढ़ सकती है।</p>
-
-  <h2 id="yogyata">योग्यता, आयु और शुल्क</h2>
-  <ul>
-    <li>किसी भी विषय में स्नातक।</li>
-    <li>कंप्यूटर पर हिंदी टंकण: 4000 की-डिप्रेशन प्रति घंटा। अंग्रेज़ी टंकण वालों को अधिमान।</li>
-    <li>आयु 1 जुलाई 2026 को 21 से 42 वर्ष (जन्म 2 जुलाई 1984 से 1 जुलाई 2005 के बीच)। आरक्षित वर्गों को नियमानुसार छूट।</li>
-    <li>शुल्क: अनारक्षित और OBC ₹166.36, SC, ST और EWS ₹76.36।</li>
-  </ul>
-
-  <TgExamCta extra="RO/ARO 2026: प्रवेश पत्र और परीक्षा की सूचना चैनल पर।" />
-
-  <h2 id="pattern">परीक्षा पैटर्न (2026 विज्ञापन)</h2>
-  <div class="co-wrap"><table class="co keep">
-    <thead><tr><th>चरण</th><th>पेपर</th><th>अंक</th><th>समय</th></tr></thead>
-    <tbody>
-      <tr><td><b>प्रारंभिक</b></td><td>सामान्य ज्ञान और सामान्य बुद्धि परीक्षण</td><td>150</td><td>2 घंटे</td></tr>
-      <tr><td rowspan="3"><b>मुख्य</b></td><td>सामान्य अध्ययन (वस्तुनिष्ठ)</td><td>200</td><td>3 घंटे</td></tr>
-      <tr><td>हिंदी रचना (लिखित)</td><td>100</td><td>3 घंटे</td></tr>
-      <tr><td>निबंध (लिखित)</td><td>100</td><td>3 घंटे</td></tr>
-      <tr><td><b>कौशल</b></td><td colspan="3">कंप्यूटर के आधारभूत ज्ञान (100 अंक, 1 घंटा, कम से कम 40%) और टंकण की परीक्षा; दोनों केवल अर्हकारी</td></tr>
-    </tbody>
-  </table></div>
-
-  <p class="small">वस्तुनिष्ठ पेपर में गलत उत्तर पर उस प्रश्न के एक चौथाई अंक कटते हैं। स्रोत: <a href={ADVT} rel="noopener" target="_blank">विज्ञापन, 31 दिसंबर 2026</a>।</p>
-
-  <h2 id="syllabus">सिलेबस: प्रारंभिक परीक्षा</h2>
-  <h3>भाग 1: सामान्य अध्ययन (100 प्रश्न, 100 अंक)</h3>
-  <ol>{pre.map(([t, d, h]) => <li>{h ? <a href={h}><b>{t}</b></a> : <b>{t}</b>}: {d}।</li>)}</ol>
-  <h3>भाग 2: सामान्य बुद्धि परीक्षण (50 प्रश्न, 50 अंक)</h3>
-  <p>शाब्दिक और अशाब्दिक तर्क: समरूपता, समानता और अंतर, स्थान कल्पना, समस्या समाधान, विश्लेषण, निर्णय, दृश्य स्मृति, विभेदन, अवलोकन, संबंध, अंकगणितीय तर्क, शब्द और आकृति वर्गीकरण, संख्या श्रेणी, प्रतीक और उनके संबंध, गणना।</p>
-
-  <h2 id="mains-gs">मुख्य पेपर 1: सामान्य अध्ययन</h2>
-  <ol>{mains.map(([t, d]) => <li><b>{t}</b>: {d}।</li>)}</ol>
-
-  <h2 id="hindi">मुख्य पेपर 2: हिंदी रचना</h2>
-  <ol>
-    <li>गद्यांश का शीर्षक, सार (लगभग एक तिहाई) और रेखांकित अंशों की व्याख्या: 4 + 10 + 6 अंक।</li>
-    <li>सरकारी पत्र का सारणी रूप में सार: 15 अंक।</li>
-    <li>पत्राचार: शासकीय और अर्द्धशासकीय पत्र, कार्यालय आदेश और कार्यालय ज्ञाप, विज्ञप्ति, परिपत्र और टिप्पणी।</li>
-    <li>पारिभाषिक शब्द, अंग्रेज़ी से हिंदी (12 में से 10): 10 अंक।</li>
-    <li>पारिभाषिक शब्द, हिंदी से अंग्रेज़ी (12 में से 10): 10 अंक।</li>
+  <ol class="tl">
+    <li class="ok"><b>31 दिसंबर 2026</b>विज्ञापन आया, आवेदन शुरू</li>
+    <li class={today > '2027-01-20' ? 'ok' : 'now'}><b>20 जनवरी 2027</b>आवेदन और शुल्क की अंतिम तिथि, रात 11:59 तक</li>
+    <li class={today > '2027-02-03' ? 'ok' : today >= '2027-01-25' ? 'now' : ''}><b>25 जनवरी से 3 फ़रवरी</b>फ़ॉर्म में सुधार, केवल एक बार</li>
+    <li class={today > '2027-05-30' ? 'ok' : today > '2027-02-03' ? 'now' : ''}><b>30 मई 2027</b>प्रारंभिक परीक्षा, <a href={UKPSC_CAL_URL} rel="noopener" target="_blank">आयोग के कैलेंडर</a> में संभावित</li>
   </ol>
-  <p>अभ्यास: <a href="/hindi/patra-lekhan/">पत्र-लेखन</a> और <a href="/hindi/">सामान्य हिंदी</a>।</p>
 
-  <h2 id="nibandh">मुख्य पेपर 3: निबंध</h2>
-  <p>हर खंड से एक निबंध, हिंदी या अंग्रेज़ी में, लगभग 600 शब्द।</p>
-  <ul>
-    <li><b>खंड क (35 अंक):</b> साहित्य और संस्कृति, सामाजिक क्षेत्र, राजनीतिक क्षेत्र।</li>
-    <li><b>खंड ख (35 अंक):</b> विज्ञान, पर्यावरण और प्रौद्योगिकी; आर्थिक क्षेत्र; कृषि और व्यापार।</li>
-    <li><b>खंड ग (30 अंक):</b> राष्ट्रीय और अंतर्राष्ट्रीय घटनाक्रम; प्राकृतिक आपदाएँ; राष्ट्रीय विकास योजनाएँ।</li>
-  </ul>
-
-  <h2 id="computer">कंप्यूटर और टंकण परीक्षा</h2>
-  <ul>
-    <li>Windows और इंटरनेट, MS Word, Access, Excel, PowerPoint: हर एक से एक काम, 20-20 अंक। कम से कम 40 अंक ज़रूरी।</li>
-    <li>हिंदी टंकण ज़रूरी: 4000 की-डिप्रेशन प्रति घंटा।</li>
-    <li>अंग्रेज़ी टंकण वैकल्पिक, अधिमान के लिए: RO 8000 और ARO 9000 की-डिप्रेशन प्रति घंटा।</li>
-    <li>इन दोनों के अंक अंतिम मेरिट में नहीं जुड़ते।</li>
-  </ul>
-
-  <h2 id="anka">न्यूनतम अर्हक अंक</h2>
-  <div class="co-wrap"><table class="co">
-    <thead><tr><th>श्रेणी</th><th>प्रारंभिक</th><th>अंतिम चयन (लिखित)</th></tr></thead>
-    <tbody>{marks.map(([c, a, b]) => <tr><td>{c}</td><td>{a}</td><td>{b}</td></tr>)}</tbody>
+  <h2 id="pad">पद और वेतन: कुल 74</h2>
+  <div class="posts">
+    <div><b>63</b><strong>समीक्षा अधिकारी</strong><span>उत्तराखंड सचिवालय</span><small>लेवल 8, ₹47,600 से 1,51,100</small></div>
+    <div><b>2</b><strong>समीक्षा अधिकारी</strong><span>राजस्व परिषद कार्यालय</span><small>लेवल 8, ₹47,600 से 1,51,100</small></div>
+    <div><b>9</b><strong>सहायक समीक्षा अधिकारी</strong><span>उत्तराखंड लोक सेवा आयोग</span><small>लेवल 7, ₹44,900 से 1,42,400</small></div>
+  </div>
+  <h3>श्रेणीवार पद</h3>
+  <div class="co-wrap"><table class="co keep">
+    <thead><tr><th>श्रेणी</th><th>RO सचिवालय</th><th>RO राजस्व परिषद</th><th>ARO आयोग</th><th>कुल</th><th>इनमें महिला</th></tr></thead>
+    <tbody>
+      {POSTS.map(([c, x, y, z, w]) => <tr><td>{c}</td><td>{x}</td><td>{y}</td><td>{z}</td><td><b>{x + y + z}</b></td><td>{w}</td></tr>)}
+      <tr class="tot"><td>कुल</td><td>{sum(1)}</td><td>{sum(2)}</td><td>{sum(3)}</td><td>74</td><td>{sum(4)}</td></tr>
+    </tbody>
   </table></div>
-  <p class="small">यह न्यूनतम सीमा है, कट-ऑफ़ इससे ऊपर जा सकता है।</p>
+  <p class="small">राज्य आंदोलनकारी, अनाथ, खिलाड़ी, पूर्व सैनिक और दिव्यांग के क्षैतिज पद <a href={ADVT} rel="noopener" target="_blank">विज्ञापन के पेज 5</a> पर हैं। आयोग पदों की संख्या घटा या बढ़ा सकता है।</p>
 
-  <h2 id="nagar">परीक्षा नगर</h2>
-  <p><b>प्रारंभिक (16 नगर):</b> अल्मोड़ा, चम्पावत, पिथौरागढ़, हल्द्वानी, रुद्रपुर, खटीमा, बागेश्वर, श्रीनगर, गोपेश्वर, नई टिहरी, रुद्रप्रयाग, उत्तरकाशी, देहरादून, ऋषिकेश, हरिद्वार, रुड़की।</p>
-  <p><b>मुख्य:</b> हरिद्वार और हल्द्वानी।</p>
+  <h2 id="yogyata">क्या आप आवेदन कर सकते हैं?</h2>
+  <div class="elig">
+    <div><strong>पढ़ाई</strong><p>किसी भी विषय में <b>स्नातक</b>। परिणाम या अंकपत्र 20 जनवरी 2027 तक आ चुका हो।</p></div>
+    <div><strong>आयु</strong><p>1 जुलाई 2026 को <b>21 से 42 वर्ष</b>। यानी जन्म 2 जुलाई 1984 से 1 जुलाई 2005 के बीच हुआ हो।</p></div>
+    <div><strong>टाइपिंग</strong><p>कंप्यूटर पर हिंदी में <b>4000 की-डिप्रेशन प्रति घंटा</b>। अंग्रेज़ी टाइपिंग आती हो, तो अधिमान मिलेगा।</p></div>
+  </div>
+  <div class="box">
+    <b>एक शर्त और है।</b> ये समूह ग के पद हैं, इसलिए स्नातक होना काफ़ी नहीं है। नीचे की कोई <b>एक</b> शर्त भी पूरी होनी चाहिए:
+    <ul>
+      <li>हाईस्कूल और इंटर, दोनों उत्तराखंड के मान्यता प्राप्त संस्थान से पास किए हों।</li>
+      <li>20 जनवरी 2027 तक उत्तराखंड के किसी सेवायोजन कार्यालय में नाम दर्ज हो। पूर्व सैनिकों के लिए ज़िला सैनिक कल्याण कार्यालय का पंजीकरण भी मान्य है।</li>
+      <li>आप उत्तराखंड के स्थायी निवासी हों और रोज़गार या पढ़ाई के लिए बाहर रहते हों।</li>
+      <li>आप, आपके पति या पत्नी, या माता-पिता सेना, अर्द्धसैनिक बल या सरकारी सेवा में हों। इसकी पूरी शर्तें विज्ञापन के बिंदु 5 में हैं।</li>
+    </ul>
+  </div>
+  <div class="two">
+    <div>
+      <h3>आयु में छूट</h3>
+      <div class="co-wrap"><table class="co keep"><tbody>
+        <tr><td>उत्तराखंड के SC, ST, OBC</td><td>5 वर्ष</td></tr>
+        <tr><td>स्वतंत्रता सेनानी के आश्रित</td><td>5 वर्ष</td></tr>
+        <tr><td>दिव्यांग</td><td>10 वर्ष</td></tr>
+        <tr><td>EWS</td><td>छूट नहीं</td></tr>
+        <tr><td>पूर्व सैनिक</td><td>सेवा की अवधि घटाकर</td></tr>
+      </tbody></table></div>
+    </div>
+    <div>
+      <h3>आवेदन शुल्क</h3>
+      <div class="co-wrap"><table class="co keep"><tbody>
+        <tr><td>अनारक्षित, OBC</td><td>₹166.36</td></tr>
+        <tr><td>SC, ST, EWS</td><td>₹76.36</td></tr>
+        <tr><td>दिव्यांग</td><td>₹76.36</td></tr>
+        <tr><td>राज्य के गृहों में रहने वाले अनाथ</td><td>शुल्क नहीं</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+  <p class="small">प्रारंभिक में सफल होने पर मुख्य परीक्षा का शुल्क अलग से देना होगा। बराबरी होने पर प्रादेशिक सेना में दो वर्ष की सेवा या NCC का B या C प्रमाणपत्र अधिमान देता है।</p>
+
+  <h2 id="aavedan">आवेदन कैसे कीजिए</h2>
+  <ol class="steps">
+    <li><b>निर्देश पढ़िए</b><span><a href="https://pscuk.net.in/" rel="noopener" target="_blank">pscuk.net.in</a> पर How to Apply खोलिए, फिर Apply Now दबाइए।</span></li>
+    <li><b>पंजीकरण कीजिए</b><span>अपना मोबाइल नंबर और ई-मेल दीजिए। मोबाइल नंबर बाद में नहीं बदलता।</span></li>
+    <li><b>पढ़ाई का विवरण भरिए</b><span>लॉगिन करके हाईस्कूल, इंटर और स्नातक जोड़िए। परिणाम की सही तिथि लिखिए।</span></li>
+    <li><b>आरक्षण का दावा कीजिए</b><span>श्रेणी और उपश्रेणी इसी फ़ॉर्म में चुनिए। यहाँ छूटा, तो बाद में लाभ नहीं मिलेगा।</span></li>
+    <li><b>फ़ोटो और हस्ताक्षर डालिए</b><span>आकार फ़ॉर्म में दिए निर्देश के अनुसार रखिए।</span></li>
+    <li><b>जाँचकर जमा कीजिए</b><span>शुल्क भरिए और फ़ॉर्म का प्रिंट सँभालकर रखिए। एक से ज़्यादा फ़ॉर्म मत भरिए, सब निरस्त हो जाएँगे।</span></li>
+  </ol>
+  <details class="fq"><summary>अभिलेख सत्यापन के लिए कौन-से काग़ज़ तैयार रखें?</summary>
+    <ul>
+      <li>हाईस्कूल और इंटर के प्रमाणपत्र और अंकतालिका।</li>
+      <li>स्नातक की उपाधि और अंतिम वर्ष या सेमेस्टर की अंकतालिका।</li>
+      <li>आरक्षण का प्रमाणपत्र। OBC प्रमाणपत्र तीन वर्ष तक मान्य रहता है और EWS प्रमाणपत्र अंतिम तिथि तक वैध होना चाहिए।</li>
+      <li>स्थायी निवास प्रमाणपत्र या सेवायोजन पंजीकरण, जो आप पर लागू हो।</li>
+      <li>नौकरी में हों, तो विभाग का अनापत्ति प्रमाणपत्र।</li>
+      <li>पासपोर्ट आकार की दो नई फ़ोटो और एक फ़ोटो पहचान पत्र।</li>
+    </ul>
+    <p>अभी कोई काग़ज़ आयोग को नहीं भेजना है। तकनीकी दिक़्क़त हो, तो ukpschelpline@gmail.com पर लिखिए।</p>
+  </details>
+
+  <TgExamCta general extra="RO/ARO 2026: प्रवेश पत्र और परीक्षा की सूचना चैनल पर।" />
+
+  <h2 id="pattern">परीक्षा पैटर्न: तीन चरण, साक्षात्कार नहीं</h2>
+  <div class="st">
+    <div class="hot"><span>1</span><b>प्रारंभिक</b><em>150 प्रश्न, 150 अंक, 2 घंटे</em><p>सामान्य अध्ययन के 100 और सामान्य बुद्धि परीक्षण के 50 प्रश्न। यह मुख्य परीक्षा तक पहुँचने का चरण है।</p></div>
+    <div><span>2</span><b>मुख्य</b><em>3 पेपर, 400 अंक</em><p>हर पेपर 3 घंटे का। <b>अंतिम मेरिट इन्हीं अंकों से बनती है।</b></p></div>
+    <div><span>3</span><b>कंप्यूटर और टंकण</b><em>केवल पास होना है</em><p>कंप्यूटर में 100 में से 40 अंक और हिंदी टंकण की तय गति। अंक मेरिट में नहीं जुड़ते।</p></div>
+  </div>
+  <p>वस्तुनिष्ठ पेपर में हर गलत उत्तर पर प्रश्न का एक चौथाई अंक कटता है, इसलिए अंदाज़े से उत्तर मत दीजिए।</p>
+
+  <section class="sylh" id="syllabus">
+    <div><h2>प्रारंभिक का पूरा सिलेबस</h2><p>आयोग की 10 इकाइयाँ। उत्तराखंड और कंप्यूटर के टॉपिक के सामने हमारे अध्याय का सीधा लिंक है। पढ़ लिया, तो निशान लगाइए। निशान इसी फ़ोन या कंप्यूटर में रहते हैं।</p></div>
+    <div class="ring" id="ring"><div><b id="done">0</b><small>{allTopics.length} में से</small></div></div>
+  </section>
+  <div class="units">
+    {PRE_UNITS.map((u) => { const r = u.topics.filter((t) => t.l).length; return (
+      <details class:list={['unit', u.uk && 'uk']} id={`ikai-${u.n}`} open={u.n === 6}>
+        <summary><span class="un">{u.n}</span><span class="ut"><b>{u.name}</b><small>{r === 0 ? `${u.topics.length} टॉपिक, राष्ट्रीय विषय` : r === u.topics.length ? `${r} टॉपिक, सबके अध्याय` : `${u.topics.length} में से ${r} टॉपिक के अध्याय`}</small></span><i class="uc" data-uc></i></summary>
+        <ul>
+          {u.topics.map((t, i) => <li><label><input type="checkbox" data-k={`${u.n}-${i}`} /><span>{t.t}</span></label>{t.l ? <div class="ls">{t.l.map(([n, h]) => <a href={h}>{n}</a>)}</div> : <small class="no">राष्ट्रीय विषय, यह हमारी साइट पर नहीं है</small>}</li>)}
+        </ul>
+        {u.test && <a class="ute" href={u.test[1]}>{u.test[0]} →</a>}
+      </details>); })}
+  </div>
+
+  <h3 id="gat">भाग 2: सामान्य बुद्धि परीक्षण (50 प्रश्न, 50 अंक)</h3>
+  <div class="gat">{GAT.map((g) => <div><b>{g.t}</b><small>{g.d}</small></div>)}</div>
+  <p>अभ्यास के लिए <a href="/mock-test/uttarakhand-si-2025-paper-2/">SI 2025 के असली पेपर का भाग 2</a> दीजिए। उसमें गणित और तर्कशक्ति के हर प्रश्न का हल है।</p>
+
+  <h2 id="mains">प्रारंभिक के बाद क्या</h2>
+  <p>अभी पूरा ध्यान प्रारंभिक पर रखिए। आगे के चरणों की जानकारी यहाँ केवल संदर्भ के लिए है।</p>
+  <details class="fq"><summary>मुख्य परीक्षा के तीन पेपर</summary>
+    <ul>
+      <li><b>सामान्य अध्ययन (200 अंक, 200 वस्तुनिष्ठ प्रश्न, 3 घंटे):</b> {MAINS_GS.join(', ')}।</li>
+      <li><b>हिंदी संरचना (100 अंक, 3 घंटे):</b> गद्यांश 20, सरकारी पत्र का सार सारणी में 15, पत्राचार 45, पारिभाषिक शब्द 10 + 10।</li>
+      <li><b>निबंध (100 अंक, 3 घंटे):</b> तीन खंडों से एक-एक निबंध, हर निबंध 600 शब्द।</li>
+    </ul>
+  </details>
+  <details class="fq" id="computer"><summary>कंप्यूटर और टंकण की परीक्षा</summary>
+    <ul>
+      <li><b>कंप्यूटर (1 घंटा, 100 अंक):</b> Windows और इंटरनेट, MS Word, Access, Excel और PowerPoint से एक-एक काम। पास होने के लिए 40 अंक चाहिए।</li>
+      <li><b>हिंदी टंकण (10 मिनट):</b> सबके लिए ज़रूरी, 4000 की-डिप्रेशन प्रति घंटा।</li>
+      <li><b>अंग्रेज़ी टंकण:</b> वैकल्पिक, RO के लिए 8000 और ARO के लिए 9000 की-डिप्रेशन प्रति घंटा।</li>
+    </ul>
+  </details>
+
+  <h2 id="anka">पास होने के न्यूनतम अंक</h2>
+  <div class="co-wrap"><table class="co keep">
+    <thead><tr><th>श्रेणी</th><th>प्रारंभिक (150 में से)</th><th>मुख्य (400 में से)</th></tr></thead>
+    <tbody>{marks.map(([c, p, m]) => <tr><td>{c}</td><td><b>{num(1.5 * p)}</b> ({p}%)</td><td><b>{num(4 * m)}</b> ({m}%)</td></tr>)}</tbody>
+  </table></div>
+  <p class="small">प्रतिशत आयोग के हैं और अंक हमने उनसे निकाले हैं। यह न्यूनतम सीमा है, 2023 में अनारक्षित का प्रारंभिक कट-ऑफ़ 107.94 था।</p>
 
   <h2 id="cutoff">पिछला कट-ऑफ़ (प्रारंभिक 2023)</h2>
   <p>यह परीक्षा 17 दिसंबर 2023 को हुई थी। 137 पदों के लिए 2,285 अभ्यर्थी मुख्य परीक्षा तक पहुँचे।</p>
-  <div class="co-wrap"><table class="co keep">
-    <thead><tr><th>श्रेणी</th><th>कट-ऑफ़ (150 में से)</th></tr></thead>
-    <tbody>{cutoff.map(([c, m]) => <tr><td>{c}</td><td>{m}</td></tr>)}</tbody>
-  </table></div>
-  <p class="small">अंक दो दशमलव तक। कट-ऑफ़ का स्रोत: <a href={NEWS} rel="nofollow noopener" target="_blank">Careers360, 1 मार्च 2024</a>। ST और EWS के अंक उस रिपोर्ट में नहीं हैं।</p>
+  <ul class="bars cut">{cutoff.map(([c, m]) => <li><span>{c}</span><i style={`width:${Math.round((Number(m) / 150) * 100)}%`}></i><b>{m}</b></li>)}</ul>
+  <p class="small">पूरी पट्टी 150 अंक की है। अंक दो दशमलव तक। स्रोत: <a href={NEWS} rel="nofollow noopener" target="_blank">Careers360, 1 मार्च 2024</a>। ST और EWS के अंक उस रिपोर्ट में नहीं हैं।</p>
+
+  <h2 id="nagar">परीक्षा किन शहरों में होगी</h2>
+  <p>प्रारंभिक परीक्षा 16 शहरों में प्रस्तावित है। आवेदन में अपनी पसंद का शहर चुनिए। नाम पर टैप करके उस ज़िले का अध्याय पढ़ सकते हैं।</p>
+  <div class="ls city">{CITIES.map(([n, d]) => <a href={`/gk/districts/${d}/`}>{n}</a>)}</div>
+  <p>मुख्य परीक्षा हरिद्वार और हल्द्वानी में होगी। कंप्यूटर और टंकण की परीक्षा हरिद्वार में आयोग के परीक्षा भवन में होगी।</p>
+
+  <h2 id="abhyas">असली RO/ARO 2023 के {quiz.length} प्रश्न हल कीजिए</h2>
+  <p>ये प्रश्न 2023 की प्रारंभिक परीक्षा में आए थे। विकल्प दबाते ही उत्तर और व्याख्या दिखेगी।</p>
+  <Quiz id="ro-aro-2023" title="RO/ARO 2023 के असली प्रश्न" questions={quiz} />
 
   <h2 id="paper">RO/ARO के असली पेपर: उत्तराखंड के {total} प्रश्न</h2>
   <p>आयोग की इन {papers.length} परीक्षाओं से उत्तराखंड के प्रश्न, उत्तर कुंजी और व्याख्या के साथ।</p>
@@ -188,15 +253,14 @@ const schema = [
     {topics.map(([t, n]) => <li><a href={LINK[t]}>{t}</a><i style={`width:${Math.round((n / max) * 100)}%`}></i><b>{n}</b></li>)}
   </ul>
 
-  <h2 id="taiyari">तैयारी कहाँ से शुरू करें</h2>
-  <div class="gk">
-    <a href="/gk/"><strong>उत्तराखंड सामान्य ज्ञान</strong><small>इतिहास, भूगोल, राजव्यवस्था, संस्कृति</small><span>पढ़िए →</span></a>
-    <a href="/hindi/"><strong>सामान्य हिंदी</strong><small>मुख्य परीक्षा की हिंदी रचना की नींव</small><span>पढ़िए →</span></a>
-    <a href="/hindi/patra-lekhan/"><strong>पत्र-लेखन</strong><small>सरकारी पत्र, टिप्पण और प्रारूप</small><span>पढ़िए →</span></a>
-    <a href="/computer/"><strong>कंप्यूटर</strong><small>मूल बातें, Office और इंटरनेट</small><span>पढ़िए →</span></a>
-    <a href="/current-affairs/"><strong>करेंट अफेयर्स</strong><small>उत्तराखंड रोज़, राष्ट्रीय हर सप्ताह</small><span>पढ़िए →</span></a>
-    <a href="/mock-test/"><strong>मॉक टेस्ट</strong><small>घड़ी और व्याख्या के साथ</small><span>टेस्ट दें →</span></a>
-  </div>
+  <h2 id="yojana">30 मई तक की तैयारी</h2>
+  <p>यह हमारी सलाह है, आयोग का कार्यक्रम नहीं। करेंट अफेयर्स रोज़ पढ़िए और हर सप्ताह एक मॉक टेस्ट दीजिए।</p>
+  <ol class="plan">{plan.map(([m, t, d, l]) => <li><em>{m}</em><div><b>{t}</b><p>{d}</p><div class="ls">{l.map(([n, h]) => <a href={h}>{n}</a>)}</div></div></li>)}</ol>
+
+  <h2 id="taiyari">मॉक टेस्ट</h2>
+  <p>लोअर PCS के ये टेस्ट इकाई 5 से 10 पर हैं। RO/ARO में भी उत्तराखंड की यही इकाइयाँ हैं। हर टेस्ट में 60 प्रश्न और 48 मिनट हैं।</p>
+  <div class="ls mk">{MOCKS.map((m) => <a href={`/exams/lower-pcs-2026/mock-test-${m}/`}>मॉक टेस्ट {m}</a>)}<a href="/mock-test/">सभी मॉक टेस्ट</a></div>
+  <p>दिसंबर 2026 का लोअर PCS पेपर भी 150 प्रश्नों का था। उसमें क्या बदला, यह <a href="/exams/lower-pcs-2026-prelims-analysis/">पेपर विश्लेषण</a> में पढ़िए।</p>
 
   <BuyPdf items={['ca', 'pyq']} head="RO/ARO 2026: उत्तराखंड के असली प्रश्नों की PDF" />
 
@@ -205,6 +269,30 @@ const schema = [
 
   <div class="note">अंतिम जानकारी के लिए <a href="https://psc.uk.gov.in/" rel="noopener" target="_blank">psc.uk.gov.in</a> देखिए। सभी तिथियाँ: <a href="/exams/calendar/">परीक्षा कैलेंडर</a> · दूसरी परीक्षाएँ: <a href="/exams/uksssc-snatak-star-2026/">UKSSSC स्नातक स्तर 2026</a>, <a href="/exams/lower-pcs-2026/">लोअर PCS 2026</a>।</div>
 </Base>
+
+<script>
+  // Topic ticks: kept only in this browser. Everything still reads fine if storage is blocked.
+  const KEY = 'pp-roaro-26';
+  let done: Record<string, 1> = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch {}
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('.unit input[data-k]')];
+  const draw = () => {
+    const n = boxes.filter((b) => b.checked).length;
+    document.getElementById('done')!.textContent = String(n);
+    document.getElementById('ring')!.style.setProperty('--p', String((n / boxes.length) * 100));
+    document.querySelectorAll<HTMLElement>('.unit').forEach((u) => {
+      const all = u.querySelectorAll('input[data-k]').length, d = u.querySelectorAll('input[data-k]:checked').length;
+      u.querySelector('[data-uc]')!.textContent = d ? `${d}/${all}` : ''; u.classList.toggle('full', d === all);
+    });
+  };
+  boxes.forEach((b) => {
+    b.checked = !!done[b.dataset.k!];
+    b.addEventListener('change', () => { if (b.checked) done[b.dataset.k!] = 1; else delete done[b.dataset.k!]; try { localStorage.setItem(KEY, JSON.stringify(done)); } catch {} draw(); });
+  });
+  draw();
+  const openUnit = () => { const d = /^#(ikai-|computer)/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (d instanceof HTMLDetailsElement) d.open = true; };
+  addEventListener('hashchange', openUnit); openUnit();
+</script>
 
 <style>
   .crumbs { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
@@ -218,7 +306,7 @@ const schema = [
   .pstat small { color: #f3e8ff; font-size: .8rem; }
   .box { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: #fffbeb; border-left: 5px solid #f59e0b; }
   .co-wrap { overflow-x: auto; margin: 10px 0; }
-  .co { width: 100%; border-collapse: collapse; font-size: .93rem; }
+  .co.keep { display: table; width: 100%; border-collapse: collapse; font-size: .93rem; }
   .co th, .co td { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align: left; }
   .co th { background: #3b0764; color: #fff; }
   .gk { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 10px 0 22px; }
@@ -230,4 +318,53 @@ const schema = [
   li { margin: 6px 0; } .bars li { margin: 6px 0; }
   h2[id] { scroll-margin-top: 130px; }
   .fq { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 6px; background: var(--card); } .fq summary { cursor: pointer; font-weight: 600; } .fq p { margin: 6px 0 0; }
+  .small { font-size: .88rem; color: var(--muted); }
+  .apply { margin: 16px 0 6px; padding: 14px; border-radius: 16px; background: #faf5ff; border: 1px solid #e9d5ff; }
+  .ab { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+  .btn { display: flex; flex-direction: column; padding: 11px 15px; border-radius: 12px; background: #fff; border: 1px solid #d8b4fe; color: #581c87; font-weight: 700; text-decoration: none; }
+  .btn small { font-weight: 400; font-size: .82rem; color: var(--muted); } .btn.pri { background: #6b21a8; border-color: #6b21a8; color: #fff; } .btn.pri small { color: #f3e8ff; }
+  .cd { margin: 10px 2px 0; font-size: .95rem; } .cd b { color: #6b21a8; font-size: 1.1rem; }
+  .jump { display: flex; gap: 8px; overflow-x: auto; padding: 8px 0 10px; margin: 6px 0; scrollbar-width: thin; }
+  .jump a { flex: none; padding: 7px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: #581c87; text-decoration: none; font-size: .9rem; font-weight: 600; }
+  .tl { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; padding: 0; margin: 16px 0 24px; }
+  .tl li { position: relative; padding: 24px 14px 0 0; font-size: .92rem; line-height: 1.5; } .tl b { display: block; color: #581c87; font-size: 1rem; }
+  .tl li::before { content: ''; position: absolute; left: 0; right: 0; top: 7px; height: 3px; background: #e9d5ff; } .tl li:last-child::before { right: auto; width: 16px; }
+  .tl li::after { content: ''; position: absolute; left: 0; top: 0; width: 17px; height: 17px; border-radius: 50%; background: #fff; border: 4px solid #d8b4fe; box-sizing: border-box; }
+  .tl .ok::after { background: #7e22ce; border-color: #7e22ce; } .tl .ok::before { background: #7e22ce; } .tl .now::after { border-color: #f59e0b; } .tl .now b { color: #b45309; }
+  .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0; }
+  .posts div { display: flex; flex-direction: column; padding: 16px; border-radius: 16px; color: #fff; background: linear-gradient(150deg, #6b21a8, #2a1140); }
+  .posts b { font-size: 2.3rem; line-height: 1.1; color: #fcd34d; } .posts strong { font-size: 1.08rem; margin-top: 4px; } .posts span { color: #f3e8ff; } .posts small { margin-top: 8px; color: #e9d5ff; font-size: .85rem; }
+  .co .tot td { font-weight: 700; background: #faf5ff; }
+  .elig { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; } .elig div { padding: 14px 16px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
+  .elig strong { color: #6b21a8; } .elig p { margin: 4px 0 0; } .box ul { margin: 8px 0 0; padding-left: 20px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .two h3 { margin: 10px 0 0; } .two .co td:last-child { text-align: right; font-weight: 700; }
+  .steps { list-style: none; counter-reset: s; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .steps li { counter-increment: s; position: relative; margin: 0; padding: 12px 14px 12px 54px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
+  .steps li::before { content: counter(s); position: absolute; left: 13px; top: 13px; width: 29px; height: 29px; border-radius: 50%; display: grid; place-items: center; background: #f3e8ff; color: #6b21a8; font-weight: 800; }
+  .steps b { display: block; } .steps span { font-size: .94rem; line-height: 1.55; }
+  .st { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; } .st > div { padding: 16px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
+  .st span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #6b21a8; color: #fff; font-weight: 800; } .st > div > b { display: block; font-size: 1.15rem; margin-top: 8px; } .st em { font-style: normal; color: #6b21a8; font-weight: 700; } .st p { margin: 6px 0 0; font-size: .94rem; }
+  .st .hot { border: 2px solid #f59e0b; background: #fffbeb; } .st .hot span { background: #b45309; } .st .hot em { color: #92400e; }
+  .sylh { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 30px 0 12px; padding: 20px 22px; border-radius: 20px; color: #fff; background: radial-gradient(120% 160% at 100% 0%, #7e22ce 0%, #3b0764 55%, #14051f 100%); scroll-margin-top: 130px; }
+  .sylh h2 { margin: 0; color: #fff; border: 0; } .sylh p { margin: 6px 0 0; color: #f3e8ff; max-width: 560px; }
+  .ring { --p: 0; flex: none; width: 104px; height: 104px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(#fcd34d calc(var(--p) * 1%), rgba(255, 255, 255, .2) 0); } .ring > div { width: 82px; height: 82px; border-radius: 50%; background: #2a1140; display: grid; place-content: center; text-align: center; } .ring b { font-size: 1.6rem; line-height: 1; color: #fcd34d; } .ring small { font-size: .78rem; margin-top: 3px; }
+  .unit { margin: 0 0 10px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); scroll-margin-top: 130px; }
+  .unit summary { display: flex; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; list-style: none; } .unit summary::-webkit-details-marker { display: none; }
+  .unit summary::after { content: ''; flex: none; width: 9px; height: 9px; border-right: 2.5px solid #7e22ce; border-bottom: 2.5px solid #7e22ce; transform: rotate(45deg); margin: 0 6px 4px 0; } .unit[open] summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+  .un { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 1.1rem; background: #f5f5f4; color: #57534e; } .uk .un { background: #6b21a8; color: #fff; } .full .un { background: #15803d; color: #fff; }
+  .ut { flex: 1; min-width: 0; } .ut b { display: block; font-size: 1.06rem; line-height: 1.35; } .ut small { color: var(--muted); font-size: .86rem; } .uc { font-style: normal; font-weight: 700; color: #15803d; font-size: .88rem; }
+  .unit ul { list-style: none; margin: 0; padding: 0 14px; } .unit li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 6px 16px; align-items: center; margin: 0; padding: 10px 0; border-top: 1px solid var(--line); }
+  .unit label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; line-height: 1.5; } .unit input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: #15803d; } .unit input:checked + span { color: var(--muted); }
+  .ls { display: flex; flex-wrap: wrap; gap: 6px; } .ls a { padding: 5px 12px; border-radius: 99px; background: #f3e8ff; color: #581c87; text-decoration: none; font-weight: 600; font-size: .88rem; line-height: 1.5; } .ls a:hover { background: #6b21a8; color: #fff; }
+  .no { color: var(--muted); font-size: .86rem; } .ute { display: block; margin: 4px 14px 14px; padding: 10px 14px; border-radius: 12px; background: #fef3c7; color: #78350f; font-weight: 700; text-decoration: none; }
+  .gat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; } .gat div { padding: 10px 14px; border-radius: 12px; background: #faf5ff; } .gat b { display: block; color: #581c87; } .gat small { color: var(--muted); font-size: .88rem; }
+  .plan { list-style: none; padding: 0; } .plan li { display: flex; gap: 14px; margin: 0 0 10px; padding: 12px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); } .plan em { flex: none; width: 72px; font-style: normal; font-weight: 800; color: #b45309; } .plan p { margin: 2px 0 8px; font-size: .95rem; }
+  .mk a { background: #6b21a8; color: #fff; } .cut li { grid-template-columns: 120px 1fr 60px !important; }
+  @media (max-width: 760px) {
+    .posts, .elig, .st, .two, .steps { grid-template-columns: 1fr; } .gat { grid-template-columns: 1fr 1fr; } .two { gap: 8px; }
+    .tl { grid-template-columns: 1fr; } .tl li { padding: 0 0 16px 32px; } .tl li::before { left: 7px; right: auto; top: 8px; bottom: -8px; width: 3px; height: auto; } .tl li:last-child::before { display: none; } .tl li::after { top: 4px; }
+    .unit li { grid-template-columns: 1fr; } .unit li .ls, .unit li .no { padding-left: 30px; }
+    .posts div { display: grid; grid-template-columns: 62px 1fr; column-gap: 10px; } .posts b { grid-row: 1 / 4; align-self: center; } .posts strong { margin: 0; } .posts small { margin-top: 2px; }
+    .sylh { padding: 16px; } .ring { width: 86px; height: 86px; } .ring > div { width: 68px; height: 68px; } .ring b { font-size: 1.3rem; }
+  }
 </style>
