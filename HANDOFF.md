@@ -755,3 +755,4 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - 2027-01-01: two UKPSC RO adverts compared on the RO/ARO page (#nirvachan). channel-scheduled.mjs can now send a photo (`photo`: repo path).
 
 - 2027-01-01: `/computer/cyber-security/` expanded (same URL): 7 fraud patterns (#thagi), what to do after a fraud (#golden), BNS sections (#bns), I4C platforms, Uttarakhand (#uttarakhand: S4C, Hotspot 2.0, ITDA attack), IT/media/space (#prodyogiki), quiz 22. Website count in the 2024 attack differs by source (186 to 192), so the page says "180 से ज़्यादा". Update S4C once the government order is out.
+- 2027-01-01: home page: open applications lead the exam chips (gold, automatic from exam-dates.json) and have their own list under नई सूचनाएँ; form-correction dates show after closing; quiz counts are computed, not chapters x 15. New form with its own page: add it to `OWN` and `allPaths` in index.astro.
