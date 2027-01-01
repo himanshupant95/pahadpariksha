@@ -772,4 +772,4 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Made deeper (new sections, 5 more quiz questions each): legislative-assembly, urban-local-bodies, judiciary, elections-parties, panchayati-raj, special-laws.
 - Mains-style block removed from `ChapterEnd.astro` (28 chapters). The `analytical` prop is ignored.
 - Next, thinnest first: gk pariyojanayen, gk van-report, districts champawat and bageshwar, pratham-sansthan-niti, population-settlement.
-- Watch: Freedom of Religion (Amendment) Bill 2025 was returned in Dec 2025, later status not confirmed. Dehradun and Clement Town cantonment merger, final notification not confirmed.
+- Checked 1 Jan 2027: Freedom of Religion (Amendment) Bill 2025 returned Dec 2025 and absent from the March and October 2026 bill lists (April session had no legislative work), so the 2022 punishment stands. Dehradun and Clement Town cantonments not merged, boards still issuing bye-laws in Aug and Oct 2026. Recheck both after the next Vidhan Sabha session.
