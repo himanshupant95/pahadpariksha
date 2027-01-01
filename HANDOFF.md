@@ -748,3 +748,5 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - UKSSSC homepage (Firecrawl): every PDF listed is already in notices.json.
 - UKPSC: two adverts of 31 Dec added (RO/ARO 2026, 74 posts, A-1/E-3/DR(RO/ARO)/2026; State Election Commission RO), both close 20 Jan 2027. RO/ARO page rewritten from the advert (PDF readable by Firecrawl). The SEC advert PDF was not read, only the dates from the recruitment table.
 - Fixed: calendar.ts labelled every recruitments.json entry as UKSSSC; it now uses `source`.
+
+- 2027-01-01: RO/ARO syllabus page /exams/ukpsc-ro-aro-2026/syllabus/ added from advert 818758625.pdf. Marks split of Hindi paper Q3 (correspondence) is unreadable in extraction, so not shown.
