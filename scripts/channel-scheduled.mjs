@@ -1,5 +1,5 @@
 // One message to the Telegram channel at an exact time. Usage: node scripts/channel-scheduled.mjs wait|post <file.json>
-// {at, until, text(HTML), delete?: message_id removed after the new message is sent}. `wait` sleeps at most 5 h (a GitHub job may run 6 h), `post` waits for the time and sends once.
+// {at, until, text(HTML), photo?: repo path of a JPG sent with the text as its caption (max 1024 characters), delete?: message_id removed after the new message is sent}. `wait` sleeps at most 5 h (a GitHub job may run 6 h), `post` waits for the time and sends once.
 import { readFile } from 'node:fs/promises';
 const [mode, file] = process.argv.slice(2);
 const m = JSON.parse(await readFile(file, 'utf8'));
@@ -13,7 +13,14 @@ if (mode === 'wait') process.exit(0);
 if (Date.now() > until) { console.log('Too late, not posting.'); process.exit(0); }
 for (let i = 0; ; i++) {
   try {
-    const r = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
+    const api = `https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/`;
+    let r;
+    if (m.photo) {
+      const f = new FormData();
+      f.set('chat_id', process.env.TELEGRAM_CHANNEL); f.set('caption', m.text); f.set('parse_mode', 'HTML');
+      f.set('photo', new Blob([await readFile(m.photo)], { type: 'image/jpeg' }), 'photo.jpg');
+      r = await fetch(api + 'sendPhoto', { method: 'POST', body: f, signal: AbortSignal.timeout(60000) });
+    } else r = await fetch(api + 'sendMessage', {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(30000),
       body: JSON.stringify({ chat_id: process.env.TELEGRAM_CHANNEL, text: m.text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } }),
     });

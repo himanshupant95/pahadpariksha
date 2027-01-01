@@ -6,7 +6,7 @@ import BuyPdf from '../../components/BuyPdf.astro';
 import Quiz from '../../components/Quiz.astro';
 import { UKPSC_CAL_URL } from '../../data/exams';
 import { phase, today } from '../../lib/phase';
-import { PRE_UNITS, GAT, MAINS_GS, POSTS, CITIES } from '../../data/ro-aro-2026';
+import { PRE_UNITS, GAT, MAINS_GS, SEC_UNITS, POSTS, CITIES } from '../../data/ro-aro-2026';
 import { PAPERS } from '../../data/pyq';
 
 // Exam date: UKPSC calendar, letter 128/2026-27 (tentative). Posts, dates, eligibility, fee, pattern: advertisement A-1/E-3/DR(RO/ARO)/2026 of 31 Dec 2026.
@@ -88,8 +88,35 @@ const schema = [
   </section>
 
   <nav class="jump" aria-label="इस पेज पर">
-    <a href="#pad">पद</a><a href="#yogyata">योग्यता</a><a href="#aavedan">आवेदन</a><a href="#pattern">पैटर्न</a><a href="#syllabus">प्रारंभिक सिलेबस</a><a href="#cutoff">कट-ऑफ़</a><a href="#paper">असली पेपर</a><a href="#yojana">तैयारी</a><a href="#faq">सवाल-जवाब</a>
+    <a href="#nirvachan">दो विज्ञापन</a><a href="#pad">पद</a><a href="#yogyata">योग्यता</a><a href="#aavedan">आवेदन</a><a href="#pattern">पैटर्न</a><a href="#syllabus">प्रारंभिक सिलेबस</a><a href="#cutoff">कट-ऑफ़</a><a href="#paper">असली पेपर</a><a href="#yojana">तैयारी</a><a href="#faq">सवाल-जवाब</a>
   </nav>
+
+  <section class="alt" id="nirvachan">
+    <b>UKPSC ने समीक्षा अधिकारी के दो विज्ञापन निकाले हैं</b>
+    <p>दोनों 31 दिसंबर 2026 को आए और दोनों की अंतिम तिथि 20 जनवरी 2027 है। दोनों के फ़ॉर्म अलग हैं। यह पेज पहले विज्ञापन का है।</p>
+    <div class="co-wrap"><table class="co keep">
+      <thead><tr><th></th><th>RO/ARO परीक्षा</th><th>राज्य निर्वाचन आयोग RO</th></tr></thead>
+      <tbody>
+        <tr><td>पद</td><td><b>74</b></td><td><b>2</b> (अनारक्षित 1, SC 1)</td></tr>
+        <tr><td>वेतन</td><td>RO लेवल 8, ARO लेवल 7</td><td>लेवल 7 (₹44,900 से 1,42,400)</td></tr>
+        <tr><td>योग्यता</td><td>स्नातक और हिंदी टंकण</td><td>स्नातक</td></tr>
+        <tr><td>आयु</td><td>21 से 42 वर्ष</td><td>21 से 42 वर्ष</td></tr>
+        <tr><td>प्रारंभिक</td><td>150 प्रश्न, 2 घंटे</td><td>150 प्रश्न, 2 घंटे</td></tr>
+        <tr><td>प्रारंभिक के शहर</td><td>16 शहर</td><td>हरिद्वार और हल्द्वानी</td></tr>
+        <tr><td>विज्ञापन</td><td><a href={ADVT} rel="noopener" target="_blank">A-1/E-3, PDF</a></td><td><a href="https://psc.uk.gov.in/public/uploads/recruitment/1786245650.pdf" rel="noopener" target="_blank">A-2/E-3, PDF</a></td></tr>
+      </tbody>
+    </table></div>
+    <h3>क्या दोनों का सिलेबस एक जैसा है?</h3>
+    <p>नहीं, पर उत्तराखंड का बड़ा हिस्सा दोनों में है। RO/ARO में 10 इकाइयाँ हैं और सामान्य बुद्धि के 50 प्रश्न अलग से तय हैं। निर्वाचन आयोग के पेपर में 9 इकाइयाँ हैं और किस इकाई से कितने प्रश्न आएँगे, यह विज्ञापन में नहीं लिखा है।</p>
+    <details class="fq"><summary>निर्वाचन आयोग RO: प्रारंभिक की 9 इकाइयाँ</summary>
+      <ol class="sec9">{SEC_UNITS.map((u) => <li><span>{u.t}</span>{u.l ? <div class="ls">{u.l.map(([n, h]) => <a href={h}>{n}</a>)}</div> : <small class="no">राष्ट्रीय विषय, यह हमारी साइट पर नहीं है</small>}</li>)}</ol>
+    </details>
+    <ul>
+      <li><b>केवल RO/ARO में अलग इकाई:</b> उत्तराखंड का प्रशासन और भूमि व्यवस्था, आर्थिक और प्राकृतिक संसाधन, राज्य का बजट।</li>
+      <li><b>केवल निर्वाचन आयोग RO में:</b> साइबर अपराध और प्रौद्योगिकी, नगरीकरण, आज़ादी के बाद की राजनीति, पड़ोसी राज्यों और देशों से संबंध।</li>
+    </ul>
+    <p class="small">निर्वाचन आयोग RO का पिछला असली पेपर: <a href="/pyq/sec-ro-2024-pre/">प्रारंभिक 2024 के उत्तराखंड प्रश्न</a>।</p>
+  </section>
 
   <h2 id="tithi">ज़रूरी तिथियाँ</h2>
   <ol class="tl">
@@ -324,6 +351,8 @@ const schema = [
   .btn { display: flex; flex-direction: column; padding: 11px 15px; border-radius: 12px; background: #fff; border: 1px solid #d8b4fe; color: #581c87; font-weight: 700; text-decoration: none; }
   .btn small { font-weight: 400; font-size: .82rem; color: var(--muted); } .btn.pri { background: #6b21a8; border-color: #6b21a8; color: #fff; } .btn.pri small { color: #f3e8ff; }
   .cd { margin: 10px 2px 0; font-size: .95rem; } .cd b { color: #6b21a8; font-size: 1.1rem; }
+  .alt { margin: 12px 0; padding: 14px 16px 10px; border-radius: 16px; background: #fffbeb; border: 1px solid #fcd34d; } .alt > b { font-size: 1.1rem; color: #78350f; } .alt p { margin: 4px 0 0; }
+  .alt h3 { margin: 14px 0 0; } .alt ul { margin: 8px 0; padding-left: 20px; } .sec9 { margin: 8px 0 0; padding-left: 22px; } .sec9 li { margin: 0 0 10px; } .sec9 .ls { margin-top: 5px; } .sec9 .no { display: block; }
   .jump { display: flex; gap: 8px; overflow-x: auto; padding: 8px 0 10px; margin: 6px 0; scrollbar-width: thin; }
   .jump a { flex: none; padding: 7px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: #581c87; text-decoration: none; font-size: .9rem; font-weight: 600; }
   .tl { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; padding: 0; margin: 16px 0 24px; }
