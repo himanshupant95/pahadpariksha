@@ -1,34 +1,5 @@
 {
  "reviewed": [
-  "775e9a8f4856",
-  "5a9f895d5b79",
-  "5dd6168ee537",
-  "08ad1c46566f",
-  "478852a0e6bb",
-  "2e6448be1fe4",
-  "ba440c55d45d",
-  "de7be335738f",
-  "46121afcf034",
-  "dd8e78bac94c",
-  "09327f99b6ea",
-  "fe75e2e5d4ee",
-  "46505dbd186a",
-  "c9edc564b883",
-  "0a29863ab042",
-  "209c09c1aca9",
-  "fc399ca5a6a5",
-  "d39dbd26649a",
-  "52542ed17d35",
-  "319fa0011313",
-  "a80590f55994",
-  "545dd6cb663b",
-  "efd9b9a96ad8",
-  "8e1aa6c2f638",
-  "36c0a6ba099b",
-  "2af9a406709f",
-  "0f86f2e62a3c",
-  "195e0b67d2ea",
-  "5e9caae8b8c5",
   "a29885e7f443",
   "322feee8f5a3",
   "c79800405ba5",
@@ -83,11 +54,6 @@
   "5136bddcd0ac",
   "5e1555c3eaa4",
   "42130f80a158",
-  "718c97d19d0c",
-  "745e514b4e7d",
-  "8bc23e9318f9",
-  "3d7dd26d3b45",
-  "1ba1a13e5ab2",
   "eaea9090e18a",
   "12bea6b440ec",
   "4fbb11cd54bd",
@@ -2389,9 +2355,283 @@
   "20536cec7b02",
   "7a88490ab97e",
   "620099d0b406",
-  "c579acde250a"
+  "c579acde250a",
+  "760fdc6f11c1",
+  "7dcbc565cc61",
+  "d1a4f33a0aeb",
+  "29cd3423be48",
+  "7ff16fe9784c",
+  "680e863fc7d5",
+  "d50133768bae",
+  "3060b50dd96f",
+  "0e2b9f935256",
+  "4194403aa541",
+  "d9be74820196",
+  "1ba1061e3935",
+  "01386decc21b",
+  "16e11f1a634d",
+  "c2c5cc03c935",
+  "15d1cac2ee71",
+  "0806d538caa9",
+  "ae0841fd13d3",
+  "50c8866dcc17",
+  "37838ce493b1",
+  "bf6fa2cf560d",
+  "b0d711eb3653",
+  "1caaee04a669",
+  "b5dd5e7ad339",
+  "0c7d407a74dc",
+  "55e7f6c113f5",
+  "478c77ce27e9",
+  "5f3c044265d4",
+  "7469e0305876",
+  "c4d5cf3d594a",
+  "02bea96ac848",
+  "7922f30bac7b",
+  "525966330ed1",
+  "b1eb17d50d78",
+  "e39e573a38b6",
+  "40c78e13486f",
+  "8c6b4d07884c",
+  "1aeea58408db"
  ],
  "points": [
+  {
+   "id": "d4403ac323",
+   "date": "2027-01-01",
+   "fact": "मुख्यमंत्री नमन योजना उत्तराखंड में महिलाओं के स्वरोजगार के लिए नई योजना के रूप में घोषित की गई।",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "मुख्यमंत्री नमन योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "उत्तराखंड राज्य युवा महोत्सव-2026 का भव्य समापन : सीएम धामी बोले – युवा शक्ति से बनेगा विकसित उत्तराखंड; ‘नशामुक्त उत्तराखंड’ अभियान और ‘सीएम नमन’ योजना का भी बड़ा ऐलान",
+     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORU1heUt0RnRYaFlHQWhKa3IyeUF6S0o3UUpkTU9OamQzVEg2TWF6X0RhWFZUY3dfN1psekJ0RVR0TUt6R2lBdEZ4M1YzMkxtUVdtYWF3QTI3NkRRTFBFd1pQSTloazIzQ2tWZ3RfT0RYU3hwWGNIUGwtRkM3aE4tc1A3WUJOR1h3OG9qTGdBMTJuWlVuSW1ZOURnTWlQZXJUcjNtOEZLbEVHdVV6eHJFYkFQNXB0RnQ3NUY0cXJrTVlWdlVxaXVPQjRfT1I0a0NDRkFsUmZRS3BhTE1XZkFBaWlaTkN1cnVSSThtMFNGQV9zNlp6OTFwdFVrSVlzeDNETzlpVTNaWHUwNE5ESjNqeS1lVDhYdGRiNFFWWFVpaW5hZENMZE14bUp6TmZFdFJJanhtVjFrUWZ5dkFlSm04aWVXd3FNdHg5WFE?oc=5",
+     "source": "liveskgnews"
+    },
+    {
+     "title": "उत्तराखंड में महिलाओं के लिए नई स्वरोजगार योजना की घोषणा, सीएम नमन के नाम से शुरू होगी योजना",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xQlJ2UjRmTkFWNFUzWFBNYjdQY1JrNXhZa0VqVG1iQ2xtWnRnT2dITmI4OFFfbGJsU3RoQk04ZWlrbXItWXNScW9BX1hYVXZNVkp5aGFZc09pVS1BOWc?oc=5",
+     "source": "AIMA Media"
+    }
+   ],
+   "added": "2027-01-01T18:37:45.708Z",
+   "details": [
+    {
+     "k": "लक्ष्य समूह",
+     "v": "स्वरोजगार चाहने वाली महिलाएँ"
+    },
+    {
+     "k": "घोषणा करने वाला",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "मुख्यमंत्री पद ग्रहण",
+     "v": "धामी ने जुलाई 2021 में मुख्यमंत्री पद संभाला",
+     "t": "g"
+    },
+    {
+     "k": "राजनीतिक दल",
+     "v": "धामी भारतीय जनता पार्टी के सदस्य हैं",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड के मुख्यमंत्री पुष्कर सिंह धामी ने महिलाओं के स्वरोजगार को बढ़ावा देने हेतु ‘सीएम नमन योजना’ की घोषणा की।",
+   "quiz": {
+    "q": "उत्तराखंड में महिलाओं के स्वरोजगार के लिए घोषित नई योजना का नाम क्या है?",
+    "a": "सीएम नमन योजना"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "5cb2947090",
+   "date": "2027-01-01",
+   "fact": "धामी सरकार ने नंदा गौरा योजना के तहत सड़क और पेयजल कार्यों के लिए ₹394.22 करोड़ की मंजूरी दी।",
+   "cat": "योजना/नीति",
+   "imp": 2,
+   "tag": "नंदा गौरा योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "नंदा गौरा योजना से सड़क और पेयजल तक, धामी सरकार ने विकास कार्यों के लिए मंजूर किए ₹394.22 करोड़ | News...",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjlsUUdiaGlJeEFqOG41aTllbkpjYzRWbkJXeTBkeUk0OVp6al9peW1YU3NXSmljTWRmUzI0UVc0RWJqV29zSjMwTzcyN0R4bm1vUC1Db19iN1UxX2JLdllUdWhqd3JKaDBNRGRLWE1XSktpQUowSFMwb2dqeU1oaHlQSERkQ1NiR3pOQ1dfa1RpZ1h6MFZFdU41ZmE3cUlnT2pV0gGoAUFVX3lxTFB2UTVSTFE0UU5YNjUtdENkTFBWM0dqbTJxOG9UaTJiM01yLUhDVWU4TjFqN1lwZkI1SXRWdnNPVlpxazA1T0NTT3V2UXR0QjViSkJRaDdkYVFidEdmOW8wT18tU1hZZ1VaLXNmeE5PNWRYUHJ1ZTRKeG1wa3hkNXA5WGw1NS1ORm1Kdy1kbXF2M01qWG85djgzVlpfVWNWSkdwdXF4bUNUNg?oc=5",
+     "source": "Newstrack"
+    }
+   ],
+   "added": "2027-01-01T18:37:45.708Z",
+   "details": [
+    {
+     "k": "मुख्य क्षेत्र",
+     "v": "भिकियासैंण सहित सभी क्षेत्रों में कार्य"
+    },
+    {
+     "k": "जिम्मेदार विभाग",
+     "v": "उत्तराखंड में सार्वजनिक कार्य विभाग सड़क कार्यों के लिए जिम्मेदार है",
+     "t": "g"
+    },
+    {
+     "k": "जल विभाग",
+     "v": "जल आपूर्ति विभाग राज्य में पेयजल परियोजनाओं का प्रबंधन करता है",
+     "t": "g"
+    }
+   ],
+   "sum": "धामी सरकार ने नंदा गौरा योजना के तहत सड़क निर्माण और पेयजल सुविधाओं के लिए 394.22 करोड़ रुपये की मंजूरी दी।",
+   "quiz": {
+    "q": "नंदा गौरा योजना के तहत सड़क और पेयजल कार्यों के लिए कितनी राशि मंजूर की गई?",
+    "a": "394.22 करोड़ रुपये"
+   },
+   "depth": "headlines"
+  },
+  {
+   "id": "dbcb0b10a7",
+   "date": "2027-01-01",
+   "fact": "उत्तराखंड में मेडिकल कॉलेजों में फैकल्टी की नियुक्ति अब राज्य स्तर पर की जाएगी, स्थानीय साक्षात्कार नहीं होंगे।",
+   "cat": "प्रशासन",
+   "imp": 2,
+   "tag": "मेडिकल कॉलेज नियुक्ति",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pithoragarh News: अब मेडिकल कॉलेजों में फैकल्टी की तैनाती के लिए नहीं होंगे साक्षात्कार, शासन स्तर पर होगी नियुक्ति",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/there-will-no-longer-be-interviews-for-faculty-appointments-in-medical-colleges-recruitment-will-be-handled-at-the-government-level-pithoragarh-news-c-230-1-alm1001-150395-2027-01-01",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2027-01-01T18:37:45.708Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "पिथौरागढ़ मेडिकल कॉलेज"
+    },
+    {
+     "k": "खाली पद",
+     "v": "57 फैकल्टी पद अभी भी रिक्त"
+    },
+    {
+     "k": "विद्यार्थी संख्या",
+     "v": "वर्तमान में 50 छात्रों को 33% फैकल्टी पढ़ा रही है"
+    },
+    {
+     "k": "निर्देशालय",
+     "v": "मेडिकल शिक्षा निदेशालय उत्तराखंड स्वास्थ्य एवं परिवार कल्याण विभाग के अंतर्गत कार्य करता है",
+     "t": "g"
+    }
+   ],
+   "sum": "उत्तराखंड में अब मेडिकल कॉलेजों की फैकल्टी की नियुक्ति केवल राज्य निदेशालय स्तर पर होगी, स्थानीय साक्षात्कार बंद कर दिए गए हैं।",
+   "quiz": {
+    "q": "पिथौरागढ़ मेडिकल कॉलेज में कितने फैकल्टी पद खाली हैं",
+    "a": "57"
+   },
+   "depth": "article"
+  },
+  {
+   "id": "a61801e059",
+   "date": "2027-01-01",
+   "fact": "लोहाघाट में सरयू लिफ्ट पेयजल योजना के लिए पावर हाउस का निर्माण कार्य शुरू हुआ।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "सरयू लिफ्ट जल योजना",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pithoragarh News: लोहाघाट की सरयू लिफ्ट पेयजल योजना के लिए पावर हाउस का निर्माण कार्य शुरू",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/construction-work-on-the-power-house-for-the-saryu-lift-drinking-water-scheme-in-lohaghat-has-begun-pithoragarh-news-c-229-1-shld1019-148616-2027-01-01",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2027-01-01T18:37:45.708Z",
+   "details": [
+    {
+     "k": "स्थान",
+     "v": "लोहाघाट, चम्पावत जिला"
+    },
+    {
+     "k": "देखरेख अवधि",
+     "v": "ठेकेदार कार्य पूरा होने के पाँच साल तक देखरेख करेगा"
+    }
+   ],
+   "depth": "article"
+  },
+  {
+   "id": "497bd4539d",
+   "date": "2027-01-01",
+   "fact": "स्वच्छ भारत मिशन के तहत पंछायत को पाँच ई‑रिक्शा और पाँच सफाई ठेले प्रदान किए गए।",
+   "cat": "परियोजना/अवसंरचना",
+   "imp": 2,
+   "tag": "ई‑रिक्शा स्वच्छ भारत",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "Pithoragarh News: स्वच्छ भारत मिशन में पालिका को मिले ई रिक्शा और ठेले",
+     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/municipal-body-receives-e-rickshaws-and-carts-under-the-swachh-bharat-mission-pithoragarh-news-c-229-1-shld1007-148611-2027-01-01",
+     "source": "Amar Ujala"
+    }
+   ],
+   "added": "2027-01-01T18:37:45.708Z",
+   "details": [
+    {
+     "k": "प्रदान करने वाला",
+     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
+    },
+    {
+     "k": "स्थल",
+     "v": "टनकपुर, चंपावत"
+    },
+    {
+     "k": "उद्देश्य",
+     "v": "कूड़ा एकत्रण व निस्तारण में सुविधा"
+    },
+    {
+     "k": "आरम्भ वर्ष",
+     "v": "2014",
+     "t": "g"
+    }
+   ],
+   "depth": "article"
+  },
+  {
+   "id": "97d169257d",
+   "date": "2027-01-01",
+   "fact": "टिहरी की बेटियों ने राष्ट्रीय ताइक्वांडो चैंपियनशिप में पदक जीतकर उत्तराखंड का नाम रोशन किया।",
+   "cat": "खेल",
+   "imp": 2,
+   "tag": "ताइक्वांडो राष्ट्रीय पदक",
+   "model": "cf/@cf/openai/gpt-oss-120b",
+   "refs": [
+    {
+     "title": "टिहरी की बेटियों ने राष्ट्रीय ताइक्वांडो चैंपियनशिप में जीते पदक, गुजरात में रोशन किया उत्तराखंड का नाम",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWlOajk5UXF5RWJtNGstRG5ZSjBhWHhBSzI0NFdMMjA5LTdueVl4TTNDMjVxUEYzZkVsSWtSeU8yaFVGXzVGelBJdFg0ZlE3SklKajh2MXFiM25KUG9GeUpEbHpkQVFJZGFneXlhX3loSlVaRXlnZzh0UWVKMEl0aEdxWDFOTWtpLUVNZHR6RnRVV3Fsb1NCUU8ydk9KZkY0bWtxMWhxSFBubEEyRnZCc2VFcmNHMFpwNUpwOQ?oc=5",
+     "source": "Jagran"
+    }
+   ],
+   "added": "2027-01-01T18:37:45.708Z",
+   "details": [
+    {
+     "k": "खिलाड़ी‑रजत",
+     "v": "अनुष्का ने रजत पदक जीता"
+    },
+    {
+     "k": "खिलाड़ी‑कांस्य",
+     "v": "शालिनी ने कांस्य पदक जीता"
+    },
+    {
+     "k": "स्थल",
+     "v": "अहमदाबाद, गुजरात में चैंपियनशिप आयोजित हुई"
+    },
+    {
+     "k": "जिला",
+     "v": "टिहरी उत्तराखंड के देहरादून जिले में स्थित है",
+     "t": "g"
+    }
+   ],
+   "sum": "टिहरी के दो खिलाड़ी अनुष्का और शालिनी ने अहमदाबाद में आयोजित राष्ट्रीय ताइक्वांडो चैंपियनशिप में क्रमशः रजत और कांस्य पदक जीते, जिससे उत्तराखंड का मान बढ़ा।",
+   "quiz": {
+    "q": "टिहरी की कौन‑सी दो खिलाड़ी ने राष्ट्रीय ताइक्वांडो चैंपियनशिप में पदक जीते?",
+    "a": "अनुष्का और शालिनी"
+   },
+   "depth": "headlines"
+  },
   {
    "id": "fafa034f56",
    "date": "2026-12-31",
@@ -21194,5 +21434,5 @@
    "depth": "article"
   }
  ],
- "updated": "2027-01-01T03:52:31.269Z"
+ "updated": "2027-01-01T18:39:30.619Z"
 }
