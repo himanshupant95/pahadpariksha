@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:K;src:url(Khand-Bold.ttf)}@font-face{font-family:M;font-weight:400;src:url(Mukta-Regular.ttf)}@font-face{font-family:M;font-weight:600;src:url(Mukta-SemiBold.ttf)}
+*{margin:0;box-sizing:border-box}body{overflow:hidden;background:#0a1620;font-family:M;color:#fff;position:relative}
+body.reel{width:1080px;height:1920px}body.pin{width:1000px;height:1500px}
+svg{position:absolute;inset:0}.s{position:absolute;left:90px;right:90px;opacity:0;text-align:center;text-shadow:0 3px 26px rgba(4,12,18,.75)}
+.reel .s{top:360px}.d{font-family:K;color:#f4c463;font-size:62px;line-height:1.15;margin-bottom:26px}
+.t{font-size:66px;line-height:1.42;font-weight:600}.n{font-family:K;font-size:124px;line-height:1.16;color:#fff}.m{font-size:44px;line-height:1.5;color:#f0e6d2;margin-top:28px}
+.b{position:absolute;left:0;right:0;text-align:center;font-size:32px;color:#e9dfca;opacity:.85}.reel .b{top:215px}
+</style><body><script>
+const pin=location.hash=='#pin',W=pin?1000:1080,H=pin?1500:1920;document.body.className=pin?'pin':'reel';
+const SC=[[0,4.2,'<div class=d>जनवरी 1948, टिहरी</div><div class=t>देश आज़ाद हो चुका था।<br>टिहरी नहीं।</div>'],
+[4.2,8.2,'<div class=t>यहाँ अब भी<br>राजा का राज था।<br>लोग अपना हक़ माँग रहे थे।</div>'],
+[8.2,13,'<div class=d>10 जनवरी, कीर्तिनगर</div><div class=t>रियासत के अफ़सरों ने हार मानी।<br>लोगों ने अपनी<br>आज़ाद पंचायत बनाई।</div>'],
+[13,16.2,'<div class=d>11 जनवरी</div><div class=t>राजा की टुकड़ी आई।<br>गोली चली।</div>'],
+[16.2,21,'<div class=n>नागेंद्र सकलानी<br>मोलू भरदारी</div><div class=m>शहीद हो गए।</div>'],
+[21,25.4,'<div class=t>लोग रुके नहीं।<br>दोनों की अर्थियाँ उठाईं<br>और टिहरी की ओर चल पड़े।</div>'],
+[25.4,30.2,'<div class=d>14 जनवरी 1948</div><div class=t>टिहरी में भी<br>रियासत ने समर्पण कर दिया।</div><div class=m>1 अगस्त 1949 को टिहरी भारत में मिल गया।</div>'],
+[30.2,35,'<div class=n>नागेंद्र सकलानी<br>मोलू भरदारी</div><div class=m>बलिदान दिवस, 11 जनवरी<br>नमन</div>']];
+const D=35,y=k=>H*k;
+const ridge=(b,a,s,f)=>{let p=`M0 ${H}L0 ${b}`;for(let x=0;x<=W+12;x+=12)p+=`L${x} ${(b-a*(.55*Math.abs(Math.sin(x/s+f))+.3*Math.abs(Math.sin(x/(s*.43)+f*2))+.08*Math.sin(x/17+f))).toFixed(1)}`;return p+`L${W} ${H}Z`};
+const flame=(id,x,Y,k)=>`<g id=${id} transform="translate(${x} ${Y}) scale(${k})" opacity=0><circle r=150 cy=-40 fill="url(#g)"/><path d="M0 -112C26 -66 36 -44 30 -16C24 10 -24 10 -30 -16C-36 -44 -18 -62 0 -112Z" fill="#ffb02e"/><path d="M0 -66C13 -42 17 -30 14 -13C10 4 -10 4 -14 -13C-17 -30 -9 -42 0 -66Z" fill="#fff3c4"/><path d="M-58 2Q0 52 58 2Q40 50 0 52Q-40 50 -58 2Z" fill="#a6502a"/></g>`;
+let ppl='';for(let i=0;i<22;i++){const x=i*58,h=78+((i*37)%17),t=i%4==1;ppl+=`<g transform="translate(${x} ${(i*13)%9})"><circle cy=${-h} r=12 /><path d="M-17 54L-13 ${-h+28}Q0 ${-h+10} 13 ${-h+28}L17 54Z"/>${t?`<path d="M12 ${-h+34}L28 ${-h-26}" stroke="#0a1218" stroke-width=5 /><circle cx=29 cy=${-h-36} r=26 fill="url(#g)"/><path d="M29 ${-h-56}q11 16 0 26q-11 -10 0 -26" fill="#ffb02e"/>`:''}</g>`}
+document.body.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id=n x2=0 y2=1><stop stop-color="#07131d"/><stop offset=.62 stop-color="#16303f"/><stop offset=1 stop-color="#1d3c48"/></linearGradient><linearGradient id=w x2=0 y2=1><stop stop-color="#1d3550"/><stop offset=.38 stop-color="#8a5560"/><stop offset=.6 stop-color="#e59a52"/><stop offset=.72 stop-color="#f6cf86"/></linearGradient><radialGradient id=g><stop stop-color="#ffc65a" stop-opacity=.62 /><stop offset=1 stop-color="#ffb02e" stop-opacity=0 /></radialGradient></defs>
+<rect width=${W} height=${H} fill="url(#n)"/><g id=st>${Array.from({length:70},(_,i)=>`<circle cx=${(i*397)%W} cy=${(i*211)%(H*.48)} r=${1+(i%3)*.7} fill="#fff" opacity=${.25+(i%5)*.12} />`).join('')}</g><rect id=dw width=${W} height=${H} fill="url(#w)" opacity=0 />
+<path d="${ridge(y(.68),150,210,.6)}" fill="#33506a" opacity=.75 /><path d="${ridge(y(.745),140,160,2.1)}" fill="#1d3a48"/><path d="${ridge(y(.81),110,130,4)}" fill="#122a33"/>
+<path d="M0 ${y(.86)}Q${W*.3} ${y(.835)} ${W*.55} ${y(.87)}T${W} ${y(.86)}L${W} ${H}L0 ${H}Z" fill="#0a1218"/>
+<g id=pp fill="#0a1218" opacity=0 transform="translate(0 ${y(.858)})">${ppl}</g>${flame('f1',W*.39,y(pin?.83:.82),pin?1.05:1)}${flame('f2',W*.61,y(pin?.83:.82),pin?1.05:1)}</svg>`
++(pin?`<div class=s style="opacity:1;left:60px;right:60px;top:110px"><div class=d style="font-size:54px">बलिदान दिवस, 11 जनवरी</div><div class=n style="font-size:122px">नागेंद्र सकलानी<br>मोलू भरदारी</div><div class=m style="font-size:42px;margin-top:30px">10 जनवरी 1948: कीर्तिनगर में आज़ाद पंचायत<br>11 जनवरी 1948: दोनों का बलिदान<br>14 जनवरी 1948: टिहरी में रियासत का समर्पण<br>1 अगस्त 1949: टिहरी का भारत में विलय</div></div><div class=b style="bottom:46px">पहाड़ परीक्षा · pahadpariksha.in</div>`:SC.map(s=>`<div class=s>${s[2]}</div>`).join('')+'<div class=b>पहाड़ परीक्षा · pahadpariksha.in</div>');
+const c=(v)=>Math.max(0,Math.min(1,v)),$=i=>document.getElementById(i);
+window.draw=t=>{document.querySelectorAll('.s').forEach((e,i)=>{const[a,b]=SC[i];e.style.opacity=i==0?c((b-t)/.5):Math.min(c((t-a)/.6),i==SC.length-1?1:c((b-t)/.5))});
+const dawn=c((t-19)/13);$('dw').setAttribute('opacity',dawn*.92);$('st').setAttribute('opacity',1-dawn);
+const fl=(id,a,p)=>{const o=c((t-a)/1.2)*(t>21&&t<30.2?1-Math.min(c((t-21)/.6),c((30.2-t)/.6)):1);$(id).setAttribute('opacity',o*(.93+.07*Math.sin(t*9+p)))};fl('f1',16.4,0);fl('f2',17.2,2);
+$('pp').setAttribute('opacity',Math.min(c((t-21)/.8),c((30.4-t)/.8)));$('pp').setAttribute('transform',`translate(${-150+(t-21)*17} ${H*.858})`)};
+if(pin){$('f1').setAttribute('opacity',1);$('f2').setAttribute('opacity',1);$('dw').setAttribute('opacity',.5)}else draw(0);
+</script>
