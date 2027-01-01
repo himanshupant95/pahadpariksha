@@ -78,9 +78,10 @@ export function calendarEvents(): CalEvent[] {
   for (const r of recruitments as any[]) {
     const no = advtNo(r.advt || '') || (r.url?.match(/id=(\d+)/) || [])[1] || '';
     const name = clip(short(r.title));
-    const label = no ? `UKSSSC विज्ञापन ${no}: ${name}` : `UKSSSC: ${name}`;
-    if (r.start) add({ id: `uksssc-${no || r.start}-start`, date: r.start, title: `${label}, आवेदन शुरू`, kind: 'apply-start', source: 'UKSSSC', official: r.url }, no);
-    if (r.end) add({ id: `uksssc-${no || r.end}-end`, date: r.end, title: `${label}, अंतिम तिथि`, kind: 'apply-end', source: 'UKSSSC', official: r.url }, no);
+    const src = r.source || 'UKSSSC';
+    const label = no ? `${src} विज्ञापन ${no}: ${name}` : `${src}: ${name}`;
+    if (r.start) add({ id: `${src.toLowerCase()}-${no || r.url.split('/').pop()}-start`, date: r.start, title: `${label}, आवेदन शुरू`, kind: 'apply-start', source: src, official: r.url }, no);
+    if (r.end) add({ id: `${src.toLowerCase()}-${no || r.url.split('/').pop()}-end`, date: r.end, title: `${label}, अंतिम तिथि`, kind: 'apply-end', source: src, official: r.url }, no);
   }
   for (const [iso, disp, exam] of UKPSC_CAL) {
     const t = exam.replace(/^सम्मिलित राज्य सिविल या अवर अधीनस्थ सेवा \(लोअर PCS\)/, 'लोअर PCS').replace(/^सम्मिलित राज्य सिविल या प्रवर अधीनस्थ सेवा \(अपर PCS\)/, 'अपर PCS');

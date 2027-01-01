@@ -743,3 +743,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Site: `ca` and `cacombo` in `src/data/store.ts`; buy boxes on home, /current-affairs/ (and week/month pages), the free 20-topic page, exam pages; /store/ title and H1 now lead with the book.
 - Keywords: "uttarakhand current affairs 2026 book pdf" belongs to /store/; the free sample keeps /current-affairs/uttarakhand-2026/.
 - 2027-01-01: Current affairs 30–31 Dec reviewed by hand (digest.json). Dropped: गन्ना मूल्य, जैव ऊर्जा नीति (both already in 29 Dec), ₹20,000 योजना (same as बैणी-भुली), CM-NAMAN (election pledge), बजरंग सेतु (speculation), द्वाराहाट, पाबो, चम्पावत सड़कें (local/political). Rewritten: बैणी-भुली, नारकोटिक्स थाना (moved to 29 Dec cabinet), होमगार्ड, PM-SETU (discussed, not approved), मुख्य न्यायाधीश, कुंभ, गंगा एक्सप्रेसवे, टनल-14 (moved to 27 Nov). Added: नशामुक्त उत्तराखंड अभियान (30 Dec).
+
+## 2027-01-01: UKPSC and UKSSSC check
+- UKSSSC homepage (Firecrawl): every PDF listed is already in notices.json.
+- UKPSC: two adverts of 31 Dec added (RO/ARO 2026, 74 posts, A-1/E-3/DR(RO/ARO)/2026; State Election Commission RO), both close 20 Jan 2027. RO/ARO page rewritten from the advert (PDF readable by Firecrawl). The SEC advert PDF was not read, only the dates from the recruitment table.
+- Fixed: calendar.ts labelled every recruitments.json entry as UKSSSC; it now uses `source`.

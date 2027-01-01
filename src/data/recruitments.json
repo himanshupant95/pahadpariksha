@@ -60,5 +60,27 @@
     "url": "https://psc.uk.gov.in/public/uploads/recruitment/377902513.pdf",
     "apply": "https://pscuk.net.in/",
     "manual": true
+  },
+  {
+    "source": "UKPSC",
+    "advt": "UKPSC",
+    "type": "UKPSC",
+    "title": "समीक्षा अधिकारी/सहायक समीक्षा अधिकारी (RO/ARO) परीक्षा-2026, 74 पद",
+    "start": "2026-12-31",
+    "end": "2027-01-20",
+    "url": "https://psc.uk.gov.in/public/uploads/recruitment/818758625.pdf",
+    "apply": "https://pscuk.net.in/",
+    "manual": true
+  },
+  {
+    "source": "UKPSC",
+    "advt": "UKPSC",
+    "type": "UKPSC",
+    "title": "राज्य निर्वाचन आयोग समीक्षा अधिकारी परीक्षा-2026",
+    "start": "2026-12-31",
+    "end": "2027-01-20",
+    "url": "https://psc.uk.gov.in/public/uploads/recruitment/1786245650.pdf",
+    "apply": "https://pscuk.net.in/",
+    "manual": true
   }
 ]
