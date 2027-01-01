@@ -153,6 +153,14 @@ const FOLLOW_NOTE: Record<string, string> = { youtube: 'रोज़ एक GK S
         </nav>
       </div>
     </header>
+    <script is:inline>
+      // sticky bars and scroll offsets on every page read the real header height
+      (function () {
+        var h = document.querySelector('.site-header');
+        var set = function () { document.documentElement.style.setProperty('--hdr', getComputedStyle(h).position === 'sticky' ? h.offsetHeight + 'px' : '0px'); };
+        set(); addEventListener('resize', set); addEventListener('load', set);
+      })();
+    </script>
 
     <main id="main" class={bleed ? 'bleed' : 'wrap'} data-pagefind-body={noindex ? undefined : true}>
       <slot />
