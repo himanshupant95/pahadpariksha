@@ -2,6 +2,7 @@
 // Weekly National & International current affairs — ONE page, weekly editions stacked newest first.
 // Each week = one JSON in src/data/national-ca/<sunday-date>.json (+ PDF in public/pdf/).
 import Base from '../../layouts/Base.astro';
+import BuyPdf from '../../components/BuyPdf.astro';
 import Quiz from '../../components/Quiz.astro';
 import { SITE } from '../../data/site';
 
@@ -81,6 +82,8 @@ const schema: Record<string, unknown>[] = [
       </>}
     </section>
   ))}
+
+  <div class="no-print"><BuyPdf items={['ca', 'cacombo']} head="2026 के करेंट अफेयर्स, एक किताब में" note="200 विषय, 200 MCQ और आख़िरी दिन के 50 फ़ैक्ट। तथ्य 31 दिसंबर 2026 तक जाँचे गए।" /></div>
 
   <div class="note">यह संकलन PIB, केंद्रीय मंत्रालयों, आकाशवाणी/DD और अंतरराष्ट्रीय संस्थाओं की आधिकारिक विज्ञप्तियों से तैयार किया गया है; हर बिंदु के अंत में स्रोत दिया है। कोई त्रुटि दिखे तो <a href="/contact/?topic=करेंट अफेयर्स में त्रुटि&page=/current-affairs/national/">हमें बताइए</a>।</div>
 </Base>

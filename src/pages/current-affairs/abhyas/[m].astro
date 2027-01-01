@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import BuyPdf from '../../../components/BuyPdf.astro';
 import CaPractice from '../../../components/CaPractice.astro';
 import { caSets, caPdf } from '../../../lib/ca-practice';
 export function getStaticPaths() {
@@ -37,6 +38,8 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   </header>
 
   <CaPractice questions={s.questions} title={title} />
+
+  <div class="no-print"><BuyPdf items={['ca', 'cacombo']} head="2026 के करेंट अफेयर्स, एक किताब में" note="200 विषय, 200 MCQ और आख़िरी दिन के 50 फ़ैक्ट। तथ्य 31 दिसंबर 2026 तक जाँचे गए।" /></div>
 
   <h2 class="ab-h">अक्सर पूछे जाने वाले प्रश्न</h2>
   <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
