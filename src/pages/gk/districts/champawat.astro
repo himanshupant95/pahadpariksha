@@ -7,6 +7,7 @@ const toc = [
   { id: 'at-a-glance', label: 'एक नज़र में' },
   { id: 'naam', label: 'नाम की कहानी: चंपावती' },
   { id: 'itihas', label: 'इतिहास: काली कुमाऊँ और चंद राजधानी' },
+  { id: 'chand-shasan', label: 'चंपावत से राज कैसे चलता था' },
   { id: 'samayrekha', label: 'प्रशासनिक समयरेखा' },
   { id: 'bhugol', label: 'भूगोल, नदियाँ व नेपाल सीमा' },
   { id: 'bagwal', label: 'देवीधुरा बग्वाल' },
@@ -15,11 +16,13 @@ const toc = [
   { id: 'samaj', label: 'समाज, बोली व परंपराएँ' },
   { id: 'mele', label: 'मेले व त्योहार' },
   { id: 'sthal', label: 'धार्मिक, ऐतिहासिक व पर्यटन स्थल' },
+  { id: 'safar', label: 'टनकपुर से मायावती तक' },
+  { id: 'naye-kaam', label: '2026 के नए काम' },
   { id: 'pariyojana', label: 'जलविद्युत, बाँध व प्रमुख परियोजनाएँ' },
   { id: 'vyaktitva', label: 'प्रमुख व्यक्तित्व व घटनाएँ' },
   { id: 'arthvyavastha', label: 'अर्थव्यवस्था' },
   { id: 'pariksha', label: 'परीक्षा बिंदु (One-liners)' },
-  { id: 'quiz', label: 'क्विज़ (15 प्रश्न)' },
+  { id: 'quiz', label: 'क्विज़ (21 प्रश्न)' },
   { id: 'faq', label: 'FAQ' },
 ];
 
@@ -49,6 +52,8 @@ const faq = [
 ];
 
 const sources = [
+  { label: 'The News Mill (दिसंबर 2026): चंपावत में ₹1,640 करोड़ की परियोजनाएँ, साइंस सेंटर, बस अड्डा', url: 'https://thenewsmill.com/2026/12/uttarakhand-cm-dhami-unveils-rs-1640-crore-projects-in-champawat/' },
+  { label: 'Indian Masterminds (23.11.2026): शारदा कॉरिडोर और बनबसा लैंड पोर्ट', url: 'https://indianmasterminds.com/news/uttarakhand-cm-dhami-launches-54-development-projects-champawat-252824/' },
   { label: 'NHPC: टनकपुर पावर स्टेशन (94.2 MW, डीरेट)', url: 'https://www.nhpcindia.com/welcome/project/2' },
   { label: 'Kathmandu Post: पंचेश्वर परियोजना (5,040 MW, 315 मी., अगस्त 2026)', url: 'https://kathmandupost.com/national/2026/08/07/nepal-india-seek-breakthrough-in-stalled-pancheshwar-project' },
   { label: 'ज़िला प्रशासन चंपावत (champawat.gov.in / champawat.nic.in): परिचय, प्रशासनिक ढाँचा', url: 'https://champawat.nic.in/administrative-setup/' },
@@ -68,7 +73,7 @@ const img = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/
   heroSrcset={`${img(1280)} 1280w, ${img(3840)} 3840w`}
   imageAlt="चंपावत के चंद कालीन बालेश्वर मंदिर समूह का विस्तृत दृश्य"
   heroCredit={{ text: 'बालेश्वर मंदिर, चंपावत: Pranavspn, CC BY-SA 3.0, Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Baleshwar_temple%2C_champawat.JPG' }}
-  published="2026-11-19" toc={toc} facts={facts} faq={faq} sources={sources}
+  published="2026-11-19" updated="2027-01-01" toc={toc} facts={facts} faq={faq} sources={sources}
 >
 
 <section id="naam">
@@ -91,6 +96,19 @@ const img = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/
   <h3>आश्रम, बाघिन और नया ज़िला</h3>
   <p><b>1899</b> में मायावती में अद्वैत आश्रम बना। <b>1907</b> में जिम कॉर्बेट ने <b>चंपावत की आदमखोर बाघिन</b> को मारा, जिसके कारण लगभग 436 लोगों की मृत्यु हुई थी। यह कॉर्बेट का पहला आदमखोर शिकार था।</p>
   <p><b>1972</b> में यह क्षेत्र अल्मोड़ा से पिथौरागढ़ ज़िले में आया, और <b>15 सितंबर 1997</b> को चंपावत स्वयं एक ज़िला बन गया।</p>
+</section>
+
+<section id="chand-shasan">
+  <h2>चंपावत से राज कैसे चलता था</h2>
+  <p>सोमचंद बाहर से आए थे। उनके पास न बड़ी सेना थी, न पुरानी पहचान। फिर भी राज जम गया। इसका राज़ उनकी समझदारी में था। यहाँ दो ताक़तवर दल पहले से थे, <b>महरा</b> और <b>फर्त्याल</b>। सोमचंद ने उनसे लड़ने के बजाय उन्हें मंत्री और सेनापति बना दिया।</p>
+  <p>गाँवों के लिए उन्होंने <b>बूढ़े</b> और <b>सयाने</b> रखे। ये दो काम करते थे। गाँव में शांति रखते थे और लगान इकट्ठा करके राजा तक पहुँचाते थे।</p>
+  <ul class="tl">
+    <li><span class="d">शुरू में</span>चंद राजा नेपाल के <b>डोटी</b> राज्य को कर देते थे।</li>
+    <li><span class="d">लगभग 1451-52</span>राजा <b>भारतीचंद</b> ने 12 साल के घेरे के बाद डोटी से आज़ादी पाई।</li>
+    <li><span class="d">16वीं सदी</span><b>भीष्मचंद</b> ने राजधानी अल्मोड़ा ले जाने की शुरुआत की। <b>बालो कल्याणचंद</b> ने यह काम पूरा किया।</li>
+  </ul>
+  <div class="box-trap"><strong>एक प्रश्न, दो उत्तर</strong>राजधानी बदलने की <b>शुरुआत</b> पूछी जाए तो भीष्मचंद। राजधानी <b>स्थानांतरित किसने की</b> पूछा जाए तो बालो कल्याणचंद। आयोग दोनों तरह से पूछ चुका है।</div>
+  <div class="box-soch"><strong>सोचिए</strong>जिन महरा और फर्त्याल दलों ने राज जमाया, आगे चलकर उन्हीं की आपसी लड़ाई ने चंद राज को कमज़ोर किया। दो बराबर दलों को साथ रखने का क्या ख़तरा है?</div>
 </section>
 
 <section id="samayrekha">
@@ -230,6 +248,42 @@ const img = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/
   </div>
 </section>
 
+<section id="safar">
+  <h2>टनकपुर से मायावती तक: एक सफ़र</h2>
+  <p>ज़िले के नाम बिखरे हुए लगते हैं। इन्हें एक सड़क पर रख दीजिए। नीचे मैदान से चलिए और ऊपर पहाड़ तक जाइए। जगहें उसी क्रम में याद होंगी।</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>पड़ाव</th><th>क्या मिलेगा</th></tr></thead>
+    <tbody>
+      <tr><td><b>बनबसा</b></td><td>शारदा बैराज (1928) और नेपाल जाने का रास्ता</td></tr>
+      <tr><td><b>टनकपुर</b></td><td>ज़िले का सबसे बड़ा नगर, रेल का आख़िरी स्टेशन, NHPC का बिजलीघर</td></tr>
+      <tr><td><b>पूर्णागिरि</b></td><td>अन्नपूर्णा चोटी पर शक्तिपीठ, चैत्र नवरात्र का मेला</td></tr>
+      <tr><td><b>श्यामलाताल</b></td><td>झील और विवेकानंद आश्रम</td></tr>
+      <tr><td><b>चंपावत</b></td><td>बालेश्वर मंदिर, राजबुंगा किला, गोरिल चौड़</td></tr>
+      <tr><td><b>लोहाघाट</b></td><td>लोहावती नदी, लोहे की कढ़ाई, पास में बाणासुर का किला</td></tr>
+      <tr><td><b>मायावती</b></td><td>अद्वैत आश्रम, 1899</td></tr>
+    </tbody>
+  </table></div>
+  <p>इस सड़क से हटकर दो जगहें और हैं। पश्चिम में <b>देवीधुरा</b> है, जहाँ बग्वाल होती है। पूर्व में <b>पंचेश्वर</b> है, जहाँ सरयू काली में मिल जाती है।</p>
+  <div class="box-exam"><strong>परीक्षा बिंदु</strong><b>श्यामलाताल</b> का ज़िला आयोग दो बार पूछ चुका है। उत्तर चंपावत है। नाम सुनकर नैनीताल मत चुनिए, क्योंकि वहाँ ताल बहुत हैं।</div>
+</section>
+
+<section id="naye-kaam">
+  <h2>बदलता चंपावत: 2026 के नए काम</h2>
+  <p>मुख्यमंत्री यहीं से विधायक हैं, इसलिए ज़िले में बहुत काम चल रहा है। सारे काम याद करने की ज़रूरत नहीं। ये पाँच नाम काफ़ी हैं।</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>काम</th><th>कहाँ</th><th>किसलिए</th></tr></thead>
+    <tbody>
+      <tr><td><b>शारदा कॉरिडोर</b></td><td>टनकपुर से बनबसा</td><td>शारदा नदी के घाट और किनारे का विकास</td></tr>
+      <tr><td><b>गोल्ज्यू कॉरिडोर</b></td><td>चंपावत, गोरिल चौड़</td><td>न्याय के देवता गोलू का धाम</td></tr>
+      <tr><td><b>लैंड पोर्ट</b></td><td>बनबसा</td><td>नेपाल से व्यापार और आवाजाही, लगभग ₹502 करोड़</td></tr>
+      <tr><td><b>साइंस सेंटर</b></td><td>चंपावत</td><td>लगभग ₹55 करोड़, निर्माणाधीन</td></tr>
+      <tr><td><b>आधुनिक बस अड्डा</b></td><td>टनकपुर</td><td>कुमाऊँ के पूर्वी हिस्से का प्रवेश द्वार</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box-shabd"><strong>शब्द समझिए</strong><b>लैंड पोर्ट</b> यानी ज़मीन वाली सीमा का बंदरगाह। सामान की जाँच, कस्टम और पासपोर्ट का काम एक ही जगह होता है।</div>
+  <p><b>हिमालयन बास्केट</b> का नाम भी याद रखिए। यह चंपावत में दूध, दही और पुदीने से उत्पाद बनाकर विदेश भेजने की योजना है। आयोग ने इसे पूछा है।</p>
+</section>
+
 <section id="pariyojana">
   <h2>जलविद्युत, बाँध और प्रमुख परियोजनाएँ <small class="muted">(स्थिति: नवंबर 2026)</small></h2>
   <p>शारदा (महाकाली) नदी भारत और नेपाल की सीमा बनाती है। इसलिए उसके पानी पर कोई भी बड़ी परियोजना अकेला देश नहीं बना सकता। चंपावत की परियोजनाएँ इसी कारण <b>भारत-नेपाल संबंधों</b> का हिस्सा हैं।</p>
@@ -292,7 +346,7 @@ const img = (w: number) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/
 </section>
 
 <section id="quiz">
-  <h2>चंपावत ज़िला क्विज़ (15 प्रश्न)</h2>
+  <h2>चंपावत ज़िला क्विज़ (21 प्रश्न)</h2>
   <p>हर प्रश्न का उत्तर चुनिए। सही उत्तर और व्याख्या तुरंत दिखेगी।</p>
   <Quiz id="champawat" title="चंपावत ज़िला क्विज़" questions={questions} />
 </section>

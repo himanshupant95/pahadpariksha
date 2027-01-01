@@ -772,5 +772,5 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Made deeper (new sections, 5 more quiz questions each): legislative-assembly, urban-local-bodies, judiciary, elections-parties, panchayati-raj, special-laws.
 - Mains-style block removed from `ChapterEnd.astro` (28 chapters). The `analytical` prop is ignored.
 - gk pariyojanayen: done (1,000 table words to a full story chapter, 21 quiz questions). Leftover mains mentions removed from chapters.
-- Next, thinnest first: gk van-report, districts champawat and bageshwar, pratham-sansthan-niti, population-settlement.
+- Also deepened 1 Jan: gk van-report, pratham-sansthan-niti, districts champawat and bageshwar, population-settlement. That finishes the thin list from the first audit. ISFR 2025 not released as of 1 Jan 2027. Next step: run the depth audit again.
 - Checked 1 Jan 2027: Freedom of Religion (Amendment) Bill 2025 returned Dec 2025 and absent from the March and October 2026 bill lists (April session had no legislative work), so the 2022 punishment stands. Dehradun and Clement Town cantonments not merged, boards still issuing bye-laws in Aug and Oct 2026. Recheck both after the next Vidhan Sabha session.
