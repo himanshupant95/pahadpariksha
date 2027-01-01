@@ -5,7 +5,7 @@ import '../../styles/boxes.css';
 import Quiz from '../../components/Quiz.astro';
 import questions from '../../data/quizzes/sanskriti-janjatiyan.json';
 
-const CHECKED = '21 नवंबर 2026';
+const CHECKED = '2 जनवरी 2027';
 
 const tribes = [
   { n: 'थारू', pop: '91,342', pct: '31.29%', where: 'तराई: ऊधम सिंह नगर (खटीमा, सितारगंज, नानकमत्ता) और चंपावत के कुछ हिस्से', id: 'धान, गेहूँ, गन्ने की खेती। टोकरी और बुनाई का काम। पर्व: माघी, बरना, हरियाली' },
@@ -36,13 +36,13 @@ const fairs = [
   { n: 'जियारानी का मेला', where: 'रानीबाग (चित्रशिला घाट), नैनीताल', when: 'मकर संक्रांति (उत्तरायणी) की रात', note: 'कत्यूरी राजा प्रीतम देव की रानी जिया (मौला देवी) की याद में। कत्यूरी वंशज रात भर जागर लगाते हैं। जियारानी कत्यूरी वंश से जुड़ी हैं, चंद वंश से नहीं।', link: '/gk/districts/nainital/' },
   { n: 'माघ मेला', where: 'उत्तरकाशी (भागीरथी तट)', when: 'जनवरी (मकर संक्रांति से)', note: 'गंगा स्नान और धार्मिक अनुष्ठान। अब पर्यटन उत्सव भी।', link: '/gk/districts/uttarkashi/' },
   { n: 'बग्वाल मेला', where: 'देवीधुरा, चंपावत (माँ बाराही मंदिर)', when: 'रक्षाबंधन', note: 'चार खामों (दलों) के बीच प्रतीकात्मक युद्ध। अब पत्थरों की जगह फल-फूल। जुलाई 2022 में राजकीय मेला घोषित।', link: '/gk/districts/champawat/' },
-  { n: 'जौलजीबी मेला', where: 'जौलजीबी, पिथौरागढ़ (काली-गोरी संगम)', when: 'नवंबर (14 नवंबर से)', note: 'भारत-नेपाल का व्यापारिक मेला। 1871 में अस्कोट के राजवार पुष्कर पाल ने शुरू किया।', link: '/gk/districts/pithoragarh/' },
+  { n: 'जौलजीबी मेला', where: 'जौलजीबी, पिथौरागढ़ (काली-गोरी संगम)', when: 'नवंबर (14 नवंबर से)', note: 'भारत-नेपाल का व्यापारिक मेला। 1871 में अस्कोट के राजवार पुष्कर पाल ने शुरू किया। कुछ स्रोत 1914 लिखते हैं, जब इसे सात दिन के व्यापारिक मेले का रूप मिला।', link: '/gk/districts/pithoragarh/' },
   { n: 'जागड़ा (जागरा) मेला', where: 'हनोल (महासू देवता मंदिर), देहरादून का जौनसार-बावर', when: 'भाद्रपद (अगस्त-सितंबर)', note: 'महासू देवता का उत्सव। 5 अगस्त 2022 को पर्यटन मंत्री ने इसे राजकीय मेला घोषित किया (UKPSC पटवारी/लेखपाल परीक्षा, फ़रवरी 2023 में पूछा जा चुका है)।' },
-  { n: 'नंदा देवी राजजात', where: 'नौटी (चमोली) से होमकुंड तक, लगभग 280 किमी', when: 'लगभग हर 12 साल पर, भाद्रपद में', note: 'पिछली राजजात 2014 में हुई। 2026 वाली यात्रा को राजजात समिति ने जनवरी 2026 में 2027 तक टाल दिया।', link: '/gk/districts/chamoli/' },
+  { n: 'नंदा देवी राजजात', where: 'नौटी (चमोली) से होमकुंड तक, लगभग 280 किमी', when: 'लगभग हर 12 साल पर, भाद्रपद में', note: 'पिछली राजजात 2014 में हुई। 2026 वाली यात्रा को नौटी की राजजात समिति ने जनवरी 2026 में 2027 तक टाल दिया। कुरुड़ मंदिर समिति ने अपनी परंपरा के अनुसार 5 सितंबर 2026 को कुरुड़ से बड़ी जात निकाली।', link: '/gk/districts/chamoli/' },
   { n: 'बिखौती मेला', where: 'द्वाराहाट, अल्मोड़ा', when: 'वैशाख संक्रांति (अप्रैल)', note: 'विषुवत संक्रांति का मेला। महीना पूछा जाए तो वैशाख।', link: '/gk/districts/almora/' },
   { n: 'मौण मेला', where: 'जौनपुर, टिहरी (अगलाड़ नदी)', when: 'जून के अंत में', note: 'पूरा इलाका मिलकर नदी में मछली पकड़ता है।', link: '/gk/districts/tehri-garhwal/' },
   { n: 'रम्माण', where: 'सलूड़-डुंग्रा गाँव, चमोली', when: 'अप्रैल के अंत में (बैसाख)', note: 'भूमियाल देवता के लिए मुखौटा नृत्य-नाट्य। मुख्य कथा रामायण के प्रसंगों पर आधारित। 2009 में UNESCO सूची में।', link: '/gk/districts/chamoli/' },
-  { n: 'कुंभ मेला', where: 'हरिद्वार (चार कुंभ स्थलों में एक)', when: 'हर 12 साल, बीच में अर्धकुंभ', note: '2017 में UNESCO की अमूर्त सांस्कृतिक धरोहर सूची में।', link: '/gk/districts/haridwar/' },
+  { n: 'कुंभ मेला', where: 'हरिद्वार (चार कुंभ स्थलों में एक)', when: 'हर 12 साल, बीच में अर्धकुंभ', note: '2017 में UNESCO की अमूर्त सांस्कृतिक धरोहर सूची में। पिछला कुंभ 2021 में हुआ। 2027 में अर्धकुंभ है, जिसके 11 स्नान पर्व 14 जनवरी से 20 अप्रैल तक हैं।', link: '/gk/districts/haridwar/' },
 ];
 
 const dances = [
@@ -73,7 +73,7 @@ const faq = [
   title="उत्तराखंड की जनजातियाँ और संस्कृति: मेले, पर्व, नृत्य"
   description="उत्तराखंड की 5 अनुसूचित जनजातियाँ, भाषाएँ, पर्व, मेले, लोक नृत्य, लोक-देवता, ऐपण, GI टैग और कोटी बनाल। जनगणना आँकड़े और क्विज़।"
   breadcrumbs={[{ name: 'उत्तराखंड GK', href: '/gk/' }]}
-  published="2026-11-21" updated="2027-01-01"
+  published="2026-11-21" updated="2027-01-02"
   hideHero={true}
   faq={faq}
 >
@@ -132,7 +132,7 @@ const faq = [
   <p>हिंदी राज्य की <b>राजभाषा</b> है और संस्कृत <b>दूसरी राजभाषा</b> (2010 से)। इसका विस्तार <a href="/polity/">राजव्यवस्था हब</a> में है। पर घर-आँगन में लोग अपनी बोली बोलते हैं।</p>
 <ul>
   <li><b>गढ़वाली</b> गढ़वाल मंडल के ज़िलों में बोली जाती है। जनगणना 2011 में देश भर में 24,82,089 लोगों ने इसे मातृभाषा बताया।</li>
-  <li><b>कुमाऊँनी</b> कुमाऊँ मंडल की मुख्य बोली है। जनगणना 2011 में इसके लगभग 20 लाख बोलने वाले थे।</li>
+  <li><b>कुमाऊँनी</b> कुमाऊँ मंडल की मुख्य बोली है। जनगणना 2011 में इसके 20,81,057 बोलने वाले थे।</li>
   <li><b>जौनसारी</b> के 1,36,779 बोलने वाले थे (2011)। यह पश्चिमी पहाड़ी समूह की बोली है, जबकि गढ़वाली और कुमाऊँनी मध्य पहाड़ी समूह की हैं।</li>
   <li><b>राजी</b> को आमतौर पर तिब्बती-बर्मी परिवार में रखा जाता है, हालाँकि भारतीय जन भाषा सर्वेक्षण इसकी जड़ में मुंडा परिवार मानता है। बहुत कम लोग इसे बोलते हैं, इसलिए यह संकटग्रस्त है।</li>
 </ul>
@@ -337,6 +337,8 @@ const faq = [
     <li>भारत सरकार, Utsav पोर्टल: Jauljibi Mela: <a href="https://utsav.gov.in/view-event/jauljibi-mela-1" rel="nofollow noopener" target="_blank">utsav.gov.in</a></li>
     <li>The Tribune: जौलजीबी 1871, पुष्कर पाल: <a href="https://www.tribuneindia.com/news/archive/uttarakhand/jauljibi-trade-was-a-religious-fair-earlier-157836" rel="nofollow noopener" target="_blank">tribuneindia.com</a></li>
     <li>PTI/Devdiscourse: राजजात 2027 तक स्थगित (18.01.2026), <a href="https://www.devdiscourse.com/article/entertainment/3774204-nanda-devi-raj-jat-yatra-postponed-unfavorable-weather-delays-sacred-journey" rel="nofollow noopener" target="_blank">devdiscourse.com</a></li>
+    <li>ETV Bharat (04.09.2026): कुरुड़ की बड़ी जात 2026, राजजात 2027: <a href="https://www.etvbharat.com/hi/state/preparations-intensified-to-send-maa-nanda-ki-doli-chamoli-to-kailash-uts26090400572" rel="nofollow noopener" target="_blank">etvbharat.com</a></li>
+    <li>ETV Bharat (01.01.2027): हरिद्वार अर्धकुंभ 2027: <a href="https://www.etvbharat.com/hi/bharat/haridwar-ardh-kumbh-2027-formally-inaugurated-with-ganga-pujan-and-aarti-utn27010102069" rel="nofollow noopener" target="_blank">etvbharat.com</a></li>
     <li>UNESCO: Ramman (2009): <a href="https://ich.unesco.org/en/RL/ramman-religious-festival-and-ritual-theatre-of-the-garhwal-himalayas-india-00281" rel="nofollow noopener" target="_blank">ich.unesco.org</a></li>
     <li>UNESCO: Kumbh Mela (2017): <a href="https://ich.unesco.org/en/RL/kumbh-mela-01258" rel="nofollow noopener" target="_blank">ich.unesco.org</a></li>
     <li>People's Archive of Rural India: Choliya, <a href="https://ruralindiaonline.org/article/drums-bagpipes-and-choliya-dance" rel="nofollow noopener" target="_blank">ruralindiaonline.org</a></li>

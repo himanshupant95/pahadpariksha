@@ -834,3 +834,8 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - RECHECK: tiger estimate 2026, ISFR 2025, Census 2027 first figures, Bajrang Setu inauguration, Silkyara tunnel, 2026 season rainfall for the state, 21st livestock census.
 - Base.astro now sets --hdr on every page (sticky bars and scroll offsets).
 - 2027-01-02: Current affairs 1 Jan reviewed by hand (digest.json). Dropped: CM-NAMAN (election pledge, second time), Saryu lift power house, Tanakpur e-rickshaws, Tehri taekwondo (district level; AI put Tehri in Dehradun district), contract staff rules (duplicate of upnl29dec26). Rewrote: Nanda Gaura (Rs 180.18 cr of the Rs 394.22 cr), medical faculty. Added: aayukt31dec26 (both divisional commissioners changed), fencing31dec26, aamkhark1jan27.
+
+## 2 Jan 2027: history and culture section checked
+- All 17 pages read for dated and checkable lines. Corrected: P.C. Joshi was CPI general secretary 1935-47, not in 1952. Kirti Shah got CSI in Jan 1899 and KCSI in Jan 1903 (Gazette), not CIE 1898 / KCSI 1901 as in the UOU book. Almora Akhbar had closed before Shakti began on 15 Oct 1918.
+- Added: Rampur Tiraha fake-arms verdict (30 June 2026), Kurur Badi Jat 2026 vs Nauti Raj Jat 2027, Ardh Kumbh 2027 (11 baths, 4 Amrit Snan, 15 March added), Koshyari Padma Bhushan 2026, B.C. Khanduri card, Sahitya Bhushan 2025 (Jiten Thakur), Lakshya Sen Asian Games team bronze, Kumaoni speakers 2011 (20,81,057).
+- RECHECK: Sainya Dham inauguration after 3 Jan 2027, Raj Jat 2027 dates, 39th National Games dates, Padma awards on 25 Jan 2027.
