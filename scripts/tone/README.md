@@ -141,4 +141,5 @@ Whole-site check after any change: `npx astro build && python3 scripts/tone/site
 ## Past questions in the chapter (approved 1 Jan 2027, sample: polity/land-revenue-system)
 - Keep the "आयोग ने इस विषय से क्या पूछा" list at the end as a self-test. Every fact behind a question must also be taught in the story, with its reason.
 - A fact asked two or more times gets one small `.asked` pill ("4 बार पूछा गया") that links to a question. At most 6 in a chapter. One-off odd facts stay in the list only.
-- If a commission key differs from the books, say so in a `box-trap`. Never change the fact silently.
+- **Which answer is right (Himanshu, 1 Jan 2027):** government source first. If government sources are silent or disagree, use the latest final key of UKPSC or UKSSSC. Lead with the right answer, and mention a different key after it.
+- Past papers keep the commission's key as a record. Where a government source differs, add `gov: { a, s, u }` to the question in `src/data/pyq/*.json`: it shows first, in green, with the link.
