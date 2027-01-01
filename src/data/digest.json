@@ -2390,55 +2390,13 @@
  ],
  "points": [
   {
-   "id": "33e6ec66d0",
-   "date": "2026-12-31",
-   "fact": "मुख्यमंत्री धामी ने महिलाओं की स्वरोजगार के लिए 'CM‑NAMAN' योजना की घोषणा की।",
-   "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "CM‑NAMAN योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Pushkar Singh Dhami Announces CM-NAMAN Scheme to Support Women’s Self-Employment in Uttarakhand",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMEVJZlRYTlpnbm5aWHRoYW9TaDRIWkVBV2hxSnJsTWlWNk5rS3JKRU54SVRiVVI2UnJvMUF6WHh5ZVMtcHNaZzlPLXFTbnk3WklnX2RhS2pJVG1MaG1OdElJYTJXeHU4b1VtWThGMnVwRHVIbWtwVW83bXU2NVhpYUlPb0tLcjRoRThsUEF5V3gya0lBMFVreUczM19GcXZvcTNEdUF0NlhySFhkdVU1QXVubnNYM01MTGdfQWFTYmFZRkxBaUJGODZkeXllQ0RzM19TNUg5a1Yzd1p3MVHSAd4BQVVfeXFMTzBFSWZUWE5aZ25uWlh0aGFvU2g0SFpFQVdocUpybE1pVjZOa0tySkVOeElUYlVSNlJybzFBelh4eWVTLXBzWmc5Ty1xU255N1pJZ19kYUtqSVRtTGhtTnRJSWEyV3h1OG9VbVk4RjJ1cER1SG1rcFVvN211NjVYaWFJT29LS3I0aEU4bFBBeVd4MmtJQTBVa3lHMzNfRnF2b3EzRHVBdDZYckhYZHVVNUF1bm5zWDNNTExnX0FhU2JhWUZMQWlCRjg2ZHl5ZUNEczNfUzVIOWtWM3dadzFR?oc=5",
-     "source": "DNP India"
-    }
-   ],
-   "added": "2026-12-31T18:38:10.713Z",
-   "details": [
-    {
-     "k": "योजना का नाम",
-     "v": "CM‑NAMAN (जिसे CM कमल योजना भी कहा जाता है)"
-    },
-    {
-     "k": "लाभार्थी समूह",
-     "v": "उत्तराखंड की सभी महिलाएँ, स्वरोजगार हेतु"
-    },
-    {
-     "k": "भुगतान राशि",
-     "v": "प्रत्येक लाभार्थी को ₹10,000 की आर्थिक सहायता दी जाएगी"
-    },
-    {
-     "k": "मुख्यमंत्री पद ग्रहण तिथि",
-     "v": "पुष्कर सिंह धामी ने 4 जुलाई 2021 को उत्तराखंड के मुख्यमंत्री पद संभाला",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने महिलाओं की स्वरोजगार के लिये CM‑NAMAN योजना की घोषणा की, जिसमें हर महिला को आर्थिक सहायता दी जाएगी।",
-   "quiz": {
-    "q": "CM‑NAMAN योजना के तहत प्रत्येक महिला को कितनी राशि दी जाएगी?",
-    "a": "₹10,000"
-   },
-   "depth": "headlines"
-  },
-  {
    "id": "d90ba89ddb",
    "date": "2026-12-31",
-   "fact": "सरकार ने रोजगार सृजन के लिए दो नए पीएम‑सेतु क्लस्टर बनाने की योजना, 'PM Setu Scheme' को मंजूरी दी।",
+   "fact": "मुख्य सचिव आनंद बर्द्धन की अध्यक्षता में 31 दिसंबर 2026 को पीएम-सेतु की राज्य संचालन समिति ने हरिद्वार के अलावा विकासनगर और काशीपुर में दो नए ITI क्लस्टर बनाने पर चर्चा की।",
    "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "PM Setu योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "imp": 2,
+   "tag": "पीएम-सेतु: दो नए क्लस्टर प्रस्तावित",
+   "model": "manual-review",
    "refs": [
     {
      "title": "PM Setu Scheme: उत्तराखंड में रोजगार की तैयारी तेज, दो नए पीएम-सेतु क्लस्टर के लिए सरकार ने बनाई रणनीति",
@@ -2449,38 +2407,27 @@
    "added": "2026-12-31T18:38:10.713Z",
    "details": [
     {
-     "k": "क्लस्टर संख्या",
-     "v": "दो नए क्लस्टर स्थापित किए जाएंगे"
+     "k": "पीएम-सेतु",
+     "v": "हब-एंड-स्पोक मॉडल से ITI के आधुनिकीकरण की केंद्रीय योजना"
     },
     {
-     "k": "स्थापना स्थान",
-     "v": "विकासनगर और काशीपुर, उत्तराखंड में"
-    },
-    {
-     "k": "उद्देश्य",
-     "v": "कौशल विकास और रोजगार सृजन के लिये आईटीआई क्लस्टर बनाना"
-    },
-    {
-     "k": "PM‑SETU लॉन्च वर्ष",
-     "v": "PM‑SETU योजना को 2021 में केंद्र सरकार द्वारा शुरू किया गया",
-     "t": "g"
+     "k": "पहला क्लस्टर",
+     "v": "हरिद्वार, ₹240.10 करोड़ की निवेश योजना पहले ही मंज़ूर"
     }
    ],
-   "sum": "सरकार ने रोजगार सृजन हेतु उत्तराखंड के विकासनगर और काशीपुर में दो नए पीएम‑सेतु क्लस्टर स्थापित करने को मंजूरी दी।",
    "quiz": {
-    "q": "PM‑SETU योजना के दो नए क्लस्टर किस दो स्थानों में स्थापित होंगे?",
-    "a": "विकासनगर और काशीपुर"
-   },
-   "depth": "headlines"
+    "q": "पीएम-सेतु योजना किन संस्थानों के आधुनिकीकरण से जुड़ी है?",
+    "a": "औद्योगिक प्रशिक्षण संस्थान (ITI)"
+   }
   },
   {
    "id": "fafa034f56",
    "date": "2026-12-31",
-   "fact": "सुधीर सिंह को उत्तराखंड उच्च न्यायालय के मुख्य न्यायाधीश नियुक्त किया गया।",
+   "fact": "केंद्र ने 31 दिसंबर 2026 को पटना हाईकोर्ट के न्यायमूर्ति सुधीर सिंह को उत्तराखंड हाईकोर्ट का मुख्य न्यायाधीश नियुक्त करने की अधिसूचना जारी की।",
    "cat": "नियुक्ति",
-   "imp": 2,
-   "tag": "सुधीर सिंह मुख्य न्यायाधीश",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "imp": 3,
+   "tag": "उत्तराखंड HC के नए मुख्य न्यायाधीश",
+   "model": "manual-review",
    "refs": [
     {
      "title": "Justice Sudhir Singh appointed Chief Justice of Uttarakhand High Court",
@@ -2506,102 +2453,31 @@
    "added": "2026-12-31T18:38:10.713Z",
    "details": [
     {
-     "k": "केंद्र की मंजूरी",
-     "v": "केंद्र ने नियुक्ति को अनुमोदित किया"
+     "k": "पद कब से खाली था",
+     "v": "8 अक्टूबर 2026 से"
     },
     {
-     "k": "स्थापना वर्ष",
-     "v": "उत्तराखंड High Court की स्थापना 2000 में हुई",
-     "t": "g"
+     "k": "कार्यवाहक मुख्य न्यायाधीश",
+     "v": "न्यायमूर्ति मनोज कुमार तिवारी"
     },
     {
-     "k": "मुख्यालय स्थान",
-     "v": "मुख्यालय नैनीताल में स्थित",
-     "t": "g"
-    }
-   ],
-   "sum": "केंद्र ने 31 दिसंबर को जारी अधिसूचना के बाद न्यायमूर्ति सुधीर सिंह को उत्तराखंड उच्च न्यायालय के मुख्य न्यायाधीश नियुक्त किया।",
-   "depth": "headlines"
-  },
-  {
-   "id": "aafe4026b8",
-   "date": "2026-12-31",
-   "fact": "रिशिकेश में बजरंग सेतु का लोकार्पण अगले सप्ताह होने की संभावना है।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "बजरंग सेतु",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Rishikesh News: अगले सप्ताह हो सकता है बजरंग सेतु का लोकार्पण",
-     "link": "https://www.amarujala.com/uttarakhand/rishikesh/bajrang-setu-may-be-inaugurated-next-week-rishikesh-news-c-38-1-rks1008-150761-2026-12-31",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-31T18:38:10.713Z",
-   "details": [
-    {
-     "k": "निरीक्षण अधिकारी",
-     "v": "डॉ. पंकज पांडेय, लोक निर्माण विभाग के सचिव"
-    },
-    {
-     "k": "स्थान",
-     "v": "रिशिकेश उत्तराखंड के देहरादून जिले में गंगा नदी के किनारे स्थित शहर है",
-     "t": "g"
-    },
-    {
-     "k": "मुख्यमंत्री",
-     "v": "पुश्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री पद पर हैं",
-     "t": "g"
+     "k": "नियुक्ति का अनुच्छेद",
+     "v": "संविधान का अनुच्छेद 217"
     }
    ],
    "quiz": {
-    "q": "बजरंग सेतु और रामझूला पुल का लोकार्पण किस राज्य के मुख्यमंत्री करेंगे?",
-    "a": "पुश्कर सिंह धामी"
-   },
-   "depth": "article"
-  },
-  {
-   "id": "2e0cbeb3c8",
-   "date": "2026-12-31",
-   "fact": "धामी सरकार ने द्वाराहाट में 92 करोड़ रुपये की पेयजल योजना की घोषणा की।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "द्वाराहाट पेयजल योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "CM धामी का बड़ा ऐलान: 92 करोड़ की पेयजल योजनाओं से बदलेगी द्वाराहाट की तस्वीर, बोले- अगले 100 साल के लिए सुरक्षित और आत्मनिर्भर बनेगा उत्तराखंड",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWF3Yk1POGNDYkxpbW9mVU11R3ZaNkUxUndqM21wUWVBR3Z1QTBQSzJaSnlhNnV6MGR5dXBxT203a3dwdHdsczR1NlE0QmVLMUtrOEMxbjR5NDZhSVJFX3Jaak93d2M0R1ktWnZGVjRNX1FBU2VFX214eXRDa0xEMURjZ0c0MUNPZHhaVkUzMEJBOFl4dWtiZEZsTFRjbF9Ub3BmU0EtdEpJR1dSNldLX3lfWXdVNUZtand3?oc=5",
-     "source": "Arth Parkash"
-    }
-   ],
-   "added": "2026-12-31T18:38:10.713Z",
-   "details": [
-    {
-     "k": "घोषणाकर्ता",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी"
-    },
-    {
-     "k": "उद्देश्य",
-     "v": "अगले 100 साल तक सुरक्षित और आत्मनिर्भर पेयजल आपूर्ति"
-    }
-   ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने द्वाराहाट में 92 करोड़ रुपये की पेयजल योजना की घोषणा की, जिससे अगले सौ साल तक सुरक्षित जल आपूर्ति सुनिश्चित होगी।",
-   "quiz": {
-    "q": "द्वाराहाट में घोषित पेयजल योजना की राशि कितनी है?",
-    "a": "92 करोड़ रुपये"
-   },
-   "depth": "headlines"
+    "q": "दिसंबर 2026 में उत्तराखंड हाईकोर्ट के मुख्य न्यायाधीश किसे नियुक्त किया गया?",
+    "a": "न्यायमूर्ति सुधीर सिंह"
+   }
   },
   {
    "id": "92b36b0a03",
-   "date": "2026-12-31",
-   "fact": "उत्तरी पहाड़ में 6.59 किमी लंबा टनल निर्माण में ब्रेकथ्रू हासिल हुआ।",
+   "date": "2026-11-27",
+   "fact": "ऋषिकेश-कर्णप्रयाग रेल परियोजना की 6.59 किमी लंबी टनल-14 (रुद्रप्रयाग) में 27 नवंबर 2026 को ब्रेकथ्रू हुआ।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
-   "tag": "6.59 किमी टनल",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "ऋषिकेश-कर्णप्रयाग रेल: टनल-14",
+   "model": "manual-review",
    "refs": [
     {
      "title": "उत्तराखंड में कनेक्टिविटी का सुनहरा साल: ढाई घंटे में दिल्ली से दून, पहाड़ में 6.59 किमी सुरंग का ब्रेकथ्रू और नेपाल तक पहुंची वोल्वो - uttarakhand connectivity boom roads rail air bus in 2026",
@@ -2612,30 +2488,27 @@
    "added": "2026-12-31T18:38:10.713Z",
    "details": [
     {
-     "k": "उद्देश्य",
-     "v": "राज्य की कनेक्टिविटी में सुधार"
+     "k": "रेल लाइन",
+     "v": "ऋषिकेश से कर्णप्रयाग, 125 किमी"
     },
     {
-     "k": "उत्तरी पहाड़ का परिचय",
-     "v": "उत्तरी पहाड़ उत्तराखंड के उत्तर में स्थित हिमालयीय क्षेत्र है",
-     "t": "g"
+     "k": "ज़िला",
+     "v": "रुद्रप्रयाग"
     }
    ],
-   "sum": "उत्तरी पहाड़ में 6.59 किमी लंबी सुरंग के निर्माण में ब्रेकथ्रू हासिल हुआ, जिससे उत्तराखंड की कनेक्टिविटी में बड़ा सुधार होगा।",
    "quiz": {
-    "q": "उत्तरी पहाड़ में बन रही सुरंग की लंबाई कितनी है?",
-    "a": "6.59 किमी"
-   },
-   "depth": "headlines"
+    "q": "नवंबर 2026 में किस रेल परियोजना की टनल-14 का ब्रेकथ्रू हुआ?",
+    "a": "ऋषिकेश-कर्णप्रयाग रेल परियोजना"
+   }
   },
   {
    "id": "becf6c26a5",
    "date": "2026-12-31",
-   "fact": "हरिद्वार कुम्भ मेला 2027 का पहला स्नान 14 जनवरी को होगा।",
+   "fact": "हरिद्वार कुंभ 2027 की मेला अवधि 1 जनवरी से 30 अप्रैल 2027 तक है; पहला स्नान 14 जनवरी को मकर संक्रांति पर होगा।",
    "cat": "संस्कृति/धर्म",
-   "imp": 2,
-   "tag": "हरिद्वार कुम्भ 2027",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "imp": 3,
+   "tag": "हरिद्वार कुंभ 2027: मेला अवधि",
+   "model": "manual-review",
    "refs": [
     {
      "title": "Uttarakhand: Kumbh Mela to begin on January 14",
@@ -2651,382 +2524,159 @@
    "added": "2026-12-31T18:38:10.713Z",
    "details": [
     {
-     "k": "टेंट संख्या",
-     "v": "5,000 से अधिक टेंट कुंभ नगरी में लगाए जा रहे हैं"
+     "k": "पहला अमृत स्नान",
+     "v": "6 मार्च 2027, महाशिवरात्रि"
     },
     {
-     "k": "रैन बसेर क्षमता",
-     "v": "आठ स्थानों में कुल 8,000 श्रद्धालुओं के लिए रैन बसेर तैयार किए जा रहे हैं"
-    },
-    {
-     "k": "पार्किंग क्षमता",
-     "v": "34 पार्किंग स्थल पर 1.43 लाख वाहनों की क्षमता होगी"
-    },
-    {
-     "k": "स्थान",
-     "v": "हरिद्वार उत्तराखंड के हरिद्वार जिले में स्थित है",
-     "t": "g"
-    },
-    {
-     "k": "कुंभ अंतराल",
-     "v": "हरिद्वार कुंभ हर 12 साल में आयोजित होता है",
-     "t": "g"
+     "k": "मेला क्षेत्र",
+     "v": "27 दिसंबर 2026 को अधिसूचित"
     }
    ],
-   "sum": "हरिद्वार कुंभ 2027 का पहला स्नान 14 जनवरी को मकर संक्रांति पर होगा, जिससे लाखों श्रद्धालुओं को धार्मिक स्नान का अवसर मिलेगा।",
    "quiz": {
-    "q": "हरिद्वार कुंभ 2027 का पहला स्नान किस तिथि को होगा?",
-    "a": "14 जनवरी 2027"
-   },
-   "depth": "article"
+    "q": "हरिद्वार कुंभ 2027 का पहला स्नान कब है?",
+    "a": "14 जनवरी 2027, मकर संक्रांति"
+   }
   },
   {
    "id": "ee51ff9035",
    "date": "2026-12-31",
-   "fact": "गंगा एक्सप्रेसवे को हरिद्वार तक विस्तारित करने की योजना मंजूर हुई।",
+   "fact": "उत्तर प्रदेश कैबिनेट ने 31 दिसंबर 2026 को गंगा एक्सप्रेसवे को अमरोहा-बिजनौर के रास्ते हरिद्वार तक बढ़ाने की ₹16,995.95 करोड़ की परियोजना को मंज़ूरी दी।",
    "cat": "परियोजना/अवसंरचना",
    "imp": 2,
-   "tag": "गंगा एक्सप्रेसवे हरिद्वार",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "गंगा एक्सप्रेसवे का हरिद्वार तक विस्तार",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "CM Yogi Adityanath Cabinet Approves Major Welfare & Infrastructure Measures, Ganga Expressway To Be Extended Up To Haridwar",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSEJVZ3pXeWJjanZ2b2RORkUzLU9DVTFibXpxTnY2WmZ5Zm5MNVFqYXZNRjJCZnNwX1JqTG83Zl9wY09DbEc5bDc4QjVTMkFqNWMzaThNNFRrMGN4dkJZMTRQMFc1T3BTdWxfbWMzbkdkejhxUFNtSkNJRWhGNXUyQzBWM09Mc1U0MWx4TzdmRkRtcm13QW9Qa2RrV0ttWWZMRkRaMHhkZlg5enhRbmxjZFNjSzZ1SFU3NDduLW9tc1RpdUdQUFhhdHhlY2FudjZFa1laS2VYNHNZNGFVZUItQXZtdzlfcllEVjFQRWFKMEZaUlp6SEpQWVpR?oc=5",
-     "source": "Free Press Journal"
+     "title": "UP Cabinet clears Ganga Expressway extension to Haridwar",
+     "link": "https://www.theweek.in/wire-updates/national/2026/12/31/up-cabinet-clears-ganga-expressway-extension-to-haridwar-116-97-km-vindhya-purvanchal-link-road.html",
+     "source": "PTI"
+    },
+    {
+     "title": "हरिद्वार तक जुड़ेगा गंगा एक्सप्रेसवे",
+     "link": "https://www.jagran.com/uttar-pradesh/lucknow-city-ups-ganga-expressway-extends-to-haridwar-16996-cr-project-40487573.html",
+     "source": "Jagran"
     }
    ],
    "added": "2026-12-31T18:38:10.713Z",
    "details": [
     {
-     "k": "लागत अनुमान",
-     "v": "विस्तार के लिए 16,996 करोड़ रुपये अनुमानित हैं"
+     "k": "स्वरूप",
+     "v": "6 लेन, आगे 8 लेन तक विस्तार संभव"
     },
     {
-     "k": "मार्ग विस्तार",
-     "v": "अमरोहा‑बिजनौर के रास्ते से हरिद्वार तक का नया खंड जोड़ा जाएगा"
+     "k": "खर्च",
+     "v": "पूरा खर्च उत्तर प्रदेश सरकार का"
     },
     {
-     "k": "दूरी",
-     "v": "प्रयागराज से हरिद्वार तक की दूरी 147 किमी होगी"
-    },
-    {
-     "k": "मूल मार्ग",
-     "v": "गंगा एक्सप्रेसवे उत्तर प्रदेश में मेरठ‑प्रयागराज को जोड़ता है",
-     "t": "g"
-    },
-    {
-     "k": "लेन संख्या",
-     "v": "यह छह लेन वाला एक्सप्रेसवे है",
-     "t": "g"
+     "k": "मूल एक्सप्रेसवे",
+     "v": "मेरठ से प्रयागराज, 594 किमी"
     }
    ],
-   "sum": "उत्तर प्रदेश कैबिनेट ने गंगा एक्सप्रेसवे को हरिद्वार तक बढ़ाने की मंजूरी दी, जिससे उत्तराखंड‑उत्तर प्रदेश के बीच यात्रा समय घटेगा।",
    "quiz": {
-    "q": "गंगा एक्सप्रेसवे के विस्तार से प्रयागराज से हरिद्वार की दूरी कितनी होगी?",
-    "a": "147 किमी"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "6c5c29d2e6",
-   "date": "2026-12-31",
-   "fact": "पाबो में 10 करोड़ रुपये की खेल सुविधा निर्माण की योजना घोषित की गई।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "पाबो खेल सुविधा",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "₹10-crore sports facility to come up in Uttarakhand’s Pabo: Mandaviya",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTEhqS2xUSVdOb09WcXpfN0Rpazd0N1R6YXZ1TXNkaTlwZEJPejMyODEzcmdjR2RTYlAwRUlhVW9DVTRCRm9RQzM0eXFOYndjZFlLV1ItUlUwdDJmWnlJNDVHMk1WQVQxaE1wNWg1TG1EN0VsWmU5dFdlWGpJTkJURjA5QllpdDBMSk1Ib0lVaGtvdlg0eUR3YWVMNXQxRDBJUkEtc0FyUjd3dkhXcmcxaGtrTnRidmwtLXR1WHFTeEZ6cl8y0gHKAUFVX3lxTE1NXzZsTEthVlVrRWV5ZUpTNDlWaVA2U1FFTXEyYjdzVWZCbkVnYzVGaXNYRnhNeE5DVTdJd0pkVmdtN3hsYWttS0FFZlhDdE13Wm9BV05OdGxmM3JVZWE1TEdBQ2Myd0xaYmc2VDFPc2hGX1pQanYyOW02MWxzanppUzlIbUNjbVI2cHJoX2dZcmtyaml2WFdPeFA5TjZET2xqdnlNeXNjZTg4bzN5bXdBeVlDNXNqMElELXBOc05WTTlvQ042bmNrN3c?oc=5",
-     "source": "The Statesman"
-    }
-   ],
-   "added": "2026-12-31T18:38:10.713Z",
-   "details": [
-    {
-     "k": "घोषक",
-     "v": "मनसुख मांडविया"
-    },
-    {
-     "k": "जिला",
-     "v": "पाबो पौरि गर्‍हवाल जिले में स्थित है",
-     "t": "g"
-    }
-   ],
-   "sum": "मंत्री मनसुख मांडविया ने उत्तराखंड के पाबो में 10 करोड़ रुपये की राशि से एक खेल मैदान बनाने की योजना घोषित की, जिससे स्थानीय खेल सुविधाओं में सुधार होगा।",
-   "quiz": {
-    "q": "मनसुख मांडविया ने पाबो में कितनी राशि की खेल सुविधा की घोषणा की",
-    "a": "10 करोड़ रुपये"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "3fdf06debd",
-   "date": "2026-12-31",
-   "fact": "चम्पावत विधानसभा क्षेत्र में 43 इंटरलॉकिंग सड़क मार्गों का निर्माण किया जाएगा।",
-   "cat": "परियोजना/अवसंरचना",
-   "imp": 2,
-   "tag": "चम्पावत इंटरलॉकिंग मार्ग",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Pithoragarh News: चंपावत विधानसभा क्षेत्र में बनेंगे 43 इंटरलॉकिंग मार्ग",
-     "link": "https://www.amarujala.com/uttarakhand/pithoragarh/43-interlocking-roads-will-be-constructed-in-the-champawat-assembly-constituency-pithoragarh-news-c-229-1-cpt1011-148563-2026-12-31",
-     "source": "Amar Ujala"
-    }
-   ],
-   "added": "2026-12-31T18:38:10.713Z",
-   "details": [
-    {
-     "k": "बजट",
-     "v": "3.80 करोड़ रुपये से अधिक"
-    },
-    {
-     "k": "घोषक",
-     "v": "मुख्यमंत्री"
-    },
-    {
-     "k": "जिला",
-     "v": "चम्पावत उत्तराखंड का एक जिला है",
-     "t": "g"
-    }
-   ],
-   "sum": "मुख्यमंत्री के आदेश पर चम्पावत विधानसभा क्षेत्र में 43 इंटरलॉकिंग सड़क मार्गों के निर्माण के लिए 3.80 करोड़ रुपये से अधिक की मंजूरी दी गई, जिससे ग्रामीण क्षेत्रों में आवागमन आसान होगा।",
-   "quiz": {
-    "q": "चम्पावत विधानसभा क्षेत्र में कितने इंटरलॉकिंग मार्गों का निर्माण किया जाएगा",
-    "a": "43 इंटरलॉकिंग मार्ग"
-   },
-   "depth": "article"
+    "q": "गंगा एक्सप्रेसवे का विस्तार किस शहर तक होना है?",
+    "a": "हरिद्वार"
+   }
   },
   {
    "id": "76bb1bea82",
    "date": "2026-12-30",
-   "fact": "बैनी-भुली योजना: उत्तराखंड सरकार ने 30 दिसंबर 2026 को 10,000 रुपये की पहली किस्त 5.21 लाख महिलाओं के खातों में भेजी, योजना का शुभारंभ किया।",
+   "fact": "मुख्यमंत्री धामी ने 30 दिसंबर 2026 को रुद्रप्रयाग में मुख्यमंत्री बैणी-भुली आर्थिक स्वावलंबन योजना शुरू की और 5.20 लाख से अधिक महिलाओं के खातों में ₹10,000 की पहली किस्त भेजी।",
    "cat": "योजना/नीति",
    "imp": 3,
-   "tag": "बैनी-भुली योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "बैणी-भुली योजना की पहली किस्त",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "Uttarakhand Cabinet Clears 27 Decisions, UPNL Pay Hike, Higher Sugarcane Prices Among Key Announcements",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWHB1YTZBWHlpb3k5d1I3MWxIdHJ5MXJzTlotemJFTElzdmQ1MTBDNFpmOG1BdG9yVHZHd2xUMnV3UndKSDY0RUdxT2ZHOVczX0J5S2ZvM2l1SGpKelQyMDIxRWxYWU8tbnI0N21VUG1DOGx1VUVfdE1qOFBBVG4zbmxiRFVkLVZMZGswX0hTZEQ1T2lUSExQNy1mNjVQSjNfUnM3N3lST011ZGRIQlBSNVNfVXpaSnROcmNkUGpzMnh2MUJkUnRjRmFZQVkwNWNHY19QMHBVRUpBZ9IB3wFBVV95cUxNOTJnbjhnVmRFNGlMaUJFMVhYeE9BQkIzbW9nQWFwaVdQdDJxQ3M0bjlOUWh5cDN0dFFRN2ktU2s5eUJ5ZWhTeE5hT2xvOTN6aTQzMElCM0JtemZLWVJocW5QOV9BbU9Jd0RleDlOLU45MzNnTjZkbk01UmVoNVZlemNiQURYdWU4MXA1ZGR3VnlVQ2R0QjZqNHlKZmpSX2FRbVBQanVobnIweUwtRWZkLVFHT2duZDJVNmpJZnY1c0QzYXF6bjU3T09zTWRlYTJFYnJuOTZmQV9mcFE0b0Fv?oc=5",
-     "source": "ABP Live English"
-    },
-    {
-     "title": "बाबा केदार की धरती से उत्तराखंड में 'बैणी-भुली योजना' की शुरुआत, 5.21 लाख महिलाओं के खातों में भेजे 10000 रुपये",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXpHM0Z1a0Q3eDM1SXkzZWc0VWpNZUxLMl80Zkt1R3pJRnF3MW81NGNCYnUxM2VFVkZpaWtzaGhlYzJ6SVNpYzdTbi1YTkJDbFRnVUltOTZJWkdpZkhQclc0ZWdCVVRFaFBFSEtWQm9PUHR6Yzh0akZmYk1VZF9tZXlwRjBrNWNnSENZazVnRDRsOVpxcjRJQmxac3lHTldONFpvZENNdmVUMEx5TjVFeGFlUC1IdzYybEE?oc=5",
-     "source": "Jagran"
-    },
-    {
-     "title": "उत्तराखंड के 13 जिलों में बैणी-भुली योजना शुरू, रुद्रप्रयाग को 483 करोड़ की सौगात",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUUZXdUpIcFVfN01vUXUyc1pLcVhuc2ZOdmhfR1NwdHVIQy03Y3FlVTZObzBReFFpWG9mN2hjSXhTdWVzeDRDTjB0SUY2M3h2MnZkUWYzQjNQdFYyZFdPUDFZdlpES0Y4ajBaTjdQeU5pMGdzQmhMdXFmS1Y2SXpIVUF1dGVCQWU2bW5kNE9sM1NZSG9LT2xWN2YwNkNjZDk1UkdMQUtxTFE0Tm5XZHNFWkJ3UnNhZHZBX3Zhbw?oc=5",
-     "source": "Jagran"
-    },
-    {
-     "title": "\"Lakhpati Didis to become Crorepati Didis\": CM Dhami at Baini-Bhuli scheme launch",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXNGQ2VvcmVXTUV3bUpxWkhSVW1HODVSc19uWUNlQ2ZjUnBSRDFub2s4WWlNVmJBVGppR0tyLTFMWkFuNlluTzNaRGdvTkFuQWxhaGVoMndBMHhTeEx4UmVaU0dFS1k2R1JBUkZoRUotbDVDRFMwUnFVTEZ1TTBfcFdOY0dmVHJvYmNaUEdSMzV6eU53YnlIdEgxa0QxYVlwSmdmZjdodEtSRU9vUzJhQ09jRVRKeEk1ZFJDNTM3QQ?oc=5",
-     "source": "https://www.indiagazette.com/"
-    },
-    {
-     "title": "उत्तराखंड: धामी सरकार ने महिलाओं के लिए शुरू की योजना, ऋतु खंडूरी को सौंपी बड़ी कमान",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUFkzVE9oV1dGZ0ZPdnE2ZmQweU4yOTZJRThEMlNRT2hVYktQLWRSZlNiSFlmSllTVGMzZ0xZYXJLOUo4WWlFYnBZNnBoSjdqNmZfVWhsZm8wblJxVUlQT0hQdEVGNWFlZ05kVHFIVGlFcUViMmVKMU40dnpBX0VuSllVa2tIYkowQ2p2TWUyRHZGamkycTRhbE9xSjg2U3dEU2ZQUF9xb1ZFX05YelVfTVNlaUw5SlpmcDEybF9pbGJnNEZDT1FZb25DRDhzV19wLVl1ZHp5OXJ4aUo20gHiAUFVX3lxTFBpTlE0ak5hVVh2Q251bldPLWF2S0FqdUxfWGhmWkpZUWhZUXp5MHYxX2llaFAzUWVJRTlGaXc5SVJ2MVBkbUpzVlZMVDZGaDBsMGZVNnZHZWpqcUF1U0xvTE1mWFhhaDJYU0JJUG1KVGp6UXJBYVVaM3pPSEpDS0N1SXFOVl9lVWp5MzRaekZ6ckJfdmNBUktwUFlIRjIzZmhONUpXTm9UUGJ2UzNEQzZ3SmJTSFVrTTlwN0pnbjFaUmIydEZ6YnBacFB0SVRFUlM3Rk9CUTB6T1lQYVBjX19Qd0E?oc=5",
-     "source": "AajTak"
-    },
-    {
-     "title": "उत्तराखंड में चुनाव से पहले महिलाओं को तोहफा, धामी सरकार ने शुरू की बेनी भूली योजना",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZng0RkVZSGc4Q3IxNkJkVVBCeG01VmQxem9UbXVqclA5R2lCbmdGOGpHTHpiZ01ZVVZyZzRUTTFGOTlsbVRMUzFtcmxqOTdhLWJ6UzYxYkpCOXhIbXJNVC1OaU1pZ3lhdnFnajNFVGxHWExSb3J1NFRFR1AtMl9kajFvQmg1WVZMYmo0dFRjbUpKdzhFRm94LVhSVDAxM3lOaV9uOUVDR3VZMnpJWDRGeFhyeDBDV2NDcThGR21OUmpBRzFuMHVleHpURnNzT0VIdzFjTFlmTmN3eFdtMTFOaVdZYlRXbHJK0gHuAUFVX3lxTE5aOWhLaHZBNkdPQjVIMWplTEpSNi1MS0w0Rks3cW1zLVBUTjhITU5BMXVFYVJSRTJkVUVRazB4ZFA0cTVMSHltS1FMZmZnZ013bEVUVExpdFRmVDhqcXJFUGxrMUpuX2lOVy0yMG9zUnlxbXFVMmRXcnVsd2R6YXpfWVloY0NvWXVRQ3FRX1hCTXBQNWFlbVpDUmN1V1BYWktuZlM2UmJNMnR0UkF6dlg0YWotY2M5VDJrVVRSSW1GNVpQT3k0NW5uMlN3bTdiak9GUUlBNjBpckY2TkhOYXNnX1BLTU5UblkwX1Nvb1E?oc=5",
+     "title": "5.20 लाख महिलाओं के खाते में आए ₹10-10 हजार",
+     "link": "https://aajtak.in/india/uttarakhand/story/uttarakhand-cm-pushkar-singh-dhami-launches-baini-bhuli-scheme-women-ntc-dhrj-dskc-2735163-2026-12-30",
      "source": "AajTak"
     }
    ],
    "added": "2026-12-30T18:39:25.529Z",
    "details": [
     {
-     "k": "मुख्य मंत्री",
-     "v": "पुष्कर सिंह धामी ने योजना का शुभारंभ किया"
+     "k": "कुल सहायता",
+     "v": "हर पात्र महिला को ₹10,000 की दो किस्तों में ₹20,000"
     },
     {
-     "k": "जिलों की संख्या",
-     "v": "योजना 13 जिलों में लागू हुई"
+     "k": "पात्र",
+     "v": "स्वयं सहायता समूहों से जुड़ी महिलाएँ"
     },
     {
-     "k": "रुद्रप्रयाग को आवंटन",
-     "v": "रुद्रप्रयाग को 483 करोड़ रुपये की सौगात मिली"
+     "k": "भुगतान",
+     "v": "DBT से, पहली किस्त में ₹520 करोड़ से अधिक"
     },
     {
-     "k": "कुल लाभ",
-     "v": "दो किस्तों में प्रत्येक महिला को कुल ₹20 हज़ार मिलेगा"
-    },
-    {
-     "k": "रुद्रप्रयाग",
-     "v": "रुद्रप्रयाग उत्तराखंड का एक जिला है, जहाँ गंगा के उद्गम स्थल स्थित हैं",
-     "t": "g"
+     "k": "मंत्रिमंडल मंज़ूरी",
+     "v": "15 दिसंबर 2026"
     }
    ],
    "quiz": {
-    "q": "बैणी‑भुली योजना के तहत पहली किस्त में प्रत्येक महिला को कितना भुगतान किया गया?",
-    "a": "₹10 हज़ार"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "5420d6cb1b",
-   "date": "2026-12-30",
-   "fact": "गन्ना मूल्य में प्रति क्विंटल 50 रुपये की वृद्धि की गई",
-   "cat": "योजना/नीति",
-   "imp": 3,
-   "tag": "गन्ना मूल्य वृद्धि",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "उत्तराखण्डः धामी कैबिनेट के 27 बड़े फैसले! गन्ना मूल्य में 50 रुपये की बढ़ोतरी, उपनल कर्मियों को राहत! रुद्रपुर में खुलेगा एएनटीएफ थाना",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWndMRUJuc0o5Y2E2dUEweC1VQ2k5YXBrXzRaTC1VUm5PZVd0Mm5vbDYtczl5UHNELWJjRWFvQXhmZG81MDRCOThJWHBpZHlWMlRxYmpCZUstaHcwVjUwMTZCM2JQZzlwZzlwb1h3S1JhLXg2MDFaejFCWThLYnFjeHd5cmpTcWZnV3FscjdwMWQ2bEZTNF9SSFNB?oc=5",
-     "source": "Awaaz 24X7"
-    }
-   ],
-   "added": "2026-12-31T18:36:19.032Z",
-   "details": [
-    {
-     "k": "लाभार्थी किसान",
-     "v": "1.80 लाख किसान"
-    },
-    {
-     "k": "देश में सर्वाधिक",
-     "v": "भारत में सबसे अधिक SAP"
-    }
-   ],
-   "sum": "सरकार ने गन्ने का समर्थन मूल्य 405 से बढ़ाकर 455 रुपये प्रति क्विंटल कर दिया, जिससे 1.80 लाख किसानों को लाभ होगा।",
-   "quiz": {
-    "q": "गन्ने का नया समर्थन मूल्य (SAP) कितना निर्धारित किया गया?",
-    "a": "455 रुपये प्रति क्विंटल"
-   },
-   "depth": "headlines"
-  },
-  {
-   "id": "cb6de7d030",
-   "date": "2026-12-30",
-   "fact": "उत्तराखंड बायो-एनर्जी नीति को राज्य कैबिनेट ने मंजूरी दी, बायोमास ऊर्जा को बढ़ावा देने के लिए प्रमुख दिशा-निर्देश स्थापित किए।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "बायो-एनर्जी नीति",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand Bio-Energy Policy Clears Biomass Push",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03OEFGanF3YlplaVBSN21mUjQ4TW95cmxWclB3MHRiVFR6bkxTSEhjVmZmd2U0dl95aGVwdkFkcnVobnZXd0lzcTBPY1ZDYTFnWkUyallMeDdJSGZBazEtdnUtNVRhYk4ydEFsUlJ2Zk5saEsyRVc4QkVR?oc=5",
-     "source": "Urban Acres"
-    }
-   ],
-   "added": "2026-12-30T18:39:25.529Z",
-   "details": [
-    {
-     "k": "नीति वर्ष",
-     "v": "2026"
-    },
-    {
-     "k": "नोडल एजेंसी",
-     "v": "उत्तarakंड नवीकरणीय ऊर्जा विकास एजेंसी (UREDA) राज्य में नवीकरणीय ऊर्जा को बढ़ावा देती है",
-     "t": "g"
-    }
-   ],
-   "depth": "headlines"
-  },
-  {
-   "id": "ab2d69c217",
-   "date": "2026-12-30",
-   "fact": "उत्तarakंड ने महिलाओं को व्यवसाय के लिए 20,000 रुपये देने वाली नई योजना शुरू की, कुल 520 करोड़ रुपये का बजट आवंटित किया गया।",
-   "cat": "योजना/नीति",
-   "imp": 2,
-   "tag": "महिला उद्यमी योजना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
-   "refs": [
-    {
-     "title": "Uttarakhand launches scheme to give women ₹20,000 each for businesses",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVm85SjJhQ3RHNTFjbTlUa0tvQmdrRDdEWDhENXdpQjlqZnJyc3dYbEpaUGEzSWNkZTZMR2V1TGtCU1I3ektWV0h3dWVkZDZrYTRUZmdYRHJHWThxc1R1T0dpSkZzd094Zy02bFEwX2tIbGFPbG95YnA0QTc0QnU5QmVZRDVxUGF2WlhOTGdVNWZ0V1ZpNjJ5RjdQYzJoOFc2cml0OWl6dnpUUEM5Wk9tVGZwejk?oc=5",
-     "source": "NewsBytes"
-    },
-    {
-     "title": "Uttarakhand scheme transfers ₹520 crore to women, backs rural enterprise",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUxWTWs5LVVhRllQQTdGWlNaZnFMSTBCUDk2N3BpY01aa1ZudkY0QUtYdXFNR3AzN29kV0Fza2JrbGNwbUx0TkxhQmVSVnhjVlIxalBHallTYTlYcnFVYzRpWHRHdURESjJQeF8yYXYzcm5RRG12eC1fRHJuQlJ1NzJkN2xadEFDbFZ6Sl9vcXU0ZDlRclVHUktybVFBWW9OOWlvdVFJWGRyTkpkLVV1M0pBR2lsUmNtUEVNNHg1LXBmQQ?oc=5",
-     "source": "Livemint"
-    }
-   ],
-   "added": "2026-12-30T18:39:25.529Z",
-   "details": [
-    {
-     "k": "सहायक ऋण",
-     "v": "10 लाख रुपये तक ब्याज‑मुक्त ऋण"
-    }
-   ],
-   "sum": "उत्तराखंड सरकार ने महिलाओं को छोटे व्यवसाय शुरू करने के लिये 20,000 रुपये की आर्थिक सहायता देने की नई योजना शुरू की, जिससे महिला उद्यमिता को प्रोत्साहन मिलेगा।",
-   "quiz": {
-    "q": "इस योजना के तहत प्रत्येक महिला को कितनी राशि दी जाएगी?",
-    "a": "20,000 रुपये"
-   },
-   "depth": "headlines"
+    "q": "बैणी-भुली योजना में पात्र महिला को कुल कितनी सहायता मिलेगी?",
+    "a": "₹20,000, दो किस्तों में"
+   }
   },
   {
    "id": "f6f857bf83",
-   "date": "2026-12-30",
-   "fact": "रुद्रपुर में एएनटीएफ (एंटी-नारकोटिक टास्क फोर्स) थाना स्थापित किया गया",
+   "date": "2026-12-29",
+   "fact": "उत्तराखंड कैबिनेट ने 29 दिसंबर 2026 को एंटी नारकोटिक्स टास्क फोर्स निदेशालय और रुद्रपुर के नारकोटिक्स पुलिस स्टेशन के लिए पद सृजन को मंज़ूरी दी।",
    "cat": "प्रशासन",
    "imp": 2,
-   "tag": "रुद्रपुर एएनटीएफ थाना",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "कैबिनेट: नारकोटिक्स थाना रुद्रपुर",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखण्डः धामी कैबिनेट के 27 बड़े फैसले! गन्ना मूल्य में 50 रुपये की बढ़ोतरी, उपनल कर्मियों को राहत! रुद्रपुर में खुलेगा एएनटीएफ थाना",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWndMRUJuc0o5Y2E2dUEweC1VQ2k5YXBrXzRaTC1VUm5PZVd0Mm5vbDYtczl5UHNELWJjRWFvQXhmZG81MDRCOThJWHBpZHlWMlRxYmpCZUstaHcwVjUwMTZCM2JQZzlwZzlwb1h3S1JhLXg2MDFaejFCWThLYnFjeHd5cmpTcWZnV3FscjdwMWQ2bEZTNF9SSFNB?oc=5",
-     "source": "Awaaz 24X7"
+     "title": "धामी मंत्रिमंडल की बैठक में 27 प्रस्ताव पास",
+     "link": "https://www.etvbharat.com/hi/state/cabinet-meeting-chaired-by-uttarakhand-cm-dhami-uts26122903716",
+     "source": "ETV Bharat"
     }
    ],
    "added": "2026-12-31T18:36:19.032Z",
    "details": [
     {
-     "k": "पहला गिरफ़्तारी",
-     "v": "दो युवक, 25.98 ग्राम स्मैक, 6,150 रुपये, दो मोबाइल, बाइक जब्त"
+     "k": "निदेशालय",
+     "v": "कुल 28 पद (25 नियमित, 3 आउटसोर्स) और तकनीकी विशेषज्ञ पद"
+    },
+    {
+     "k": "नारकोटिक्स थाना",
+     "v": "रुद्रपुर (ऊधम सिंह नगर), 20 नियमित पद"
     }
    ],
-   "sum": "रुद्रपुर में एंटी-नारकोटिक टास्क फोर्स (ANTF) थाना खोला गया, जहाँ पहले ही दो युवक को स्मैक और अन्य सामान के लिए गिरफ्तार किया गया।",
    "quiz": {
-    "q": "रुद्रपुर में स्थापित एएनटीएफ थाने ने अपने पहले ऑपरेशन में क्या बरामद किया?",
-    "a": "दो युवक, 25.98 ग्राम स्मैक, 6,150 रुपये, दो मोबाइल, बाइक"
-   },
-   "depth": "headlines"
+    "q": "कैबिनेट ने नारकोटिक्स पुलिस स्टेशन के पद किस शहर के लिए मंज़ूर किए?",
+    "a": "रुद्रपुर"
+   }
   },
   {
    "id": "5c2c172a18",
    "date": "2026-12-30",
-   "fact": "CM धामी ने 937 होमगार्ड्स को नियुक्ति पत्र सौंपे और 9,000 फीट से ऊपर ड्यूटी पर 300 रुपये दैनिक भत्ता घोषित किया",
+   "fact": "मुख्यमंत्री धामी ने 30 दिसंबर 2026 को देहरादून में 937 होमगार्ड स्वयंसेवकों को नियुक्ति पत्र दिए और 9,000 फीट या अधिक ऊँचाई पर ड्यूटी की दैनिक प्रोत्साहन राशि ₹200 से ₹300 करने की घोषणा की।",
    "cat": "प्रशासन",
    "imp": 2,
-   "tag": "होमगार्ड नियुक्ति",
-   "model": "cf/@cf/openai/gpt-oss-120b",
+   "tag": "937 होमगार्ड नियुक्ति",
+   "model": "manual-review",
    "refs": [
     {
-     "title": "उत्तराखंड में 937 होमगार्ड्स को CM धामी ने सौंपे नियुक्ति पत्र, 9 हजार फीट से अधिक ऊंचाई पर ड्यूटी करने वालों को अब मिलेंगे 300 रुपये प्रतिदिन",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZ3FzeTc2ZnBuN09fSlVMTXBxYjBBN1F3Q0NxT3ZtdnhiZllBTVN6Z3ZaMEJNVUZucFNPTmt3dUhObVpyOUtERm13X1lRa1ZxRHdEbFlFSVAzbmU2Y0FYTDlsbWZZTG5TU0JhNUhaNnZVX042NktlU2ViVHFrb3R1bkNOWUFHWEpjTHV2VFdpQWxhbFZ3VEJZMU5UeTg2U2MtZkpnTUF4akxtSFV3b2dJSV9LUUNiS1FSeGRjcGMyek1QMFh0SFFKeUJTdUhaWWdvVUZ3NmdtQmhBV29nR0xQa01zU01LVlZ4MHlwOGdOX2ZEdkJKMGE5V2dKNzk1TlVpMzlkVmlrYlpXdmVxWU5uMElkSHZrNm8?oc=5",
-     "source": "Abcnews.media"
+     "title": "937 होमगार्ड स्वयंसेवकों को सौंपा नियुक्ति पत्र",
+     "link": "https://www.etvbharat.com/hi/state/cm-dhami-handed-over-appointment-letters-to-937-newly-recruited-home-guard-volunteers-in-uttarakhand-uts26123003461",
+     "source": "ETV Bharat"
     }
    ],
    "added": "2026-12-31T18:36:19.032Z",
    "details": [
     {
-     "k": "घोषणाकर्ता",
-     "v": "मुख्यमंत्री पुष्कर सिंह धामी ने घोषणा की"
+     "k": "937 में",
+     "v": "सीधी भर्ती के 920 और 17 मृतक आश्रित"
     },
     {
-     "k": "मुख्यमंत्री पदभार",
-     "v": "पुष्कर सिंह धामी 4 जुलाई 2021 से उत्तराखंड के मुख्यमंत्री",
-     "t": "g"
+     "k": "कार्यक्रम स्थल",
+     "v": "ननूरखेड़ा, देहरादून"
     }
    ],
-   "sum": "मुख्यमंत्री पुष्कर सिंह धामी ने 937 नवनियुक्त होमगार्ड्स को नियुक्ति पत्र सौंपे और 9,000 फीट से ऊपर ड्यूटी करने वालों को 300 रुपये दैनिक भत्ता घोषित किया।",
    "quiz": {
-    "q": "उच्च ऊँचाई पर ड्यूटी करने वाले होमगार्ड्स को दैनिक कितना भत्ता दिया गया?",
-    "a": "300 रुपये"
-   },
-   "depth": "headlines"
+    "q": "9,000 फीट से ऊपर ड्यूटी करने वाले होमगार्ड की नई प्रोत्साहन राशि कितनी घोषित हुई?",
+    "a": "₹300 प्रतिदिन"
+   }
   },
   {
    "id": "756e9d1206",
@@ -21475,6 +21125,41 @@
     "a": "93.46"
    },
    "depth": "article"
+  },
+  {
+   "id": "nasha30dec26",
+   "date": "2026-12-30",
+   "cat": "योजना/नीति",
+   "imp": 3,
+   "tag": "नशामुक्त उत्तराखंड अभियान",
+   "fact": "मुख्यमंत्री धामी ने 30 दिसंबर 2026 को देहरादून से नशामुक्त उत्तराखंड अभियान शुरू किया; पहले चरण में पाँच ज़िले शामिल हैं।",
+   "details": [
+    {
+     "k": "पहला चरण",
+     "v": "देहरादून, हरिद्वार, पौड़ी, ऊधम सिंह नगर और नैनीताल"
+    },
+    {
+     "k": "आगे",
+     "v": "सभी 13 ज़िलों में विस्तार"
+    },
+    {
+     "k": "स्कूल",
+     "v": "प्रहरी क्लब और स्कूलों के आसपास 100 मीटर का बफ़र ज़ोन"
+    }
+   ],
+   "quiz": {
+    "q": "नशामुक्त उत्तराखंड अभियान के पहले चरण में कितने ज़िले हैं?",
+    "a": "पाँच"
+   },
+   "model": "manual-review",
+   "added": "2026-12-31T19:45:00.000Z",
+   "refs": [
+    {
+     "title": "नशामुक्त उत्तराखंड अभियान",
+     "link": "https://www.etvbharat.com/hi/state/cm-dhami-launched-drug-free-uttarakhand-campaign-uts26123006031",
+     "source": "ETV Bharat"
+    }
+   ]
   }
  ],
  "updated": "2027-01-01T01:41:02.508Z"
