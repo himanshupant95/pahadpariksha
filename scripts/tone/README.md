@@ -10,7 +10,7 @@ Himanshu approved this on 25 Dec 2026 (model: NCERT Class 12 history, but simple
 5. `box-shabd` (शब्द समझिए): hard words explained simply. `box-exam`: key dates together at the end of a section.
 6. Bold only names, dates and terms an examiner asks.
 7. Keep tables, timelines, one-liners, quizzes, tricks, diagrams, FAQ, section ids and URLs. Current affairs, answer keys, PYQ and mock pages stay short: only fix clipped or mixed wording.
-8. Never lose a name, date or number. Never add drama or a fact that the page or an official source does not give. Disputed points stay in a मत-भेद or सावधान box.
+8. Never lose a name, date or number. Never add drama or a fact that the page or an official source does not give. Write one checked fact, never a comparison of sources ("कुछ स्रोत ... लिखते हैं"). A मत-भेद box is only for a real historians' debate that exams ask about, in one or two lines.
 9. No semicolons, no slashes, no copied NCERT text.
 
 ## How

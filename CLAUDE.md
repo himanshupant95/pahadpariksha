@@ -7,3 +7,4 @@
 - Site notes and history: `HANDOFF.md`.
 - Writing style for every page, and the rewrite progress list: `scripts/tone/README.md`. The whole-site rewrite is approved, so finished chapters can go live after the checks.
 - From 1 Jan 2027: reels and social posts are paused. Make one only when Himanshu asks. The current job is deeper chapters, prelims only (no mains-style content).
+- Himanshu, 2 Jan 2027: content must be easy to understand, fact-checked and uncluttered. Check the sources yourself, then write one clear fact. Never write "this source says X, that one says Y" in a chapter, FAQ, card or news item, and never explain why sources differ. Keep both views only for a real debate among historians that exams ask about, in one short line. The source goes in the source list at the end. Disputed past-paper answers still show the commission's key and the reason.
