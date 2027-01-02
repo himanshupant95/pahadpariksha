@@ -861,3 +861,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - Read in Chrome with pdf.js. Text is Kruti Dev, so search with its key spellings (वन पंचायत = `ou iapk;r`). Chapters 20-27 are image-only and were not read.
 - Lower PCS 2026 Set C Q37 is D (sixth, page 103), not C. Q35 confirmed D (chapter 1). UKPSC lifted both lines from this survey: check it first for state economy questions.
 - Van panchayats 11,217 confirmed. vanpanchayat.in hosts a "Panchayati Van Niyamavali, 2026" that replaces the 2005 rules, but it is a draft (no number or date). Do not publish it until it is notified in the gazette.
+
+## 2 Jan 2027: whole-site language and fact clean-up
+
+- Common spellings are fixed at build time by the `WORDS` map in `astro.config.mjs` (for example उत्तराखण्ड to उत्तराखंड). It skips past papers, answer keys, mock tests, exam pages, notices and the Hindi section, which keep the original spelling. Add new pairs there.
+- Spelling questions in `src/data/mock` contain wrong spellings on purpose. Never run a find-and-replace over their options.
+- Single values now used everywhere: Garhwal division 1969, Almora capital 1563, 968 glaciers (GSI), 1991-2001 growth 20.41%, Act 29 of 2000 assented 25 August 2000, 54 papers and 1,512 questions (34 recent full papers in `/pyq/`).

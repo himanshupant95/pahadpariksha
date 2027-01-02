@@ -9,7 +9,7 @@
  {"q": "HTTPS का डिफ़ॉल्ट पोर्ट नंबर:", "options": ["80", "21", "443", "25"], "answer": 2, "explain": "HTTP 80, HTTPS 443, FTP 21, SMTP 25।"},
  {"q": "ईमेल भेजने के लिए प्रयोग होने वाला प्रोटोकॉल:", "options": ["POP3", "IMAP", "SMTP", "FTP"], "answer": 2, "explain": "SMTP भेजता है; POP3 और IMAP प्राप्त करते हैं।"},
  {"q": "ईमेल की किस प्रति में प्राप्तकर्ता का पता दूसरों से छिपा रहता है?", "options": ["To", "CC", "BCC", "Reply All"], "answer": 2, "explain": "BCC = Blind Carbon Copy।"},
- {"q": "नेटवर्क से जुड़ते ही डिवाइस को अपने-आप IP पता देने वाला प्रोटोकॉल:", "options": ["DNS", "DHCP", "SMTP", "Telnet"], "answer": 1, "explain": "DHCP = Dynamic Host Configuration Protocol।"},
+ {"q": "नेटवर्क से जुड़ते ही डिवाइस को अपने आप IP पता देने वाला प्रोटोकॉल:", "options": ["DNS", "DHCP", "SMTP", "Telnet"], "answer": 1, "explain": "DHCP = Dynamic Host Configuration Protocol।"},
  {"q": "निम्न में से कौन-सा वेब ब्राउज़र नहीं है?", "options": ["Firefox", "Safari", "Google", "Edge"], "answer": 2, "explain": "Google एक सर्च इंजन है; Chrome उसका ब्राउज़र है।"},
  {"q": "HTML क्या है?", "options": ["प्रोग्रामिंग भाषा", "मार्कअप भाषा", "ऑपरेटिंग सिस्टम", "डेटाबेस"], "answer": 1, "explain": "HTML = HyperText Markup Language, पेज की बनावट बताती है।"},
  {"q": "HTML में हाइपरलिंक बनाने के लिए कौन-सा टैग प्रयोग होता है?", "options": ["<link>", "<a>", "<href>", "<url>"], "answer": 1, "explain": "<a href=\"...\"> एंकर टैग है; href उसका एट्रिब्यूट।"},

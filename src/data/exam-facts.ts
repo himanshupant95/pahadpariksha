@@ -86,7 +86,7 @@ export const GROUPS: FactGroup[] = [
     id: 'geo-biodiversity', page: '/geography/biodiversity-protected-areas/', title: 'संरक्षित क्षेत्र, उद्यान और पशु-धन',
     facts: [
       {
-        t: '<b>विनोग (बेनोग) माउंटेन क्वेल अभयारण्य</b> देहरादून ज़िले में <b>मसूरी</b> के पास है। इसे 2 सितंबर 1993 को घोषित किया गया। इसका नाम "पहाड़ी बटेर" (Mountain Quail) पर है, जो आख़िरी बार 1876 में देखी गई थी।',
+        t: '<b>बिनोग (बेनोग) माउंटेन क्वेल अभयारण्य</b> देहरादून ज़िले में <b>मसूरी</b> के पास है। इसे 2 सितंबर 1993 को घोषित किया गया। इसका नाम "पहाड़ी बटेर" (Mountain Quail) पर है, जो आख़िरी बार 1876 में देखी गई थी।',
         src: [
           { t: 'Wikipedia: Mussoorie (Benog) Wildlife Sanctuary', u: 'https://en.wikipedia.org/wiki/Mussoorie_Wildlife_Sanctuary' },
           { t: 'BirdLife: Binog Sanctuary IBA', u: 'https://datazone.birdlife.org/site/factsheet/binog-sanctuary--bhadraj--jharipani-iba-india' },
