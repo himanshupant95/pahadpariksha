@@ -11,8 +11,16 @@ export const digestUpdated: string | undefined = (data as any).updated;
 // Recruitment logistics (vacancies, calendars, admit cards, results) belong on /notices/, not in current affairs.
 // Keep an exam/recruitment item only when it is a structural change: a cabinet decision, law, rules or pattern change.
 const STRUCTURAL = /कैबिनेट|मंत्रिमंडल|अधिनियम|कानून|विधेयक|नियमावली|नियम में|पैटर्न|संशोधन|आयोग का गठन/;
+// Google News gives only redirect links, and decoding them is not allowed. So a page shows the publisher's own link
+// where a point has one; otherwise it names the publisher without a link. digest.json keeps the originals for the checker.
+const isRedirect = (l?: string) => /^https?:\/\/news\.google\.com\//.test(l || '');
+export function publicRefs(refs: Ref[] = []): Ref[] {
+  const out = refs.map((r) => ({ ...r, link: !isRedirect(r.read) && r.read ? r.read : isRedirect(r.link) ? '' : r.link, read: undefined }));
+  const direct = out.filter((r) => r.link);
+  return direct.length ? direct : out;
+}
 const isNotice = (p: Point) => p.cat === 'परीक्षा/भर्ती' && !STRUCTURAL.test(`${p.fact} ${p.tag}`);
-export const points = (): Point[] => (((data as any).points ?? []) as Point[]).filter((p) => !isNotice(p)).slice().sort((a, b) => b.date.localeCompare(a.date) || b.imp - a.imp);
+export const points = (): Point[] => (((data as any).points ?? []) as Point[]).filter((p) => !isNotice(p)).map((p) => ({ ...p, refs: publicRefs(p.refs) })).sort((a, b) => b.date.localeCompare(a.date) || b.imp - a.imp);
 
 const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
 const d0 = (s: string) => new Date(s + 'T00:00:00Z');

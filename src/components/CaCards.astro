@@ -53,7 +53,7 @@ const href = (r: Point['refs'][number]) => r.read || r.link;
               </section>
             )}
             {srcs.length > 0 && (
-              <p class="src"><span>स्रोत</span>{srcs.map((r) => <a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'}</a>)}</p>
+              <p class="src"><span>स्रोत</span>{srcs.map((r) => href(r) ? <a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'}</a> : <span class="nl">{r.source || 'समाचार'}</span>)}</p>
             )}
           </div>
         </details>
@@ -102,6 +102,7 @@ const href = (r: Point['refs'][number]) => r.read || r.link;
   .ans p { margin: 8px 0 0; font-weight: 700; color: #142019; }
   .src { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .82rem; }
   .src span { color: #4b5b54; margin-right: 2px; }
+  .src .nl { border: 1px dashed #d9e5e0; border-radius: 999px; padding: 3px 10px; margin: 0; }
   .src a { color: #142019; text-decoration: none; border: 1px solid #d9e5e0; border-radius: 999px; padding: 3px 10px; }
   .src a:hover { border-color: var(--c); color: var(--c); }
   @media (max-width: 560px) {

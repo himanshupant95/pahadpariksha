@@ -1,14 +1,56 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { SITE } from '../../data/site';
+const desc = 'हिमांशु पंत, पहाड़ परीक्षा के लेखक और UKSSSC, UKPSC के अभ्यर्थी। वे तथ्य कैसे जाँचते हैं, किन स्रोतों को मानते हैं और गलती कैसे बताएँ।';
 const schema = [{
-  '@context': 'https://schema.org', '@type': 'ProfilePage',
-  mainEntity: { '@type': 'Person', name: SITE.author.nameEn, alternateName: SITE.author.name, url: SITE.url + SITE.author.url, jobTitle: 'SEO Specialist', knowsAbout: ['Uttarakhand GK', 'UKSSSC', 'UKPSC'] },
+  '@context': 'https://schema.org', '@type': 'ProfilePage', dateModified: '2027-01-02', inLanguage: 'hi-IN',
+  mainEntity: { '@type': 'Person', name: SITE.author.nameEn, alternateName: SITE.author.name, url: SITE.url + SITE.author.url, jobTitle: 'SEO Specialist', description: desc,
+    knowsAbout: ['Uttarakhand GK', 'UKSSSC', 'UKPSC'], knowsLanguage: ['hi', 'en'], sameAs: SITE.founderSameAs,
+    worksFor: { '@type': 'Organization', name: SITE.name, url: SITE.url + '/' } },
+}, {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'होम', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: SITE.author.name, item: SITE.url + SITE.author.url } ],
 }];
 ---
-<Base title={`${SITE.author.name} — लेखक`} description={`${SITE.author.name}, ${SITE.name} के लेखक — उत्तराखंड प्रतियोगी परीक्षाओं के अभ्यर्थी।`} schema={schema}>
+<Base title={`${SITE.author.name}: लेखक, परिचय और तथ्य-जाँच का तरीका`} description={desc} schema={schema}>
+  <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> › लेखक</nav>
   <h1>{SITE.author.name}</h1>
-  <p>नमस्ते! मैं हिमांशु हूँ। उत्तराखंड (कोटद्वार) से जुड़ा हूँ, अंग्रेज़ी में MA हूँ और पेशे से SEO विशेषज्ञ हूँ। मैं स्वयं UKSSSC और UKPSC परीक्षाओं की तैयारी कर रहा हूँ।</p>
-  <p>तैयारी के दौरान बनाए गए नोट्स, ट्रिक्स और क्विज़ को मैं इस वेबसाइट पर व्यवस्थित रूप में साझा करता हूँ, ताकि दूसरे अभ्यर्थियों को भी सही और परीक्षा-केंद्रित सामग्री मुफ़्त में मिल सके। हर तथ्य को मानक पुस्तकों और पिछले प्रश्न पत्रों से मिलाकर लिखा जाता है।</p>
-  <p>संपर्क: <a href="/contact/">संपर्क पेज</a></p>
+  <p class="lead">नमस्ते! मैं हिमांशु हूँ। पहाड़ परीक्षा मैं ही लिखता और चलाता हूँ। मैं ख़ुद भी UKSSSC और UKPSC की परीक्षाओं की तैयारी कर रहा हूँ।</p>
+
+  <h2>मेरा परिचय</h2>
+  <p>मैं उत्तराखंड के कोटद्वार से जुड़ा हूँ। मैंने अंग्रेज़ी में MA किया है और पेशे से SEO विशेषज्ञ हूँ। मैं किसी आयोग या सरकारी विभाग से जुड़ा नहीं हूँ।</p>
+  <p>तैयारी के दौरान बनाए गए नोट्स, ट्रिक्स और क्विज़ मैं इस साइट पर व्यवस्थित करके रखता हूँ, ताकि दूसरे अभ्यर्थियों को भी सही और परीक्षा-केंद्रित सामग्री मुफ़्त में मिल सके।</p>
+
+  <h2>मैं तथ्य कैसे जाँचता हूँ</h2>
+  <p>परीक्षा में एक गलत तारीख़ भी अंक काट देती है, इसलिए हर तथ्य के लिए स्रोत इसी क्रम में देखा जाता है:</p>
+  <ol>
+    <li><b>सरकारी स्रोत:</b> विभागों की वेबसाइटें, शासनादेश, गज़ट, जनगणना, बजट और आयोग के विज्ञापन।</li>
+    <li><b>मानक पुस्तकें:</b> जाने-माने इतिहासकारों और विश्वविद्यालयों की किताबें।</li>
+    <li><b>समाचार एजेंसियाँ और प्रतिष्ठित अख़बार:</b> जैसे PTI और ANI।</li>
+    <li><b>बाकी संदर्भ:</b> केवल तब, जब ऊपर के तीनों में तथ्य न मिले।</li>
+  </ol>
+  <p>दो स्रोत अलग बात कहें तो ऊपर वाला स्रोत माना जाता है और अंतर पेज पर लिख दिया जाता है। पिछले प्रश्नपत्रों के उत्तर आयोग की उत्तर कुंजी से मिलाए जाते हैं। जहाँ कुंजी और सरकारी स्रोत में फ़र्क हो, वहाँ दोनों उत्तर कारण के साथ दिए जाते हैं।</p>
+  <p>रोज़ के करेंट अफेयर्स चुनने और लिखने में AI की मदद ली जाती है। उसके बाद बिंदुओं की समीक्षा होती है और गलत बिंदु सुधारे या हटाए जाते हैं। पूरी प्रक्रिया <a href="/methodology/">कार्यप्रणाली</a> पेज पर है।</p>
+
+  <h2 id="galti">गलती दिखे तो ऐसे बताइए</h2>
+  <p>सावधानी के बाद भी गलती रह सकती है। कोई तथ्य गलत लगे तो <a href="/contact/">संपर्क फ़ॉर्म</a> से तीन बातें भेजिए:</p>
+  <ul>
+    <li>पेज का लिंक और वह लाइन जो गलत है।</li>
+    <li>सही जानकारी क्या है।</li>
+    <li>उसका स्रोत, जैसे सरकारी वेबसाइट, विज्ञप्ति या किताब का नाम और पेज।</li>
+  </ul>
+  <p>संदेश सीधे मुझ तक पहुँचता है। जाँच में बात सही निकली तो पेज ठीक करके उसकी अपडेट तारीख़ बदल दी जाती है।</p>
+
+  <h2>यहाँ से शुरू कीजिए</h2>
+  <ul>
+    <li><a href="/gk/">उत्तराखंड का सामान्य ज्ञान</a>: इतिहास, भूगोल, संस्कृति और राजव्यवस्था के अध्याय</li>
+    <li><a href="/pyq/">पिछले प्रश्नपत्र</a>: UKPSC और UKSSSC के प्रश्न, उत्तर और व्याख्या</li>
+    <li><a href="/mock-test/">फ़्री मॉक टेस्ट</a>: पुलिस, स्नातक स्तर और लोअर PCS</li>
+  </ul>
+  <p class="muted">यह भी देखिए: <a href="/about/">हमारे बारे में</a> · <a href="/disclaimer/">अस्वीकरण</a></p>
 </Base>
+<style>
+  .lead { font-size: 1.1rem; }
+  .muted { color: var(--muted); font-size: .92rem; margin-top: 28px; }
+</style>
