@@ -62,7 +62,6 @@ const schema: Record<string, unknown>[] = [
                 <ul>{i.pts.map((p) => <li>{p}</li>)}</ul>
                 {i.static && i.static.length > 0 && <><p class="lbl">स्थैतिक जोड़</p><ul class="st">{i.static.map((s) => <li>{s}</li>)}</ul></>}
                 <p class="ex"><b>परीक्षा दृष्टि:</b> {i.exam}</p>
-                {i.differ && <p class="df"><b>स्रोतों में भिन्नता:</b> {i.differ}</p>}
                 {i.uk && <p class="uk">🏔️ उत्तराखण्ड कनेक्शन</p>}
                 <p class="src"><b>{i.tag === '✅' ? '✅ सत्यापित' : '☑️ पुष्ट'}</b> | {hd(i.date)} | स्रोत: {i.src.map(([t, u], k) => <>{k > 0 && ' · '}<a href={u} rel="noopener" target="_blank">{t}</a></>)}</p>
               </div>

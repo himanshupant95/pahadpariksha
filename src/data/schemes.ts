@@ -67,7 +67,7 @@ export const SCHEMES: Scheme[] = [
     aim: 'BPL व वंचित वर्ग की बालिकाओं को 12वीं के बाद उच्च शिक्षा के लिए प्रोत्साहन।',
     who: '12वीं उत्तीर्ण BPL/अनुसूचित जाति-जनजाति की बालिकाएँ।',
     benefit: 'एकमुश्त प्रोत्साहन राशि (पुस्तकों या वेबसाइटों में ₹50,000-51,000 तक बताई जाती है)। 2015-16 व 2016-17 के 33,216 वंचित आवेदकों को 2021 में लाभ देने की घोषणा।',
-    status: 'merged', note: '2017 में नंदा गौरा योजना में समाहित। प्रारंभ-वर्ष पर स्रोतों में अंतर: 2006-07, कुछ पोर्टल 2015 बताते हैं।',
+    status: 'merged', note: '2017 में नंदा गौरा योजना में समाहित।',
     src: [{ t: 'समाज कल्याण विभाग: गौरा देवी कन्याधन योजना पोर्टल', u: 'http://escholarship.uk.gov.in/frmGauradeviDefault.aspx' }] },
   { id: 'ems108', name: '108 आपातकालीन एम्बुलेंस सेवा', year: 2008, when: 'मई 2008', cm: 'बी.सी. खंडूड़ी', dept: 'चिकित्सा स्वास्थ्य विभाग (PPP)', sector: 'health',
     aim: 'पहाड़ों में दुर्घटना, प्रसव और गंभीर बीमारी में तुरंत निःशुल्क एम्बुलेंस।',
@@ -342,7 +342,7 @@ export const CENTRAL: Scheme[] = [
     who: 'असंबद्ध ग्रामीण बसावटें: पर्वतीय राज्यों में कम आबादी वाली बसावटें भी पात्र।',
     benefit: 'केंद्र-प्रायोजित ग्रामीण सड़क व पुल निर्माण। चरण I–III के बाद अब PMGSY-IV।',
     ut: 'PMGSY-III में 212 सड़कें (2,288 किमी) व 9 पुल स्वीकृत। 2024-25 में 814 किमी सड़क बनी, ₹933 करोड़ व्यय (लक्ष्य ₹900 करोड़)। PMGSY-IV में 1,490 सड़क-विहीन बसावटें चिह्नित, पहले चरण में लगभग 8,500 किमी का सर्वे; ₹1,706.94 करोड़ से 1,228 किमी सड़कें (309 बसावटें) स्वीकृत।',
-    status: 'active', note: 'PMGSY-IV सर्वे लंबाई पर स्रोतों में 8,500 किमी व 8,750 किमी दोनों आँकड़े हैं।',
+    status: 'active',
     src: [PIBJ('Indian Masterminds: PMGSY-III: 212 सड़कें, 2,288 किमी (संसद उत्तर)', 'https://indianmasterminds.com/news/uttarakhand-sanctioned-212-roads-under-pmgsy-iii-confirms-rural-development-ministry-details-inside-132532/'), PIBJ('Garhwal Post: 2024-25 में ₹933 करोड़ व्यय, PMGSY-IV सर्वे', 'https://garhwalpost.in/?p=80733'), PIBJ('Indian Masterminds: PMGSY-IV: ₹1,706.94 करोड़, 1,228.2 किमी, 309 बसावटें', 'https://indianmasterminds.com/news/uttarakhand-65-crore-crop-insurance-farmers-agriculture-initiatives-172731/')] },
 
   { id: 'c-namamigange', scope: 'central', name: 'नमामि गंगे कार्यक्रम', en: 'Namami Gange Programme (NMCG)', year: 2014, when: '2014 (फ़्लैगशिप कार्यक्रम), मिशन-II 2026 तक', cm: 'केंद्र: प्रधानमंत्री नरेंद्र मोदी', dept: 'जल शक्ति मंत्रालय: राष्ट्रीय स्वच्छ गंगा मिशन (NMCG)', sector: 'water',
@@ -366,7 +366,7 @@ export const CENTRAL: Scheme[] = [
     who: 'देहरादून, टिहरी, पौड़ी, रुद्रप्रयाग, चमोली: 5 ज़िले।',
     benefit: '125 किमी लाइन, 12 स्टेशन (योग नगरी ऋषिकेश से कर्णप्रयाग या सेवई), लगभग 83% मार्ग सुरंग में। 16 मुख्य सुरंगें (लगभग 104 किमी) + 12 एस्केप सुरंगें (लगभग 98 किमी) = लगभग 213 किमी सुरंग-खुदाई। 19 बड़े पुल।',
     ut: 'सुरंग-8 (देवप्रयाग-जनासू) 14.58 किमी: देश की सबसे लंबी परिवहन सुरंग। TBM से खोदी गई। दिसंबर 2026 तक मुख्य सुरंगों का 102 किमी और एस्केप सुरंगों का 96 किमी से अधिक काम पूरा (लोकसभा उत्तर, 23 दिसंबर)। कुल प्रगति लगभग 79%। 11 सितंबर 2026 को एस्केप सुरंग-1 (10.847 किमी, परियोजना की दूसरी सबसे लंबी) का ब्रेकथ्रू, 41वाँ ब्रेकथ्रू।',
-    status: 'build', note: 'समय-सीमा व लागत बार-बार बदली: पहले दिसंबर 2026, फिर 2028 (रेलवे बोर्ड, अप्रैल 2026), और सितंबर 2026 की रिपोर्टों में दिसंबर 2029 तथा लगभग ₹37,000 करोड़ (पहले ~₹24,600 करोड़ बताई गई)। सुरंगों की संख्या भी स्रोतों में 16/17/28 लिखी मिलती है, 16 मुख्य + 12 एस्केप = 28 सुरंगें, यही संगति है।',
+    status: 'build', note: 'अब पूरा होने का लक्ष्य दिसंबर 2029 है और लागत लगभग ₹37,000 करोड़ (सितंबर 2026)। कुल 28 सुरंगें हैं: 16 मुख्य और 12 एस्केप।',
     src: [PIBJ('ThePrint/PTI (23 दिसंबर 2026): 102 किमी मुख्य सुरंगें पूरी', 'https://theprint.in/india/rishikesh-karnaprayag-rail-project-construction-of-over-102-km-main-line-tunnels-completed/3134474/'), PIBJ('ThePrint/PTI (13 अप्रैल 2026): 2028 लक्ष्य, 14.58 किमी सुरंग', 'https://theprint.in/india/rvnl-to-complete-rishikesh-karnaprayag-project-by-2028-chairman-railway-board/2903857'), PIBJ('Swarajya (9 सितंबर 2026): 206/213 किमी, 78% प्रगति, दिसंबर 2029', 'https://swarajyamag.com/infrastructure/rishikesh-karnaprayag-rail-line-in-uttarakhand-nearly-206-km-of-213-km-tunnel-excavation-complete-40-of-46-breakthroughs-achieved'), PIBJ('NewKerala/ANI (22 अक्टूबर 2026): 12 स्टेशन, 83% सुरंग, 19 पुल', 'https://www.newkerala.com/news/a/rishikesh-karnaprayag-rail-line-uttarakhands-lifeline-future-ashwini-vaishnaw-125.htm')] },
 
   { id: 'c-chardham', scope: 'central', name: 'चारधाम सड़क परियोजना (ऑल-वेदर रोड)', en: 'Char Dham Pariyojana / Chardham Mahamarg', year: 2016, when: 'शिलान्यास 27 दिसंबर 2016, देहरादून', cm: 'केंद्र: प्रधानमंत्री नरेंद्र मोदी', dept: 'सड़क परिवहन एवं राजमार्ग मंत्रालय (NHIDCL, BRO, राज्य PWD)', sector: 'infra',
@@ -374,7 +374,7 @@ export const CENTRAL: Scheme[] = [
     who: 'चारधाम यात्री, सीमांत क्षेत्र, सेना।',
     benefit: 'लगभग 825 किमी राष्ट्रीय राजमार्गों का चौड़ीकरण (53 पैकेज), भूस्खलन-उपचार, सुरंगें, बाईपास, लागत लगभग ₹12,000 करोड़।',
     ut: 'प्रधानमंत्री ने शिलान्यास के समय इसे 2013 की आपदा के मृतकों को श्रद्धांजलि बताया। 100 किमी से छोटे 53 पैकेजों में बाँटने पर पर्यावरण-प्रभाव आकलन (EIA) से बचने की आलोचना हुई। मामला सर्वोच्च न्यायालय तक गया और रक्षा-आवश्यकता को देखते हुए डबल-लेन चौड़ाई की अनुमति मिली। केंद्र ने न्यायालय को लगभग 75% काम पूरा होने की जानकारी दी। सिलक्यारा सुरंग इसी परियोजना का हिस्सा है (अलग कार्ड)।',
-    status: 'build', note: 'कुल लंबाई स्रोतों में 825 किमी (मंत्रालय या अधिकांश रिपोर्ट), लगभग 889 किमी और "900 किमी से अधिक", तीनों मिलते हैं। परीक्षा में विकल्प देखकर 825 किमी (53 पैकेज) सबसे सुरक्षित। सर्वोच्च न्यायालय ने 14 दिसंबर 2021 को रक्षा ज़रूरतों के आधार पर डबल-लेन चौड़ाई की अनुमति दी।',
+    status: 'build', note: 'कुल लंबाई 825 किमी है, जो 53 पैकेज में बँटी है। सर्वोच्च न्यायालय ने 14 दिसंबर 2021 को रक्षा ज़रूरतों के आधार पर डबल-लेन चौड़ाई की अनुमति दी।',
     src: [PIBJ('Swarajya (अगस्त 2024): ₹12,000 करोड़, 825 किमी, शिलान्यास दिसंबर 2016', 'https://swarajyamag.com/infrastructure/char-dham-connectivity-silkyara-tunnel-nears-major-breakthrough-after-last-years-severe-setback'), PIBJ('Construction World: 53 पैकेज, 825 किमी', 'https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/construction-of-291-km-out-of-825-km-complete-in-char-dham-project/38012'), PIBJ('Construction World: "75% पूर्ण", SC में केंद्र, EIA आलोचना', 'https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/char-dham-road-project-75-complete;-centre-informs-sc/63743')] },
 
   { id: 'c-silkyara', scope: 'central', name: 'सिलक्यारा-बड़कोट सुरंग (बाबा बौखनाग सुरंग)', en: 'Silkyara Bend–Barkot Tunnel, NH-134', year: 2023, when: 'हादसा 12 नवंबर 2023, ब्रेकथ्रू 16 अप्रैल 2025', cm: 'केंद्र: सड़क परिवहन मंत्रालय (NHIDCL)', dept: 'सड़क परिवहन एवं राजमार्ग मंत्रालय: NHIDCL', sector: 'infra',
@@ -382,7 +382,7 @@ export const CENTRAL: Scheme[] = [
     who: 'चारधाम यात्री, उत्तरकाशी ज़िला।',
     benefit: '4.531 किमी सुरंग। धरासू से यमुनोत्री की दूरी लगभग 20 किमी और सफ़र लगभग एक घंटा कम।',
     ut: '12 नवंबर 2023 (दीपावली) को सुरंग का हिस्सा धँसने से 41 श्रमिक फँसे। 17 दिन के बहु-एजेंसी अभियान के बाद 28 नवंबर 2023 को सभी 41 सुरक्षित निकाले गए, अंतिम चरण में "रैट-होल माइनर्स" ने हाथ से खुदाई की। 16 अप्रैल 2025 को दोनों छोर मिले (ब्रेकथ्रू)। मुख्यमंत्री ने इसे स्थानीय देवता बाबा बौखनाग के नाम पर रखने की घोषणा की और सुरंग-मुख पर बौखनाग मंदिर का उद्घाटन हुआ।',
-    status: 'build', note: 'लागत पर मत-भेद: ₹1,384 करोड़ कुल लागत है (केंद्रीय मंत्रिमंडल, 2018), ₹853 करोड़ मुख्यमंत्री ने ब्रेकथ्रू के दिन बताए। दूरी में कमी: केंद्रीय मंत्रिमंडल के अनुसार लगभग 20 किमी। अख़बारों में 25-26 किमी इसलिए मिलता है कि सुरंग पुरानी सड़क के 25.6 किमी हिस्से की जगह लेती है।',
+    status: 'build', note: 'कुल लागत ₹1,384 करोड़ है। सुरंग से दूरी लगभग 20 किमी घटेगी।',
     src: [PIBJ('PIB, केंद्रीय मंत्रिमंडल (20 फ़रवरी 2018): धरासू-यमुनोत्री दूरी लगभग 20 किमी कम', 'https://pib.gov.in/PressReleasePage.aspx?PRID=1521024'), PIBJ('PIB (13 नवंबर 2023): 25.6 किमी की जगह 4.531 किमी', 'https://pib.gov.in/PressReleasePage.aspx?PRID=1976714'), PIBJ('Tribune: ब्रेकथ्रू, ₹853 करोड़, बौखनाग नाम', 'https://www.tribuneindia.com/news/uttarakhand/silkyara-tunnel-achieves-breakthrough-cm-dhami-says-it-will-be-renamed-after-baba-baukhnag'), PIBJ('Tribune: 12 नवंबर 2023 हादसा, 17 दिन, रैट-होल माइनर्स', 'https://www.tribuneindia.com/news/india/after-2023-setback-silkyara-tunnel-breakthrough-achieved')] },
 
   { id: 'c-pmjay', scope: 'central', name: 'आयुष्मान भारत: प्रधानमंत्री जन आरोग्य योजना (AB PM-JAY)', en: 'Ayushman Bharat PM-JAY', year: 2018, when: '23 सितंबर 2018 (राष्ट्रीय शुभारंभ)', cm: 'केंद्र: प्रधानमंत्री नरेंद्र मोदी', dept: 'स्वास्थ्य एवं परिवार कल्याण मंत्रालय: राष्ट्रीय स्वास्थ्य प्राधिकरण। राज्य स्वास्थ्य प्राधिकरण (SHA) उत्तराखंड', sector: 'health',
@@ -406,7 +406,7 @@ export const CENTRAL: Scheme[] = [
     who: 'उत्तराखंड, उत्तर प्रदेश, हिमाचल प्रदेश, हरियाणा, राजस्थान, दिल्ली।',
     benefit: 'लोहारी गाँव (देहरादून) के पास यमुना पर 204 मीटर ऊँचा बाँध। 300 MW बिजली, 33,780 हेक्टेयर सिंचाई, 78.83 MCM पेयजल और औद्योगिक जल।',
     ut: 'जल-घटक का 90% केंद्र, 10% छह राज्य (1994 के यमुना जल-बँटवारा MoU के अनुपात में)। बिजली-घटक की पूरी लागत उत्तराखंड देगा और पूरी 300 MW बिजली उत्तराखंड को मिलेगी। काम 1987 में शुरू हुआ था, 1992 में लगभग 35% प्रगति पर रुका। 2018 लागत ₹3,966.51 करोड़, संशोधित ₹5,747.17 करोड़ (2018 मूल्य-स्तर)। ऊपरी यमुना की अन्य परियोजनाएँ: व्यासी (देहरादून, 120 MW), किशाऊ (660 MW), रेणुकाजी (हिमाचल)।',
-    status: 'build', note: 'कुछ समाचारों में क्षमता 330 MW लिखी है, PIB के अनुसार 300 MW सही। पूर्णता-वर्ष स्रोतों में अलग-अलग है, इसलिए यहाँ नहीं लिखा।',
+    status: 'build', note: 'क्षमता 300 MW है।',
     src: [PIBJ('PIB (27 अगस्त 2018): ₹3,966.51 करोड़, 300 MW, 90:10', 'https://pib.gov.in/PressReleasePage.aspx?PRID=1544027'), PIBJ('PIB (28 अगस्त 2018): 33,780 हे., 78.83 MCM', 'https://pib.gov.in/PressReleasePage.aspx?PRID=1544111'), PIBJ('Free Press Journal: UP अंश, संशोधित लागत ₹5,747.17 करोड़', 'https://www.freepressjournal.in/amp/uttar-pradesh/up-cabinet-approves-356-crore-share-for-lakhwar-multipurpose-water-project'), PIBJ('Wikipedia: निर्माण इतिहास (1987, 1992)', 'https://en.wikipedia.org/wiki/Lakhwar_Dam')] },
 
   { id: 'c-jjm', scope: 'central', name: 'जल जीवन मिशन: हर घर जल', en: 'Jal Jeevan Mission (JJM)', year: 2019, when: '15 अगस्त 2019', cm: 'केंद्र: प्रधानमंत्री नरेंद्र मोदी', dept: 'जल शक्ति मंत्रालय (पेयजल एवं स्वच्छता विभाग)। राज्य में पेयजल विभाग या जल संस्थान', sector: 'water',
@@ -430,7 +430,7 @@ export const CENTRAL: Scheme[] = [
     who: 'नैनीताल ज़िला (हल्द्वानी व आसपास), ऊधम सिंह नगर। उत्तर प्रदेश के रामपुर-बरेली क्षेत्र।',
     benefit: 'जमरानी गाँव के पास गौला (गोला) नदी पर बाँध, गौला रामगंगा की सहायक। मौजूदा गौला बैराज को जल। 14 MW बिजली। हल्द्वानी को 42.70 MCM पेयजल (10.65 लाख आबादी)।',
     ut: 'कुल लागत ₹2,584.10 करोड़, केंद्रीय सहायता ₹1,557.18 करोड़, शेष कार्यों में केंद्र:राज्य 90:10, पूर्णता मार्च 2028। PMKSY 2.0 (2021-22 से) के AIBP घटक में शामिल होने वाली 7वीं परियोजना। परियोजना 1975 से लंबित थी।',
-    status: 'build', note: 'केंद्रीय राशि पर मत-भेद: PIB/CCEA ₹1,557.18 करोड़। मुख्यमंत्री के बयान में ₹1,730 करोड़। परीक्षा के लिए PIB का आँकड़ा लीजिए।',
+    status: 'build', note: 'केंद्र की राशि ₹1,557.18 करोड़ है।',
     src: [PIBJ('TaxTMI (PIB प्रति): CCEA 25.10.2023, ₹2,584.10/₹1,557.18 करोड़', 'https://www.taxtmi.com/news?id=26934'), PIBJ('ThePrint: 14 MW, 42.70 MCM, 10.65 लाख', 'https://theprint.in/economy/cabinet-approves-inclusion-of-jamrani-dam-multipurpose-project-under-pmksy-aibp/1818986'), PIBJ('Organiser: मुख्यमंत्री: 1975 से लंबित, ₹1,730 करोड़', 'https://organiser.org/2023/10/28/203772/bharat/uttarakhand/uttarakhand-centre-has-given-nod-for-jamrani-dam-project-says-chief-minister-pushkar-singh-dhami/')] },
 
   { id: 'c-parvatmala', scope: 'central', name: 'पर्वतमाला: केदारनाथ व हेमकुंड साहिब रोपवे', en: 'National Ropeways Development Programme: Parvatmala Pariyojana', year: 2025, when: 'CCEA स्वीकृति 5 मार्च 2025', cm: 'केंद्र: CCEA (अध्यक्ष: प्रधानमंत्री नरेंद्र मोदी)', dept: 'सड़क परिवहन एवं राजमार्ग मंत्रालय: नेशनल हाईवेज़ लॉजिस्टिक्स मैनेजमेंट लि. (NHLML)', sector: 'infra',
