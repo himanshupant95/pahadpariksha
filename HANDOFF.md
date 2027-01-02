@@ -839,3 +839,9 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - All 17 pages read for dated and checkable lines. Corrected: P.C. Joshi was CPI general secretary 1935-47, not in 1952. Kirti Shah got CSI in Jan 1899 and KCSI in Jan 1903 (Gazette), not CIE 1898 / KCSI 1901 as in the UOU book. Almora Akhbar had closed before Shakti began on 15 Oct 1918.
 - Added: Rampur Tiraha fake-arms verdict (30 June 2026), Kurur Badi Jat 2026 vs Nauti Raj Jat 2027, Ardh Kumbh 2027 (11 baths, 4 Amrit Snan, 15 March added), Koshyari Padma Bhushan 2026, B.C. Khanduri card, Sahitya Bhushan 2025 (Jiten Thakur), Lakshya Sen Asian Games team bronze, Kumaoni speakers 2011 (20,81,057).
 - RECHECK: Sainya Dham inauguration after 3 Jan 2027, Raj Jat 2027 dates, 39th National Games dates, Padma awards on 25 Jan 2027.
+
+## 2027-01-02: audit fixes (branch audit-fixes-jan-2027)
+- Police mocks: constable 2 and 3, SI 2 and 3 (`scripts/police-mocks-build.py`, 240 unused questions from the chapter quizzes, none repeated from another mock).
+- "Checked on" dates for the police syllabus and the graduate form live in `src/data/checked.ts`. Check the official site, then change the date there.
+- Google News redirect links no longer appear on any page: `publicRefs()` in `src/lib/digest.ts` shows the publisher's own link, or the publisher's name without a link. 12 points got publisher links by hand. To add one, put the article URL in that point's `refs` in digest.json.
+- Homepage line is "सारी पढ़ाई मुफ़्त" (PDFs are paid). Author page rewritten: background, source order, how to report an error.

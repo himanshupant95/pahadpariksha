@@ -9,7 +9,7 @@ interface Props { items: Point[]; showDate?: boolean; showCat?: boolean; compact
 const { items, showDate = false, showCat = true, compact = false, numbered = false, collapsible = false, open = false, anchors = false } = Astro.props;
 const Tag = numbered ? 'ol' : 'ul';
 const uniq = (refs: Point['refs']) => refs.filter((r, i, a) => a.findIndex((x) => x.source === r.source) === i);
-// readable publisher link first (Google News redirect links only as fallback)
+// publisher link, or no link at all (see publicRefs in lib/digest.ts)
 const href = (r: Point['refs'][number]) => r.read || r.link;
 const facts = (p: Point) => (p.details || []).filter((d) => d.t !== 'g');
 const gk = (p: Point) => (p.details || []).filter((d) => d.t === 'g');
@@ -43,7 +43,7 @@ const gk = (p: Point) => (p.details || []).filter((d) => d.t === 'g');
               {p.quiz && <div class="quiz"><h4 class="sec">❓ अभ्यास प्रश्न</h4><p class="q">{p.quiz.q}</p><details class="ans"><summary>उत्तर देखिए</summary><p>{p.quiz.a}</p></details></div>}
             </>) : has && <ul class="dets">{p.details!.map((d) => <li><b>{d.k}:</b> {d.v}</li>)}</ul>}
             {srcs.length > 0 && (
-              <p class="readmore">पूरी ख़बर पढ़िए: {srcs.slice(0, 4).map((r, i) => <>{i > 0 && ' · '}<a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'} ↗</a></>)}</p>
+              <p class="readmore">{srcs.some(href) ? 'पूरी ख़बर पढ़िए' : 'स्रोत'}: {srcs.slice(0, 4).map((r, i) => <>{i > 0 && ' · '}{href(r) ? <a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'} ↗</a> : r.source || 'समाचार'}</>)}</p>
             )}
           </div>
         </details>
@@ -55,7 +55,7 @@ const gk = (p: Point) => (p.details || []).filter((d) => d.t === 'g');
           {showCat && <span class="cat">{p.cat}</span>}
           {p.tag && <span class="tag">#{p.tag}</span>}
           {showDate && <span class="dt">{fmtShort(p.date)}</span>}
-          {!compact && <span class="src">स्रोत: {srcs.slice(0, 3).map((r, i) => <>{i > 0 && ', '}<a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'}</a></>)}{srcs.length > 3 && ` +${srcs.length - 3}`}</span>}
+          {!compact && <span class="src">स्रोत: {srcs.slice(0, 3).map((r, i) => <>{i > 0 && ', '}{href(r) ? <a href={href(r)} target="_blank" rel="noopener nofollow">{r.source || 'समाचार'}</a> : r.source || 'समाचार'}</>)}{srcs.length > 3 && ` +${srcs.length - 3}`}</span>}
         </div>
       </>)}
     </li>
