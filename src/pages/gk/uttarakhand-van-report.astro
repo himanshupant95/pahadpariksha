@@ -55,14 +55,7 @@ const faq = [
   hideHero={true}
   faq={faq}
 >
-  <div class="keypoints">
-    <h2>यह पेज क्यों</h2>
-    <ul>
-      <li>वन आवरण, सबसे अधिक वन वाला ज़िला और वनाग्नि लगभग हर UKSSSC और UKPSC परीक्षा में पूछे जाते हैं।</li>
-      <li>आँकड़े भारतीय वन सर्वेक्षण (FSI) की <b>भारत वन स्थिति रिपोर्ट (ISFR) 2023</b> और उस पर आधारित सरकारी तालिकाओं से हैं। यही नवीनतम रिपोर्ट है।</li>
-      <li>जाँच: {CHECKED}। ISFR 2025 आने पर यह पेज नए आँकड़ों से अपडेट होगा।</li>
-    </ul>
-  </div>
+  <p class="muted">आँकड़े: भारतीय वन सर्वेक्षण (FSI) की <b>भारत वन स्थिति रिपोर्ट (ISFR) 2023</b>, जो अब तक की नवीनतम रिपोर्ट है। जाँच: {CHECKED}।</p>
   <nav class="jump" aria-label="इस पेज पर">{toc.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
 
   <Figure file="5/53/An_old_growth_forest_of_oak%2C_maple_and_rhododendrons_near_Peethsain_in_Dudhatoli_mountains.jpg" alt="दूधातोली में बाँज, मेपल और बुरांश का पुराना घना वन" caption="दूधातोली (पीठसैंण के पास) का पुराना बाँज-बुरांश वन: ऐसे वन "अत्यधिक" या "मध्यम सघन" श्रेणी में आते हैं।" author="Rohit Gosain" license="CC BY-SA 4.0" w={960} />
@@ -257,6 +250,7 @@ const faq = [
 
   <h2 id="srot">स्रोत</h2>
   <ol class="sources">
+    <li>उत्तराखंड वन विभाग की कार्ययोजना (राष्ट्रीय हरित अधिकरण, OA 1122/2024): 11,217 वन पंचायतें, 4,52,644.29 हेक्टेयर: <a href="https://www.greentribunal.gov.in/sites/default/files/news_updates/Response%20Affidavit%20on%20behalf%20of%20R%202%20in%20OA%20No%201122%20of%202024%20(NEWS%20ITEM%20TITLED%20DEHRADUN%20UTTARAKHAND%20KE%20104%20SQUARE%20KILOMETRE%20JUNGLE%20PAR%20KABZA...pdf" rel="nofollow noopener" target="_blank">greentribunal.gov.in</a></li>
     <li>PTI (15 मार्च 2024): वन पंचायत संशोधन नियमावली, 11,217 वन पंचायतें: <a href="https://theprint.in/india/uttarakhand-cabinet-approves-forest-panchayat-amendment-rules/2002305/" rel="nofollow noopener" target="_blank">theprint.in</a></li>
     <li>DD India (मई 2026): वनाग्नि के दस साल के आँकड़े, पिरूल ₹10 प्रति किलो: <a href="https://ddindia.co.in/2026/05/uttarakhand-plans-reward-scheme-of-up-to-rs-1-lakh-to-strengthen-fight-against-forest-fires/" rel="nofollow noopener" target="_blank">ddindia.co.in</a></li>
     <li>FAO: उत्तराखंड की वन पंचायतें, 1921 की समिति और 1931 के नियम: <a href="https://openknowledge.fao.org/server/api/core/bitstreams/f6b4106c-6f85-4c29-afe5-4e079b036bc4/content" rel="nofollow noopener" target="_blank">openknowledge.fao.org</a></li>

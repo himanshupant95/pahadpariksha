@@ -845,3 +845,14 @@ All exam pages compared with sssc.uk.gov.in, ukssscrecruitment.in and psc.uk.gov
 - "Checked on" dates for the police syllabus and the graduate form live in `src/data/checked.ts`. Check the official site, then change the date there.
 - Google News redirect links no longer appear on any page: `publicRefs()` in `src/lib/digest.ts` shows the publisher's own link, or the publisher's name without a link. 12 points got publisher links by hand. To add one, put the article URL in that point's `refs` in digest.json.
 - Homepage line is "सारी पढ़ाई मुफ़्त" (PDFs are paid). Author page rewritten: background, source order, how to report an error.
+
+## 2027-01-02 (evening): competitor sources removed, facts corrected
+- Himanshu: no competitor source anywhere on the site; official sources, PIB, ANI/PTI or national press only. All GKToday, AffairsCloud, govtschemes.in, Utkarsh, Samveg, Devbhoomi Darshan, uttarakhandhub, myexamdata, Bharat Notes, Chronicle India, SSBCrack and Manorama Yearbook links are gone. `scripts/check-sources.mjs` (first build step) fails on any new one in pages or data; `COMPETITOR` in `src/lib/digest.ts` hides them from the daily news; `COACHING` in `scripts/fetch-news.mjs` stops them at the feed. Keep the three lists in step.
+- Gram panchayats: 7,817 (LGD report opened 2 Jan 2027) everywhere. 7,499 = 2025 pradhan posts in 12 districts. 7,485 (SEC) and 7,950 (state portal) are explained on the panchayati-raj page only.
+- Silkyara: about 20 km, Dharasu to Yamunotri (PIB, Cabinet, 20 Feb 2018). 25-26 km in the press = the 25.6 km of old road it replaces.
+- Van panchayats: 11,217 and 4,52,644.29 ha (Uttarakhand Forest Department document filed in the NGT). Gomukh: about 3,950 m.
+- Full-literacy cabinet decision: 18 June 2026 (PTI), not 19. Bagadtoli: first village in the country (census director, ETV Bharat). Baini-Bhuli announcement: 17 Nov (DD News). Himalaya Diwas: The Hindu reported the declaration on 10 Sep 2014; PIB says 2015; both are on the page.
+- District census figures (population, sex ratio, literacy) for all 13 districts were matched with the Census of India PCA table, catalog/6191, which replaced census2011.co.in.
+- Still on Wikipedia, needs page-by-page checking: 12 district pages, vibhutiyan, shiksha, a few in exam-facts.ts, lower-pcs-2026-key.ts, schemes.ts (Lakhwar), veshbhusha, biodiversity, chand and parmar pages, national-ca weeks 20 and 27 Dec.
+- Lower PCS 2026 series A paper: the commission shows it only after candidate login (pscuk.net.in, roll number and date of birth), so the comparison with our Set C text needs Himanshu. Objections close 5 Jan 2027, 23:59.
+- X asked for a phone QR check on the owner's account, so no X feed was read.
