@@ -161,7 +161,7 @@ const factSheet: { h: string; id: string; pic?: Pic; rows: [string, string][] }[
     rows: [
     ['राज्य पशु', 'कस्तूरी मृग'],
     ['राज्य पक्षी', 'मोनाल'],
-    ['राज्य वृक्ष', 'बुराँस'],
+    ['राज्य वृक्ष', 'बुरांश'],
     ['राज्य पुष्प', 'ब्रह्मकमल'],
     ['राज्य तितली', 'कॉमन पीकॉक (2016)'],
     ['राज्य मछली', 'गोल्डन महसीर'],
@@ -174,7 +174,7 @@ const factCount = factSheet.reduce((n, g) => n + g.rows.length, 0);
 
 const hubFaq = [
   { q: 'उत्तराखंड की राजधानी क्या है?', a: 'देहरादून राजधानी है और गैरसैंण (भराड़ीसैंण) 2020 से ग्रीष्मकालीन राजधानी है।' },
-  { q: 'उत्तराखंड का राज्य पशु, पक्षी, वृक्ष और पुष्प क्या है?', a: 'राज्य पशु कस्तूरी मृग, राज्य पक्षी मोनाल, राज्य वृक्ष बुराँस और राज्य पुष्प ब्रह्मकमल है। राज्य तितली कॉमन पीकॉक और राज्य खेल फ़ुटबॉल है।' },
+  { q: 'उत्तराखंड का राज्य पशु, पक्षी, वृक्ष और पुष्प क्या है?', a: 'राज्य पशु कस्तूरी मृग, राज्य पक्षी मोनाल, राज्य वृक्ष बुरांश और राज्य पुष्प ब्रह्मकमल है। राज्य तितली कॉमन पीकॉक और राज्य खेल फ़ुटबॉल है।' },
   { q: 'उत्तराखंड GK की तैयारी कहाँ से शुरू करें?', a: 'पहले इतिहास और भूगोल के अध्याय क्रम से पढ़िए, फिर 13 ज़िलों के पेज, फिर योजनाएँ और करेंट अफेयर्स, और अंत में पिछले वर्षों के प्रश्नों से अभ्यास कीजिए।' },
   { q: 'UKSSSC और UKPSC में उत्तराखंड से कितने प्रश्न आते हैं?', a: 'परीक्षा के अनुसार बदलता है; लोअर PCS के पाठ्यक्रम में उत्तराखंड पर अलग इकाइयाँ (इतिहास, संस्कृति, भूगोल, अर्थव्यवस्था, प्रशासन) हैं, इसलिए यह खंड निर्णायक होता है।' },
   { q: 'उत्तराखंड में कितने ज़िले और मंडल हैं?', a: '13 ज़िले और 2 मंडल: गढ़वाल (7 ज़िले) और कुमाऊँ (6 ज़िले)।' },
@@ -266,7 +266,7 @@ const jumpPlain: [string, string][] = [['#mukhya', 'अध्याय'], ['#tat
       <div class="gh-main">
         <nav class="crumbs" aria-label="ब्रेडक्रम्ब"><a href="/">होम</a> <span aria-hidden="true">/</span> <span aria-current="page">उत्तराखंड GK</span></nav>
         <h1 id="gh-h" class="dsp">उत्तराखंड सामान्य ज्ञान <span class="h1en" lang="en">Uttarakhand GK</span></h1>
-        <p class="gh-sub">{chapterN} अध्याय, 13 ज़िले और UKPSC-UKSSSC के {PS.total} असली प्रश्न। जो परीक्षा में सबसे ज़्यादा पूछा गया, वही यहाँ सबसे ऊपर है।</p>
+        <p class="gh-sub">इतिहास, भूगोल और राजव्यवस्था के {chapterN} अध्याय, 13 ज़िलों के पेज और UKPSC, UKSSSC के {PS.total.toLocaleString('en-IN')} पिछले प्रश्न, उत्तर के साथ।</p>
         <form class="find" action="/search/" method="get" role="search">
           <label for="gq" class="sr">उत्तराखंड GK में खोजें</label>
           <input id="gq" name="q" type="search" placeholder="जैसे पंच प्रयाग, GI टैग" autocomplete="off" enterkeyhint="search" />
@@ -291,8 +291,8 @@ const jumpPlain: [string, string][] = [['#mukhya', 'अध्याय'], ['#tat
 
   <div class="gw">
     <section aria-labelledby="mukhya">
-      <h2 id="mukhya" class="dsp sec">क्या पढ़ें, किस क्रम में</h2>
-      <p class="lead">आयोगों के {PS.papers} प्रश्नपत्रों में जिस विषय से जितने प्रश्न आए, उसकी पट्टी उतनी लंबी है। ऊपर से शुरू कीजिए।</p>
+      <h2 id="mukhya" class="dsp sec">पढ़ाई कहाँ से शुरू करें</h2>
+      <p class="lead">UKPSC और UKSSSC के {PS.papers} प्रश्नपत्रों में भूगोल और इतिहास से सबसे ज़्यादा प्रश्न आए, इसलिए शुरुआत इन्हीं से कीजिए।</p>
       <div class="subs">
         {subjects.map((s) => (
           <article class="sub" style={`--c:${s.c};--w:${Math.round((s.n / nMax) * 100)}%`} aria-labelledby={`s-${s.k}`}>
@@ -318,7 +318,7 @@ const jumpPlain: [string, string][] = [['#mukhya', 'अध्याय'], ['#tat
       <div class="head-row">
         <div>
           <h2 id="tathya" class="dsp sec">{factCount} मुख्य तथ्य</h2>
-          <p class="lead">पहले पढ़िए, फिर उत्तर छिपाकर ख़ुद को परखिए।</p>
+          <p class="lead">पहले तथ्य पढ़िए, फिर उत्तर छिपाकर दोहराइए।</p>
         </div>
         <button type="button" id="hide" class="hide" aria-pressed="false" hidden>उत्तर छिपाइए</button>
       </div>
@@ -358,7 +358,7 @@ const jumpPlain: [string, string][] = [['#mukhya', 'अध्याय'], ['#tat
     </section>
 
     <section aria-labelledby="raasta">
-      <h2 id="raasta" class="dsp sec">आपकी परीक्षा, आपका रास्ता</h2>
+      <h2 id="raasta" class="dsp sec">अपनी परीक्षा चुनिए</h2>
       <div class="paths">
         {paths.map((p) => (
           <article class="path">
@@ -375,7 +375,7 @@ const jumpPlain: [string, string][] = [['#mukhya', 'अध्याय'], ['#tat
 
     <section aria-labelledby="zile">
       <div class="head-row">
-        <h2 id="zile" class="dsp sec">13 ज़िले, 13 कहानियाँ</h2>
+        <h2 id="zile" class="dsp sec">उत्तराखंड के 13 ज़िले</h2>
         <p><a href="/gk/districts/#suchi">सभी ज़िलों की एक तालिका</a></p>
       </div>
       <div class="divisions">

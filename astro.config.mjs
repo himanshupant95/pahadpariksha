@@ -35,11 +35,16 @@ const stops = (t, f) => {
   t = t.replace(/(?<=[\u0900-\u097f)]<\/(?:b|strong|a|em)>) ?; (?=[\u0900-\u097f])/g, '। ').replace(/याद रखें:/g, 'याद रखिए:').replace(/ध्यान दें:/g, 'ध्यान दीजिए:').replace(/आवेदन करें या विज्ञापन देखें/g, 'आवेदन कीजिए या विज्ञापन देखिए');
   return KEEP_DASH.test(f) ? t : t.replace(/(?<=[\u0900-\u097f0-9)%"”।]) [—–] (?=["“‘(₹]?[\u0900-\u097f0-9])/g, ', ');
 };
+// One spelling for common words, also in the daily news text. Exam papers and answer keys keep the commission's own spelling.
+const KEEP_WORDS = /^(pyq|answer-key|mock-test|exams|hindi|notices)\//;
+const WORDS = { 'उत्तराखण्ड': 'उत्तराखंड', 'कुमाऊं': 'कुमाऊँ', 'गांव': 'गाँव', 'गांवों': 'गाँवों', 'चम्पावत': 'चंपावत', 'योजनाएं': 'योजनाएँ', 'परियोजनाएं': 'परियोजनाएँ', 'महिलाएं': 'महिलाएँ', 'आंकड़ा': 'आँकड़ा', 'आंकड़े': 'आँकड़े', 'बंटवारा': 'बँटवारा', 'फंसे': 'फँसे', 'पूंजी': 'पूँजी', 'तांबा': 'ताँबा', 'तांबे': 'ताँबे', 'हिमाद्री': 'हिमाद्रि', 'रवांई': 'रवाँई', 'रवाईं': 'रवाँई', 'रवांल्टी': 'रवाँल्टी', 'भ्युंडार': 'भ्यूंडार', 'दंपति': 'दंपती', 'बुराँस': 'बुरांश', 'बुरांस': 'बुरांश', 'टौंस': 'टोंस', 'स्थाई': 'स्थायी', 'सम्बन्धित': 'संबंधित', 'सम्बंधित': 'संबंधित', 'केन्द्र': 'केंद्र', 'हिन्दी': 'हिंदी', 'सितम्बर': 'सितंबर', 'मुख्यमन्त्री': 'मुख्यमंत्री', 'काँवड़': 'कांवड़', 'अंर्तराष्ट्रीय': 'अंतरराष्ट्रीय', 'अंतर्राष्ट्रीय': 'अंतरराष्ट्रीय' };
+const WORD_RE = new RegExp(`(?<![\\u0900-\\u097f])(${Object.keys(WORDS).join('|')})(?![\\u0900-\\u097f])`, 'g');
+const words = (t, f) => (KEEP_WORDS.test(f) || KEEP_DOT.test(f) ? t : t.replace(WORD_RE, (w) => WORDS[w]));
 const standardSpelling = { name: 'standard-hindi-spelling', hooks: { 'astro:build:done': ({ dir }) => {
   const root = fileURLToPath(dir);
   for (const f of readdirSync(root, { recursive: true })) {
     if (!/\.(html|js|xml)$/.test(f)) continue;
-    const s = readFileSync(root + f, 'utf8'), t = stops(KEEP_DOT.test(f) ? s : plain(s), f);
+    const s = readFileSync(root + f, 'utf8'), t = words(stops(KEEP_DOT.test(f) ? s : plain(s), f), f);
     if (t !== s) writeFileSync(root + f, t);
   }
 } } };
