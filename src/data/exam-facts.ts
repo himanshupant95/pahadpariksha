@@ -18,7 +18,7 @@ export const GROUPS: FactGroup[] = [
       },
       {
         t: '<b>खगमरा</b> का संबंध <b>अल्मोड़ा</b> से है। 1568 में कल्याण चंद ने खगमरा में स्थायी राजधानी बनाई, जो आगे अल्मोड़ा कहलाई। इसलिए "खगमरा किला या कोट" अल्मोड़ा नगर से जुड़ा नाम है।',
-        src: [{ t: 'Wikipedia: Bageshwar (इतिहास खंड)', u: 'https://en.wikipedia.org/wiki/Bageshwar' }],
+        src: [{ t: 'ज़िला प्रशासन अल्मोड़ा: इतिहास (1568, कल्याण चंद)', u: 'https://almora.nic.in/history/' }],
       },
     ],
   },
@@ -55,7 +55,7 @@ export const GROUPS: FactGroup[] = [
         t: '<b>उत्तराखंड लोक सेवा आयोग</b> 15 मई 2001 से काम कर रहा है। इसके पहले अध्यक्ष <b>एन.पी. नवानी</b> (सेवानिवृत्त IAS) थे। स्वीकृत संख्या: एक अध्यक्ष और छह सदस्य। मुख्यालय गुरुकुल कांगड़ी, हरिद्वार में है।',
         src: [
           { t: 'UKPSC: संक्षिप्त परिचय', u: 'https://psc.uk.gov.in/brief-introduction' },
-          { t: 'Wikipedia: UKPSC (अध्यक्षों की सूची)', u: 'https://en.wikipedia.org/wiki/Uttarakhand_Public_Service_Commission' },
+          { t: 'UKPSC: पूर्व अध्यक्षों की सूची (एन.पी. नवानी, 15.05.2001 से)', u: "https://psc.uk.gov.in/former-hon'ble-chairmen" },
         ],
       },
       {
@@ -101,7 +101,7 @@ export const GROUPS: FactGroup[] = [
       },
       {
         t: '<b>महाभारत वाटिका</b> वन विभाग ने <b>हल्द्वानी</b> में बनाई (जनवरी 2025)। लगभग एक एकड़ में महाभारत में वर्णित 37 पौध-प्रजातियाँ लगी हैं। <b>रामायण वाटिका</b> भी हल्द्वानी में ही है।',
-        src: [{ t: 'GKToday: महाभारत वाटिका', u: 'https://www.gktoday.in/new-ethnobotanical-gardens-in-haldwani/' }],
+        src: [{ t: 'उत्तराखंड वन अनुसंधान संस्थान, हल्द्वानी: एथ्नो-बॉटनिकल उद्यान (महाभारत वाटिका)', u: 'http://ukfri.org/ethno-botanical-garden.php' }, { t: 'The Daily Guardian: हल्द्वानी में एक एकड़, 37 प्रजातियाँ', u: 'https://thedailyguardian.com/india/uttarakhand-unveils-garden-inspired-by-mahabharata-after-ramayan-vatika/' }],
       },
       {
         t: '<b>चौगरखा</b> बकरी की नस्ल है, जिसे "कुमाऊँनी बकरी" भी कहते हैं। यह अल्मोड़ा, पिथौरागढ़, नैनीताल, चंपावत और बागेश्वर में पाली जाती है, मुख्य रूप से मांस के लिए। ICAR-NBAGR ने इसे जनवरी 2025 में नई नस्ल के रूप में पंजीकृत किया।',
@@ -128,7 +128,7 @@ export const GROUPS: FactGroup[] = [
       },
       {
         t: '<b>जड़ी-बूटी शोध एवं विकास संस्थान (HRDI)</b> <b>मंडल-गोपेश्वर</b> (चमोली) में है और 1989 में बना था। यह ऊँचे पहाड़ों की औषधीय वनस्पतियों का संरक्षण और अध्ययन करता है।',
-        src: [{ t: 'Wikipedia: Chamoli Gopeshwar (HRDI)', u: 'https://en.wikipedia.org/wiki/Chamoli_Gopeshwar' }],
+        src: [{ t: 'HRDI, उत्तराखंड सरकार: परिचय', u: 'https://hrdiuk.org/' }],
       },
       {
         t: '<b>गोट वैली</b> (Goat Valley) योजना 2022 में शुरू हुई। इसमें बकरी-पालन को क्लस्टर में संगठित करके युवाओं को स्वरोज़गार दिया जाता है।',
@@ -150,7 +150,7 @@ export const GROUPS: FactGroup[] = [
       {
         t: '<b>पाणी राखो आंदोलन</b> <b>सच्चिदानंद भारती</b> ने <b>उफरैंखाल</b> (पौड़ी गढ़वाल) में चलाया। उन्होंने 1982 में "दूधातोली लोक विकास संस्थान" बनाया। ढलानों पर हज़ारों <b>चाल-खाल</b> (छोटे गड्ढे) खोदकर वर्षा-जल रोका गया, जिससे सूखी गदेरी फिर बहने लगी ("गाड गंगा")।',
         src: [
-          { t: 'Wikipedia: Sachidanand Bharti', u: 'https://en.wikipedia.org/wiki/Sachidanand_Bharti' },
+          { t: 'ABP Live (जून 2021): "मन की बात" में सच्चिदानंद भारती', u: 'https://www.abplive.com/states/up-uk/mann-ki-baat-pm-modi-mentioned-sachchidanand-bharti-of-uttarakhand-praised-water-conservation-work-ann-1932759' },
           { t: 'CGWB: Ufrenkhal Chal-Khal', u: 'https://cgwb.gov.in/en/node/1989' },
         ],
       },
@@ -180,7 +180,7 @@ export const GROUPS: FactGroup[] = [
         t: '<b>गोना (दुर्मी) ताल</b>: सितंबर 1893 में चमोली के दुर्मी गाँव के पास भूस्खलन से <b>बिरही गंगा</b> रुकी और झील बनी। अगस्त 1894 में बाँध आंशिक रूप से टूटा और श्रीनगर (गढ़वाल) बह गया, पर झील बची रही। <b>1970</b> की बाढ़ में यह पूरी तरह ख़त्म हो गई, यानी लगभग <b>77 वर्ष</b> रही।',
         trap: 'गोना ताल, दुर्मी ताल और बिरही ताल एक ही झील के नाम हैं। ज़िला: चमोली।',
         src: [
-          { t: 'Wikipedia: Gohna Lake dam-burst', u: 'https://en.wikipedia.org/wiki/Gohna_Lake_dam-burst' },
+          { t: 'Indian Journal of History of Science: गोना झील का इतिहास (1893-1970)', u: 'https://link.springer.com/article/10.1007/s43539-025-00190-3' },
           { t: 'The Statesman: Gohna lake', u: 'https://www.thestatesman.com/india/boat-recovery-injects-hope-extinct-lake-gohnas-revival-1502918659.html' },
         ],
       },
@@ -195,7 +195,7 @@ export const GROUPS: FactGroup[] = [
       },
       {
         t: '<b>मानसखंड एक्सप्रेस</b> (भारत गौरव पर्यटक ट्रेन): उत्तराखंड पर्यटन विकास परिषद (UTDB) और IRCTC की पहल। पहली यात्रा <b>22 अप्रैल 2024</b> को <b>पुणे</b> से शुरू होकर टनकपुर पहुँची, कुमाऊँ के कम प्रसिद्ध स्थलों को बढ़ावा देने के लिए।',
-        src: [],
+        src: [{ t: 'ThePrint / ANI (23 अप्रैल 2024): पुणे से पहली यात्रा', u: 'https://theprint.in/ani-press-releases/inaugural-trip-of-manaskhand-express-bharat-gaurav-tourist-train-to-uttarakhand-starts-from-pune-on-22-04-2024/2052836/' }, { t: 'IRCTC: मानसखंड एक्सप्रेस', u: 'https://www.irctctourism.com/packagedetails/WZUBG01B.pdf' }],
       },
     ],
   },

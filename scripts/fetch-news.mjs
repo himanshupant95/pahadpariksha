@@ -70,7 +70,8 @@ const NOISE = /हत्या|murder|दुष्कर्म|rape|बलात
 
 const SRC_BLOCK = /youtube|facebook|instagram|x\.com|twitter|dailyhunt|sharechat|newsbreak/i;
 // Coaching institutes are never a source on this site (HANDOFF source rule), by feed URL or by publisher name.
-const COACHING = /drishti|adda247|testbook|studyiq|study ?iq|vision ?ias|visionias|vajiram|unacademy|byju|jagranjosh|jagran josh|careerpower|career power|oliveboard|safalta|physicswallah|pw ?live/i;
+// GKToday, AffairsCloud and other current-affairs sites are competitors: never a source (Himanshu, 2 Jan 2027).
+const COACHING = /gk ?today|affairs ?cloud|utkarsh|samveg|next ?ias|insights ?on ?india|chronicle ?india|ssb ?crack|manorama ?yearbook|careers ?360|govtschemes|devbhoomi ?darshan|uttarakhandhub|drishti|adda247|testbook|studyiq|study ?iq|vision ?ias|visionias|vajiram|unacademy|byju|jagranjosh|jagran josh|careerpower|career power|oliveboard|safalta|physicswallah|pw ?live/i;
 
 const clean = (t) => cheerio.load(`<p>${t}</p>`)('p').text().replace(/\s+/g, ' ').trim();
 const norm = (t) => t.toLowerCase().replace(/[^\p{L}\p{M}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();

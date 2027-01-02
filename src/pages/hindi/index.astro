@@ -6,6 +6,7 @@ import { SITE } from '../../data/site';
 import { HSERIES, HCHAPTERS, hHref } from '../../data/hindi';
 
 const live = HCHAPTERS.filter((c) => c.live);
+const HINDI_Q = Object.values(import.meta.glob<{ default: any }>('../../data/quizzes/hindi-*.json', { eager: true })).reduce((n, m) => n + (m.default.questions ?? m.default).length, 0);
 const title = 'सामान्य हिंदी व्याकरण: संधि, समास, वर्तनी, मुहावरे (UKSSSC)';
 const description = 'UKSSSC स्नातक स्तरीय और समूह ग परीक्षाओं के सामान्य हिंदी (20 अंक) के लिए आसान अध्याय: संधि, समास, वर्तनी और वाक्य-शुद्धि, मुहावरे-लोकोक्तियाँ। नियम, उदाहरण और क्विज़।';
 const url = new URL('/hindi/', SITE.url).href;
@@ -26,7 +27,7 @@ const plan: [string, string, string][] = [
   <header class="hh">
     <span class="hh-glyph" aria-hidden="true">अ आ</span>
     <div class="hh-in">
-      <p class="hh-chips"><span class="hh-chip">UKSSSC समूह ग, 20 अंक</span><span class="hh-chip soft">{live.length} अध्याय तैयार</span><span class="hh-chip soft">{live.length * 15} क्विज़ प्रश्न</span></p>
+      <p class="hh-chips"><span class="hh-chip">UKSSSC समूह ग, 20 अंक</span><span class="hh-chip soft">{live.length} अध्याय तैयार</span><span class="hh-chip soft">{HINDI_Q} क्विज़ प्रश्न</span></p>
       <h1>{HSERIES.name}</h1>
       <p class="hh-sub">{HSERIES.tagline}। UKSSSC स्नातक स्तरीय परीक्षा में 100 में से 20 अंक हिंदी के हैं। नियम समझ लेने पर ये अंक लगभग पक्के हो जाते हैं। अध्याय आधिकारिक पाठ्यक्रम (25 अगस्त 2026) के क्रम में हैं।</p>
     </div>

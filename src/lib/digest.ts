@@ -14,8 +14,10 @@ const STRUCTURAL = /कैबिनेट|मंत्रिमंडल|अध�
 // Google News gives only redirect links, and decoding them is not allowed. So a page shows the publisher's own link
 // where a point has one; otherwise it names the publisher without a link. digest.json keeps the originals for the checker.
 const isRedirect = (l?: string) => /^https?:\/\/news\.google\.com\//.test(l || '');
+// Competitor sites are never shown as a source, even if the daily run picks one up (scripts/check-sources.mjs keeps the same list).
+const COMPETITOR = /gk ?today|affairs ?cloud|drishti|utkarsh|samveg|adda ?247|testbook|vajiram|next ?ias|vision ?ias|insights ?on ?india|chronicle ?india|ssb ?crack|manorama ?yearbook|careers ?360|govtschemes|devbhoomi ?darshan|uttarakhandhub|jagran ?josh|unacademy|byju/i;
 export function publicRefs(refs: Ref[] = []): Ref[] {
-  const out = refs.map((r) => ({ ...r, link: !isRedirect(r.read) && r.read ? r.read : isRedirect(r.link) ? '' : r.link, read: undefined }));
+  const out = refs.filter((r) => !COMPETITOR.test(`${r.source} ${r.link} ${r.read ?? ''}`)).map((r) => ({ ...r, link: !isRedirect(r.read) && r.read ? r.read : isRedirect(r.link) ? '' : r.link, read: undefined }));
   const direct = out.filter((r) => r.link);
   return direct.length ? direct : out;
 }
