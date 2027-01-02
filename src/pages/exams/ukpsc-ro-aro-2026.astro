@@ -10,10 +10,10 @@ import { PRE_UNITS, GAT, MAINS_GS, SEC_UNITS, POSTS, CITIES } from '../../data/r
 import { PAPERS } from '../../data/pyq';
 
 // Exam date: UKPSC calendar, letter 128/2026-27 (tentative). Posts, dates, eligibility, fee, pattern: advertisement A-1/E-3/DR(RO/ARO)/2026 of 31 Dec 2026.
-// 2023 posts and cut-off: Careers360 news, 1 Mar 2024.
+// 2023 cut-off: Amar Ujala, 1 Mar 2024.
 const URL_ = 'https://pahadpariksha.in/exams/ukpsc-ro-aro-2026/', UPDATED = '2027-01-01';
 const ADVT = 'https://psc.uk.gov.in/public/uploads/recruitment/818758625.pdf';
-const NEWS = 'https://news.careers360.com/ukpsc-ro-aro-2023-prelims-result-out-at-pscukgovin-2285-qualify-for-mains';
+const NEWS = 'https://www.amarujala.com/jobs/government-jobs/ukpsc-ro-aro-exam-2023-result-out-at-psc-uk-gov-in-check-link-to-download-and-cut-off-2024-03-01';
 const RO = ['ro-aro-2023-pre', 'ag-ro-aro-2024', 'hc-aro-2025', 'sec-ro-2024-pre', 'sec-ro-2024-main', 'ro-aro-accounts-2024', 'ag-ro-aro-2021', 'ro-aro-accounts-2021'];
 const papers = RO.map((s) => { const p = PAPERS.find((x) => x.slug === s); if (!p) throw new Error('RO/ARO paper missing: ' + s); return p; });
 const total = papers.reduce((n, p) => n + p.questions.length, 0);
@@ -22,7 +22,7 @@ const count = new Map<string, number>();
 papers.forEach((p) => p.questions.forEach((q) => count.set(q.t, (count.get(q.t) ?? 0) + 1)));
 const topics = [...count].filter(([t]) => LINK[t]).sort((a, b) => b[1] - a[1]).slice(0, 8);
 const max = topics[0][1];
-const cutoff = [['अनारक्षित', '107.94'], ['अनारक्षित महिला', '104.39'], ['OBC', '107.94'], ['OBC महिला', '104.14'], ['SC', '102.11']];
+const cutoff = [['अनारक्षित', '107.94'], ['OBC', '107.94'], ['SC', '102.11']];
 const ph = phase('ROARO');
 const left = (iso: string) => Math.round((Date.parse(iso) - Date.parse(today)) / 864e5);
 const formLeft = left('2027-01-20'), examLeft = left('2027-05-30');
@@ -49,7 +49,7 @@ const faq = [
   { q: 'क्या RO/ARO में साक्षात्कार होता है?', a: 'नहीं। 2026 के विज्ञापन में तीन चरण हैं: प्रारंभिक, मुख्य और प्रयोगात्मक परीक्षा। अंतिम चयन मुख्य परीक्षा के अंकों की मेरिट और पदों की वरीयता से होगा। कंप्यूटर और टंकण की परीक्षा में केवल पास होना है।' },
   { q: 'RO/ARO की टाइपिंग परीक्षा में कितनी गति चाहिए?', a: 'हिंदी टंकण सबके लिए ज़रूरी है: 4000 की-डिप्रेशन प्रति घंटा, परीक्षा 10 मिनट की। अंग्रेज़ी टंकण वैकल्पिक है और उससे केवल अधिमान मिलता है। उसके लिए RO में 8000 और ARO में 9000 की-डिप्रेशन प्रति घंटा की गति चाहिए।' },
   { q: 'RO/ARO की प्रारंभिक परीक्षा में क्या आता है?', a: '2023 की परीक्षा में एक ही पेपर था: सामान्य ज्ञान और सामान्य बुद्धि परीक्षण, कुल 150 प्रश्न, 2 घंटे। 2026 के विज्ञापन में भी यही है: 100 प्रश्न सामान्य अध्ययन और 50 सामान्य बुद्धि के, गलत उत्तर पर एक चौथाई अंक की कटौती।' },
-  { q: 'पिछली RO/ARO प्रारंभिक परीक्षा का कट-ऑफ़ कितना था?', a: '2023 की प्रारंभिक परीक्षा में अनारक्षित और OBC का कट-ऑफ़ 107.94, अनारक्षित महिला का 104.39 और SC का 102.11 अंक था, कुल 150 में से।' },
+  { q: 'पिछली RO/ARO प्रारंभिक परीक्षा का कट-ऑफ़ कितना था?', a: '2023 की प्रारंभिक परीक्षा में अनारक्षित और OBC का कट-ऑफ़ 107.94 और SC का 102.11 अंक था, कुल 150 में से।' },
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -255,9 +255,9 @@ const schema = [
   <p class="small">प्रतिशत आयोग के हैं और अंक हमने उनसे निकाले हैं। यह न्यूनतम सीमा है, 2023 में अनारक्षित का प्रारंभिक कट-ऑफ़ 107.94 था।</p>
 
   <h2 id="cutoff">पिछला कट-ऑफ़ (प्रारंभिक 2023)</h2>
-  <p>यह परीक्षा 17 दिसंबर 2023 को हुई थी। 137 पदों के लिए 2,285 अभ्यर्थी मुख्य परीक्षा तक पहुँचे।</p>
+  <p>यह परीक्षा 17 दिसंबर 2023 को हुई थी।</p>
   <ul class="bars cut">{cutoff.map(([c, m]) => <li><span>{c}</span><i style={`width:${Math.round((Number(m) / 150) * 100)}%`}></i><b>{m}</b></li>)}</ul>
-  <p class="small">पूरी पट्टी 150 अंक की है। अंक दो दशमलव तक। स्रोत: <a href={NEWS} rel="nofollow noopener" target="_blank">Careers360, 1 मार्च 2024</a>। ST और EWS के अंक उस रिपोर्ट में नहीं हैं।</p>
+  <p class="small">पूरी पट्टी 150 अंक की है। अंक दो दशमलव तक। स्रोत: <a href={NEWS} rel="nofollow noopener" target="_blank">अमर उजाला, 1 मार्च 2024</a>। ST, EWS और महिला वर्ग के अंक उस रिपोर्ट में नहीं हैं।</p>
 
   <h2 id="nagar">परीक्षा किन शहरों में होगी</h2>
   <p>प्रारंभिक परीक्षा 16 शहरों में प्रस्तावित है। आवेदन में अपनी पसंद का शहर चुनिए। नाम पर टैप करके उस ज़िले का अध्याय पढ़ सकते हैं।</p>
